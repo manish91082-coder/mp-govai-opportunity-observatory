@@ -1,6 +1,8 @@
 import json, unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+def load(name):
+    return json.loads((ROOT/"data"/name).read_text(encoding="utf-8"))
 class StructureTests(unittest.TestCase):
     def test_required_datasets_parse(self):
         for path in (ROOT/"data").glob("*.json"):
@@ -9,24 +11,42 @@ class StructureTests(unittest.TestCase):
         for path in (ROOT/"schemas").glob("*.schema.json"):
             with self.subTest(file=path.name): json.loads(path.read_text(encoding="utf-8"))
     def test_no_enabled_unreviewed_sources(self):
-        sources=json.loads((ROOT/"data/sources.json").read_text(encoding="utf-8"))
-        self.assertTrue(all(not s.get("enabled") or s.get("terms_review_status")=="approved" for s in sources))
+        self.assertTrue(all(not s.get("enabled") or s.get("terms_review_status")=="approved" for s in load("sources.json")))
     def test_no_employee_personal_dataset(self):
         self.assertFalse((ROOT/"data/employees.json").exists())
     def test_department_candidates_have_unique_ids_and_evidence(self):
-        rows=json.loads((ROOT/"data/departments.json").read_text(encoding="utf-8"))
+        rows=load("departments.json")
         ids=[x["entity_id"] for x in rows]
         self.assertEqual(len(ids),len(set(ids)))
         self.assertEqual(len(rows),56)
         self.assertTrue(all(x.get("evidence_ids") and x.get("record_status")=="directory_candidate" for x in rows))
         self.assertTrue(all(x.get("verification_status")!="verified" for x in rows))
     def test_gad_personnel_selector_not_counted_as_independent_department(self):
-        rows=json.loads((ROOT/"data/departments.json").read_text(encoding="utf-8"))
-        item=next(x for x in rows if x["entity_id"]=="MP-DEPT-GAD_PERSONNEL")
+        item=next(x for x in load("departments.json") if x["entity_id"]=="MP-DEPT-GAD_PERSONNEL")
         self.assertEqual(item["entity_type"],"other")
         self.assertEqual(item["classification_status"],"needs_GAD_confirmation")
     def test_directory_observations_not_master_roster_counts(self):
-        rows=json.loads((ROOT/"data/directory_observations.json").read_text(encoding="utf-8"))
+        rows=load("directory_observations.json")
         self.assertTrue(rows)
         self.assertTrue(all(x["can_be_used_as_master_department_count"] is False for x in rows))
+    def test_health_departments_crosswalk_to_one_canonical_successor(self):
+        rows=load("departments.json")
+        entities=load("entities.json")
+        links=load("entity_crosswalk.json")
+        canonical=next(x for x in entities if x["entity_id"]=="MP-DEPT-HEALTH_MEDICAL")
+        self.assertEqual(canonical["name_hi"],"लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग")
+        self.assertEqual(len([x for x in links if x["canonical_entity_id"]==canonical["entity_id"]]),2)
+        for source_id in ["MP-DEPT-HEALTH_FAMILY","MP-DEPT-MEDICAL_ED"]:
+            row=next(x for x in rows if x["entity_id"]==source_id)
+            self.assertEqual(row["canonical_entity_id"],canonical["entity_id"])
+            self.assertEqual(row["classification_status"],"merged_into_canonical_entity")
+    def test_health_subordinate_candidates_have_evidence(self):
+        entities=load("entities.json")
+        health=[x for x in entities if x.get("parent_entity_id")=="MP-DEPT-HEALTH_MEDICAL"]
+        self.assertGreaterEqual(len(health),9)
+        self.assertTrue(all(x.get("evidence_ids") for x in health))
+    def test_health_report_internal_director_count_conflict_not_averaged(self):
+        rows=load("organizational_observations.json")
+        item=next(x for x in rows if x["observation_id"]=="OBS-PHME-DIRECTOR-COUNT-INTERNAL-CONFLICT")
+        self.assertIsNone(item["observed_value"])
 if __name__=="__main__": unittest.main()

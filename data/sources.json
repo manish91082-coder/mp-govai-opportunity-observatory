@@ -133,5 +133,50 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
     "notes": "Confirm current policy version and issuing notification before citation in proposals."
+  },
+  {
+    "source_id": "SRC-PHME-ADMIN-REPORT-2023-24",
+    "publisher": "Public Health and Medical Education Department, Government of Madhya Pradesh",
+    "title": "Administrative Report 2023-24",
+    "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+    "host": "d1jmc0u14z2tmp.cloudfront.net",
+    "source_type": "official_department_administrative_report",
+    "scope": "Combined department name, organisational chart, associated directorates/offices, mandates and historical organisation observations",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Title identifies combined department; pages 2-3 list its structure and subordinate offices; page 133 refers to GAD letter F-1-5/2020/एक(1) dated 12 Feb 2024. Report is 2023-24; not current staffing snapshot."
+  },
+  {
+    "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+    "publisher": "General Administration Department, Government of Madhya Pradesh / Madhya Pradesh Gazette",
+    "title": "Madhya Pradesh Gazette No.369, 30 December 2025; amendment to Government Business (Allocation) Rules",
+    "url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2025-12-30.369.Extraordinary/pdf/",
+    "host": "egazette.servantsofknowledge.in",
+    "source_type": "official_gazette_archival_copy",
+    "scope": "Rule 2 schedule amendment; identifies combined Public Health and Medical Education Department as schedule heading 17",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Official Gazette document text states original can also be downloaded from govtpress.mp.gov.in. Archived Gazette PDF retrieved; original Govt Press copy remains preferred."
+  },
+  {
+    "source_id": "SRC-GAD-PHME-MERGER-ORDER-2024",
+    "publisher": "General Administration Department, Government of Madhya Pradesh (third-party record page)",
+    "title": "Amendment in Work Allocation Rules for merger of Public Health and Family Welfare Department and Medical Education Department",
+    "url": "https://www.indianemployees.com/circular/details/amendment-in-the-work-allocation-rules-for-merging-public-health-and-family-welfare-department-and-medical",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_copy_of_government_circular",
+    "scope": "Describes GAD document No. F 1-5/2020 dated 13 Feb 2024 on merger/name change",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-23",
+    "notes": "Third-party page has embedded Google Drive PDF. Cross-checked against official department report and later Gazette schedule; original GAD circular download still required."
   }
 ]

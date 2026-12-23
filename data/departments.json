@@ -335,13 +335,13 @@
     "name_hi": "लोक स्वास्थ्य एवं परिवार कल्याण विभाग",
     "name_en": "Public Health and Family Welfare Department",
     "aliases": [],
-    "entity_type": "department",
+    "entity_type": "other",
     "parent_entity_id": null,
     "source_directory": "MP e-Service department selector",
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 16,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "merged_into_canonical_entity",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
@@ -349,7 +349,8 @@
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "e-Service legacy selector label. GAD merger record and official 2023-24 department administrative report, corroborated by the 30 Dec 2025 Gazette schedule, identify the combined successor 'लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग'. Do not count this alias as a separate current department.",
+    "canonical_entity_id": "MP-DEPT-HEALTH_MEDICAL"
   },
   {
     "entity_id": "MP-DEPT-URBAN_HOUSING",
@@ -907,13 +908,13 @@
     "name_hi": "चिकित्सा शिक्षा विभाग",
     "name_en": "Medical Education Department",
     "aliases": [],
-    "entity_type": "department",
+    "entity_type": "other",
     "parent_entity_id": null,
     "source_directory": "MP e-Service department selector",
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 42,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "merged_into_canonical_entity",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
@@ -921,7 +922,8 @@
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "e-Service legacy selector label. GAD merger record and official 2023-24 department administrative report, corroborated by the 30 Dec 2025 Gazette schedule, identify the combined successor 'लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग'. Do not count this alias as a separate current department.",
+    "canonical_entity_id": "MP-DEPT-HEALTH_MEDICAL"
   },
   {
     "entity_id": "MP-DEPT-HORTICULTURE_FP",

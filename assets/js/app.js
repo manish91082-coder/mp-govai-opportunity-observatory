@@ -77,7 +77,7 @@
       const text = `${x.name || ""} ${x.name_hi || ""} ${(x.aliases || []).join(" ")}`.toLowerCase();
       return text.includes(q) && (state.entityType === "all" || x.entity_type === state.entityType);
     });
-    $("#entity-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.name_hi || x.name)}</td><td>${esc(x.entity_type || "department")}</td><td>${badge(x.verification_status)}</td><td>${esc(x.last_reviewed_at || "")}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
+    $("#entity-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.name_hi || x.name)}</td><td>${esc(x.entity_type || "department")}</td><td>${badge(x.classification_status || x.record_status || x.verification_status)}</td><td>${esc(x.last_reviewed_at || "")}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
   }
 
   function renderTenders() {

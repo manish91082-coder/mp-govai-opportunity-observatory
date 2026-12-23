@@ -1,0 +1,72 @@
+[
+  {
+    "observation_id": "OBS-PHME-ADDITIONAL-DIRECTORS-13",
+    "entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "metric": "Additional Directors (अपर संचालक)",
+    "observed_value": 13,
+    "unit": "posts shown in organisational structure",
+    "source_title": "Administrative Report 2023-24, Public Health and Medical Education Department",
+    "source_url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+    "report_period": "2023-24",
+    "page_reference": "printed p.3",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "interpretation": "historical org-chart post count; not filled staff count and not verified current 2026 structure"
+  },
+  {
+    "observation_id": "OBS-PHME-SENIOR-JOINT-DIRECTORS-24",
+    "entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "metric": "Senior Joint Directors (वरिष्ठ संयुक्त संचालक)",
+    "observed_value": 24,
+    "unit": "posts shown in organisational structure",
+    "source_title": "Administrative Report 2023-24, Public Health and Medical Education Department",
+    "source_url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+    "report_period": "2023-24",
+    "page_reference": "printed p.3",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "interpretation": "historical org-chart post count; not filled staff count and not verified current 2026 structure"
+  },
+  {
+    "observation_id": "OBS-PHME-DEPUTY-DIRECTORS-21",
+    "entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "metric": "Deputy Directors (उप संचालक)",
+    "observed_value": 21,
+    "unit": "posts shown in organisational structure",
+    "source_title": "Administrative Report 2023-24, Public Health and Medical Education Department",
+    "source_url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+    "report_period": "2023-24",
+    "page_reference": "printed p.3",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "interpretation": "historical org-chart post count; not filled staff count and not verified current 2026 structure"
+  },
+  {
+    "observation_id": "OBS-PHME-CMHOS-52",
+    "entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "metric": "Chief Medical and Health Officers (मुख्य चिकित्सा एवं स्वास्थ्य अधिकारी)",
+    "observed_value": 52,
+    "unit": "district-level posts shown in organisational structure",
+    "source_title": "Administrative Report 2023-24, Public Health and Medical Education Department",
+    "source_url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+    "report_period": "2023-24",
+    "page_reference": "printed p.3",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "interpretation": "historical org-chart figure; not proof all posts occupied or current 2026 number"
+  },
+  {
+    "observation_id": "OBS-PHME-DIRECTOR-COUNT-INTERNAL-CONFLICT",
+    "entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "metric": "Director-level posts",
+    "observed_value": null,
+    "unit": "count",
+    "source_title": "Administrative Report 2023-24, Public Health and Medical Education Department",
+    "source_url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+    "report_period": "2023-24",
+    "page_reference": "printed p.3",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "interpretation": "Report narrative says eight director posts but enumerates nine; value remains null pending clarification."
+  }
+]

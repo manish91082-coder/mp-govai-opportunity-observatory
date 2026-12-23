@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Historical organisational observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "entity_id",
+    "metric",
+    "unit",
+    "source_url",
+    "report_period",
+    "evidence_grade",
+    "interpretation"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "entity_id": {
+      "type": "string"
+    },
+    "metric": {
+      "type": "string"
+    },
+    "observed_value": {
+      "type": [
+        "integer",
+        "number",
+        "null"
+      ]
+    },
+    "unit": {
+      "type": "string"
+    },
+    "source_title": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "report_period": {
+      "type": "string"
+    },
+    "page_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "interpretation": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

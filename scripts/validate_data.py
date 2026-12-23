@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -32,6 +32,7 @@ def main():
                 seen.add(item.get("entity_id"))
                 if item.get("record_status") != "directory_candidate": ERRORS.append(f"departments[{i}]: directory entries must remain candidates until GAD reconciliation")
                 if item.get("verification_status") == "verified": ERRORS.append(f"departments[{i}]: directory-list evidence alone cannot mark a master department verified")
+                if item.get("classification_status") == "merged_into_canonical_entity" and not item.get("canonical_entity_id"): ERRORS.append(f"departments[{i}]: merged alias needs canonical_entity_id")
         elif name=="directory_observations":
             for i,item in enumerate(value):
                 require(item,["observation_id","source_id","observed_value","unit","as_of_date","can_be_used_as_master_department_count"],f"directory_observations[{i}]")
@@ -42,6 +43,13 @@ def main():
                 require(item,["entity_id","name","entity_type","verification_status","evidence_ids","last_reviewed_at"],f"entities[{i}]")
                 if item.get("entity_id") in seen: ERRORS.append(f"entities[{i}]: duplicate entity_id {item.get('entity_id')}")
                 seen.add(item.get("entity_id"))
+        elif name=="entity_crosswalk":
+            for i,item in enumerate(value):
+                require(item,["crosswalk_id","source_entity_id","canonical_entity_id","relationship_type","basis_claim_ids"],f"entity_crosswalk[{i}]")
+                if item.get("relationship_type")=="merged_into" and not item.get("effective_date_status"): ERRORS.append(f"entity_crosswalk[{i}]: merge date caveat missing")
+        elif name=="organizational_observations":
+            for i,item in enumerate(value):
+                require(item,["observation_id","entity_id","metric","unit","source_url","report_period","evidence_grade","interpretation"],f"organizational_observations[{i}]")
         elif name=="tenders":
             seen=set()
             for i,item in enumerate(value):
@@ -59,6 +67,15 @@ def main():
     reconciliation=load("registry_reconciliation")
     if not isinstance(reconciliation,dict): ERRORS.append("registry_reconciliation.json must be an object")
     elif reconciliation.get("authoritative_master_department_count") is not None: ERRORS.append("authoritative department count must remain null until GAD reconciliation completes")
+    crosswalk=load("entity_crosswalk")
+    departments=load("departments") or []
+    entities=load("entities") or []
+    if isinstance(crosswalk,list):
+        department_ids={x.get("entity_id") for x in departments}
+        entity_ids={x.get("entity_id") for x in entities}
+        for i,item in enumerate(crosswalk):
+            if item.get("source_entity_id") not in department_ids: ERRORS.append(f"entity_crosswalk[{i}]: source entity is missing from departments.json")
+            if item.get("canonical_entity_id") not in entity_ids: ERRORS.append(f"entity_crosswalk[{i}]: canonical target is missing from entities.json")
     if ERRORS:
         print("VALIDATION FAILED"); [print("- "+e) for e in ERRORS]; return 1
     print(f"VALIDATION PASSED | registered sources: {len(load('sources'))} | no fabricated entity/tender/opportunity totals")

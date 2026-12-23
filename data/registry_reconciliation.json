@@ -45,9 +45,12 @@
     "IGOD's 54 department results are a directory taxonomy; separate IGOD categories list attached offices, directorates, boards, PSUs, statutory bodies, academies, missions and others.",
     "CAG's 55-department statement is in a report context for the year ended 31 March 2023. Footnote 6 groups Commercial Tax, Registration and Stamps, State Excise and GST under Commercial Tax for administrative purposes.",
     "The MP Government portal's 47 visible department links are a curated sector-navigation menu, not the complete state administration roster.",
-    "The 4 December 2026 Gazette notification updates ministerial portfolio assignments under Rule 4; it is not itself a full department/entity inventory."
+    "The 4 December 2026 Gazette notification updates ministerial portfolio assignments under Rule 4; it is not itself a full department/entity inventory.",
+    "The MP e-Service selector contains separate Public Health and Family Welfare and Medical Education labels, but a GAD merger/name-change record dated 13 Feb 2024, the department's 2023-24 administrative report and Gazette No.369 dated 30 Dec 2025 identify the combined Public Health and Medical Education Department. The two selector labels are crosswalked to one canonical candidate; do not count both as separate current departments.",
+    "The 2023-24 Public Health and Medical Education Department report lists its directorates/offices/institutions, but this is a historical organisational snapshot. Current 2026 parentage/legal status and staffing need revalidation."
   ],
   "next_required_authorities": [
+    "Original GAD circular F-1-5/2020 dated 12/13 Feb 2024 on merger of Public Health and Family Welfare with Medical Education, including exact commencement clause.",
     "Current full Madhya Pradesh Government Business (Allocation) Rules and Schedule, including every amendment effective on 23 December 2026.",
     "Current GAD orders creating, merging, renaming or transferring administrative departments.",
     "Current department-wise HOD/directorate and attached/subordinate office directories.",

@@ -1,0 +1,36 @@
+[
+  {
+    "crosswalk_id": "XW-MP-DEPT-HEALTH-FAMILY-TO-PHME",
+    "source_entity_id": "MP-DEPT-HEALTH_FAMILY",
+    "source_label": "लोक स्वास्थ्य एवं परिवार कल्याण विभाग",
+    "canonical_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "relationship_type": "merged_into",
+    "basis_claim_ids": [
+      "CLM-PHME-MERGER-GAD-2024",
+      "CLM-PHME-ADMIN-REPORT-2023-24",
+      "CLM-PHME-GAD-SCHEDULE-2025"
+    ],
+    "as_of_basis": "GAD letter reference 2024-02-12/13; Gazette amendment 2025-12-30",
+    "effective_from": null,
+    "effective_date_status": "exact commencement clause pending retrieval of original GAD circular",
+    "verification_status": "officially_reported",
+    "notes": "Legacy e-Service label; do not count as separate current department."
+  },
+  {
+    "crosswalk_id": "XW-MP-DEPT-MEDICAL-ED-TO-PHME",
+    "source_entity_id": "MP-DEPT-MEDICAL_ED",
+    "source_label": "चिकित्सा शिक्षा विभाग",
+    "canonical_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "relationship_type": "merged_into",
+    "basis_claim_ids": [
+      "CLM-PHME-MERGER-GAD-2024",
+      "CLM-PHME-ADMIN-REPORT-2023-24",
+      "CLM-PHME-GAD-SCHEDULE-2025"
+    ],
+    "as_of_basis": "GAD letter reference 2024-02-12/13; Gazette amendment 2025-12-30",
+    "effective_from": null,
+    "effective_date_status": "exact commencement clause pending retrieval of original GAD circular",
+    "verification_status": "officially_reported",
+    "notes": "Legacy e-Service label; do not count as separate current department."
+  }
+]

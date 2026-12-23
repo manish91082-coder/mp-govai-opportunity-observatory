@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Entity crosswalk relationship",
+  "type": "object",
+  "required": [
+    "crosswalk_id",
+    "source_entity_id",
+    "canonical_entity_id",
+    "relationship_type",
+    "basis_claim_ids",
+    "effective_date_status",
+    "verification_status"
+  ],
+  "properties": {
+    "crosswalk_id": {
+      "type": "string"
+    },
+    "source_entity_id": {
+      "type": "string"
+    },
+    "source_label": {
+      "type": "string"
+    },
+    "canonical_entity_id": {
+      "type": "string"
+    },
+    "relationship_type": {
+      "enum": [
+        "merged_into",
+        "renamed_to",
+        "alias_of",
+        "reparented_to",
+        "split_into",
+        "duplicate_of",
+        "same_as"
+      ]
+    },
+    "basis_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "as_of_basis": {
+      "type": "string"
+    },
+    "effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "effective_date_status": {
+      "type": "string"
+    },
+    "verification_status": {
+      "enum": [
+        "verified",
+        "officially_reported",
+        "secondary",
+        "pending",
+        "contradictory"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,1 +1,197 @@
-[]
+[
+  {
+    "entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "name": "Public Health and Medical Education Department",
+    "name_hi": "लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग",
+    "aliases": [
+      "लोक स्वास्थ्य एवं परिवार कल्याण विभाग",
+      "चिकित्सा शिक्षा विभाग",
+      "Public Health and Family Welfare Department",
+      "Medical Education Department"
+    ],
+    "entity_type": "department",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Government department",
+    "headquarters": "Vallabh Bhavan, Bhopal",
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "canonical_candidate",
+    "classification_status": "merged_successor_reported_in_2024_and_2025_sources",
+    "evidence_ids": [
+      "CLM-PHME-MERGER-GAD-2024",
+      "CLM-PHME-ADMIN-REPORT-2023-24",
+      "CLM-PHME-GAD-SCHEDULE-2025"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Official 2023-24 department report uses this combined name and refers to GAD letter F-1-5/2020 dated 12 Feb 2024. Gazette No.369 dated 30 Dec 2025 also identifies 'Public Health and Medical Education Department' as Schedule heading 17. e-Service's two older labels are crosswalked here. Verify any 2026 changes before finalizing the current statewide roster."
+  },
+  {
+    "entity_id": "MP-HOD-PHFW-DIRECTORATE",
+    "name": "Directorate of Public Health and Family Welfare",
+    "name_hi": "लोक स्वास्थ्य एवं परिवार कल्याण संचालनालय",
+    "aliases": [],
+    "entity_type": "directorate",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Listed under the combined department in its 2023-24 official administrative report. Current naming/administrative status requires 2026 confirmation."
+  },
+  {
+    "entity_id": "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE",
+    "name": "Directorate of Medical Education",
+    "name_hi": "चिकित्सा शिक्षा संचालनालय",
+    "aliases": [],
+    "entity_type": "directorate",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Listed under the combined department in its 2023-24 official administrative report. Current naming/administrative status requires 2026 confirmation."
+  },
+  {
+    "entity_id": "MP-OFFICE-FOOD-DRUG-ADMIN",
+    "name": "Controller, Food and Drug Administration",
+    "name_hi": "नियंत्रक, खाद्य एवं औषधि प्रशासन",
+    "aliases": [],
+    "entity_type": "attached_office",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Listed among offices/directorates under the combined department in the 2023-24 administrative report; validate latest administrative arrangement."
+  },
+  {
+    "entity_id": "MP-MISSION-NHM-MP",
+    "name": "National Health Mission, Madhya Pradesh",
+    "name_hi": "राष्ट्रीय स्वास्थ्य मिशन, मध्यप्रदेश",
+    "aliases": [
+      "NHM MP"
+    ],
+    "entity_type": "mission",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Listed as a mission/office under the combined department in the 2023-24 administrative report; current legal form and administrative control need confirmation."
+  },
+  {
+    "entity_id": "MP-AUTH-STATE-HEALTH",
+    "name": "State Health Authority, Madhya Pradesh",
+    "name_hi": "राज्य स्वास्थ्य प्राधिकरण, मध्यप्रदेश",
+    "aliases": [],
+    "entity_type": "authority",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Listed in the 2023-24 administrative report among offices/authorities associated with the combined department. Legal status and current parent relationship need confirmation."
+  },
+  {
+    "entity_id": "MP-UNIV-MEDICAL-SCIENCES",
+    "name": "Madhya Pradesh Medical Science University",
+    "name_hi": "मध्यप्रदेश आयुर्विज्ञान विश्वविद्यालय",
+    "aliases": [],
+    "entity_type": "university",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Listed in the 2023-24 administrative report under department offices/institutions. University is a separate legal person; parent link here records reported administrative association, not ownership."
+  },
+  {
+    "entity_id": "MP-GROUP-GOVT-MEDICAL-COLLEGES",
+    "name": "Government / Autonomous Medical Colleges and Associated Hospitals (group)",
+    "name_hi": "शासकीय / स्वशासी चिकित्सा महाविद्यालय एवं सम्बद्ध अस्पताल (समूह)",
+    "aliases": [],
+    "entity_type": "other",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "institution_group_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Administrative report groups government/autonomous medical colleges and associated hospitals. Individual colleges must be separate records after name/status verification."
+  },
+  {
+    "entity_id": "MP-OFFICE-AYUSHMAN-NIRAMAYAM",
+    "name": "Ayushman Bharat Niramayam, Madhya Pradesh (office)",
+    "name_hi": "आयुष्मान भारत निरामयम् मध्यप्रदेश (कार्यालय)",
+    "aliases": [],
+    "entity_type": "attached_office",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Shown as an office under the combined department in the 2023-24 administrative organisation chart; not treated as a separate legal entity."
+  },
+  {
+    "entity_id": "MP-CORP-PHSC",
+    "name": "Madhya Pradesh Public Health Services Corporation Limited",
+    "name_hi": "मध्यप्रदेश पब्लिक हेल्थ सर्विसेज कॉर्पोरेशन लिमिटेड",
+    "aliases": [
+      "MPPHSC"
+    ],
+    "entity_type": "corporation",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Named as a corporation/undertaking in the 2023-24 administrative report and shown in its organisation chart. Legal ownership/control and company particulars require separate verification."
+  },
+  {
+    "entity_id": "MP-SOCIETY-STATE-AIDS-CONTROL",
+    "name": "Madhya Pradesh State AIDS Control Society",
+    "name_hi": "मध्यप्रदेश राज्य एड्स नियंत्रण समिति",
+    "aliases": [
+      "MP SACS"
+    ],
+    "entity_type": "society",
+    "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "evidence_ids": [
+      "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Shown as society/office under the combined department in the 2023-24 administrative report; current registration and parent relationship require confirmation."
+  }
+]

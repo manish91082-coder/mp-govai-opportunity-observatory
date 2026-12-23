@@ -76,5 +76,57 @@
     "confidence": "high_for_archive_text_only",
     "scope_limit": "Ministerial charge assignment; archive copy, original source confirmation pending",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-PHME-MERGER-GAD-2024",
+    "claim_text": "A GAD circular record No. F 1-5/2020 dated 13 Feb 2024 is described as amending the Work Allocation Rules to merge Public Health and Family Welfare Department and Medical Education Department under the name Public Health and Medical Education Department. The direct original GAD circular is not yet retrieved; the claim is cross-checked against the official 2023-24 department administrative report and later Gazette Schedule.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh (third-party record page)",
+    "source_url": "https://www.indianemployees.com/circular/details/amendment-in-the-work-allocation-rules-for-merging-public-health-and-family-welfare-department-and-medical",
+    "published_date": "2024-02-13",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "secondary",
+    "confidence": "corroborated_by_official_department_report_and_later_gazette",
+    "scope_limit": "Original GAD circular copy not directly retrieved; use corroborating records for final legal reliance",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-PHME-ADMIN-REPORT-2023-24",
+    "claim_text": "The Public Health and Medical Education Department's Administrative Report 2023-24 identifies the combined department by this name. It cites a GAD letter F-1-5/2020/एक (1) dated 12 Feb 2024 and records the merger/name-change decision. The report also lists the Directorate of Public Health and Family Welfare, Directorate of Medical Education, Controller Food and Drug Administration, National Health Mission, State Health Authority, Madhya Pradesh Medical Science University, government/autonomous medical colleges and associated hospitals among its directorates/offices/institutions.",
+    "publisher": "Public Health and Medical Education Department, Government of Madhya Pradesh",
+    "source_url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_report_as_published",
+    "scope_limit": "Report period 2023-24; not confirmation of all subsequent 2026 office/staffing changes",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-PHME-GAD-SCHEDULE-2025",
+    "claim_text": "Madhya Pradesh Gazette No.369 dated 30 December 2025 amends the Government Business (Allocation) Rules Schedule and identifies the heading 'सत्रह-लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग' (17 - Public Health and Medical Education Department). This supports the combined department nomenclature in the Rules Schedule as of that amendment; the retrieved PDF is an archive copy and the original Govt Press copy remains preferred.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh / Madhya Pradesh Gazette",
+    "source_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2025-12-30.369.Extraordinary/pdf/",
+    "published_date": "2025-12-30",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_gazette_text",
+    "scope_limit": "Schedule amendment, not a complete consolidated Rules compilation",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-PHME-ADMIN-SUBORDINATE-UNITS",
+    "claim_text": "The 2023-24 official Administrative Report of the Public Health and Medical Education Department lists the Directorate of Public Health and Family Welfare, Directorate of Medical Education, Controller Food and Drug Administration, National Health Mission, State Health Authority, Madhya Pradesh Medical Science University, and government/autonomous medical colleges and associated hospitals among the department's directorates/offices/institutions. Its organisation chart also shows Ayushman Bharat Niramayam, MP Public Health Services Corporation Limited and State AIDS Control Society. The report period is 2023-24; present legal/administrative parentage must be rechecked before finalising every relationship.",
+    "publisher": "Public Health and Medical Education Department, Government of Madhya Pradesh",
+    "source_url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_report_as_published",
+    "scope_limit": "Historical department report and organisational depiction; not proof current 2026 chart",
+    "review_required": true
   }
 ]

@@ -1,16 +1,12 @@
 # Changelog
 
-## 0.7 — 23 December 2026
-- Began Phase 1 Master Government Entity Registry reconciliation.
-- Added 56 stable-ID candidates from the official MP e-Service department selector.
-- Added five directory observations (56, 54, 15, 55 and 47) with distinct scope/date caveats; none may be used as the master department total.
-- Added six source-linked claims, including e-Service selector, MP portal navigation, IGOD directories, CAG audit-context count and the Dec 2026 Gazette portfolio amendment.
-- Added registry_reconciliation.json; authoritative count remains null.
-- Dashboard now displays directory taxonomy comparison and counts only verified records as verified.
-- Strengthened data validation and structure tests to prevent promotion of directory candidates into the master roster without GAD reconciliation.
-- Source monitoring remains disabled pending source-by-source terms/robots review.
+## 0.8 — 23 December 2026
+- Added Public Health and Family Welfare / Medical Education merger crosswalk to canonical Public Health and Medical Education Department.
+- Added 10 subordinate entity candidates from the official 2023-24 Administrative Report.
+- Added 5 dated organisational observations and flagged an internal eight-versus-nine Director count inconsistency; value kept null.
+- Added validator/tests for crosswalk integrity and historical organisation observations.
+- Dashboard displays classification status, not only evidence grade.
 
-## 0.6 — 23 December 2026
-- Confirmed repository as canonical source of truth.
-- Installed bilingual static dashboard, versioned JSON data layer, source schemas, security rules and manual-only source watch.
-- Initial GitHub Actions validation passed.
+## 0.7 — 23 December 2026
+- Added 56 e-Service selector labels as directory candidates.
+- Added five distinct directory observations and registry reconciliation guardrails.
