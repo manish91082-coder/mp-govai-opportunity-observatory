@@ -908,5 +908,18 @@
     "confidence": "high_for_table_text; historical_as_of_2021",
     "scope_limit": "Not a current Dec 2026 administrative dataset; do not use as current count without Revenue/GAD/LGD confirmation.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-DEMOGRAPHY-FOOTER-CORRECTION-2019-08-08",
+    "claim_text": "Audit correction: the official Indore Demography page at https://indore.nic.in/en/demography/ displays a footer 'Last Updated: 08.08.2019'. An earlier extraction incorrectly recorded 30 Jul 2026 as the page update date. The page's figures (including 5 Revenue Tehsils and 10 Revenue Subdivisions) are therefore a stale 2019 snapshot, not a 2026 update. Keep the historical published values but do not treat the five-tehsil figure as current after the 2018 Gazette restructuring and later ten-name official directory evidence.",
+    "publisher": "District Administration Indore, Government of Madhya Pradesh",
+    "source_url": "https://indore.nic.in/en/demography/",
+    "published_date": "2019-08-08",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "page_footer_rechecked_historical_metadata_corrected",
+    "confidence": "high_for_visible_footer_and_table_text",
+    "scope_limit": "This corrects page freshness metadata; current jurisdiction boundaries still require original Gazette PDF, Revenue orders and LGD codes.",
+    "review_required": true
   }
 ]

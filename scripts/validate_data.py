@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -110,7 +110,7 @@ def main():
                 require(item,["candidate_id","district_candidate_id","unit_type","display_name","source_id","source_url","source_claim_id","record_status","current_status"],f"administrative_unit_candidates[{i}]")
                 if item.get("candidate_id") in seen: ERRORS.append(f"administrative_unit_candidates[{i}]: duplicate candidate_id")
                 seen.add(item.get("candidate_id"))
-                if item.get("unit_type")=="revenue_tehsil" and item.get("current_status")!="contradictory_pending_lgd_revenue_reconciliation": ERRORS.append(f"administrative_unit_candidates[{i}]: tehsil count conflict must remain open")
+                if item.get("unit_type")=="revenue_tehsil" and item.get("current_status")!="gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending": ERRORS.append(f"administrative_unit_candidates[{i}]: tehsil roster must reflect Gazette/current-directory status while keeping LGD mapping pending")
         elif name=="role_family_observations":
             seen=set()
             for i,item in enumerate(value):
@@ -202,6 +202,23 @@ def main():
                 if item.get("module") in seen: ERRORS.append(f"eoffice_product_suite_reference[{i}]: duplicate module")
                 seen.add(item.get("module"))
                 if item.get("deployment_status_indore")!="not_verified" or item.get("deployment_status_statewide")!="not_verified": ERRORS.append(f"eoffice_product_suite_reference[{i}]: generic catalogue cannot establish live deployment")
+        elif name=="indore_current_revenue_tehsil_roster":
+            seen=set()
+            expected={"JUNI INDORE","KANADIA","BICHOLI HAPSI","MALHARGANJ","KHUDEL","RAU","DR. AMBEDKAR NAGAR (MHOW)","SANWER","DEPALPUR","HATOD"}
+            for i,item in enumerate(value):
+                require(item,["roster_id","district_candidate_id","tehsil_name","normalized_name","formation_status","gazette_notification_no","gazette_date","effective_from","gazette_summary","source_ids","claim_ids","current_official_directory_status","sd_m_office_directory_present","tehsildar_office_directory_present","lgd_subdistrict_code","lgd_code_status","jurisdiction_mapping_status","legal_evidence_status","personal_data_stored"],f"indore_current_revenue_tehsil_roster[{i}]")
+                if item.get("roster_id") in seen: ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: duplicate roster id")
+                seen.add(item.get("roster_id"))
+                if item.get("effective_from")!="2019-01-01" or item.get("gazette_notification_no")!="F-1-49/2018/VII/6": ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: Gazette effective date/reference mismatch")
+                if item.get("current_official_directory_status")!="listed_on_district_tehsil_page_and_or_2026_officer_directory": ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: current official directory cross-check missing")
+                if item.get("sd_m_office_directory_present") is not True or item.get("tehsildar_office_directory_present") is not True: ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: expected SDM and Tehsildar directory designation evidence")
+                if item.get("lgd_subdistrict_code") is not None or item.get("lgd_code_status")!="not_captured": ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: do not invent LGD codes")
+                if item.get("personal_data_stored") is not False: ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: personal data must not be stored")
+                if any(x not in {y.get("source_id") for y in (load("sources") or [])} for x in item.get("source_ids",[])): ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: source reference missing")
+                if any(x not in {y.get("claim_id") for y in (load("evidence_claims") or [])} for x in item.get("claim_ids",[])): ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: evidence claim reference missing")
+            if {x.get("tehsil_name") for x in value}!=expected: ERRORS.append("Indore current revenue tehsil roster must preserve the ten Gazette/directory-listed names")
+            if sum(1 for x in value if x.get("formation_status")=="new_tehsil_created_effective_2019_01_01")!=5: ERRORS.append("Indore 2019 Gazette created five new tehsils")
+            if len(value)!=10: ERRORS.append("Indore current revenue tehsil roster must contain 10 rows")
         elif name=="administrative_unit_name_crosswalk":
             seen=set()
             for i,item in enumerate(value):
@@ -335,8 +352,10 @@ def main():
     structure=structure_obs[0] if structure_obs else {}
     if structure.get("current_dec_2026_status")!="not_verified": ERRORS.append("Indore 2021 organization structure must remain historical")
     indore_summary=load("indore_admin_pilot_summary")
-    if not isinstance(indore_summary,dict) or indore_summary.get("latest_published_revenue_tehsil_count")!=5 or indore_summary.get("latest_published_revenue_tehsil_count_as_of")!="2026-07-30": ERRORS.append("latest published Indore Revenue Tehsil count should be 5 as of 30 Jul 2026")
-    if indore_summary.get("legally_verified_current_revenue_tehsil_count") is not None or indore_summary.get("legally_verified_current_tehsil_roster") is not False: ERRORS.append("legal current Indore tehsil roster must remain unverified")
+    if not isinstance(indore_summary,dict) or indore_summary.get("latest_published_revenue_tehsil_count")!=10 or indore_summary.get("latest_published_revenue_tehsil_count_as_of")!="2026-10-16": ERRORS.append("best-supported Indore ten-tehsil roster should be corroborated by the directory updated 16 Oct 2026")
+    if indore_summary.get("legally_verified_current_revenue_tehsil_count") is not None or indore_summary.get("legally_verified_current_tehsil_roster") is not False: ERRORS.append("legal final sign-off must remain pending the original Government Press Gazette PDF")
+    if indore_summary.get("best_supported_operational_revenue_tehsil_count")!=10 or indore_summary.get("gazette_notified_new_tehsil_count")!=5 or indore_summary.get("gazette_effective_from")!="2019-01-01": ERRORS.append("Indore Gazette and current roster reconciliation fields mismatch")
+    if indore_summary.get("gazette_original_government_press_pdf_retrieved") is not False: ERRORS.append("do not claim the original Government Press Gazette PDF was retrieved")
     policy_controls=load("statewide_policy_control_observations") or []
     if len(policy_controls)!=4: ERRORS.append("expected four GAD/Indore eOffice rollout and signature policy observations")
     known_sources={x.get("source_id") for x in (load("sources") or [])}

@@ -27,7 +27,7 @@
       }
     ],
     "resolution_status": "latest_officially_reported_count_5_cross_source_supported_legal_roster_pending",
-    "publication_rule": "Dashboard may display latest published official snapshot as 5 Revenue Tehsils and 10 Revenue Subdivisions with date/source; legal effective roster and full names remain pending Revenue/GAD/LGD order. Keep 10 historical labels in candidate dataset and do not merge with 10 subdivisions."
+    "publication_rule": "Dashboard may display ten tehsils as the best-supported current official roster, showing Gazette effective date 01 Jan 2019 and Directory updated 16 Oct 2026. Disclose that the original GovtPress PDF has not been retrieved directly and individual LGD/jurisdiction crosswalk remains pending. Treat Demography 5 and 2021 DEP table 5 as stale/historical, not current roster."
   },
   {
     "flag_id": "DQ-INDORE-VILLAGE-COUNT-CONFLICT",

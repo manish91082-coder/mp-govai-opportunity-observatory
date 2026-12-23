@@ -9,13 +9,13 @@
     "label_match_status": "normalized_name_match_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-02",
@@ -27,13 +27,13 @@
     "label_match_status": "spelling_variant_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-03",
@@ -45,13 +45,13 @@
     "label_match_status": "spelling_variant_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-04",
@@ -63,13 +63,13 @@
     "label_match_status": "normalized_name_match_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-05",
@@ -81,13 +81,13 @@
     "label_match_status": "normalized_name_match_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-06",
@@ -99,13 +99,13 @@
     "label_match_status": "normalized_name_match_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-07",
@@ -117,13 +117,13 @@
     "label_match_status": "name_scope_variant_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-08",
@@ -135,13 +135,13 @@
     "label_match_status": "normalized_name_match_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-09",
@@ -153,13 +153,13 @@
     "label_match_status": "normalized_name_match_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   },
   {
     "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-10",
@@ -171,12 +171,12 @@
     "label_match_status": "normalized_name_match_candidate",
     "relationship_type": "name_match_only",
     "administrative_equivalence_status": "not_established",
-    "verification_status": "pending_lgd_code_match",
+    "verification_status": "name_match_only_gazette_roster_supported_lgd_boundary_pending",
     "parent_link_created": false,
     "evidence_claim_ids": [
       "CLM-INDORE-TEHSIL-LIST-10",
       "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
     ],
-    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+    "notes": "Name-level crosswalk only. The Gazette and 2026 district officer directory support a ten-tehsil roster; this does not establish that the similarly named Revenue Subdivision is legally identical or has the same boundary. Keep parent_link_created=false until LGD codes, Gazette schedule and Revenue maps are reconciled."
   }
 ]

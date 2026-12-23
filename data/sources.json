@@ -606,13 +606,13 @@
     "url": "https://indore.nic.in/en/tehsil/",
     "host": "indore.nic.in",
     "source_type": "official_district_administration_page",
-    "scope": "Lists 10 tehsil names; page last updated 22 Mar 2020.",
+    "scope": "Official Indore Tehsil page lists 10 Tehsil names: Juni Indore, Kanadia, Bicholi Hapsi, Malharganj, Khudel, Rau, Dr Ambedkar Nagar (Mhow), Sanwer, Depalpur and Hatod. Page footer last updated 22 Mar 2020.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
-    "notes": "Stale page date; conflicts with Demography page dated 30 Jul 2026 which reports 5 Revenue Tehsils. Preserve as historical directory candidate, not current confirmed count."
+    "notes": "Page itself is not recent, but its ten-name roster is corroborated by the MP Gazette notification F-1-49/2018/VII/6 (five new tehsils effective 01 Jan 2019 and remaining Indore renamed Juni Indore) and by the District Officers Directory updated 16 Oct 2026 listing 10 SDM and 10 Tehsildar designation entries."
   },
   {
     "source_id": "SRC-INDORE-SUBDIVISION-BLOCKS",
@@ -651,13 +651,14 @@
     "url": "https://indore.nic.in/en/demography/",
     "host": "indore.nic.in",
     "source_type": "official_district_administration_page",
-    "scope": "Last updated 30 Jul 2026. States 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 ULBs, 676 Revenue Villages and 621 Development Villages.",
+    "scope": "Official Indore Demography snapshot reports 10 Revenue Subdivisions and 5 Revenue Tehsils, 312 Gram Panchayats, 9 ULBs, 676 Revenue Villages and 621 Development Villages. The page footer actually says Last Updated 08 Aug 2019, not 30 Jul 2026.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
-    "notes": "This is the latest page timestamp among the Indore geography sources reviewed. Its 5 Revenue Tehsil count conflicts with the separate Tehsil page's 10 names (last updated 2020). Preserve the conflict."
+    "notes": "Stale 2019 aggregate snapshot. Its 5-tehsil figure conflicts with the 2018 Gazette creation of five additional tehsils effective 01 Jan 2019 and the current 10-name Tehsil page / 2026 District Officers Directory. Preserve only as a historical stale-data anomaly; do not treat as current count.",
+    "page_last_updated": "2019-08-08"
   },
   {
     "source_id": "SRC-INDORE-TEHSIL-VILLAGE",
@@ -711,13 +712,13 @@
     "url": "https://indore.nic.in/en/district-officers-contacts-directory/",
     "host": "indore.nic.in",
     "source_type": "official_district_role_directory",
-    "scope": "Page last updated 16 Oct 2026. Revenue section displays 10 SDM designation entries and 10 Tehsildar designation entries; Zila Panchayat section includes CEO, Additional CEO and four Janpad Panchayat CEO designation entries. Personal names/mobile numbers are excluded from project data.",
+    "scope": "District Officers Contacts Directory page last updated 16 Oct 2026. Revenue section contains 10 SDM designation entries and 10 Tehsildar designation entries matching the ten-tehsil roster; Zila Panchayat section lists four Janpad Panchayat CEO designation entries. Personal names and mobile numbers are excluded from project data.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
-    "notes": "Counts are directory listings, not sanctioned/filled workforce strength. Do not store names or mobile numbers. The 10 SDM/10 Tehsildar listing is a corroborating role-directory snapshot, not legal resolution of 5-vs-10 tehsil data conflict."
+    "notes": "Current official directory snapshot corroborates ten operational SDM/Tehsildar postings by designation, not sanctioned/filled workforce strength or boundary geometry. The source page is a public contact directory; project stores counts and designation labels only, never names/mobile numbers."
   },
   {
     "source_id": "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF",
@@ -943,5 +944,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
     "notes": "PDF cover letter identifies Collector Indore letter no. 2474/Steno/21 dated 23.09.2021 and says the plan was submitted to MPPCB under NGT/CPCB directions. Administrative section contains internal inconsistency: narrative says 10 tehsils but only nine names visible, while table reports Revenue Tehsils 5 and Revenue Subdivisions 10. Historical snapshot, not current legal roster."
+  },
+  {
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "publisher": "Government of Madhya Pradesh, Revenue Department (Gazette text accessed via archived gazette portal)",
+    "title": "Madhya Pradesh Gazette No.52, Part I — Indore Tehsil boundary alteration and five new tehsils",
+    "url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2018-12-28.52.Ordinary/",
+    "host": "egazette.servantsofknowledge.in",
+    "source_type": "official_gazette_text_transcription_in_third_party_archive",
+    "scope": "Notification F-1-49/2018/VII/6, Bhopal dated 17 Dec 2018, Gazette published 28 Dec 2018. Under section 13(2) of MP Land Revenue Code, limits of Indore, Mhow (Dr Ambedkar Nagar), Sanwer, Depalpur and Hatod altered; five new tehsils Kanadia, Bicholi Hapsi, Malharganj, Khudel and Rau formed from 1 Jan 2019. Remaining Indore tehsil renamed Juni Indore. Gazette schedule states headquarters Kanadia, Bicholi Hapsi, Chhota Bangarda (Malharganj), Kajipalasia (Khudel) and Rau.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-23",
+    "notes": "The page identifies itself as MP Gazette No.52 Part I published 28 Dec 2018 and provides Gazette text in Hindi/English, including the signed-order formula and signatory. Search result says the Gazette is also downloadable from Government Press MP at govtpressmp.nic.in, but the direct original Government Press PDF was not retrieved in this run. Treat archive transcription as secondary reproduction of official Gazette text pending original PDF checksum/page validation."
   }
 ]

@@ -172,3 +172,11 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Latest published Revenue Tehsil count now displayed as 5 as of 30 Jul 2026, cross-supported by 2021 DEP table; legally verified current roster remains null.
 - Added five historical district role-family observations and one historical administrative structure snapshot, with no personal data/current workforce claim.
 - Added schemas, dashboard panel, three structural tests (52 total), and referential validation.
+
+## 2.5 — 23 December 2026
+- Reconciled Indore's 5-vs-10 Revenue Tehsil inconsistency using MP Gazette No.52 Part I archive text and the 2026-10-16 official District Officers Directory.
+- Registered Gazette notification F-1-49/2018/VII/6: five new tehsils effective 01 Jan 2019; remaining Indore tehsil renamed Juni Indore; headquarters of the five new units captured.
+- Added 10-row current revenue tehsil roster dataset; individual LGD codes and Patwari Halka/village jurisdiction mapping remain null/pending.
+- Corrected Demography page footer metadata from 30 Jul 2026 to 08 Aug 2019; added explicit correction claim.
+- Updated all ten candidate records and name crosswalk notes; historical 2021 five-tehsil table remains unchanged as a historical snapshot.
+- Updated dashboard, schema, validator and five structural tests (57 total).

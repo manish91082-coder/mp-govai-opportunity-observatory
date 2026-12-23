@@ -276,3 +276,23 @@ This is a 2021 historical administrative plan, not a current sanctioned office c
 2. Obtain LGD codes for each sub-district, block, village and local body through permitted official export/access.
 3. Crosswalk the ten older tehsil-name candidates against the current five Revenue Tehsil legal roster and ten Revenue Subdivision roster; do not match by name alone.
 4. Reconcile the historical role structure (SDM at block level, Tehsildar at tehsil, Janpad CEO at tehsil, Zila Panchayat CEO at district) against current GAD/Revenue/Panchayat orders.
+
+
+## Indore ten-tehsil roster correction — 23 December 2026
+
+The former “5 vs 10” conflict is now interpreted as a stale-page metadata/data problem, not as evidence that only five tehsils currently exist.
+
+- Madhya Pradesh Gazette No.52 Part I (published 28 Dec 2018) reproduces Revenue notification F-1-49/2018/VII/6 dated 17 Dec 2018 under section 13(2) of the MP Land Revenue Code. It alters five existing Indore tehsil boundaries, creates five new tehsils (Kanadia, Bicholi Hapsi, Malharganj, Khudel and Rau) effective 01 Jan 2019, and renames the remaining Indore tehsil Juni Indore. Headquarters stated for the five new tehsils: Kanadia, Bicholi Hapsi, Chhota Bangarda (Malharganj), Kajipalasia (Khudel), Rau.
+- The official Indore Tehsil page lists ten names. Its own footer is 22 Mar 2020.
+- The official District Officers Directory updated 16 Oct 2026 shows ten SDM and ten Tehsildar designation entries matching the ten-name roster. Only aggregate counts are stored; no names or phone numbers.
+- The Demography page's “5 Revenue Tehsils” value is from a page with footer 08 Aug 2019, not 30 Jul 2026. The prior date extraction was wrong and is now corrected with a separate evidence claim.
+- The 2021 Collector-forwarded District Environment Plan also preserves an older five-tehsil table and an inconsistent ten-tehsil narrative (nine names visible). Keep it as a historical snapshot, not current roster evidence.
+
+The project therefore records 10 as the best-supported published/operational roster count, while the final legal sign-off field remains null because the original Government Press MP Gazette PDF was not downloaded directly. The Gazette text is currently reviewed via an archive transcription. Individual LGD sub-district codes, Patwari Halka/village jurisdictions, and exact tehsil/subdivision boundary crosswalks remain pending; same-name subdivisions are not automatically merged with tehsils.
+
+## Next execution point
+1. Retrieve the original Gazette PDF directly from Government Press MP (or obtain checksum-verifiable copy) for notification F-1-49/2018/VII/6.
+2. Reconcile each of ten tehsils to current LGD sub-district codes and current Revenue Inspector Circle / Patwari Halka / village rows through permitted official exports.
+3. Verify the five new tehsil headquarters against official current Revenue directory / Gazette original; the five pre-existing tehsil headquarters remain null until official evidence is captured.
+4. Keep ten revenue subdivisions as a distinct administrative layer; no one-to-one matching based on names.
+5. Extend the same pattern to current district-wise tehsil roster, blocks, ULBs, Gram Panchayats, villages and offices after Indore's legal/LGD crosswalk is stable.

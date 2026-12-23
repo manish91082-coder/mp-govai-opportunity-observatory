@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Indore current revenue tehsil roster evidence record",
+  "type": "object",
+  "required": [
+    "roster_id",
+    "state",
+    "district_candidate_id",
+    "district_name",
+    "tehsil_name",
+    "normalized_name",
+    "sequence",
+    "formation_status",
+    "gazette_notification_no",
+    "gazette_date",
+    "gazette_published_on",
+    "effective_from",
+    "gazette_summary",
+    "source_ids",
+    "claim_ids",
+    "current_official_directory_status",
+    "sd_m_office_directory_present",
+    "tehsildar_office_directory_present",
+    "lgd_subdistrict_code",
+    "lgd_code_status",
+    "jurisdiction_mapping_status",
+    "legal_evidence_status",
+    "personal_data_stored"
+  ],
+  "properties": {
+    "roster_id": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "district_name": {
+      "type": "string"
+    },
+    "tehsil_name": {
+      "type": "string"
+    },
+    "normalized_name": {
+      "type": "string"
+    },
+    "sequence": {
+      "type": "integer"
+    },
+    "formation_status": {
+      "type": "string"
+    },
+    "gazette_notification_no": {
+      "type": "string"
+    },
+    "gazette_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "gazette_published_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "effective_from": {
+      "type": "string",
+      "format": "date"
+    },
+    "headquarters": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "headquarters_source_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gazette_summary": {
+      "type": "string"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "current_official_directory_status": {
+      "type": "string"
+    },
+    "sd_m_office_directory_present": {
+      "type": "boolean"
+    },
+    "tehsildar_office_directory_present": {
+      "type": "boolean"
+    },
+    "lgd_subdistrict_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "lgd_code_status": {
+      "type": "string"
+    },
+    "jurisdiction_mapping_status": {
+      "type": "string"
+    },
+    "legal_evidence_status": {
+      "type": "string"
+    },
+    "personal_data_stored": {
+      "const": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

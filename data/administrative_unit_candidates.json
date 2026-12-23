@@ -12,12 +12,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-02",
@@ -32,12 +40,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-03",
@@ -52,12 +68,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-04",
@@ -72,12 +96,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-05",
@@ -92,12 +124,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-06",
@@ -112,12 +152,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-07",
@@ -132,12 +180,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-08",
@@ -152,12 +208,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-09",
@@ -172,12 +236,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-TEHSIL-10",
@@ -192,12 +264,20 @@
     "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
     "source_page_last_updated": "2020-03-22",
     "retrieved_at": "2026-12-23",
-    "record_status": "historical_official_directory_candidate",
-    "current_status": "contradictory_pending_lgd_revenue_reconciliation",
+    "record_status": "current_official_roster_candidate_gazette_and_directory_supported",
+    "current_status": "gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending",
     "parent_candidate_id": "MP-DISTRICT-021",
     "parent_relationship_status": "district association from page context; LGD code pending",
     "evidence_grade": "V1",
-    "notes": "Older district page lists this name among 10; 30 Jul 2026 Demography page reports only 5 Revenue Tehsils. Do not present as a verified current tehsil count."
+    "notes": "Name is part of the ten-tehsil operational roster supported by Gazette text effective 01 Jan 2019 and the official Indore District Officers Directory updated 16 Oct 2026. LGD code/jurisdiction mapping is still pending; no equivalence to a similarly named subdivision is inferred.",
+    "corroborating_source_ids": [
+      "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+    ],
+    "corroborating_claim_ids": [
+      "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+    ]
   },
   {
     "candidate_id": "MP-INDORE-SUBDIVISION-01",
