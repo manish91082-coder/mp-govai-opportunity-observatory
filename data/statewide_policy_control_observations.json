@@ -93,7 +93,7 @@
     "observation_id": "POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16",
     "observation_type": "district_rollout_preparation_secondary_report",
     "issuer": "Agniban local newspaper",
-    "document_number": null,
+    "document_number": "not stated in source",
     "issued_on": "2025-03-16",
     "scope": "Indore Collectorate and Commissioner Office, with district training preparation reported",
     "directive_summary": "Agniban reports planned online file handling from 01 Apr 2025; two training groups for 22 clerical staff, official email ID preparation and Zila Panchayat CEO as district nodal officer.",
@@ -104,6 +104,6 @@
     ],
     "evidence_grade": "S",
     "reviewed_at": "2026-12-23",
-    "notes": "Does not prove go-live completion, all-office coverage or current active use. Personal names and contact details excluded."
+    "notes": "Does not prove go-live completion, all-office coverage or current active use. Personal names and contact details excluded. The newspaper article does not state a government circular/order number; none is inferred."
   }
 ]
