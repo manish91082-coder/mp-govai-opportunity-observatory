@@ -153,3 +153,23 @@ Acceptance sequence per hypothesis:
 6. Only then classify as verified opportunity and calculate cost/benefit with auditable assumptions.
 
 IGOD is a directory discovery tool, not a legal-entity proof source. Legal status/hierarchy must be confirmed with GAD, Gazette, Acts/Rules or direct department authorities.
+
+
+## Statewide eOffice/KMS/SPARROW coverage baseline — 23 February 2026
+
+The Madhya Pradesh Legislative Assembly proceedings PDF dated 23 February 2026 (printed pp.133–134) contains a ministerial statement by the Minister of State (General Administration):
+- Departmental circulars dated 9 Jan 2025 and 16 Jan 2025 were cited as directing government work, files and correspondence through eOffice at Mantralaya, district, division, HOD and office levels.
+- Reported eOffice/eFile rollout: 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts.
+- Reported usage/output: approximately 60,000 eFile users and approximately 8 lakh eFiles created.
+- KMS: more than 2.61 lakh files digitised/uploaded for 41 Mantralaya departments.
+- SPARROW: 26 departments using the application; about 34,000 employees submitting APARs online.
+
+Critical source-quality caveat: the official Assembly PDF repeatedly labels itself "अशोधित / प्रकाशन के लिए नहीं" (uncorrected / not for publication). These are dated ministerial statement figures, not an audited data export and not a December 2026 live status. The circulars dated 9/16 Jan 2025 have not yet been independently retrieved. No Indore-specific active-user count, office-by-office coverage, current version or role/module permission matrix is provided. Accordingly the project records them as official reported snapshots, with current Dec 2026 status not_verified and Indore office-specific active users null.
+
+This changes the research baseline: state-level eOffice implementation is no longer an unknown. It is reported across all 55 districts, 10 divisions, 56 Mantralaya departments and 276 HODs as of the 23 Feb 2026 Assembly statement. The unresolved question is now the exact current Indore office coverage, active usage, module configuration, workflow state reporting and authorised aggregate baseline.
+
+
+## Statewide native-platform baseline now identified
+The MP Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implementation across 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, plus approx. 60,000 eFile users and 8 lakh files created. The same statement reports KMS in 41 Mantralaya departments (>2.61 lakh files digitised/uploaded) and SPARROW in 26 departments (~34,000 APAR users). The PDF is marked uncorrected/not for publication; treat as an official statement snapshot, not audited live status.
+
+The research gap shifts from “does statewide eOffice exist?” to “what is the exact current Indore office/version/module/role/usage and lifecycle-state coverage, what do native reports already provide, and what measurable gap remains?” Original GAD circulars dated 9 and 16 Jan 2025 are to be retrieved. The five discovery hypotheses remain unapproved until local evidence and native-capability duplication checks are complete.

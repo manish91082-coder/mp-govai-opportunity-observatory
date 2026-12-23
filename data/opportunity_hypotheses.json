@@ -18,7 +18,7 @@
       "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF",
       "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
     ],
-    "current_system_capability": "eOffice manuals already describe receipt diarisation, mandatory fields, receipt-number generation and recipient routing; any solution must first test whether current eOffice configuration already covers the need.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -97,7 +97,7 @@
       "SRC-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-PDF",
       "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
     ],
-    "current_system_capability": "Manuals already describe migration and Verify Details. Confirm whether the current eOffice version has native validation or migration reports before proposing a separate tool.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -176,7 +176,7 @@
     "source_ids": [
       "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
     ],
-    "current_system_capability": "eFile manuals document Park/Unpark, Closed/Role-based reopening and RMS inbox. Test whether current native MIS provides lifecycle-wide reporting before adding a new analytics layer.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -256,7 +256,7 @@
       "SRC-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-PDF",
       "SRC-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-PDF"
     ],
-    "current_system_capability": "eOffice already supports note and draft functions. Proposed assistance must not replace its approval process or create an unapproved alternative record system.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -326,7 +326,7 @@
     "source_ids": [
       "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
     ],
-    "current_system_capability": "eOffice manuals describe role-gated actions. Confirm current audit logs, access control and native admin reports before considering an additional tool.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",

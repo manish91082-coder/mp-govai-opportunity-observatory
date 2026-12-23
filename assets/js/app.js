@@ -125,6 +125,13 @@
     const suiteModules = arr("eoffice_product_suite_reference");
     $("#eoffice-product-suite-table").innerHTML = suiteModules.map(x => "<tr><td>"+esc(x.module)+"</td><td>"+esc(x.description)+"</td><td>"+esc(x.deployment_status_indore)+"</td><td>"+esc(x.deployment_status_statewide)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     $("#eoffice-pendency-kpi-warning").textContent = "Historical eFile manual states parked files do not appear in File Pendency. Until current report semantics are verified, keep active, parked, closed, reopened and RMS/Record Room states separate. Do not publish a single total pendency number from the active inbox alone.";
+    const statewideCoverage = arr("system_coverage_observations");
+    $("#statewide-system-coverage-summary").innerHTML = [
+      metric("eOffice / eFile", "56 departments · 276 HODs", "10 divisions · 55 districts reported"),
+      metric("KMS", "41 departments", "More than 2.61 lakh files reported digitised/uploaded"),
+      metric("SPARROW", "26 departments", "About 34,000 employees submitting APARs online")
+    ].join("");
+    $("#statewide-system-coverage-table").innerHTML = statewideCoverage.map(x => "<tr><td><strong>"+esc(x.system_name)+"</strong></td><td>"+esc(x.scope)+"</td><td>"+esc((x.metric_values || []).map(y=>y.metric+": "+y.value+" "+y.unit).join(" | "))+"</td><td>"+esc(x.statement_status)+"<br>Current Dec 2026: "+esc(x.current_dec_2026_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const hypotheses = arr("opportunity_hypotheses");
     const hypothesisSummary = data().indore_admin_pilot_summary || {};
     $("#opportunity-hypothesis-summary").innerHTML = [

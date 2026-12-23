@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -130,6 +130,14 @@ def main():
                 if item.get("local_deployment_verification")!="not_verified": ERRORS.append(f"process_surface_observations[{i}]: local deployment must remain unverified")
                 if not item.get("manual_source_ids") or not item.get("manual_claim_ids"): ERRORS.append(f"process_surface_observations[{i}]: extracted workflow must point to manual source and claim")
                 if item.get("candidate_status")!="research_candidate_only": ERRORS.append(f"process_surface_observations[{i}]: catalogue topics are not verified workflow opportunities")
+        elif name=="system_coverage_observations":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["observation_id","system_name","system_category","scope","snapshot_date","metric_values","statement_status","source_id","claim_id","verification_grade","current_dec_2026_status"],f"system_coverage_observations[{i}]")
+                if item.get("observation_id") in seen: ERRORS.append(f"system_coverage_observations[{i}]: duplicate observation id")
+                seen.add(item.get("observation_id"))
+                if item.get("statement_status")!="uncorrected_assembly_proceedings_not_for_publication": ERRORS.append(f"system_coverage_observations[{i}]: Assembly transcript publication caveat missing")
+                if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"system_coverage_observations[{i}]: do not present Feb 2026 snapshot as Dec 2026 live status")
         elif name=="opportunity_hypotheses":
             seen=set()
             for i,item in enumerate(value):
@@ -284,6 +292,20 @@ def main():
     if not any(x.get("flag_id")=="DQ-INDORE-EOFFICE-PENDENCY-STATE-SEMANTICS" for x in unit_flags): ERRORS.append("parked-file pendency KPI caveat must remain flagged")
     summary=load("indore_admin_pilot_summary")
     if not isinstance(summary,dict) or summary.get("data_quality",{}).get("confirmed_current_tehsil_count") is not None: ERRORS.append("Indore pilot summary must not invent a current tehsil count")
+    coverage=load("system_coverage_observations") or []
+    if len(coverage)!=3: ERRORS.append("expected three statewide system coverage observations: eOffice, KMS and SPARROW")
+    known_source_ids={x.get("source_id") for x in (load("sources") or [])}
+    known_claim_ids={x.get("claim_id") for x in (load("evidence_claims") or [])}
+    for i,item in enumerate(coverage):
+        if item.get("source_id") not in known_source_ids: ERRORS.append(f"system_coverage_observations[{i}]: missing source reference")
+        if item.get("claim_id") not in known_claim_ids: ERRORS.append(f"system_coverage_observations[{i}]: missing claim reference")
+    eoffice_snapshot=next((x for x in coverage if x.get("system_name")=="NIC eOffice / eFile"),{})
+    eoffice_metrics={x.get("metric"):x.get("value") for x in eoffice_snapshot.get("metric_values",[])}
+    if eoffice_metrics.get("Mantralaya departments with eOffice/eFile")!=56 or eoffice_metrics.get("Heads of Departments with eOffice/eFile")!=276 or eoffice_metrics.get("Divisions with eOffice/eFile")!=10 or eoffice_metrics.get("Districts with eOffice/eFile")!=55: ERRORS.append("eOffice statewide Feb 2026 snapshot metrics mismatch")
+    kms_snapshot=next((x for x in coverage if x.get("system_name")=="NIC eOffice KMS"),{})
+    if not any(x.get("metric")=="Departments with KMS digitisation/upload reported" and x.get("value")==41 for x in kms_snapshot.get("metric_values",[])): ERRORS.append("KMS statewide 41-department snapshot missing")
+    sparrow_snapshot=next((x for x in coverage if x.get("system_name")=="SPARROW / APAR online"),{})
+    if not any(x.get("metric")=="Departments using SPARROW" and x.get("value")==26 for x in sparrow_snapshot.get("metric_values",[])): ERRORS.append("SPARROW statewide 26-department snapshot missing")
     hypotheses=load("opportunity_hypotheses") or []
     if len(hypotheses)!=5: ERRORS.append("expected five Indore eOffice discovery hypotheses")
     known_source_ids={x.get("source_id") for x in (load("sources") or [])}

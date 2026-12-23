@@ -1,0 +1,105 @@
+[
+  {
+    "observation_id": "SYS-COVERAGE-MP-EOFFICE-2026-02-23",
+    "system_name": "NIC eOffice / eFile",
+    "system_category": "statewide_government_internal_office_automation",
+    "scope": "Madhya Pradesh statewide; ministerial statement in Assembly proceedings",
+    "snapshot_date": "2026-02-23",
+    "metric_values": [
+      {
+        "metric": "Mantralaya departments with eOffice/eFile",
+        "value": 56,
+        "unit": "departments"
+      },
+      {
+        "metric": "Heads of Departments with eOffice/eFile",
+        "value": 276,
+        "unit": "HOD offices"
+      },
+      {
+        "metric": "Divisions with eOffice/eFile",
+        "value": 10,
+        "unit": "divisions"
+      },
+      {
+        "metric": "Districts with eOffice/eFile",
+        "value": 55,
+        "unit": "districts"
+      },
+      {
+        "metric": "eFile users",
+        "value": 60000,
+        "unit": "approximately reported users"
+      },
+      {
+        "metric": "eFiles created",
+        "value": 800000,
+        "unit": "approximately reported eFiles"
+      }
+    ],
+    "circulars_referenced": [
+      "2025-01-09",
+      "2025-01-16"
+    ],
+    "circulars_independently_retrieved": false,
+    "statement_status": "uncorrected_assembly_proceedings_not_for_publication",
+    "source_id": "SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23",
+    "claim_id": "CLM-MP-EOFFICE-STATE-COVERAGE-2026-02-23",
+    "verification_grade": "V1_official_statement_not_independently_audited",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "Minister's statement says district and division levels covered; does not disclose Indore-specific office coverage, user counts, active use, version or enabled modules."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-MP-KMS-2026-02-23",
+    "system_name": "NIC eOffice KMS",
+    "system_category": "government_records_knowledge_management",
+    "scope": "Mantralaya departmental archives",
+    "snapshot_date": "2026-02-23",
+    "metric_values": [
+      {
+        "metric": "Departments with KMS digitisation/upload reported",
+        "value": 41,
+        "unit": "Mantralaya departments"
+      },
+      {
+        "metric": "Files digitised and uploaded",
+        "value": 261000,
+        "unit": "more than 261,000 files"
+      }
+    ],
+    "statement_status": "uncorrected_assembly_proceedings_not_for_publication",
+    "source_id": "SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23",
+    "claim_id": "CLM-MP-KMS-STATE-COVERAGE-2026-02-23",
+    "verification_grade": "V1_official_statement_not_independently_audited",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "The figure is for 41 Mantralaya departments as stated; not all departments, districts or an Indore count."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-MP-SPARROW-2026-02-23",
+    "system_name": "SPARROW / APAR online",
+    "system_category": "employee_performance_appraisal_and_IPR",
+    "scope": "Madhya Pradesh state departments",
+    "snapshot_date": "2026-02-23",
+    "metric_values": [
+      {
+        "metric": "Departments using SPARROW",
+        "value": 26,
+        "unit": "departments"
+      },
+      {
+        "metric": "Employees submitting APAR online",
+        "value": 34000,
+        "unit": "approximately reported employees"
+      }
+    ],
+    "statement_status": "uncorrected_assembly_proceedings_not_for_publication",
+    "source_id": "SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23",
+    "claim_id": "CLM-MP-SPARROW-STATE-COVERAGE-2026-02-23",
+    "verification_grade": "V1_official_statement_not_independently_audited",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "This is a dated ministerial statement, not a verified unique active-user or current APAR-cycle count."
+  }
+]

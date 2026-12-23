@@ -765,5 +765,44 @@
     "confidence": "high_for_published_site_policy",
     "scope_limit": "Directory descriptions do not replace GAD orders, Gazette notifications, Acts/Rules or direct department confirmation.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-EOFFICE-STATE-COVERAGE-2026-02-23",
+    "claim_text": "In the Madhya Pradesh Legislative Assembly proceedings dated 23 February 2026, the Minister of State (General Administration) stated that departmental circulars dated 9 January 2025 and 16 January 2025 directed government work, file presentation/handling and correspondence from Mantralaya through district, division, HOD and office levels to be conducted through eOffice. The minister reported that eOffice/eFile had been implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts; approximately 60,000 users were using eFile and approximately 8 lakh eFiles had been created. This is a statewide dated ministerial statement in an Assembly PDF marked uncorrected/not for publication, not an audited current production extract. It does not provide Indore-specific active-user counts, office coverage detail or current module configuration.",
+    "publisher": "Madhya Pradesh Legislative Assembly; Minister of State (General Administration)",
+    "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/hp230226.pdf#page=133",
+    "published_date": "2026-02-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_ministerial_statement_in_uncorrected_assembly_transcript",
+    "confidence": "high_for_transcript_text; reported metrics_not_independently_audited",
+    "scope_limit": "Do not treat as current Dec 2026 counts, audit-verified usage, or proof of specific Indore office active use. Original circulars 9/16 Jan 2025 need separate retrieval.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-KMS-STATE-COVERAGE-2026-02-23",
+    "claim_text": "In the same Madhya Pradesh Assembly proceedings dated 23 February 2026, the Minister of State (General Administration) stated that KMS (Knowledge Management System) was being used to digitise records held in departmental archives and upload them to eOffice KMS; more than 2.61 lakh files across 41 Mantralaya departments had been digitised and uploaded. The PDF is labelled uncorrected/not for publication. This is a dated ministerial statement, not a current audit or proof that KMS is enabled in every department/district.",
+    "publisher": "Madhya Pradesh Legislative Assembly; Minister of State (General Administration)",
+    "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/hp230226.pdf#page=133",
+    "published_date": "2026-02-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_ministerial_statement_in_uncorrected_assembly_transcript",
+    "confidence": "high_for_transcript_text; reported metrics_not_independently_audited",
+    "scope_limit": "The 41-department figure relates to Mantralaya departments in the statement, not all MP departments or Indore offices. KMS current availability and usage remains to be checked.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-SPARROW-STATE-COVERAGE-2026-02-23",
+    "claim_text": "In the same Madhya Pradesh Assembly proceedings dated 23 February 2026, the Minister of State (General Administration) stated that SPARROW was used by 26 departments and about 34,000 government employees were submitting annual confidential reports online. This is a dated ministerial statement in a PDF marked uncorrected/not for publication and not an independently audited current active-user measure.",
+    "publisher": "Madhya Pradesh Legislative Assembly; Minister of State (General Administration)",
+    "source_url": "https://mpvidhansabha.nic.in/house%20proceedings/hp230226.pdf#page=133",
+    "published_date": "2026-02-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_ministerial_statement_in_uncorrected_assembly_transcript",
+    "confidence": "high_for_transcript_text; reported metrics_not_independently_audited",
+    "scope_limit": "Does not specify current APAR cycle completion, unique active users, district-level deployment or integration details.",
+    "review_required": true
   }
 ]

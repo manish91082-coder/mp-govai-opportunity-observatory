@@ -258,6 +258,34 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(summary["approved_opportunity_count"],0)
         self.assertEqual(summary["confirmed_workflow_gap_count"],0)
         self.assertTrue(summary["hypotheses_are_discovery_only"])
+    def test_statewide_eoffice_coverage_uses_dated_assembly_snapshot(self):
+        rows=load("system_coverage_observations.json")
+        item=next(x for x in rows if x["system_name"]=="NIC eOffice / eFile")
+        self.assertEqual(item["snapshot_date"],"2026-02-23")
+        values={x["metric"]:x["value"] for x in item["metric_values"]}
+        self.assertEqual(values["Mantralaya departments with eOffice/eFile"],56)
+        self.assertEqual(values["Heads of Departments with eOffice/eFile"],276)
+        self.assertEqual(values["Divisions with eOffice/eFile"],10)
+        self.assertEqual(values["Districts with eOffice/eFile"],55)
+        self.assertEqual(item["current_dec_2026_status"],"not_verified")
+    def test_statewide_kms_and_sparrow_coverage_snapshots_are_distinct(self):
+        rows=load("system_coverage_observations.json")
+        kms=next(x for x in rows if x["system_name"]=="NIC eOffice KMS")
+        sparrow=next(x for x in rows if x["system_name"]=="SPARROW / APAR online")
+        self.assertTrue(any(x["metric"]=="Departments with KMS digitisation/upload reported" and x["value"]==41 for x in kms["metric_values"]))
+        self.assertTrue(any(x["metric"]=="Departments using SPARROW" and x["value"]==26 for x in sparrow["metric_values"]))
+        self.assertNotEqual(kms["system_category"],sparrow["system_category"])
+    def test_assembly_coverage_snapshot_retains_uncorrected_transcript_and_indore_null(self):
+        rows=load("system_coverage_observations.json")
+        self.assertTrue(all(x["statement_status"]=="uncorrected_assembly_proceedings_not_for_publication" for x in rows))
+        self.assertTrue(all(x["current_dec_2026_status"]=="not_verified" for x in rows))
+        eoffice=next(x for x in rows if x["system_name"]=="NIC eOffice / eFile")
+        self.assertIsNone(eoffice["indore_office_specific_active_users"])
+    def test_indore_hypotheses_check_statewide_native_eoffice_before_new_solution(self):
+        rows=load("opportunity_hypotheses.json")
+        self.assertTrue(all("56 Mantralaya departments" in x["current_system_capability"] for x in rows))
+        self.assertTrue(all(x["duplicate_check_required"] is True for x in rows))
+        self.assertTrue(all(x["status"]=="discovery_hypothesis_only" for x in rows))
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)

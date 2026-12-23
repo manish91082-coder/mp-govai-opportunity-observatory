@@ -853,5 +853,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
     "notes": "Directory evidence supports discovery and website crosswalks, not legal status, sanctioned hierarchy or current controlling authority. Primary GAD/department/Gazette instruments remain necessary."
+  },
+  {
+    "source_id": "SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23",
+    "publisher": "Madhya Pradesh Legislative Assembly",
+    "title": "Official Assembly Proceedings, 23 February 2026 (uncorrected transcript), p.133–134",
+    "url": "https://mpvidhansabha.nic.in/house%20proceedings/hp230226.pdf#page=133",
+    "host": "mpvidhansabha.nic.in",
+    "source_type": "official_legislative_proceedings_uncorrected_transcript_pdf",
+    "scope": "Minister of State (General Administration) describes departmental circulars dated 9 Jan 2025 and 16 Jan 2025 directing government work/files/correspondence through eOffice across Mantralaya, district, division, HOD and office levels; reported eOffice/eFile coverage of 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts; approximately 60,000 eFile users and 8 lakh eFiles created. Also reports KMS digitisation/upload for 41 Mantralaya departments and more than 2.61 lakh files; SPARROW use in 26 departments and about 34,000 employees submitting APARs online.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Official Assembly PDF for proceedings dated 23 Feb 2026. PDF repeatedly labels itself 'अशोधित / प्रकाशन के लिए नहीं' (uncorrected / not for publication). Treat figures as a dated ministerial statement in an uncorrected transcript, not an audited current live dashboard. The referenced 9/16 Jan 2025 circulars have not been retrieved independently. No Indore office-level user counts, active user counts or current module configuration are disclosed."
   }
 ]

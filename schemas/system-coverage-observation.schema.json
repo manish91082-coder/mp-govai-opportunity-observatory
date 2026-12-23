@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Statewide digital system coverage observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "system_name",
+    "system_category",
+    "scope",
+    "snapshot_date",
+    "metric_values",
+    "statement_status",
+    "source_id",
+    "claim_id",
+    "verification_grade",
+    "current_dec_2026_status"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "system_name": {
+      "type": "string"
+    },
+    "system_category": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "metric_values": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "metric",
+          "value",
+          "unit"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string"
+          },
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "circulars_referenced": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "circulars_independently_retrieved": {
+      "type": "boolean"
+    },
+    "statement_status": {
+      "const": "uncorrected_assembly_proceedings_not_for_publication"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "verification_grade": {
+      "type": "string"
+    },
+    "current_dec_2026_status": {
+      "const": "not_verified"
+    },
+    "indore_office_specific_active_users": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
