@@ -1,31 +1,33 @@
-# Project Continuity · MP GovAI Opportunity Observatory
+# Project Continuity — MP GovAI Opportunity Observatory
 
-## Canonical rule
-GitHub repository `manish91082-coder/mp-govai-opportunity-observatory`, branch `main`, is the only canonical project source. Update the same tracked files in place. Do not create recurring ChatGPT Library copies, ZIP backups or duplicate continuity documents. ChatGPT memory stores only a short pointer to this repository and next checkpoint.
+**Canonical source:** https://github.com/manish91082-coder/mp-govai-opportunity-observatory  
+**Branch:** main · **Visibility:** Public  
+**Current verified stage:** Phase 0 dashboard committed; GitHub Actions validation run 51338869245 passed.  
+**Next stage:** Phase 1, Master Government Entity Registry.
 
-## Mission
-Build a dynamic, evidence-led public research observatory for Madhya Pradesh government internal administrative operations, existing systems, public procurement, process maps and responsible automation opportunities.
+## Mission and scope
+Build an evidence-led, continuously updated research observatory for Madhya Pradesh government internal administrative operations. Map departments and public institutions; verify systems, role-family processes and aggregated workforce data; discover feasible process/workflow/automation/analytics/AI opportunities; monitor public procurement; generate source-linked concept notes and Mini-DPRs.
 
-## Locked scope
-Publicly accessible and approved non-sensitive research only. No employee PII, confidential government data, credentials, live government-system integration, production write access, approvals, payment actions or bid submission. No citizen-facing service scope unless separately approved. Clear independent prototype disclaimer.
-
-## Product modules
-Executive view; organisation/entity registry; systems/vendor inventory; task/process mapping; tender/procurement intelligence; opportunity alternatives; evidence centre; voice/visual demos; Concept Note and Mini-DPR studio.
+Public MVP uses public and expressly approved non-sensitive information only. No employee personal records, confidential government data, credentials, private contracts, government-network access, live integrations, citizen transaction services, official approvals/signatures/payments or automatic tender actions.
 
 ## Dynamic architecture
-Official allowlist → scheduled/manual scan → metadata/hash and change detection → candidate extraction → evidence verification → human review → versioned JSON → site deployment. This is scheduled, not real-time. No record becomes verified/active merely because a search result exists.
+Static-hosted interface + versioned JSON + scheduled/manual GitHub source scans + metadata/hash change detection + review-only PR + human verification + merge + deployment. This is not real-time. Discovered changes are candidates, not verified facts. Source candidates stay disabled until terms/robots and lawful access/reuse checks are complete.
 
-## Evidence grades
-V1 official primary; V2 official operational confirmation; S secondary; I inference/proposal; U unverified. Each claim needs source URL, publication date if known, retrieval/verification date, and scope. Unknown is not zero. Stale data must be labelled.
+## Evidence
+V1 primary official; V2 official operational confirmation; S secondary; I inference/proposal; U unverified. Preserve source URL, title/publisher, publication date where available, retrieval and last verification dates, scope, evidence grade and reviewer. Unknown remains unknown. Do not invent counts, costs, savings, workforce or tender status. Distinguish announced, pilot, training, production and not-evidenced states.
 
-## Security and procurement
-Public repo must contain no secrets, PII, restricted or unpublished government data. Do not bypass login, access controls, robots or source terms. No automatic tender submission, registration, payment or official communication. Public tender lifecycle status must be rechecked against latest corrigenda.
+## Modules
+Executive view; entity registry; existing systems/vendor inventory; internal task/process mapping; MP Tender/technology procurement intelligence; evidence centre; Hindi/English narrated demos; Concept Note/Mini-DPR studio.
 
-## Hosting
-Static-only Cloudflare Pages candidate. No Workers, Pages Functions, D1 or R2 in MVP. Hosting connection requires account owner authorization. Actions scans can be delayed; include last-run health and manual dispatch. Scheduled scans remain disabled for sources until terms/robots review.
+## Safety, isolation and sourcing
+No secret or personal employee data in this Public repo. Respect source terms, robots, rate limits and access controls. Never bypass login/CAPTCHA/private endpoints. No automatic bid, registration, payment or communication. No TinyFish. Do not reuse GramSetu, Nexus, FAROS-0, WMCAS, revenue mission, MP MSME project infrastructure, databases, secrets or workflows. Use only this dedicated repository.
 
-## Isolation
-Do not reuse GramSetu, Nexus, FAROS-0, WMCAS, revenue-mission, MP MSME or other project repos, databases, secrets, domains or workflows. No TinyFish.
+## Storage policy
+GitHub is the only working source of truth for code, data, schemas, workflows and continuity. Update tracked files in place. Do not create recurring ZIP files or duplicate Library attachments. ChatGPT Memory is only a short pointer and next checkpoint, not a file store.
 
-## Current next checkpoint
-Reconcile GAD current official administrative orders with IGOD and MP e-Service directory taxonomies. Build a source-backed master entity registry with stable IDs, parent-child relations, legal form, effective dates, duplicate/alias handling and unresolved items explicitly marked. Then expand data-driven tender intelligence and tests. Do not invent department/entity totals.
+## Next actions
+1. Reconcile current GAD orders, IGOD directories and MP e-Service taxonomy without conflating their counts.
+2. Create stable entity IDs, parent-child relationships, aliases, legal status and effective dates with source traceability.
+3. Review source terms/robots; keep monitors disabled until each source is approved.
+4. Expand tender records only after checking official detail pages and latest corrigenda.
+5. Connect Cloudflare Pages using account owner authorization; static only, no Functions/Workers/D1/R2.

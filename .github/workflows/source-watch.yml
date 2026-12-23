@@ -1,0 +1,38 @@
+name: Public Source Watch (Manual Review Only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: govai-source-watch
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Prepare review folders
+        run: mkdir -p state reports
+      - name: Run conservative source metadata watcher
+        run: python scripts/source_watch.py
+      - name: Create review candidate only when metadata changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state reports
+          if git diff --cached --quiet; then
+            echo "No approved/enabled source checks produced a review artifact."
+            exit 0
+          fi
+          git checkout -B automation/source-watch
+          git commit -m "chore: source monitoring review candidate"
+          git push --force origin automation/source-watch
+          if ! gh pr view automation/source-watch >/dev/null 2>&1; then
+            gh pr create --head automation/source-watch --base main \
+              --title "Source watch review candidate" \
+              --body "Metadata/hash changes only. This PR is not verified evidence. Review terms, page context, issuer and latest corrigenda before changing public data."
+          fi
