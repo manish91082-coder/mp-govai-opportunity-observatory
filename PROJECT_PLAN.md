@@ -286,3 +286,8 @@ Repository source records now store exact Google Drive preview URLs for the 06 O
 The GAD Gazette index includes No.239 dated 26 Aug 2025 and No.154 dated 12 Jun 2026, both titled as amendments to the State-wide Business (Allocation) Rules. Both are now in the version register with exact Drive preview URLs; their bodies remain sign-in blocked and Schedule changes are unverified. The last identified title-level Schedule amendment is 12 Jun 2026.
 
 Gazette No.372 dated 04 Dec 2026 is a separate notice issued under the Rules, not assumed to be an amendment. GAD/2/0012/2024 dated 07 Jan 2026 is a related follow-up circular referring to Gazette No.369. Both are stored outside the amendment sequence until their original texts determine their precise legal role.
+
+
+## Ministerial charge / portfolio layer separated from the institution registry
+
+Gazette No.372 dated 04 Dec 2026 has been read in the archive rendering. It applies Rule 4 and assigns charge to the Chief Minister / Ministers of State (Independent Charge), partially modifying GAD notifications dated 30 Dec 2023 and 14 Jul 2026. Its observed table entries are now captured in a separate ministerial_portfolio_assignments dataset and dashboard table. This is not a department creation/merger/renaming or a change to the Business (Allocation) Rules Schedule; portfolio validity after the Gazette date is not reverified. Original Government Press PDF/checksum remains a verification task.

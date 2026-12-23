@@ -199,14 +199,28 @@
       "date": "2026-12-04",
       "document_reference": "Gazette No.372",
       "subject": "Notification under the Madhya Pradesh Government Business (Allocation) Rules",
-      "status": "third_party_index_metadata_only; PDF preview sign-in blocked; exact rule invoked and effect not retrieved",
+      "status": "gazette_archive_text_extracted_rule4_ministerial_charge_assignment; original Government Press PDF and checksum pending",
       "source_ids": [
         "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372"
       ],
       "claim_ids": [
         "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX"
       ],
-      "note": "Do not assume this is a Schedule amendment. Keep outside identified_amendments until the original Gazette text demonstrates the legal instrument and whether Schedule/departmental allocations change."
+      "note": "Do not assume this is a Schedule amendment. Keep outside identified_amendments until the original Gazette text demonstrates the legal instrument and whether Schedule/departmental allocations change.",
+      "rule_invoked": "Rule 4",
+      "modifies_notifications": [
+        "GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 December 2023",
+        "Even-numbered notification dated 14 July 2026"
+      ],
+      "effect_type": "ministerial_charge_portfolio_assignment",
+      "not_schedule_amendment": true,
+      "observed_assignment_rows": [
+        1,
+        26
+      ],
+      "archive_text_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2026-12-04.372.Extraordinary/",
+      "archive_text_retrieved": true,
+      "original_government_press_pdf_verified": false
     },
     {
       "date": "2026-01-07",

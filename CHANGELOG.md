@@ -1,3 +1,10 @@
+## 3.2 — 23 December 2026
+- Extracted Gazette No.372 text from the eGazette archive renderer: notification GAD-4-0007-2026-GAD-I-01(GAD), Rule 4, partially modifying 30 Dec 2023 and 14 Jul 2026 charge notifications.
+- Registered the notice as ministerial charge/portfolio assignment, not a State-wide Schedule amendment or department legal-identity change.
+- Added a dedicated ministerial_portfolio_assignments dataset with the two observed Gazette rows (Dr. Mohan Yadav and Shri Lakhan Patel), schema, validator and dashboard table.
+- Preserved archive evidence grade S, original Government Press PDF/checksum pending, and portfolio re-verification after 04 Dec 2026 pending.
+- Added regression test to prevent ministerial portfolio data from changing the authoritative department count.
+
 ## 3.1 — 23 December 2026
 - Added GAD Business (Allocation) Rules Gazette No.239 dated 26 Aug 2025 and No.154 dated 12 Jun 2026 to the amendment version chain.
 - Captured exact Google Drive preview URLs for both; previews are sign-in blocked and substantive Schedule changes remain unverified.

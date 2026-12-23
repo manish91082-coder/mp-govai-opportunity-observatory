@@ -143,6 +143,12 @@
       metric("AI official-action boundary", "Prohibited", "No signing, approval, dispatch or Blank Note")
     ].join("");
     $("#statewide-policy-control-table").innerHTML = policyControls.map(x => "<tr><td><strong>"+esc(x.document_number || x.observation_id)+"</strong><br>"+esc(x.issued_on)+"</td><td>"+esc(x.directive_summary)+"</td><td>"+esc(x.evidence_grade)+" · "+esc(x.observation_type)+"</td><td>"+esc(x.current_compliance_status || x.implementation_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    const ministerialAssignments = arr("ministerial_portfolio_assignments");
+    $("#ministerial-portfolio-summary").innerHTML = [
+      metric("Gazette reference", "No.372 · 04 Dec 2026", "Rule 4 · ministerial charge allocation"),
+      metric("Observed assignment rows", ministerialAssignments.length, "Two entries transcribed from archive rendering; original GovtPress PDF pending")
+    ].join("");
+    $("#ministerial-portfolio-table").innerHTML = ministerialAssignments.map(x => "<tr><td><strong>"+esc(x.public_official_name)+"</strong></td><td>"+esc(x.portfolio_role)+"</td><td>"+esc((x.assigned_departments_and_business_items || []).join(" · "))+"</td><td>"+esc(x.scope_classification)+"</td><td>"+esc(x.current_status_after_publication)+"</td></tr>").join("") || "<tr><td colspan=\"5\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const statewideCoverage = arr("system_coverage_observations");
     $("#statewide-system-coverage-summary").innerHTML = [
       metric("eOffice / eFile", "56 departments · 276 HODs", "10 divisions · 55 districts reported"),

@@ -899,3 +899,14 @@ Two additional documents are kept outside the amendment sequence:
 - GAD/2/0012/2024 dated 07 Jan 2026 is a follow-up circular regarding Gazette No.369 dated 30 Dec 2025. Its preview is also sign-in blocked; do not infer its directions.
 
 The current consolidated Schedule and authoritative department count remain null. The last identified amendment date is title-level metadata only, not proof that every amendment has been acquired or consolidated.
+
+
+## Gazette No.372 Rule 4 ministerial charge layer — archive text reviewed, 23 Dec 2026
+
+The eGazette archive text for Gazette No.372, dated 04 Dec 2026, identifies notification GAD-4-0007-2026-GAD-I-01(GAD). It partially modifies the 30 Dec 2023 GAD notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 and an even-numbered notification dated 14 Jul 2026. It expressly acts in pursuance of Rule 4 of the Madhya Pradesh Government Business (Allocation) Rules and assigns ministerial charge to the Chief Minister / Ministers of State (Independent Charge).
+
+The archive-rendered table records row 1: Dr. Mohan Yadav, Chief Minister — General Administration, Home, Industrial Policy and Investment Promotion, Public Relations, Narmada Valley Development, Aviation, Mineral Resources, Public Service Management, Overseas Indian, Animal Husbandry and Dairy, and departments not allotted to any other Minister. It records row 26: Shri Lakhan Patel, Minister of State (Independent Charge) — Anand Department and Jail Department.
+
+This is now a separate structured ministerial_portfolio_assignments dataset with schema, validator and dashboard view. Two rows are observed from this notice. Their status is only not_reverified_after_the_04_Dec_2026_notice; no claim is made that portfolios remain unchanged through 23 Dec 2026. This Gazette does not update legal department identity, parentage or the State-wide Business (Allocation) Rules Schedule. The authoritative department count remains null.
+
+Evidence grade is S because the text was read from a secondary eGazette archive renderer. The original Government Press MP PDF was not directly retrieved or checksum-verified; the Drive preview remains sign-in blocked.

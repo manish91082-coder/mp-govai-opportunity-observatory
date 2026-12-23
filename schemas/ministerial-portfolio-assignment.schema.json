@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ministerial charge / portfolio assignment extracted from Gazette notice",
+  "type": "object",
+  "required": [
+    "assignment_id",
+    "notification_no",
+    "gazette_no",
+    "gazette_date",
+    "issued_on",
+    "rule_invoked",
+    "modification_type",
+    "modified_notifications",
+    "public_official_name",
+    "portfolio_role",
+    "assigned_departments_and_business_items",
+    "assignment_row_number",
+    "scope_classification",
+    "current_status_after_publication",
+    "source_id",
+    "claim_id",
+    "evidence_grade",
+    "original_government_press_pdf_verified",
+    "personal_data_stored"
+  ],
+  "properties": {
+    "assignment_id": {
+      "type": "string"
+    },
+    "notification_no": {
+      "type": "string"
+    },
+    "gazette_no": {
+      "const": "372"
+    },
+    "gazette_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "issued_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "rule_invoked": {
+      "const": "Rule 4"
+    },
+    "modification_type": {
+      "const": "ministerial_charge_portfolio_assignment"
+    },
+    "modified_notifications": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "string"
+      }
+    },
+    "public_official_name": {
+      "type": "string"
+    },
+    "portfolio_role": {
+      "type": "string"
+    },
+    "assigned_departments_and_business_items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "assignment_row_number": {
+      "type": "integer"
+    },
+    "scope_classification": {
+      "const": "ministerial_responsibility_not_department_legal_identity_or_rules_schedule"
+    },
+    "current_status_after_publication": {
+      "const": "not_reverified_after_2026-12-04-notice"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "source_archive_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "original_government_press_pdf_verified": {
+      "const": false
+    },
+    "personal_data_stored": {
+      "const": false
+    },
+    "interpretation_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -437,6 +437,28 @@ class StructureTests(unittest.TestCase):
         self.assertNotIn("372", [str(x["number"]) for x in rules["identified_amendments"]])
         self.assertIn("Do not assume", item["note"])
 
+    def test_gazette_372_rule4_portfolio_assignments_are_separate_from_department_master(self):
+        rows = load("ministerial_portfolio_assignments.json")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX")
+        rules = load("rules_version_register.json")
+        item = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "Gazette No.372")
+        self.assertEqual(claim["rule_invoked"], "Rule 4")
+        self.assertEqual(claim["verification_status"], "gazette_archive_text_extracted_rule4_ministerial_charge_assignment")
+        self.assertEqual(len(rows), 2)
+        self.assertEqual({x["assignment_row_number"] for x in rows}, {1, 26})
+        self.assertEqual(rows[0]["public_official_name"], "Dr. Mohan Yadav")
+        self.assertIn("General Administration", rows[0]["assigned_departments_and_business_items"])
+        self.assertEqual(rows[1]["public_official_name"], "Shri Lakhan Patel")
+        self.assertEqual(rows[1]["assigned_departments_and_business_items"], ["Anand Department", "Jail Department"])
+        self.assertTrue(all(x["scope_classification"] == "ministerial_responsibility_not_department_legal_identity_or_rules_schedule" for x in rows))
+        self.assertTrue(all(x["current_status_after_publication"] == "not_reverified_after_2026-12-04-notice" for x in rows))
+        self.assertFalse(source["original_govtpress_pdf_verified"])
+        self.assertTrue(source["archive_text_retrieved"])
+        self.assertNotIn("372", [str(x["number"]) for x in rules["identified_amendments"]])
+        self.assertTrue(item["not_schedule_amendment"])
+        self.assertIsNone(rules["authoritative_department_count"])
+
     def test_jan_2026_gad_circular_is_follow_up_to_no369_not_new_amendment(self):
         rules = load("rules_version_register.json")
         source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07")
