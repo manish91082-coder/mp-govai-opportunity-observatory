@@ -13,24 +13,30 @@
     "confirmed_subdivision_count": 10,
     "confirmed_block_count": null,
     "lgd_codes_captured": 0,
-    "open_flags": 12
+    "open_flags": 12,
+    "best_supported_tehsil_roster_count": 10
   },
   "source_snapshots": {
     "tehsil_page_last_updated": "2020-03-22",
     "subdivision_block_page_last_updated": "2019-08-16",
     "revenue_page_last_updated": "2022-02-25",
-    "demography_page_last_updated": "2026-07-30",
+    "demography_page_last_updated": "2019-08-08",
     "village_table_last_updated": "2019-07-11",
-    "lgd_home_data_updated_at": "2026-12-23T16:00:00+05:30"
+    "lgd_home_data_updated_at": "2026-12-23T16:00:00+05:30",
+    "district_officers_directory_last_updated": "2026-10-16",
+    "gazette_notification_date": "2018-12-17",
+    "gazette_publication_date": "2018-12-28",
+    "gazette_effective_date": "2019-01-01"
   },
   "source_count_conflicts": [
-    "10 tehsil names vs 5 Revenue Tehsils",
-    "2019 village-row sum 677 vs 2026 Revenue Villages 676",
-    "eOffice resource catalogue page is dated 13 Jan 2022; manual content is historical and does not prove current Indore implementation or current policy.",
-    "Historical eFile manual documents Parked files are excluded from File Pendency; any current dashboard/KPI must verify whether parked states are included separately."
+    "Demography page's five-tehsil aggregate is a stale snapshot (footer 08 Aug 2019), while Gazette notification text creates five additional tehsils effective 01 Jan 2019 and the official 2026-10-16 directory lists ten SDMs and ten Tehsildars across the ten-name roster. Original Government Press PDF and LGD boundary mapping still pending.",
+    "2021 Collector-forwarded District Environment Plan is historical: its table says five tehsils and ten subdivisions while its narrative says ten tehsils but visibly names only nine. Preserve as historical discrepancy, not current roster.",
+    "2019 village-row sum 677 versus Demography page's 676 revenue villages is a separate unresolved historical inconsistency.",
+    "eOffice resource catalogue and manuals are historical; current Indore production deployment, active users and process volumes remain unverified.",
+    "Historical eFile manual states parked files are excluded from File Pendency; current production reporting semantics remain unverified."
   ],
-  "parent_linkage_rule": "No individual tehsil/subdivision/block-to-LGD code or tehsil-block parentage is asserted until LGD codes and Revenue/Panchayat records are obtained.",
-  "next_step": "Obtain original signed 9 Jan and 16 Jan 2025 GAD orders and official post-go-live Indore eOffice confirmation/current version/office coverage/role matrix/aggregate lifecycle reports. Design AI only as human-reviewed assistance under the 14 Feb 2025 DSC/eSign and non-Blank-Note mandate.",
+  "parent_linkage_rule": "The ten-name tehsil roster is supported by Gazette text and current official directory, but individual tehsil-to-LGD sub-district codes, Patwari Halka/village boundaries and exact tehsil/subdivision relationships remain unasserted until official current exports/maps/orders are obtained.",
+  "next_step": "Retrieve the original Government Press MP PDF for notification F-1-49/2018/VII/6, then reconcile each of the ten tehsils to current LGD sub-district codes, Revenue Inspector Circles, Patwari Halkas and villages using permitted official exports; do not merge same-name subdivisions without boundary proof.",
   "process_surface_research_candidates": 9,
   "manual_content_reviewed": true,
   "current_process_volumes_verified": false,
@@ -51,14 +57,25 @@
   "statewide_policy_control_observations": 4,
   "local_rollout_preparation_observations": 1,
   "current_indore_rollout_status": "secondary_preparation_reported_official_post_go_live_verification_pending",
-  "latest_published_revenue_tehsil_count": 5,
-  "latest_published_revenue_tehsil_count_as_of": "2026-07-30",
+  "latest_published_revenue_tehsil_count": 10,
+  "latest_published_revenue_tehsil_count_as_of": "2026-10-16",
   "latest_published_revenue_tehsil_count_source_ids": [
-    "SRC-INDORE-DEMOGRAPHY",
-    "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021"
+    "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "SRC-INDORE-TEHSIL-LIST",
+    "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
   ],
   "legally_verified_current_revenue_tehsil_count": null,
   "legally_verified_current_tehsil_roster": false,
   "historical_admin_structure_observations": 1,
-  "historical_role_structure_observations": 5
+  "historical_role_structure_observations": 5,
+  "best_supported_operational_revenue_tehsil_count": 10,
+  "best_supported_roster_status": "gazette_text_archive_and_official_2026_district_directory_corroborated_original_govtpress_pdf_pending",
+  "gazette_notified_new_tehsil_count": 5,
+  "gazette_effective_from": "2019-01-01",
+  "gazette_notification_no": "F-1-49/2018/VII/6",
+  "gazette_original_government_press_pdf_retrieved": false,
+  "current_official_tehsil_directory_count": 10,
+  "current_official_tehsil_directory_as_of": "2026-10-16",
+  "current_official_sdm_directory_entries": 10,
+  "current_official_tehsildar_directory_entries": 10
 }

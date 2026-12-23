@@ -921,5 +921,18 @@
     "confidence": "high_for_visible_footer_and_table_text",
     "scope_limit": "This corrects page freshness metadata; current jurisdiction boundaries still require original Gazette PDF, Revenue orders and LGD codes.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "claim_text": "The archived text of Madhya Pradesh Gazette No.52 Part I, published 28 Dec 2018, reproduces Revenue Department notification F-1-49/2018/VII/6 dated 17 Dec 2018 under section 13(2) of the MP Land Revenue Code, 1959. It alters the boundaries of the then-existing Indore, Mhow (Dr Ambedkar Nagar), Sanwer, Depalpur and Hatod tehsils; creates five new tehsils Kanadia, Bicholi Hapsi, Malharganj, Khudel and Rau effective 01 Jan 2019; and states that the remaining Indore tehsil shall be renamed Juni Indore, headquarters Indore. The schedule lists headquarters of the five new tehsils as Kanadia, Bicholi Hapsi, Chhota Bangarda (Malharganj), Kajipalasia (Khudel) and Rau. The archived Gazette text is reviewed, but the original Government Press MP PDF has not yet been retrieved directly; recheck against the original official PDF before final statutory/legal sign-off.",
+    "publisher": "Government of Madhya Pradesh, Revenue Department; reproduced in MP Gazette No.52 Part I archive",
+    "source_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2018-12-28.52.Ordinary/",
+    "published_date": "2018-12-28",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "gazette_text_transcription_reviewed_original_govtpress_pdf_pending",
+    "confidence": "high_for_archived_transcribed_text; original_pdf_not_directly_validated",
+    "scope_limit": "Use as a strong legal-text lead for formation/effective date and headquarters, but the original Government Press MP PDF and each current LGD jurisdiction map are still pending.",
+    "review_required": true
   }
 ]

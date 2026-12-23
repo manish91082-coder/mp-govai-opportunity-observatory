@@ -206,13 +206,13 @@ def main():
             seen=set()
             expected={"JUNI INDORE","KANADIA","BICHOLI HAPSI","MALHARGANJ","KHUDEL","RAU","DR. AMBEDKAR NAGAR (MHOW)","SANWER","DEPALPUR","HATOD"}
             for i,item in enumerate(value):
-                require(item,["roster_id","district_candidate_id","tehsil_name","normalized_name","formation_status","gazette_notification_no","gazette_date","effective_from","gazette_summary","source_ids","claim_ids","current_official_directory_status","sd_m_office_directory_present","tehsildar_office_directory_present","lgd_subdistrict_code","lgd_code_status","jurisdiction_mapping_status","legal_evidence_status","personal_data_stored"],f"indore_current_revenue_tehsil_roster[{i}]")
+                require(item,["roster_id","district_candidate_id","tehsil_name","normalized_name","formation_status","gazette_notification_no","gazette_date","effective_from","gazette_summary","source_ids","claim_ids","current_official_directory_status","sd_m_office_directory_present","tehsildar_office_directory_present","lgd_code_status","jurisdiction_mapping_status","legal_evidence_status","personal_data_stored"],f"indore_current_revenue_tehsil_roster[{i}]")
                 if item.get("roster_id") in seen: ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: duplicate roster id")
                 seen.add(item.get("roster_id"))
                 if item.get("effective_from")!="2019-01-01" or item.get("gazette_notification_no")!="F-1-49/2018/VII/6": ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: Gazette effective date/reference mismatch")
                 if item.get("current_official_directory_status")!="listed_on_district_tehsil_page_and_or_2026_officer_directory": ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: current official directory cross-check missing")
                 if item.get("sd_m_office_directory_present") is not True or item.get("tehsildar_office_directory_present") is not True: ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: expected SDM and Tehsildar directory designation evidence")
-                if item.get("lgd_subdistrict_code") is not None or item.get("lgd_code_status")!="not_captured": ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: do not invent LGD codes")
+                if "lgd_subdistrict_code" not in item or item.get("lgd_subdistrict_code") is not None or item.get("lgd_code_status")!="not_captured": ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: keep LGD code explicitly null until captured from an official source")
                 if item.get("personal_data_stored") is not False: ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: personal data must not be stored")
                 if any(x not in {y.get("source_id") for y in (load("sources") or [])} for x in item.get("source_ids",[])): ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: source reference missing")
                 if any(x not in {y.get("claim_id") for y in (load("evidence_claims") or [])} for x in item.get("claim_ids",[])): ERRORS.append(f"indore_current_revenue_tehsil_roster[{i}]: evidence claim reference missing")
