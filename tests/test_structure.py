@@ -459,6 +459,22 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(source["page_image_retrieved"])
         self.assertEqual(claim["verification_status"], "gazette_page_image_read_schedule_delta_transcribed_original_pdf_bytes_and_checksum_pending")
 
+    def test_no154_gad_followup_circular_is_transmission_not_another_schedule_amendment(self):
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        rules = load("rules_version_register.json")
+        source = next(x for x in sources if x["source_id"] == "SRC-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19")
+        order = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0021/2024/GAD-101-(GAD)")
+        self.assertTrue(source["page_image_retrieved"])
+        self.assertFalse(source["pdf_bytes_retrieved"])
+        self.assertEqual(claim["document_number"], "GAD/2/0021/2024/GAD-101-(GAD)")
+        self.assertEqual(claim["related_gazette_number"], "154")
+        self.assertIn("website upload", claim["claim_text"])
+        self.assertIn("does not prove", claim["scope_limit"])
+        self.assertIn("not a further Schedule amendment", order["note"])
+        self.assertNotIn("GAD-101-(GAD)", [str(x.get("number")) for x in rules["identified_amendments"]])
+
     def test_no154_finance_schedule_first_page_is_partial_and_has_eight_policy_subjects(self):
         item = next(x for x in load("rules_schedule_amendments.json") if x["gazette_number"] == "154")
         source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-20260612-154")

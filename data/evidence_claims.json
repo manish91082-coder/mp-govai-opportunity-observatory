@@ -1370,7 +1370,10 @@
     "complete_document_extent_verified": false,
     "pdf_bytes_retrieved": false,
     "sha256": null,
-    "original_government_press_pdf_verified": false
+    "original_government_press_pdf_verified": false,
+    "related_follow_up_circular_source_id": "SRC-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19",
+    "related_follow_up_circular_claim_id": "CLM-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19",
+    "notes": " The related GAD follow-up circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, was read from a one-page image; it forwards a copy of the 12 Jun Gazette notification for necessary action and requests website upload. It is not a separate Schedule amendment and does not prove the upload occurred."
   },
   {
     "claim_id": "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12",
@@ -1388,5 +1391,26 @@
     "assembly_question_no": 53,
     "assembly_starred_question_reference": "890",
     "printed_page": 57
+  },
+  {
+    "claim_id": "CLM-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19",
+    "claim_text": "The one-page scanned GAD follow-up letter is addressed to the Under Secretary (Establishment), General Administration Department and bears reference GAD/2/0021/2024/GAD-101-(GAD). It states that a copy of the notification dated 12/06/2026 published in the Madhya Pradesh Gazette (Extraordinary) regarding the Finance Department's allocation-of-business rules and related subjects is enclosed for necessary action, and requests that the notification be uploaded to the website. The circular index dates the letter 19 Jun 2026; the reproduced page shows a digital-signature timestamp 18 Jun 2026 at 18:37:28. This is a transmission/publication instruction linked to Gazette No.154, not an additional Schedule amendment. It does not prove that the website upload or any other implementation was completed.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh; image reproduced on IndianEmployees.com",
+    "source_url": "https://www.indianemployees.com/circular/details/regarding-the-finance-department-s-allocation-of-business-rules-published-in-the-extraordinary-gazette-on-12",
+    "published_date": "2026-06-19",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "one_page_gad_followup_circular_image_read_text_transcribed",
+    "confidence": "high_for_visible_addressee_reference_subject_and_transmission_instruction; original_signed_pdf_not_checksum_verified",
+    "scope_limit": "Only the one-page circular image is read. It instructs circulation for necessary action and website upload; it does not establish actual upload, recipient action, implementation, compliance, or any additional Schedule amendment beyond Gazette No.154.",
+    "review_required": true,
+    "document_number": "GAD/2/0021/2024/GAD-101-(GAD)",
+    "digital_signature_timestamp_observed": "2026-06-18T18:37:28",
+    "pdf_preview_url": "https://drive.google.com/file/d/10d9En-P6l5k3MKoIb1DGnq8fGjRrhVoo/preview",
+    "page_image_preview_url": "https://drive.google.com/drive-viewer/AKGpihYSuaFGMHKTPlH-FBGlZQXYFbaNn52BVAuQnwY464quKR1_pvcLXA1lJSkhRmj20Dwmf5-4xks_1jzBIIQY5Hv_R9SH1-8IBf1ciQ=s1600-rw-v1",
+    "page_image_retrieved": true,
+    "pdf_bytes_retrieved": false,
+    "related_gazette_number": "154",
+    "related_gazette_date": "2026-06-12"
   }
 ]

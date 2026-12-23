@@ -292,3 +292,11 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - No.154: first page (Gazette p.307) reviewed; notification GAD/2/0021/2024/GAD-I-01(GAD); eight Finance Department policy subjects transcribed; remaining pages/complete Schedule extent unknown; original PDF/hash pending.
 - New structured file: data/rules_schedule_amendments.json; schema, validation, regression tests and dashboard view added.
 - Department count and consolidated 2026 Schedule remain null/incomplete.
+
+
+## No.154 follow-up instruction captured
+
+- Related GAD letter reference: GAD/2/0021/2024/GAD-101-(GAD); circular index date 19 Jun 2026; image digital-signature timestamp 18 Jun 2026 18:37:28.
+- Addressed to Under Secretary (Establishment), GAD; forwards Gazette notification dated 12 Jun 2026 for necessary action and asks to upload it to website.
+- Classified as a transmission/publication instruction linked to Gazette No.154, not a separate Schedule amendment. Website upload/compliance remains unverified.
+- Original signed PDF/hash pending.

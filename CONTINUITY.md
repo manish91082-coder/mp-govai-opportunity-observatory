@@ -931,3 +931,10 @@ The observed first page (Gazette page 307) identifies notification GAD/2/0021/20
 Only page 307 was observed; total PDF pages and the complete Schedule extent are unknown. Do not treat the eight subjects as the complete Finance Schedule. Original Government Press PDF and checksum remain pending.
 
 Both observations now live in data/rules_schedule_amendments.json, with schema, validation, tests and dashboard table. The full consolidated Business (Allocation) Rules Schedule and authoritative current department count remain unverified.
+
+
+## No.154 Finance Schedule follow-up circular — 19 Jun 2026, image reviewed
+
+The GAD circular detail page lists GAD/2/0021/2024 dated 19 Jun 2026; its one-page image shows reference GAD/2/0021/2024/GAD-101-(GAD), addressed to the Under Secretary (Establishment), GAD. It forwards a copy of the Finance Department allocation-of-business notification published in the MP Extraordinary Gazette dated 12 Jun 2026 for necessary action and asks that it be uploaded to the website. The reproduced page shows a digital-signature timestamp 18 Jun 2026, 18:37:28.
+
+This is recorded as a related transmission/publication instruction, separate from Gazette No.154 itself. It is not a second Schedule amendment. The letter does not prove that the website upload or any further implementation was completed. Original signed circular PDF/hash remains pending.

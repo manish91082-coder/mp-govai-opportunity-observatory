@@ -120,7 +120,7 @@
   "latest_schedule_amendment_identified": "2026-06-12",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count.",
+  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count. Related circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, is now transcribed as a one-page transmission/website-upload instruction for No.154; confirm the official website upload independently and obtain the original signed circular PDF/hash.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",
@@ -243,6 +243,21 @@
         "CLM-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07-META"
       ],
       "note": "Keep as a follow-up circular to Gazette No.369, not as a new amendment in identified_amendments. Its explanatory/implementation content remains unknown."
+    },
+    {
+      "date": "2026-06-19",
+      "document_reference": "GAD/2/0021/2024/GAD-101-(GAD)",
+      "subject": "GAD follow-up letter forwarding Finance Department allocation-of-business Gazette notification dated 12 Jun 2026 for necessary action and website upload",
+      "status": "one_page_circular_image_read; original signed PDF/hash and completion of website upload not verified",
+      "source_ids": [
+        "SRC-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19",
+        "SRC-GAD-ALLOCATION-20260612-154"
+      ],
+      "claim_ids": [
+        "CLM-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19",
+        "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE"
+      ],
+      "note": "A related transmission/publication instruction to GAD establishment branch; not a further Schedule amendment. The Gazette notification is No.154 / GAD/2/0021/2024/GAD-I-01(GAD). The circular adds the suffix GAD-101-(GAD) and must remain a separate document record."
     }
   ]
 }

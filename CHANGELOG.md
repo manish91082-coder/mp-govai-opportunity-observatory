@@ -1,3 +1,9 @@
+## 3.4 — 23 December 2026
+- Added the one-page GAD/2/0021/2024/GAD-101-(GAD) follow-up letter (indexed 19 Jun 2026) as a linked transmission/publication instruction for Gazette No.154.
+- Read the circular scan: it forwards the 12 Jun Finance Schedule notification for necessary action and requests website upload; preserved the observed digital-signature timestamp 18 Jun 2026.
+- Kept the circular separate from the underlying Gazette amendment; website upload/compliance and original signed PDF/hash remain unverified.
+- Added regression coverage for the document distinction and implementation-status caveat.
+
 ## 3.3 — 23 December 2026
 - Transcribed the complete operative text visible on Gazette No.239 page 477 (26 Aug 2025): Revenue Department Schedule deletes two entries, inserts Commissioner, Land Resource Management and replaces the linked office-establishment provision.
 - Added the exact No.239 notification reference GAD-2-0003-2025-GAD-I-01(GAD), page-image evidence and explicit non-abolition / no-successor safeguards.
