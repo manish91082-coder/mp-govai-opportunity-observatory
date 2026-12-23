@@ -1,3 +1,9 @@
+## 2.9 — 23 December 2026
+- Added GAD/2/0008/2024 dated 12 Jul 2024 as a separate railway-project work-allocation instrument lead.
+- Linked the exact third-party circular page and embedded Drive preview; PDF content remains sign-in blocked.
+- Kept it separate from No.197 dated 10 Jul 2024 and did not infer Railway-project department ownership or legal effect.
+- Added a regression test to preserve the separate instrument identity and null authoritative department count.
+
 ## 2.8 — 23 December 2026
 - Correctly added Gazette No.157 dated 19 Jun 2025 to the State-wide Business (Allocation) Rules amendment chain based on the Gazette index title.
 - Reclassified GAD/2/0012/2024 dated 08 Jul 2025 as a related circular referring to Gazette No.157, not a separate department-only rules instrument.

@@ -1190,5 +1190,20 @@
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
     "notes": "The page title supports inclusion in the State-wide Business (Allocation) Rules amendment chain, but not any particular allocation/department effect. A 08 Jul 2025 GAD circular GAD/2/0012/2024 refers to Parliamentary Affairs work-allocation rules published in the 19 Jun Gazette; keep that circular separately linked. Primary Gazette/GAD text remains required."
+  },
+  {
+    "source_id": "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12",
+    "publisher": "IndianEmployees.com (third-party GAD circular index; PDF preview hosted on Google Drive)",
+    "title": "Amendment in work-allotment rules for works related to Railway projects",
+    "url": "https://www.indianemployees.com/circular/details/amendment-in-the-work-allotment-rules-for-works-related-to-railway-projects",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_gad_allocation_instrument_metadata",
+    "scope": "The GAD circular index lists reference GAD/2/0008/2024 dated 12 Jul 2024 with a title describing an amendment in work-allotment rules for railway-project-related works. Its embedded PDF preview is hosted on Google Drive and returned Loading/Sign in. The amended clauses, departments/functions affected, approval path and commencement date are not available from the page metadata.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-23",
+    "notes": "Register separately from Business (Allocation) Rules amendment No.197 dated 10 Jul 2024 and from Gazette No.157 / No.369. The title is not enough to determine whether this is an implementation circular, departmental work-allocation schedule, or amendment to the State-wide Rules. Retrieve signed circular and linked original Gazette/annexure before changing institutional parentage or functional ownership."
   }
 ]

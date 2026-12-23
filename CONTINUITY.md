@@ -860,3 +860,10 @@ Exact next verification: obtain original signed GAD circulars/orders dated 02 Ju
 A third-party GAD index lists a Ministry-level eOffice steering-committee order (02 Jun 2025, F 19-37/2017/1/4), HOD/district/division eOffice implementation (11 Jun 2025, GAD/55/01/0002/2024), and district/division implementation (02 Jul 2025, same reference). These are metadata only until signed texts and annexures are obtained. Do not use them as proof of rollout completion.
 
 The same index lists an 08 Jul 2025 GAD letter GAD/2/0012/2024 referring to Parliamentary Affairs Department work-allocation rules published in the 19 Jun 2025 Extraordinary Gazette. Treat this as a separate department-specific instrument, not a State-wide Business (Allocation) Rules Schedule amendment until primary text proves otherwise.
+
+
+## Railway-project work-allocation instrument lead — 23 December 2026
+
+A separate GAD circular page lists reference GAD/2/0008/2024 dated 12 Jul 2024 titled "Amendment in the work-allotment rules for works related to Railway projects". Its embedded Drive preview returns Loading/Sign in in the current retrieval; the amended clauses and any Gazette/Schedule are not readable.
+
+This record is distinct from the State-wide Business (Allocation) Rules No.197 dated 10 Jul 2024. Do not infer it changed railway project ownership, nodal departments, sanction authority, or the State-wide department master. Keep it as a related GAD work-allocation instrument until the signed text and referenced Gazette/Schedule are obtained.

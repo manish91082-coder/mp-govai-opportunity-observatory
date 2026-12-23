@@ -1231,5 +1231,21 @@
     "review_required": true,
     "notification_number_as_indexed": "157",
     "pdf_bytes_retrieved": false
+  },
+  {
+    "claim_id": "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META",
+    "claim_text": "The IndianEmployees.com GAD circular detail page lists reference GAD/2/0008/2024 dated 12 Jul 2024 under the title 'Amendment in the work-allotment rules for works related to Railway projects'. The page contains an embedded Google Drive PDF preview; the preview returned Loading/Sign in during this review. No amended clauses, departments/functions affected, approval route, commencement date or legal effect were extracted.",
+    "publisher": "IndianEmployees.com (third-party GAD circular index)",
+    "source_url": "https://www.indianemployees.com/circular/details/amendment-in-the-work-allotment-rules-for-works-related-to-railway-projects",
+    "published_date": "2024-07-12",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "third_party_circular_title_date_reference_metadata_only_pdf_signin_blocked",
+    "confidence": "high_for_indexed_title_date_and_reference_only",
+    "scope_limit": "Do not infer current ownership or parentage of Railway project functions, approval/coordination authority, department transfers, or a change to the State-wide Business (Allocation) Rules Schedule until the signed GAD instrument and any referenced Gazette/Schedule are retrieved and read.",
+    "review_required": true,
+    "document_number": "GAD/2/0008/2024",
+    "pdf_preview_url": "https://drive.google.com/file/d/1VK8o68Pl7zeSSsahrX5N5K_XDaQ3ujGK/preview",
+    "pdf_bytes_retrieved": false
   }
 ]

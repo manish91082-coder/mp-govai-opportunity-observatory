@@ -269,3 +269,8 @@ The 06 Oct 2023 base compilation now has source-linked amendment index records f
 ## Gazette No.157 inclusion and legal scope pending
 
 The GAD Gazette index lists No.157 dated 19 Jun 2025 under the title "Amendment to Madhya Pradesh Government Business (Allocation) Rules". It is now added to the State-wide amendment chain as third-party title/date/number metadata. A related GAD circular GAD/2/0012/2024 dated 08 Jul 2025 refers to Parliamentary Affairs work-allocation rules published in that Gazette. Retrieve both primary texts and compare the exact Schedule provisions, affected Parliamentary Affairs functions and effective date; do not infer content from titles.
+
+
+## Railway-project work-allocation instrument — source discovery
+
+A third-party GAD circular index lists GAD/2/0008/2024 dated 12 Jul 2024 with the title "Amendment in the work-allotment rules for works related to Railway projects". It is recorded as a separate related instrument, not merged into No.197 dated 10 Jul 2024. The Drive preview is sign-in blocked; no institutional ownership, approval route or legal effect may be inferred until the original signed GAD document and any Gazette/Schedule are obtained.

@@ -373,6 +373,22 @@ class StructureTests(unittest.TestCase):
             self.assertFalse(source["enabled"])
             self.assertEqual(claim["verification_status"], "third_party_circular_title_date_reference_metadata_only_content_not_retrieved")
 
+    def test_railway_project_work_allocation_circular_is_separate_metadata_only_instrument(self):
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        rules = load("rules_version_register.json")
+        source = next(x for x in sources if x["source_id"] == "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META")
+        order = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0008/2024")
+        no197 = next(x for x in rules["identified_amendments"] if x["date"] == "2024-07-10" and str(x["number"]) == "197")
+        self.assertFalse(source["enabled"])
+        self.assertEqual(claim["verification_status"], "third_party_circular_title_date_reference_metadata_only_pdf_signin_blocked")
+        self.assertFalse(claim["pdf_bytes_retrieved"])
+        self.assertEqual(order["date"], "2024-07-12")
+        self.assertEqual(no197["date"], "2024-07-10")
+        self.assertNotEqual(order["document_reference"], str(no197["number"]))
+        self.assertIsNone(rules["authoritative_department_count"])
+
     def test_gazette_no157_is_statewide_business_allocation_amendment_and_july_circular_is_related(self):
         rules = load("rules_version_register.json")
         sources = load("sources.json")
