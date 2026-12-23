@@ -1009,7 +1009,7 @@
     "evidence_grade": "V1",
     "verification_status": "official_catalog_metadata_observed_dataset_bytes_not_retrieved",
     "confidence": "high_for_visible_catalog_metadata_and_sandbox_warning",
-    "scope_limit": "Only catalogue metadata and the presence of download/API links were observed. The resource file bytes were not retrieved, their checksum/schema were not validated, and no individual Indore LGD codes were captured. Treat as an access-route lead, not source data.",
+    "scope_limit": "Only catalogue metadata and the presence of download/API links were observed. The resource file bytes were not retrieved, their checksum/schema were not validated, and no individual Indore LGD codes were captured. Treat as an access-route lead, not source data. The OGD catalogue page also carries an explicit sandbox warning that content, data and functionality may be incomplete or inaccurate.",
     "review_required": true
   }
 ]
