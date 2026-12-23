@@ -938,3 +938,15 @@ Both observations now live in data/rules_schedule_amendments.json, with schema, 
 The GAD circular detail page lists GAD/2/0021/2024 dated 19 Jun 2026; its one-page image shows reference GAD/2/0021/2024/GAD-101-(GAD), addressed to the Under Secretary (Establishment), GAD. It forwards a copy of the Finance Department allocation-of-business notification published in the MP Extraordinary Gazette dated 12 Jun 2026 for necessary action and asks that it be uploaded to the website. The reproduced page shows a digital-signature timestamp 18 Jun 2026, 18:37:28.
 
 This is recorded as a related transmission/publication instruction, separate from Gazette No.154 itself. It is not a second Schedule amendment. The letter does not prove that the website upload or any further implementation was completed. Original signed circular PDF/hash remains pending.
+
+
+## Revenue Department office Schedule history layer — 24 Dec 2026
+
+Gazette No.239 office entries now have a dedicated history dataset `data/office_schedule_history.json` with three events:
+- Serial 05 Commissioner, Land Records and Survey & Settlement: removed from the Revenue Schedule list.
+- Serial 07 Principal Revenue Commissioner: removed from the Revenue Schedule list.
+- Serial 08 Commissioner, Land Resource Management: added to the Revenue Schedule list.
+
+All three events retain Gazette No.239 / GAD-2-0003-2025-GAD-I-01(GAD) provenance. The two removals are not treated as general abolition or transfer. No predecessor/successor relation is inferred. Exact legal effective date remains null because no commencement clause was visible on the reviewed page. The new Commissionerate points to the existing office record; its sanctioned structure and subordinate offices remain pending.
+
+This is a schedule-history layer, not an expanded current office chart. The current office register still contains only the Commissioner, Land Resource Management candidate with later Assembly reference; the two removed entries remain historical schedule observations until separate current-status evidence is obtained.

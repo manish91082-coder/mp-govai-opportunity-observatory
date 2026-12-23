@@ -163,6 +163,12 @@
       }).join(" || ");
       return "<tr><td><strong>Gazette No."+esc(x.gazette_number)+"</strong><br>"+esc(x.gazette_date)+"<br>"+esc(x.notification_number)+"</td><td>"+esc(x.department_entity_id)+"<br>"+esc(x.schedule_heading_hi)+"</td><td>"+esc(changes)+"</td><td>"+esc(x.verification_status)+"<br>"+esc(x.commencement_clause_status || "")+"</td></tr>";
     }).join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    const officeScheduleHistory = arr("office_schedule_history");
+    $("#office-schedule-history-summary").innerHTML = [
+      metric("Removed from Revenue Schedule", officeScheduleHistory.filter(x => x.event_type === "removed_from_schedule").length, "Operational abolition / transfer not established"),
+      metric("Added to Revenue Schedule", officeScheduleHistory.filter(x => x.event_type === "added_to_schedule").length, "Full office structure remains pending")
+    ].join("");
+    $("#office-schedule-history-table").innerHTML = officeScheduleHistory.map(x => "<tr><td><strong>"+esc(x.office_name)+"</strong><br>"+esc(x.office_name_hi)+"</td><td>"+esc(x.schedule_serial)+" · "+esc(x.event_type)+"</td><td>"+esc(x.current_operational_status)+"</td><td>"+esc(x.abolition_status)+" / "+esc(x.successor_relationship_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const statewideCoverage = arr("system_coverage_observations");
     $("#statewide-system-coverage-summary").innerHTML = [
       metric("eOffice / eFile", "56 departments · 276 HODs", "10 divisions · 55 districts reported"),

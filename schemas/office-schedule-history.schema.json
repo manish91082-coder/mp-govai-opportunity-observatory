@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Departmental office Schedule history event",
+  "type": "object",
+  "required": [
+    "event_id",
+    "office_name",
+    "office_name_hi",
+    "department_entity_id",
+    "schedule_heading",
+    "schedule_section",
+    "schedule_serial",
+    "event_type",
+    "gazette_number",
+    "gazette_date",
+    "notification_number",
+    "legal_effective_from",
+    "effective_date_status",
+    "current_operational_status",
+    "abolition_status",
+    "successor_relationship_status",
+    "source_ids",
+    "claim_ids",
+    "evidence_grade"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "office_name": {
+      "type": "string"
+    },
+    "office_name_hi": {
+      "type": "string"
+    },
+    "department_entity_id": {
+      "type": "string"
+    },
+    "schedule_heading": {
+      "type": "string"
+    },
+    "schedule_section": {
+      "type": "string"
+    },
+    "schedule_serial": {
+      "type": "string"
+    },
+    "event_type": {
+      "enum": [
+        "removed_from_schedule",
+        "added_to_schedule"
+      ]
+    },
+    "gazette_number": {
+      "const": "239"
+    },
+    "gazette_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "notification_number": {
+      "const": "GAD-2-0003-2025-GAD-I-01(GAD)"
+    },
+    "legal_effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "effective_date_status": {
+      "type": "string"
+    },
+    "current_operational_status": {
+      "type": "string"
+    },
+    "abolition_status": {
+      "enum": [
+        "not_established_by_this_schedule_amendment",
+        "not_applicable"
+      ]
+    },
+    "successor_relationship_status": {
+      "const": "not_established"
+    },
+    "current_office_record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

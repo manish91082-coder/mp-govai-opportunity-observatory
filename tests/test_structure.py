@@ -459,6 +459,27 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(source["page_image_retrieved"])
         self.assertEqual(claim["verification_status"], "gazette_page_image_read_schedule_delta_transcribed_original_pdf_bytes_and_checksum_pending")
 
+    def test_no239_office_schedule_history_keeps_removed_entries_distinct_from_abolition(self):
+        rows = load("office_schedule_history.json")
+        offices = load("offices.json")
+        by_serial = {x["schedule_serial"]: x for x in rows}
+        self.assertEqual(set(by_serial), {"05", "07", "08"})
+        self.assertEqual(by_serial["05"]["event_type"], "removed_from_schedule")
+        self.assertEqual(by_serial["07"]["event_type"], "removed_from_schedule")
+        self.assertEqual(by_serial["08"]["event_type"], "added_to_schedule")
+        self.assertEqual(by_serial["05"]["office_name"], "Commissioner, Land Records and Survey & Settlement")
+        self.assertEqual(by_serial["07"]["office_name"], "Principal Revenue Commissioner")
+        self.assertEqual(by_serial["08"]["office_name"], "Commissioner, Land Resource Management")
+        for serial in ("05","07"):
+            self.assertEqual(by_serial[serial]["abolition_status"], "not_established_by_this_schedule_amendment")
+            self.assertEqual(by_serial[serial]["successor_relationship_status"], "not_established")
+            self.assertIsNone(by_serial[serial]["current_office_record_id"])
+            self.assertEqual(by_serial[serial]["current_operational_status"], "not_verified_by_this_schedule_amendment")
+        new_office = next(x for x in offices if x["office_id"] == "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT")
+        self.assertEqual(by_serial["08"]["current_office_record_id"], new_office["office_id"])
+        self.assertEqual(by_serial["08"]["successor_relationship_status"], "not_established")
+        self.assertIsNone(by_serial["08"]["legal_effective_from"])
+
     def test_no154_gad_followup_circular_is_transmission_not_another_schedule_amendment(self):
         sources = load("sources.json")
         claims = load("evidence_claims.json")

@@ -1,3 +1,9 @@
+## 3.5 — 24 December 2026
+- Added a dedicated Revenue office_schedule_history dataset for Gazette No.239: serial 05 removed, serial 07 removed, serial 08 added.
+- Kept deleted Schedule entries distinct from operational abolition, transfer or successor relationships; no effective date is inferred.
+- Linked the added Commissioner, Land Resource Management office to the existing Revenue office record while retaining full sanctioned-structure caveat.
+- Added schema, validator checks, regression tests and a dashboard office-history table.
+
 ## 3.4 — 23 December 2026
 - Added the one-page GAD/2/0021/2024/GAD-101-(GAD) follow-up letter (indexed 19 Jun 2026) as a linked transmission/publication instruction for Gazette No.154.
 - Read the circular scan: it forwards the 12 Jun Finance Schedule notification for necessary action and requests website upload; preserved the observed digital-signature timestamp 18 Jun 2026.

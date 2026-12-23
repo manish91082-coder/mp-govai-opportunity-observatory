@@ -300,3 +300,13 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Addressed to Under Secretary (Establishment), GAD; forwards Gazette notification dated 12 Jun 2026 for necessary action and asks to upload it to website.
 - Classified as a transmission/publication instruction linked to Gazette No.154, not a separate Schedule amendment. Website upload/compliance remains unverified.
 - Original signed PDF/hash pending.
+
+
+## Revenue office Schedule-history checkpoint — 24 Dec 2026
+
+- Added three office history events from Gazette No.239: serial 05 removed (Commissioner, Land Records and Survey & Settlement), serial 07 removed (Principal Revenue Commissioner), serial 08 added (Commissioner, Land Resource Management).
+- No office abolition, transfer, legal successor, or exact effective date is inferred from Schedule deletion alone.
+- The new Commissioner, Land Resource Management event links to the existing Revenue office record and retains the 09 Dec 2026 Assembly corroboration.
+- Added `office_schedule_history.json`, schema, validator, tests and dashboard table.
+- Run #65 passed all 83 structure tests and JavaScript syntax after correcting the No.154 follow-up circular test wording.
+- The attempted direct PDF download of Gazette No.154 failed before receiving bytes due runtime DNS resolution; the Gazette page-image preview remains the evidence basis for eight policy subjects. This does not establish that Google Drive or Government Press is unavailable.

@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -160,6 +160,26 @@ def main():
                     if item.get("human_approval_required") is not True or item.get("ai_signing_allowed") is not False or item.get("ai_approval_allowed") is not False or item.get("ai_dispatch_allowed") is not False: ERRORS.append("GAD eSign control must prohibit AI signing/approval/dispatch and require human approval")
                     if "Blank Note" not in " ".join(item.get("control_requirements",[])): ERRORS.append("GAD eSign control must preserve Blank Note prohibition")
                     if "Aadhaar" not in item.get("data_protection_rule","") or "OTP" not in item.get("data_protection_rule",""): ERRORS.append("GAD eSign privacy rule must prohibit Aadhaar/OTP ingestion")
+        elif name=="office_schedule_history":
+            seen=set()
+            source_ids={x.get("source_id") for x in load("sources") or []}
+            claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
+            entity_ids={x.get("entity_id") for x in load("entities") or []}
+            current_office_ids={x.get("office_id") for x in load("offices") or []}
+            for i,item in enumerate(value):
+                require(item,["event_id","office_name","office_name_hi","department_entity_id","schedule_heading","schedule_section","schedule_serial","event_type","gazette_number","gazette_date","notification_number","legal_effective_from","effective_date_status","current_operational_status","abolition_status","successor_relationship_status","source_ids","claim_ids","evidence_grade"],f"office_schedule_history[{i}]")
+                if item.get("event_id") in seen: ERRORS.append(f"office_schedule_history[{i}]: duplicate event_id")
+                seen.add(item.get("event_id"))
+                if item.get("gazette_number")!="239" or item.get("notification_number")!="GAD-2-0003-2025-GAD-I-01(GAD)": ERRORS.append(f"office_schedule_history[{i}]: Gazette No.239 provenance mismatch")
+                if item.get("department_entity_id") not in entity_ids: ERRORS.append(f"office_schedule_history[{i}]: unresolved department entity")
+                if item.get("event_type") not in ("removed_from_schedule","added_to_schedule"): ERRORS.append(f"office_schedule_history[{i}]: invalid Schedule event type")
+                if item.get("legal_effective_from") is not None: ERRORS.append(f"office_schedule_history[{i}]: effective date must remain null pending commencement verification")
+                if item.get("abolition_status")=="not_established_by_this_schedule_amendment" and item.get("event_type")!="removed_from_schedule": ERRORS.append(f"office_schedule_history[{i}]: abolition caveat applies to removals only")
+                if item.get("successor_relationship_status")!="not_established": ERRORS.append(f"office_schedule_history[{i}]: do not infer predecessor/successor")
+                if item.get("current_office_record_id") is not None and item.get("current_office_record_id") not in current_office_ids: ERRORS.append(f"office_schedule_history[{i}]: current office reference unresolved")
+                if not item.get("source_ids") or not set(item.get("source_ids",[])).issubset(source_ids): ERRORS.append(f"office_schedule_history[{i}]: unresolved source IDs")
+                if not item.get("claim_ids") or not set(item.get("claim_ids",[])).issubset(claim_ids): ERRORS.append(f"office_schedule_history[{i}]: unresolved claim IDs")
+            if len(value)!=3 or {x.get("schedule_serial") for x in value}!={"05","07","08"}: ERRORS.append("office_schedule_history: No.239 office rows must be the two removals (05,07) and one addition (08)")
         elif name=="rules_schedule_amendments":
             seen=set()
             source_ids={x.get("source_id") for x in load("sources") or []}

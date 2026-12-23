@@ -1,0 +1,85 @@
+[
+  {
+    "event_id": "OFFICE-SCHED-EVT-NO239-05-DELETED",
+    "office_name": "Commissioner, Land Records and Survey & Settlement",
+    "office_name_hi": "आयुक्त, भू-अभिलेख तथा भू-परिमाप और बंदोबस्त",
+    "department_entity_id": "MP-DEPT-REVENUE",
+    "schedule_heading": "Seven-Revenue Department",
+    "schedule_section": "(ई) Directorates and offices under the department",
+    "schedule_serial": "05",
+    "event_type": "removed_from_schedule",
+    "gazette_number": "239",
+    "gazette_date": "2025-08-26",
+    "notification_number": "GAD-2-0003-2025-GAD-I-01(GAD)",
+    "legal_effective_from": null,
+    "effective_date_status": "no express commencement clause visible on observed Gazette page; exact legal effective date unverified",
+    "current_operational_status": "not_verified_by_this_schedule_amendment",
+    "abolition_status": "not_established_by_this_schedule_amendment",
+    "successor_relationship_status": "not_established",
+    "current_office_record_id": null,
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250826-239"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
+    ],
+    "evidence_grade": "S",
+    "notes": "Deleted from the Revenue Department's directorates/offices Schedule list at serial 05. This event does not prove the office/post was abolished throughout government, transferred, or succeeded by Commissioner, Land Resource Management."
+  },
+  {
+    "event_id": "OFFICE-SCHED-EVT-NO239-07-DELETED",
+    "office_name": "Principal Revenue Commissioner",
+    "office_name_hi": "प्रमुख राजस्व आयुक्त",
+    "department_entity_id": "MP-DEPT-REVENUE",
+    "schedule_heading": "Seven-Revenue Department",
+    "schedule_section": "(ई) Directorates and offices under the department",
+    "schedule_serial": "07",
+    "event_type": "removed_from_schedule",
+    "gazette_number": "239",
+    "gazette_date": "2025-08-26",
+    "notification_number": "GAD-2-0003-2025-GAD-I-01(GAD)",
+    "legal_effective_from": null,
+    "effective_date_status": "no express commencement clause visible on observed Gazette page; exact legal effective date unverified",
+    "current_operational_status": "not_verified_by_this_schedule_amendment",
+    "abolition_status": "not_established_by_this_schedule_amendment",
+    "successor_relationship_status": "not_established",
+    "current_office_record_id": null,
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250826-239"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
+    ],
+    "evidence_grade": "S",
+    "notes": "Deleted from the Revenue Department's directorates/offices Schedule list at serial 07. This event does not prove the office/post was abolished throughout government, transferred, or succeeded by Commissioner, Land Resource Management."
+  },
+  {
+    "event_id": "OFFICE-SCHED-EVT-NO239-08-ADDED",
+    "office_name": "Commissioner, Land Resource Management",
+    "office_name_hi": "आयुक्त, भू-संसाधन प्रबंधन",
+    "department_entity_id": "MP-DEPT-REVENUE",
+    "schedule_heading": "Seven-Revenue Department",
+    "schedule_section": "(ई) Directorates and offices under the department",
+    "schedule_serial": "08",
+    "event_type": "added_to_schedule",
+    "gazette_number": "239",
+    "gazette_date": "2025-08-26",
+    "notification_number": "GAD-2-0003-2025-GAD-I-01(GAD)",
+    "legal_effective_from": null,
+    "effective_date_status": "no express commencement clause visible on observed Gazette page; exact legal effective date unverified",
+    "current_operational_status": "designation_and_later_order_reference_corroborated_full_structure_pending",
+    "abolition_status": "not_applicable",
+    "successor_relationship_status": "not_established",
+    "current_office_record_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250826-239",
+      "SRC-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-2026-12-09"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
+      "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12"
+    ],
+    "evidence_grade": "S_plus_V1_legislative_corroboration",
+    "notes": "Added to the Revenue Department Schedule at serial 08. A later official Assembly answer references the Commissioner, Land Resource Management, Gwalior and an order dated 12 Jul 2026. This does not establish the full sanctioned structure or any legal predecessor/successor relationship with either deleted Schedule entry."
+  }
+]

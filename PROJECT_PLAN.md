@@ -298,3 +298,8 @@ Gazette No.372 dated 04 Dec 2026 has been read in the archive rendering. It appl
 Gazette No.239 (26 Aug 2025, notification GAD-2-0003-2025-GAD-I-01(GAD)) has a complete operative page image available: it removes two old entries from the Revenue Department's directorates/offices list and establishes Commissioner, Land Resource Management at serial 08, plus replaces the related office-establishment entry. These are Schedule-location changes only; no general abolition or predecessor/successor relationship is inferred. The Commissioner, Land Resource Management is a subordinate commissionerate candidate under Revenue Department and is later referenced by an official Assembly ministerial answer dated 09 Dec 2026.
 
 Gazette No.154 (12 Jun 2026, notification GAD/2/0021/2024/GAD-I-01(GAD)) has only its first page image reviewed; eight policy subjects in the Finance Department Schedule are transcribed. The complete amendment extent is not yet verified. Both records retain original Government Press PDF/checksum and exact effective-date caveats. The complete GAD Rules version chain is still incomplete.
+
+
+## Office Schedule lifecycle tracking
+
+The Revenue Schedule changes in Gazette No.239 are now represented as three separate office lifecycle events, not just a text delta: two removals from the Department's Schedule list and one added Commissionerate entry. This supports institutional/office registry reconciliation while avoiding unsupported assumptions about general abolition, transfer, or legal succession. Continue to acquire sanctioned establishment orders and current office charts before filling the operational hierarchy.
