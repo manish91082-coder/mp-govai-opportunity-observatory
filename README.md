@@ -2,31 +2,31 @@
 
 **Independent research prototype. Not an official Government of Madhya Pradesh platform and not endorsed by any public authority.**
 
-Hindi-first, evidence-led observatory for researching Madhya Pradesh government administrative entities, existing systems, internal workforce processes, public procurement and responsible automation opportunities.
+Hindi-first evidence-led observatory for research into Madhya Pradesh government administrative entities, internal employee processes, existing public-sector systems, public procurement and responsible automation opportunities.
 
-## Canonical source
-This Git repository is the only canonical source of truth. Update tracked files in place. ChatGPT memory and file attachments are not project storage.
+## Canonical source of truth
+This Git repository is the single canonical working location for code, data, schemas, source registers, workflows and continuity:
+https://github.com/manish91082-coder/mp-govai-opportunity-observatory
 
-## Scope
-The public MVP covers internal government operations and employee-support opportunities using public or explicitly approved non-sensitive evidence. Citizen-facing services, employee PII, confidential records, production integrations, official approvals, procurement submissions and live government write access are out of scope.
+Update tracked files in place. Do not create recurring ZIP exports or duplicate ChatGPT Library project files. ChatGPT Memory is not project-file storage and should contain only a brief repository/next-step pointer.
+
+## Public MVP scope
+Research internal government operations and employee-support opportunities using public or expressly approved non-sensitive evidence. No employee PII, confidential government data, credentials, private contracts, production government integrations, official approvals, signatures, payments or tender submissions. Citizen-facing services are excluded from this phase.
+
+## Dashboard modules
+Executive overview; entity registry; tender intelligence; opportunity discovery; evidence centre; Concept Note/Mini-DPR studio; Hindi/English narration with transcript.
 
 ## Dynamic update model
-Official source allowlist → scheduled/manual scan → metadata/hash comparison → candidate records → evidence review → human approval → versioned JSON update → static-site deployment. The dashboard is data-driven; scheduled scans are not real-time and do not mean every candidate is verified.
+Official source allowlist → manual/scheduled metadata scan → hash/change detection → candidate review → human evidence verification → versioned JSON commit → static-site deployment. Updates are not real-time; discovered changes are not automatically verified facts.
 
-## Modules
-Executive overview, entity directory, existing systems, tender intelligence, opportunity analysis, evidence centre, narrated workflow demonstrations, and Concept Note/Mini-DPR workspace.
+## Evidence rules
+V1 official primary; V2 official operational confirmation; S secondary; I inference/proposal; U pending. Every claim must retain source URL, publisher, date, scope and verification state. Unknown remains unknown. Do not invent institution counts, staffing, contracts, tender values, costs or savings.
 
-## Data integrity
-Never invent government counts, staffing, tender values, awardees, contracts, AI deployments, benefits or costs. Missing facts remain unknown/not disclosed. Public directory counts are source-specific snapshots, not certified state totals. Each claim requires a traceable source and as-of date.
-
-## Local preview
-Open `index.html` in a browser or serve the repository root with any static HTTP server. No backend is required for this prototype.
-
-## Hosting
-Static-only hosting is intended. Cloudflare Pages is the current candidate; no Workers, Pages Functions, D1 or R2 in MVP. Connect the repository to Pages only after owner authorization.
+## Technology
+Static HTML/CSS/JavaScript and versioned JSON. Cloudflare Pages is the static-hosting candidate. No Workers, Pages Functions, D1 or R2 in MVP. GitHub Actions validates data and runs tests. Source watch is manual-only until every source is approved for terms/robots and lawful access.
 
 ## Security
-Never commit secrets, credentials, personal employee data, internal government files, restricted tender data or unpublished contracts. Public repository content must be safe for unrestricted public visibility.
+This repository is Public. Commit only code and public, non-sensitive research. Never commit secrets, credentials, personal employee data, restricted documents or unpublished government contracts.
 
 ## Status
-Phase 0 scaffold is being installed. Data registries are intentionally empty until source evidence is reconciled and reviewed. Official-source monitoring remains disabled until terms/robots/access checks are completed.
+Phase 0 dashboard scaffold is committed. Latest verified commit: `10c194d53dfe0180faf52c5dd15c7ab43ea04b9d`. GitHub Actions validation run #3 passed. Phase 1 is Master Government Entity Registry reconciliation.

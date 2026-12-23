@@ -1,22 +1,26 @@
 # Start Here
 
-Repository: https://github.com/manish91082-coder/mp-govai-opportunity-observatory  
-Default branch: main  
-Visibility observed: Public  
-Canonical source of truth: this repository.
+The repository is active:
+https://github.com/manish91082-coder/mp-govai-opportunity-observatory
+
+- Branch: main
+- Visibility observed: Public
+- Latest verified commit: 10c194d53dfe0180faf52c5dd15c7ab43ea04b9d
+- GitHub Actions validation run #3: SUCCESS
 
 ## Cloudflare Pages owner setup
-In the account owner's Cloudflare dashboard, create a Pages project connected to this repository:
-- Framework preset: None / Static HTML
-- Root directory: /
-- Build command: leave blank
-- Build output directory: /
+In the account owner's Cloudflare dashboard:
+- Create a Pages project and connect this repository.
+- Framework preset: None / Static HTML.
+- Root directory: /.
+- Build command: leave blank.
+- Build output directory: /.
 - Do not enable Pages Functions, Workers, D1 or R2.
 
-Do not share Cloudflare credentials or API tokens in chat or commit them. Authorise GitHub integration only through Cloudflare's own UI.
+Do not share Cloudflare credentials or tokens in chat or commit them. Authorise integration only through Cloudflare's own UI.
 
-## Safety
-Public repository means every commit is public. Commit only code, public-source links and non-sensitive research. Never commit credentials, personal employee information, private government data, restricted tender documents or confidential contracts.
+## Public repository safety
+Every commit is public. Never commit credentials, employee personal data, confidential government material, restricted tender files or unpublished contracts.
 
-## Current status
-Phase 0 scaffold is installed and the GitHub validation workflow has passed on the latest UI commit. Source-watch workflow is manual-only for now; all registered source candidates remain disabled pending source-specific terms/robots review. Continue Phase 1 entity taxonomy reconciliation.
+## Current research stage
+Phase 0 scaffold and repository validation are complete. Continue with GAD, IGOD and MP e-Service organisation taxonomy reconciliation. All source monitors remain disabled pending manual terms/robots review. The source-watch workflow is manual-only.
