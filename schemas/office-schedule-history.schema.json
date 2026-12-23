@@ -81,7 +81,10 @@
       ]
     },
     "successor_relationship_status": {
-      "const": "not_established"
+      "enum": [
+        "not_established",
+        "formally_integrated_into_combined_office_by_2025-10-27-order"
+      ]
     },
     "current_office_record_id": {
       "type": [
@@ -111,6 +114,9 @@
       ]
     },
     "notes": {
+      "type": "string"
+    },
+    "integration_order_id": {
       "type": "string"
     }
   },

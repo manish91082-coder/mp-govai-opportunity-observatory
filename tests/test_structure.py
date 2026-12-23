@@ -472,13 +472,58 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(by_serial["08"]["office_name"], "Commissioner, Land Resource Management")
         for serial in ("05","07"):
             self.assertEqual(by_serial[serial]["abolition_status"], "not_established_by_this_schedule_amendment")
-            self.assertEqual(by_serial[serial]["successor_relationship_status"], "not_established")
-            self.assertIsNone(by_serial[serial]["current_office_record_id"])
-            self.assertEqual(by_serial[serial]["current_operational_status"], "not_verified_by_this_schedule_amendment")
+            self.assertEqual(by_serial[serial]["successor_relationship_status"], "formally_integrated_into_combined_office_by_2025-10-27-order")
+            self.assertEqual(by_serial[serial]["current_office_record_id"], "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT")
+            self.assertIn("integrated_into_CLRM", by_serial[serial]["current_operational_status"])
         new_office = next(x for x in offices if x["office_id"] == "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT")
         self.assertEqual(by_serial["08"]["current_office_record_id"], new_office["office_id"])
         self.assertEqual(by_serial["08"]["successor_relationship_status"], "not_established")
         self.assertIsNone(by_serial["08"]["legal_effective_from"])
+
+    def test_clrm_identity_timeline_keeps_september_orders_distinct_and_october_integration_formal(self):
+        rows = load("office_identity_timeline.json")
+        events = {x["event_id"]: x for x in rows}
+        self.assertEqual(events["CLRM-TL-2025-09-04-ORDER300-CANCELS-ORDER299"]["document_reference"], "Order No.300, स्था.एक./पृ.वि./772728/2025")
+        self.assertEqual(events["CLRM-TL-2025-09-08-ORDER299-CORRESPONDENCE-SEAL"]["document_reference"], "Order No.299, स्था.एक./पुलि./772728/2025")
+        self.assertNotEqual(events["CLRM-TL-2025-09-04-ORDER300-CANCELS-ORDER299"]["document_reference"], events["CLRM-TL-2025-09-08-ORDER299-CORRESPONDENCE-SEAL"]["document_reference"])
+        formation = events["CLRM-TL-2025-10-27-FORMAL-INTEGRATION"]
+        self.assertTrue(formation["formal_office_establishment"])
+        self.assertTrue(formation["immediate_effect"])
+        self.assertEqual(formation["document_reference"], "Revenue Department Order F-3-3/2022/सात/4")
+        self.assertIn("not independently obtained", events["CLRM-TL-2025-09-03-ORDER299-CITED"]["caveat"])
+
+    def test_clrm_reorganisation_order_annexures_and_post_counts_are_scope_safe(self):
+        order = load("office_reorganisation_orders.json")[0]
+        self.assertEqual(order["order_date"], "2025-10-27")
+        self.assertEqual(order["effective_from"], "2025-10-27")
+        self.assertEqual(order["order_reference"], "F-3-3/2022/सात/4")
+        self.assertEqual(len(order["predecessor_office_entity_ids"]), 2)
+        annexure = order["annexure_1"]
+        self.assertEqual(annexure["visible_post_category_count"], 22)
+        self.assertEqual(annexure["commissioner_land_records_office_sanctioned_posts"], 110)
+        self.assertEqual(annexure["principal_revenue_commissioner_office_sanctioned_posts"], 100)
+        self.assertEqual(annexure["integrated_office_sanctioned_posts"], 210)
+        self.assertEqual(annexure["assistant_grade_iii_category"]["integrated_office_posts"], 69)
+        self.assertEqual(order["annexure_2"]["retrieval_status"], "referenced_in_main_order_not_obtained")
+        self.assertEqual(order["annexure_3"]["retrieval_status"], "referenced_in_main_order_not_obtained")
+        cadre = order["assistant_grade_iii_reconciliation"]
+        self.assertEqual(cadre["assembly_reported_sanctioned_total"], 343)
+        self.assertEqual(cadre["direct_recruitment_posts"] + cadre["promotion_posts"], 343)
+        self.assertEqual(cadre["comparability_status"], "not_reconciled_distinct_reported_scope")
+        self.assertIn("do not add", cadre["reconciliation_note"])
+
+    def test_clrm_two_prior_department_head_offices_are_historical_components(self):
+        entities = load("entities.json")
+        relationships = load("relationships.json")
+        old_ids = {"MP-HISTORICAL-OFFICE-COMMISSIONER-LAND-RECORDS","MP-HISTORICAL-OFFICE-PRINCIPAL-REVENUE-COMMISSIONER"}
+        historic = [x for x in entities if x["entity_id"] in old_ids]
+        self.assertEqual(len(historic), 2)
+        self.assertTrue(all(x["effective_to"] == "2025-10-26" for x in historic))
+        links = [x for x in relationships if x["from_entity_id"] in old_ids and x["to_entity_id"] == "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT"]
+        self.assertEqual(len(links), 2)
+        self.assertTrue(all(x["effective_from"] == "2025-10-27" for x in links))
+        current = next(x for x in entities if x["entity_id"] == "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT")
+        self.assertEqual(current["effective_from"], "2025-10-27")
 
     def test_no154_gad_followup_circular_is_transmission_not_another_schedule_amendment(self):
         sources = load("sources.json")

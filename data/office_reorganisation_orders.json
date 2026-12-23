@@ -1,0 +1,80 @@
+[
+  {
+    "order_id": "REV-CLRM-INTEGRATION-2025-10-27",
+    "order_reference": "F-3-3/2022/सात/4",
+    "order_date": "2025-10-27",
+    "effective_from": "2025-10-27",
+    "issuer": "Revenue Department, Government of Madhya Pradesh",
+    "cabinet_approval_date": "2025-06-03",
+    "cabinet_item_reference": "Item No.01 as recited in the order",
+    "predecessor_office_entity_ids": [
+      "MP-HISTORICAL-OFFICE-COMMISSIONER-LAND-RECORDS",
+      "MP-HISTORICAL-OFFICE-PRINCIPAL-REVENUE-COMMISSIONER"
+    ],
+    "integrated_office_entity_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
+    "operative_clauses": [
+      {
+        "clause": "1",
+        "effect": "Integrates Commissioner Land Records departmental-head office and Principal Revenue Commissioner departmental-head office into one CLRM departmental-head office; approves structure in Annexure 1."
+      },
+      {
+        "clause": "2",
+        "effect": "Approves posts to be surrendered due to integration, listed in Annexure 2."
+      },
+      {
+        "clause": "3",
+        "effect": "Approves post redesignations, listed in Annexure 3."
+      }
+    ],
+    "immediate_effect": true,
+    "annexure_1": {
+      "retrieval_status": "two_page_scan_read",
+      "structure_type": "regular_posts_office_structure",
+      "visible_post_category_count": 22,
+      "commissioner_land_records_office_sanctioned_posts": 110,
+      "principal_revenue_commissioner_office_sanctioned_posts": 100,
+      "integrated_office_sanctioned_posts": 210,
+      "calculated_total_method": "Sum of two pre-integration office sanctioned-post columns across 22 visible categories: 110 + 100 = 210.",
+      "assistant_grade_iii_category": {
+        "row_number": 21,
+        "designation": "लिपिक सहायक श्रेणी 3",
+        "commissioner_land_records_office_posts": 31,
+        "principal_revenue_commissioner_office_posts": 38,
+        "integrated_office_posts": 69
+      },
+      "source_page_images": [
+        "https://mppatwari.com/wp-content/uploads/2025/10/Ayukt_271025-1.jpeg",
+        "https://mppatwari.com/wp-content/uploads/2025/10/Ayukt_271025-2.jpeg"
+      ],
+      "original_government_pdf_verified": false,
+      "notes": "Two Annexure 1 regular-post structure pages observed. These are sanctioned office-structure positions, not filled employee count."
+    },
+    "annexure_2": {
+      "title": "Posts to be surrendered due to integration",
+      "retrieval_status": "referenced_in_main_order_not_obtained",
+      "contents": null
+    },
+    "annexure_3": {
+      "title": "Post redesignations due to integration",
+      "retrieval_status": "referenced_in_main_order_not_obtained",
+      "contents": null
+    },
+    "assistant_grade_iii_reconciliation": {
+      "assembly_reported_sanctioned_total": 343,
+      "direct_recruitment_posts": 257,
+      "promotion_posts": 86,
+      "assembly_as_of_month": "2025-10",
+      "roster_prepared_at": "State level",
+      "annexure_1_office_structure_row_21_total": 69,
+      "comparability_status": "not_reconciled_distinct_reported_scope",
+      "reconciliation_note": "The Assembly answer reports 343 sanctioned Assistant Grade III posts under CLRM and a State-level roster. Annexure 1 row 21 shows 69 posts in the integrated office regular-post structure. Unit/scope definitions are not reconciled; do not add or substitute."
+    },
+    "source_id": "SRC-MP-REVENUE-CLRM-INTEGRATION-2025-10-27",
+    "claim_id": "CLM-MP-REVENUE-CLRM-INTEGRATION-2025-10-27",
+    "related_cabinet_source_id": "SRC-MP-CABINET-REVENUE-RESTRUCTURE-2025-06-03",
+    "related_cabinet_claim_id": "CLM-MP-CABINET-REVENUE-RESTRUCTURE-2025-06-03",
+    "evidence_grade": "S",
+    "original_government_hosted_copy_verified": false,
+    "status": "formal_office_integration_observed_original_copy_and_annexures2_3_pending"
+  }
+]

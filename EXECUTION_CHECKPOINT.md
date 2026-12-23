@@ -334,3 +334,16 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Data: rules_schedule_amendments.json contains the No.369 row with 48 clauses; legal_function_allocation_matrix.json contains 48 normalized rows; statewide_legal_workflow_hypotheses.json contains one discovery-only hypothesis.
 - Competent signatory, internal delegation, actual workflow, forms, eOffice routing and workflow gap are unverified. AI is prohibited from deciding/granting/refusing sanction or signing/approving/dispatching.
 - Original Government Press copy/checksum remains preferred and is not independently verified.
+
+
+## Current execution checkpoint — CLRM integration recorded, 24 Dec 2026
+
+- Formal Revenue Department integration order: F-3-3/2022/सात/4, dated 27 Oct 2025, immediate effect.
+- Integrates two departmental-head offices: Commissioner Land Records and Principal Revenue Commissioner into one CLRM office.
+- September distinction: 04 Sep No.300 cancels cited 03 Sep No.299 under स्था.एक./पृ.वि.; separate 08 Sep No.299 under स्था.एक./पुलि. directs CLRM correspondence/seal naming.
+- Annexure 1: 22 regular-post categories, 110 + 100 = 210 sanctioned office-structure positions; row21 Assistant Grade III = 69.
+- Assembly Q&A 04 Dec 2025: 343 sanctioned Assistant Grade III cadre posts, 257 direct and 86 promotion, State-level roster as of Oct 2025. The 343 and Annexure 1 69 are separate, unreconciled measures.
+- Annexures 2/3 cited in main order but not obtained; no surrendered-post total or redesignation list claimed.
+- Prior office records retained as historical component entities, linked to CLRM effective 27 Oct 2025.
+- Later Gazette designation wording tracked separately by heading, operative authority and signatory.
+- Original Government-hosted signed order/checksum and complete organogram/field office chart remain pending.

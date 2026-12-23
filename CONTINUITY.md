@@ -987,3 +987,23 @@ The common change replaces a Part A item (ii) with the function: sanction of pro
 The 48 clauses are now in the No.369 entry of data/rules_schedule_amendments.json and normalised in data/legal_function_allocation_matrix.json. A separate statewide legal workflow discovery hypothesis has been added. No department is created/abolished and the authoritative department count remains null. The Schedule does not identify individual competent signatories, full internal procedure, forms, SLA, or eOffice routing. Those remain separate research tasks. Original Government Press PDF/checksum is still preferred and not independently verified.
 
 The workflow hypothesis is not a confirmed gap or approved opportunity. It prohibits AI from deciding or granting/refusing sanction, making legal-merits findings, signing, approving or dispatching. Actual SOPs, competent authorities, delegation rules and process steps must be researched separately.
+
+
+## CLRM office identity and formal integration chronology — 24 Dec 2026
+
+The Revenue Department order dated 27 Oct 2025, reference F-3-3/2022/सात/4, formally integrates the Commissioner Land Records and Principal Revenue Commissioner departmental-head offices into one departmental-head office named Office of the Commissioner, Land Resource Management. The order approves the regular-post structure in Annexure 1, a post-surrender list in Annexure 2 and post redesignations in Annexure 3; it is effective immediately and recites Cabinet Item No.01 approved 03 Jun 2025.
+
+### Distinct name/office instruments
+- 03 Jun 2025: secondary Cabinet summary reports approval for restructuring the two offices into one CLRM office, with one main and one auxiliary headquarters.
+- 26 Aug 2025: Gazette No.239 changes Revenue Department Schedule office entries; it is not the final detailed office establishment order.
+- 03 Sep 2025: Order No.299, reference स्था.एक./पृ.वि./772728/2025, is known only through next-day cancellation; original not independently obtained.
+- 04 Sep 2025: Order No.300, same पृ.वि. reference, cancels that cited 03 Sep No.299 with immediate effect.
+- 08 Sep 2025: a different No.299, reference स्था.एक./पुलि./772728/2025, directs CLRM nomenclature on Gwalior HQ correspondence and seal, effective immediately.
+- 27 Oct 2025: Revenue Department Order F-3-3/2022/सात/4 formally integrates the two departmental-head offices into CLRM and approves structure; immediate effect.
+- Later Gazettes 41/50/22/26/34/37 show mixed office-heading and operative-authority wording. Preserve header, operative authority and signatory separately. This wording alone does not create a second active office or reverse the 27 Oct order.
+- Assembly Q&A 04 Dec 2025 reports 343 sanctioned Assistant Grade III posts (257 direct, 86 promotion) and a State-level roster as of Oct 2025.
+
+### Annexure 1 and strength scope
+The two observed Annexure 1 pages show 22 regular-post categories. The two pre-integration office columns sum to 110 posts (Commissioner Land Records) and 100 posts (Principal Revenue Commissioner), totalling 210 sanctioned positions in the integrated office structure. Row 21 Assistant Grade III shows 31 + 38 = 69. This 69 is not equated to the Assembly answer's 343 sanctioned Assistant Grade III posts; the scopes are not reconciled, so do not add or substitute. Annexures 2 (posts to be surrendered) and 3 (post redesignations) are referenced but their scans were not obtained.
+
+The order and Annexure scans are reproduced by a secondary site. Original Government-hosted signed PDF/checksum remains pending. Exact auxiliary-HQ location and field-office mapping remain pending.

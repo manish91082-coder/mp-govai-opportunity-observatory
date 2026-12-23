@@ -317,3 +317,10 @@ The related GAD forwarding letter of 08 Jul 2025 is now read from its image; exa
 Gazette No.369 (30 Dec 2025) is transcribed as 48 numbered Schedule amendments across 48 department headings. The common change is BNSS Section 218 prosecution sanction against public servants; Home adds BNSS Section 217 prior permission for specified BNS offences against the State; Law and Legislative Affairs receives broader criminal-law/procedure and BNS/BNSS/BSA Schedule changes; Backward Classes/Minorities Welfare has two part-specific edits; Clause 46 is explicitly Hindi-version-only.
 
 The normalized clause matrix is data/legal_function_allocation_matrix.json. A statewide statutory workflow discovery hypothesis is recorded, not as a confirmed workflow gap. Before designing automation, obtain current SOPs, competent-authority/delegation orders, approved forms, actual eOffice routing, and anonymized aggregate process metrics. AI may assist completeness, statutory-reference suggestions and tracking in a secure approved environment, but must never decide or grant/refuse sanction, sign, approve or dispatch.
+
+
+## CLRM office identity and establishment lifecycle
+
+The 27 Oct 2025 Revenue Department order F-3-3/2022/सात/4 formally integrates the Commissioner Land Records and Principal Revenue Commissioner departmental-head offices into the single CLRM office, effective immediately. The two prior departmental-head office components are retained as historical records and linked to the current office from 27 Oct 2025. The 04 Sep No.300 cancellation and separate 08 Sep No.299 correspondence/seal order are distinct from each other and from the formal integration order.
+
+Annexure 1 shows 22 categories and 210 regular-post positions (110 + 100); Annexures 2/3 remain unobtained. Assembly Q&A separately reports 343 sanctioned Assistant Grade III posts (257 direct, 86 promotion), while Annexure 1 row21 shows 69. Do not conflate until scope definitions are reconciled. Later Gazette headings and operative authority wording remain separate fields.

@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -160,6 +160,36 @@ def main():
                     if item.get("human_approval_required") is not True or item.get("ai_signing_allowed") is not False or item.get("ai_approval_allowed") is not False or item.get("ai_dispatch_allowed") is not False: ERRORS.append("GAD eSign control must prohibit AI signing/approval/dispatch and require human approval")
                     if "Blank Note" not in " ".join(item.get("control_requirements",[])): ERRORS.append("GAD eSign control must preserve Blank Note prohibition")
                     if "Aadhaar" not in item.get("data_protection_rule","") or "OTP" not in item.get("data_protection_rule",""): ERRORS.append("GAD eSign privacy rule must prohibit Aadhaar/OTP ingestion")
+        elif name=="office_identity_timeline":
+            seen=set()
+            source_ids={x.get("source_id") for x in load("sources") or []}
+            claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
+            for i,item in enumerate(value):
+                require(item,["event_id","event_date","event_type","identity_dimension","legal_effect_summary","immediate_effect","formal_office_establishment","source_ids","claim_ids","evidence_grade","caveat"],f"office_identity_timeline[{i}]")
+                if item.get("event_id") in seen: ERRORS.append(f"office_identity_timeline[{i}]: duplicate event_id")
+                seen.add(item.get("event_id"))
+                if not item.get("source_ids") or not set(item.get("source_ids",[])).issubset(source_ids): ERRORS.append(f"office_identity_timeline[{i}]: unresolved source IDs")
+                if not item.get("claim_ids") or not set(item.get("claim_ids",[])).issubset(claim_ids): ERRORS.append(f"office_identity_timeline[{i}]: unresolved claim IDs")
+                if item.get("event_type")=="formal_department_head_office_integration_and_establishment" and (item.get("event_date")!="2025-10-27" or item.get("formal_office_establishment") is not True or item.get("immediate_effect") is not True): ERRORS.append("CLRM formal integration event must preserve 27 Oct 2025 immediate-effect status")
+                if item.get("event_type")=="cancellation_of_prior_nomenclature_order" and item.get("event_date")!="2025-09-04": ERRORS.append("CLRM No.300 cancellation event date mismatch")
+            if not any(x.get("event_type")=="formal_department_head_office_integration_and_establishment" for x in value): ERRORS.append("CLRM formal integration event missing")
+        elif name=="office_reorganisation_orders":
+            source_ids={x.get("source_id") for x in load("sources") or []}
+            claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
+            entity_ids={x.get("entity_id") for x in load("entities") or []}
+            for i,item in enumerate(value):
+                require(item,["order_id","order_reference","order_date","effective_from","issuer","predecessor_office_entity_ids","integrated_office_entity_id","operative_clauses","immediate_effect","annexure_1","annexure_2","annexure_3","source_id","claim_id","evidence_grade","status"],f"office_reorganisation_orders[{i}]")
+                if item.get("integrated_office_entity_id") not in entity_ids: ERRORS.append(f"office_reorganisation_orders[{i}]: integrated office entity unresolved")
+                if len(item.get("predecessor_office_entity_ids",[]))<2 or not set(item.get("predecessor_office_entity_ids",[])).issubset(entity_ids): ERRORS.append(f"office_reorganisation_orders[{i}]: two predecessor office entities required")
+                if item.get("source_id") not in source_ids or item.get("claim_id") not in claim_ids: ERRORS.append(f"office_reorganisation_orders[{i}]: unresolved source/claim")
+                if item.get("order_date")!="2025-10-27" or item.get("effective_from")!="2025-10-27" or item.get("immediate_effect") is not True: ERRORS.append(f"office_reorganisation_orders[{i}]: immediate-effect formation date mismatch")
+                ann=item.get("annexure_1",{})
+                if (ann.get("visible_post_category_count"),ann.get("commissioner_land_records_office_sanctioned_posts"),ann.get("principal_revenue_commissioner_office_sanctioned_posts"),ann.get("integrated_office_sanctioned_posts"))!=(22,110,100,210): ERRORS.append(f"office_reorganisation_orders[{i}]: Annexure 1 aggregate count mismatch")
+                if ann.get("assistant_grade_iii_category",{}).get("integrated_office_posts")!=69: ERRORS.append(f"office_reorganisation_orders[{i}]: Annexure 1 Assistant Grade III row mismatch")
+                if item.get("annexure_2",{}).get("retrieval_status")!="referenced_in_main_order_not_obtained" or item.get("annexure_3",{}).get("retrieval_status")!="referenced_in_main_order_not_obtained": ERRORS.append(f"office_reorganisation_orders[{i}]: Annexures 2/3 must remain pending")
+                cadre=item.get("assistant_grade_iii_reconciliation",{})
+                if (cadre.get("assembly_reported_sanctioned_total"),cadre.get("direct_recruitment_posts"),cadre.get("promotion_posts"))!=(343,257,86): ERRORS.append(f"office_reorganisation_orders[{i}]: Assembly cadre snapshot mismatch")
+                if cadre.get("comparability_status")!="not_reconciled_distinct_reported_scope": ERRORS.append(f"office_reorganisation_orders[{i}]: 69 and 343 must remain separate scopes")
         elif name=="office_schedule_history":
             seen=set()
             source_ids={x.get("source_id") for x in load("sources") or []}
@@ -176,7 +206,8 @@ def main():
                 if item.get("event_type") not in ("removed_from_schedule","added_to_schedule"): ERRORS.append(f"office_schedule_history[{i}]: invalid Schedule event type")
                 if item.get("legal_effective_from") is not None: ERRORS.append(f"office_schedule_history[{i}]: effective date must remain null pending commencement verification")
                 if item.get("abolition_status")=="not_established_by_this_schedule_amendment" and item.get("event_type")!="removed_from_schedule": ERRORS.append(f"office_schedule_history[{i}]: abolition caveat applies to removals only")
-                if item.get("successor_relationship_status")!="not_established": ERRORS.append(f"office_schedule_history[{i}]: do not infer predecessor/successor")
+                if item.get("successor_relationship_status") not in {"not_established","formally_integrated_into_combined_office_by_2025-10-27-order"}: ERRORS.append(f"office_schedule_history[{i}]: invalid successor/integration status")
+                if item.get("successor_relationship_status")=="formally_integrated_into_combined_office_by_2025-10-27-order" and (item.get("current_office_record_id")!="MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT" or item.get("integration_order_id")!="REV-CLRM-INTEGRATION-2025-10-27"): ERRORS.append(f"office_schedule_history[{i}]: formal integration must link CLRM office and integration order")
                 if item.get("current_office_record_id") is not None and item.get("current_office_record_id") not in current_office_ids: ERRORS.append(f"office_schedule_history[{i}]: current office reference unresolved")
                 if not item.get("source_ids") or not set(item.get("source_ids",[])).issubset(source_ids): ERRORS.append(f"office_schedule_history[{i}]: unresolved source IDs")
                 if not item.get("claim_ids") or not set(item.get("claim_ids",[])).issubset(claim_ids): ERRORS.append(f"office_schedule_history[{i}]: unresolved claim IDs")

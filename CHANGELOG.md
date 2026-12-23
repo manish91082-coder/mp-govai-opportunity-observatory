@@ -1,3 +1,12 @@
+## 3.7 — 24 December 2026
+- Added `office_identity_timeline.json` to record the 03 Jun Cabinet approval, 26 Aug Gazette schedule delta, distinct 03/04/08 Sep office-name instruments, 27 Oct formal integration, later Gazette wording snapshots, and Assembly cadre references.
+- Added `office_reorganisation_orders.json` for Revenue Department order F-3-3/2022/सात/4 dated 27 Oct 2025, including Annexure 1 22 categories, 110 + 100 = 210 positions and row21 Assistant Grade III = 69.
+- Preserved Annexures 2/3 as referenced but not obtained; no surrendered-post counts or redesignation list asserted.
+- Updated office-history successor states to link the two removed Schedule entries to the later formal integration order; the Gazette No.239 deletion is still not treated as abolition by itself.
+- Added two historical departmental-head office entities and effective-dated integration relationships to CLRM from 27 Oct 2025.
+- Added source/claim links for Cabinet approval, 04 Sep cancellation, distinct 08 Sep correspondence/seal order, 27 Oct formation, Assembly 343 posts and later Gazette header/operative-authority snapshots.
+- Added schemas, validators, regression tests and dashboard timeline panel. Original Government-hosted order, Annexures 2/3 and the 69-vs-343 scope reconciliation remain pending.
+
 ## 3.6 — 23 December 2026
 - Extracted the full archive-rendered Gazette No.369 text: 48 numbered Rule 2 Schedule clauses touching 48 department headings.
 - Transcribed the common BNSS Section 218 public-servant prosecution-sanction allocation plus Home Department BNSS Section 217 prior-permission and Law Department BNS/BNSS/BSA exceptions.

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Office identity timeline event",
+  "type": "object",
+  "required": [
+    "event_id",
+    "event_date",
+    "event_type",
+    "identity_dimension",
+    "legal_effect_summary",
+    "immediate_effect",
+    "formal_office_establishment",
+    "source_ids",
+    "claim_ids",
+    "evidence_grade",
+    "caveat"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "event_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "event_type": {
+      "type": "string"
+    },
+    "document_reference": {
+      "type": "string"
+    },
+    "identity_dimension": {
+      "type": "string"
+    },
+    "document_heading": {
+      "type": "string"
+    },
+    "operative_authority_text": {
+      "type": "string"
+    },
+    "signatory_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "legal_effect_summary": {
+      "type": "string"
+    },
+    "immediate_effect": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "formal_office_establishment": {
+      "type": "boolean"
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "claim_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "caveat": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

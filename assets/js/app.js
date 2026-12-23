@@ -169,6 +169,16 @@
       metric("Added to Revenue Schedule", officeScheduleHistory.filter(x => x.event_type === "added_to_schedule").length, "Full office structure remains pending")
     ].join("");
     $("#office-schedule-history-table").innerHTML = officeScheduleHistory.map(x => "<tr><td><strong>"+esc(x.office_name)+"</strong><br>"+esc(x.office_name_hi)+"</td><td>"+esc(x.schedule_serial)+" · "+esc(x.event_type)+"</td><td>"+esc(x.current_operational_status)+"</td><td>"+esc(x.abolition_status)+" / "+esc(x.successor_relationship_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    const officeIdentityTimeline = arr("office_identity_timeline");
+    const officeReorganisation = arr("office_reorganisation_orders")[0] || {};
+    const annexure1 = officeReorganisation.annexure_1 || {};
+    const cadre = officeReorganisation.assistant_grade_iii_reconciliation || {};
+    $("#office-identity-timeline-summary").innerHTML = [
+      metric("Formal integration order", "27 Oct 2025", "Revenue Department · immediate effect"),
+      metric("Annexure 1 office structure", annexure1.integrated_office_sanctioned_posts || "Pending", (annexure1.visible_post_category_count || "—")+" categories · "+(annexure1.commissioner_land_records_office_sanctioned_posts || "—")+" + "+(annexure1.principal_revenue_commissioner_office_sanctioned_posts || "—")),
+      metric("Assistant Grade III · separate scopes", (cadre.assembly_reported_sanctioned_total || "—")+" vs "+(annexure1.assistant_grade_iii_category?.integrated_office_posts || "—"), "Assembly cadre vs Annexure 1 office structure; not reconciled")
+    ].join("");
+    $("#office-identity-timeline-table").innerHTML = officeIdentityTimeline.map(x => "<tr><td><strong>"+esc(x.event_date)+"</strong></td><td>"+esc(x.document_reference || x.event_type)+"</td><td>"+esc(x.legal_effect_summary)+"</td><td>"+esc(x.caveat)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const legalFunctionMatrix = arr("legal_function_allocation_matrix");
     const statewideLegalHypotheses = arr("statewide_legal_workflow_hypotheses");
     $("#no369-legal-function-summary").innerHTML = [

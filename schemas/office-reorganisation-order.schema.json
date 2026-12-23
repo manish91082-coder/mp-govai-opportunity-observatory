@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Revenue Department office reorganisation order",
+  "type": "object",
+  "required": [
+    "order_id",
+    "order_reference",
+    "order_date",
+    "effective_from",
+    "issuer",
+    "predecessor_office_entity_ids",
+    "integrated_office_entity_id",
+    "operative_clauses",
+    "immediate_effect",
+    "annexure_1",
+    "annexure_2",
+    "annexure_3",
+    "source_id",
+    "claim_id",
+    "evidence_grade",
+    "status"
+  ],
+  "properties": {
+    "order_id": {
+      "type": "string"
+    },
+    "order_reference": {
+      "type": "string"
+    },
+    "order_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "effective_from": {
+      "type": "string",
+      "format": "date"
+    },
+    "issuer": {
+      "type": "string"
+    },
+    "predecessor_office_entity_ids": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "string"
+      }
+    },
+    "integrated_office_entity_id": {
+      "type": "string"
+    },
+    "operative_clauses": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object"
+      }
+    },
+    "immediate_effect": {
+      "type": "boolean"
+    },
+    "annexure_1": {
+      "type": "object"
+    },
+    "annexure_2": {
+      "type": "object"
+    },
+    "annexure_3": {
+      "type": "object"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
