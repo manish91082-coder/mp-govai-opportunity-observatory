@@ -167,7 +167,8 @@ def main():
             entity_ids={x.get("entity_id") for x in load("entities") or []}
             current_office_ids={x.get("office_id") for x in load("offices") or []}
             for i,item in enumerate(value):
-                require(item,["event_id","office_name","office_name_hi","department_entity_id","schedule_heading","schedule_section","schedule_serial","event_type","gazette_number","gazette_date","notification_number","legal_effective_from","effective_date_status","current_operational_status","abolition_status","successor_relationship_status","source_ids","claim_ids","evidence_grade"],f"office_schedule_history[{i}]")
+                require(item,["event_id","office_name","office_name_hi","department_entity_id","schedule_heading","schedule_section","schedule_serial","event_type","gazette_number","gazette_date","notification_number","effective_date_status","current_operational_status","abolition_status","successor_relationship_status","source_ids","claim_ids","evidence_grade"],f"office_schedule_history[{i}]")
+                if "legal_effective_from" not in item: ERRORS.append(f"office_schedule_history[{i}]: missing required field legal_effective_from")
                 if item.get("event_id") in seen: ERRORS.append(f"office_schedule_history[{i}]: duplicate event_id")
                 seen.add(item.get("event_id"))
                 if item.get("gazette_number")!="239" or item.get("notification_number")!="GAD-2-0003-2025-GAD-I-01(GAD)": ERRORS.append(f"office_schedule_history[{i}]: Gazette No.239 provenance mismatch")
