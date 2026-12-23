@@ -24,6 +24,20 @@ class StructureTests(unittest.TestCase):
         self.assertFalse(obs["can_be_used_as_master_department_count"])
         self.assertIsNone(registry["authoritative_master_department_count"])
 
+    def test_february_2024_allocation_rule_no30_is_separate_from_phme_merger_order(self):
+        rules = load("rules_version_register.json")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-2024-02-12-30")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-2024-02-12-30-INDEX")
+        amendment = next(x for x in rules["identified_amendments"] if x["date"] == "2024-02-12")
+        phme = next(x for x in rules["related_but_distinct_orders"] if x["date"] == "2024-02-12")
+        self.assertEqual(amendment["number"], "30")
+        self.assertEqual(amendment["source_id"], "SRC-GAD-ALLOCATION-2024-02-12-30")
+        self.assertFalse(source["enabled"])
+        self.assertFalse(claim["pdf_bytes_retrieved"])
+        self.assertEqual(phme["document_reference"], "F-1-5/2020/एक (1)")
+        self.assertNotEqual(amendment["source_id"], phme["source_ids"][0])
+        self.assertIsNone(rules["authoritative_department_count"])
+
     def test_rules_register_keeps_authoritative_count_null(self):
         rules=load("rules_version_register.json")
         self.assertIsNone(rules["authoritative_department_count"])

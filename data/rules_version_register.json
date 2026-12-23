@@ -10,13 +10,13 @@
   "identified_amendments": [
     {
       "date": "2024-02-12",
-      "number": "F-1-5/2020/एक (1)",
-      "subject": "Merger/name change relating to Public Health and Family Welfare and Medical Education; GAD reference cited in official department administrative report",
-      "text_status": "corroborated_by_department_report; original GAD circular download pending",
-      "source_ids": [
-        "SRC-GAD-PHME-MERGER-ORDER-2024",
-        "SRC-PHME-ADMIN-REPORT-2023-24"
-      ]
+      "number": "30",
+      "subject": "Business (Allocation) Rules amendment (notification number as indexed by third-party Gazette index)",
+      "text_status": "third_party_index_metadata_only; embedded Drive preview sign-in blocked; original Gazette text and schedule effects pending",
+      "source_id": "SRC-GAD-ALLOCATION-2024-02-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-2024-02-12-30-INDEX",
+      "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-12-02-2024",
+      "original_govtpress_pdf_retrieved": false
     },
     {
       "date": "2024-03-22",
@@ -70,7 +70,7 @@
   "latest_schedule_amendment_identified": "2025-12-30",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "Acquire original GAD/Gazette notification for 17 Mar 2026 Cabinet-approved amendments and confirm effective date; until then keep both changes as cabinet_approved_notification_pending.",
+  "next_action": "Retrieve primary Gazette/GAD text for the Business (Allocation) Rules amendment indexed as No.30 dated 12 Feb 2024; separately retrieve the F-1-5/2020 PHME merger order; verify 22 Mar 2024 No.110 and later amendments, then compare every substantive change to the base Schedule. Current consolidated Schedule and authoritative count remain unverified.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",
@@ -111,6 +111,19 @@
       "current_dec_2026_master_count": false,
       "source_id": "SRC-MPHC-WA-628-2025-47-DEPARTMENTS",
       "claim_id": "CLM-MPHC-47-SECRETARIAT-DEPARTMENTS-2025-05-20"
+    }
+  ],
+  "related_but_distinct_orders": [
+    {
+      "date": "2024-02-12",
+      "document_reference": "F-1-5/2020/एक (1)",
+      "subject": "Public Health and Family Welfare / Medical Education merger and name-change reference",
+      "status": "corroborated_by_department_report; original GAD circular download pending",
+      "source_ids": [
+        "SRC-GAD-PHME-MERGER-ORDER-2024",
+        "SRC-PHME-ADMIN-REPORT-2023-24"
+      ],
+      "note": "Separate from the third-party-indexed Business (Allocation) Rules amendment No.30 dated the same day. Do not merge document identities or assume identical legal scope."
     }
   ]
 }

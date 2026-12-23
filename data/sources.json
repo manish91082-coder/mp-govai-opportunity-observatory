@@ -1040,5 +1040,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
     "notes": "Use as a dated judicially recorded department-count reference. The order does not reproduce a complete 47-row Schedule and predates the 2025 Gazette No.369 and 2026 Cabinet/ministerial changes. Do not promote 47 to current master department count without the latest GAD Schedule and effective amendments."
+  },
+  {
+    "source_id": "SRC-GAD-ALLOCATION-2024-02-12-30",
+    "publisher": "IndianEmployees.com (third-party Gazette index; document preview hosted on Google Drive)",
+    "title": "Madhya Pradesh Government Business (Allocation) Rules amendment - 12 February 2024, indexed No. 30",
+    "url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-12-02-2024",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_gazette_index_metadata",
+    "scope": "The index page displays notification No. 30 dated 12 Feb 2024 and links an embedded PDF preview on Google Drive. The preview returns a sign-in page in the current web retrieval; amendment contents and original GovtPress PDF are not verified.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-23",
+    "notes": "Metadata only. Do not infer the amendment's schedule effects from the title/date. Obtain the original Gazette/official GAD notification and verify contents. Keep this allocation-rule amendment separate from the distinct GAD F-1-5/2020 Public Health/Medical Education merger reference dated 12 Feb 2024."
   }
 ]

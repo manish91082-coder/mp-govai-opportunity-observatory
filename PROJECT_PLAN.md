@@ -254,3 +254,8 @@ The OGD catalogue exposes a monthly Sub-Districts CSV resource; an exact data.go
 ## Dated judicial baseline for Phase 1 department reconciliation
 
 An official MP High Court common order delivered 20 May 2025 (Neutral Citation 2025:MPHC-IND:13414, paragraph 11) describes 47 Secretariat Departments under the Business (Allocation) Rules. This is useful dated legal-context evidence but does not reproduce the complete Schedule and is not a current Dec 2026 master count. Keep it distinct from 47 portal navigation links and other directory/audit counts. The authoritative current count remains null until the consolidated GAD Schedule and all effective amendments are reconciled.
+
+
+## GAD Rules-chain correction — February 2024
+
+The third-party GAD Rules index separately lists a Business (Allocation) Rules amendment as No.30 dated 12 Feb 2024. Its linked Google Drive preview is sign-in blocked; contents remain unverified. The PHME merger reference F-1-5/2020, also dated 12 Feb 2024, is a separate document corroborated by the department's 2023-24 report. Keep both records distinct and retrieve both primary instruments before updating the legal entity crosswalk or Schedule.

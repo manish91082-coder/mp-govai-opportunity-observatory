@@ -388,3 +388,10 @@ The OGD catalogue carries a sandbox warning in its page footer. Sources remain d
 The official Madhya Pradesh High Court, Bench at Indore, common order delivered 20 May 2025 (Neutral Citation 2025:MPHC-IND:13414; Writ Appeal No. 628 of 2025 and connected appeals) states in paragraph 11 that the State's business was allocated to 47 Secretariat Departments under the Business (Allocation) Rules. The paragraph identifies GAD at serial I and Law & Legislative Affairs at serial XXI.
 
 This is now captured as a V1 dated judicial observation, not a current master department count. The order does not append the full Schedule, predates the 30 Dec 2025 Gazette No.369 and the 2026 Cabinet/ministerial changes, and is distinct from the MP Government portal's 47 navigation links. Keep the GAD authoritative master department count null until the current consolidated Schedule and all effective amendments are reconciled. Do not merge 47 judicially described Secretariat Departments with 47 navigation links, 54 IGOD results, 55 CAG departments or 56 e-Service labels.
+
+
+## Business (Allocation) Rules chain correction — 23 December 2026
+
+The third-party GAD Rules index lists a Business (Allocation) Rules amendment dated 12 Feb 2024 with indexed notification No.30. Its embedded PDF preview on Google Drive displays a sign-in page in the current retrieval; substantive text and Schedule effects remain unverified. This is recorded as metadata only, evidence grade S.
+
+A separate GAD reference F-1-5/2020 dated 12 Feb 2024 relates to the Public Health and Family Welfare / Medical Education merger/name-change, corroborated by the official department Administrative Report 2023-24. The two same-date documents are now separate records. Do not use the PHME merger reference as the identifier for Rules amendment No.30, or infer that No.30 implemented the merger. Both original notifications remain required.

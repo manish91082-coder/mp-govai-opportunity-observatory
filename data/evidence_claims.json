@@ -1047,5 +1047,21 @@
     "review_required": true,
     "paragraph_reference": "11",
     "neutral_citation": "2025:MPHC-IND:13414"
+  },
+  {
+    "claim_id": "CLM-GAD-ALLOCATION-2024-02-12-30-INDEX",
+    "claim_text": "The IndianEmployees.com General Administration Department index lists a Madhya Pradesh Government Business (Allocation) Rules amendment dated 12 Feb 2024 with indexed notification No. 30. The page links an embedded PDF preview on Google Drive; the preview returned a sign-in page during this review, so the amendment text, Gazette publication details and Schedule effects have not been extracted. This is a third-party metadata observation only.",
+    "publisher": "IndianEmployees.com (third-party Gazette index)",
+    "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-12-02-2024",
+    "published_date": "2024-02-12",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "third_party_index_no_30_date_observed_pdf_preview_signin_content_not_retrieved",
+    "confidence": "high_for_indexed_title_date_and_number_only",
+    "scope_limit": "Does not establish substantive amendments, effective date, legal status or changes to department identity/parentage. Original GAD/Government Press notification must be retrieved. Do not conflate with the separate F-1-5/2020 PHME merger reference.",
+    "review_required": true,
+    "notification_number_as_indexed": "30",
+    "pdf_preview_url": "https://drive.google.com/file/d/1n9vC1MyctL8WtRjc7oUA0O--oBYu8oNb/preview",
+    "pdf_bytes_retrieved": false
   }
 ]

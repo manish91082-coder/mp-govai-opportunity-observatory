@@ -1,3 +1,8 @@
+## 2.5 — 23 December 2026
+- Separated the third-party-indexed Business (Allocation) Rules amendment No.30 dated 12 Feb 2024 from the same-date F-1-5/2020 PHME merger reference.
+- Recorded the No.30 PDF preview sign-in barrier and kept its text/Schedule effects unverified.
+- Added a regression test preventing same-date document conflation and preserving the authoritative department count as null.
+
 ## 2.4 — 23 December 2026
 - Added the official MP High Court 20 May 2025 common order as dated judicial evidence that paragraph 11 describes 47 Secretariat Departments.
 - Added a dated 47-department observation without promoting it to the current master count.
