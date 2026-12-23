@@ -187,7 +187,10 @@ def main():
             claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
             entity_ids={x.get("entity_id") for x in load("entities") or []}
             for i,item in enumerate(value):
-                require(item,["amendment_id","gazette_number","gazette_date","notification_number","department_entity_id","schedule_heading_hi","section_changes","effect_classification","source_id","claim_id","evidence_grade","verification_status"],f"rules_schedule_amendments[{i}]")
+                required=["amendment_id","gazette_number","gazette_date","notification_number","schedule_heading_hi","section_changes","effect_classification","source_id","claim_id","evidence_grade","verification_status"]
+                if item.get("gazette_number") != "369": required.append("department_entity_id")
+                elif "department_entity_id" not in item: ERRORS.append(f"rules_schedule_amendments[{i}]: missing required field department_entity_id (null is valid for cross-department amendment)")
+                require(item,required,f"rules_schedule_amendments[{i}]")
                 if item.get("amendment_id") in seen: ERRORS.append(f"rules_schedule_amendments[{i}]: duplicate amendment_id")
                 seen.add(item.get("amendment_id"))
                 if item.get("source_id") not in source_ids or item.get("claim_id") not in claim_ids: ERRORS.append(f"rules_schedule_amendments[{i}]: unresolved source/claim linkage")
