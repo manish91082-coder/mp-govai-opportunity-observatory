@@ -1,0 +1,126 @@
+[
+  {
+    "hypothesis_id": "HYP-MP-STATEWIDE-PUBLIC-SERVANT-PROSECUTION-SANCTION",
+    "scope_level": "statewide",
+    "title": "Cross-department public-servant prosecution sanction and prior-permission workflow discovery",
+    "legal_trigger": "Gazette No.369 dated 30 Dec 2025 amends 48 department Schedule headings. Common subject: BNSS Section 218 sanction of prosecution against public servants under Special/Other Acts. Home Department additionally receives BNSS Section 217 prior permission for specified BNS Sections 196, 197 and 299 offences against the State Government. Law and Legislative Affairs criminal law/procedure and Part B BNS/BNSS/BSA scope is also amended.",
+    "legal_basis_source_ids": [
+      "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+    ],
+    "legal_basis_claim_ids": [
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
+    ],
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO369-2025-12-30",
+    "affected_department_ids": [
+      "MP-DEPT-GAD",
+      "MP-DEPT-HOME",
+      "MP-DEPT-JAIL",
+      "MP-DEPT-FINANCE",
+      "MP-DEPT-COMMERCIAL_TAX",
+      "MP-DEPT-REVENUE",
+      "MP-DEPT-TRANSPORT",
+      "MP-DEPT-SPORTS_YOUTH",
+      "MP-DEPT-IPIP",
+      "MP-DEPT-MINERAL",
+      "MP-DEPT-AGRICULTURE",
+      "MP-DEPT-COOPERATION",
+      "MP-DEPT-LABOUR",
+      "MP-DEPT-HEALTH_MEDICAL",
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-PWD",
+      "MP-DEPT-SCHOOL_ED",
+      "MP-DEPT-LAW_LEGISLATIVE",
+      "MP-DEPT-PLANNING_STATS",
+      "MP-DEPT-PUBLIC_RELATIONS",
+      "MP-DEPT-TRIBAL_AFFAIRS",
+      "MP-DEPT-SOCIAL_JUSTICE",
+      "MP-DEPT-NARMADA_VALLEY",
+      "MP-DEPT-FOOD_CIVIL",
+      "MP-DEPT-CULTURE",
+      "MP-DEPT-WATER_RESOURCES",
+      "MP-DEPT-TOURISM",
+      "MP-DEPT-PUBLIC_HEALTH_ENG",
+      "MP-DEPT-FISHERIES",
+      "MP-DEPT-HIGHER_ED",
+      "MP-DEPT-SCI_TECH",
+      "MP-DEPT-TECH_ED_SKILL",
+      "MP-DEPT-AVIATION",
+      "MP-DEPT-WCD",
+      "MP-DEPT-COTTAGE_GRAMODYOG",
+      "MP-DEPT-BC_MINORITIES",
+      "MP-DEPT-HORTICULTURE_FP",
+      "MP-DEPT-AYUSH",
+      "MP-DEPT-NEW_RENEWABLE",
+      "MP-DEPT-PUBLIC_SERVICE_MGMT",
+      "MP-DEPT-DENOTIFIED_NOMADIC",
+      "MP-DEPT-SC_WELFARE",
+      "MP-DEPT-OVERSEAS_INDIAN",
+      "MP-DEPT-MSME",
+      "MP-DEPT-ENVIRONMENT",
+      "MP-DEPT-RELIGIOUS_TRUSTS",
+      "MP-DEPT-PUBLIC_ASSETS",
+      "MP-DEPT-ANAND"
+    ],
+    "current_process_workflow_state": "not_obtained",
+    "competent_sanctioning_authority_verified": false,
+    "internal_role_and_delegation_matrix_verified": false,
+    "statutory_forms_and_sop_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "process_steps_to_validate": [
+      "How a proposal/request for prosecution sanction is initiated and registered in each affected department.",
+      "How the alleged offence and statutory provision are classified, including the distinction between BNSS Section 218 sanction and Home Department BNSS Section 217 prior permission.",
+      "Which department, controlling authority and competent statutory signatory owns the matter for each employee/service/case category.",
+      "What documentary checks, investigation records, legal opinions and consultation with Law and Legislative Affairs are required.",
+      "How approval, rejection, reasons, statutory deadlines and communications are recorded and served.",
+      "What review, reconsideration, appeal, court-status and record-retention steps exist.",
+      "How eOffice, police/investigation agency, Law Department and departmental records systems exchange case status and documents."
+    ],
+    "candidate_ai_support": [
+      "Checklist and completeness validation before a file is routed to the authorised human officer.",
+      "Suggest likely statutory provision and relevant Schedule entry for human legal verification; never determine legal applicability.",
+      "Extract metadata, chronology and referenced documents from approved secure case files with human verification.",
+      "Track authorised deadlines, file movement and outstanding document requests.",
+      "Produce read-only status and aggregate workload reports after definitions and access are approved."
+    ],
+    "forbidden_ai_actions": [
+      "Granting or refusing prosecution sanction or BNSS Section 217 prior permission.",
+      "Making findings on guilt, merits, evidence sufficiency, public interest or legal validity.",
+      "Signing, authenticating, approving, issuing or dispatching any statutory order.",
+      "Replacing the designated authority, government counsel or statutory legal opinion."
+    ],
+    "human_decision_requirements": "The competent statutory authority and authorised human officers retain all legal judgment, grant/refusal, reasons, approval, signature and dispatch. The Business (Allocation) Schedule alone does not identify the individual competent signatory or full delegation matrix; these must be established from separate statutes, service/disciplinary rules, delegation orders and departmental SOPs.",
+    "security_and_privacy_requirements": [
+      "Use only an authorised government secure environment; do not put case records into public AI assistants or public datasets.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit trail and retention/records-management rules.",
+      "Keep public observatory data limited to Gazette references, Schedule functions and non-personal aggregate workflow metrics.",
+      "Do not store employee, accused, witness, complainant, investigation or confidential case details in this discovery dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current departmental SOPs, statutory delegation orders and competent-authority matrices.",
+      "Approved blank forms/checklists, file movement stages and case-status definitions.",
+      "Anonymised aggregate case counts by statutory section, department, stage and time period.",
+      "Authorised processing time, backlog, returned-for-completion and decision-timeline aggregates.",
+      "Current eOffice routing/configuration and integration boundaries for relevant departments, Home/Police and Law and Legislative Affairs."
+    ],
+    "candidate_metrics": [
+      "proposal completeness rate",
+      "time from receipt to competent-authority routing",
+      "time in each authorised stage",
+      "return-for-documentation rate",
+      "overdue pending-case count",
+      "interdepartmental handoff time"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "rejection_conditions": [
+      "Current secure eOffice/workflow already provides complete routing, checklist and lifecycle tracking with acceptable performance.",
+      "No measurable process delay, completeness problem or avoidable rework is evidenced by approved aggregates.",
+      "No lawful basis or secure access route exists for the proposed data processing."
+    ],
+    "duplicate_check_required": true,
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain department-wise SOPs, competent authority and delegation orders, approved forms and eOffice workflow maps before drafting a solution. Keep Section 217 and Section 218 pathways distinct."
+  }
+]

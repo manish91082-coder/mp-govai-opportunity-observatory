@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "No.369 cross-department legal function allocation matrix row",
+  "type": "object",
+  "required": [
+    "matrix_row_id",
+    "gazette_number",
+    "gazette_date",
+    "clause_number",
+    "department_schedule_heading",
+    "department_candidate_id",
+    "schedule_entry_reference",
+    "common_bnss_218_sanction_replacement",
+    "source_id",
+    "claim_id",
+    "workflow_steps_verified",
+    "competent_signatory_verified"
+  ],
+  "properties": {
+    "matrix_row_id": {
+      "type": "string"
+    },
+    "gazette_number": {
+      "const": "369"
+    },
+    "gazette_date": {
+      "const": "2025-12-30"
+    },
+    "clause_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 48
+    },
+    "department_schedule_heading": {
+      "type": "string"
+    },
+    "department_candidate_id": {
+      "type": "string"
+    },
+    "schedule_entry_reference": {
+      "type": "string"
+    },
+    "common_bnss_218_sanction_replacement": {
+      "const": true
+    },
+    "replacement_subject_en": {
+      "type": "string"
+    },
+    "statutory_reference": {
+      "type": "string"
+    },
+    "special_functions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "language_scope": {
+      "type": "string"
+    },
+    "clause_note": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "workflow_steps_verified": {
+      "const": false
+    },
+    "competent_signatory_verified": {
+      "const": false
+    }
+  },
+  "additionalProperties": true
+}

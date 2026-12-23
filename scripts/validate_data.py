@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -191,7 +191,8 @@ def main():
                 if item.get("amendment_id") in seen: ERRORS.append(f"rules_schedule_amendments[{i}]: duplicate amendment_id")
                 seen.add(item.get("amendment_id"))
                 if item.get("source_id") not in source_ids or item.get("claim_id") not in claim_ids: ERRORS.append(f"rules_schedule_amendments[{i}]: unresolved source/claim linkage")
-                if item.get("department_entity_id") not in entity_ids: ERRORS.append(f"rules_schedule_amendments[{i}]: department entity must exist")
+                if item.get("gazette_number") != "369" and item.get("department_entity_id") not in entity_ids: ERRORS.append(f"rules_schedule_amendments[{i}]: department entity must exist")
+                if item.get("gazette_number") == "369" and item.get("department_entity_id") is not None: ERRORS.append("No.369 must remain a cross-department Schedule amendment, not a single department")
                 if item.get("gazette_number")=="239":
                     if item.get("notification_number")!="GAD-2-0003-2025-GAD-I-01(GAD)": ERRORS.append("No.239 notification reference mismatch")
                     if not item.get("complete_operative_text_visible_on_observed_page"): ERRORS.append("No.239 observed operative page should be marked complete")
@@ -211,6 +212,40 @@ def main():
                     if item.get("notification_number")!="GAD/2/0021/2024/GAD-I-01(GAD)": ERRORS.append("No.154 notification reference mismatch")
                     if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.154 complete extent must remain unverified")
                     if len(item.get("section_changes",[])[0].get("policy_subjects_observed",[]))!=8: ERRORS.append("No.154 must retain eight observed Finance policy subjects")
+        elif name=="legal_function_allocation_matrix":
+            seen=set()
+            department_ids={x.get("entity_id") for x in load("departments") or []}
+            entity_ids={x.get("entity_id") for x in load("entities") or []}
+            source_ids={x.get("source_id") for x in load("sources") or []}
+            claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
+            for i,item in enumerate(value):
+                require(item,["matrix_row_id","gazette_number","gazette_date","clause_number","department_schedule_heading","department_candidate_id","schedule_entry_reference","common_bnss_218_sanction_replacement","source_id","claim_id"],f"legal_function_allocation_matrix[{i}]")
+                if item.get("matrix_row_id") in seen: ERRORS.append(f"legal_function_allocation_matrix[{i}]: duplicate matrix_row_id")
+                seen.add(item.get("matrix_row_id"))
+                if item.get("department_candidate_id") not in department_ids and item.get("department_candidate_id") not in entity_ids: ERRORS.append(f"legal_function_allocation_matrix[{i}]: department candidate ID missing")
+                if item.get("source_id") not in source_ids or item.get("claim_id") not in claim_ids: ERRORS.append(f"legal_function_allocation_matrix[{i}]: unresolved source/claim")
+            if len(value)!=48 or {x.get("clause_number") for x in value}!=set(range(1,49)): ERRORS.append("No.369 legal function matrix must contain exactly 48 unique numbered clauses")
+            home=next((x for x in value if x.get("clause_number")==2),{})
+            law=next((x for x in value if x.get("clause_number")==18),{})
+            if not any("Section 217" in str(x) for x in home.get("special_functions",[])): ERRORS.append("No.369 Home clause must preserve BNSS Section 217 prior permission pathway")
+            if len(law.get("special_functions",[]))<5: ERRORS.append("No.369 Law Department clause must preserve multi-part BNS/BNSS/BSA changes")
+            if next((x for x in value if x.get("clause_number")==46),{}).get("language_scope")!="Hindi version only, as explicitly stated in the English Gazette rendering": ERRORS.append("No.369 clause 46 must retain Hindi-version-only caveat")
+        elif name=="statewide_legal_workflow_hypotheses":
+            seen=set()
+            source_ids={x.get("source_id") for x in load("sources") or []}
+            claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
+            matrix_ids={x.get("amendment_id") for x in load("rules_schedule_amendments") or []}
+            for i,item in enumerate(value):
+                require(item,["hypothesis_id","scope_level","title","legal_trigger","legal_basis_source_ids","legal_basis_claim_ids","schedule_matrix_id","affected_department_ids","current_process_workflow_state","competent_sanctioning_authority_verified","internal_role_and_delegation_matrix_verified","workflow_gap_confirmed","status","process_steps_to_validate","candidate_ai_support","forbidden_ai_actions","human_decision_requirements","security_and_privacy_requirements","data_requirements_for_validation","verification_status"],f"statewide_legal_workflow_hypotheses[{i}]")
+                if item.get("hypothesis_id") in seen: ERRORS.append(f"statewide_legal_workflow_hypotheses[{i}]: duplicate hypothesis_id")
+                seen.add(item.get("hypothesis_id"))
+                if item.get("scope_level")!="statewide" or item.get("current_process_workflow_state")!="not_obtained": ERRORS.append("Statewide legal workflow must remain discovery scope until actual workflow is acquired")
+                if item.get("competent_sanctioning_authority_verified") is not False or item.get("internal_role_and_delegation_matrix_verified") is not False: ERRORS.append("Do not infer competent signatory or delegation from Schedule alone")
+                if item.get("workflow_gap_confirmed") is not False or item.get("status")!="discovery_hypothesis_only": ERRORS.append("Workflow gap must remain unconfirmed")
+                if item.get("schedule_matrix_id") not in matrix_ids: ERRORS.append("Statewide legal workflow must link to its Schedule amendment matrix")
+                if any(x not in source_ids for x in item.get("legal_basis_source_ids",[])) or any(x not in claim_ids for x in item.get("legal_basis_claim_ids",[])): ERRORS.append("Statewide legal workflow source/claim linkage missing")
+                forbidden=" ".join(item.get("forbidden_ai_actions",[])).lower()
+                if "sanction" not in forbidden or "signing" not in forbidden or "approving" not in forbidden: ERRORS.append("Human statutory decision and signing boundary must remain explicit")
         elif name=="ministerial_portfolio_assignments":
             seen=set()
             source_ids={x.get("source_id") for x in load("sources") or []}

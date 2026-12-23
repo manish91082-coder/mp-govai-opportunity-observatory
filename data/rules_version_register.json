@@ -97,8 +97,18 @@
       "date": "2025-12-30",
       "number": "369",
       "subject": "Amendment to Business (Allocation) Rules Schedule",
-      "text_status": "Gazette No.369 PDF opened; original Government Press hosting should still be preferred",
-      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      "text_status": "complete archive-rendered Gazette text reviewed; all 48 numbered Schedule amendment clauses transcribed into a cross-department matrix; original Government Press PDF/checksum not independently verified",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "notification_number": "GAD/2/0012/2024/GAD-1-01(GAD)",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "archive_pdf_text_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2025-12-30.369.Extraordinary/pdf/",
+      "archive_pdf_text_retrieved": true,
+      "archive_extracted_line_count": 528,
+      "printed_page_span": "737; 738(1)–738(26)",
+      "numbered_schedule_amendment_clauses": 48,
+      "department_schedule_headings_touched": 48,
+      "complete_schedule_amendment_text_reviewed": true,
+      "original_govtpress_pdf_retrieved": false
     },
     {
       "date": "2026-06-12",

@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Statewide statutory workflow discovery hypothesis",
+  "type": "object",
+  "required": [
+    "hypothesis_id",
+    "scope_level",
+    "title",
+    "legal_trigger",
+    "legal_basis_source_ids",
+    "legal_basis_claim_ids",
+    "schedule_matrix_id",
+    "affected_department_ids",
+    "current_process_workflow_state",
+    "competent_sanctioning_authority_verified",
+    "internal_role_and_delegation_matrix_verified",
+    "workflow_gap_confirmed",
+    "status",
+    "process_steps_to_validate",
+    "candidate_ai_support",
+    "forbidden_ai_actions",
+    "human_decision_requirements",
+    "security_and_privacy_requirements",
+    "data_requirements_for_validation",
+    "verification_status"
+  ],
+  "properties": {
+    "hypothesis_id": {
+      "type": "string"
+    },
+    "scope_level": {
+      "const": "statewide"
+    },
+    "title": {
+      "type": "string"
+    },
+    "legal_trigger": {
+      "type": "string"
+    },
+    "legal_basis_source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "legal_basis_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "schedule_matrix_id": {
+      "type": "string"
+    },
+    "affected_department_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "current_process_workflow_state": {
+      "const": "not_obtained"
+    },
+    "competent_sanctioning_authority_verified": {
+      "const": false
+    },
+    "internal_role_and_delegation_matrix_verified": {
+      "const": false
+    },
+    "statutory_forms_and_sop_verified": {
+      "const": false
+    },
+    "workflow_gap_confirmed": {
+      "const": false
+    },
+    "status": {
+      "const": "discovery_hypothesis_only"
+    },
+    "process_steps_to_validate": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "candidate_ai_support": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "forbidden_ai_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "human_decision_requirements": {
+      "type": "string"
+    },
+    "security_and_privacy_requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "data_requirements_for_validation": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "candidate_metrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "baseline_status": {
+      "type": "string"
+    },
+    "benefit_and_cost_status": {
+      "type": "string"
+    },
+    "procurement_route": {
+      "type": "string"
+    },
+    "rejection_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "duplicate_check_required": {
+      "const": true
+    },
+    "verification_status": {
+      "const": "not_verified"
+    },
+    "next_research_action": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

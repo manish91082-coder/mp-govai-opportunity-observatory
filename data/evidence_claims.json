@@ -1432,5 +1432,35 @@
     "pdf_bytes_retrieved": false,
     "related_gazette_number": "154",
     "related_gazette_date": "2026-06-12"
+  },
+  {
+    "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+    "claim_text": "The complete archive-rendered text of Madhya Pradesh Gazette No.369, Bhopal, 30 Dec 2025, notification GAD/2/0012/2024/GAD-1-01(GAD), issued under Article 166(2) and (3), amends Rule 2 Schedule through 48 numbered clauses affecting 48 department Schedule headings. Across the listed departments, Part A item (ii) is generally replaced with 'Sanction of prosecution against public servants under Section 218 of the Bharatiya Nagarik Suraksha Sanhita, 2023 and Special/Other Acts'. Clause 2 additionally assigns Home Department prior permission under BNSS Section 217 for prosecution concerning BNS Sections 196, 197 and 299 offences/criminal conspiracy against the State Government, alongside Home General and Police BNSS Section 218 entries. Clause 18 revises Law and Legislative Affairs' Legal Advice Wing allocation: criminal law includes BNS 2023; criminal procedure includes BNSS 2023 except the specified BNSS Section 217 prior-permission category and probation of offenders; it also updates the BNSS Section 218 item and Part B references to BNSS, BSA and BNS. Clause 36 changes both Backward Classes Welfare and Minorities Welfare parts. Clause 46 is expressly stated to be in the Hindi version and concerns Religious Trusts and Endowments. This is a cross-department allocation-of-business Schedule amendment, not a department-creation/abolition notification. The Gazette allocates subject-matter responsibility; it does not identify every operational signatory, end-to-end workflow step, SLA, form or digital system. No separate commencement clause is visible.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh / Madhya Pradesh Gazette; complete archival PDF text reproduced by Servants of Knowledge eGazette archive",
+    "source_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2025-12-30.369.Extraordinary/pdf/",
+    "published_date": "2025-12-30",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "complete_gazette_archive_text_extracted_48_schedule_amendment_clauses",
+    "confidence": "high_for_complete_archive_rendered_gazette_text_and_48_clause_schedule_changes; original_Government_Press_PDF_not_directly_checksum_verified",
+    "scope_limit": "The Gazette allocates subject matter within the Schedule. It does not prove the individual competent signatory for every matter, internal service/approval matrix, process forms or current eOffice workflows. Those require separate statutes, office orders, delegation rules, departmental SOPs and system verification. No department creation/abolition/count change inferred. No separate commencement clause is visible; no legal_effective_from date asserted.",
+    "review_required": true,
+    "notification_number": "GAD/2/0012/2024/GAD-1-01(GAD)",
+    "article_basis": "Article 166(2) and (3)",
+    "gazette_number": "369",
+    "numbered_amendment_clauses": 48,
+    "schedule_department_headings_touched": 48,
+    "printed_page_span": "737; 738(1)–738(26)",
+    "archive_extracted_line_count": 528,
+    "archive_pdf_text_retrieved": true,
+    "original_government_press_pdf_verified": false,
+    "sha256": null,
+    "common_function": "BNSS Section 218 prosecution sanction for public servants under Special/Other Acts",
+    "special_functions_observed": [
+      "Home Department BNSS Section 217 prior permission for specified BNS 196/197/299 offences against the State",
+      "Law and Legislative Affairs criminal law/procedure allocation and Part B references to BNSS, BSA and BNS",
+      "Clause 36 updates Backward Classes Welfare and Minorities Welfare subparts",
+      "Clause 46 is explicitly in the Hindi version"
+    ]
   }
 ]

@@ -34,7 +34,10 @@
       "type": "string"
     },
     "department_entity_id": {
-      "type": "string"
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "schedule_heading_hi": {
       "type": "string"
@@ -115,6 +118,30 @@
     },
     "notes": {
       "type": "string"
+    },
+    "scope_level": {
+      "type": "string"
+    },
+    "affected_department_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "clauses": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "numbered_schedule_amendment_clauses": {
+      "type": "integer"
+    },
+    "department_schedule_headings_touched": {
+      "type": "integer"
+    },
+    "complete_schedule_amendment_text_reviewed": {
+      "type": "boolean"
     }
   },
   "additionalProperties": true
