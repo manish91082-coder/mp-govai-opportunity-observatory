@@ -145,6 +145,7 @@ def main():
             seen=set()
             for i,item in enumerate(value):
                 require(item,["observation_id","district_candidate_id","department_or_function","role_family","responsibility","source_id","source_claim_id","source_snapshot_date","role_status","current_assignment","personal_data_stored"],f"historical_role_structure_observations[{i}]")
+                if "workforce_strength" not in item or item.get("workforce_strength") is not None: ERRORS.append(f"historical_role_structure_observations[{i}]: workforce_strength must be explicitly present as null when no sourced workforce count is available")
                 if item.get("observation_id") in seen: ERRORS.append(f"historical_role_structure_observations[{i}]: duplicate observation id")
                 seen.add(item.get("observation_id"))
                 if item.get("current_assignment")!="not_verified" or item.get("workforce_strength") is not None or item.get("personal_data_stored") is not False: ERRORS.append(f"historical_role_structure_observations[{i}]: keep historical role only, no workforce or personal data")
