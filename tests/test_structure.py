@@ -12,6 +12,18 @@ class StructureTests(unittest.TestCase):
             with self.subTest(file=path.name): json.loads(path.read_text(encoding="utf-8"))
     def test_no_enabled_unreviewed_sources(self):
         self.assertTrue(all(not s.get("enabled") or s.get("terms_review_status")=="approved" for s in load("sources.json")))
+    def test_mphc_47_secretariat_department_count_is_dated_not_current_master(self):
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-MPHC-WA-628-2025-47-DEPARTMENTS")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-MPHC-47-SECRETARIAT-DEPARTMENTS-2025-05-20")
+        obs = next(x for x in load("directory_observations.json") if x["observation_id"] == "OBS-MPHC-47-SECRETARIAT-2025")
+        registry = load("registry_reconciliation.json")
+        self.assertFalse(source["enabled"])
+        self.assertEqual(claim["published_date"], "2025-05-20")
+        self.assertEqual(claim["paragraph_reference"], "11")
+        self.assertEqual(obs["observed_value"], 47)
+        self.assertFalse(obs["can_be_used_as_master_department_count"])
+        self.assertIsNone(registry["authoritative_master_department_count"])
+
     def test_rules_register_keeps_authoritative_count_null(self):
         rules=load("rules_version_register.json")
         self.assertIsNone(rules["authoritative_department_count"])

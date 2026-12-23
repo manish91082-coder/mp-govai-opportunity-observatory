@@ -381,3 +381,10 @@ The OGD catalogue carries a sandbox warning in its page footer. Sources remain d
 3. Reconcile those coded units to current MP Revenue Department RI Circle, Patwari Halka and village registers, while preserving historical Gazette transfers as a distinct time-bounded layer.
 4. Independently retrieve the original Government Press MP Gazette PDF for No.52 Part I / 28 Dec 2018 / notification F-1-49/2018/VII/6. No direct original-PDF URL has yet been verified; do not use a guessed filename or mirror PDF as primary evidence.
 5. Continue Phase 1 GAD/master institution reconciliation in parallel; geography is a supporting backbone, not a replacement for the full institution/workflow/IT/procurement intelligence goal.
+
+
+## Dated judicial reference for Secretariat department count — 23 December 2026
+
+The official Madhya Pradesh High Court, Bench at Indore, common order delivered 20 May 2025 (Neutral Citation 2025:MPHC-IND:13414; Writ Appeal No. 628 of 2025 and connected appeals) states in paragraph 11 that the State's business was allocated to 47 Secretariat Departments under the Business (Allocation) Rules. The paragraph identifies GAD at serial I and Law & Legislative Affairs at serial XXI.
+
+This is now captured as a V1 dated judicial observation, not a current master department count. The order does not append the full Schedule, predates the 30 Dec 2025 Gazette No.369 and the 2026 Cabinet/ministerial changes, and is distinct from the MP Government portal's 47 navigation links. Keep the GAD authoritative master department count null until the current consolidated Schedule and all effective amendments are reconciled. Do not merge 47 judicially described Secretariat Departments with 47 navigation links, 54 IGOD results, 55 CAG departments or 56 e-Service labels.

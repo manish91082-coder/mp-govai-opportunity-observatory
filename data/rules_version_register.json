@@ -97,5 +97,20 @@
       "effective_from": null,
       "note": "This concerns allocation/administration of the Rules. It does not establish that every tender issuer/department has moved to Finance."
     }
+  ],
+  "dated_judicial_references": [
+    {
+      "date": "2025-05-20",
+      "court": "High Court of Madhya Pradesh, Bench at Indore",
+      "case_reference": "WA-628-2025 and connected appeals",
+      "neutral_citation": "2025:MPHC-IND:13414",
+      "paragraph": "11",
+      "department_count_described": 47,
+      "meaning": "Secretariat Departments under Business (Allocation) Rules, as described in the judicial order",
+      "full_schedule_reproduced": false,
+      "current_dec_2026_master_count": false,
+      "source_id": "SRC-MPHC-WA-628-2025-47-DEPARTMENTS",
+      "claim_id": "CLM-MPHC-47-SECRETARIAT-DEPARTMENTS-2025-05-20"
+    }
   ]
 }

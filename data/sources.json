@@ -1025,5 +1025,20 @@
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
     "notes": "URL discovery is a lead only. The linking third-party page identifies the destination as the original OGD dataset file, but primary file retrieval and checksum/schema validation remain mandatory before ingestion. No LGD codes are imported from third-party content."
+  },
+  {
+    "source_id": "SRC-MPHC-WA-628-2025-47-DEPARTMENTS",
+    "publisher": "High Court of Madhya Pradesh, Bench at Indore",
+    "title": "Common order in Writ Appeal No. 628 of 2025 and connected appeals, delivered 20 May 2025",
+    "url": "https://mphc.gov.in/upload/indore/MPHCIND/2025/WA/629/WA_629_2025_FinalOrder_20-05-2025.pdf",
+    "host": "mphc.gov.in",
+    "source_type": "official_judicial_order",
+    "scope": "Paragraph 11 states that the business of the State was allocated to 47 Secretariat Departments under the Madhya Pradesh Government Business (Allocation) Rules; it identifies GAD at serial I and Law & Legislative Affairs at serial XXI. Dated judicial description, not the full Rules Schedule or a current December 2026 count.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Use as a dated judicially recorded department-count reference. The order does not reproduce a complete 47-row Schedule and predates the 2025 Gazette No.369 and 2026 Cabinet/ministerial changes. Do not promote 47 to current master department count without the latest GAD Schedule and effective amendments."
   }
 ]

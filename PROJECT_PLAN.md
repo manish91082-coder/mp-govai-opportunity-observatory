@@ -249,3 +249,8 @@ The Git repository currently contains the source-watch and validation workflows.
 ## LGD bulk-access execution note — 23 December 2026
 
 The OGD catalogue exposes a monthly Sub-Districts CSV resource; an exact data.gov.in file URL has been identified through a secondary download-link path. The file has not been retrieved in this execution environment, so no records or LGD codes have been imported. A Generate API Key control is visible on the API details page. The access route is a lead, not an accepted data feed. Acceptance remains: authorised retrieval, validated file response and schema, SHA-256, date/version, duplicate/uniqueness checks, then exact Indore code match. Do not import third-party mirror samples.
+
+
+## Dated judicial baseline for Phase 1 department reconciliation
+
+An official MP High Court common order delivered 20 May 2025 (Neutral Citation 2025:MPHC-IND:13414, paragraph 11) describes 47 Secretariat Departments under the Business (Allocation) Rules. This is useful dated legal-context evidence but does not reproduce the complete Schedule and is not a current Dec 2026 master count. Keep it distinct from 47 portal navigation links and other directory/audit counts. The authoritative current count remains null until the consolidated GAD Schedule and all effective amendments are reconciled.

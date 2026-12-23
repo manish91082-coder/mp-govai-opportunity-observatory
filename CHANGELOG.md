@@ -1,3 +1,9 @@
+## 2.4 — 23 December 2026
+- Added the official MP High Court 20 May 2025 common order as dated judicial evidence that paragraph 11 describes 47 Secretariat Departments.
+- Added a dated 47-department observation without promoting it to the current master count.
+- Reconciled stale Indore registry-reconciliation statements: the ten-name operational candidate roster is best-supported, historical five-count pages are retained as old snapshots, and legal confirmation remains null.
+- Added regression coverage distinguishing the judicial 47 reference from the current master department count.
+
 ## 2.3 — 23 December 2026
 - Corrected stale plan/checkpoint language that still described five Indore Revenue Tehsils as the latest official count.
 - Distinguished historical five-count snapshots from the ten-name best-supported operational candidate roster, corroborated by Gazette transcription, 2026 officer directory and LGD-source IGOD listing.

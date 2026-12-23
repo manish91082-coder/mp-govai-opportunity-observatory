@@ -1032,5 +1032,20 @@
     "checksum": null,
     "schema_validated": false,
     "imported_records": 0
+  },
+  {
+    "claim_id": "CLM-MPHC-47-SECRETARIAT-DEPARTMENTS-2025-05-20",
+    "claim_text": "Paragraph 11 of the Madhya Pradesh High Court, Bench at Indore, common order delivered on 20 May 2025 (Neutral Citation 2025:MPHC-IND:13414; Writ Appeal No. 628 of 2025 and connected appeals) states that the business of the State was allocated to 47 Secretariat Departments under the Madhya Pradesh Government Business (Allocation) Rules. The paragraph identifies General Administration Department at serial No. I and Law & Legislative Affairs at serial No. XXI. This is a dated judicial description; the order does not append the full 47-row Schedule and does not establish the current December 2026 department count after later amendments.",
+    "publisher": "High Court of Madhya Pradesh, Bench at Indore",
+    "source_url": "https://mphc.gov.in/upload/indore/MPHCIND/2025/WA/629/WA_629_2025_FinalOrder_20-05-2025.pdf",
+    "published_date": "2025-05-20",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_high_court_order_reproduced_dated_47_secretariat_department_statement",
+    "confidence": "high_for_the_text_of_paragraph_11",
+    "scope_limit": "Use only as a dated judicial reference to 47 Secretariat Departments as described in the order delivered 20 May 2025. Not a complete department list, not a consolidated Rules Schedule and not proof of the current December 2026 department count.",
+    "review_required": true,
+    "paragraph_reference": "11",
+    "neutral_citation": "2025:MPHC-IND:13414"
   }
 ]

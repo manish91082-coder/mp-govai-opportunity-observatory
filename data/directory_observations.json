@@ -49,5 +49,15 @@
     "interpretation": "curated portal navigation grouped under nine sectors",
     "can_be_used_as_master_department_count": false,
     "evidence_id": "CLM-MPGOV-NAV-47-20261223"
+  },
+  {
+    "observation_id": "OBS-MPHC-47-SECRETARIAT-2025",
+    "source_id": "SRC-MPHC-WA-628-2025-47-DEPARTMENTS",
+    "observed_value": 47,
+    "unit": "Secretariat Departments described in an MP High Court order",
+    "as_of_date": "2025-05-20",
+    "interpretation": "Dated judicial description of the Business (Allocation) Rules at the time of the order; the 47-row Schedule is not reproduced and this is not the current Dec 2026 master count.",
+    "can_be_used_as_master_department_count": false,
+    "evidence_id": "CLM-MPHC-47-SECRETARIAT-DEPARTMENTS-2025-05-20"
   }
 ]
