@@ -144,7 +144,7 @@ def main():
         elif name=="historical_role_structure_observations":
             seen=set()
             for i,item in enumerate(value):
-                require(item,["observation_id","district_candidate_id","department_or_function","role_family","responsibility","source_id","source_claim_id","source_snapshot_date","role_status","current_assignment","workforce_strength","personal_data_stored"],f"historical_role_structure_observations[{i}]")
+                require(item,["observation_id","district_candidate_id","department_or_function","role_family","responsibility","source_id","source_claim_id","source_snapshot_date","role_status","current_assignment","personal_data_stored"],f"historical_role_structure_observations[{i}]")
                 if item.get("observation_id") in seen: ERRORS.append(f"historical_role_structure_observations[{i}]: duplicate observation id")
                 seen.add(item.get("observation_id"))
                 if item.get("current_assignment")!="not_verified" or item.get("workforce_strength") is not None or item.get("personal_data_stored") is not False: ERRORS.append(f"historical_role_structure_observations[{i}]: keep historical role only, no workforce or personal data")
