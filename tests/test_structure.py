@@ -384,7 +384,7 @@ class StructureTests(unittest.TestCase):
         related = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0012/2024")
         observation = next(x for x in rows if x["observation_id"] == "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19")
         self.assertEqual(amendment["source_id"], "SRC-GAD-ALLOCATION-20250619-157")
-        self.assertIn("State-wide", source["scope"])
+        self.assertIn("Madhya Pradesh Government Business (Allocation) Rules", source["scope"])
         self.assertEqual(claim["verification_status"], "third_party_index_no157_date_title_observed_content_not_retrieved")
         self.assertFalse(claim["pdf_bytes_retrieved"])
         self.assertIn("Gazette No.157", related["note"])
