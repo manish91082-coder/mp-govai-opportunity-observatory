@@ -972,3 +972,18 @@ The visible subsection (अ), policy matters, lists 11 subjects:
 Only page 313 is observed; the scan has no visible closing signature. The continuation/remaining entries, total document extent, commencement date and original Government Press PDF/hash remain pending. Parliamentary Affairs Department is added as a canonical department candidate with a schedule-heading evidence link, but full current GAD reconciliation and department count remain pending.
 
 The one-page GAD circular dated 08 Jul 2025 carries exact reference GAD/2/0012/2024-GAD-1-01(GAD). It is addressed to the Under Secretary, Parliamentary Affairs Department and forwards the 19 Jun Gazette notification for necessary action; a copy to GAD Establishment asks for website upload. This is a related forwarding/publication instruction, not a separate Schedule amendment; the upload/compliance is not confirmed.
+
+
+## Gazette No.369 full text / 48-clause cross-department matrix — 23 Dec 2026
+
+The complete archive-rendered PDF text for Madhya Pradesh Gazette No.369, dated 30 Dec 2025, has been opened and read. Notification GAD/2/0012/2024/GAD-1-01(GAD) is issued under Article 166(2) and (3), amending Rule 2 Schedule. The rendered text contains 48 numbered clauses across 48 department Schedule headings (printed pagination 737 and 738(1) through 738(26); 528 extracted lines).
+
+The common change replaces a Part A item (ii) with the function: sanction of prosecution against public servants under Section 218 of the Bharatiya Nagarik Suraksha Sanhita, 2023 and Special/Other Acts. Key additional changes:
+- Clause 2 (Home): BNSS Section 217 prior permission for offences/criminal conspiracy against the State Government under BNS Sections 196, 197 and 299, plus Section 218 entries in Home General and Police.
+- Clause 18 (Law and Legislative Affairs): Legal Advice Wing criminal law includes BNS; criminal procedure includes BNSS with specified Section 217/probation exclusions; Part B references to BNSS, BSA and BNS are updated.
+- Clause 36 changes both Backward Classes Welfare and Minorities Welfare parts.
+- Clause 46 is explicitly stated as a Hindi-version-only amendment.
+
+The 48 clauses are now in the No.369 entry of data/rules_schedule_amendments.json and normalised in data/legal_function_allocation_matrix.json. A separate statewide legal workflow discovery hypothesis has been added. No department is created/abolished and the authoritative department count remains null. The Schedule does not identify individual competent signatories, full internal procedure, forms, SLA, or eOffice routing. Those remain separate research tasks. Original Government Press PDF/checksum is still preferred and not independently verified.
+
+The workflow hypothesis is not a confirmed gap or approved opportunity. It prohibits AI from deciding or granting/refusing sanction, making legal-merits findings, signing, approving or dispatching. Actual SOPs, competent authorities, delegation rules and process steps must be researched separately.

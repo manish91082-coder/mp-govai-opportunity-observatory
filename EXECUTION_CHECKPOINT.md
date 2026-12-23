@@ -321,3 +321,16 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - GAD forwarding circular date 08 Jul 2025, exact ref GAD/2/0012/2024-GAD-1-01(GAD), sends Gazette notification for necessary action and requests website upload. Upload not confirmed.
 - Parliamentary Affairs Department added as a schedule-heading-supported canonical candidate. Full GAD master reconciliation/count remains null.
 - No157 removed from eOffice policy-control observations because it is a Business (Allocation) Rules schedule amendment, not an eOffice rollout policy.
+
+
+## Gazette No.369 cross-department matrix — latest checkpoint
+
+- Full archive-rendered Gazette No.369 / 30 Dec 2025 text read: 48 numbered Rule 2 Schedule clauses, 48 department headings, printed pages 737 and 738(1)–738(26), 528 extracted lines.
+- Common allocation: BNSS Section 218 sanction of prosecution against public servants under Special/Other Acts.
+- Home Department clause 2: additional BNSS Section 217 prior permission for BNS Sections 196/197/299 offences and conspiracy against the State, plus Section 218 entries for General and Police.
+- Law and Legislative Affairs clause 18: BNS/BNSS criminal-law/procedure scope and Part B BNS/BNSS/BSA references; Section 217/probation exclusions are explicit.
+- Clause 36 includes both Backward Classes Welfare and Minorities Welfare subparts.
+- Clause 46 is explicitly a Hindi-version-only change.
+- Data: rules_schedule_amendments.json contains the No.369 row with 48 clauses; legal_function_allocation_matrix.json contains 48 normalized rows; statewide_legal_workflow_hypotheses.json contains one discovery-only hypothesis.
+- Competent signatory, internal delegation, actual workflow, forms, eOffice routing and workflow gap are unverified. AI is prohibited from deciding/granting/refusing sanction or signing/approving/dispatching.
+- Original Government Press copy/checksum remains preferred and is not independently verified.

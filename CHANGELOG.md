@@ -1,3 +1,10 @@
+## 3.6 — 23 December 2026
+- Extracted the full archive-rendered Gazette No.369 text: 48 numbered Rule 2 Schedule clauses touching 48 department headings.
+- Transcribed the common BNSS Section 218 public-servant prosecution-sanction allocation plus Home Department BNSS Section 217 prior-permission and Law Department BNS/BNSS/BSA exceptions.
+- Preserved clause 36 Backward Classes/Minorities subparts and clause 46 Hindi-version-only caveat.
+- Added normalized legal_function_allocation_matrix.json (48 rows) and a statewide legal workflow discovery hypothesis with competent-signatory and workflow-gap status explicitly unverified.
+- Added JSON schemas, validator, regression tests and dashboard views. Original Government Press copy/checksum remains pending.
+
 ## 3.5 — 23 December 2026
 - Read Gazette No.157 page 313 image: replaces the Forty-Eight—Parliamentary Affairs Department Schedule heading/related entries; transcribed 11 visible policy matters.
 - Added No.157 as a first-page-only partial schedule amendment record; continuation, commencement and original Government Press PDF/hash remain pending.
