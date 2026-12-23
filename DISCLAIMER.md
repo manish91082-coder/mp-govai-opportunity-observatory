@@ -1,0 +1,3 @@
+# Disclaimer
+
+This is an independent research and concept prototype. It is not an official Government of Madhya Pradesh platform and is not endorsed by any government department, NIC, MPSeDC or public authority. It does not access government internal systems. It contains no employee-level personal data and does not perform approvals, signatures, payments, procurement submissions or official transactions. All proposals require departmental validation, security review, legal/procurement review and competent approvals before any implementation.
