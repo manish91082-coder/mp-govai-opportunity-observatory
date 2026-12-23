@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -24,6 +24,18 @@ def main():
                     require(item,["source_id","publisher","title","url","host","enabled","terms_review_status"],f"sources[{i}]")
                     if item.get("enabled") and item.get("terms_review_status")!="approved": ERRORS.append(f"sources[{i}] enabled before terms review approval")
         elif not isinstance(value,list): ERRORS.append(f"{name}.json must be an array")
+        elif name=="departments":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["entity_id","name","entity_type","verification_status","evidence_ids","last_reviewed_at"],f"departments[{i}]")
+                if item.get("entity_id") in seen: ERRORS.append(f"departments[{i}]: duplicate entity_id {item.get('entity_id')}")
+                seen.add(item.get("entity_id"))
+                if item.get("record_status") != "directory_candidate": ERRORS.append(f"departments[{i}]: directory entries must remain candidates until GAD reconciliation")
+                if item.get("verification_status") == "verified": ERRORS.append(f"departments[{i}]: directory-list evidence alone cannot mark a master department verified")
+        elif name=="directory_observations":
+            for i,item in enumerate(value):
+                require(item,["observation_id","source_id","observed_value","unit","as_of_date","can_be_used_as_master_department_count"],f"directory_observations[{i}]")
+                if item.get("can_be_used_as_master_department_count") is not False: ERRORS.append(f"directory_observations[{i}]: directory count cannot be marked as master roster total")
         elif name=="entities":
             seen=set()
             for i,item in enumerate(value):
@@ -44,6 +56,9 @@ def main():
                 seen.add(item.get("opportunity_id"))
     config=load("dashboard_config")
     if not isinstance(config,dict): ERRORS.append("dashboard_config.json must be an object")
+    reconciliation=load("registry_reconciliation")
+    if not isinstance(reconciliation,dict): ERRORS.append("registry_reconciliation.json must be an object")
+    elif reconciliation.get("authoritative_master_department_count") is not None: ERRORS.append("authoritative department count must remain null until GAD reconciliation completes")
     if ERRORS:
         print("VALIDATION FAILED"); [print("- "+e) for e in ERRORS]; return 1
     print(f"VALIDATION PASSED | registered sources: {len(load('sources'))} | no fabricated entity/tender/opportunity totals")

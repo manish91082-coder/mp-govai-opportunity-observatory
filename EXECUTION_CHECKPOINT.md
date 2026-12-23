@@ -1,43 +1,35 @@
 # Execution Checkpoint — 23 December 2026
 
 ## Canonical repository
-- Repository: https://github.com/manish91082-coder/mp-govai-opportunity-observatory
+- https://github.com/manish91082-coder/mp-govai-opportunity-observatory
 - Branch: main
 - Visibility: Public
-- GitHub Actions validation runs #1 through #4: completed SUCCESS.
-- Latest recorded validation at this checkpoint: run #4, on commit `446e56efd6a6b690e7ba550b0d2bf9274cd98713`.
-- See the repository Actions tab for live status of later commits.
+- Phase 0 scaffold and initial validation workflows were committed and passed. Current Actions tab is the live status source.
 
-## Phase 0 installed
-- Hindi-first responsive bilingual dashboard with executive, entity, tender, opportunity, evidence and Concept Note/Mini-DPR views.
-- Data-driven rendering using versioned JSON datasets.
-- Browser SpeechSynthesis narration with transcript fallback.
-- Department/entity, tender, source and opportunity schemas.
-- Public source register with five candidates, each disabled pending terms/robots review.
-- Python data validator, four structure tests, JavaScript syntax checks.
-- Manual-only source-watch workflow. It will not scan automatically until sources are reviewed and explicitly approved.
-- Independent prototype disclaimer, source policy and security controls.
+## Phase 1 work committed in this checkpoint
+- 56 candidate entries extracted from the MP e-Service department selector and assigned stable IDs.
+- “General Administration Department - Personnel” is explicitly classified as a non-department selector candidate pending GAD confirmation.
+- Five directory observations captured: e-Service 56 selector labels; IGOD 54 department results; IGOD 15 directorates/commissionerates; MP portal 47 visible navigation links; CAG report 55 departments in 2023 audit context.
+- Added data/registry_reconciliation.json with the authoritative master count deliberately null.
+- Added six source-linked claims and expanded public-source register to nine sources.
+- Added taxonomy reconciliation table to the executive dashboard.
+- Corrected Verified KPI so only records with verification_status=verified count as verified.
+- Added data validator rules and structural tests to keep directory candidates from being silently promoted to master records.
+- All source monitoring remains disabled/manual-only pending terms/robots review.
 
-## Verified data observations
-- IGOD department directory displayed 54 results on 23 December 2026.
-- IGOD directorates/commissionerates directory displayed 15 results on 23 December 2026.
-- These are directory-specific snapshots, not GAD-certified department totals or the total number of public institutions.
-- Entity, tender, process, system and opportunity registries remain empty pending source reconciliation and evidence verification. No data has been fabricated.
+## Important classification caveat
+These directory numbers measure different things. The e-Service selector is not a certified GAD roster. IGOD categories are a discovery taxonomy. The CAG 55 figure belongs to a report context for the year ended 31 March 2023 and has a specific tax department grouping footnote. The MP portal's 47 links are a curated sector navigation menu. Do not add, average or present them as one statewide total.
 
-## QA
-- GitHub Actions runs #1 to #4 completed successfully. The strengthened workflow checks Python data validation, four structural tests and JavaScript syntax.
-- Local dry-run of source watcher passed; all source candidates skipped because disabled/pending manual terms review.
-- No automatic official source scraping currently enabled.
+## Evidence references
+- MP e-Service department selector: https://services.mp.gov.in/eservice/departmentservice?dept=13
+- MP Government department navigation: https://mp.gov.in/department
+- IGOD departments: https://igod.gov.in/sg/MP/E003/organizations
+- IGOD directorates: https://igod.gov.in/sg/MP/E004/organizations
+- CAG Report No. 6 of 2025: https://cag.gov.in/webroot/uploads/download_audit_report/2025/Report-No-06-of-2025-MP-English---01-01-2026-signed-%281%29-0699d786b9dac85.34223218.pdf
+- 4 Dec 2026 MP Gazette No. 372 archive copy: https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2026-12-04.372.Extraordinary/ (original Government Press copy still needs direct recheck).
 
-## Dynamic model
-Static-hosted UI + versioned JSON + manually triggered GitHub source metadata scan + hash/change detection + review-only pull request + human verification + merge/redeploy. This is not real-time database synchronisation. A scan result is not a verified opportunity.
-
-## Next execution point
-1. Research current GAD organisation orders and compare with IGOD and MP e-Service taxonomies.
-2. Create stable IDs, aliases, parent-child relationships, legal status and effective dates.
-3. Attach official sources to each entity and preserve contradictions/unknowns.
-4. Keep source monitors disabled until source-by-source terms/robots review.
-5. Connect Cloudflare Pages only through account-owner authorization; static-only, no Functions/Workers/D1/R2.
-
-## Storage rule
-GitHub is the sole canonical source of truth. Update tracked documents and datasets in place. Do not create recurring ZIP exports or Library copies. ChatGPT Memory is a short continuity pointer, not a repository or file store.
+## Next actions
+1. Locate the current full GAD Business (Allocation) Rules/Schedule and amendments effective 23 Dec 2026.
+2. Separate department creation/merger/rename orders from minister portfolio assignment notifications.
+3. Reconcile entity rows and build parent-child relationships to HODs/directorates/attached/subordinate offices.
+4. Expand from department candidates to statutory bodies, corporations, PSUs, boards, authorities, commissions, missions and societies.

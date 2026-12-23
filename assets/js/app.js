@@ -4,7 +4,7 @@
   const hi = {
     overview: "कार्यकारी अवलोकन", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
-    verified: "सत्यापित रिकॉर्ड", entitiesCount: "संस्था रिकॉर्ड", tendersCount: "टेंडर रिकॉर्ड",
+    verified: "सत्यापित रिकॉर्ड", entitiesCount: "डायरेक्टरी प्रविष्टियाँ", tendersCount: "टेंडर रिकॉर्ड",
     opportunitiesCount: "अवसर रिकॉर्ड", profileCoverage: "प्रोफाइल कवरेज", recent: "हाल की गतिविधि",
     noRecords: "अभी कोई सत्यापित रिकॉर्ड उपलब्ध नहीं है।", prototype: "स्वतंत्र शोध प्रोटोटाइप",
     dataPending: "डेटा सत्यापन जारी होना बाकी है", entitySearch: "संस्था खोजें", tenderSearch: "टेंडर खोजें",
@@ -17,7 +17,7 @@
   const en = {
     overview: "Executive overview", entities: "Government entities", tenders: "Tender intelligence",
     opportunities: "Automation opportunities", evidence: "Evidence centre", studio: "Concept Note / Mini-DPR",
-    verified: "Verified records", entitiesCount: "Entity records", tendersCount: "Tender records",
+    verified: "Verified records", entitiesCount: "Directory entries", tendersCount: "Tender records",
     opportunitiesCount: "Opportunity records", profileCoverage: "Profile coverage", recent: "Recent activity",
     noRecords: "No verified records are available yet.", prototype: "Independent research prototype",
     dataPending: "Awaiting verified data", entitySearch: "Search entities", tenderSearch: "Search tenders",
@@ -46,12 +46,12 @@
 
   function renderOverview() {
     const verified = [...arr("entities"), ...arr("departments"), ...arr("opportunities"), ...arr("tenders")]
-      .filter(x => ["verified", "officially_reported"].includes(x.verification_status)).length;
+      .filter(x => x.verification_status === "verified").length;
     const sources = arr("sources");
     const enabledSources = sources.filter(x => x.enabled === true && x.terms_review_status === "approved").length;
     const lastRun = arr("scan_runs").slice(-1)[0];
     $("#overview-metrics").innerHTML = [
-      metric(t("entitiesCount"), count("entities") + count("departments"), t("dataPending")),
+      metric(t("entitiesCount"), count("departments"), state.lang === "hi" ? "e-Service entries; GAD master total नहीं" : "e-Service entries; not the GAD master total"),
       metric(t("opportunitiesCount"), count("opportunities"), t("dataPending")),
       metric(t("tendersCount"), count("tenders"), t("dataPending")),
       metric(t("verified"), verified, "V1/V2 verified or officially reported only")
@@ -63,6 +63,12 @@
       <div class="health-line"><span>${state.lang === "hi" ? "परियोजना अवस्था" : "Project state"}</span><strong>Phase 0</strong></div>`;
     $("#recent-list").innerHTML = arr("changelog").length ? arr("changelog").slice(-5).reverse().map(x => `<li>${esc(x.summary || x.event || "Update")}</li>`).join("") : `<li>${t("noRecords")}</li>`;
     $("#scope-note").textContent = t("scope");
+    renderDirectoryReconciliation();
+  }
+
+  function renderDirectoryReconciliation() {
+    const rows = arr("directory_observations");
+    $("#taxonomy-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.source_id)}</td><td><strong>${esc(x.observed_value)}</strong></td><td>${esc(x.unit)}</td><td>${esc(x.as_of_date)}</td><td><span class="badge badge-pending">No</span></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
   }
 
   function renderEntities() {

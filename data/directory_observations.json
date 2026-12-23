@@ -1,0 +1,53 @@
+[
+  {
+    "observation_id": "OBS-ESERVICE-56",
+    "source_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+    "observed_value": 56,
+    "unit": "visible department-selector labels",
+    "as_of_date": "2026-12-23",
+    "source_page_last_update": "2026-01-12",
+    "interpretation": "service directory taxonomy",
+    "can_be_used_as_master_department_count": false,
+    "evidence_id": "CLM-ESERVICE-DEPTLIST-56-20261223"
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPARTMENTS-54",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "observed_value": 54,
+    "unit": "directory search results",
+    "as_of_date": "2026-12-23",
+    "interpretation": "IGOD department listing count",
+    "can_be_used_as_master_department_count": false,
+    "evidence_id": "CLM-IGOD-MP-DEPARTMENTS-54-20261223"
+  },
+  {
+    "observation_id": "OBS-IGOD-DIRECTORATES-15",
+    "source_id": "SRC-IGOD-MP-DIRECTORATES",
+    "observed_value": 15,
+    "unit": "directory search results",
+    "as_of_date": "2026-12-23",
+    "interpretation": "IGOD directorate/commissionerate listing count",
+    "can_be_used_as_master_department_count": false,
+    "evidence_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223"
+  },
+  {
+    "observation_id": "OBS-CAG-55-AUDIT",
+    "source_id": "SRC-CAG-MP-REPORT-6-2025",
+    "observed_value": 55,
+    "unit": "departments stated in audit report",
+    "as_of_date": "2023-03-31",
+    "interpretation": "CAG report context; tax-related administrative grouping described in footnote",
+    "can_be_used_as_master_department_count": false,
+    "evidence_id": "CLM-CAG-MP-55-DEPARTMENTS-AUDIT-CONTEXT"
+  },
+  {
+    "observation_id": "OBS-MPGOV-47-NAV",
+    "source_id": "SRC-MP-GOV-DEPARTMENT-NAV",
+    "observed_value": 47,
+    "unit": "visible department navigation links",
+    "as_of_date": "2026-12-23",
+    "interpretation": "curated portal navigation grouped under nine sectors",
+    "can_be_used_as_master_department_count": false,
+    "evidence_id": "CLM-MPGOV-NAV-47-20261223"
+  }
+]

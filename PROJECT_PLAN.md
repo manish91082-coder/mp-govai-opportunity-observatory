@@ -29,3 +29,9 @@ Expand across all eligible state entities; validate processes with authorized ow
 
 ## Release gates
 Data integrity; evidence traceability; functional tests; accessibility; security and source-policy review; static build and deployment health.
+
+
+## Phase 1 execution record — 23 December 2026
+Initial directory baseline is now committed in the repository. The MP e-Service department selector contributes 56 stable-ID directory candidates, not 56 verified departments. IGOD reports 54 department directory results and 15 directorate/commissionerate results; the MP Government portal navigation shows 47 links; CAG Report No. 6 of 2025 states 55 departments in an audit context for the year ended 31 March 2023, with a specific tax-department grouping footnote. These observations are preserved separately in data/directory_observations.json and data/registry_reconciliation.json.
+
+Acceptance for Phase 1 remains incomplete until the current GAD Government Business (Allocation) Rules/Schedule and all effective amendments, department creation/merger/rename orders, and official HOD/attached-office records are reconciled. No directory count may be promoted to the master count. The e-Service label “General Administration Department - Personnel” remains a non-department selector candidate pending confirmation.

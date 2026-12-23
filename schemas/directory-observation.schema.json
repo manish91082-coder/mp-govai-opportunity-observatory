@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Official Directory Observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "source_id",
+    "observed_value",
+    "unit",
+    "as_of_date",
+    "can_be_used_as_master_department_count"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "observed_value": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unit": {
+      "type": "string"
+    },
+    "as_of_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_page_last_update": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "interpretation": {
+      "type": "string"
+    },
+    "can_be_used_as_master_department_count": {
+      "const": false
+    },
+    "evidence_id": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

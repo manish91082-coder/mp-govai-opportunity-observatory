@@ -1,0 +1,57 @@
+{
+  "status": "OPEN_NOT_RECONCILED",
+  "as_of_date": "2026-12-23",
+  "authoritative_master_department_count": null,
+  "counts_must_not_be_merged_or_averaged": true,
+  "current_observations": [
+    {
+      "observation_id": "OBS-ESERVICE-56",
+      "value": 56,
+      "unit": "visible department-selector labels",
+      "source_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+      "interpretation": "service directory taxonomy"
+    },
+    {
+      "observation_id": "OBS-IGOD-DEPARTMENTS-54",
+      "value": 54,
+      "unit": "directory search results",
+      "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+      "interpretation": "IGOD department listing count"
+    },
+    {
+      "observation_id": "OBS-IGOD-DIRECTORATES-15",
+      "value": 15,
+      "unit": "directory search results",
+      "source_id": "SRC-IGOD-MP-DIRECTORATES",
+      "interpretation": "IGOD directorate/commissionerate listing count"
+    },
+    {
+      "observation_id": "OBS-CAG-55-AUDIT",
+      "value": 55,
+      "unit": "departments stated in audit report",
+      "source_id": "SRC-CAG-MP-REPORT-6-2025",
+      "interpretation": "CAG report context; tax-related administrative grouping described in footnote"
+    },
+    {
+      "observation_id": "OBS-MPGOV-47-NAV",
+      "value": 47,
+      "unit": "visible department navigation links",
+      "source_id": "SRC-MP-GOV-DEPARTMENT-NAV",
+      "interpretation": "curated portal navigation grouped under nine sectors"
+    }
+  ],
+  "key_classification_issues": [
+    "The e-Service selector lists 56 department-related labels; General Administration Department - Personnel may be a functional unit rather than a separate department.",
+    "IGOD's 54 department results are a directory taxonomy; separate IGOD categories list attached offices, directorates, boards, PSUs, statutory bodies, academies, missions and others.",
+    "CAG's 55-department statement is in a report context for the year ended 31 March 2023. Footnote 6 groups Commercial Tax, Registration and Stamps, State Excise and GST under Commercial Tax for administrative purposes.",
+    "The MP Government portal's 47 visible department links are a curated sector-navigation menu, not the complete state administration roster.",
+    "The 4 December 2026 Gazette notification updates ministerial portfolio assignments under Rule 4; it is not itself a full department/entity inventory."
+  ],
+  "next_required_authorities": [
+    "Current full Madhya Pradesh Government Business (Allocation) Rules and Schedule, including every amendment effective on 23 December 2026.",
+    "Current GAD orders creating, merging, renaming or transferring administrative departments.",
+    "Current department-wise HOD/directorate and attached/subordinate office directories.",
+    "Department-specific orders and statutory instruments for corporations, boards, authorities, missions and societies."
+  ],
+  "merge_rule": "Promote a directory candidate to verified master entity only after exact name, legal/administrative status, parent department and effective date are supported by current primary official orders or authoritative department confirmation."
+}

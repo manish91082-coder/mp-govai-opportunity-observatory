@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MP Government Department Directory Candidate",
+  "type": "object",
+  "required": [
+    "entity_id",
+    "name",
+    "entity_type",
+    "source_directory",
+    "record_status",
+    "classification_status",
+    "verification_status",
+    "evidence_ids",
+    "last_reviewed_at"
+  ],
+  "properties": {
+    "entity_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "name_hi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "name_en": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "entity_type": {
+      "enum": [
+        "department",
+        "attached_office",
+        "subordinate_office",
+        "directorate",
+        "commissionerate",
+        "other"
+      ]
+    },
+    "parent_entity_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_directory": {
+      "type": "string"
+    },
+    "source_directory_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "directory_entry_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "record_status": {
+      "enum": [
+        "directory_candidate",
+        "needs_review",
+        "verified"
+      ]
+    },
+    "classification_status": {
+      "enum": [
+        "pending_GAD_reconciliation",
+        "needs_GAD_confirmation",
+        "verified"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "verified",
+        "officially_reported",
+        "secondary",
+        "inference",
+        "pending",
+        "contradictory"
+      ]
+    },
+    "evidence_grade": {
+      "type": "string"
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "last_reviewed_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "next_review_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

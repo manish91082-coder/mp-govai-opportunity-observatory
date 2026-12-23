@@ -2,7 +2,7 @@
   "project_name": "MP GovAI Opportunity Observatory",
   "locale_default": "hi-IN",
   "as_of": "2026-12-23",
-  "prototype_status": "phase_0_scaffold",
+  "prototype_status": "phase_1_registry_reconciliation",
   "public_mvp": true,
   "metrics_source": "computed_from_verified_records_only",
   "message_hi": "स्वतंत्र शोध एवं अवधारणा प्रोटोटाइप। सरकारी पोर्टल या सरकारी अनुमोदन नहीं।",

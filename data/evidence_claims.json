@@ -1,4 +1,80 @@
 [
-  {"claim_id":"CLM-IGOD-MP-DEPARTMENTS-54-20261223","claim_text":"The IGOD Madhya Pradesh departments listing displayed 54 results when checked on 23 December 2026. This is a directory-page result count only; it is not certified as the current GAD department count, unique legal department count, or total number of public institutions.","publisher":"Integrated Government Online Directory (IGOD)","source_url":"https://igod.gov.in/sg/MP/E003/organizations","published_date":null,"retrieved_at":"2026-12-23","evidence_grade":"V1","verification_status":"officially_reported","confidence":"high_for_page_snapshot_only","scope_limit":"Directory result count, not reconciled organisational truth","review_required":true},
-  {"claim_id":"CLM-IGOD-MP-DIRECTORATES-15-20261223","claim_text":"The IGOD Madhya Pradesh directorates / commissionerates listing displayed 15 results when checked on 23 December 2026. This is a directory-page result count only; it does not establish complete HOD coverage.","publisher":"Integrated Government Online Directory (IGOD)","source_url":"https://igod.gov.in/sg/MP/E004/organizations","published_date":null,"retrieved_at":"2026-12-23","evidence_grade":"V1","verification_status":"officially_reported","confidence":"high_for_page_snapshot_only","scope_limit":"Directory result count, not reconciled organisational truth","review_required":true}
+  {
+    "claim_id": "CLM-ESERVICE-DEPTLIST-56-20261223",
+    "claim_text": "The official MP e-Service department selector displayed 56 department-related labels on 23 December 2026. One label is 'General Administration Department - Personnel'. This is a selector taxonomy count, not a certified number of distinct administrative departments or legal entities. Page footer shows Last Update: 12 Jan 2026.",
+    "publisher": "MP e-Service, Government of Madhya Pradesh / MPSeDC",
+    "source_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_visible_selector_labels_only",
+    "scope_limit": "Service selector entries; not GAD master roster or institution total",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPGOV-NAV-47-20261223",
+    "claim_text": "The Government of Madhya Pradesh portal department navigation page displayed 47 visible links grouped under nine sector headings on 23 December 2026. This is a curated navigation menu, not an exhaustive or legally authoritative department count. The page states Last Update On: 23 Dec 2026.",
+    "publisher": "Government of Madhya Pradesh portal / MP INFO",
+    "source_url": "https://mp.gov.in/department",
+    "published_date": "2026-12-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_visible_navigation_snapshot_only",
+    "scope_limit": "Sector navigation links; not complete department roster",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-IGOD-MP-DEPARTMENTS-54-20261223",
+    "claim_text": "The IGOD Madhya Pradesh departments listing displayed 54 results when checked on 23 December 2026. This is a directory-page result count only; it is not certified as the current GAD department count, unique legal department count, or total number of public institutions.",
+    "publisher": "Integrated Government Online Directory (IGOD)",
+    "source_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_page_snapshot_only",
+    "scope_limit": "Directory result count, not reconciled organisational truth",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
+    "claim_text": "The IGOD Madhya Pradesh directorates / commissionerates listing displayed 15 results when checked on 23 December 2026. This is a directory-page result count only; it does not establish complete HOD coverage.",
+    "publisher": "Integrated Government Online Directory (IGOD)",
+    "source_url": "https://igod.gov.in/sg/MP/E004/organizations",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_page_snapshot_only",
+    "scope_limit": "Directory result count, not reconciled organisational truth",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-CAG-MP-55-DEPARTMENTS-AUDIT-CONTEXT",
+    "claim_text": "CAG Report No. 6 of 2025 states that 55 departments were functioning under the Government of Madhya Pradesh in its audit-report context. Footnote 6 says Commercial Tax, Registration and Stamps, State Excise and GST were treated as one department for administrative purposes under Commercial Tax. The report relates to compliance audit transactions for the year ended 31 March 2023. This is a contextual/historical count, not a verified current GAD master list.",
+    "publisher": "Comptroller and Auditor General of India",
+    "source_url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/Report-No-06-of-2025-MP-English---01-01-2026-signed-%281%29-0699d786b9dac85.34223218.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_reported_audit_context",
+    "scope_limit": "CAG report context; FY ended 31 Mar 2023; tax-department grouping methodology",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-GAD-GAZETTE-MINISTER-CHARGE-20261204",
+    "claim_text": "Madhya Pradesh Gazette No. 372 dated 4 December 2026 records notification GAD-4-0007-2026-GAD-I-01(GAD), partially modifying the 30 December 2023 and 14 July 2026 ministerial charge assignment notifications under Rule 4 of the Government Business (Allocation) Rules. It updates portfolio charge assignments, not a complete department/entity roster. The source currently used is an archive copy; original Government Press PDF recheck remains pending.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh / Madhya Pradesh Gazette",
+    "source_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2026-12-04.372.Extraordinary/",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "secondary",
+    "confidence": "high_for_archive_text_only",
+    "scope_limit": "Ministerial charge assignment; archive copy, original source confirmation pending",
+    "review_required": true
+  }
 ]
