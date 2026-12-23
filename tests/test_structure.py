@@ -83,7 +83,7 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(sum(1 for x in rows if x["igod_crosscheck"]["present_in_first_25_igod_records"]),25)
         khandwa=next(x for x in rows if x["name_en"]=="Khandwa")
         self.assertEqual(khandwa["igod_crosscheck"]["igod_display_name"],"Khandwa (East Nimar)")
-        self.assertIsNone(khandwa["parent_division_id"])
+        self.assertEqual(khandwa["parent_division_id"], next(x["division_candidate_id"] for x in load("division_directory_candidates.json") if x["name_en"]=="Indore"))
     def test_district_division_relationships_cover_55_with_53_confirmed_and_2_conflicts(self):
         rels=load("district_division_relationships.json")
         districts=load("district_directory_candidates.json")
