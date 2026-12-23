@@ -13,8 +13,20 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-009",
+      "MP-DISTRICT-038",
+      "MP-DISTRICT-039",
+      "MP-DISTRICT-044",
+      "MP-DISTRICT-055"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-009",
+      "MP-DISTRICT-038",
+      "MP-DISTRICT-039",
+      "MP-DISTRICT-044",
+      "MP-DISTRICT-055"
+    ],
     "conflict_pending_district_candidate_ids": [],
     "district_membership_source_id": "SRC-MP-DIVISION-01",
     "district_membership_status": "officially_reported"
@@ -33,8 +45,16 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-048",
+      "MP-DISTRICT-031",
+      "MP-DISTRICT-008"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-048",
+      "MP-DISTRICT-031",
+      "MP-DISTRICT-008"
+    ],
     "conflict_pending_district_candidate_ids": [],
     "district_membership_source_id": "SRC-MP-DIVISION-02",
     "district_membership_status": "officially_reported"
@@ -53,8 +73,20 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-019",
+      "MP-DISTRICT-049",
+      "MP-DISTRICT-018",
+      "MP-DISTRICT-014",
+      "MP-DISTRICT-004"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-019",
+      "MP-DISTRICT-049",
+      "MP-DISTRICT-018",
+      "MP-DISTRICT-014",
+      "MP-DISTRICT-004"
+    ],
     "conflict_pending_district_candidate_ids": [],
     "district_membership_source_id": "SRC-MP-DIVISION-03",
     "district_membership_status": "officially_reported"
@@ -73,8 +105,26 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-002",
+      "MP-DISTRICT-006",
+      "MP-DISTRICT-010",
+      "MP-DISTRICT-016",
+      "MP-DISTRICT-021",
+      "MP-DISTRICT-023",
+      "MP-DISTRICT-025",
+      "MP-DISTRICT-026"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-002",
+      "MP-DISTRICT-006",
+      "MP-DISTRICT-010",
+      "MP-DISTRICT-016",
+      "MP-DISTRICT-021",
+      "MP-DISTRICT-023",
+      "MP-DISTRICT-025",
+      "MP-DISTRICT-026"
+    ],
     "conflict_pending_district_candidate_ids": [],
     "district_membership_source_id": "SRC-MP-DIVISION-04",
     "district_membership_status": "officially_reported"
@@ -93,11 +143,32 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
-    "conflict_pending_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-022",
+      "MP-DISTRICT-024",
+      "MP-DISTRICT-033",
+      "MP-DISTRICT-045",
+      "MP-DISTRICT-012",
+      "MP-DISTRICT-036",
+      "MP-DISTRICT-005",
+      "MP-DISTRICT-028",
+      "MP-DISTRICT-017"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-022",
+      "MP-DISTRICT-024",
+      "MP-DISTRICT-033",
+      "MP-DISTRICT-045",
+      "MP-DISTRICT-012",
+      "MP-DISTRICT-005",
+      "MP-DISTRICT-028",
+      "MP-DISTRICT-017"
+    ],
+    "conflict_pending_district_candidate_ids": [
+      "MP-DISTRICT-036"
+    ],
     "district_membership_source_id": "SRC-MP-DIVISION-05",
-    "district_membership_status": "officially_reported"
+    "district_membership_status": "partially_conflicted"
   },
   {
     "division_candidate_id": "MP-DIVISION-06",
@@ -113,8 +184,16 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-032",
+      "MP-DISTRICT-020",
+      "MP-DISTRICT-007"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-032",
+      "MP-DISTRICT-020",
+      "MP-DISTRICT-007"
+    ],
     "conflict_pending_district_candidate_ids": [],
     "district_membership_source_id": "SRC-MP-DIVISION-06",
     "district_membership_status": "officially_reported"
@@ -133,11 +212,26 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
-    "conflict_pending_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-041",
+      "MP-DISTRICT-043",
+      "MP-DISTRICT-050",
+      "MP-DISTRICT-051",
+      "MP-DISTRICT-030",
+      "MP-DISTRICT-027"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-041",
+      "MP-DISTRICT-043",
+      "MP-DISTRICT-050",
+      "MP-DISTRICT-051",
+      "MP-DISTRICT-030"
+    ],
+    "conflict_pending_district_candidate_ids": [
+      "MP-DISTRICT-027"
+    ],
     "district_membership_source_id": "SRC-MP-DIVISION-07",
-    "district_membership_status": "officially_reported"
+    "district_membership_status": "partially_conflicted"
   },
   {
     "division_candidate_id": "MP-DIVISION-08",
@@ -153,8 +247,22 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-042",
+      "MP-DISTRICT-013",
+      "MP-DISTRICT-037",
+      "MP-DISTRICT-011",
+      "MP-DISTRICT-052",
+      "MP-DISTRICT-035"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-042",
+      "MP-DISTRICT-013",
+      "MP-DISTRICT-037",
+      "MP-DISTRICT-011",
+      "MP-DISTRICT-052",
+      "MP-DISTRICT-035"
+    ],
     "conflict_pending_district_candidate_ids": [],
     "district_membership_source_id": "SRC-MP-DIVISION-08",
     "district_membership_status": "officially_reported"
@@ -173,8 +281,16 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-046",
+      "MP-DISTRICT-054",
+      "MP-DISTRICT-003"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-046",
+      "MP-DISTRICT-054",
+      "MP-DISTRICT-003"
+    ],
     "conflict_pending_district_candidate_ids": [],
     "district_membership_source_id": "SRC-MP-DIVISION-09",
     "district_membership_status": "officially_reported"
@@ -193,8 +309,24 @@
     "evidence_grade": "V1",
     "notes": "Listed as one of the 10 divisions on the official Government of Madhya Pradesh District Portal. District-to-division assignment not inferred; it will require individual official records.",
     "parent_relationship_status": "unresolved",
-    "district_candidate_ids": [],
-    "confirmed_district_candidate_ids": [],
+    "district_candidate_ids": [
+      "MP-DISTRICT-053",
+      "MP-DISTRICT-015",
+      "MP-DISTRICT-001",
+      "MP-DISTRICT-047",
+      "MP-DISTRICT-040",
+      "MP-DISTRICT-029",
+      "MP-DISTRICT-034"
+    ],
+    "confirmed_district_candidate_ids": [
+      "MP-DISTRICT-053",
+      "MP-DISTRICT-015",
+      "MP-DISTRICT-001",
+      "MP-DISTRICT-047",
+      "MP-DISTRICT-040",
+      "MP-DISTRICT-029",
+      "MP-DISTRICT-034"
+    ],
     "conflict_pending_district_candidate_ids": [],
     "district_membership_source_id": "SRC-MP-DIVISION-10",
     "district_membership_status": "officially_reported"
