@@ -221,9 +221,11 @@ def main():
             new_tehsil_rows=[x for x in value if x.get("schedule_action")=="new_tehsil_created"]
             if sum((x.get("schedule_totals") or {}).get("patwari_halkas",0) for x in new_tehsil_rows)!=83: ERRORS.append("Indore Gazette new-tehsil transfer schedule must total 83 Patwari Halkas")
             if sum((x.get("schedule_totals") or {}).get("villages",0) for x in new_tehsil_rows)!=161: ERRORS.append("Indore Gazette new-tehsil transfer schedule must total 161 villages")
-            if sum(len(x.get("outgoing_components",[])) for x in value if x.get("schedule_action")=="existing_tehsil_limits_altered")!=5: ERRORS.append("Indore Gazette schedule must retain five prior-tehsil outgoing boundary rows")
+            if sum(1 for x in value if x.get("schedule_action")=="existing_tehsil_limits_altered" and x.get("outgoing_components"))!=4: ERRORS.append("Indore Gazette schedule must retain four explicit outgoing-component rows for Mhow, Sanwer, Depalpur and Hatod; Juni Indore is the renamed residual Indore area")
+            affected_prior={p for x in value for p in x.get("prior_tehsil_names",[])}
+            if not {"Indore","Mhow (Dr Ambedkar Nagar)","Sanwer","Depalpur","Hatod"}.issubset(affected_prior): ERRORS.append("Indore Gazette schedule must preserve all five affected pre-reorganisation tehsil names")
             rau=next((x for x in new_tehsil_rows if x.get("tehsil_name")=="RAU"),{})
-            pigdamber=[c for c in rau.get("incoming_components",[]) if "Pigdamber" in c.get("specific_villages",[])]
+            pigdamber=[c for c in rau.get("incoming_components",[]) if any("Pigdamber" in village for village in c.get("specific_villages",[]))]
             if len(pigdamber)!=1 or pigdamber[0].get("patwari_halka_numbers")!=[1,2,3]: ERRORS.append("Rau Gazette schedule must preserve the Mhow PH 3 Pigdamber village-only scope")
         elif name=="indore_current_revenue_tehsil_roster":
             seen=set()
