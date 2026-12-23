@@ -163,24 +163,5 @@
     "evidence_grade": "S",
     "reviewed_at": "2026-12-23",
     "notes": "Third-party index metadata only. No circular body/annexure, roles, dates, coverage or compliance evidence retrieved. Do not infer current statewide or district rollout completion."
-  },
-  {
-    "observation_id": "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19",
-    "observation_type": "statewide_business_allocation_rules_amendment_metadata",
-    "issuer": "General Administration Department, Government of Madhya Pradesh",
-    "document_number": "GAD/2/0012/2024",
-    "issued_on": "2025-07-08",
-    "scope": "Madhya Pradesh Government Business (Allocation) Rules amendment, Gazette No.157 dated 19 Jun 2025; the linked 08 Jul 2025 GAD circular references Parliamentary Affairs work allocation.",
-    "directive_summary": "Third-party GAD Gazette index lists No.157 dated 19 Jun 2025 under the State-wide Madhya Pradesh Government Business (Allocation) Rules amendment title. A separate GAD circular GAD/2/0012/2024 dated 08 Jul 2025 refers to Parliamentary Affairs work-allocation rules published in that Gazette. The primary Gazette/circular texts were not retrieved; exact Schedule scope and effect remain unknown.",
-    "source_id": "SRC-GAD-ALLOCATION-20250619-157",
-    "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
-      "CLM-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19-META"
-    ],
-    "implementation_status": "content_not_retrieved",
-    "current_compliance_status": "not_verified",
-    "evidence_grade": "S",
-    "reviewed_at": "2026-12-23",
-    "notes": "State-wide amendment status is based on the Gazette index title. Do not infer which Schedule entries changed or whether the circular only clarifies a departmental provision until the primary texts are reviewed."
   }
 ]

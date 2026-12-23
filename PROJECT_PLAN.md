@@ -303,3 +303,10 @@ Gazette No.154 (12 Jun 2026, notification GAD/2/0021/2024/GAD-I-01(GAD)) has onl
 ## Office Schedule lifecycle tracking
 
 The Revenue Schedule changes in Gazette No.239 are now represented as three separate office lifecycle events, not just a text delta: two removals from the Department's Schedule list and one added Commissionerate entry. This supports institutional/office registry reconciliation while avoiding unsupported assumptions about general abolition, transfer, or legal succession. Continue to acquire sanctioned establishment orders and current office charts before filling the operational hierarchy.
+
+
+## Gazette No.157 Parliamentary Affairs Schedule text observed
+
+Gazette No.157 dated 19 Jun 2025 page 313 replaces the Schedule heading Forty-Eight—Parliamentary Affairs Department and the entries related to it. The visible subsection (अ) lists 11 policy subject areas concerning Assembly sessions, legislative business coordination, government time, party/whip liaison, select committees, committees and bodies, consultative committees, ministerial assurances, private member Bills/resolutions, Cabinet secretariat support and interdepartmental advice. Only page 313 is available; remaining Schedule sections, commencement and original GovtPress PDF/hash are still pending.
+
+The related GAD forwarding letter of 08 Jul 2025 is now read from its image; exact reference GAD/2/0012/2024-GAD-1-01(GAD). It asks for necessary action and website upload but does not prove completion. Keep it as a linked circular, not another amendment. Parliamentary Affairs Department is now a schedule-grounded candidate, not yet a fully GAD-reconciled current master entity.

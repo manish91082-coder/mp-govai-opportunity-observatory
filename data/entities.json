@@ -294,5 +294,29 @@
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
     "notes": "Listed at serial 08 under Revenue Department in Gazette No.239 (26 Aug 2025). Official MP Assembly proceedings dated 09 Dec 2026 refer to the Commissioner, Land Resource Management, Gwalior and order No.789 dated 12 Jul 2026. Exact sanctioned establishment, subordinate office chart, current mandate and any predecessor relationship to deleted entries remain unverified."
+  },
+  {
+    "entity_id": "MP-DEPT-PARLIAMENTARY",
+    "name": "Parliamentary Affairs Department",
+    "name_hi": "संसदीय कार्य विभाग",
+    "name_en": "Parliamentary Affairs Department",
+    "aliases": [],
+    "entity_type": "department",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Government department",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "canonical_candidate",
+    "classification_status": "schedule_heading_observed_full_current_GAD_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-ESERVICE-DEPTLIST-56-20261223"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Schedule heading Forty-Eight—Parliamentary Affairs Department appears in Gazette No.157 dated 19 Jun 2025, page 313; the visible policy subsection lists 11 subjects. Official e-Service selector also lists it. This establishes a schedule heading and department candidate, but full current GAD Schedule and additional department entries remain pending."
   }
 ]

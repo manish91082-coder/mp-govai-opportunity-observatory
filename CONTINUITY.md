@@ -950,3 +950,25 @@ Gazette No.239 office entries now have a dedicated history dataset `data/office_
 All three events retain Gazette No.239 / GAD-2-0003-2025-GAD-I-01(GAD) provenance. The two removals are not treated as general abolition or transfer. No predecessor/successor relation is inferred. Exact legal effective date remains null because no commencement clause was visible on the reviewed page. The new Commissionerate points to the existing office record; its sanctioned structure and subordinate offices remain pending.
 
 This is a schedule-history layer, not an expanded current office chart. The current office register still contains only the Commissioner, Land Resource Management candidate with later Assembly reference; the two removed entries remain historical schedule observations until separate current-status evidence is obtained.
+
+
+## Gazette No.157 Parliamentary Affairs Schedule delta — 19 Jun 2025, page 313 read
+
+The Gazette scan for No.157, Bhopal, 19 Jun 2025, page 313, shows a GAD notification whose printed file reference appears as GAD-2-0012-2024-GAD-1-एक (GAD). The operative text states that in the Schedule to the Madhya Pradesh Government Business (Allocation) Rules the heading Forty-Eight—Parliamentary Affairs Department and the entries related to it are replaced.
+
+The visible subsection (अ), policy matters, lists 11 subjects:
+1. Prorogation, adjournment and dissolution of the Legislative Assembly; date for the Governor's address.
+2. Organisation and coordination of legislative and other general government business in the Assembly.
+3. Allocation of government time to consider members' notices/resolutions.
+4. Liaison with party leaders and whips.
+5. Selection of members for Select Committees on Bills.
+6. Appointment of Assembly members to committees and other Government-established bodies.
+7. Conduct of consultative committees of Assembly members for departments.
+8. Review of implementation of assurances made by Ministers in the Assembly.
+9. Government position on private members' Bills and resolutions.
+10. Secretariat assistance to the Cabinet in parliamentary matters.
+11. Consultation with departments on procedural and other parliamentary matters.
+
+Only page 313 is observed; the scan has no visible closing signature. The continuation/remaining entries, total document extent, commencement date and original Government Press PDF/hash remain pending. Parliamentary Affairs Department is added as a canonical department candidate with a schedule-heading evidence link, but full current GAD reconciliation and department count remain pending.
+
+The one-page GAD circular dated 08 Jul 2025 carries exact reference GAD/2/0012/2024-GAD-1-01(GAD). It is addressed to the Under Secretary, Parliamentary Affairs Department and forwards the 19 Jun Gazette notification for necessary action; a copy to GAD Establishment asks for website upload. This is a related forwarding/publication instruction, not a separate Schedule amendment; the upload/compliance is not confirmed.

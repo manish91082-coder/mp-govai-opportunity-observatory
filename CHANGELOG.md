@@ -1,3 +1,11 @@
+## 3.5 — 23 December 2026
+- Read Gazette No.157 page 313 image: replaces the Forty-Eight—Parliamentary Affairs Department Schedule heading/related entries; transcribed 11 visible policy matters.
+- Added No.157 as a first-page-only partial schedule amendment record; continuation, commencement and original Government Press PDF/hash remain pending.
+- Upgraded the 08 Jul 2025 Parliamentary Affairs GAD forwarding circular from title-only metadata to a one-page image-read record with exact reference GAD/2/0012/2024-GAD-1-01(GAD); website upload remains unverified.
+- Added Parliamentary Affairs Department canonical candidate backed by the Schedule heading and e-Service listing.
+- Removed the Parliamentary Affairs rules amendment from the eOffice policy-control dataset so the eOffice panel now contains only seven GAD/Indore eOffice observations.
+- Added validation and regression tests for the 11 policy subjects, department entity linkage, and separation of the forwarding circular from the Gazette amendment.
+
 ## 3.5 — 24 December 2026
 - Added a dedicated Revenue office_schedule_history dataset for Gazette No.239: serial 05 removed, serial 07 removed, serial 08 added.
 - Kept deleted Schedule entries distinct from operational abolition, transfer or successor relationships; no effective date is inferred.

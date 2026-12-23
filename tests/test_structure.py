@@ -571,23 +571,46 @@ class StructureTests(unittest.TestCase):
         self.assertNotEqual(order["document_reference"], str(no197["number"]))
         self.assertIsNone(rules["authoritative_department_count"])
 
-    def test_gazette_no157_is_statewide_business_allocation_amendment_and_july_circular_is_related(self):
-        rules = load("rules_version_register.json")
+    def test_no157_parliamentary_affairs_schedule_first_page_has_eleven_policy_subjects(self):
+        amendments = load("rules_schedule_amendments.json")
+        item = next(x for x in amendments if x["gazette_number"] == "157")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-20250619-157")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-20250619-157-INDEX")
+        department = next(x for x in load("departments.json") if x["entity_id"] == "MP-DEPT-PARLIAMENTARY")
+        self.assertEqual(item["notification_number"], "GAD-2-0012-2024-GAD-1-एक (GAD)")
+        self.assertEqual(item["department_entity_id"], "MP-DEPT-PARLIAMENTARY")
+        self.assertEqual(item["gazette_page_numbers_observed"], [313])
+        subjects = item["section_changes"][0]["policy_subjects_observed"]
+        self.assertEqual(len(subjects), 11)
+        self.assertIn("Forty-Eight", item["schedule_heading_en"])
+        self.assertFalse(item["complete_document_extent_verified"])
+        self.assertFalse(source["original_government_press_pdf_verified"] if "original_government_press_pdf_verified" in source else True)
+        self.assertTrue(source["page_image_retrieved"])
+        self.assertEqual(claim["verification_status"], "gazette_page_image_read_parliamentary_affairs_schedule_first_page_eleven_policy_subjects_document_extent_pending")
+        self.assertIn("CLM-GAD-ALLOCATION-20250619-157-INDEX", department["evidence_ids"])
+        self.assertEqual(department["classification_status"], "schedule_heading_observed; full_current_GAD_reconciliation_pending")
+
+    def test_july_2025_parliamentary_affairs_gad_circular_is_related_forwarding_letter_not_schedule_amendment(self):
         sources = load("sources.json")
         claims = load("evidence_claims.json")
-        rows = load("statewide_policy_control_observations.json")
-        amendment = next(x for x in rules["identified_amendments"] if x["date"] == "2025-06-19" and str(x["number"]) == "157")
-        source = next(x for x in sources if x["source_id"] == "SRC-GAD-ALLOCATION-20250619-157")
-        claim = next(x for x in claims if x["claim_id"] == "CLM-GAD-ALLOCATION-20250619-157-INDEX")
-        related = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0012/2024")
-        observation = next(x for x in rows if x["observation_id"] == "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19")
-        self.assertEqual(amendment["source_id"], "SRC-GAD-ALLOCATION-20250619-157")
-        self.assertIn("Madhya Pradesh Government Business (Allocation) Rules", source["scope"])
-        self.assertEqual(claim["verification_status"], "third_party_index_no157_date_title_observed_content_not_retrieved")
-        self.assertFalse(claim["pdf_bytes_retrieved"])
-        self.assertIn("Gazette No.157", related["note"])
-        self.assertEqual(observation["observation_type"], "statewide_business_allocation_rules_amendment_metadata")
-        self.assertEqual(observation["implementation_status"], "content_not_retrieved")
+        rules = load("rules_version_register.json")
+        source = next(x for x in sources if x["source_id"] == "SRC-INDIANEMPLOYEES-GAD-PARLIAMENTARY-AFFAIRS-ALLOCATION-2025-07-08")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19-META")
+        order = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0012/2024-GAD-1-01(GAD)")
+        self.assertTrue(source["page_image_retrieved"])
+        self.assertEqual(claim["document_number"], "GAD/2/0012/2024-GAD-1-01(GAD)")
+        self.assertIn("website", claim["claim_text"])
+        self.assertIn("does not prove", claim["scope_limit"])
+        self.assertIn("not a separate amendment", order["note"])
+        self.assertNotIn("GAD-1-01", [str(x.get("number")) for x in rules["identified_amendments"]])
+
+    def test_parliamentary_affairs_department_entity_is_supported_by_schedule_heading(self):
+        entity = next(x for x in load("entities.json") if x["entity_id"] == "MP-DEPT-PARLIAMENTARY")
+        self.assertEqual(entity["entity_type"], "department")
+        self.assertEqual(entity["name_hi"], "संसदीय कार्य विभाग")
+        self.assertEqual(entity["classification_status"], "schedule_heading_observed_full_current_GAD_reconciliation_pending")
+        self.assertIn("CLM-GAD-ALLOCATION-20250619-157-INDEX", entity["evidence_ids"])
+        self.assertIsNone(load("rules_version_register.json")["authoritative_department_count"])
 
 
     def test_indore_eoffice_rollout_is_secondary_preparation_not_live_go_live_proof(self):

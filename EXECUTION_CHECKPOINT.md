@@ -310,3 +310,14 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Added `office_schedule_history.json`, schema, validator, tests and dashboard table.
 - Run #65 passed all 83 structure tests and JavaScript syntax after correcting the No.154 follow-up circular test wording.
 - The attempted direct PDF download of Gazette No.154 failed before receiving bytes due runtime DNS resolution; the Gazette page-image preview remains the evidence basis for eight policy subjects. This does not establish that Google Drive or Government Press is unavailable.
+
+
+## Gazette No.157 Parliamentary Affairs Schedule — latest text delta
+
+- Gazette No.157, 19 Jun 2025, page 313 image read.
+- Schedule heading: Forty-Eight—Parliamentary Affairs Department; heading and related entries are replaced.
+- 11 policy subjects are transcribed under visible subsection (अ).
+- Only page 313 observed; no closing signature, continuation/full document extent, commencement or GovtPress PDF/hash verified.
+- GAD forwarding circular date 08 Jul 2025, exact ref GAD/2/0012/2024-GAD-1-01(GAD), sends Gazette notification for necessary action and requests website upload. Upload not confirmed.
+- Parliamentary Affairs Department added as a schedule-heading-supported canonical candidate. Full GAD master reconciliation/count remains null.
+- No157 removed from eOffice policy-control observations because it is a Business (Allocation) Rules schedule amendment, not an eOffice rollout policy.

@@ -198,6 +198,14 @@ def main():
                     parts=str(item.get("section_changes"))
                     if "Principal Revenue Commissioner" not in parts or "Commissioner, Land Resource Management" not in parts: ERRORS.append("No.239 Schedule delta incomplete")
                     if item.get("no_predecessor_successor_link_inferred") is not True: ERRORS.append("No.239 must not infer predecessor/successor")
+                if item.get("gazette_number")=="157":
+                    if item.get("notification_number")!="GAD-2-0012-2024-GAD-1-एक (GAD)": ERRORS.append("No.157 notification reference mismatch")
+                    if item.get("department_entity_id")!="MP-DEPT-PARLIAMENTARY": ERRORS.append("No.157 must link to Parliamentary Affairs Department")
+                    if item.get("gazette_page_numbers_observed")!=[313]: ERRORS.append("No.157 observation must preserve page 313 provenance")
+                    subjects=item.get("section_changes",[])[0].get("policy_subjects_observed",[])
+                    if len(subjects)!=11: ERRORS.append("No.157 must retain all 11 visible Parliamentary Affairs policy subjects")
+                    if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.157 continuation/full document extent must remain unverified")
+                    if item.get("legal_effective_from") is not None: ERRORS.append("No.157 effective date must remain null pending full text")
                 if item.get("gazette_number")=="154":
                     if item.get("notification_number")!="GAD/2/0021/2024/GAD-I-01(GAD)": ERRORS.append("No.154 notification reference mismatch")
                     if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.154 complete extent must remain unverified")
@@ -454,10 +462,9 @@ def main():
         "POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16",
         "POL-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-2025-06-02",
         "POL-MP-GAD-EOFFICE-HOD-DISTRICT-DIVISION-2025-06-11",
-        "POL-MP-GAD-EOFFICE-DISTRICT-DIVISION-2025-07-02",
-        "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19"
+        "POL-MP-GAD-EOFFICE-DISTRICT-DIVISION-2025-07-02"
     }
-    if {x.get("observation_id") for x in policy_controls} != expected_policy_ids: ERRORS.append("statewide policy control observations must match the eight source-linked GAD/Indore eOffice and allocation metadata records")
+    if {x.get("observation_id") for x in policy_controls} != expected_policy_ids: ERRORS.append("statewide policy control observations must match the seven source-linked GAD/Indore eOffice records")
     known_sources={x.get("source_id") for x in (load("sources") or [])}
     known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
     for i,item in enumerate(policy_controls):

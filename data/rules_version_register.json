@@ -67,11 +67,16 @@
       "date": "2025-06-19",
       "number": "157",
       "subject": "Amendment to Madhya Pradesh Government Business (Allocation) Rules",
-      "text_status": "third_party index title/date/number observed; embedded PDF not retrieved; Schedule changes and commencement/effective date unknown",
+      "text_status": "Gazette page 313 image reviewed; Parliamentary Affairs Department heading and 11 policy subjects transcribed from visible first page; continuation/full Schedule, commencement and original Government Press PDF/hash pending",
       "source_id": "SRC-GAD-ALLOCATION-20250619-157",
       "claim_id": "CLM-GAD-ALLOCATION-20250619-157-INDEX",
       "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-19-06-2025",
-      "original_govtpress_pdf_retrieved": false
+      "original_govtpress_pdf_retrieved": false,
+      "notification_number": "GAD-2-0012-2024-GAD-1-एक (GAD)",
+      "page_image_preview_url": "https://drive.google.com/drive-viewer/AKGpihZXkuvyFFWzdrHU3tcq2tRhrKyvSJBBM04Nlde9QTBkpXvHxi9Hm5eo4jpewwipIeNmt4mkBE0AAql1b2Mr-BL0Fz0-Lr5W-Ygqtw=s1600-rw-v1",
+      "page_image_retrieved": true,
+      "complete_operative_text_visible_on_observed_page": false,
+      "complete_document_extent_verified": false
     },
     {
       "date": "2025-08-26",
@@ -120,7 +125,7 @@
   "latest_schedule_amendment_identified": "2026-06-12",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count. Related circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, is now transcribed as a one-page transmission/website-upload instruction for No.154; confirm the official website upload independently and obtain the original signed circular PDF/hash.",
+  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count. Related circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, is now transcribed as a one-page transmission/website-upload instruction for No.154; confirm the official website upload independently and obtain the original signed circular PDF/hash. Gazette No.157 (19 Jun 2025) page 313 has now been read: Schedule heading Forty-Eight—Parliamentary Affairs Department is replaced and 11 policy subjects are visible. The 08 Jul 2025 GAD forwarding circular has been read and its full reference is GAD/2/0012/2024-GAD-1-01(GAD); it requests website upload, but does not prove upload. Retrieve continuation pages and original Government Press PDF/hash for No.157.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",
@@ -177,9 +182,9 @@
     },
     {
       "date": "2025-07-08",
-      "document_reference": "GAD/2/0012/2024",
-      "subject": "GAD circular referencing Gazette No.157 dated 19 Jun 2025, titled Amendment to Madhya Pradesh Government Business (Allocation) Rules; the circular refers specifically to Parliamentary Affairs work allocation.",
-      "status": "third_party_circular_index_metadata_only; related Gazette No.157 is a State-wide Business (Allocation) Rules amendment; original Gazette and circular body not retrieved",
+      "document_reference": "GAD/2/0012/2024-GAD-1-01(GAD)",
+      "subject": "GAD forwarding circular to Parliamentary Affairs Department for Gazette No.157 (19 Jun 2025) Schedule amendment; requests necessary action and website upload.",
+      "status": "one_page_circular_image_read_exact_reference_and_forwarding_instruction_transcribed; website upload and original signed PDF/hash not verified",
       "source_ids": [
         "SRC-INDIANEMPLOYEES-GAD-PARLIAMENTARY-AFFAIRS-ALLOCATION-2025-07-08",
         "SRC-GAD-ALLOCATION-20250619-157"
@@ -188,7 +193,10 @@
         "CLM-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19-META",
         "CLM-GAD-ALLOCATION-20250619-157-INDEX"
       ],
-      "note": "This is a related GAD circular/communication, not a second standalone departmental-only Rules instrument. Gazette No.157 is titled as a State-wide Business (Allocation) Rules amendment; the Parliamentary Affairs aspect appears in the circular title. The exact change and schedule scope must be established from the original Gazette/circular text, not inferred."
+      "note": "The one-page image of the 08 Jul 2025 GAD letter carries exact reference GAD/2/0012/2024-GAD-1-01(GAD), addresses the Under Secretary, Parliamentary Affairs Department, forwards the 19 Jun Gazette notification for necessary action, and separately asks GAD Establishment branch to upload it to the website. The underlying Gazette No.157 page 313 is now transcribed as a Parliamentary Affairs Department Schedule heading replacement with 11 visible policy subjects. The letter is a related forwarding instruction, not a separate amendment; the upload is not confirmed.",
+      "page_image_retrieved": true,
+      "circular_page_image_url": "https://drive.google.com/drive-viewer/AKGpihYq6-dqyoGLF4WuKztZIDdob8ubzis_1j5bnSrVGQ5hw69lcxAX7fhDlJPJ3tyM-CVLTwBgPts3MZArmGI-fMnuCtL_95mnu6nRWg=s1600-rw-v1",
+      "pdf_bytes_retrieved": false
     },
     {
       "date": "2024-07-12",

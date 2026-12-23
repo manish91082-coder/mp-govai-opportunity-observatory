@@ -829,15 +829,16 @@
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 38,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "schedule_heading_observed; full_current_GAD_reconciliation_pending",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.157 dated 19 Jun 2025, page 313, carries the Schedule heading 'Forty-Eight—Parliamentary Affairs Department' and lists 11 visible policy subjects in subsection (अ). Only the first page is transcribed; full Schedule/continuation pending. Gazette No.157 page 313 (19 Jun 2025) contains the Schedule heading Forty-Eight—Parliamentary Affairs Department and 11 visible policy subjects under subsection (अ). Only the first observed page is transcribed; continuation/full current GAD Schedule remains pending."
   },
   {
     "entity_id": "MP-DEPT-WCD",
