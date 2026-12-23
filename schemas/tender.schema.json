@@ -1,101 +1,25 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Public Procurement Tender",
-  "type": "object",
-  "required": [
-    "tender_id",
-    "issuing_entity_id",
-    "title",
-    "current_status",
-    "evidence_ids"
-  ],
-  "properties": {
-    "tender_id": {
-      "type": "string"
-    },
-    "issuing_entity_id": {
-      "type": "string"
-    },
-    "reference_number": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "title": {
-      "type": "string"
-    },
-    "category": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "official_url": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "uri"
-    },
-    "publish_date": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "date"
-    },
-    "original_deadline": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "date-time"
-    },
-    "revised_deadline": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "date-time"
-    },
-    "current_status": {
-      "enum": [
-        "discovered",
-        "published",
-        "pre_bid",
-        "clarification",
-        "bid_open",
-        "extended",
-        "technical_evaluation",
-        "financial_evaluation",
-        "awarded",
-        "cancelled",
-        "retendered",
-        "withdrawn",
-        "closed",
-        "unknown"
-      ]
-    },
-    "estimated_value": {
-      "type": [
-        "number",
-        "null"
-      ],
-      "minimum": 0
-    },
-    "evidence_ids": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "last_verified_at": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "date-time"
-    }
-  }
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Public procurement tender record",
+  "type":"object",
+  "required":["tender_id","title","issuing_entity_id","official_portal_url","current_status","verification_status","last_verified_at"],
+  "properties":{
+    "tender_id":{"type":"string"},
+    "reference_number":{"type":["string","null"]},
+    "title":{"type":"string"},
+    "issuing_entity_id":{"type":["string","null"]},
+    "category":{"type":"array","items":{"type":"string"}},
+    "official_portal_url":{"type":"string","format":"uri"},
+    "document_urls":{"type":"array","items":{"type":"string","format":"uri"}},
+    "publish_date":{"type":["string","null"],"format":"date"},
+    "original_deadline":{"type":["string","null"],"format":"date-time"},
+    "revised_deadline":{"type":["string","null"],"format":"date-time"},
+    "current_status":{"enum":["discovered","published","pre_bid","clarification","corrigendum","bid_open","deadline_extended","technical_evaluation","financial_evaluation","awarded","cancelled","retendered","withdrawn","expired","closed","unknown"]},
+    "estimated_value":{"type":["number","null"],"minimum":0},
+    "verification_status":{"enum":["verified","officially_reported","secondary","inference","pending","contradictory"]},
+    "status_checked_at":{"type":["string","null"],"format":"date-time"},
+    "last_verified_at":{"type":"string","format":"date"},
+    "evidence_ids":{"type":"array","items":{"type":"string"}}
+  },
+  "additionalProperties":true
 }

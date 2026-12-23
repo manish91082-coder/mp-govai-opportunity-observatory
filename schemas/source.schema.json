@@ -1,0 +1,18 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Public source registry record",
+  "type":"object",
+  "required":["source_id","publisher","title","url","host","source_type","enabled","terms_review_status"],
+  "properties":{
+    "source_id":{"type":"string"},
+    "publisher":{"type":"string"},
+    "title":{"type":"string"},
+    "url":{"type":"string","format":"uri"},
+    "host":{"type":"string"},
+    "source_type":{"type":"string"},
+    "enabled":{"type":"boolean"},
+    "terms_review_status":{"enum":["approved","pending_manual_review","restricted","denied"]},
+    "monitoring_mode":{"enum":["metadata_hash_only","manual_review_only","rss_or_api","disabled"]}
+  },
+  "additionalProperties":true
+}

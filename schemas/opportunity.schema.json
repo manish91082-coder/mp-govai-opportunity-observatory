@@ -1,0 +1,20 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Operational opportunity record",
+  "type":"object",
+  "required":["opportunity_id","entity_id","title","problem_statement","solution_options","verification_status","evidence_ids"],
+  "properties":{
+    "opportunity_id":{"type":"string"},
+    "entity_id":{"type":"string"},
+    "process_id":{"type":["string","null"]},
+    "title":{"type":"string"},
+    "problem_statement":{"type":"string"},
+    "solution_options":{"type":"array","items":{"type":"string"}},
+    "recommended_option":{"type":["string","null"]},
+    "human_approval_points":{"type":"array","items":{"type":"string"}},
+    "prohibited_actions":{"type":"array","items":{"type":"string"}},
+    "verification_status":{"enum":["verified","officially_reported","secondary","inference","pending","contradictory"]},
+    "evidence_ids":{"type":"array","items":{"type":"string"}}
+  },
+  "additionalProperties":true
+}

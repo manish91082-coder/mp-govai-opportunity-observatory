@@ -1,27 +1,42 @@
 <!doctype html>
 <html lang="hi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Independent, evidence-led MP Government AI and automation opportunity research prototype">
-<title>MP GovAI Opportunity Observatory</title>
-<link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Independent, evidence-led MP Government internal operations research observatory prototype.">
+  <title>MP GovAI Opportunity Observatory</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<header class="top"><div class="brand"><span class="mark">MP</span><div><strong>मध्यप्रदेश GovAI</strong><small>Opportunity Observatory · Independent Research Prototype</small></div></div><div class="head-actions"><span id="asof">डेटा स्थिति जाँच रहे हैं…</span><button id="lang">English</button></div></header>
-<div class="layout">
-<aside class="side"><div class="side-label">INTELLIGENCE WORKSPACE</div><nav id="nav">
-<button class="active" data-view="overview">▦ <span>कार्यकारी अवलोकन</span></button>
-<button data-view="entities">▤ <span>विभाग एवं संस्थाएँ</span></button>
-<button data-view="systems">◈ <span>मौजूदा सिस्टम</span></button>
-<button data-view="tenders">▣ <span>टेंडर इंटेलिजेंस</span></button>
-<button data-view="opportunities">✧ <span>ऑटोमेशन अवसर</span></button>
-<button data-view="evidence">⌕ <span>Evidence Centre</span></button>
-<button data-view="dpr">▧ <span>Concept Note / Mini-DPR</span></button>
-</nav><div class="side-foot">डेटा केवल प्रमाणित होने पर प्रकाशित होगा।</div></aside>
-<main>
-<section class="hero"><div><div class="eyebrow">MADHYA PRADESH · RESEARCH INTELLIGENCE</div><h1 id="title">सरकारी कार्यप्रणाली के लिए<br>Evidence-led AI अवसर</h1><p id="subtitle">संस्थाएँ, मौजूदा तकनीक, प्रक्रियाएँ, टेंडर और सत्यापित सुधार-अवसर एक ही स्थान पर।</p></div><div class="hero-chip"><span class="pulse"></span><span>Public research prototype</span></div></section>
-<section id="content" aria-live="polite"></section>
-<footer><span>MP GovAI Opportunity Observatory</span><span>स्वतंत्र शोध प्रोटोटाइप · सरकारी अनुमोदन/संबद्धता का दावा नहीं</span></footer>
-</main></div>
-<script type="module" src="assets/js/app.js"></script>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">MP</div><div><h1>GovAI Opportunity<br>Observatory</h1><small>Research • Evidence • Proposals</small></div></div>
+    <div><div class="nav-label">Workspace</div><nav class="nav" aria-label="Main navigation">
+      <button class="active" data-tab="overview"><span class="ico">◫</span><span id="nav-label-overview">कार्यकारी अवलोकन</span></button>
+      <button data-tab="entities"><span class="ico">▦</span><span id="nav-label-entities">सरकारी संस्थाएँ</span></button>
+      <button data-tab="tenders"><span class="ico">▤</span><span id="nav-label-tenders">टेंडर इंटेलिजेंस</span></button>
+      <button data-tab="opportunities"><span class="ico">✧</span><span id="nav-label-opportunities">ऑटोमेशन अवसर</span></button>
+      <button data-tab="evidence"><span class="ico">⌕</span><span id="nav-label-evidence">साक्ष्य केंद्र</span></button>
+      <button data-tab="studio"><span class="ico">▧</span><span id="nav-label-studio">कॉन्सेप्ट नोट / Mini-DPR</span></button>
+    </nav></div>
+    <div class="sidebar-foot">Evidence before claims.<br>Human review before publication.<br>Independent research prototype.</div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="breadcrumb">Madhya Pradesh / Research Observatory / <strong>Phase 0</strong></div><div class="top-actions"><span class="pill" id="prototype-label">स्वतंत्र शोध प्रोटोटाइप</span><button class="btn" id="language-toggle" aria-label="Change language">EN</button></div></header>
+    <div class="content">
+      <section id="view-overview" class="view active">
+        <div class="hero"><div><div class="eyebrow">MP GOVERNMENT • INTERNAL OPERATIONS INTELLIGENCE</div><h2>Evidence-led Government<br>Opportunity Observatory</h2><p id="scope-note">वर्तमान दायरा: विभागों के आंतरिक प्रशासनिक और कर्मचारी कार्यप्रवाह। नागरिक सेवाएँ शामिल नहीं हैं।</p></div><div class="hero-tag"><strong>Phase 0 / Foundation</strong><span>Data contracts and dashboard scaffold</span></div></div>
+        <div class="metrics" id="overview-metrics"></div>
+        <div class="grid-two"><article class="panel"><h3>Source & Registry Health</h3><p class="panel-sub">Only structured records are counted. Empty is not evidence of absence.</p><div id="source-health"></div></article><article class="panel"><h3 id="recent-heading">हाल की गतिविधि</h3><p class="panel-sub">Auditable project updates</p><ul class="activity-list" id="recent-list"></ul></article></div>
+        <div class="notice">यह स्वतंत्र शोध एवं अवधारणा प्रोटोटाइप है। यह मध्यप्रदेश शासन का आधिकारिक पोर्टल नहीं है। कोई भी बदलता हुआ source पहले review queue में जाएगा, सीधे verified तथ्य नहीं बनेगा।</div>
+      </section>
+      <section id="view-entities" class="view"><div class="section-head"><div><div class="eyebrow">MASTER ENTITY REGISTRY</div><h3>Government entities</h3><p>GAD, IGOD और e-Service taxonomies का reconciliation अभी बाकी है।</p></div><div class="toolbar"><input id="entity-search" class="input" placeholder="संस्था खोजें / Search entities"><select id="entity-type" class="select"><option value="all">All types</option><option value="department">Department</option><option value="directorate">Directorate</option><option value="corporation">Corporation</option><option value="board">Board</option><option value="authority">Authority</option></select></div></div><div class="table-panel table-wrap"><table><thead><tr><th>Name</th><th>Type</th><th>Verification</th><th>Last reviewed</th></tr></thead><tbody id="entity-table"></tbody></table></div></section>
+      <section id="view-tenders" class="view"><div class="section-head"><div><div class="eyebrow">PROCUREMENT INTELLIGENCE</div><h3>MP Tender Intelligence</h3><p>IT and technology-bearing tenders; lifecycle status must be rechecked on the official record.</p></div><div class="toolbar"><input id="tender-search" class="input" placeholder="टेंडर खोजें / Search tenders"><select id="tender-status" class="select"><option value="all">All statuses</option><option>published</option><option>pre_bid</option><option>corrigendum</option><option>awarded</option><option>cancelled</option><option>retendered</option><option>unknown</option></select></div></div><div class="table-panel table-wrap"><table><thead><tr><th>Title</th><th>Reference</th><th>Status</th><th>Last verified</th><th>Source</th></tr></thead><tbody id="tender-table"></tbody></table></div><div class="notice">टेंडर पोर्टल पर दिखना किसी नई परियोजना की स्वीकृति या unsolicited proposal के निमंत्रण का प्रमाण नहीं है।</div></section>
+      <section id="view-opportunities" class="view"><div class="section-head"><div><div class="eyebrow">PROCESS & AUTOMATION DISCOVERY</div><h3>Operational opportunities</h3><p>Process redesign, workflow, rules, RPA, analytics, ML, GenAI and agentic AI compared side by side.</p></div></div><div class="opportunity-grid" id="opportunity-list"></div></section>
+      <section id="view-evidence" class="view"><div class="section-head"><div><div class="eyebrow">SOURCE TRACEABILITY</div><h3>Evidence centre</h3><p>Every material claim must map to an attributable source and review date.</p></div></div><div class="table-panel table-wrap"><table><thead><tr><th>Claim ID</th><th>Claim</th><th>Grade</th><th>Retrieved</th><th>Source</th></tr></thead><tbody id="evidence-table"></tbody></table></div></section>
+      <section id="view-studio" class="view"><div class="section-head"><div><div class="eyebrow">EXECUTIVE DEMO & DPR STUDIO</div><h3>Concept Note / Mini-DPR Studio</h3><p>Source-linked draft generation will unlock after entity, process and opportunity records are verified.</p></div></div><div class="studio-box"><article class="panel"><h3>Draft generation gates</h3><ol class="steps"><li>Verified department/entity and mandate.</li><li>Current-state process and system inventory.</li><li>Evidence-backed gap and alternative options.</li><li>Security, legal and procurement route review.</li><li>Cost, KPI baseline and human approval points.</li><li>Source-linked draft with unknowns clearly marked.</li></ol><p id="studio-note" class="panel-sub"></p></article><div class="demo-box"><h3>Illustrative workflow narration</h3><p class="panel-sub">यह synthetic demonstration है, live government system नहीं।</p><div class="toolbar"><button id="voice-play" class="btn primary">▶ Demo सुनें</button><button id="voice-stop" class="btn">Stop</button></div><p id="voice-status" class="panel-sub" aria-live="polite"></p><h4 id="transcript-heading">डेमो ट्रांसक्रिप्ट</h4><div class="transcript" id="demo-transcript">Demo शुरू करने पर हिंदी या अंग्रेज़ी transcript यहाँ दिखेगा।</div></div></div></section>
+    </div>
+    <footer class="footer">Independent research prototype • No government endorsement • No live government integration • Data shown only after evidence review</footer>
+  </main>
+</div>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
 </body></html>

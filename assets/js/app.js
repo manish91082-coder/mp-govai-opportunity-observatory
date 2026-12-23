@@ -1,12 +1,140 @@
-const views={overview:"कार्यकारी अवलोकन",entities:"विभाग एवं संस्थाएँ",systems:"मौजूदा सिस्टम",tenders:"टेंडर इंटेलिजेंस",opportunities:"ऑटोमेशन अवसर",evidence:"Evidence Centre",dpr:"Concept Note / Mini-DPR"};
-const files=["departments","entities","systems","tenders","opportunities","evidence_claims"];
-let data={};let english=false;const $=s=>document.querySelector(s);
-async function load(){for(const f of files){try{const r=await fetch("data/"+f+".json");data[f]=r.ok?await r.json():[]}catch{data[f]=[]}}$("#asof").textContent="अंतिम डेटा लोड: "+new Date().toLocaleString("hi-IN");render("overview")}
-function count(k){return Array.isArray(data[k])?data[k].length:0}
-function metric(label,value,detail){return '<article class="card"><div class="card-label">'+label+'</div><div class="metric">'+value+'</div><div class="muted">'+detail+'</div></article>'}
-function empty(msg){return '<div class="empty">'+msg+'</div>'}
-function section(title,detail){return '<div class="section-head"><div><h2>'+title+'</h2><div class="muted">'+detail+'</div></div></div>'}
-function overview(){return section("राज्यव्यापी कवरेज","केवल वर्तमान registry में मौजूद रिकॉर्ड की गणना")+'<div class="grid">'+metric("विभाग",count("departments"),"स्रोत-सत्यापित रिकॉर्ड") +metric("संस्थाएँ / HOD",count("entities"),"विस्तृत संस्था registry") +metric("टेंडर रिकॉर्ड",count("tenders"),"आधिकारिक स्थिति जाँचना आवश्यक") +metric("Opportunity candidates",count("opportunities"),"सत्यापन से पहले प्रस्ताव नहीं")+'</div><div class="notice">यह स्वतंत्र research prototype है। खाली आँकड़े का अर्थ शून्य सरकारी संस्थाएँ या अवसर नहीं है। Registry अभी सत्यापनाधीन है।</div>'+section("कार्यप्रणाली","हम क्या जोड़ेंगे")+'<div class="grid"><article class="card"><span class="tag">01 · Registry</span><h3>संस्था मानचित्र</h3><p class="muted">GAD, IGOD और e-Service directories का reconciliation.</p></article><article class="card"><span class="tag">02 · Procurement</span><h3>टेंडर intelligence</h3><p class="muted">IT और technology-rich tenders, corrigenda, awards.</p></article><article class="card"><span class="tag">03 · Evidence</span><h3>स्रोत और सत्यापन</h3><p class="muted">प्रकाशन तिथि, retrieval, freshness और confidence.</p></article><article class="card"><span class="tag">04 · DPR</span><h3>समाधान प्रस्ताव</h3><p class="muted">विकल्प, मानव अनुमोदन, जोखिम, लागत और KPI.</p></article></div>'}
-function records(key,fields){const a=data[key]||[];if(!a.length)return empty("अभी कोई प्रकाशित रिकॉर्ड नहीं। आधिकारिक साक्ष्य के सत्यापन के बाद ही डेटा जोड़ा जाएगा।");return '<div class="list">'+a.map(x=>'<div class="row"><div><strong>'+((x.name||x.title||x.claim||"Untitled"))+'</strong><span class="muted">'+(x.source_title||x.category||x.status||"")+'</span></div><span class="tag">'+(x.evidence_grade||x.status||"Review")+'</span></div>').join("")+'</div>'}
-function render(v){$("#nav").querySelectorAll("button").forEach(b=>b.classList.toggle("active",b.dataset.view===v));$("#title").innerHTML=english?"MP Government<br>Evidence-led AI opportunities":"सरकारी कार्यप्रणाली के लिए<br>Evidence-led AI अवसर";$("#subtitle").textContent=english?"A public-research prototype mapping institutions, systems, tenders and verified improvement opportunities.":"संस्थाएँ, मौजूदा तकनीक, प्रक्रियाएँ, टेंडर और सत्यापित सुधार-अवसर एक ही स्थान पर।";const labels={entities:"संस्था registry",systems:"मौजूदा सिस्टम inventory",tenders:"Procurement / Tender intelligence",opportunities:"Automation opportunity register",evidence:"Evidence and source register"};let html=v==="overview"?overview():v==="dpr"?section("DPR Studio","केवल evidence-linked draft; सरकारी submission नहीं")+'<div class="notice">Concept Note और Mini-DPR generation अगला implementation चरण है। अप्रमाणित लागत, लाभ या सरकारी अनुमोदन नहीं गढ़े जाएँगे।</div>':section(labels[v], "आँकड़े स्रोत की पुष्टि और review के बाद जोड़े जाएँगे.")+records(({entities:"entities",systems:"systems",tenders:"tenders",opportunities:"opportunities",evidence:"evidence_claims"})[v]);$("#content").innerHTML=html}
-$("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-view]");if(b)render(b.dataset.view)});$("#lang").addEventListener("click",()=>{english=!english;$("#lang").textContent=english?"हिन्दी":"English";$("#nav").querySelectorAll("button").forEach(b=>{const v=b.dataset.view;b.lastElementChild.textContent=english?({overview:"Executive Overview",entities:"Departments & Entities",systems:"Existing Systems",tenders:"Tender Intelligence",opportunities:"Automation Opportunities",evidence:"Evidence Centre",dpr:"Concept Note / Mini-DPR"}[v]):views[v]});render("overview")});load();
+(() => {
+  const $ = (selector) => document.querySelector(selector);
+  const state = { tab: "overview", lang: "hi", query: "", entityType: "all", tenderStatus: "all" };
+  const hi = {
+    overview: "कार्यकारी अवलोकन", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
+    opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
+    verified: "सत्यापित रिकॉर्ड", entitiesCount: "संस्था रिकॉर्ड", tendersCount: "टेंडर रिकॉर्ड",
+    opportunitiesCount: "अवसर रिकॉर्ड", profileCoverage: "प्रोफाइल कवरेज", recent: "हाल की गतिविधि",
+    noRecords: "अभी कोई सत्यापित रिकॉर्ड उपलब्ध नहीं है।", prototype: "स्वतंत्र शोध प्रोटोटाइप",
+    dataPending: "डेटा सत्यापन जारी होना बाकी है", entitySearch: "संस्था खोजें", tenderSearch: "टेंडर खोजें",
+    voice: "डेमो सुनें", voiceStop: "रोकें", transcript: "डेमो ट्रांसक्रिप्ट", lastRun: "अंतिम स्रोत जाँच",
+    evidenceGrade: "साक्ष्य स्तर", source: "स्रोत", status: "स्थिति", name: "नाम", type: "प्रकार",
+    title: "शीर्षक", department: "विभाग", date: "तिथि", details: "विवरण", all: "सभी",
+    proposalNote: "यह स्टूडियो सत्यापित डेटा आने के बाद स्रोत-आधारित ड्राफ्ट बनाएगा। अभी केवल संरचना उपलब्ध है।",
+    scope: "वर्तमान दायरा: विभागों के आंतरिक प्रशासनिक और कर्मचारी कार्यप्रवाह। नागरिक सेवाएँ शामिल नहीं हैं।"
+  };
+  const en = {
+    overview: "Executive overview", entities: "Government entities", tenders: "Tender intelligence",
+    opportunities: "Automation opportunities", evidence: "Evidence centre", studio: "Concept Note / Mini-DPR",
+    verified: "Verified records", entitiesCount: "Entity records", tendersCount: "Tender records",
+    opportunitiesCount: "Opportunity records", profileCoverage: "Profile coverage", recent: "Recent activity",
+    noRecords: "No verified records are available yet.", prototype: "Independent research prototype",
+    dataPending: "Awaiting verified data", entitySearch: "Search entities", tenderSearch: "Search tenders",
+    voice: "Play demo narration", voiceStop: "Stop", transcript: "Demo transcript", lastRun: "Last source check",
+    evidenceGrade: "Evidence grade", source: "Source", status: "Status", name: "Name", type: "Type",
+    title: "Title", department: "Department", date: "Date", details: "Details", all: "All",
+    proposalNote: "This studio will generate source-linked drafts after verified data is available. Structure only at this stage.",
+    scope: "Current scope: internal administrative and employee workflows. Citizen services are excluded."
+  };
+  const t = (key) => (state.lang === "hi" ? hi : en)[key] || key;
+  const data = () => window.GOVAI.datasets || {};
+  const arr = (key) => Array.isArray(data()[key]) ? data()[key] : [];
+  const esc = (value) => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;", "'":"&#39;"}[c]));
+  const count = (key) => arr(key).length;
+
+  function setActiveTab(tab) {
+    state.tab = tab;
+    document.querySelectorAll("[data-tab]").forEach(el => el.classList.toggle("active", el.dataset.tab === tab));
+    document.querySelectorAll(".view").forEach(el => el.classList.toggle("active", el.id === `view-${tab}`));
+    render();
+  }
+
+  function metric(label, value, note) {
+    return `<article class="metric-card"><div class="metric-label">${esc(label)}</div><div class="metric-value">${value}</div><div class="metric-note">${esc(note)}</div></article>`;
+  }
+
+  function renderOverview() {
+    const verified = [...arr("entities"), ...arr("departments"), ...arr("opportunities"), ...arr("tenders")]
+      .filter(x => ["verified", "officially_reported"].includes(x.verification_status)).length;
+    const sources = arr("sources");
+    const enabledSources = sources.filter(x => x.enabled === true && x.terms_review_status === "approved").length;
+    const lastRun = arr("scan_runs").slice(-1)[0];
+    $("#overview-metrics").innerHTML = [
+      metric(t("entitiesCount"), count("entities") + count("departments"), t("dataPending")),
+      metric(t("opportunitiesCount"), count("opportunities"), t("dataPending")),
+      metric(t("tendersCount"), count("tenders"), t("dataPending")),
+      metric(t("verified"), verified, "V1/V2 verified or officially reported only")
+    ].join("");
+    $("#source-health").innerHTML = `
+      <div class="health-line"><span>${state.lang === "hi" ? "पंजीकृत स्रोत" : "Registered sources"}</span><strong>${sources.length}</strong></div>
+      <div class="health-line"><span>${state.lang === "hi" ? "स्वीकृत एवं सक्षम स्रोत" : "Approved and enabled sources"}</span><strong>${enabledSources}</strong></div>
+      <div class="health-line"><span>${t("lastRun")}</span><strong>${esc(lastRun?.finished_at || "Not run")}</strong></div>
+      <div class="health-line"><span>${state.lang === "hi" ? "परियोजना अवस्था" : "Project state"}</span><strong>Phase 0</strong></div>`;
+    $("#recent-list").innerHTML = arr("changelog").length ? arr("changelog").slice(-5).reverse().map(x => `<li>${esc(x.summary || x.event || "Update")}</li>`).join("") : `<li>${t("noRecords")}</li>`;
+    $("#scope-note").textContent = t("scope");
+  }
+
+  function renderEntities() {
+    const q = state.query.toLowerCase();
+    const rows = [...arr("departments"), ...arr("entities")].filter(x => {
+      const text = `${x.name || ""} ${x.name_hi || ""} ${(x.aliases || []).join(" ")}`.toLowerCase();
+      return text.includes(q) && (state.entityType === "all" || x.entity_type === state.entityType);
+    });
+    $("#entity-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.name_hi || x.name)}</td><td>${esc(x.entity_type || "department")}</td><td>${badge(x.verification_status)}</td><td>${esc(x.last_reviewed_at || "")}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
+  }
+
+  function renderTenders() {
+    const q = state.query.toLowerCase();
+    const rows = arr("tenders").filter(x => `${x.title || ""} ${x.reference_number || ""}`.toLowerCase().includes(q) && (state.tenderStatus === "all" || x.current_status === state.tenderStatus));
+    $("#tender-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.title)}</td><td>${esc(x.reference_number || "Not disclosed")}</td><td>${badge(x.current_status || "unknown")}</td><td>${esc(x.last_verified_at || "")}</td><td><a href="${esc(x.official_portal_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
+  }
+
+  function renderOpportunities() {
+    const rows = arr("opportunities");
+    $("#opportunity-list").innerHTML = rows.length ? rows.map(x => `<article class="opportunity-card"><div class="opportunity-top"><span class="eyebrow">${esc(x.solution_class || "Solution class pending")}</span>${badge(x.verification_status)}</div><h3>${esc(x.title)}</h3><p>${esc(x.problem_statement)}</p><div class="meta-row"><span>${t("department")}: ${esc(x.entity_id)}</span><span>${t("evidenceGrade")}: ${esc(x.evidence_grade || "U")}</span></div></article>`).join("") : `<div class="empty-panel">${t("noRecords")}<br><small>${state.lang === "hi" ? "किसी अनुमान को सत्यापित अवसर के रूप में नहीं दिखाया जाएगा।" : "No hypothesis will be shown as a verified opportunity."}</small></div>`;
+  }
+
+  function renderEvidence() {
+    const rows = arr("evidence_claims");
+    $("#evidence-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.claim_id)}</td><td>${esc(x.claim_text)}</td><td>${esc(x.evidence_grade || "U")}</td><td>${esc(x.retrieved_at || "")}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
+  }
+
+  function badge(status) {
+    const s = String(status || "pending").toLowerCase();
+    return `<span class="badge badge-${esc(s.replace(/[^a-z0-9_-]/g,"-"))}">${esc(status || "pending")}</span>`;
+  }
+
+  function render() {
+    if (!window.GOVAI) return;
+    renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence();
+    $("#studio-note").textContent = t("proposalNote");
+    $("#nav-label-overview").textContent = t("overview");
+    $("#nav-label-entities").textContent = t("entities");
+    $("#nav-label-tenders").textContent = t("tenders");
+    $("#nav-label-opportunities").textContent = t("opportunities");
+    $("#nav-label-evidence").textContent = t("evidence");
+    $("#nav-label-studio").textContent = t("studio");
+    $("#prototype-label").textContent = t("prototype");
+    $("#language-toggle").textContent = state.lang === "hi" ? "EN" : "हिंदी";
+  }
+
+  function speakDemo() {
+    const transcript = state.lang === "hi"
+      ? "यह एक उदाहरणात्मक, प्रस्तावित कार्यप्रवाह है। कर्मचारी अनुरोध और दस्तावेज़ दर्ज करता है। सिस्टम नियमों और उपलब्ध रिकॉर्ड के आधार पर प्रारंभिक जाँच तथा मसौदा तैयार करता है। कर्मचारी परिणाम की समीक्षा करता है। जहाँ आवश्यक हो, अधिकृत अधिकारी ही अंतिम निर्णय और स्वीकृति देता है। यह लाइव सरकारी एकीकरण नहीं है।"
+      : "This is an illustrative proposed workflow. An employee submits a request and supporting documents. The system performs preliminary checks and prepares a draft using configured rules and available records. The employee reviews the result. Where required, only the authorised officer makes the final decision and approval. This is not a live government integration.";
+    $("#demo-transcript").textContent = transcript;
+    if (!("speechSynthesis" in window)) { $("#voice-status").textContent = "Narration unavailable on this browser; transcript is available."; return; }
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(transcript);
+    utterance.lang = state.lang === "hi" ? "hi-IN" : "en-IN";
+    const voices = window.speechSynthesis.getVoices();
+    const preferred = voices.find(v => v.lang.toLowerCase() === utterance.lang.toLowerCase()) || voices.find(v => v.lang.toLowerCase().startsWith(state.lang));
+    if (preferred) utterance.voice = preferred;
+    else $("#voice-status").textContent = state.lang === "hi" ? "इस डिवाइस पर हिंदी आवाज़ उपलब्ध न हो सकती है; ट्रांसक्रिप्ट पढ़ें।" : "A matching voice may not be installed; use the transcript.";
+    window.speechSynthesis.speak(utterance);
+  }
+
+  document.addEventListener("click", (event) => {
+    const tab = event.target.closest("[data-tab]");
+    if (tab) setActiveTab(tab.dataset.tab);
+    if (event.target.id === "language-toggle") { state.lang = state.lang === "hi" ? "en" : "hi"; render(); }
+    if (event.target.id === "voice-play") speakDemo();
+    if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
+  });
+  $("#entity-search").addEventListener("input", e => { state.query = e.target.value; renderEntities(); });
+  $("#tender-search").addEventListener("input", e => { state.query = e.target.value; renderTenders(); });
+  $("#entity-type").addEventListener("change", e => { state.entityType = e.target.value; renderEntities(); });
+  $("#tender-status").addEventListener("change", e => { state.tenderStatus = e.target.value; renderTenders(); });
+  window.GOVAI.ready.then(render);
+})();

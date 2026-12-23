@@ -1,0 +1,18 @@
+(function () {
+  const DATASETS = [
+    "dashboard_config", "departments", "entities", "relationships", "offices",
+    "workforce_aggregates", "systems", "vendors_public", "processes",
+    "opportunities", "solution_options", "evidence_claims", "tenders", "sources", "scan_runs", "changelog"
+  ];
+  window.GOVAI = { datasets: {}, loadError: null };
+  window.GOVAI.ready = Promise.all(DATASETS.map(async (name) => {
+    try {
+      const response = await fetch(`data/${name}.json`, { cache: "no-store" });
+      if (!response.ok) throw new Error(`${name}: HTTP ${response.status}`);
+      window.GOVAI.datasets[name] = await response.json();
+    } catch (error) {
+      window.GOVAI.datasets[name] = name === "dashboard_config" ? {} : [];
+      window.GOVAI.loadError = window.GOVAI.loadError || error.message;
+    }
+  }));
+})();

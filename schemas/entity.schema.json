@@ -1,79 +1,24 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "MP Government Entity",
-  "type": "object",
-  "required": [
-    "entity_id",
-    "name",
-    "entity_type",
-    "verification_status",
-    "evidence_ids"
-  ],
-  "properties": {
-    "entity_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "name": {
-      "type": "string",
-      "minLength": 1
-    },
-    "aliases": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "entity_type": {
-      "type": "string"
-    },
-    "parent_entity_id": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "legal_form": {
-      "type": [
-        "string",
-        "null"
-      ]
-    },
-    "effective_from": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "date"
-    },
-    "effective_to": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "date"
-    },
-    "verification_status": {
-      "enum": [
-        "verified",
-        "officially_reported",
-        "secondary",
-        "inference",
-        "pending"
-      ]
-    },
-    "evidence_ids": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "last_verified_at": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "format": "date-time"
-    }
-  }
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Government entity record",
+  "type":"object",
+  "required":["entity_id","name","entity_type","verification_status","evidence_ids","last_reviewed_at"],
+  "properties":{
+    "entity_id":{"type":"string","minLength":3},
+    "name":{"type":"string","minLength":2},
+    "name_hi":{"type":["string","null"]},
+    "aliases":{"type":"array","items":{"type":"string"}},
+    "entity_type":{"enum":["department","directorate","commissionerate","attached_office","subordinate_office","district_office","division_office","tehsil_office","corporation","board","mandal","psu","authority","commission","society","mission","autonomous_body","other"]},
+    "parent_entity_id":{"type":["string","null"]},
+    "legal_form":{"type":["string","null"]},
+    "ownership_status":{"type":["string","null"]},
+    "headquarters":{"type":["string","null"]},
+    "effective_from":{"type":["string","null"],"format":"date"},
+    "effective_to":{"type":["string","null"],"format":"date"},
+    "verification_status":{"enum":["verified","officially_reported","secondary","inference","pending","contradictory"]},
+    "evidence_ids":{"type":"array","items":{"type":"string"}},
+    "last_reviewed_at":{"type":"string","format":"date"},
+    "next_review_at":{"type":["string","null"],"format":"date"}
+  },
+  "additionalProperties":true
 }
