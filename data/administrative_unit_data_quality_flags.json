@@ -1,9 +1,9 @@
 [
   {
     "flag_id": "DQ-INDORE-TEHSIL-COUNT-CONFLICT",
-    "severity": "high",
+    "severity": "medium",
     "district_candidate_id": "MP-DISTRICT-021",
-    "issue": "Official sources present separate unit categories and an intra-document contradiction: Indore Tehsil page (2020) lists 10 names; Collector-forwarded DEP dated 23 Sep 2021 says '10 tehsils' but shows only nine names while its table reports 5 Revenue Tehsils and 10 Revenue Subdivisions; latest Demography page (30 Jul 2026) reports 5 Revenue Tehsils and 10 Revenue Subdivisions.",
+    "issue": "The official Indore Demography page reports 5 Revenue Tehsils and 10 Revenue Subdivisions, but its footer is 08 Aug 2019 (not 30 Jul 2026). Gazette notification F-1-49/2018/VII/6 dated 17 Dec 2018 creates five new tehsils effective 01 Jan 2019 and renames the remaining Indore tehsil Juni Indore. The official Tehsil page lists 10 names and the District Officers Directory updated 16 Oct 2026 lists 10 SDM and 10 Tehsildar designation entries. The 2021 District Environment Plan table repeats the stale five-tehsil figure, while its narrative claims ten but visibly lists only nine.",
     "observations": [
       {
         "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
@@ -26,7 +26,7 @@
         "published_date": "2026-07-30"
       }
     ],
-    "resolution_status": "latest_officially_reported_count_5_cross_source_supported_legal_roster_pending",
+    "resolution_status": "ten_name_roster_supported_by_gazette_text_and_2026_official_directory_original_pdf_and_lgd_boundary_validation_pending",
     "publication_rule": "Dashboard may display ten tehsils as the best-supported current official roster, showing Gazette effective date 01 Jan 2019 and Directory updated 16 Oct 2026. Disclose that the original GovtPress PDF has not been retrieved directly and individual LGD/jurisdiction crosswalk remains pending. Treat Demography 5 and 2021 DEP table 5 as stale/historical, not current roster."
   },
   {

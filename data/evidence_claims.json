@@ -508,15 +508,15 @@
   },
   {
     "claim_id": "CLM-INDORE-DEMOGRAPHY-2026-07-30",
-    "claim_text": "The Indore District Demography page last updated 30 Jul 2026 reports 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 ULBs, 676 Revenue Villages and 621 Development Villages. This conflicts with the older page listing 10 tehsil names. The village and local-body figures are as-published page aggregates, not independently reconciled with LGD codes in this project yet.",
+    "claim_text": "Correction of the earlier extraction: the Indore District Demography page reports 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 ULBs, 676 Revenue Villages and 621 Development Villages, but the page footer actually says Last Updated 08 Aug 2019 (not 30 Jul 2026). It is therefore a stale 2019 aggregate snapshot. Its five-tehsil figure is contradicted by the Gazette notification creating five new tehsils effective 01 Jan 2019 and by the official ten-name Tehsil page/current 2026 District Officers Directory. Keep it as historical source inconsistency only.",
     "publisher": "District Administration Indore, Government of Madhya Pradesh",
     "source_url": "https://indore.nic.in/en/demography/",
-    "published_date": "2026-07-30",
+    "published_date": "2019-08-08",
     "retrieved_at": "2026-12-23",
     "evidence_grade": "V1",
-    "verification_status": "officially_reported_with_cross_source_conflict",
-    "confidence": "high_for_page_snapshot",
-    "scope_limit": "Do not use the 5 tehsil count as a full named roster; reconcile via LGD/Revenue data.",
+    "verification_status": "stale_official_2019_snapshot_superseded_by_gazette_and_current_directory",
+    "confidence": "high_for_published_page_content_and_footer; stale_for_current_roster",
+    "scope_limit": "Do not treat 5 Revenue Tehsils as the current count. It is a 2019 page snapshot; original Government Press Gazette PDF remains pending direct retrieval.",
     "review_required": true
   },
   {
