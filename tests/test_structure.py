@@ -354,6 +354,35 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(jan9["implementation_status"],"not_verified")
         self.assertEqual(jan16["implementation_status"],"content_not_retrieved")
         self.assertIn("2025-03-31",{x["date"] for x in jan9["target_dates"]})
+    def test_jun_jul_2025_gad_eoffice_orders_are_metadata_only_and_not_rollout_proof(self):
+        rows = load("statewide_policy_control_observations.json")
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        expected = [
+            "POL-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-2025-06-02",
+            "POL-MP-GAD-EOFFICE-HOD-DISTRICT-DIVISION-2025-06-11",
+            "POL-MP-GAD-EOFFICE-DISTRICT-DIVISION-2025-07-02"
+        ]
+        for observation_id in expected:
+            item = next(x for x in rows if x["observation_id"] == observation_id)
+            self.assertEqual(item["implementation_status"], "content_not_retrieved")
+            self.assertEqual(item["current_compliance_status"], "not_verified")
+            self.assertEqual(item["evidence_grade"], "S")
+            source = next(x for x in sources if x["source_id"] == item["source_id"])
+            claim = next(x for x in claims if x["claim_id"] == item["claim_ids"][0])
+            self.assertFalse(source["enabled"])
+            self.assertEqual(claim["verification_status"], "third_party_circular_title_date_reference_metadata_only_content_not_retrieved")
+
+    def test_parliamentary_affairs_work_allocation_rules_are_not_statewide_schedule_amendment(self):
+        rules = load("rules_version_register.json")
+        rows = load("statewide_policy_control_observations.json")
+        item = next(x for x in rows if x["observation_id"] == "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19")
+        order = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0012/2024")
+        self.assertEqual(item["implementation_status"], "content_not_retrieved")
+        self.assertIn("department-specific", item["directive_summary"])
+        self.assertNotIn("GAD/2/0012/2024", [str(x.get("number")) for x in rules["identified_amendments"]])
+        self.assertEqual(order["status"], "third_party_circular_index_metadata_only; original Gazette and departmental schedule not retrieved")
+
     def test_indore_eoffice_rollout_is_secondary_preparation_not_live_go_live_proof(self):
         item=next(x for x in load("statewide_policy_control_observations.json") if x["observation_id"]=="POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16")
         self.assertEqual(item["evidence_grade"],"S")

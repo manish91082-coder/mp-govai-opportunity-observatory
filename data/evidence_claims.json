@@ -1159,5 +1159,62 @@
     "notification_number_as_indexed": "317",
     "pdf_preview_status": "not_retrieved",
     "pdf_bytes_retrieved": false
+  },
+  {
+    "claim_id": "CLM-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-META-2025-06-02",
+    "claim_text": "The IndianEmployees.com GAD circular index page lists an order/circular dated 2025-06-02, reference F 19-37/2017/1/4, titled \"Formation of a project steering committee for high-level monitoring and implementation of eOffice at the Ministry\". The indexed title indicates the subject only; the signed GAD instrument, annexures, specific directions and actual implementation status were not retrieved. This is third-party metadata evidence only.",
+    "publisher": "IndianEmployees.com (third-party GAD circular index)",
+    "source_url": "https://www.indianemployees.com/circular/department/mp-general-administration/8",
+    "published_date": "2025-06-02",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "third_party_circular_title_date_reference_metadata_only_content_not_retrieved",
+    "confidence": "high_for_indexed_title_date_and_reference_only",
+    "scope_limit": "The index lists an order concerning constitution of a project steering committee for ministry-level eOffice monitoring/implementation. Committee membership, powers, cadence, reporting duties and actual operation were not retrieved. Do not infer compliance, actual deployment, active users or current local/statewide system coverage.",
+    "review_required": true,
+    "document_number": "F 19-37/2017/1/4"
+  },
+  {
+    "claim_id": "CLM-MP-GAD-EOFFICE-HOD-DISTRICT-DIVISION-META-2025-06-11",
+    "claim_text": "The IndianEmployees.com GAD circular index page lists an order/circular dated 2025-06-11, reference GAD/55/01/0002/2024, titled \"Implementation of eOffice project at HOD offices, district and divisional level\". The indexed title indicates the subject only; the signed GAD instrument, annexures, specific directions and actual implementation status were not retrieved. This is third-party metadata evidence only.",
+    "publisher": "IndianEmployees.com (third-party GAD circular index)",
+    "source_url": "https://www.indianemployees.com/circular/department/mp-general-administration/8",
+    "published_date": "2025-06-11",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "third_party_circular_title_date_reference_metadata_only_content_not_retrieved",
+    "confidence": "high_for_indexed_title_date_and_reference_only",
+    "scope_limit": "The index lists this title, reference number and date. The detailed circular text, deadlines, applicability, roles and implementation conditions were not retrieved. Do not infer compliance, actual deployment, active users or current local/statewide system coverage.",
+    "review_required": true,
+    "document_number": "GAD/55/01/0002/2024"
+  },
+  {
+    "claim_id": "CLM-MP-GAD-EOFFICE-DISTRICT-DIVISION-META-2025-07-02",
+    "claim_text": "The IndianEmployees.com GAD circular index page lists an order/circular dated 2025-07-02, reference GAD/55/01/0002/2024, titled \"Implementation of eOffice project at district and divisional level\". The indexed title indicates the subject only; the signed GAD instrument, annexures, specific directions and actual implementation status were not retrieved. This is third-party metadata evidence only.",
+    "publisher": "IndianEmployees.com (third-party GAD circular index)",
+    "source_url": "https://www.indianemployees.com/circular/department/mp-general-administration/8",
+    "published_date": "2025-07-02",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "third_party_circular_title_date_reference_metadata_only_content_not_retrieved",
+    "confidence": "high_for_indexed_title_date_and_reference_only",
+    "scope_limit": "The index lists this title, reference number and date. The detailed circular text, deadlines, applicability, roles and implementation conditions were not retrieved. Do not infer compliance, actual deployment, active users or current local/statewide system coverage.",
+    "review_required": true,
+    "document_number": "GAD/55/01/0002/2024"
+  },
+  {
+    "claim_id": "CLM-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19-META",
+    "claim_text": "The IndianEmployees.com circular detail page lists GAD/2/0012/2024 dated 08 Jul 2025 and describes it as relating to the Parliamentary Affairs Department's work-allocation rules published in the Extraordinary Gazette dated 19 Jun 2025. The embedded PDF preview was not readable in this review. The title indicates a departmental work-allocation instrument; it is not treated as a State-wide Business (Allocation) Rules amendment or proof of department creation/legal hierarchy.",
+    "publisher": "IndianEmployees.com (third-party circular index)",
+    "source_url": "https://www.indianemployees.com/circular/details/regarding-the-work-allocation-rules-of-the-department-of-parliamentary-affairs-published-in-the-extraordinary-gazette",
+    "published_date": "2025-07-08",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "third_party_circular_reference_and_gazette_date_metadata_only_content_not_retrieved",
+    "confidence": "high_for_circular_title_reference_date_and_stated_gazette_date_only",
+    "scope_limit": "The actual Gazette notification dated 19 Jun 2025, departmental work allocation schedule, commencement date and legal effect were not retrieved. Do not treat as a State-wide Business (Allocation) Rules amendment or update any legal-entity count from this record.",
+    "review_required": true,
+    "document_number": "GAD/2/0012/2024",
+    "related_gazette_date": "2025-06-19"
   }
 ]

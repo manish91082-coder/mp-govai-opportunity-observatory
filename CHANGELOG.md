@@ -1,3 +1,9 @@
+## 2.7 — 23 December 2026
+- Added source-linked metadata for GAD eOffice steering committee (02 Jun 2025), HOD/district/division rollout (11 Jun 2025) and district/division rollout (02 Jul 2025).
+- Added a separate department-specific Parliamentary Affairs work-allocation rules reference (GAD/2/0012/2024, 08 Jul 2025; Gazette said to be 19 Jun 2025).
+- Kept all four items metadata-only, content_not_retrieved and implementation not verified; did not promote them to the State-wide Business (Allocation) Rules chain.
+- Added regression tests that prevent rollout and legal-hierarchy claims from titles/index metadata alone.
+
 ## 2.6 — 23 December 2026
 - Added individual source and evidence-claim records for the six indexed 2024 Business (Allocation) Rules amendments.
 - Linked each date/number to its exact third-party Gazette index URL; embedded Drive PDF content remains unverified.

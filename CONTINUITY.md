@@ -404,3 +404,24 @@ The base 06 Oct 2023 Rules entry links individual third-party GAD Gazette pages.
 Gazette No.369 (30 Dec 2025) is separately represented by the archived Gazette text and had its Schedule text inspected; original Government Press hosting remains preferred. The 4 Dec 2026 ministerial charge order under Rule 4 is separate from Schedule amendments. The F-1-5/2020 PHME merger/name-change reference is also separate from the Business (Allocation) Rules amendment No.30 dated 12 Feb 2024.
 
 The base rules file and all amendment index records form a retrieval chain, not yet an authoritative consolidated Schedule. Current master department count stays null until original primary instruments, effective dates and the complete Schedule are reconciled.
+
+
+## GAD eOffice implementation and Parliamentary Affairs allocation signals — 23 December 2026
+
+The IndianEmployees.com GAD circular index (page 8) lists three additional 2025 eOffice governance/implementation instruments:
+- 02 Jun 2025, F 19-37/2017/1/4: Ministry-level eOffice project steering committee for high-level monitoring/implementation.
+- 11 Jun 2025, GAD/55/01/0002/2024: eOffice implementation at HOD offices, districts and divisions.
+- 02 Jul 2025, GAD/55/01/0002/2024: eOffice implementation at district and division level.
+
+Only titles/reference/date were observed in the third-party index. Their signed circulars and annexures were not retrieved. They are now separate source-linked policy observations with content_not_retrieved and current_compliance_status=not_verified. No deadline, coverage, role assignment or live deployment is inferred.
+
+A separate GAD circular detail page lists GAD/2/0012/2024 dated 08 Jul 2025, referring to Parliamentary Affairs Department work-allocation rules reportedly published in the Extraordinary Gazette on 19 Jun 2025. This is provisionally registered as a department-specific work-allocation instrument, not as an amendment to the State-wide Business (Allocation) Rules Schedule. The Gazette and departmental schedule text have not been retrieved; no department count or parentage is updated.
+
+Exact next verification: obtain original signed GAD circulars/orders dated 02 Jun, 11 Jun and 02 Jul 2025; retrieve 19 Jun Gazette and the 08 Jul GAD letter with its departmental allocation schedule; compare legal effect and operational implementation separately.
+
+
+## 2025 GAD implementation instruments discovered for validation
+
+A third-party GAD index lists a Ministry-level eOffice steering-committee order (02 Jun 2025, F 19-37/2017/1/4), HOD/district/division eOffice implementation (11 Jun 2025, GAD/55/01/0002/2024), and district/division implementation (02 Jul 2025, same reference). These are metadata only until signed texts and annexures are obtained. Do not use them as proof of rollout completion.
+
+The same index lists an 08 Jul 2025 GAD letter GAD/2/0012/2024 referring to Parliamentary Affairs Department work-allocation rules published in the 19 Jun 2025 Extraordinary Gazette. Treat this as a separate department-specific instrument, not a State-wide Business (Allocation) Rules Schedule amendment until primary text proves otherwise.

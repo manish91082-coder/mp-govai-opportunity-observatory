@@ -1145,5 +1145,35 @@
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
     "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved."
+  },
+  {
+    "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-CIRCULARS-JUN-JUL",
+    "publisher": "IndianEmployees.com (third-party GAD circular index)",
+    "title": "General Administration Department circular index, Madhya Pradesh, page 8",
+    "url": "https://www.indianemployees.com/circular/department/mp-general-administration/8",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_circular_index_metadata",
+    "scope": "The page lists a 02 Jun 2025 ministry eOffice project steering committee order (F 19-37/2017/1/4), an 11 Jun 2025 eOffice implementation circular for HOD offices/district/division (GAD/55/01/0002/2024), and a 02 Jul 2025 eOffice implementation circular for district/division (same reference). This is listing metadata only; full circular texts were not retrieved in this review.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-23",
+    "notes": "No implementation directions, deadlines, office coverage or current eOffice deployment status are inferred from titles. Retrieve original signed GAD circulars and annexures. Third-party mirror/index only."
+  },
+  {
+    "source_id": "SRC-INDIANEMPLOYEES-GAD-PARLIAMENTARY-AFFAIRS-ALLOCATION-2025-07-08",
+    "publisher": "IndianEmployees.com (third-party GAD circular index; embedded PDF hosted on Google Drive)",
+    "title": "GAD/2/0012/2024 — Parliamentary Affairs Department work-allocation rules reference",
+    "url": "https://www.indianemployees.com/circular/details/regarding-the-work-allocation-rules-of-the-department-of-parliamentary-affairs-published-in-the-extraordinary-gazette",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_circular_index_metadata",
+    "scope": "The circular page shows GAD/2/0012/2024 dated 08 Jul 2025 and says it concerns the Parliamentary Affairs Department's work-allocation rules published in an Extraordinary Gazette on 19 Jun 2025. The embedded Drive preview contents were not retrieved.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-23",
+    "notes": "This appears to reference department-specific work-allocation rules, not necessarily a change to the State-wide Business (Allocation) Rules Schedule. Keep it as a distinct instrument pending primary Gazette/order text; do not alter department counts or parentage from this metadata."
   }
 ]

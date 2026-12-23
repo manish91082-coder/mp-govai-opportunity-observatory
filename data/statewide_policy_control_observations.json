@@ -109,5 +109,77 @@
     "reported_training_group_count": 2,
     "planned_go_live_date": "2025-04-01",
     "current_dec_2026_status": "not_verified"
+  },
+  {
+    "observation_id": "POL-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-2025-06-02",
+    "observation_type": "ministry_eoffice_governance_order_metadata",
+    "issuer": "General Administration Department, Government of Madhya Pradesh",
+    "document_number": "F 19-37/2017/1/4",
+    "issued_on": "2025-06-02",
+    "scope": "Formation of a project steering committee for high-level monitoring and implementation of eOffice at the Ministry",
+    "directive_summary": "The index lists an order concerning constitution of a project steering committee for ministry-level eOffice monitoring/implementation. Committee membership, powers, cadence, reporting duties and actual operation were not retrieved.",
+    "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-CIRCULARS-JUN-JUL",
+    "claim_ids": [
+      "CLM-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-META-2025-06-02"
+    ],
+    "implementation_status": "content_not_retrieved",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "S",
+    "reviewed_at": "2026-12-23",
+    "notes": "Third-party index metadata only. No circular body/annexure, roles, dates, coverage or compliance evidence retrieved. Do not infer current statewide or district rollout completion."
+  },
+  {
+    "observation_id": "POL-MP-GAD-EOFFICE-HOD-DISTRICT-DIVISION-2025-06-11",
+    "observation_type": "statewide_eoffice_implementation_order_metadata",
+    "issuer": "General Administration Department, Government of Madhya Pradesh",
+    "document_number": "GAD/55/01/0002/2024",
+    "issued_on": "2025-06-11",
+    "scope": "Implementation of eOffice project at HOD offices, district and divisional level",
+    "directive_summary": "The index lists this title, reference number and date. The detailed circular text, deadlines, applicability, roles and implementation conditions were not retrieved.",
+    "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-CIRCULARS-JUN-JUL",
+    "claim_ids": [
+      "CLM-MP-GAD-EOFFICE-HOD-DISTRICT-DIVISION-META-2025-06-11"
+    ],
+    "implementation_status": "content_not_retrieved",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "S",
+    "reviewed_at": "2026-12-23",
+    "notes": "Third-party index metadata only. No circular body/annexure, roles, dates, coverage or compliance evidence retrieved. Do not infer current statewide or district rollout completion."
+  },
+  {
+    "observation_id": "POL-MP-GAD-EOFFICE-DISTRICT-DIVISION-2025-07-02",
+    "observation_type": "statewide_eoffice_implementation_order_metadata",
+    "issuer": "General Administration Department, Government of Madhya Pradesh",
+    "document_number": "GAD/55/01/0002/2024",
+    "issued_on": "2025-07-02",
+    "scope": "Implementation of eOffice project at district and divisional level",
+    "directive_summary": "The index lists this title, reference number and date. The detailed circular text, deadlines, applicability, roles and implementation conditions were not retrieved.",
+    "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-CIRCULARS-JUN-JUL",
+    "claim_ids": [
+      "CLM-MP-GAD-EOFFICE-DISTRICT-DIVISION-META-2025-07-02"
+    ],
+    "implementation_status": "content_not_retrieved",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "S",
+    "reviewed_at": "2026-12-23",
+    "notes": "Third-party index metadata only. No circular body/annexure, roles, dates, coverage or compliance evidence retrieved. Do not infer current statewide or district rollout completion."
+  },
+  {
+    "observation_id": "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19",
+    "observation_type": "department_specific_work_allocation_rules_metadata",
+    "issuer": "General Administration Department, Government of Madhya Pradesh",
+    "document_number": "GAD/2/0012/2024",
+    "issued_on": "2025-07-08",
+    "scope": "Parliamentary Affairs Department work-allocation rules reportedly published in Extraordinary Gazette dated 19 Jun 2025",
+    "directive_summary": "Third-party circular listing describes GAD/2/0012/2024 dated 08 Jul 2025 as relating to department-specific work-allocation rules for Parliamentary Affairs published in the 19 Jun 2025 Extraordinary Gazette. The actual Gazette and schedule text were not retrieved; no department-wide allocation or legal status is inferred.",
+    "source_id": "SRC-INDIANEMPLOYEES-GAD-PARLIAMENTARY-AFFAIRS-ALLOCATION-2025-07-08",
+    "claim_ids": [
+      "CLM-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19-META"
+    ],
+    "implementation_status": "content_not_retrieved",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "S",
+    "reviewed_at": "2026-12-23",
+    "notes": "Keep distinct from the State-wide Business (Allocation) Rules Schedule until primary Gazette text confirms relationship and effect."
   }
 ]

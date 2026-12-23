@@ -134,6 +134,19 @@
         "SRC-PHME-ADMIN-REPORT-2023-24"
       ],
       "note": "Separate from the third-party-indexed Business (Allocation) Rules amendment No.30 dated the same day. Do not merge document identities or assume identical legal scope."
+    },
+    {
+      "date": "2025-07-08",
+      "document_reference": "GAD/2/0012/2024",
+      "subject": "Parliamentary Affairs Department work-allocation rules, reportedly published in Extraordinary Gazette on 19 Jun 2025",
+      "status": "third_party_circular_index_metadata_only; original Gazette and departmental schedule not retrieved",
+      "source_ids": [
+        "SRC-INDIANEMPLOYEES-GAD-PARLIAMENTARY-AFFAIRS-ALLOCATION-2025-07-08"
+      ],
+      "claim_ids": [
+        "CLM-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19-META"
+      ],
+      "note": "Treat as a separate department-specific work-allocation instrument, not as an amendment to the State-wide Business (Allocation) Rules Schedule unless primary Gazette text proves otherwise."
     }
   ]
 }
