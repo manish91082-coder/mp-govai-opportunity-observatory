@@ -284,5 +284,31 @@
     "confidence": "high_for_page_result_count_and_visible_labels",
     "scope_limit": "Mixed programme/portal category; not legal-entity count and parentage not inferred",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-DISTRICT-PORTAL-55-20261223",
+    "claim_text": "The Government of Madhya Pradesh District Portal displays 55 named districts and links each to a district website. This is used as a complete 55-name directory capture. It is cross-reconciled with IGOD's Districts category, where the first 25 names are visible in the retrieved page text. District-to-division assignments and the latest Revenue Department legal notifications are not inferred from this portal landing page.",
+    "publisher": "Government of Madhya Pradesh, District Portal",
+    "source_url": "https://mpdistricts.nic.in/",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_portal_listed_names",
+    "scope_limit": "Directory source; not proof of latest legal district creation/merger or Revenue Department effective dates",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-DIVISION-10-20261223",
+    "claim_text": "The Government of Madhya Pradesh District Portal displays ten named divisions: Bhopal, Chambal, Gwalior, Indore, Jabalpur, Narmadapuram, Rewa, Sagar, Shahdol and Ujjain. The landing page does not provide district-to-division parent assignments in a directly parseable hierarchy; relationships remain unresolved pending official division/Revenue records.",
+    "publisher": "Government of Madhya Pradesh, District Portal",
+    "source_url": "https://mpdistricts.nic.in/",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_visible_division_labels",
+    "scope_limit": "Directory labels only; no inferred parent links",
+    "review_required": true
   }
 ]

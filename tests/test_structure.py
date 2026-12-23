@@ -74,10 +74,20 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(len({x["membership_id"] for x in rows}),135)
         self.assertTrue(all(x["legal_form_status"]=="not_determined_from_directory_category" for x in rows))
         self.assertTrue(all(x["parent_entity_id"] is None for x in rows))
-    def test_district_directory_capture_is_explicitly_partial(self):
+    def test_district_directory_55_names_from_state_portal_and_25_igod_crosschecks(self):
         rows=load("district_directory_candidates.json")
-        self.assertEqual(len(rows),25)
-        self.assertTrue(all(x["category_result_total"]==55 and x["capture_status"]=="first_visible_page_only" for x in rows))
+        self.assertEqual(len(rows),55)
+        self.assertEqual(len({x["district_candidate_id"] for x in rows}),55)
+        self.assertEqual(len({x["state_portal_position"] for x in rows}),55)
+        self.assertTrue(all(x["capture_status"]=="complete_state_portal_listing" for x in rows))
+        self.assertEqual(sum(1 for x in rows if x["igod_crosscheck"]["present_in_first_25_igod_records"]),25)
+        khandwa=next(x for x in rows if x["name_en"]=="Khandwa")
+        self.assertEqual(khandwa["igod_crosscheck"]["igod_display_name"],"Khandwa (East Nimar)")
+        self.assertIsNone(khandwa["parent_division_id"])
+    def test_division_directory_has_10_names_and_no_inferred_district_parentage(self):
+        rows=load("division_directory_candidates.json")
+        self.assertEqual(len(rows),10)
+        self.assertTrue(all(x["parent_relationship_status"]=="unresolved" for x in rows))
     def test_igod_duplicate_audit_distinguishes_exact_duplicates_from_legal_entities(self):
         audit=load("igod_duplicate_audit.json")[0]
         self.assertEqual(audit["raw_membership_count"],135)

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Madhya Pradesh division directory candidate",
+  "type": "object",
+  "required": [
+    "division_candidate_id",
+    "display_name",
+    "name_hi",
+    "name_en",
+    "source_id",
+    "source_url",
+    "source_evidence_id",
+    "division_portal_url",
+    "record_status"
+  ],
+  "properties": {
+    "division_candidate_id": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "name_hi": {
+      "type": "string"
+    },
+    "name_en": {
+      "type": "string"
+    },
+    "source_id": {
+      "const": "SRC-MP-DISTRICT-PORTAL"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_evidence_id": {
+      "type": "string"
+    },
+    "division_portal_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "record_status": {
+      "const": "geography_directory_candidate"
+    },
+    "parent_relationship_status": {
+      "const": "unresolved"
+    },
+    "evidence_grade": {
+      "const": "V1"
+    }
+  },
+  "additionalProperties": true
+}

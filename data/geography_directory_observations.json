@@ -1,0 +1,26 @@
+[
+  {
+    "observation_id": "OBS-MP-DISTRICT-PORTAL-55",
+    "source_id": "SRC-MP-DISTRICT-PORTAL",
+    "category_label": "Districts",
+    "result_count": 55,
+    "captured_named_entries": 55,
+    "source_url": "https://mpdistricts.nic.in/",
+    "retrieved_at": "2026-12-23",
+    "capture_status": "complete_state_portal_listing",
+    "evidence_id": "CLM-MP-DISTRICT-PORTAL-55-20261223",
+    "note": "Official state district portal lists 55 district names; source page also lists 10 divisions. This is a directory observation, not a legal consolidation of Revenue Department district notifications."
+  },
+  {
+    "observation_id": "OBS-MP-DIVISIONS-10",
+    "source_id": "SRC-MP-DISTRICT-PORTAL",
+    "category_label": "Divisions",
+    "result_count": 10,
+    "captured_named_entries": 10,
+    "source_url": "https://mpdistricts.nic.in/",
+    "retrieved_at": "2026-12-23",
+    "capture_status": "complete_state_portal_listing",
+    "evidence_id": "CLM-MP-DIVISION-10-20261223",
+    "note": "Official state district portal lists 10 divisions. District-to-division parent relationships remain unresolved pending official maps/orders."
+  }
+]

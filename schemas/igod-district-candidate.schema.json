@@ -1,18 +1,17 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "IGOD district directory candidate",
+  "title": "Madhya Pradesh official state district portal candidate",
   "type": "object",
   "required": [
     "district_candidate_id",
     "display_name",
-    "directory_category",
-    "directory_page_url",
-    "category_result_total",
-    "visible_position",
-    "retrieved_at",
-    "page_last_updated",
-    "capture_status",
+    "name_en",
+    "name_hi",
+    "source_id",
+    "source_url",
     "source_evidence_id",
+    "state_portal_position",
+    "capture_status",
     "record_status"
   ],
   "properties": {
@@ -22,36 +21,52 @@
     "display_name": {
       "type": "string"
     },
-    "directory_category": {
-      "const": "Districts"
+    "name_en": {
+      "type": "string"
     },
-    "directory_page_url": {
+    "name_hi": {
+      "type": "string"
+    },
+    "state_portal_position": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 55
+    },
+    "source_id": {
+      "const": "SRC-MP-DISTRICT-PORTAL"
+    },
+    "source_url": {
       "type": "string",
       "format": "uri"
     },
-    "category_result_total": {
-      "const": 55
+    "source_evidence_id": {
+      "type": "string"
     },
-    "visible_position": {
-      "type": "integer",
-      "minimum": 1
+    "official_district_website_url": {
+      "type": "string",
+      "format": "uri"
     },
     "retrieved_at": {
       "type": "string",
       "format": "date"
     },
-    "page_last_updated": {
-      "type": "string",
-      "format": "date"
-    },
     "capture_status": {
-      "const": "first_visible_page_only"
+      "const": "complete_state_portal_listing"
     },
-    "source_evidence_id": {
-      "type": "string"
+    "igod_crosscheck": {
+      "type": "object"
     },
     "record_status": {
       "const": "geography_directory_candidate"
+    },
+    "parent_division_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_revenue_district_status": {
+      "type": "string"
     }
   },
   "additionalProperties": true

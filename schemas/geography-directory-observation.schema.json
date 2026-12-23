@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Geography directory observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "source_id",
+    "category_label",
+    "result_count",
+    "captured_named_entries",
+    "source_url",
+    "evidence_id"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "category_label": {
+      "type": "string"
+    },
+    "result_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "captured_named_entries": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "capture_status": {
+      "type": "string"
+    },
+    "evidence_id": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

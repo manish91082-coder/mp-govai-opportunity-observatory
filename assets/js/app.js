@@ -106,10 +106,14 @@
     const categories = arr("igod_category_observations");
     const memberships = arr("igod_directory_memberships");
     const districtCapture = arr("district_directory_candidates").length;
+    const divisionCapture = arr("division_directory_candidates").length;
+    const igodDistrictNames = categories.find(x => x.category_code === "districts")?.captured_named_entries || 0;
     const igodTotal = memberships.length;
     $("#igod-category-summary").innerHTML = [
-      metric(state.lang === "hi" ? "IGOD raw memberships" : "IGOD raw memberships", igodTotal, state.lang === "hi" ? "Entity count नहीं; category memberships" : "Not unique entities; category memberships"),
-      metric(state.lang === "hi" ? "जिले: नाम capture" : "District names captured", `${districtCapture} / 55`, state.lang === "hi" ? "पहले visible group तक; शेष extraction बाकी" : "First visible group only; remaining extraction pending")
+      metric("IGOD raw memberships", igodTotal, state.lang === "hi" ? "कानूनी संस्थाओं की संख्या नहीं; directory memberships" : "Not unique legal entities; directory memberships"),
+      metric(state.lang === "hi" ? "MP State Portal के जिले" : "MP State Portal districts", `${districtCapture} / 55`, state.lang === "hi" ? "55 नाम capture; वर्तमान कानूनी स्थिति की पुष्टि शेष" : "55 names captured; current legal status validation remains"),
+      metric(state.lang === "hi" ? "MP State Portal divisions" : "MP State Portal divisions", `${divisionCapture} / 10`, state.lang === "hi" ? "जिला-to-division mapping अभी unresolved" : "District-to-division mapping unresolved"),
+      metric(state.lang === "hi" ? "IGOD जिले (पहला visible group)" : "IGOD districts (first visible group)", `${igodDistrictNames} / 55`, state.lang === "hi" ? "IGOD में पहले 25 names cross-visible; state portal की अलग सूची से पूरक" : "First 25 IGOD names cross-visible; supplemented from state portal")
     ].join("");
     $("#igod-category-table").innerHTML = categories.length ? categories.map(x => `<tr><td>${esc(x.category_label)}</td><td>${esc(x.result_count)}</td><td>${esc(x.captured_named_entries)} / ${esc(x.result_count)}</td><td>${esc(x.page_last_updated)}</td><td>${esc(x.capture_status)}</td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
     const q = state.query.toLowerCase();

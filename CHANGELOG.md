@@ -44,3 +44,9 @@
 ## 1.5 — 23 December 2026
 - Added five more IGOD Others entries from continuation page, increasing capture from 25/40 to 30/40.
 - Total raw IGOD membership records increased to 135; duplicate audit refreshed; validation/test expectations updated.
+
+## 1.6 — 23 December 2026
+- Captured all 55 MP State Portal district names and all 10 divisions in separate source-backed geography datasets.
+- Cross-checked 25 district names against IGOD's first visible group; retained Khandwa / Khandwa (East Nimar) as one name variant.
+- Kept district-to-division parentage and current Revenue legal effective dates unresolved pending official maps/orders.
+- Added geography data loading, dashboard metrics, validator checks, 20th structural test and schemas.

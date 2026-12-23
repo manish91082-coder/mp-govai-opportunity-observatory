@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","igod_category_observations","procurement_policy_changes","igod_duplicate_audit"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","igod_category_observations","procurement_policy_changes","igod_duplicate_audit"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -70,11 +70,24 @@ def main():
                 if item.get("parent_entity_id") is not None: ERRORS.append(f"igod_directory_memberships[{i}]: parent must remain null until verified")
         elif name=="district_directory_candidates":
             seen=set()
+            positions=set()
             for i,item in enumerate(value):
-                require(item,["district_candidate_id","display_name","category_result_total","visible_position","capture_status","source_evidence_id"],f"district_directory_candidates[{i}]")
+                require(item,["district_candidate_id","display_name","source_id","source_url","source_evidence_id","state_portal_position","capture_status","record_status"],f"district_directory_candidates[{i}]")
                 if item.get("district_candidate_id") in seen: ERRORS.append(f"district_directory_candidates[{i}]: duplicate district candidate id")
+                if item.get("state_portal_position") in positions: ERRORS.append(f"district_directory_candidates[{i}]: duplicate state portal position")
                 seen.add(item.get("district_candidate_id"))
-                if item.get("capture_status")!="first_visible_page_only": ERRORS.append(f"district_directory_candidates[{i}]: incomplete capture flag missing")
+                positions.add(item.get("state_portal_position"))
+                if item.get("capture_status")!="complete_state_portal_listing": ERRORS.append(f"district_directory_candidates[{i}]: state portal listing capture flag missing")
+                if item.get("source_id")!="SRC-MP-DISTRICT-PORTAL": ERRORS.append(f"district_directory_candidates[{i}]: unexpected source id")
+        elif name=="division_directory_candidates":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["division_candidate_id","display_name","source_id","source_url","source_evidence_id","division_portal_url","record_status"],f"division_directory_candidates[{i}]")
+                if item.get("division_candidate_id") in seen: ERRORS.append(f"division_directory_candidates[{i}]: duplicate division id")
+                seen.add(item.get("division_candidate_id"))
+        elif name=="geography_directory_observations":
+            for i,item in enumerate(value):
+                require(item,["observation_id","source_id","category_label","result_count","captured_named_entries","source_url","evidence_id"],f"geography_directory_observations[{i}]")
         elif name=="igod_category_observations":
             for i,item in enumerate(value):
                 require(item,["category_code","category_label","result_count","source_page_url","page_last_updated","captured_named_entries","capture_status","evidence_id"],f"igod_category_observations[{i}]")
@@ -117,7 +130,12 @@ def main():
     memberships=load("igod_directory_memberships") or []
     if len(memberships)!=135: ERRORS.append("expected 135 raw IGOD membership candidates from captured categories")
     districts=load("district_directory_candidates") or []
-    if len(districts)!=25: ERRORS.append("expected 25 visible first-page district candidates, not the full 55")
+    if len(districts)!=55: ERRORS.append("expected 55 district candidates from the official MP District Portal")
+    if len({x.get("state_portal_position") for x in districts})!=55: ERRORS.append("expected 55 unique state portal district positions")
+    if sum(1 for x in districts if x.get("igod_crosscheck",{}).get("present_in_first_25_igod_records"))!=25: ERRORS.append("expected 25 district names cross-checked against IGOD's first visible group")
+    divisions=load("division_directory_candidates") or []
+    if len(divisions)!=10: ERRORS.append("expected 10 divisions from the official MP District Portal")
+    if len({x.get("division_portal_url") for x in divisions})!=10: ERRORS.append("expected 10 unique division portal URLs")
     category_by_code={x.get("category_code"):x for x in category_rows}
     expected={"directorates":15,"attached":4,"commissions":6,"statutory":9,"boards":25,"psus":7,"academies":24,"schemes":15,"others":40,"districts":55}
     for code,total in expected.items():
