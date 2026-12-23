@@ -22,6 +22,9 @@ Research internal government operations and employee-support opportunities using
 - Health merger correction: the e-Service labels for Public Health and Family Welfare and Medical Education are crosswalked to one canonical Public Health and Medical Education Department using the official 2023-24 department administrative report and Gazette No.369 dated 30 Dec 2025. They are not counted as two current departments.
 - The 2023-24 department report is used as a worked hierarchy case; its offices and post counts are historical until 2026 confirmation.
 
+## Business (Allocation) Rules version control
+A separate rules-version register tracks the 06 Oct 2023 compiled Rules index and later amendments listed through Gazette No.369 dated 30 Dec 2025. It is an incomplete version chain, not a consolidated 2026 Schedule. Gazette No.372 dated 4 Dec 2026 is a ministerial charge assignment under Rule 4, not by itself a full department roster. The authoritative department count remains null.
+
 ## Dynamic update model
 Official source allowlist → manual/scheduled metadata scan → hash/change detection → candidate review → human evidence verification → versioned JSON commit → static-site deployment. Updates are not real-time; discovered changes are not automatically verified facts.
 

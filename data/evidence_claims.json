@@ -128,5 +128,18 @@
     "confidence": "high_for_report_as_published",
     "scope_limit": "Historical department report and organisational depiction; not proof current 2026 chart",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-GAD-ALLOCATION-RULES-CHRONOLOGY",
+    "claim_text": "A third-party index identifies a Madhya Pradesh Government Business (Allocation) Rules compilation amended through 06 October 2023 and lists later amendments dated 12 February 2024, 22 March 2024 (No.110), 10 July 2024 (No.197), 26 September 2024 (Nos.280 and 279), 18 November 2024 (No.317), and 30 December 2025 (Gazette No.369). The 2025 Gazette text was independently opened as a Gazette document. This is an amendment inventory, not a consolidated current 2026 Schedule.",
+    "publisher": "IndianEmployees.com rules index; individual Gazette entries where available",
+    "source_url": "https://www.indianemployees.com/acts-rules/details/madhya-pradesh-government-business-allocation-rules-amended-till-06-10-2023",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "secondary",
+    "confidence": "high_for_indexed_amendment_dates; full_schedule_text_pending",
+    "scope_limit": "Not a consolidated version of Rules as at 23 Dec 2026; original Gazette/department copies and complete schedules must be acquired and compared",
+    "review_required": true
   }
 ]

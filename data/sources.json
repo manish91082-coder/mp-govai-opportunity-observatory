@@ -178,5 +178,20 @@
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
     "notes": "Third-party page has embedded Google Drive PDF. Cross-checked against official department report and later Gazette schedule; original GAD circular download still required."
+  },
+  {
+    "source_id": "SRC-GAD-BUSINESS-ALLOCATION-RULES-INDEX",
+    "publisher": "IndianEmployees.com (third-party index of MP GAD rules and amendments)",
+    "title": "Madhya Pradesh Government Business (Allocation) Rules, compiled till 06 Oct 2023, with listed later amendments",
+    "url": "https://www.indianemployees.com/acts-rules/details/madhya-pradesh-government-business-allocation-rules-amended-till-06-10-2023",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_rules_index",
+    "scope": "Index of the 06 Oct 2023 compiled Rules and subsequent amendment entries through 30 Dec 2025; not a consolidated 2026 Schedule",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-23",
+    "notes": "Index lists amendments dated 12 Feb 2024, 22 Mar 2024, 10 Jul 2024, 26 Sep 2024 (Nos.280 and 279), 18 Nov 2024, and 30 Dec 2025 (Gazette No.369). Individual notification pages were checked for issue dates; full text of every amendment and original consolidated Govt Press Rules still needs extraction."
   }
 ]

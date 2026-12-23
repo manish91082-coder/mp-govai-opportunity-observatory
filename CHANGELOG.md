@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9 — 23 December 2026
+- Added a version register for Madhya Pradesh Government Business (Allocation) Rules.
+- Recorded the 06 Oct 2023 compiled version and seven amendments listed through 30 Dec 2025.
+- Flagged full consolidated Schedule as at 23 Dec 2026 as not yet retrieved; preserved null authoritative department count.
+- Distinguished 4 Dec 2026 ministerial charge assignment amendment under Rule 4 from Schedule/department roster amendments.
+
 ## 0.8 — 23 December 2026
 - Added Public Health and Family Welfare / Medical Education merger crosswalk to canonical Public Health and Medical Education Department.
 - Added 10 subordinate entity candidates from the official 2023-24 Administrative Report.

@@ -14,6 +14,9 @@ Public/approved non-sensitive research only. No employee PII, confidential gover
 ## Canonical storage rule
 GitHub is the only canonical working location for code, data, schemas, workflows and continuity. Update tracked files in place. Do not create recurring ZIP exports or duplicate ChatGPT Library project files. Memory is a short repository/checkpoint pointer only.
 
+## Business (Allocation) Rules acquisition status
+The current consolidated Schedule as at 23 Dec 2026 has not yet been retrieved. A third-party rules index points to a 06 Oct 2023 compilation and amendment entries dated 12 Feb 2024, 22 Mar 2024 (No.110), 10 Jul 2024 (No.197), 26 Sep 2024 (Nos.280 and 279), 18 Nov 2024 (No.317) and 30 Dec 2025 (No.369). Gazette No.369 was opened and its Schedule heading 17 names Public Health and Medical Education Department. The 4 Dec 2026 Gazette No.372 modifies ministerial charge assignments under Rule 4 and must not be conflated with a full Schedule amendment.
+
 ## Phase 1 findings
 - MP e-Service selector: 56 department-related labels; not a certified GAD department count.
 - IGOD departments: 54 results; IGOD directorates/commissionerates: 15 results.

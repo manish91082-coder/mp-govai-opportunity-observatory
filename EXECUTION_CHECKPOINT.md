@@ -6,6 +6,13 @@
 - Phase 1 directory candidates, initial taxonomy reconciliations and Health Department merger crosswalk are committed.
 - Validate current commit via GitHub Actions after each update.
 
+## Business (Allocation) Rules version register
+- Added data/rules_version_register.json with the base compilation and seven amendment entries identified in the public index.
+- The 30 Dec 2025 Gazette No.369 was opened and the combined Public Health and Medical Education Schedule heading was extracted.
+- The full original consolidated Rules/Schedule as at 23 Dec 2026 has not yet been obtained. The amendment index is a research lead, not a complete consolidated legal text.
+- The 4 Dec 2026 Gazette No.372 updates portfolio assignments under Rule 4; it is not treated as a full Schedule roster.
+- Authoritative master department count remains null.
+
 ## Phase 1 registry and merger work
 - 56 e-Service selector labels retained as source candidates, not a GAD-certified total.
 - IGOD: 54 department results; 15 directorate/commissionerate results.

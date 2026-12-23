@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MP GAD Business Allocation Rules version register",
+  "type": "object",
+  "required": [
+    "register_id",
+    "status",
+    "as_of_date",
+    "identified_amendments",
+    "latest_schedule_amendment_identified",
+    "current_consolidated_schedule_as_of_2026_12_23",
+    "authoritative_department_count",
+    "next_action"
+  ],
+  "properties": {
+    "register_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "INCOMPLETE_VERSION_CHAIN",
+        "COMPLETE_VERSION_CHAIN",
+        "VERIFIED_CURRENT_CONSOLIDATION"
+      ]
+    },
+    "as_of_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "base_compilation": {
+      "type": "object"
+    },
+    "identified_amendments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "number",
+          "text_status"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "number": {
+            "type": "string"
+          },
+          "text_status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "latest_schedule_amendment_identified": {
+      "type": "string",
+      "format": "date"
+    },
+    "current_consolidated_schedule_as_of_2026_12_23": {
+      "type": "boolean"
+    },
+    "authoritative_department_count": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "next_action": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,74 @@
+{
+  "register_id": "MP-GAD-BUSINESS-ALLOCATION-RULES-VERSION-REGISTER",
+  "status": "INCOMPLETE_VERSION_CHAIN",
+  "as_of_date": "2026-12-23",
+  "base_compilation": {
+    "date": "2023-10-06",
+    "source_id": "SRC-GAD-BUSINESS-ALLOCATION-RULES-INDEX",
+    "retrieved_full_text": false
+  },
+  "identified_amendments": [
+    {
+      "date": "2024-02-12",
+      "number": "F-1-5/2020/एक (1)",
+      "subject": "Merger/name change relating to Public Health and Family Welfare and Medical Education; GAD reference cited in official department administrative report",
+      "text_status": "corroborated_by_department_report; original GAD circular download pending",
+      "source_ids": [
+        "SRC-GAD-PHME-MERGER-ORDER-2024",
+        "SRC-PHME-ADMIN-REPORT-2023-24"
+      ]
+    },
+    {
+      "date": "2024-03-22",
+      "number": "110",
+      "subject": "Business (Allocation) Rules amendment",
+      "text_status": "date/number indexed; amendment text not yet extracted",
+      "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-22-03-2024"
+    },
+    {
+      "date": "2024-07-10",
+      "number": "197",
+      "subject": "Business (Allocation) Rules amendment",
+      "text_status": "date/number indexed; amendment text not yet extracted",
+      "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-10-07-2024"
+    },
+    {
+      "date": "2024-09-26",
+      "number": "280",
+      "subject": "Business (Allocation) Rules amendment",
+      "text_status": "date/number indexed; amendment text not yet extracted",
+      "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-26-09-2024"
+    },
+    {
+      "date": "2024-09-26",
+      "number": "279",
+      "subject": "Business (Allocation) Rules amendment",
+      "text_status": "date/number indexed; amendment text not yet extracted",
+      "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rule-279-26-09-2024"
+    },
+    {
+      "date": "2024-11-18",
+      "number": "317",
+      "subject": "Business (Allocation) Rules amendment",
+      "text_status": "date/number indexed; amendment text not yet extracted",
+      "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-18-11-2024"
+    },
+    {
+      "date": "2025-12-30",
+      "number": "369",
+      "subject": "Amendment to Business (Allocation) Rules Schedule",
+      "text_status": "Gazette No.369 PDF opened; original Government Press hosting should still be preferred",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+    }
+  ],
+  "related_but_distinct_2026_order": {
+    "date": "2026-12-04",
+    "number": "GAD-4-0007-2026-GAD-I-01(GAD)",
+    "subject": "Minister/portfolio charge assignment amendment under Rule 4",
+    "note": "Do not treat as a full department creation/merger or a Schedule consolidation without matching text."
+  },
+  "latest_schedule_amendment_identified": "2025-12-30",
+  "current_consolidated_schedule_as_of_2026_12_23": false,
+  "authoritative_department_count": null,
+  "next_action": "Acquire original consolidated Rules and every listed amendment; create a machine-readable Schedule crosswalk only after page-by-page comparison."
+}

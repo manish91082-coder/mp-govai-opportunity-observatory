@@ -12,6 +12,11 @@ class StructureTests(unittest.TestCase):
             with self.subTest(file=path.name): json.loads(path.read_text(encoding="utf-8"))
     def test_no_enabled_unreviewed_sources(self):
         self.assertTrue(all(not s.get("enabled") or s.get("terms_review_status")=="approved" for s in load("sources.json")))
+    def test_rules_register_keeps_authoritative_count_null(self):
+        rules=load("rules_version_register.json")
+        self.assertIsNone(rules["authoritative_department_count"])
+        self.assertFalse(rules["current_consolidated_schedule_as_of_2026_12_23"])
+        self.assertEqual(rules["latest_schedule_amendment_identified"],"2025-12-30")
     def test_no_employee_personal_dataset(self):
         self.assertFalse((ROOT/"data/employees.json").exists())
     def test_department_candidates_have_unique_ids_and_evidence(self):
