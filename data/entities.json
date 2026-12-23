@@ -282,18 +282,28 @@
     "legal_form": null,
     "ownership_status": null,
     "headquarters": "Gwalior (location cited in official Assembly ministerial answer)",
-    "effective_from": null,
+    "effective_from": "2025-10-27",
     "effective_to": null,
     "verification_status": "officially_reported",
-    "record_status": "subordinate_entity_candidate",
-    "classification_status": "schedule_listed_and_later_legislatively_referenced_operational_candidate",
+    "record_status": "formal_department_head_office_established_by_revenue_order_2025-10-27",
+    "classification_status": "formal_integrated_department_head_office_original_government_pdf_and_annexures2_3_pending",
     "evidence_ids": [
       "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
-      "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12"
+      "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12",
+      "CLM-MP-REVENUE-CLRM-INTEGRATION-2025-10-27",
+      "CLM-MP-CABINET-REVENUE-RESTRUCTURE-2025-06-03",
+      "CLM-MP-REVENUE-CLRM-NAME-SEAL-2025-09-08",
+      "CLM-MPVIDHANSABHA-CLRM-CADRE-343-2025-12-04",
+      "CLM-MP-GAZETTE-CLRM-NO41-2025-10-10",
+      "CLM-MP-GAZETTE-CLRM-NO50-2025-12-12",
+      "CLM-MP-GAZETTE-CLRM-NO22-2026-05-29",
+      "CLM-MP-GAZETTE-CLRM-NO26-2026-06-26",
+      "CLM-MP-GAZETTE-CLRM-NO34-2026-08-21",
+      "CLM-MP-GAZETTE-CLRM-NO37-2026-09-11"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed at serial 08 under Revenue Department in Gazette No.239 (26 Aug 2025). Official MP Assembly proceedings dated 09 Dec 2026 refer to the Commissioner, Land Resource Management, Gwalior and order No.789 dated 12 Jul 2026. Exact sanctioned establishment, subordinate office chart, current mandate and any predecessor relationship to deleted entries remain unverified."
+    "notes": "Formally constituted as the integrated departmental-head office by Revenue Department order F-3-3/2022/सात/4 dated 27 Oct 2025, effective immediately. It integrates the Commissioner Land Records and Principal Revenue Commissioner departmental-head offices. Annexure 1 has 22 regular-post categories and 210 office-structure positions across the two old-office columns (110 + 100); Annexures 2 (post surrender) and 3 (post redesignation) are referenced but unavailable. Later Gazette notices use mixed office-heading / operative-authority wording; preserve fields separately rather than infer a second legal office. Assembly answers in Dec 2025 and Dec 2026 use CLRM designation. Original Government-hosted signed order/checksum remains pending."
   },
   {
     "entity_id": "MP-DEPT-PARLIAMENTARY",
@@ -318,5 +328,58 @@
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
     "notes": "Schedule heading Forty-Eight—Parliamentary Affairs Department appears in Gazette No.157 dated 19 Jun 2025, page 313; the visible policy subsection lists 11 subjects. Official e-Service selector also lists it. This establishes a schedule heading and department candidate, but full current GAD Schedule and additional department entries remain pending."
+  },
+  {
+    "entity_id": "MP-HISTORICAL-OFFICE-COMMISSIONER-LAND-RECORDS",
+    "name": "Commissioner, Land Records and Survey & Settlement office",
+    "name_hi": "आयुक्त, भू-अभिलेख तथा भू-परिमाप और बंदोबस्त कार्यालय",
+    "aliases": [
+      "Commissioner, Land Records office"
+    ],
+    "entity_type": "attached_office",
+    "parent_entity_id": "MP-DEPT-REVENUE",
+    "legal_form": null,
+    "ownership_status": "State Government departmental-head office",
+    "headquarters": "Gwalior (historical office reference)",
+    "effective_from": null,
+    "effective_to": "2025-10-26",
+    "verification_status": "officially_reported",
+    "record_status": "historical_office_component_integrated_into_CLRM_2025-10-27",
+    "classification_status": "formally_integrated_into_combined_department_head_office_by_order_2025-10-27",
+    "evidence_ids": [
+      "CLM-MP-REVENUE-CLRM-INTEGRATION-2025-10-27",
+      "CLM-MP-REVENUE-CLRM-CANCELLATION-2025-09-04",
+      "CLM-MP-REVENUE-CLRM-NAME-SEAL-2025-09-08",
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
+    ],
+    "last_reviewed_at": "2026-12-24",
+    "next_review_at": null,
+    "notes": "Historical departmental-head office component expressly named in the 27 Oct 2025 Revenue Department order F-3-3/2022/सात/4. This does not imply all field offices/posts were abolished; Annexures 2 and 3 remain unavailable."
+  },
+  {
+    "entity_id": "MP-HISTORICAL-OFFICE-PRINCIPAL-REVENUE-COMMISSIONER",
+    "name": "Principal Revenue Commissioner office",
+    "name_hi": "प्रमुख राजस्व आयुक्त कार्यालय",
+    "aliases": [
+      "Principal Revenue Commissioner, Madhya Pradesh"
+    ],
+    "entity_type": "attached_office",
+    "parent_entity_id": "MP-DEPT-REVENUE",
+    "legal_form": null,
+    "ownership_status": "State Government departmental-head office",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": "2025-10-26",
+    "verification_status": "officially_reported",
+    "record_status": "historical_office_component_integrated_into_CLRM_2025-10-27",
+    "classification_status": "formally_integrated_into_combined_department_head_office_by_order_2025-10-27",
+    "evidence_ids": [
+      "CLM-MP-REVENUE-CLRM-INTEGRATION-2025-10-27",
+      "CLM-MP-CABINET-REVENUE-RESTRUCTURE-2025-06-03",
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
+    ],
+    "last_reviewed_at": "2026-12-24",
+    "next_review_at": null,
+    "notes": "Historical departmental-head office component expressly named in the 27 Oct 2025 Revenue Department order F-3-3/2022/सात/4. This does not imply every function/post was extinguished; Annexures 2 and 3 were not obtained."
   }
 ]

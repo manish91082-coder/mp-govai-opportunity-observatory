@@ -13,10 +13,10 @@
     "notification_number": "GAD-2-0003-2025-GAD-I-01(GAD)",
     "legal_effective_from": null,
     "effective_date_status": "no express commencement clause visible on observed Gazette page; exact legal effective date unverified",
-    "current_operational_status": "not_verified_by_this_schedule_amendment",
+    "current_operational_status": "historical_department_head_office_integrated_into_CLRM_on_2025-10-27; detailed_post_surrender_and_redesignation_status_pending",
     "abolition_status": "not_established_by_this_schedule_amendment",
-    "successor_relationship_status": "not_established",
-    "current_office_record_id": null,
+    "successor_relationship_status": "formally_integrated_into_combined_office_by_2025-10-27-order",
+    "current_office_record_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
     "source_ids": [
       "SRC-GAD-ALLOCATION-20250826-239"
     ],
@@ -24,7 +24,9 @@
       "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
     ],
     "evidence_grade": "S",
-    "notes": "Deleted from the Revenue Department's directorates/offices Schedule list at serial 05. This event does not prove the office/post was abolished throughout government, transferred, or succeeded by Commissioner, Land Resource Management."
+    "notes": "Deleted from the Revenue Department's directorates/offices Schedule list at serial 05. This event does not prove the office/post was abolished throughout government, transferred, or succeeded by Commissioner, Land Resource Management. Gazette No.239 changed Schedule entries; the later Revenue Department order dated 27 Oct 2025 formally integrates both departmental-head offices into CLRM. Annexures 2/3 remain unavailable.",
+    "integration_order_id": "REV-CLRM-INTEGRATION-2025-10-27",
+    "integration_order_reference": "F-3-3/2022/सात/4 dated 27 Oct 2025"
   },
   {
     "event_id": "OFFICE-SCHED-EVT-NO239-07-DELETED",
@@ -40,10 +42,10 @@
     "notification_number": "GAD-2-0003-2025-GAD-I-01(GAD)",
     "legal_effective_from": null,
     "effective_date_status": "no express commencement clause visible on observed Gazette page; exact legal effective date unverified",
-    "current_operational_status": "not_verified_by_this_schedule_amendment",
+    "current_operational_status": "historical_department_head_office_integrated_into_CLRM_on_2025-10-27; detailed_post_surrender_and_redesignation_status_pending",
     "abolition_status": "not_established_by_this_schedule_amendment",
-    "successor_relationship_status": "not_established",
-    "current_office_record_id": null,
+    "successor_relationship_status": "formally_integrated_into_combined_office_by_2025-10-27-order",
+    "current_office_record_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
     "source_ids": [
       "SRC-GAD-ALLOCATION-20250826-239"
     ],
@@ -51,7 +53,9 @@
       "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
     ],
     "evidence_grade": "S",
-    "notes": "Deleted from the Revenue Department's directorates/offices Schedule list at serial 07. This event does not prove the office/post was abolished throughout government, transferred, or succeeded by Commissioner, Land Resource Management."
+    "notes": "Deleted from the Revenue Department's directorates/offices Schedule list at serial 07. This event does not prove the office/post was abolished throughout government, transferred, or succeeded by Commissioner, Land Resource Management. Gazette No.239 changed Schedule entries; the later Revenue Department order dated 27 Oct 2025 formally integrates both departmental-head offices into CLRM. Annexures 2/3 remain unavailable.",
+    "integration_order_id": "REV-CLRM-INTEGRATION-2025-10-27",
+    "integration_order_reference": "F-3-3/2022/सात/4 dated 27 Oct 2025"
   },
   {
     "event_id": "OFFICE-SCHED-EVT-NO239-08-ADDED",

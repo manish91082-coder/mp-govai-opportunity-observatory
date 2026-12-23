@@ -12,5 +12,31 @@
     "effective_date_status": "schedule_listing observed 26 Aug 2025; commencement clause not explicit on observed Gazette page",
     "verification_status": "officially_reported",
     "notes": "Parent relationship based on the Revenue Department Schedule entry. Does not assert separate legal-person status or transfer/renaming of another office."
+  },
+  {
+    "relationship_id": "REL-OLD-LAND-RECORDS-OFFICE-INTEGRATED-INTO-CLRM-2025-10-27",
+    "from_entity_id": "MP-HISTORICAL-OFFICE-COMMISSIONER-LAND-RECORDS",
+    "to_entity_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
+    "relationship_type": "department_head_office_formally_integrated_into",
+    "basis_claim_ids": [
+      "CLM-MP-REVENUE-CLRM-INTEGRATION-2025-10-27"
+    ],
+    "effective_from": "2025-10-27",
+    "effective_date_status": "explicit immediate-effect clause in Revenue Department order dated 27 Oct 2025",
+    "verification_status": "officially_reported",
+    "notes": "Formal integration under clause 1 of order F-3-3/2022/सात/4. This does not assert all legacy field posts were abolished; Annexures 2/3 remain pending."
+  },
+  {
+    "relationship_id": "REL-PRINCIPAL-REVENUE-COMMISSIONER-OFFICE-INTEGRATED-INTO-CLRM-2025-10-27",
+    "from_entity_id": "MP-HISTORICAL-OFFICE-PRINCIPAL-REVENUE-COMMISSIONER",
+    "to_entity_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
+    "relationship_type": "department_head_office_formally_integrated_into",
+    "basis_claim_ids": [
+      "CLM-MP-REVENUE-CLRM-INTEGRATION-2025-10-27"
+    ],
+    "effective_from": "2025-10-27",
+    "effective_date_status": "explicit immediate-effect clause in Revenue Department order dated 27 Oct 2025",
+    "verification_status": "officially_reported",
+    "notes": "Formal integration under clause 1 of order F-3-3/2022/सात/4. Post surrender/redesignation details depend on Annexures 2 and 3, which were not obtained."
   }
 ]

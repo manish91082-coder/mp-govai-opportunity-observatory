@@ -8,20 +8,31 @@
     "office_type": "commissionerate",
     "jurisdiction_level": "state",
     "location_reported": "Gwalior",
-    "schedule_status": "listed_at_serial_08_by_Gazette_No239_2025-08-26",
-    "later_official_reference": "Official MP Assembly proceedings 09 Dec 2026 refer to order No.789/स्था.1/21/2026 dated 12 Jul 2026 issued by Commissioner, Land Resource Management, Gwalior.",
-    "operational_verification": "designation_and_order_reference_corroborated; sanctioned_structure_and_current_subordinate_offices_pending",
-    "effective_from": null,
+    "schedule_status": "listed_at_serial_08_by_Gazette_No239_2025-08-26; formal departmental-head integration by Revenue Department order F-3-3/2022/सात/4 dated 2025-10-27",
+    "later_official_reference": "Assembly answer 04 Dec 2025 reports 343 Assistant Grade III sanctioned posts (257 direct, 86 promotion, as-of Oct 2025); Assembly answer 09 Dec 2026 references order 789 dated 12 Jul 2026 issued by Commissioner, Land Resource Management, Gwalior.",
+    "operational_verification": "formal_integration_and_office_structure_approved_by_2025-10-27_revenue_order; later_assembly_and_gazette_use_observed; annexures2_3_and_original_order_hash_pending",
+    "effective_from": "2025-10-27",
     "source_ids": [
       "SRC-GAD-ALLOCATION-20250826-239",
       "SRC-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-2026-12-09"
     ],
     "claim_ids": [
       "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
-      "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12"
+      "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12",
+      "CLM-MP-REVENUE-CLRM-INTEGRATION-2025-10-27",
+      "CLM-MP-CABINET-REVENUE-RESTRUCTURE-2025-06-03",
+      "CLM-MP-REVENUE-CLRM-CANCELLATION-2025-09-04",
+      "CLM-MP-REVENUE-CLRM-NAME-SEAL-2025-09-08",
+      "CLM-MPVIDHANSABHA-CLRM-CADRE-343-2025-12-04",
+      "CLM-MP-GAZETTE-CLRM-NO41-2025-10-10",
+      "CLM-MP-GAZETTE-CLRM-NO50-2025-12-12",
+      "CLM-MP-GAZETTE-CLRM-NO22-2026-05-29",
+      "CLM-MP-GAZETTE-CLRM-NO26-2026-06-26",
+      "CLM-MP-GAZETTE-CLRM-NO34-2026-08-21",
+      "CLM-MP-GAZETTE-CLRM-NO37-2026-09-11"
     ],
-    "evidence_grade": "S_plus_V1_legislative_corroboration",
+    "evidence_grade": "S_with_V1_legislative_corroboration",
     "personal_data_stored": false,
-    "notes": "The official Gazette Schedule lists the office under Revenue Department; an official Assembly ministerial answer later refers to its Commissioner and an order issued from Gwalior. No predecessor/successor link to the deleted Commissioner, Land Records and Survey & Settlement or Principal Revenue Commissioner Schedule rows is inferred."
+    "notes": "Cabinet summary (03 Jun 2025) reports one main and one auxiliary HQ; formal Revenue Department order dated 27 Oct 2025 integrates the two departmental-head offices immediately. Annexure 1 shows 22 categories, 110 + 100 = 210 posts; row 21 Assistant Grade III = 69. Assembly Q&A separately reports 343 sanctioned Assistant Grade III cadre posts with State-level roster; 69 and 343 are separate unreconciled measures. Annexures 2/3 and original signed Government-hosted PDF/checksum remain pending."
   }
 ]
