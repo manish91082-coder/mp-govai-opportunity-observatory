@@ -76,3 +76,9 @@ The 55 districts now have 55 source-linked relationship candidates across the 10
 - Pandhurna: Jabalpur Division home page lists it as the ninth district; its separate About Division page still says eight and omits it.
 - Maihar: Rewa Division's dedicated Divisional Districts page lists it among six districts; the division home page contains an older five-district narrative omitting it.
 For both, candidate_parent_division_id is populated but parent_division_id remains null pending current Revenue/GAD primary order verification. No effective dates are inferred. Division pages provide the source membership evidence, not legal commencement dates.
+
+## Geography registry strategy update
+LGD becomes the standard code spine for district/sub-district/village/development-block/local-body entities, while Revenue Department orders remain necessary for revenue hierarchy and effective dates. District/tehsil/Janpad/ULB categories are not interchangeable. Public LGD query forms show CAPTCHA, so use permitted official exports or approved access rather than automated CAPTCHA handling.
+
+## Indore district pilot acceptance gates
+The pilot captures 24 source-listed candidates (10 older tehsil labels, 10 subdivision labels, four development blocks) and five quality flags. Current tehsil count remains null due to 10-vs-5 conflict across differently dated official pages. Ten label matches between tehsil and subdivision pages are not treated as legal/administrative equivalence. Indore GIS is an existing public system observation; operational/employee workflow/integration/contract evidence remains pending.

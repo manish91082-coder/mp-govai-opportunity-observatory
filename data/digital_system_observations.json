@@ -1,0 +1,36 @@
+[
+  {
+    "system_observation_id": "SYSOBS-INDORE-GIS-2026",
+    "system_name": "Indore GIS",
+    "owner_entity_candidate_id": "MP-DISTRICT-021",
+    "system_category": "geospatial_information_system",
+    "public_portal_url": "https://indoregis.mp.gov.in/",
+    "official_description_url": "https://indore.nic.in/en/indore-gis/",
+    "source_claim_id": "CLM-INDORE-GIS-DESCRIPTION-2026",
+    "publicly_described_capabilities": [
+      "collect geographic/administrative data",
+      "store geographic/administrative data",
+      "manage geographic/administrative data",
+      "analyse geographic/administrative data",
+      "map road networks",
+      "map drinking water supply",
+      "map sewerage",
+      "map land use",
+      "map government assets",
+      "map schools",
+      "map hospitals",
+      "map public infrastructure"
+    ],
+    "observed_scope": "Indore district",
+    "public_description_last_updated": "2026-03-16",
+    "operational_status": "public_portal_link_and_official_description_observed",
+    "employee_workflow_usage": "not_verified",
+    "department_integrations": "not_verified",
+    "live_data_refresh": "not_verified",
+    "vendor_and_contract": "not_verified",
+    "security_and_access_controls": "not_verified",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-23",
+    "next_verification": "Review publicly available GIS portal, terms, dataset metadata, API/network endpoints only through permitted access; seek official owner/department clarification for internal use, feeds, integrations and access control."
+  }
+]

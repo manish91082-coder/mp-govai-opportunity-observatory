@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -104,6 +104,31 @@ def main():
                 require(item,["audit_id","audit_date","raw_membership_count","normalized_unique_display_names","exact_normalized_duplicate_group_count","listed_website_count","unique_website_domains","repeated_website_domain_group_count","records_without_listed_website","possible_relationship_reviews","conclusion"],f"igod_duplicate_audit[{i}]")
                 if item.get("exact_normalized_duplicate_group_count") != 0: ERRORS.append(f"igod_duplicate_audit[{i}]: exact duplicate groups require review")
                 if item.get("repeated_website_domain_group_count") != 0: ERRORS.append(f"igod_duplicate_audit[{i}]: repeated website domains require review")
+        elif name=="administrative_unit_candidates":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["candidate_id","district_candidate_id","unit_type","display_name","source_id","source_url","source_claim_id","record_status","current_status"],f"administrative_unit_candidates[{i}]")
+                if item.get("candidate_id") in seen: ERRORS.append(f"administrative_unit_candidates[{i}]: duplicate candidate_id")
+                seen.add(item.get("candidate_id"))
+                if item.get("unit_type")=="revenue_tehsil" and item.get("current_status")!="contradictory_pending_lgd_revenue_reconciliation": ERRORS.append(f"administrative_unit_candidates[{i}]: tehsil count conflict must remain open")
+        elif name=="administrative_unit_name_crosswalk":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["crosswalk_id","district_candidate_id","tehsil_candidate_id","subdivision_candidate_id","tehsil_label","subdivision_label","label_match_status","relationship_type","administrative_equivalence_status","parent_link_created"],f"administrative_unit_name_crosswalk[{i}]")
+                if item.get("crosswalk_id") in seen: ERRORS.append(f"administrative_unit_name_crosswalk[{i}]: duplicate crosswalk id")
+                seen.add(item.get("crosswalk_id"))
+                if item.get("relationship_type")!="name_match_only" or item.get("parent_link_created") is not False: ERRORS.append(f"administrative_unit_name_crosswalk[{i}]: do not infer administrative equivalence from name match")
+        elif name=="administrative_unit_data_quality_flags":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["flag_id","severity","issue","resolution_status","publication_rule"],f"administrative_unit_data_quality_flags[{i}]")
+                if item.get("flag_id") in seen: ERRORS.append(f"administrative_unit_data_quality_flags[{i}]: duplicate flag id")
+                seen.add(item.get("flag_id"))
+        elif name=="digital_system_observations":
+            for i,item in enumerate(value):
+                require(item,["system_observation_id","system_name","system_category","public_portal_url","official_description_url","source_claim_id","operational_status","employee_workflow_usage","department_integrations","evidence_grade"],f"digital_system_observations[{i}]")
+                if item.get("employee_workflow_usage")!="not_verified": ERRORS.append(f"digital_system_observations[{i}]: public page alone cannot verify employee workflow use")
+                if item.get("department_integrations")!="not_verified": ERRORS.append(f"digital_system_observations[{i}]: public page alone cannot prove integrations")
         elif name=="procurement_policy_changes":
             for i,item in enumerate(value):
                 require(item,["policy_change_id","policy_name","change_type","cabinet_decision_date","previous_allocated_department","cabinet_approved_allocated_department","status","source_claim_ids","scope_limit","required_verification"],f"procurement_policy_changes[{i}]")
@@ -161,6 +186,23 @@ def main():
         if not row or row.get("result_count")!=total: ERRORS.append(f"IGOD category {code} expected {total} directory results")
     if category_by_code.get("others",{}).get("captured_named_entries")!=30: ERRORS.append("Others category must retain partial visible capture count 30/40")
     if category_by_code.get("districts",{}).get("captured_named_entries")!=25: ERRORS.append("Districts category must retain partial visible capture count 25/55")
+    admin_units=load("administrative_unit_candidates") or []
+    if len(admin_units)!=24: ERRORS.append("Indore pilot must retain 24 source-listed administrative-unit candidates")
+    if sum(1 for x in admin_units if x.get("unit_type")=="revenue_tehsil")!=10: ERRORS.append("Indore pilot must preserve 10 older tehsil names as candidates")
+    if sum(1 for x in admin_units if x.get("unit_type")=="revenue_subdivision")!=10: ERRORS.append("Indore pilot must preserve 10 subdivision names")
+    if sum(1 for x in admin_units if x.get("unit_type")=="development_block")!=4: ERRORS.append("Indore pilot must preserve 4 development-block names")
+    name_crosswalk=load("administrative_unit_name_crosswalk") or []
+    if len(name_crosswalk)!=10: ERRORS.append("Indore name-only tehsil/subdivision crosswalk must contain 10 candidates")
+    if any(x.get("parent_link_created") is not False for x in name_crosswalk): ERRORS.append("Indore name match candidates must not create parent/equivalence links")
+    unit_flags=load("administrative_unit_data_quality_flags") or []
+    if len(unit_flags)!=5: ERRORS.append("Indore pilot must keep five explicit source-quality flags")
+    if not any(x.get("flag_id")=="DQ-INDORE-TEHSIL-COUNT-CONFLICT" for x in unit_flags): ERRORS.append("Indore tehsil count conflict must remain flagged")
+    lgd_sources=[x for x in (load("sources") or []) if x.get("source_id")=="SRC-LGD-MAIN"]
+    if len(lgd_sources)!=1 or lgd_sources[0].get("enabled") is not False: ERRORS.append("LGD source must be registered and remain manual/disabled pending access review")
+    systems=load("digital_system_observations") or []
+    if len(systems)!=1 or systems[0].get("system_name")!="Indore GIS": ERRORS.append("expected one public Indore GIS system observation")
+    summary=load("indore_admin_pilot_summary")
+    if not isinstance(summary,dict) or summary.get("data_quality",{}).get("confirmed_current_tehsil_count") is not None: ERRORS.append("Indore pilot summary must not invent a current tehsil count")
     nav_summary=load("navigation_crosswalk_summary")
     if not isinstance(nav_summary,dict): ERRORS.append("navigation_crosswalk_summary.json must be an object")
     else:

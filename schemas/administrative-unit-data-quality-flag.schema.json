@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Administrative unit data quality flag",
+  "type": "object",
+  "required": [
+    "flag_id",
+    "severity",
+    "issue",
+    "resolution_status",
+    "publication_rule"
+  ],
+  "properties": {
+    "flag_id": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "district_candidate_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "issue": {
+      "type": "string"
+    },
+    "observations": {
+      "type": "array"
+    },
+    "resolution_status": {
+      "type": "string"
+    },
+    "publication_rule": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

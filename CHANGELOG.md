@@ -55,3 +55,11 @@
 - Added 55 district-to-division relationship candidates sourced from ten official division portals.
 - 53 parent links source-linked; Pandhurna/Jabalpur and Maihar/Rewa kept conflict-pending with null parent pointers.
 - Added dashboard district↔division mapping table, relationship schema, referential validation and two structural tests (22 total).
+
+## 1.8 — 23 December 2026
+- Added LGD as primary standardized geography-code source; documented public CAPTCHA constraints and no-bypass rule.
+- Added 24 Indore administrative unit candidates: 10 older tehsil labels, 10 revenue subdivision labels and 4 development blocks.
+- Added 10 name-only tehsil/subdivision crosswalk candidates; no administrative equivalence or parent links inferred.
+- Added five Indore/LGD/admin-reorganisation data-quality flags, including 10-vs-5 tehsil conflict and 677-vs-676 historic village count difference.
+- Added public Indore GIS system observation; employee workflow use and integrations remain unverified.
+- Added Indore pilot dashboard section, five schemas, validator rules and four new structural tests (27 total).

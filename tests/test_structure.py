@@ -134,6 +134,33 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(candidate["canonical_entity_id"],canonical["entity_id"])
         self.assertEqual(canonical["classification_status"],"cabinet_approved_pending_official_notification")
         self.assertIsNone(canonical["effective_from"])
+    def test_indore_pilot_retains_24_admin_unit_candidates_and_unresolved_tehsils(self):
+        rows=load("administrative_unit_candidates.json")
+        self.assertEqual(len(rows),24)
+        self.assertEqual(sum(x["unit_type"]=="revenue_tehsil" for x in rows),10)
+        self.assertEqual(sum(x["unit_type"]=="revenue_subdivision" for x in rows),10)
+        self.assertEqual(sum(x["unit_type"]=="development_block" for x in rows),4)
+        self.assertTrue(all(x["current_status"]=="contradictory_pending_lgd_revenue_reconciliation" for x in rows if x["unit_type"]=="revenue_tehsil"))
+    def test_indore_data_quality_flags_expose_counts_and_census_freeze(self):
+        flags=load("administrative_unit_data_quality_flags.json")
+        self.assertEqual(len(flags),5)
+        ids={x["flag_id"] for x in flags}
+        self.assertTrue({"DQ-INDORE-TEHSIL-COUNT-CONFLICT","DQ-INDORE-VILLAGE-COUNT-CONFLICT","DQ-LGD-CAPTCHA-ACCESS","DQ-MP-ADMIN-UNIT-CENSUS-FREEZE"}.issubset(ids))
+    def test_lgd_source_registered_but_not_automated(self):
+        source=next(x for x in load("sources.json") if x["source_id"]=="SRC-LGD-MAIN")
+        self.assertFalse(source["enabled"])
+        self.assertIn("CAPTCHA",source["notes"])
+    def test_indore_gis_is_public_description_not_proof_of_internal_employee_ai(self):
+        system=load("digital_system_observations.json")[0]
+        self.assertEqual(system["system_name"],"Indore GIS")
+        self.assertEqual(system["employee_workflow_usage"],"not_verified")
+        self.assertEqual(system["department_integrations"],"not_verified")
+    def test_indore_tehsil_subdivision_name_crosswalk_does_not_create_equivalence(self):
+        rows=load("administrative_unit_name_crosswalk.json")
+        self.assertEqual(len(rows),10)
+        self.assertTrue(all(x["relationship_type"]=="name_match_only" for x in rows))
+        self.assertTrue(all(x["administrative_equivalence_status"]=="not_established" for x in rows))
+        self.assertTrue(all(x["parent_link_created"] is False for x in rows))
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)

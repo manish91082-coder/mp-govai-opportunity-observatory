@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public digital system observation",
+  "type": "object",
+  "required": [
+    "system_observation_id",
+    "system_name",
+    "system_category",
+    "public_portal_url",
+    "official_description_url",
+    "source_claim_id",
+    "operational_status",
+    "employee_workflow_usage",
+    "department_integrations",
+    "evidence_grade"
+  ],
+  "properties": {
+    "system_observation_id": {
+      "type": "string"
+    },
+    "system_name": {
+      "type": "string"
+    },
+    "system_category": {
+      "type": "string"
+    },
+    "public_portal_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "official_description_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_claim_id": {
+      "type": "string"
+    },
+    "operational_status": {
+      "type": "string"
+    },
+    "employee_workflow_usage": {
+      "const": "not_verified"
+    },
+    "department_integrations": {
+      "const": "not_verified"
+    },
+    "live_data_refresh": {
+      "type": "string"
+    },
+    "vendor_and_contract": {
+      "type": "string"
+    },
+    "security_and_access_controls": {
+      "type": "string"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

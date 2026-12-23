@@ -66,3 +66,21 @@ The 55 districts now have 55 source-linked relationship candidates across the 10
 - Pandhurna: Jabalpur Division home page lists it as the ninth district; its separate About Division page still says eight and omits it.
 - Maihar: Rewa Division's dedicated Divisional Districts page lists it among six districts; the division home page contains an older five-district narrative omitting it.
 For both, candidate_parent_division_id is populated but parent_division_id remains null pending current Revenue/GAD primary order verification. No effective dates are inferred. Division pages provide the source membership evidence, not legal commencement dates.
+
+
+## Authoritative geography source and Indore hierarchy pilot — 23 December 2026
+
+### LGD as the standard-location-code spine
+The Ministry of Panchayati Raj Local Government Directory (LGD) describes itself as a unified authoritative directory for land/revenue, rural and urban local-government geography, with standardized codes for districts, sub-districts, villages, development blocks, local bodies and wards. Its landing page showed data updated 23 Dec 2026 at 16:00 IST. The public sub-district, development-block and village lookup pages display CAPTCHA. The project will not bypass CAPTCHA or automate challenge solving; use official downloadable reports/exports or an approved state/LGD access route. No Madhya Pradesh LGD code dataset has yet been ingested.
+
+### Administrative restructuring freeze
+An indexed official Madhya Pradesh Assembly answer states the Administrative Unit Reorganisation Commission was constituted by Revenue Department Gazette dated 12 Mar 2024, its term was extended to 12 Mar 2027 by Revenue Department order dated 18 Mar 2026, and boundary changes were frozen from 31 Dec 2025 for Census 2027. The full Assembly page and original Gazette/order are still pending direct retrieval. Current unit proposals must not be presented as implemented boundary changes.
+
+### Indore pilot dataset
+24 source-listed unit candidates are stored: 10 Revenue Tehsil labels, 10 Revenue Subdivision labels and 4 Development Block labels. Their source page timestamps vary (2019, 2020, 2022 and 2026). The 10 tehsil names are historical candidates only: the Tehsil page (last updated 22 Mar 2020) lists 10; the Demography page (last updated 30 Jul 2026) says 5 Revenue Tehsils and 10 Revenue Subdivisions. The current verified Revenue Tehsil count is therefore null. The older tehsil/subdivision name crosswalk contains ten label matches only; it creates no administrative equivalence or parent links.
+
+The Indore Subdivision & Blocks page (last updated 16 Aug 2019) lists 10 subdivisions and four development blocks. The Revenue Department page (last updated 25 Feb 2022) lists ten subdivisions, 46 RI Circles and 335 Patwari Halkas. The Demography page (last updated 30 Jul 2026) reports 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 ULBs, 676 Revenue Villages and 621 Development Villages. A 2019 Tehsil & Village table lists five rows whose counts sum to 677. These historical page snapshots are not combined; current LGD codes and Revenue/Panchayat orders are required.
+
+### Existing digital system observation
+The Indore GIS official district page (last updated 16 Mar 2026) publicly describes a GIS system and links to indoregis.mp.gov.in, including spatial layers for roads, drinking water, sewerage, land use, government assets, schools, hospitals and public infrastructure. The dataset records it as a publicly described system only. Employee workflow use, integrations, live refresh, vendor/contract and security controls remain unverified.
+

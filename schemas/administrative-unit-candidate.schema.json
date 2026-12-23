@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "District administrative unit candidate",
+  "type": "object",
+  "required": [
+    "candidate_id",
+    "district_candidate_id",
+    "unit_type",
+    "display_name",
+    "source_id",
+    "source_url",
+    "source_claim_id",
+    "record_status",
+    "current_status"
+  ],
+  "properties": {
+    "candidate_id": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "district_name": {
+      "type": "string"
+    },
+    "unit_type": {
+      "enum": [
+        "revenue_tehsil",
+        "revenue_subdivision",
+        "development_block"
+      ]
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "normalized_name": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_claim_id": {
+      "type": "string"
+    },
+    "source_page_last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "record_status": {
+      "type": "string"
+    },
+    "current_status": {
+      "type": "string"
+    },
+    "parent_candidate_id": {
+      "type": "string"
+    },
+    "parent_relationship_status": {
+      "type": "string"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

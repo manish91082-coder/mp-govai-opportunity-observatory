@@ -1,0 +1,182 @@
+[
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-01",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-01",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-01",
+    "tehsil_label": "JUNI INDORE",
+    "subdivision_label": "Juni Indore",
+    "label_match_status": "normalized_name_match_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-02",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-02",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-02",
+    "tehsil_label": "KANADIA",
+    "subdivision_label": "Kanadiya",
+    "label_match_status": "spelling_variant_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-03",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-03",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-03",
+    "tehsil_label": "BICHOLI HAPSI",
+    "subdivision_label": "Bhicholi Hapsi",
+    "label_match_status": "spelling_variant_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-04",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-04",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-04",
+    "tehsil_label": "MALHARGANJ",
+    "subdivision_label": "Malharganj",
+    "label_match_status": "normalized_name_match_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-05",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-05",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-05",
+    "tehsil_label": "KHUDEL",
+    "subdivision_label": "Khudel",
+    "label_match_status": "normalized_name_match_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-06",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-06",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-06",
+    "tehsil_label": "RAU",
+    "subdivision_label": "Rau",
+    "label_match_status": "normalized_name_match_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-07",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-07",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-07",
+    "tehsil_label": "Dr. AMBEDKAR NAGAR (MHOW)",
+    "subdivision_label": "Mhow",
+    "label_match_status": "name_scope_variant_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-08",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-08",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-08",
+    "tehsil_label": "SANWER",
+    "subdivision_label": "Sanwer",
+    "label_match_status": "normalized_name_match_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-09",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-09",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-09",
+    "tehsil_label": "DEPALPUR",
+    "subdivision_label": "Depalpur",
+    "label_match_status": "normalized_name_match_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  },
+  {
+    "crosswalk_id": "XW-INDORE-TEHSIL-SUBDIVISION-10",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "tehsil_candidate_id": "MP-INDORE-TEHSIL-10",
+    "subdivision_candidate_id": "MP-INDORE-SUBDIVISION-10",
+    "tehsil_label": "HATOD",
+    "subdivision_label": "Hatod",
+    "label_match_status": "normalized_name_match_candidate",
+    "relationship_type": "name_match_only",
+    "administrative_equivalence_status": "not_established",
+    "verification_status": "pending_lgd_code_match",
+    "parent_link_created": false,
+    "evidence_claim_ids": [
+      "CLM-INDORE-TEHSIL-LIST-10",
+      "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+    ],
+    "notes": "This is a name crosswalk between two old district web pages, not evidence that a revenue tehsil and a revenue subdivision are the same legal/operational unit. The 2026 Demography page reports five Revenue Tehsils and ten Revenue Subdivisions; obtain LGD codes and Revenue orders before merging."
+  }
+]

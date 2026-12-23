@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Indore administrative hierarchy pilot summary",
+  "type": "object",
+  "required": [
+    "summary_id",
+    "district_candidate_id",
+    "district_name",
+    "pilot_scope",
+    "candidate_counts",
+    "data_quality",
+    "source_snapshots",
+    "source_count_conflicts",
+    "parent_linkage_rule",
+    "next_step"
+  ],
+  "properties": {
+    "summary_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "district_name": {
+      "type": "string"
+    },
+    "pilot_scope": {
+      "type": "string"
+    },
+    "candidate_counts": {
+      "type": "object"
+    },
+    "data_quality": {
+      "type": "object"
+    },
+    "source_snapshots": {
+      "type": "object"
+    },
+    "source_count_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "parent_linkage_rule": {
+      "type": "string"
+    },
+    "next_step": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Administrative unit name-only crosswalk",
+  "type": "object",
+  "required": [
+    "crosswalk_id",
+    "district_candidate_id",
+    "tehsil_candidate_id",
+    "subdivision_candidate_id",
+    "tehsil_label",
+    "subdivision_label",
+    "label_match_status",
+    "relationship_type",
+    "administrative_equivalence_status",
+    "parent_link_created"
+  ],
+  "properties": {
+    "crosswalk_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "tehsil_candidate_id": {
+      "type": "string"
+    },
+    "subdivision_candidate_id": {
+      "type": "string"
+    },
+    "tehsil_label": {
+      "type": "string"
+    },
+    "subdivision_label": {
+      "type": "string"
+    },
+    "label_match_status": {
+      "type": "string"
+    },
+    "relationship_type": {
+      "const": "name_match_only"
+    },
+    "administrative_equivalence_status": {
+      "const": "not_established"
+    },
+    "verification_status": {
+      "type": "string"
+    },
+    "parent_link_created": {
+      "const": false
+    },
+    "evidence_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

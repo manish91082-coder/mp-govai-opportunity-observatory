@@ -1,0 +1,32 @@
+{
+  "summary_id": "INDORE-ADMIN-PILOT-2026-12-23",
+  "district_candidate_id": "MP-DISTRICT-021",
+  "district_name": "Indore",
+  "pilot_scope": "district → revenue subdivision / tehsil / development block → next LGD sub-district/village/local-body code reconciliation",
+  "candidate_counts": {
+    "revenue_tehsil_names": 10,
+    "revenue_subdivision_names": 10,
+    "development_blocks": 4
+  },
+  "data_quality": {
+    "confirmed_current_tehsil_count": null,
+    "confirmed_subdivision_count": 10,
+    "confirmed_block_count": null,
+    "lgd_codes_captured": 0,
+    "open_flags": 5
+  },
+  "source_snapshots": {
+    "tehsil_page_last_updated": "2020-03-22",
+    "subdivision_block_page_last_updated": "2019-08-16",
+    "revenue_page_last_updated": "2022-02-25",
+    "demography_page_last_updated": "2026-07-30",
+    "village_table_last_updated": "2019-07-11",
+    "lgd_home_data_updated_at": "2026-12-23T16:00:00+05:30"
+  },
+  "source_count_conflicts": [
+    "10 tehsil names vs 5 Revenue Tehsils",
+    "2019 village-row sum 677 vs 2026 Revenue Villages 676"
+  ],
+  "parent_linkage_rule": "No individual tehsil/subdivision/block-to-LGD code or tehsil-block parentage is asserted until LGD codes and Revenue/Panchayat records are obtained.",
+  "next_step": "Acquire official Madhya Pradesh LGD exports/codes for Indore district, plus current Revenue Department tehsil/subdivision order and Panchayat/Janpad block crosswalk. Keep CAPTCHA protected public lookup manual."
+}

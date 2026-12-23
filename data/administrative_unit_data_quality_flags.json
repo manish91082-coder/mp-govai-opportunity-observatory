@@ -1,0 +1,89 @@
+[
+  {
+    "flag_id": "DQ-INDORE-TEHSIL-COUNT-CONFLICT",
+    "severity": "high",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "issue": "Conflicting official page counts for Revenue Tehsils",
+    "observations": [
+      {
+        "value": 10,
+        "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
+        "page_last_updated": "2020-03-22"
+      },
+      {
+        "value": 5,
+        "source_claim_id": "CLM-INDORE-DEMOGRAPHY-2026-07-30",
+        "page_last_updated": "2026-07-30"
+      }
+    ],
+    "resolution_status": "open_pending_lgd_and_revenue_order",
+    "publication_rule": "Do not publish 10 as the current Revenue Tehsil count. Publish both source snapshots and the conflict."
+  },
+  {
+    "flag_id": "DQ-INDORE-VILLAGE-COUNT-CONFLICT",
+    "severity": "medium",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "issue": "Five-row 2019 tehsil village table sums to 677, while Jul 2026 Demography reports 676 Revenue Villages and 621 Development Villages.",
+    "observations": [
+      {
+        "value": 677,
+        "derived_from": "161+177+149+128+62",
+        "source_claim_id": "CLM-INDORE-TEHSIL-VILLAGES-2019",
+        "page_last_updated": "2019-07-11"
+      },
+      {
+        "value": 676,
+        "metric": "Revenue Villages",
+        "source_claim_id": "CLM-INDORE-DEMOGRAPHY-2026-07-30"
+      },
+      {
+        "value": 621,
+        "metric": "Development Villages",
+        "source_claim_id": "CLM-INDORE-DEMOGRAPHY-2026-07-30"
+      }
+    ],
+    "resolution_status": "open_historical_table_not_complete_or_comparable",
+    "publication_rule": "Do not add the 2019 five-row table to current revenue-village master data."
+  },
+  {
+    "flag_id": "DQ-INDORE-BLOCK-TEHSIL-PAGE-FRESHNESS",
+    "severity": "medium",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "issue": "Subdivision & Blocks page is last updated 16 Aug 2019; Tehsil page 22 Mar 2020; Revenue Setup page 25 Feb 2022; latest Demography page 30 Jul 2026.",
+    "observations": [
+      {
+        "source_claim_id": "CLM-INDORE-SUBDIVISION-BLOCKS-20261223",
+        "page_last_updated": "2019-08-16"
+      },
+      {
+        "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
+        "page_last_updated": "2020-03-22"
+      },
+      {
+        "source_claim_id": "CLM-INDORE-REVENUE-SETUP-20261223",
+        "page_last_updated": "2022-02-25"
+      },
+      {
+        "source_claim_id": "CLM-INDORE-DEMOGRAPHY-2026-07-30",
+        "page_last_updated": "2026-07-30"
+      }
+    ],
+    "resolution_status": "open_lgd_crosscheck_required",
+    "publication_rule": "Display page last-updated dates separately from retrieval dates."
+  },
+  {
+    "flag_id": "DQ-LGD-CAPTCHA-ACCESS",
+    "severity": "high",
+    "issue": "LGD public lookup forms for sub-districts, development blocks and villages present CAPTCHA. Public site claims standard codes; bulk records are not yet available in our retrieved evidence.",
+    "resolution_status": "source_access_method_review_pending",
+    "publication_rule": "No CAPTCHA bypass or automated challenge solving. Use official downloadable reports/exports or approved access route."
+  },
+  {
+    "flag_id": "DQ-MP-ADMIN-UNIT-CENSUS-FREEZE",
+    "severity": "high",
+    "issue": "Official Assembly indexed answer states administrative boundary changes frozen from 31 Dec 2025 for Census 2027 and Reorganisation Commission tenure extended to 12 Mar 2027.",
+    "source_claim_id": "CLM-MP-ADMIN-REORG-FREEZE-2026",
+    "resolution_status": "official_assembly_page_and_original_gazette_retrieval_pending",
+    "publication_rule": "Treat current directory labels as existing unit snapshot; do not project pending proposals as implemented boundaries."
+  }
+]
