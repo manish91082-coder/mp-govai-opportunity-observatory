@@ -86,7 +86,7 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(item["cabinet_approved_allocated_department"],"Finance Department")
         self.assertEqual(item["status"],"cabinet_approved_notification_pending")
         self.assertIsNone(item["effective_from"])
-        self.assertIn("does not prove",item["scope_limit"])
+        self.assertIn("does not prove",item["scope_limit"].lower())
     def test_animal_husbandry_rename_is_pending_notification(self):
         rows=load("departments.json")
         candidate=next(x for x in rows if x["entity_id"]=="MP-DEPT-ANIMAL_HUSBANDRY")
