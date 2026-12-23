@@ -1,3 +1,11 @@
+## 3.1 — 23 December 2026
+- Added GAD Business (Allocation) Rules Gazette No.239 dated 26 Aug 2025 and No.154 dated 12 Jun 2026 to the amendment version chain.
+- Captured exact Google Drive preview URLs for both; previews are sign-in blocked and substantive Schedule changes remain unverified.
+- Added Gazette No.372 dated 04 Dec 2026 as a related notice under the Rules, not an assumed Schedule amendment.
+- Added GAD/2/0012/2024 dated 07 Jan 2026 as a follow-up circular regarding Gazette No.369, not a new amendment.
+- Updated latest identified title-level Schedule amendment to 12 Jun 2026 while keeping the consolidated 2026 Schedule and authoritative department count null.
+- Added regression tests to enforce these distinctions.
+
 ## 3.0 — 23 December 2026
 - Captured exact Google Drive preview URLs for the 06 Oct 2023 Business (Allocation) Rules base compilation and six 2024 amendment Gazette detail pages plus Gazette No.157 (19 Jun 2025).
 - Added exact Railway-project GAD/2/0008/2024 preview pointer separately from State-wide amendment No.197.

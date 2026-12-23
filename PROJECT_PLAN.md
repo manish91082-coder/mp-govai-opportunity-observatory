@@ -279,3 +279,10 @@ A third-party GAD circular index lists GAD/2/0008/2024 dated 12 Jul 2024 with th
 ## Exact retrieval pointers for the Business (Allocation) Rules amendment chain
 
 Repository source records now store exact Google Drive preview URLs for the 06 Oct 2023 base compilation, each six 2024 amendments, and Gazette No.157 dated 19 Jun 2025. The preview links return a sign-in wall; no PDF bytes/checksums or substantive Schedule diffs have been retrieved. A duplicated No.30 source/claim pair has been consolidated to the canonical ID pair. The separate 12 Jul 2024 Railway-project GAD circular has its own preview pointer and remains a distinct instrument. Legal hierarchy updates remain blocked on primary text acquisition.
+
+
+## Latest amendment-chain correction through June 2026
+
+The GAD Gazette index includes No.239 dated 26 Aug 2025 and No.154 dated 12 Jun 2026, both titled as amendments to the State-wide Business (Allocation) Rules. Both are now in the version register with exact Drive preview URLs; their bodies remain sign-in blocked and Schedule changes are unverified. The last identified title-level Schedule amendment is 12 Jun 2026.
+
+Gazette No.372 dated 04 Dec 2026 is a separate notice issued under the Rules, not assumed to be an amendment. GAD/2/0012/2024 dated 07 Jan 2026 is a related follow-up circular referring to Gazette No.369. Both are stored outside the amendment sequence until their original texts determine their precise legal role.

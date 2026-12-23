@@ -407,6 +407,46 @@ class StructureTests(unittest.TestCase):
         self.assertFalse(any(x["source_id"] == "SRC-GAD-ALLOCATION-2024-02-12-30" for x in sources))
         self.assertFalse(any(x["claim_id"] == "CLM-GAD-ALLOCATION-2024-02-12-30-INDEX" for x in claims))
 
+    def test_allocation_rules_2025_no239_and_2026_no154_are_in_schedule_amendment_chain(self):
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        rules = load("rules_version_register.json")
+        expected = [
+            ("2025-08-26", "239", "SRC-GAD-ALLOCATION-20250826-239", "CLM-GAD-ALLOCATION-20250826-239-INDEX"),
+            ("2026-06-12", "154", "SRC-GAD-ALLOCATION-20260612-154", "CLM-GAD-ALLOCATION-20260612-154-INDEX")
+        ]
+        for date, number, source_id, claim_id in expected:
+            amendment = next(x for x in rules["identified_amendments"] if x["date"] == date and str(x["number"]) == number)
+            source = next(x for x in sources if x["source_id"] == source_id)
+            claim = next(x for x in claims if x["claim_id"] == claim_id)
+            self.assertEqual(amendment["source_id"], source_id)
+            self.assertTrue(source["pdf_preview_url"].startswith("https://drive.google.com/file/d/"))
+            self.assertFalse(source["pdf_bytes_retrieved"])
+            self.assertFalse(claim["pdf_bytes_retrieved"])
+        self.assertEqual(rules["latest_schedule_amendment_identified"], "2026-06-12")
+        self.assertIsNone(rules["authoritative_department_count"])
+
+    def test_gazette_no372_is_related_rule_based_notice_not_assumed_schedule_amendment(self):
+        rules = load("rules_version_register.json")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX")
+        item = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "Gazette No.372")
+        self.assertTrue(source["pdf_preview_url"].startswith("https://drive.google.com/file/d/"))
+        self.assertFalse(source["pdf_bytes_retrieved"])
+        self.assertFalse(claim["pdf_bytes_retrieved"])
+        self.assertNotIn("372", [str(x["number"]) for x in rules["identified_amendments"]])
+        self.assertIn("Do not assume", item["note"])
+
+    def test_jan_2026_gad_circular_is_follow_up_to_no369_not_new_amendment(self):
+        rules = load("rules_version_register.json")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07-META")
+        item = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0012/2024" and x["date"] == "2026-01-07")
+        self.assertFalse(source["pdf_bytes_retrieved"])
+        self.assertFalse(claim["pdf_bytes_retrieved"])
+        self.assertIn("Gazette No.369", item["note"])
+        self.assertNotIn("GAD/2/0012/2024", [str(x.get("number")) for x in rules["identified_amendments"]])
+
     def test_railway_project_work_allocation_circular_is_separate_metadata_only_instrument(self):
         sources = load("sources.json")
         claims = load("evidence_claims.json")

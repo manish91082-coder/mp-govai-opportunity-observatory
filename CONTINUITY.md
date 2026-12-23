@@ -884,3 +884,18 @@ Exact Google Drive preview URLs were extracted from the base Rules page and each
 Every Google Drive preview returns Loading/Sign in. Exact preview URL is now stored against each source/claim, but no PDF bytes, SHA-256, extracted text or Schedule diffs have been obtained. The old duplicate No.30 source/claim ID pair created during an earlier interrupted batch has been removed; the canonical No.30 pair is SRC-GAD-ALLOCATION-20240212-30 / CLM-GAD-ALLOCATION-20240212-30-INDEX.
 
 This is a retrieval-pointer completion, not legal-text completion. Do not state that the amendments have been read or applied.
+
+
+## 2025–2026 Business (Allocation) Rules version-chain expansion — 23 December 2026
+
+Two further Gazette amendments have now been found in the GAD Gazette index and added to the version chain:
+- No.239 dated 26 Aug 2025 — Amendment to MP Government Business (Allocation) Rules.
+- No.154 dated 12 Jun 2026 — Amendment to MP Government Business (Allocation) Rules.
+
+Their exact embedded Google Drive preview URLs are stored; both return Loading/Sign in. No bytes or substantive Schedule changes have been extracted. The latest title-level State-wide Schedule amendment found is therefore No.154 dated 12 Jun 2026, not Gazette No.369 of Dec 2025.
+
+Two additional documents are kept outside the amendment sequence:
+- No.372 dated 04 Dec 2026 is titled "under the Business (Allocation) Rules". Its exact Drive preview is stored but its provisions and rule invoked are unknown; do not assume it amends the Schedule or merely changes Minister portfolios until read.
+- GAD/2/0012/2024 dated 07 Jan 2026 is a follow-up circular regarding Gazette No.369 dated 30 Dec 2025. Its preview is also sign-in blocked; do not infer its directions.
+
+The current consolidated Schedule and authoritative department count remain null. The last identified amendment date is title-level metadata only, not proof that every amendment has been acquired or consolidated.

@@ -74,11 +74,33 @@
       "original_govtpress_pdf_retrieved": false
     },
     {
+      "date": "2025-08-26",
+      "number": "239",
+      "subject": "Amendment to Madhya Pradesh Government Business (Allocation) Rules",
+      "text_status": "third_party index title/date/number observed; embedded Google Drive preview sign-in blocked; provisions, Schedule changes and commencement/effective date unknown",
+      "source_id": "SRC-GAD-ALLOCATION-20250826-239",
+      "claim_id": "CLM-GAD-ALLOCATION-20250826-239-INDEX",
+      "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-26-08-2025",
+      "pdf_preview_url": "https://drive.google.com/file/d/1GoaWsgHogBdsuUcGj4INoGfL3xBWPGje/preview",
+      "original_govtpress_pdf_retrieved": false
+    },
+    {
       "date": "2025-12-30",
       "number": "369",
       "subject": "Amendment to Business (Allocation) Rules Schedule",
       "text_status": "Gazette No.369 PDF opened; original Government Press hosting should still be preferred",
       "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+    },
+    {
+      "date": "2026-06-12",
+      "number": "154",
+      "subject": "Amendment to Madhya Pradesh Government Business (Allocation) Rules",
+      "text_status": "third_party index title/date/number observed; embedded Google Drive preview sign-in blocked; provisions, Schedule changes and commencement/effective date unknown",
+      "source_id": "SRC-GAD-ALLOCATION-20260612-154",
+      "claim_id": "CLM-GAD-ALLOCATION-20260612-154-INDEX",
+      "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-to-the-madhya-pradesh-government-business-allocation-rules-12-06-2026",
+      "pdf_preview_url": "https://drive.google.com/file/d/13Z5_GasLQ7SHDhzFSqklXYqa0xSlhX5h/preview",
+      "original_govtpress_pdf_retrieved": false
     }
   ],
   "related_but_distinct_2026_order": {
@@ -87,10 +109,10 @@
     "subject": "Minister/portfolio charge assignment amendment under Rule 4",
     "note": "Do not treat as a full department creation/merger or a Schedule consolidation without matching text."
   },
-  "latest_schedule_amendment_identified": "2025-12-30",
+  "latest_schedule_amendment_identified": "2026-06-12",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "Retrieve the original Government Press/GAD PDFs and verify exact Schedule changes for No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), Nos.280 and 279 (26 Sep 2024), No.317 (18 Nov 2024), No.157 (19 Jun 2025), Gazette No.369 (30 Dec 2025), and all relevant 2026 notices. No.157 is explicitly titled as an amendment to the State-wide Business (Allocation) Rules in the third-party Gazette index; a related GAD circular dated 08 Jul 2025 refers to Parliamentary Affairs work allocation. The PDF text remains necessary to determine exact scope. Separately retrieve F-1-5/2020 PHME merger order.",
+  "next_action": "Retrieve original Government Press/GAD texts and Schedule diffs for No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), No.280 and No.279 (26 Sep 2024), No.317 (18 Nov 2024), No.157 (19 Jun 2025), No.239 (26 Aug 2025), Gazette No.369 (30 Dec 2025), and No.154 (12 Jun 2026). Separately retrieve GAD/2/0008/2024 (12 Jul 2024 Railway-project work-allocation circular), GAD/2/0012/2024 (07 Jan 2026 follow-up to Gazette No.369), and Gazette No.372 (04 Dec 2026 under the Rules) to determine their exact legal role. All embedded Drive previews are sign-in blocked; current consolidated Schedule and authoritative department count remain unverified.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",
@@ -172,6 +194,33 @@
         "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META"
       ],
       "note": "Do not merge with No.197 (10 Jul 2024) State-wide Business (Allocation) Rules Gazette-index entry. Keep separately pending signed GAD text and any referenced Gazette/Schedule."
+    },
+    {
+      "date": "2026-12-04",
+      "document_reference": "Gazette No.372",
+      "subject": "Notification under the Madhya Pradesh Government Business (Allocation) Rules",
+      "status": "third_party_index_metadata_only; PDF preview sign-in blocked; exact rule invoked and effect not retrieved",
+      "source_ids": [
+        "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372"
+      ],
+      "claim_ids": [
+        "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX"
+      ],
+      "note": "Do not assume this is a Schedule amendment. Keep outside identified_amendments until the original Gazette text demonstrates the legal instrument and whether Schedule/departmental allocations change."
+    },
+    {
+      "date": "2026-01-07",
+      "document_reference": "GAD/2/0012/2024",
+      "subject": "Follow-up circular regarding the Business (Allocation) Rules published in Gazette No.369 dated 30 Dec 2025",
+      "status": "third_party_index_metadata_only; embedded Drive preview sign-in blocked; circular body not retrieved",
+      "source_ids": [
+        "SRC-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "claim_ids": [
+        "CLM-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07-META"
+      ],
+      "note": "Keep as a follow-up circular to Gazette No.369, not as a new amendment in identified_amendments. Its explanatory/implementation content remains unknown."
     }
   ]
 }
