@@ -31,7 +31,7 @@ class StructureTests(unittest.TestCase):
         amendment = next(x for x in rules["identified_amendments"] if x["date"] == "2024-02-12")
         phme = next(x for x in rules["related_but_distinct_orders"] if x["date"] == "2024-02-12")
         self.assertEqual(amendment["number"], "30")
-        self.assertEqual(amendment["source_id"], "SRC-GAD-ALLOCATION-2024-02-12-30")
+        self.assertEqual(amendment["source_id"], "SRC-GAD-ALLOCATION-20240212-30")
         self.assertFalse(source["enabled"])
         self.assertFalse(claim["pdf_bytes_retrieved"])
         self.assertEqual(phme["document_reference"], "F-1-5/2020/एक (1)")
@@ -51,7 +51,7 @@ class StructureTests(unittest.TestCase):
             self.assertFalse(source["enabled"])
             self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
             self.assertFalse(claim["pdf_bytes_retrieved"])
-            self.assertIn("original Gazette", claim["scope_limit"])
+            self.assertIn("original GAD/Government Press instrument", claim["scope_limit"])
         self.assertIsNone(rules["authoritative_department_count"])
         self.assertFalse(rules["current_consolidated_schedule_as_of_2026_12_23"])
 
