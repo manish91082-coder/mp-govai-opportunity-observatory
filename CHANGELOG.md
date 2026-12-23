@@ -1,3 +1,11 @@
+## 3.3 — 23 December 2026
+- Transcribed the complete operative text visible on Gazette No.239 page 477 (26 Aug 2025): Revenue Department Schedule deletes two entries, inserts Commissioner, Land Resource Management and replaces the linked office-establishment provision.
+- Added the exact No.239 notification reference GAD-2-0003-2025-GAD-I-01(GAD), page-image evidence and explicit non-abolition / no-successor safeguards.
+- Transcribed the first observed page (Gazette p.307) of No.154 dated 12 Jun 2026, notification GAD/2/0021/2024/GAD-I-01(GAD): eight Finance Department policy subjects; complete document extent remains pending.
+- Added official MP Assembly proceedings corroboration that Commissioner, Land Resource Management, Gwalior issued order 789 dated 12 Jul 2026; no employee personal data retained.
+- Added Revenue and Finance department canonical candidates plus a Revenue subordinate commissionerate candidate, retaining full master-reconciliation status as pending.
+- Added rules_schedule_amendments dataset, JSON schema, validation, regression tests and dashboard table. Original Government Press PDF bytes/checksum and complete No.154 pages remain pending.
+
 ## 3.2 — 23 December 2026
 - Extracted Gazette No.372 text from the eGazette archive renderer: notification GAD-4-0007-2026-GAD-I-01(GAD), Rule 4, partially modifying 30 Dec 2023 and 14 Jul 2026 charge notifications.
 - Registered the notice as ministerial charge/portfolio assignment, not a State-wide Schedule amendment or department legal-identity change.

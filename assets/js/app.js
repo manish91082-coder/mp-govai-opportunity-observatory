@@ -149,6 +149,20 @@
       metric("Observed assignment rows", ministerialAssignments.length, "Two entries transcribed from archive rendering; original GovtPress PDF pending")
     ].join("");
     $("#ministerial-portfolio-table").innerHTML = ministerialAssignments.map(x => "<tr><td><strong>"+esc(x.public_official_name)+"</strong></td><td>"+esc(x.portfolio_role)+"</td><td>"+esc((x.assigned_departments_and_business_items || []).join(" · "))+"</td><td>"+esc(x.scope_classification)+"</td><td>"+esc(x.current_status_after_publication)+"</td></tr>").join("") || "<tr><td colspan=\"5\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    const scheduleAmendments = arr("rules_schedule_amendments");
+    $("#rules-schedule-amendment-summary").innerHTML = [
+      metric("No.239 · Revenue Department", "2 removals + 1 new office", "Schedule page 477 reviewed; original PDF/hash pending"),
+      metric("No.154 · Finance Department", "8 policy subjects observed", "First page only; full amendment extent pending")
+    ].join("");
+    $("#rules-schedule-amendment-table").innerHTML = scheduleAmendments.map(x => {
+      const changes = (x.section_changes || []).map(s => {
+        const removed = (s.deletions || []).map(d => "- "+(d.entry_hi || d.entry_en || d.serial)).join(" · ");
+        const added = (s.insertions || []).map(d => "+ "+(d.entry_hi || d.entry_en || d.serial)).join(" · ");
+        const policies = (s.policy_subjects_observed || []).map(p => p.serial+". "+(p.subject_hi || p.subject_en)).join(" · ");
+        return [removed, added, policies].filter(Boolean).join(" | ");
+      }).join(" || ");
+      return "<tr><td><strong>Gazette No."+esc(x.gazette_number)+"</strong><br>"+esc(x.gazette_date)+"<br>"+esc(x.notification_number)+"</td><td>"+esc(x.department_entity_id)+"<br>"+esc(x.schedule_heading_hi)+"</td><td>"+esc(changes)+"</td><td>"+esc(x.verification_status)+"<br>"+esc(x.commencement_clause_status || "")+"</td></tr>";
+    }).join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const statewideCoverage = arr("system_coverage_observations");
     $("#statewide-system-coverage-summary").innerHTML = [
       metric("eOffice / eFile", "56 departments · 276 HODs", "10 divisions · 55 districts reported"),

@@ -283,3 +283,12 @@ The OGD catalogue shows a monthly Sub-Districts CSV resource and catalog update 
 Current state: resource URL identified; CSV fetch unsuccessful; no response bytes; no checksum; schema not validated; imported rows 0; LGD codes captured 0/10. All ten roster code fields remain null. Sandbox warning and terms review remain in force; the API key route has not been activated.
 
 Next: retry from a permitted network/runtime or authorized API route; validate original bytes, checksum, schema and metadata; only then extract Indore codes. Retrieve Government Press Gazette original PDF via a verifiable official route, not a guessed URL.
+
+
+## Latest execution checkpoint — Schedule text deltas No.239 / No.154, 23 Dec 2026
+
+- No.239: complete operative Gazette page image 477 reviewed; exact notification GAD-2-0003-2025-GAD-I-01(GAD); Revenue Schedule removes serial 05 Commissioner, Land Records and Survey & Settlement and serial 07 Principal Revenue Commissioner; adds serial 08 Commissioner, Land Resource Management; replaces the linked office-establishment serial 01. No abolition/transfer/predecessor relationship inferred. No express commencement clause visible. Original Government Press PDF/hash pending.
+- Land Resource Management Commissionerate: separate subordinate office candidate under Revenue Department. Official MP Assembly proceedings 09 Dec 2026 refer to Commissioner, Land Resource Management, Gwalior and order No.789/स्था.1/21/2026 dated 12 Jul 2026. No employee personal data stored.
+- No.154: first page (Gazette p.307) reviewed; notification GAD/2/0021/2024/GAD-I-01(GAD); eight Finance Department policy subjects transcribed; remaining pages/complete Schedule extent unknown; original PDF/hash pending.
+- New structured file: data/rules_schedule_amendments.json; schema, validation, regression tests and dashboard view added.
+- Department count and consolidated 2026 Schedule remain null/incomplete.

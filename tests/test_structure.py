@@ -437,6 +437,55 @@ class StructureTests(unittest.TestCase):
         self.assertNotIn("372", [str(x["number"]) for x in rules["identified_amendments"]])
         self.assertIn("Do not assume", item["note"])
 
+    def test_no239_revenue_schedule_delta_is_exact_and_does_not_infer_abolition(self):
+        rows = load("rules_schedule_amendments.json")
+        item = next(x for x in rows if x["gazette_number"] == "239")
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        source = next(x for x in sources if x["source_id"] == "SRC-GAD-ALLOCATION-20250826-239")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA")
+        self.assertEqual(item["notification_number"], "GAD-2-0003-2025-GAD-I-01(GAD)")
+        self.assertEqual(item["gazette_page_numbers_observed"], [477])
+        self.assertTrue(item["complete_operative_text_visible_on_observed_page"])
+        self.assertIsNone(item["legal_effective_from"])
+        self.assertTrue(item["no_predecessor_successor_link_inferred"])
+        sections = item["section_changes"]
+        deletes = [x for section in sections for x in section.get("deletions", [])]
+        inserts = [x for section in sections for x in section.get("insertions", [])]
+        self.assertTrue(any(x["serial"] == "05" and "भू-अभिलेख" in x["entry_hi"] for x in deletes))
+        self.assertTrue(any(x["serial"] == "07" and "प्रमुख राजस्व आयुक्त" in x["entry_hi"] for x in deletes))
+        self.assertTrue(any(x["serial"] == "08" and "भू-संसाधन प्रबंधन" in x["entry_hi"] for x in inserts))
+        self.assertFalse(source["original_government_press_pdf_verified"])
+        self.assertTrue(source["page_image_retrieved"])
+        self.assertEqual(claim["verification_status"], "gazette_page_image_read_schedule_delta_transcribed_original_pdf_bytes_and_checksum_pending")
+
+    def test_no154_finance_schedule_first_page_is_partial_and_has_eight_policy_subjects(self):
+        item = next(x for x in load("rules_schedule_amendments.json") if x["gazette_number"] == "154")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-20260612-154")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE")
+        subjects = item["section_changes"][0]["policy_subjects_observed"]
+        self.assertEqual(item["notification_number"], "GAD/2/0021/2024/GAD-I-01(GAD)")
+        self.assertEqual(item["gazette_page_numbers_observed"], [307])
+        self.assertEqual(len(subjects), 8)
+        self.assertFalse(item["complete_document_extent_verified"])
+        self.assertFalse(source["original_government_press_pdf_verified"])
+        self.assertFalse(claim["complete_document_extent_verified"])
+
+    def test_land_resource_management_commissionerate_is_schedule_listed_under_revenue_and_later_legislatively_referenced(self):
+        entities = load("entities.json")
+        offices = load("offices.json")
+        departments = load("departments.json")
+        commissioner = next(x for x in entities if x["entity_id"] == "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT")
+        revenue = next(x for x in entities if x["entity_id"] == "MP-DEPT-REVENUE")
+        office = next(x for x in offices if x["office_id"] == "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT")
+        relationship = next(x for x in load("relationships.json") if x["relationship_id"] == "REL-REVENUE-DEPT-TO-LAND-RESOURCE-COMMISSIONER")
+        self.assertEqual(commissioner["parent_entity_id"], revenue["entity_id"])
+        self.assertEqual(commissioner["entity_type"], "commissionerate")
+        self.assertEqual(office["parent_department_id"], "MP-DEPT-REVENUE")
+        self.assertEqual(relationship["relationship_type"], "schedule_listed_office_under_department")
+        self.assertTrue(all(x["classification_status"] == "schedule_heading_observed; full_current_GAD_reconciliation_pending" for x in departments if x["entity_id"] in {"MP-DEPT-REVENUE","MP-DEPT-FINANCE"}))
+        self.assertIn("CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12", office["claim_ids"])
+
     def test_gazette_372_rule4_portfolio_assignments_are_separate_from_department_master(self):
         rows = load("ministerial_portfolio_assignments.json")
         source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372")

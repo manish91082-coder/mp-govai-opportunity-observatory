@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -160,6 +160,28 @@ def main():
                     if item.get("human_approval_required") is not True or item.get("ai_signing_allowed") is not False or item.get("ai_approval_allowed") is not False or item.get("ai_dispatch_allowed") is not False: ERRORS.append("GAD eSign control must prohibit AI signing/approval/dispatch and require human approval")
                     if "Blank Note" not in " ".join(item.get("control_requirements",[])): ERRORS.append("GAD eSign control must preserve Blank Note prohibition")
                     if "Aadhaar" not in item.get("data_protection_rule","") or "OTP" not in item.get("data_protection_rule",""): ERRORS.append("GAD eSign privacy rule must prohibit Aadhaar/OTP ingestion")
+        elif name=="rules_schedule_amendments":
+            seen=set()
+            source_ids={x.get("source_id") for x in load("sources") or []}
+            claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
+            entity_ids={x.get("entity_id") for x in load("entities") or []}
+            for i,item in enumerate(value):
+                require(item,["amendment_id","gazette_number","gazette_date","notification_number","department_entity_id","schedule_heading_hi","section_changes","effect_classification","source_id","claim_id","evidence_grade","verification_status"],f"rules_schedule_amendments[{i}]")
+                if item.get("amendment_id") in seen: ERRORS.append(f"rules_schedule_amendments[{i}]: duplicate amendment_id")
+                seen.add(item.get("amendment_id"))
+                if item.get("source_id") not in source_ids or item.get("claim_id") not in claim_ids: ERRORS.append(f"rules_schedule_amendments[{i}]: unresolved source/claim linkage")
+                if item.get("department_entity_id") not in entity_ids: ERRORS.append(f"rules_schedule_amendments[{i}]: department entity must exist")
+                if item.get("gazette_number")=="239":
+                    if item.get("notification_number")!="GAD-2-0003-2025-GAD-I-01(GAD)": ERRORS.append("No.239 notification reference mismatch")
+                    if not item.get("complete_operative_text_visible_on_observed_page"): ERRORS.append("No.239 observed operative page should be marked complete")
+                    if item.get("legal_effective_from") is not None: ERRORS.append("No.239 effective date must remain null until commencement is verified")
+                    parts=str(item.get("section_changes"))
+                    if "Principal Revenue Commissioner" not in parts or "Commissioner, Land Resource Management" not in parts: ERRORS.append("No.239 Schedule delta incomplete")
+                    if item.get("no_predecessor_successor_link_inferred") is not True: ERRORS.append("No.239 must not infer predecessor/successor")
+                if item.get("gazette_number")=="154":
+                    if item.get("notification_number")!="GAD/2/0021/2024/GAD-I-01(GAD)": ERRORS.append("No.154 notification reference mismatch")
+                    if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.154 complete extent must remain unverified")
+                    if len(item.get("section_changes",[])[0].get("policy_subjects_observed",[]))!=8: ERRORS.append("No.154 must retain eight observed Finance policy subjects")
         elif name=="ministerial_portfolio_assignments":
             seen=set()
             source_ids={x.get("source_id") for x in load("sources") or []}

@@ -910,3 +910,24 @@ The archive-rendered table records row 1: Dr. Mohan Yadav, Chief Minister — Ge
 This is now a separate structured ministerial_portfolio_assignments dataset with schema, validator and dashboard view. Two rows are observed from this notice. Their status is only not_reverified_after_the_04_Dec_2026_notice; no claim is made that portfolios remain unchanged through 23 Dec 2026. This Gazette does not update legal department identity, parentage or the State-wide Business (Allocation) Rules Schedule. The authoritative department count remains null.
 
 Evidence grade is S because the text was read from a secondary eGazette archive renderer. The original Government Press MP PDF was not directly retrieved or checksum-verified; the Drive preview remains sign-in blocked.
+
+
+## Schedule amendment text extraction: No.239 and No.154 — 23 Dec 2026
+
+### Gazette No.239, 26 Aug 2025 — Revenue Department
+The complete operative text visible on Gazette page 477 has been read from the page-image preview. Notification: GAD-2-0003-2025-GAD-I-01(GAD), issued under Article 166(2) and (3). Under the Seven-Revenue Department Schedule heading:
+- Delete serial 05: Commissioner, Land Records and Survey & Settlement.
+- Delete serial 07: Principal Revenue Commissioner.
+- Insert serial 08: Commissioner, Land Resource Management.
+- In the related service/office-establishment provision, delete serial 01 for establishment/pay etc. of subordinate offices under the Commissioner, Land Records and Survey & Settlement office and replace it with serial 01 establishing the Commissioner, Land Resource Management office.
+
+This is a delta to the Revenue Department's Schedule entry. It does not prove that deleted offices were abolished throughout government or transferred elsewhere. No predecessor/successor relationship is inferred. No express commencement clause was visible on page 477; legal_effective_from stays null. The original Government Press PDF bytes/hash remain unverified.
+
+The new Commissioner, Land Resource Management is represented as a subordinate commissionerate candidate under Revenue Department, not a new department. Official MP Assembly proceedings dated 09 Dec 2026 (starred question 53 / No.890) record the Revenue Minister's answer referring to Commissioner, Land Resource Management, Gwalior and order No.789/स्था.1/21/2026 dated 12 Jul 2026. No employee names or personal details from the answer are stored. This corroborates subsequent use of the designation, not the full sanctioned organisation chart.
+
+### Gazette No.154, 12 Jun 2026 — Finance Department
+The observed first page (Gazette page 307) identifies notification GAD/2/0021/2024/GAD-I-01(GAD), dated 12 Jun 2026. It begins replacement of the Four-Finance Department Schedule heading and displays subsection (अ), policy matters, with eight subjects: State Consolidated Fund; State Contingency Fund; State Public Account; State Public Debt; annual financial statement format/content, supplementary/additional/excess grants, vote on account and budget process; Appropriation Bill; re-appropriation; Natural Calamity Assistance Fund investment and withdrawal authority.
+
+Only page 307 was observed; total PDF pages and the complete Schedule extent are unknown. Do not treat the eight subjects as the complete Finance Schedule. Original Government Press PDF and checksum remain pending.
+
+Both observations now live in data/rules_schedule_amendments.json, with schema, validation, tests and dashboard table. The full consolidated Business (Allocation) Rules Schedule and authoritative current department count remain unverified.

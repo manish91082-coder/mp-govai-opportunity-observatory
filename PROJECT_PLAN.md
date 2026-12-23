@@ -291,3 +291,10 @@ Gazette No.372 dated 04 Dec 2026 is a separate notice issued under the Rules, no
 ## Ministerial charge / portfolio layer separated from the institution registry
 
 Gazette No.372 dated 04 Dec 2026 has been read in the archive rendering. It applies Rule 4 and assigns charge to the Chief Minister / Ministers of State (Independent Charge), partially modifying GAD notifications dated 30 Dec 2023 and 14 Jul 2026. Its observed table entries are now captured in a separate ministerial_portfolio_assignments dataset and dashboard table. This is not a department creation/merger/renaming or a change to the Business (Allocation) Rules Schedule; portfolio validity after the Gazette date is not reverified. Original Government Press PDF/checksum remains a verification task.
+
+
+## Verified text deltas for Business (Allocation) Rules amendments No.239 / No.154
+
+Gazette No.239 (26 Aug 2025, notification GAD-2-0003-2025-GAD-I-01(GAD)) has a complete operative page image available: it removes two old entries from the Revenue Department's directorates/offices list and establishes Commissioner, Land Resource Management at serial 08, plus replaces the related office-establishment entry. These are Schedule-location changes only; no general abolition or predecessor/successor relationship is inferred. The Commissioner, Land Resource Management is a subordinate commissionerate candidate under Revenue Department and is later referenced by an official Assembly ministerial answer dated 09 Dec 2026.
+
+Gazette No.154 (12 Jun 2026, notification GAD/2/0021/2024/GAD-I-01(GAD)) has only its first page image reviewed; eight policy subjects in the Finance Department Schedule are transcribed. The complete amendment extent is not yet verified. Both records retain original Government Press PDF/checksum and exact effective-date caveats. The complete GAD Rules version chain is still incomplete.
