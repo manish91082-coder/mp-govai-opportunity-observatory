@@ -87,3 +87,15 @@ The Indore Subdivision & Blocks page (last updated 16 Aug 2019) lists 10 subdivi
 ### Existing digital system observation
 The Indore GIS official district page (last updated 16 Mar 2026) publicly describes a GIS system and links to indoregis.mp.gov.in, including spatial layers for roads, drinking water, sewerage, land use, government assets, schools, hospitals and public infrastructure. The dataset records it as a publicly described system only. Employee workflow use, integrations, live refresh, vendor/contract and security controls remain unverified.
 
+
+## Indore eOffice and role-family evidence layer — 23 December 2026
+
+### eOffice resource catalogue
+The District Administration Indore eOffice page (last updated 13 Jan 2022) publishes training tutorials for eOffice basics, Login/Logout, Letter Panji, File Creation, Part File and DFA; implementation artefacts for pre-implementation checklist, system configuration, email forms, Employee Master Data format, digitisation process and file movement; and eFile manuals for receipts, digitisation, file process and options. This establishes a public resource catalogue, not current deployment, adoption, active users, coverage or integration. Linked files have not yet been reviewed. The digital-system observation marks employee use, integrations, vendor, security and live refresh as not verified.
+
+### Role-family directory aggregates
+The Indore District Officers directory (last updated 16 Oct 2026) has 10 SDM designation rows, 10 Tehsildar designation rows and 4 Janpad Panchayat CEO designation rows. Only aggregate role-family counts are stored. Names and contact details are excluded. These counts are directory listings, not sanctioned strength, filled posts or employee headcount, and do not resolve the current 5-vs-10 Revenue Tehsil conflict.
+
+### Process-surface research candidates
+Four process surfaces are registered from the eOffice public resource catalogue: Letter Panji, eFile receipts, eFile digitisation and file movement. Workflow steps have not been extracted from manuals; roles are not mapped; transaction volume is unknown; and every row has status research_candidate_only. No automation opportunity is recommended until manuals, current routing/retention rules and actual deployment are reviewed.
+

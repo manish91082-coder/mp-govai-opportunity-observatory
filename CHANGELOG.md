@@ -63,3 +63,9 @@
 - Added five Indore/LGD/admin-reorganisation data-quality flags, including 10-vs-5 tehsil conflict and 677-vs-676 historic village count difference.
 - Added public Indore GIS system observation; employee workflow use and integrations remain unverified.
 - Added Indore pilot dashboard section, five schemas, validator rules and four new structural tests (27 total).
+
+## 1.9 — 23 December 2026
+- Added Indore eOffice resource-catalogue observation and source claim, explicitly distinguishing published training materials from live deployment/adoption.
+- Added 3 aggregate role-family observations: SDM 10, Tehsildar 10, Janpad Panchayat CEO 4; excluded all personal names/contact data; marked not workforce strength.
+- Added 4 eOffice process-surface research candidates: Letter Panji, eFile receipts, eFile digitisation and file movement; workflow steps/roles/volumes remain unknown and no verified opportunities are asserted.
+- Added dashboard role-family and process-surface tables, two schemas, validator guardrails and three structural tests (30 total).

@@ -1,0 +1,53 @@
+[
+  {
+    "observation_id": "ROLE-INDORE-REVENUE-SDM-10-2026",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "department_or_function": "Revenue",
+    "role_family": "Sub-Divisional Magistrate (SDM)",
+    "directory_entry_count": 10,
+    "unit": "designation entries in district directory",
+    "source_id": "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+    "source_claim_id": "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+    "source_page_last_updated": "2026-10-16",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "status": "officially_listed_role_family_aggregate",
+    "not_workforce_strength": true,
+    "personal_data_stored": false,
+    "notes": "Aggregate count only. No names, phone numbers or personal details retained."
+  },
+  {
+    "observation_id": "ROLE-INDORE-REVENUE-TEHSILDAR-10-2026",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "department_or_function": "Revenue",
+    "role_family": "Tehsildar",
+    "directory_entry_count": 10,
+    "unit": "designation entries in district directory",
+    "source_id": "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+    "source_claim_id": "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+    "source_page_last_updated": "2026-10-16",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "status": "officially_listed_role_family_aggregate",
+    "not_workforce_strength": true,
+    "personal_data_stored": false,
+    "notes": "Aggregate count only. This directory listing corroborates ten operational Tehsildar designation entries but does not settle the Demography page's 5 Revenue Tehsil aggregate."
+  },
+  {
+    "observation_id": "ROLE-INDORE-JANPAD-CEO-4-2026",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "department_or_function": "Panchayat and Rural Development",
+    "role_family": "Chief Executive Officer, Janpad Panchayat",
+    "directory_entry_count": 4,
+    "unit": "designation entries in district directory",
+    "source_id": "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+    "source_claim_id": "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+    "source_page_last_updated": "2026-10-16",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "status": "officially_listed_role_family_aggregate",
+    "not_workforce_strength": true,
+    "personal_data_stored": false,
+    "notes": "Aggregate count only; office holder names/contact data excluded."
+  }
+]

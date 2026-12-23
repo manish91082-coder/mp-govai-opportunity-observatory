@@ -1,0 +1,87 @@
+[
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-LETTER-PANJI",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "electronic office/file management",
+    "observed_process_topic": "Letter Panji",
+    "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
+    "source_claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
+    "source_page_last_updated": "2022-01-13",
+    "evidence_status": "training_topic_listed",
+    "workflow_steps": "not_extracted_from_manual",
+    "roles": "not_mapped",
+    "volume": "unknown",
+    "systems": "eOffice described in public resource catalogue",
+    "automation_class_candidates": [
+      "workflow automation",
+      "document classification",
+      "search and retrieval"
+    ],
+    "candidate_status": "research_candidate_only",
+    "notes": "Training tutorial title only; do not present as proof of a live local process."
+  },
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-EFILE-RECEIPTS",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "electronic office/file management",
+    "observed_process_topic": "eFile receipts",
+    "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
+    "source_claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
+    "source_page_last_updated": "2022-01-13",
+    "evidence_status": "user_manual_listed",
+    "workflow_steps": "not_extracted_from_manual",
+    "roles": "not_mapped",
+    "volume": "unknown",
+    "systems": "eOffice described in public resource catalogue",
+    "automation_class_candidates": [
+      "workflow automation",
+      "OCR/document intake",
+      "metadata validation"
+    ],
+    "candidate_status": "research_candidate_only",
+    "notes": "User manual title is listed; manual content and operational workflow need inspection."
+  },
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-DIGITISATION",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "electronic office/file management",
+    "observed_process_topic": "eFile digitisation",
+    "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
+    "source_claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
+    "source_page_last_updated": "2022-01-13",
+    "evidence_status": "process_format_and_user_manual_listed",
+    "workflow_steps": "not_extracted_from_manual",
+    "roles": "not_mapped",
+    "volume": "unknown",
+    "systems": "eOffice described in public resource catalogue",
+    "automation_class_candidates": [
+      "OCR",
+      "document quality checks",
+      "metadata extraction",
+      "exception routing"
+    ],
+    "candidate_status": "research_candidate_only",
+    "notes": "Do not design production automations until the source manual, legal retention rules and current implementation are verified."
+  },
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-FILE-MOVEMENT",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "electronic office/file management",
+    "observed_process_topic": "eFile file movement",
+    "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
+    "source_claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
+    "source_page_last_updated": "2022-01-13",
+    "evidence_status": "process_format_listed",
+    "workflow_steps": "not_extracted_from_manual",
+    "roles": "not_mapped",
+    "volume": "unknown",
+    "systems": "eOffice described in public resource catalogue",
+    "automation_class_candidates": [
+      "workflow SLA analytics",
+      "file aging dashboards",
+      "rules-based reminders"
+    ],
+    "candidate_status": "research_candidate_only",
+    "notes": "Listed process-format document; process routing and escalation rules must come from current approved manuals/circulars."
+  }
+]

@@ -117,3 +117,22 @@ The Indore GIS official district page (last updated 16 Mar 2026) publicly descri
 4. Retrieve the full MP Assembly answer and original Revenue Gazette/order behind the 31 Dec 2025 administrative-boundary freeze.
 5. Verify Indore GIS operational ownership, data refresh, internal employee use, integrations, security, contracts and procurement only from public official evidence or authorised confirmation.
 6. Continue IGOD Others remaining ten entries, then expand further districts using the same source/version controls.
+
+## Indore eOffice and role-family evidence layer — 23 December 2026
+
+### eOffice resource catalogue
+The District Administration Indore eOffice page (last updated 13 Jan 2022) publishes training tutorials for eOffice basics, Login/Logout, Letter Panji, File Creation, Part File and DFA; implementation artefacts for pre-implementation checklist, system configuration, email forms, Employee Master Data format, digitisation process and file movement; and eFile manuals for receipts, digitisation, file process and options. This establishes a public resource catalogue, not current deployment, adoption, active users, coverage or integration. Linked files have not yet been reviewed. The digital-system observation marks employee use, integrations, vendor, security and live refresh as not verified.
+
+### Role-family directory aggregates
+The Indore District Officers directory (last updated 16 Oct 2026) has 10 SDM designation rows, 10 Tehsildar designation rows and 4 Janpad Panchayat CEO designation rows. Only aggregate role-family counts are stored. Names and contact details are excluded. These counts are directory listings, not sanctioned strength, filled posts or employee headcount, and do not resolve the current 5-vs-10 Revenue Tehsil conflict.
+
+### Process-surface research candidates
+Four process surfaces are registered from the eOffice public resource catalogue: Letter Panji, eFile receipts, eFile digitisation and file movement. Workflow steps have not been extracted from manuals; roles are not mapped; transaction volume is unknown; and every row has status research_candidate_only. No automation opportunity is recommended until manuals, current routing/retention rules and actual deployment are reviewed.
+
+
+## Exact next execution point
+1. Inspect the linked eOffice pre-implementation checklist, Employee Master Data format, digitisation/process movement formats and eFile manuals from the public Indore eOffice page. Inspect actual pages before deriving workflow steps.
+2. Extract roles, documents, approvals, rework, exceptions, retention rules and handoffs from those manuals, citing each page/section.
+3. Confirm current eOffice deployment, covered offices, active user groups and system ownership from official operational evidence. The resource page alone is insufficient.
+4. Reconcile the 10 SDM/10 Tehsildar/4 Janpad CEO directory entries against current sanctioned/posted role counts only if official aggregate data is published. Do not ingest personal names or phone numbers.
+5. Keep process candidates unverified until process volumes and current operating procedures are established.

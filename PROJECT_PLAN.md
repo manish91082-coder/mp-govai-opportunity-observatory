@@ -82,3 +82,6 @@ LGD becomes the standard code spine for district/sub-district/village/developmen
 
 ## Indore district pilot acceptance gates
 The pilot captures 24 source-listed candidates (10 older tehsil labels, 10 subdivision labels, four development blocks) and five quality flags. Current tehsil count remains null due to 10-vs-5 conflict across differently dated official pages. Ten label matches between tehsil and subdivision pages are not treated as legal/administrative equivalence. Indore GIS is an existing public system observation; operational/employee workflow/integration/contract evidence remains pending.
+
+## Indore eOffice process discovery phase
+Use the official Indore eOffice resource catalogue as an entry point for process manuals, not as evidence of adoption. Inspect the linked pre-implementation checklist, employee master-data format, file movement/digitisation formats and eFile manuals before deriving process maps. Four catalogue topics (Letter Panji, receipts, digitisation, file movement) are currently only research candidates. The district officer directory provides role-family directory aggregates (10 SDM, 10 Tehsildar, four Janpad CEO entries); these are not workforce-strength counts and no personal data is stored.

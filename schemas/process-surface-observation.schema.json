@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Publicly documented process-surface observation",
+  "type": "object",
+  "required": [
+    "process_observation_id",
+    "district_candidate_id",
+    "process_domain",
+    "observed_process_topic",
+    "source_id",
+    "source_claim_id",
+    "evidence_status",
+    "workflow_steps",
+    "roles",
+    "volume",
+    "candidate_status",
+    "automation_class_candidates"
+  ],
+  "properties": {
+    "process_observation_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "process_domain": {
+      "type": "string"
+    },
+    "observed_process_topic": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_claim_id": {
+      "type": "string"
+    },
+    "source_page_last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "evidence_status": {
+      "type": "string"
+    },
+    "workflow_steps": {
+      "const": "not_extracted_from_manual"
+    },
+    "roles": {
+      "const": "not_mapped"
+    },
+    "volume": {
+      "const": "unknown"
+    },
+    "systems": {
+      "type": "string"
+    },
+    "automation_class_candidates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "candidate_status": {
+      "const": "research_candidate_only"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

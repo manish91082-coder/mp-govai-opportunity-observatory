@@ -544,5 +544,31 @@
     "confidence": "high_for_public_description",
     "scope_limit": "Operational ownership, use cases, data feeds, access control, procurement and system integration remain unverified.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
+    "claim_text": "The Indore District Administration eOffice page lists training tutorials for basic features, login/logout, Letter Panji, file creation, part-file creation and DFA; checklists and system configuration; individual/bulk email forms; employee master-data format; digitisation process and file-movement process formats; and user manuals for eFile receipts, digitisation, file process and options. The page was last updated 13 Jan 2022. This is evidence that eOffice training/implementation resources are published for the district, not proof of current live deployment, adoption, employee coverage or integration.",
+    "publisher": "District Administration Indore, Government of Madhya Pradesh",
+    "source_url": "https://indore.nic.in/en/eoffice/",
+    "published_date": "2022-01-13",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_public_catalogue_contents",
+    "scope_limit": "The linked PDFs/videos have not yet been analysed and public resource catalogue does not prove live operational usage.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+    "claim_text": "The District Officers Contacts Directory for Indore, last updated 16 Oct 2026, displays 10 SDM designation entries and 10 Tehsildar designation entries under Revenue, and four Janpad Panchayat CEO designation entries under the Zila Panchayat section (along with CEO Zila Panchayat and Additional CEO). This project stores only role-family aggregates and not personal names or telephone numbers. These are directory listings, not sanctioned/filled staff strength or legal tehsil count.",
+    "publisher": "District Administration Indore, Government of Madhya Pradesh",
+    "source_url": "https://indore.nic.in/en/district-officers-contacts-directory/",
+    "published_date": "2026-10-16",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_directory_role_listing",
+    "scope_limit": "No personal officer information is retained; role listings do not settle the tehsil-count discrepancy.",
+    "review_required": true
   }
 ]

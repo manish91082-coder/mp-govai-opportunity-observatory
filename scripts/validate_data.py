@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -111,6 +111,23 @@ def main():
                 if item.get("candidate_id") in seen: ERRORS.append(f"administrative_unit_candidates[{i}]: duplicate candidate_id")
                 seen.add(item.get("candidate_id"))
                 if item.get("unit_type")=="revenue_tehsil" and item.get("current_status")!="contradictory_pending_lgd_revenue_reconciliation": ERRORS.append(f"administrative_unit_candidates[{i}]: tehsil count conflict must remain open")
+        elif name=="role_family_observations":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["observation_id","district_candidate_id","department_or_function","role_family","directory_entry_count","unit","source_id","source_claim_id","status","not_workforce_strength","personal_data_stored"],f"role_family_observations[{i}]")
+                if item.get("observation_id") in seen: ERRORS.append(f"role_family_observations[{i}]: duplicate observation_id")
+                seen.add(item.get("observation_id"))
+                if item.get("not_workforce_strength") is not True: ERRORS.append(f"role_family_observations[{i}]: role directory count must not be treated as workforce strength")
+                if item.get("personal_data_stored") is not False: ERRORS.append(f"role_family_observations[{i}]: personal data must not be stored")
+        elif name=="process_surface_observations":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["process_observation_id","district_candidate_id","process_domain","observed_process_topic","source_id","source_claim_id","evidence_status","workflow_steps","roles","volume","candidate_status","automation_class_candidates"],f"process_surface_observations[{i}]")
+                if item.get("process_observation_id") in seen: ERRORS.append(f"process_surface_observations[{i}]: duplicate observation id")
+                seen.add(item.get("process_observation_id"))
+                if item.get("workflow_steps")!="not_extracted_from_manual": ERRORS.append(f"process_surface_observations[{i}]: workflow steps must remain unextracted until manuals are reviewed")
+                if item.get("roles")!="not_mapped" or item.get("volume")!="unknown": ERRORS.append(f"process_surface_observations[{i}]: roles and volumes must remain unknown")
+                if item.get("candidate_status")!="research_candidate_only": ERRORS.append(f"process_surface_observations[{i}]: catalogue topics are not verified workflow opportunities")
         elif name=="administrative_unit_name_crosswalk":
             seen=set()
             for i,item in enumerate(value):
@@ -200,7 +217,16 @@ def main():
     lgd_sources=[x for x in (load("sources") or []) if x.get("source_id")=="SRC-LGD-MAIN"]
     if len(lgd_sources)!=1 or lgd_sources[0].get("enabled") is not False: ERRORS.append("LGD source must be registered and remain manual/disabled pending access review")
     systems=load("digital_system_observations") or []
-    if len(systems)!=1 or systems[0].get("system_name")!="Indore GIS": ERRORS.append("expected one public Indore GIS system observation")
+    if len(systems)!=2 or {x.get("system_name") for x in systems}!={"Indore GIS","eOffice (district resource catalogue)"}: ERRORS.append("expected Indore GIS and eOffice public resource observations")
+    if any(x.get("employee_workflow_usage")!="not_verified" or x.get("department_integrations")!="not_verified" for x in systems): ERRORS.append("public descriptions cannot establish internal employee usage or integrations")
+    roles=load("role_family_observations") or []
+    if len(roles)!=3: ERRORS.append("expected three Indore role-family aggregate observations")
+    expected_roles={"Sub-Divisional Magistrate (SDM)":10,"Tehsildar":10,"Chief Executive Officer, Janpad Panchayat":4}
+    if {x.get("role_family"):x.get("directory_entry_count") for x in roles}!=expected_roles: ERRORS.append("Indore role-family directory counts do not match expected role aggregates")
+    if any(x.get("personal_data_stored") is not False or x.get("not_workforce_strength") is not True for x in roles): ERRORS.append("role-family observations must exclude personal data and remain distinct from workforce strength")
+    process_surfaces=load("process_surface_observations") or []
+    if len(process_surfaces)!=4: ERRORS.append("expected four eOffice process-surface research candidates")
+    if any(x.get("candidate_status")!="research_candidate_only" for x in process_surfaces): ERRORS.append("eOffice resource topics must not be promoted to verified opportunities")
     summary=load("indore_admin_pilot_summary")
     if not isinstance(summary,dict) or summary.get("data_quality",{}).get("confirmed_current_tehsil_count") is not None: ERRORS.append("Indore pilot summary must not invent a current tehsil count")
     nav_summary=load("navigation_crosswalk_summary")

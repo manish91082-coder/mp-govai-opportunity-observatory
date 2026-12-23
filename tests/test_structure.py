@@ -161,6 +161,25 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["relationship_type"]=="name_match_only" for x in rows))
         self.assertTrue(all(x["administrative_equivalence_status"]=="not_established" for x in rows))
         self.assertTrue(all(x["parent_link_created"] is False for x in rows))
+    def test_indore_role_family_observations_are_aggregates_not_workforce_strength(self):
+        rows=load("role_family_observations.json")
+        self.assertEqual(len(rows),3)
+        expected={"Sub-Divisional Magistrate (SDM)":10,"Tehsildar":10,"Chief Executive Officer, Janpad Panchayat":4}
+        self.assertEqual({x["role_family"]:x["directory_entry_count"] for x in rows},expected)
+        self.assertTrue(all(x["not_workforce_strength"] is True for x in rows))
+        self.assertTrue(all(x["personal_data_stored"] is False for x in rows))
+    def test_indore_eoffice_process_surfaces_are_not_verified_workflows(self):
+        rows=load("process_surface_observations.json")
+        self.assertEqual(len(rows),4)
+        self.assertTrue(all(x["candidate_status"]=="research_candidate_only" for x in rows))
+        self.assertTrue(all(x["workflow_steps"]=="not_extracted_from_manual" for x in rows))
+        self.assertTrue(all(x["roles"]=="not_mapped" and x["volume"]=="unknown" for x in rows))
+    def test_public_system_observations_do_not_infer_employee_usage(self):
+        rows=load("digital_system_observations.json")
+        self.assertEqual(len(rows),2)
+        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)"})
+        self.assertTrue(all(x["employee_workflow_usage"]=="not_verified" for x in rows))
+        self.assertTrue(all(x["department_integrations"]=="not_verified" for x in rows))
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)

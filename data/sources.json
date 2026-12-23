@@ -688,5 +688,35 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
     "notes": "Evidence of a publicly described GIS platform only. Internal workflow use, employee coverage, integrations, live feeds, vendor, contract, ownership and access controls are not established by this page."
+  },
+  {
+    "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
+    "publisher": "District Administration Indore, Government of Madhya Pradesh",
+    "title": "eOffice — training, implementation artefacts and user manuals",
+    "url": "https://indore.nic.in/en/eoffice/",
+    "host": "indore.nic.in",
+    "source_type": "official_district_eoffice_resource_catalogue",
+    "scope": "Lists training tutorials for basic features, login/logout, Letter Panji, file creation, part file and DFA; checklists/system configuration/email forms; employee master data format; digitisation and file movement process formats; and eFile receipt/digitisation/process/options manuals. Last updated 13 Jan 2022.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "The page is a catalogue of training and implementation artefacts. It does not establish current live deployment, number of active users, district-wide adoption, department coverage, integrations or actual file workflow volumes. Linked PDFs/videos have not yet been opened or analysed."
+  },
+  {
+    "source_id": "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+    "publisher": "District Administration Indore, Government of Madhya Pradesh",
+    "title": "District Officers Contacts Directory — role and designation listings",
+    "url": "https://indore.nic.in/en/district-officers-contacts-directory/",
+    "host": "indore.nic.in",
+    "source_type": "official_district_role_directory",
+    "scope": "Page last updated 16 Oct 2026. Revenue section displays 10 SDM designation entries and 10 Tehsildar designation entries; Zila Panchayat section includes CEO, Additional CEO and four Janpad Panchayat CEO designation entries. Personal names/mobile numbers are excluded from project data.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Counts are directory listings, not sanctioned/filled workforce strength. Do not store names or mobile numbers. The 10 SDM/10 Tehsildar listing is a corroborating role-directory snapshot, not legal resolution of 5-vs-10 tehsil data conflict."
   }
 ]

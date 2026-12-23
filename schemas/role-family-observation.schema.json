@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Role-family directory observation (aggregate only)",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "district_candidate_id",
+    "department_or_function",
+    "role_family",
+    "directory_entry_count",
+    "unit",
+    "source_id",
+    "source_claim_id",
+    "status",
+    "not_workforce_strength",
+    "personal_data_stored"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "department_or_function": {
+      "type": "string"
+    },
+    "role_family": {
+      "type": "string"
+    },
+    "directory_entry_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unit": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_claim_id": {
+      "type": "string"
+    },
+    "source_page_last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "status": {
+      "type": "string"
+    },
+    "not_workforce_strength": {
+      "const": true
+    },
+    "personal_data_stored": {
+      "const": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
