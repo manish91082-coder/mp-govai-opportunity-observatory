@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","igod_category_observations","procurement_policy_changes","igod_duplicate_audit"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -88,6 +88,13 @@ def main():
         elif name=="geography_directory_observations":
             for i,item in enumerate(value):
                 require(item,["observation_id","source_id","category_label","result_count","captured_named_entries","source_url","evidence_id"],f"geography_directory_observations[{i}]")
+        elif name=="district_division_relationships":
+            seen_districts=set()
+            for i,item in enumerate(value):
+                require(item,["relationship_id","district_candidate_id","division_candidate_id","candidate_parent_division_id","relationship_type","verification_status","relationship_status","source_id","source_url","source_evidence_id"],f"district_division_relationships[{i}]")
+                if item.get("district_candidate_id") in seen_districts: ERRORS.append(f"district_division_relationships[{i}]: more than one division edge for district")
+                seen_districts.add(item.get("district_candidate_id"))
+                if item.get("verification_status")=="contradictory" and item.get("parent_division_id") is not None: ERRORS.append(f"district_division_relationships[{i}]: conflict-pending parent_division_id must remain null")
         elif name=="igod_category_observations":
             for i,item in enumerate(value):
                 require(item,["category_code","category_label","result_count","source_page_url","page_last_updated","captured_named_entries","capture_status","evidence_id"],f"igod_category_observations[{i}]")
@@ -136,6 +143,17 @@ def main():
     divisions=load("division_directory_candidates") or []
     if len(divisions)!=10: ERRORS.append("expected 10 divisions from the official MP District Portal")
     if len({x.get("division_portal_url") for x in divisions})!=10: ERRORS.append("expected 10 unique division portal URLs")
+    division_ids={x.get("division_candidate_id") for x in divisions}
+    district_ids={x.get("district_candidate_id") for x in districts}
+    rels=load("district_division_relationships") or []
+    if len(rels)!=55: ERRORS.append("expected 55 district-to-division relationship candidates")
+    if len({x.get("district_candidate_id") for x in rels})!=55: ERRORS.append("every district must appear once in the district-to-division relationship dataset")
+    for i,item in enumerate(rels):
+        if item.get("district_candidate_id") not in district_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown district id")
+        if item.get("candidate_parent_division_id") not in division_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown candidate division id")
+        if item.get("parent_division_id") is not None and item.get("parent_division_id") not in division_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown confirmed parent division id")
+    if sum(1 for x in rels if x.get("parent_division_id") is not None)!=53: ERRORS.append("expected 53 source-linked district parent assignments")
+    if sum(1 for x in rels if x.get("parent_division_id") is None)!=2: ERRORS.append("expected 2 conflict-pending district parent assignments")
     category_by_code={x.get("category_code"):x for x in category_rows}
     expected={"directorates":15,"attached":4,"commissions":6,"statutory":9,"boards":25,"psus":7,"academies":24,"schemes":15,"others":40,"districts":55}
     for code,total in expected.items():

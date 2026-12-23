@@ -2,7 +2,7 @@
   const DATASETS = [
     "dashboard_config", "departments", "entities", "relationships", "offices",
     "workforce_aggregates", "systems", "vendors_public", "processes",
-    "opportunities", "solution_options", "evidence_claims", "tenders", "sources", "scan_runs", "changelog", "directory_observations", "registry_reconciliation", "entity_crosswalk", "organizational_observations", "rules_version_register", "navigation_crosswalk", "navigation_crosswalk_summary", "igod_directory_memberships", "district_directory_candidates", "division_directory_candidates", "geography_directory_observations", "igod_category_observations", "procurement_policy_changes", "igod_duplicate_audit"
+    "opportunities", "solution_options", "evidence_claims", "tenders", "sources", "scan_runs", "changelog", "directory_observations", "registry_reconciliation", "entity_crosswalk", "organizational_observations", "rules_version_register", "navigation_crosswalk", "navigation_crosswalk_summary", "igod_directory_memberships", "district_directory_candidates", "division_directory_candidates", "geography_directory_observations", "district_division_relationships", "igod_category_observations", "procurement_policy_changes", "igod_duplicate_audit"
   ];
   window.GOVAI = { datasets: {}, loadError: null };
   window.GOVAI.ready = Promise.all(DATASETS.map(async (name) => {

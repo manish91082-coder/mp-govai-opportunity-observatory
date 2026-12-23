@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MP district to revenue division relationship candidate",
+  "type": "object",
+  "required": [
+    "relationship_id",
+    "district_candidate_id",
+    "district_name",
+    "division_candidate_id",
+    "division_name",
+    "candidate_parent_division_id",
+    "parent_division_id",
+    "relationship_type",
+    "verification_status",
+    "relationship_status",
+    "source_id",
+    "source_url",
+    "source_evidence_id"
+  ],
+  "properties": {
+    "relationship_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "district_name": {
+      "type": "string"
+    },
+    "division_candidate_id": {
+      "type": "string"
+    },
+    "division_name": {
+      "type": "string"
+    },
+    "candidate_parent_division_id": {
+      "type": "string"
+    },
+    "parent_division_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "relationship_type": {
+      "const": "district_under_revenue_division"
+    },
+    "verification_status": {
+      "enum": [
+        "verified",
+        "officially_reported",
+        "contradictory",
+        "pending"
+      ]
+    },
+    "relationship_status": {
+      "enum": [
+        "source_linked_candidate",
+        "source_conflict_pending_primary_order",
+        "verified"
+      ]
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_evidence_id": {
+      "type": "string"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

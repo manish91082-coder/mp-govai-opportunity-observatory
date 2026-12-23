@@ -95,6 +95,14 @@
       </div>
       <p class="muted" style="margin-top:10px">${esc(x.scope_limit)}</p>
       <p class="muted">${state.lang === "hi" ? "प्रभावी तिथि: अधिसूचना मिलने तक अपुष्ट" : "Effective date: unverified until notification is obtained"}</p>`).join("") : `<p class="muted">${t("noRecords")}</p>`;
+    const districtRelations = arr("district_division_relationships");
+    const confirmedParents = districtRelations.filter(x => x.parent_division_id);
+    const pendingParents = districtRelations.filter(x => !x.parent_division_id);
+    $("#district-division-summary").innerHTML = [
+      metric(state.lang === "hi" ? "Source-linked division parents" : "Source-linked division parents", `${confirmedParents.length} / 55`, state.lang === "hi" ? "मूल division pages पर आधारित" : "Based on official division pages"),
+      metric(state.lang === "hi" ? "Conflict review" : "Conflict review", pendingParents.length, state.lang === "hi" ? "Pandhurna और Maihar; parent अभी null" : "Pandhurna and Maihar; parent remains null")
+    ].join("");
+    $("#district-division-table").innerHTML = districtRelations.map(x => `<tr><td>${esc(x.district_name)}</td><td>${esc(x.division_name)}</td><td>${esc(x.relationship_status)}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${esc(x.source_id)}</a></td></tr>`).join("");
     const audit = arr("igod_duplicate_audit")[0] || {};
     $("#igod-duplicate-audit-summary").innerHTML = [
       metric(state.lang === "hi" ? "Normalized exact duplicates" : "Normalized exact duplicates", audit.exact_normalized_duplicate_group_count ?? "—", state.lang === "hi" ? "पहली exact-name जाँच; कानूनी de-duplication नहीं" : "First-pass exact-name check; not legal deduplication"),

@@ -79,3 +79,15 @@ The official Government of Madhya Pradesh District Portal lists 55 districts and
 1. Reconcile each district to a division using current official division-wise orders/maps; do not infer by alphabetical or geographical proximity.
 2. Verify new-district creation/renaming notifications for Mauganj, Maihar, Pandhurna and other recent reorganisations; retain effective dates and superseded names.
 3. Extend hierarchy down from district to collectorate/HOD offices, subdivisions, tehsils, blocks, local bodies, while distinguishing IGOD, LGD and Revenue Department administrative taxonomies.
+
+
+## District-to-Revenue-Division relationship layer — 23 December 2026
+The 55 districts now have 55 source-linked relationship candidates across the 10 official divisional websites. 53 parent_division_id links are source-linked; two remain null due to conflicting official pages:
+- Pandhurna: Jabalpur Division home page lists it as the ninth district; its separate About Division page still says eight and omits it.
+- Maihar: Rewa Division's dedicated Divisional Districts page lists it among six districts; the division home page contains an older five-district narrative omitting it.
+For both, candidate_parent_division_id is populated but parent_division_id remains null pending current Revenue/GAD primary order verification. No effective dates are inferred. Division pages provide the source membership evidence, not legal commencement dates.
+
+## Next geography tasks
+1. Obtain primary Revenue/GAD orders for Pandhurna and Maihar and record effective dates.
+2. Reconcile any subsequent district renaming/creation notifications against the State Portal, LGD and Revenue records.
+3. Expand from districts to subdivisions, tehsils, blocks, collectorate/HOD and local-government offices; retain separate source taxonomies.

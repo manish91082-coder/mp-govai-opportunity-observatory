@@ -50,3 +50,8 @@
 - Cross-checked 25 district names against IGOD's first visible group; retained Khandwa / Khandwa (East Nimar) as one name variant.
 - Kept district-to-division parentage and current Revenue legal effective dates unresolved pending official maps/orders.
 - Added geography data loading, dashboard metrics, validator checks, 20th structural test and schemas.
+
+## 1.7 — 23 December 2026
+- Added 55 district-to-division relationship candidates sourced from ten official division portals.
+- 53 parent links source-linked; Pandhurna/Jabalpur and Maihar/Rewa kept conflict-pending with null parent pointers.
+- Added dashboard district↔division mapping table, relationship schema, referential validation and two structural tests (22 total).

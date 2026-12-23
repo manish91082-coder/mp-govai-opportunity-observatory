@@ -20,10 +20,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-UJJAIN",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-UJJAIN",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-UJJAIN-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-002",
@@ -46,10 +49,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-INDORE",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-INDORE",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-003",
@@ -72,10 +78,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SHAHDOL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-SHAHDOL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SHAHDOL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-004",
@@ -98,10 +107,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-GWALIOR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-GWALIOR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-GWALIOR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-005",
@@ -124,10 +136,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-JABALPUR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-006",
@@ -150,10 +165,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-INDORE",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-INDORE",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-007",
@@ -176,10 +194,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-NARMADAPURAM",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-NARMADAPURAM",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-NARMADAPURAM-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-008",
@@ -202,10 +223,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-CHAMBAL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-CHAMBAL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-CHAMBAL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-009",
@@ -228,10 +252,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-BHOPAL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-BHOPAL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-BHOPAL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-010",
@@ -254,10 +281,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-INDORE",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-INDORE",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-011",
@@ -280,10 +310,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SAGAR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-SAGAR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SAGAR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-012",
@@ -306,10 +339,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-JABALPUR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-013",
@@ -332,10 +368,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SAGAR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-SAGAR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SAGAR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-014",
@@ -358,10 +397,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-GWALIOR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-GWALIOR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-GWALIOR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-015",
@@ -384,10 +426,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-UJJAIN",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-UJJAIN",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-UJJAIN-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-016",
@@ -410,10 +455,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-INDORE",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-INDORE",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-017",
@@ -436,10 +484,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-JABALPUR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-018",
@@ -462,10 +513,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-GWALIOR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-GWALIOR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-GWALIOR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-019",
@@ -488,10 +542,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-GWALIOR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-GWALIOR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-GWALIOR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-020",
@@ -514,10 +571,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-NARMADAPURAM",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-NARMADAPURAM",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-NARMADAPURAM-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-021",
@@ -540,10 +600,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-INDORE",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-INDORE",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-022",
@@ -566,10 +629,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-JABALPUR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-023",
@@ -592,10 +658,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-INDORE",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-INDORE",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-024",
@@ -618,10 +687,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-JABALPUR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled."
+    "notes": "Listed on official MP District Portal and cross-visible in IGOD's first 25 district names. Parent division and latest Revenue/GAD legal status remain to be reconciled.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-025",
@@ -644,10 +716,13 @@
       "igod_source_id": "SRC-IGOD-MP-DISTRICTS"
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-INDORE",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "State Portal lists 'Khandwa'; IGOD first visible group lists 'Khandwa (East Nimar)'. Retain both source labels as a normalized variant; do not treat as separate district."
+    "notes": "State Portal lists 'Khandwa'; IGOD first visible group lists 'Khandwa (East Nimar)'. Retain both source labels as a normalized variant; do not treat as separate district.",
+    "candidate_parent_division_id": "MP-DIVISION-INDORE",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-026",
@@ -670,10 +745,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-INDORE",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-INDORE",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-027",
@@ -699,7 +777,10 @@
     "parent_division_id": null,
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-REWA",
+    "parent_relationship_status": "source_conflict_pending_primary_order",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-028",
@@ -722,10 +803,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-JABALPUR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-029",
@@ -748,10 +832,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-UJJAIN",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-UJJAIN",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-UJJAIN-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-030",
@@ -774,10 +861,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-REWA",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-REWA",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-031",
@@ -800,10 +890,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-CHAMBAL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-CHAMBAL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-CHAMBAL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-032",
@@ -826,10 +919,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-NARMADAPURAM",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-NARMADAPURAM",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-NARMADAPURAM-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-033",
@@ -852,10 +948,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-JABALPUR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-034",
@@ -878,10 +977,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-UJJAIN",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-UJJAIN",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-UJJAIN-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-035",
@@ -904,10 +1006,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SAGAR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-SAGAR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SAGAR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-036",
@@ -933,7 +1038,10 @@
     "parent_division_id": null,
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_conflict_pending_primary_order",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-037",
@@ -956,10 +1064,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SAGAR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-SAGAR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SAGAR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-038",
@@ -982,10 +1093,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-BHOPAL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-BHOPAL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-BHOPAL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-039",
@@ -1008,10 +1122,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-BHOPAL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-BHOPAL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-BHOPAL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-040",
@@ -1034,10 +1151,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-UJJAIN",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-UJJAIN",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-UJJAIN-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-041",
@@ -1060,10 +1180,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-REWA",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-REWA",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-042",
@@ -1086,10 +1209,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SAGAR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-SAGAR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SAGAR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-043",
@@ -1112,10 +1238,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-REWA",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-REWA",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-044",
@@ -1138,10 +1267,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-BHOPAL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-BHOPAL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-BHOPAL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-045",
@@ -1164,10 +1296,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-JABALPUR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-JABALPUR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-046",
@@ -1190,10 +1325,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SHAHDOL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-SHAHDOL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SHAHDOL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-047",
@@ -1216,10 +1354,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-UJJAIN",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-UJJAIN",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-UJJAIN-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-048",
@@ -1242,10 +1383,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-CHAMBAL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-CHAMBAL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-CHAMBAL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-049",
@@ -1268,10 +1412,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-GWALIOR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-GWALIOR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-GWALIOR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-050",
@@ -1294,10 +1441,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-REWA",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-REWA",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-051",
@@ -1320,10 +1470,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-REWA",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-REWA",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-052",
@@ -1346,10 +1499,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SAGAR",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-SAGAR",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SAGAR-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-053",
@@ -1372,10 +1528,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-UJJAIN",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-UJJAIN",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-UJJAIN-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-054",
@@ -1398,10 +1557,13 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-SHAHDOL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-SHAHDOL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-SHAHDOL-DISTRICTS-20261223"
   },
   {
     "district_candidate_id": "MP-DISTRICT-055",
@@ -1424,9 +1586,12 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-BHOPAL",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
-    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence."
+    "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
+    "candidate_parent_division_id": "MP-DIVISION-BHOPAL",
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-BHOPAL-DISTRICTS-20261223"
   }
 ]

@@ -84,6 +84,23 @@ class StructureTests(unittest.TestCase):
         khandwa=next(x for x in rows if x["name_en"]=="Khandwa")
         self.assertEqual(khandwa["igod_crosscheck"]["igod_display_name"],"Khandwa (East Nimar)")
         self.assertIsNone(khandwa["parent_division_id"])
+    def test_district_division_relationships_cover_55_with_53_confirmed_and_2_conflicts(self):
+        rels=load("district_division_relationships.json")
+        districts=load("district_directory_candidates.json")
+        divisions=load("division_directory_candidates.json")
+        self.assertEqual(len(rels),55)
+        self.assertEqual(len({x["district_candidate_id"] for x in rels}),55)
+        self.assertEqual({x["district_candidate_id"] for x in rels},{x["district_candidate_id"] for x in districts})
+        division_ids={x["division_candidate_id"] for x in divisions}
+        self.assertTrue(all(x["candidate_parent_division_id"] in division_ids for x in rels))
+        self.assertEqual(sum(1 for x in rels if x["parent_division_id"] is not None),53)
+        conflicts=[x for x in rels if x["parent_division_id"] is None]
+        self.assertEqual({x["district_name"] for x in conflicts},{"Pandhurna","Maihar"})
+    def test_official_division_district_counts_total_55(self):
+        rows=load("district_division_relationships.json")
+        expected={"Bhopal":5,"Chambal":3,"Gwalior":5,"Indore":8,"Jabalpur":9,"Narmadapuram":3,"Rewa":6,"Sagar":6,"Shahdol":3,"Ujjain":7}
+        actual={name:sum(1 for x in rows if x["division_name"]==name) for name in expected}
+        self.assertEqual(actual,expected)
     def test_division_directory_has_10_names_and_no_inferred_district_parentage(self):
         rows=load("division_directory_candidates.json")
         self.assertEqual(len(rows),10)
