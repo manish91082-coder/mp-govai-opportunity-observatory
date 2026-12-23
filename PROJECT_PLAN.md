@@ -274,3 +274,8 @@ The GAD Gazette index lists No.157 dated 19 Jun 2025 under the title "Amendment 
 ## Railway-project work-allocation instrument — source discovery
 
 A third-party GAD circular index lists GAD/2/0008/2024 dated 12 Jul 2024 with the title "Amendment in the work-allotment rules for works related to Railway projects". It is recorded as a separate related instrument, not merged into No.197 dated 10 Jul 2024. The Drive preview is sign-in blocked; no institutional ownership, approval route or legal effect may be inferred until the original signed GAD document and any Gazette/Schedule are obtained.
+
+
+## Exact retrieval pointers for the Business (Allocation) Rules amendment chain
+
+Repository source records now store exact Google Drive preview URLs for the 06 Oct 2023 base compilation, each six 2024 amendments, and Gazette No.157 dated 19 Jun 2025. The preview links return a sign-in wall; no PDF bytes/checksums or substantive Schedule diffs have been retrieved. A duplicated No.30 source/claim pair has been consolidated to the canonical ID pair. The separate 12 Jul 2024 Railway-project GAD circular has its own preview pointer and remains a distinct instrument. Legal hierarchy updates remain blocked on primary text acquisition.

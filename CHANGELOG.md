@@ -1,3 +1,10 @@
+## 3.0 — 23 December 2026
+- Captured exact Google Drive preview URLs for the 06 Oct 2023 Business (Allocation) Rules base compilation and six 2024 amendment Gazette detail pages plus Gazette No.157 (19 Jun 2025).
+- Added exact Railway-project GAD/2/0008/2024 preview pointer separately from State-wide amendment No.197.
+- Recorded all previews as sign-in blocked; no PDF bytes, checksum or Schedule diffs claimed.
+- Removed the interrupted-batch duplicate No.30 source and claim IDs; retained the canonical source/claim pair.
+- Added a regression test ensuring exact preview pointers remain separate from actual PDF retrieval.
+
 ## 2.9 — 23 December 2026
 - Added GAD/2/0008/2024 dated 12 Jul 2024 as a separate railway-project work-allocation instrument lead.
 - Linked the exact third-party circular page and embedded Drive preview; PDF content remains sign-in blocked.

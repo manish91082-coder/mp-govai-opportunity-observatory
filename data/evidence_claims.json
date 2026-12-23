@@ -131,7 +131,7 @@
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-RULES-CHRONOLOGY",
-    "claim_text": "A third-party index identifies a Madhya Pradesh Government Business (Allocation) Rules compilation amended through 06 October 2023 and lists later amendments dated 12 February 2024, 22 March 2024 (No.110), 10 July 2024 (No.197), 26 September 2024 (Nos.280 and 279), 18 November 2024 (No.317), and 30 December 2025 (Gazette No.369). The 2025 Gazette text was independently opened as a Gazette document. This is an amendment inventory, not a consolidated current 2026 Schedule.",
+    "claim_text": "A third-party index identifies the Madhya Pradesh Government Business (Allocation) Rules compilation amended through 06 October 2023 and lists later amendment entries: No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), Nos.280 and 279 (26 Sep 2024), No.317 (18 Nov 2024), Gazette No.157 (19 Jun 2025), and Gazette No.369 (30 Dec 2025). Exact base-compilation and amendment preview URLs are recorded in the source registry. Google Drive preview links returned Loading/Sign in; no PDF bytes for the base compilation or 2024/No.157 amendments were retrieved. Gazette No.369 archival text was separately opened. This remains an amendment inventory, not a consolidated current 2026 Schedule.",
     "publisher": "IndianEmployees.com rules index; individual Gazette entries where available",
     "source_url": "https://www.indianemployees.com/acts-rules/details/madhya-pradesh-government-business-allocation-rules-amended-till-06-10-2023",
     "published_date": null,
@@ -139,8 +139,10 @@
     "evidence_grade": "S",
     "verification_status": "secondary",
     "confidence": "high_for_indexed_amendment_dates; full_schedule_text_pending",
-    "scope_limit": "Not a consolidated version of Rules as at 23 Dec 2026; original Gazette/department copies and complete schedules must be acquired and compared",
-    "review_required": true
+    "scope_limit": "Not a consolidated version of the Rules as at 23 Dec 2026. The source-linked base PDF and six 2024/No.157 amendment previews returned Loading/Sign in; exact preview URLs are stored but file bytes/checksums and Schedule diffs are unverified. Original Government Press/GAD documents and complete current Schedule must be acquired and compared.",
+    "review_required": true,
+    "pdf_preview_url": "https://drive.google.com/file/d/1k5IJT2gQ7H_RGv1-hUsDdTAC9a4gt5Fr/preview",
+    "pdf_bytes_retrieved": false
   },
   {
     "claim_id": "CLM-IGOD-ATTACHED-4-20261223",
@@ -1049,22 +1051,6 @@
     "neutral_citation": "2025:MPHC-IND:13414"
   },
   {
-    "claim_id": "CLM-GAD-ALLOCATION-2024-02-12-30-INDEX",
-    "claim_text": "The IndianEmployees.com General Administration Department index lists a Madhya Pradesh Government Business (Allocation) Rules amendment dated 12 Feb 2024 with indexed notification No. 30. The page links an embedded PDF preview on Google Drive; the preview returned a sign-in page during this review, so the amendment text, Gazette publication details and Schedule effects have not been extracted. This is a third-party metadata observation only.",
-    "publisher": "IndianEmployees.com (third-party Gazette index)",
-    "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-12-02-2024",
-    "published_date": "2024-02-12",
-    "retrieved_at": "2026-12-23",
-    "evidence_grade": "S",
-    "verification_status": "third_party_index_no_30_date_observed_pdf_preview_signin_content_not_retrieved",
-    "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "Does not establish substantive amendments, effective date, legal status or changes to department identity/parentage. Original GAD/Government Press notification must be retrieved. Do not conflate with the separate F-1-5/2020 PHME merger reference.",
-    "review_required": true,
-    "notification_number_as_indexed": "30",
-    "pdf_preview_url": "https://drive.google.com/file/d/1n9vC1MyctL8WtRjc7oUA0O--oBYu8oNb/preview",
-    "pdf_bytes_retrieved": false
-  },
-  {
     "claim_id": "CLM-GAD-ALLOCATION-20240212-30-INDEX",
     "claim_text": "The third-party IndianEmployees.com GAD Gazette index lists a Madhya Pradesh Government Business (Allocation) Rules amendment No. 30 dated 2024-02-12. Its page links an embedded PDF preview on Google Drive, but the amendment text, Gazette pages, commencement clause and Schedule effects were not extracted during this review. This is third-party index metadata only.",
     "publisher": "IndianEmployees.com (third-party Gazette index)",
@@ -1074,11 +1060,12 @@
     "evidence_grade": "S",
     "verification_status": "third_party_index_date_number_observed_content_not_retrieved",
     "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule.",
+    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
     "review_required": true,
     "notification_number_as_indexed": "30",
     "pdf_preview_status": "not_retrieved",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "pdf_preview_url": "https://drive.google.com/file/d/1n9vC1MyctL8WtRjc7oUA0O--oBYu8oNb/preview"
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-20240322-110-INDEX",
@@ -1090,11 +1077,12 @@
     "evidence_grade": "S",
     "verification_status": "third_party_index_date_number_observed_content_not_retrieved",
     "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule.",
+    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
     "review_required": true,
     "notification_number_as_indexed": "110",
     "pdf_preview_status": "not_retrieved",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "pdf_preview_url": "https://drive.google.com/file/d/1UG7_gfUUal2MT-k29Y_8bfQ8WTa9c3MQ/preview"
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-20240710-197-INDEX",
@@ -1106,11 +1094,12 @@
     "evidence_grade": "S",
     "verification_status": "third_party_index_date_number_observed_content_not_retrieved",
     "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule.",
+    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
     "review_required": true,
     "notification_number_as_indexed": "197",
     "pdf_preview_status": "not_retrieved",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "pdf_preview_url": "https://drive.google.com/file/d/19YyAwjTPOuK2VMTKv5P1F6cJypGacHjH/preview"
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-20240926-280-INDEX",
@@ -1122,11 +1111,12 @@
     "evidence_grade": "S",
     "verification_status": "third_party_index_date_number_observed_content_not_retrieved",
     "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule.",
+    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
     "review_required": true,
     "notification_number_as_indexed": "280",
     "pdf_preview_status": "not_retrieved",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "pdf_preview_url": "https://drive.google.com/file/d/1tMNnVeiRlschpVTo_ds71DXEgYk_DEzT/preview"
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-20240926-279-INDEX",
@@ -1138,11 +1128,12 @@
     "evidence_grade": "S",
     "verification_status": "third_party_index_date_number_observed_content_not_retrieved",
     "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule.",
+    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
     "review_required": true,
     "notification_number_as_indexed": "279",
     "pdf_preview_status": "not_retrieved",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "pdf_preview_url": "https://drive.google.com/file/d/1yaoKryKyD5ul5gvPep4nL4u_JAQE3Tdl/preview"
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-20241118-317-INDEX",
@@ -1154,11 +1145,12 @@
     "evidence_grade": "S",
     "verification_status": "third_party_index_date_number_observed_content_not_retrieved",
     "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule.",
+    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
     "review_required": true,
     "notification_number_as_indexed": "317",
     "pdf_preview_status": "not_retrieved",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "pdf_preview_url": "https://drive.google.com/file/d/1-3QPXLmZwd1Y9014wbILSaib04adkEzN/preview"
   },
   {
     "claim_id": "CLM-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-META-2025-06-02",
@@ -1227,10 +1219,11 @@
     "evidence_grade": "S",
     "verification_status": "third_party_index_no157_date_title_observed_content_not_retrieved",
     "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "No department/function transfer, creation/merger, parentage, Schedule change or effective date can be inferred from the index title. The signed Gazette text and its Schedule diff must be retrieved before changing the department master registry.",
+    "scope_limit": "No department/function transfer, creation/merger, parentage, Schedule change or effective date can be inferred from the index title. The signed Gazette text and its Schedule diff must be retrieved before changing the department master registry. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
     "review_required": true,
     "notification_number_as_indexed": "157",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "pdf_preview_url": "https://drive.google.com/file/d/1D3Iau_TDgu3RuI3TPD71oJRm2pWhXSXK/preview"
   },
   {
     "claim_id": "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META",
@@ -1242,7 +1235,7 @@
     "evidence_grade": "S",
     "verification_status": "third_party_circular_title_date_reference_metadata_only_pdf_signin_blocked",
     "confidence": "high_for_indexed_title_date_and_reference_only",
-    "scope_limit": "Do not infer current ownership or parentage of Railway project functions, approval/coordination authority, department transfers, or a change to the State-wide Business (Allocation) Rules Schedule until the signed GAD instrument and any referenced Gazette/Schedule are retrieved and read.",
+    "scope_limit": "Do not infer current ownership or parentage of Railway project functions, approval/coordination authority, department transfers, or a change to the State-wide Business (Allocation) Rules Schedule until the signed GAD instrument and any referenced Gazette/Schedule are retrieved and read. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
     "review_required": true,
     "document_number": "GAD/2/0008/2024",
     "pdf_preview_url": "https://drive.google.com/file/d/1VK8o68Pl7zeSSsahrX5N5K_XDaQ3ujGK/preview",

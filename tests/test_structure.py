@@ -373,6 +373,40 @@ class StructureTests(unittest.TestCase):
             self.assertFalse(source["enabled"])
             self.assertEqual(claim["verification_status"], "third_party_circular_title_date_reference_metadata_only_content_not_retrieved")
 
+    def test_allocation_rules_base_and_amendment_preview_pointers_are_exact_but_not_retrieved(self):
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        source_ids = [
+            "SRC-GAD-BUSINESS-ALLOCATION-RULES-INDEX",
+            "SRC-GAD-ALLOCATION-20240212-30",
+            "SRC-GAD-ALLOCATION-20240322-110",
+            "SRC-GAD-ALLOCATION-20240710-197",
+            "SRC-GAD-ALLOCATION-20240926-280",
+            "SRC-GAD-ALLOCATION-20240926-279",
+            "SRC-GAD-ALLOCATION-20241118-317",
+            "SRC-GAD-ALLOCATION-20250619-157"
+        ]
+        claim_ids = {
+            "SRC-GAD-BUSINESS-ALLOCATION-RULES-INDEX": "CLM-GAD-ALLOCATION-RULES-CHRONOLOGY",
+            "SRC-GAD-ALLOCATION-20240212-30": "CLM-GAD-ALLOCATION-20240212-30-INDEX",
+            "SRC-GAD-ALLOCATION-20240322-110": "CLM-GAD-ALLOCATION-20240322-110-INDEX",
+            "SRC-GAD-ALLOCATION-20240710-197": "CLM-GAD-ALLOCATION-20240710-197-INDEX",
+            "SRC-GAD-ALLOCATION-20240926-280": "CLM-GAD-ALLOCATION-20240926-280-INDEX",
+            "SRC-GAD-ALLOCATION-20240926-279": "CLM-GAD-ALLOCATION-20240926-279-INDEX",
+            "SRC-GAD-ALLOCATION-20241118-317": "CLM-GAD-ALLOCATION-20241118-317-INDEX",
+            "SRC-GAD-ALLOCATION-20250619-157": "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+        }
+        for source_id in source_ids:
+            source = next(x for x in sources if x["source_id"] == source_id)
+            self.assertTrue(source["pdf_preview_url"].startswith("https://drive.google.com/file/d/"))
+            self.assertEqual(source["pdf_preview_status"], "drive_preview_opened_sign_in_required")
+            self.assertFalse(source["pdf_bytes_retrieved"])
+            claim = next(x for x in claims if x["claim_id"] == claim_ids[source_id])
+            self.assertEqual(claim["pdf_preview_url"], source["pdf_preview_url"])
+            self.assertFalse(claim["pdf_bytes_retrieved"])
+        self.assertFalse(any(x["source_id"] == "SRC-GAD-ALLOCATION-2024-02-12-30" for x in sources))
+        self.assertFalse(any(x["claim_id"] == "CLM-GAD-ALLOCATION-2024-02-12-30-INDEX" for x in claims))
+
     def test_railway_project_work_allocation_circular_is_separate_metadata_only_instrument(self):
         sources = load("sources.json")
         claims = load("evidence_claims.json")

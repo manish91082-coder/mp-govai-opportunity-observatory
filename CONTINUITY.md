@@ -867,3 +867,20 @@ The same index lists an 08 Jul 2025 GAD letter GAD/2/0012/2024 referring to Parl
 A separate GAD circular page lists reference GAD/2/0008/2024 dated 12 Jul 2024 titled "Amendment in the work-allotment rules for works related to Railway projects". Its embedded Drive preview returns Loading/Sign in in the current retrieval; the amended clauses and any Gazette/Schedule are not readable.
 
 This record is distinct from the State-wide Business (Allocation) Rules No.197 dated 10 Jul 2024. Do not infer it changed railway project ownership, nodal departments, sanction authority, or the State-wide department master. Keep it as a related GAD work-allocation instrument until the signed text and referenced Gazette/Schedule are obtained.
+
+
+## Exact Business (Allocation) Rules PDF preview pointers captured — 23 December 2026
+
+Exact Google Drive preview URLs were extracted from the base Rules page and each linked Gazette-amendment detail page:
+- Base compilation 06 Oct 2023.
+- No.30 — 12 Feb 2024.
+- No.110 — 22 Mar 2024.
+- No.197 — 10 Jul 2024.
+- No.280 and No.279 — 26 Sep 2024.
+- No.317 — 18 Nov 2024.
+- Gazette No.157 — 19 Jun 2025.
+- Separate Railway-project GAD circular GAD/2/0008/2024 — 12 Jul 2024.
+
+Every Google Drive preview returns Loading/Sign in. Exact preview URL is now stored against each source/claim, but no PDF bytes, SHA-256, extracted text or Schedule diffs have been obtained. The old duplicate No.30 source/claim ID pair created during an earlier interrupted batch has been removed; the canonical No.30 pair is SRC-GAD-ALLOCATION-20240212-30 / CLM-GAD-ALLOCATION-20240212-30-INDEX.
+
+This is a retrieval-pointer completion, not legal-text completion. Do not state that the amendments have been read or applied.

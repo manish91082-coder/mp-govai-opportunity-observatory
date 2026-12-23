@@ -186,13 +186,16 @@
     "url": "https://www.indianemployees.com/acts-rules/details/madhya-pradesh-government-business-allocation-rules-amended-till-06-10-2023",
     "host": "www.indianemployees.com",
     "source_type": "third_party_rules_index",
-    "scope": "Index of the 06 Oct 2023 compiled Rules and subsequent amendment entries through 30 Dec 2025; not a consolidated 2026 Schedule",
+    "scope": "Index of the 06 Oct 2023 compiled Rules and source-linked later amendment entries: No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), Nos.280 and 279 (26 Sep 2024), No.317 (18 Nov 2024), Gazette No.157 (19 Jun 2025), and No.369 (30 Dec 2025). Not a consolidated 2026 Schedule.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "Index lists amendments dated 12 Feb 2024, 22 Mar 2024, 10 Jul 2024, 26 Sep 2024 (Nos.280 and 279), 18 Nov 2024, and 30 Dec 2025 (Gazette No.369). Individual notification pages were checked for issue dates; full text of every amendment and original consolidated Govt Press Rules still needs extraction."
+    "notes": "Index lists amendments dated 12 Feb 2024, 22 Mar 2024, 10 Jul 2024, 26 Sep 2024 (Nos.280 and 279), 18 Nov 2024, and 30 Dec 2025 (Gazette No.369). Individual notification pages were checked for issue dates; full text of every amendment and original consolidated Govt Press Rules still needs extraction. Exact embedded Drive preview URLs have now been captured for the base compilation and six 2024 amendments, No.157, and the separate Railway-project GAD circular. All previews return Loading/Sign in in this review; no PDF bytes have been retrieved. The 12 Jul 2024 Railway circular GAD/2/0008/2024 is a separate related instrument, not merged into No.197.",
+    "pdf_preview_url": "https://drive.google.com/file/d/1k5IJT2gQ7H_RGv1-hUsDdTAC9a4gt5Fr/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   },
   {
     "source_id": "SRC-IGOD-MP-ATTACHED",
@@ -1042,21 +1045,6 @@
     "notes": "Use as a dated judicially recorded department-count reference. The order does not reproduce a complete 47-row Schedule and predates the 2025 Gazette No.369 and 2026 Cabinet/ministerial changes. Do not promote 47 to current master department count without the latest GAD Schedule and effective amendments."
   },
   {
-    "source_id": "SRC-GAD-ALLOCATION-2024-02-12-30",
-    "publisher": "IndianEmployees.com (third-party Gazette index; document preview hosted on Google Drive)",
-    "title": "Madhya Pradesh Government Business (Allocation) Rules amendment - 12 February 2024, indexed No. 30",
-    "url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-12-02-2024",
-    "host": "www.indianemployees.com",
-    "source_type": "third_party_gazette_index_metadata",
-    "scope": "The index page displays notification No. 30 dated 12 Feb 2024 and links an embedded PDF preview on Google Drive. The preview returns a sign-in page in the current web retrieval; amendment contents and original GovtPress PDF are not verified.",
-    "monitoring_mode": "manual_review_only",
-    "terms_review_status": "pending_manual_review",
-    "enabled": false,
-    "evidence_grade": "S",
-    "last_verified_at": "2026-12-23",
-    "notes": "Metadata only. Do not infer the amendment's schedule effects from the title/date. Obtain the original Gazette/official GAD notification and verify contents. Keep this allocation-rule amendment separate from the distinct GAD F-1-5/2020 Public Health/Medical Education merger reference dated 12 Feb 2024."
-  },
-  {
     "source_id": "SRC-GAD-ALLOCATION-20240212-30",
     "publisher": "IndianEmployees.com (third-party Gazette index; embedded PDF preview hosted on Google Drive)",
     "title": "(संशोधन) मध्यप्रदेश शासन कार्य (आवंटन) नियम - 12/02/2024",
@@ -1069,7 +1057,10 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved."
+    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved.",
+    "pdf_preview_url": "https://drive.google.com/file/d/1n9vC1MyctL8WtRjc7oUA0O--oBYu8oNb/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   },
   {
     "source_id": "SRC-GAD-ALLOCATION-20240322-110",
@@ -1084,7 +1075,10 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved."
+    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved.",
+    "pdf_preview_url": "https://drive.google.com/file/d/1UG7_gfUUal2MT-k29Y_8bfQ8WTa9c3MQ/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   },
   {
     "source_id": "SRC-GAD-ALLOCATION-20240710-197",
@@ -1099,7 +1093,10 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved."
+    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved.",
+    "pdf_preview_url": "https://drive.google.com/file/d/19YyAwjTPOuK2VMTKv5P1F6cJypGacHjH/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   },
   {
     "source_id": "SRC-GAD-ALLOCATION-20240926-280",
@@ -1114,7 +1111,10 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved."
+    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved.",
+    "pdf_preview_url": "https://drive.google.com/file/d/1tMNnVeiRlschpVTo_ds71DXEgYk_DEzT/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   },
   {
     "source_id": "SRC-GAD-ALLOCATION-20240926-279",
@@ -1129,7 +1129,10 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved."
+    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved.",
+    "pdf_preview_url": "https://drive.google.com/file/d/1yaoKryKyD5ul5gvPep4nL4u_JAQE3Tdl/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   },
   {
     "source_id": "SRC-GAD-ALLOCATION-20241118-317",
@@ -1144,7 +1147,10 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved."
+    "notes": "Metadata only. Do not infer Schedule effects, departmental transfers, current legal status or effective scope from date/title. Obtain and compare the original Government Press/GAD notification. Embedded Drive preview is not treated as successfully retrieved.",
+    "pdf_preview_url": "https://drive.google.com/file/d/1-3QPXLmZwd1Y9014wbILSaib04adkEzN/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   },
   {
     "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-CIRCULARS-JUN-JUL",
@@ -1189,7 +1195,10 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "The page title supports inclusion in the State-wide Business (Allocation) Rules amendment chain, but not any particular allocation/department effect. A 08 Jul 2025 GAD circular GAD/2/0012/2024 refers to Parliamentary Affairs work-allocation rules published in the 19 Jun Gazette; keep that circular separately linked. Primary Gazette/GAD text remains required."
+    "notes": "The page title supports inclusion in the State-wide Business (Allocation) Rules amendment chain, but not any particular allocation/department effect. A 08 Jul 2025 GAD circular GAD/2/0012/2024 refers to Parliamentary Affairs work-allocation rules published in the 19 Jun Gazette; keep that circular separately linked. Primary Gazette/GAD text remains required.",
+    "pdf_preview_url": "https://drive.google.com/file/d/1D3Iau_TDgu3RuI3TPD71oJRm2pWhXSXK/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   },
   {
     "source_id": "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12",
@@ -1204,6 +1213,9 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "Register separately from Business (Allocation) Rules amendment No.197 dated 10 Jul 2024 and from Gazette No.157 / No.369. The title is not enough to determine whether this is an implementation circular, departmental work-allocation schedule, or amendment to the State-wide Rules. Retrieve signed circular and linked original Gazette/annexure before changing institutional parentage or functional ownership."
+    "notes": "Register separately from Business (Allocation) Rules amendment No.197 dated 10 Jul 2024 and from Gazette No.157 / No.369. The title is not enough to determine whether this is an implementation circular, departmental work-allocation schedule, or amendment to the State-wide Rules. Retrieve signed circular and linked original Gazette/annexure before changing institutional parentage or functional ownership.",
+    "pdf_preview_url": "https://drive.google.com/file/d/1VK8o68Pl7zeSSsahrX5N5K_XDaQ3ujGK/preview",
+    "pdf_preview_status": "drive_preview_opened_sign_in_required",
+    "pdf_bytes_retrieved": false
   }
 ]
