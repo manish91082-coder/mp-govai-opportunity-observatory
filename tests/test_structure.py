@@ -143,7 +143,7 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["current_status"]=="contradictory_pending_lgd_revenue_reconciliation" for x in rows if x["unit_type"]=="revenue_tehsil"))
     def test_indore_data_quality_flags_expose_counts_and_census_freeze(self):
         flags=load("administrative_unit_data_quality_flags.json")
-        self.assertEqual(len(flags),7)
+        self.assertEqual(len(flags),9)
         ids={x["flag_id"] for x in flags}
         self.assertTrue({"DQ-INDORE-TEHSIL-COUNT-CONFLICT","DQ-INDORE-VILLAGE-COUNT-CONFLICT","DQ-LGD-CAPTCHA-ACCESS","DQ-MP-ADMIN-UNIT-CENSUS-FREEZE"}.issubset(ids))
     def test_lgd_source_registered_but_not_automated(self):
@@ -170,7 +170,7 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["personal_data_stored"] is False for x in rows))
     def test_indore_eoffice_process_surfaces_are_not_verified_workflows(self):
         rows=load("process_surface_observations.json")
-        self.assertEqual(len(rows),4)
+        self.assertEqual(len(rows),9)
         self.assertTrue(all(x["candidate_status"]=="research_candidate_only" for x in rows))
         self.assertTrue(all(len(x["workflow_steps"])>120 for x in rows))
         self.assertTrue(all(len(x["roles"])>20 and x["volume"]=="unknown" for x in rows))
