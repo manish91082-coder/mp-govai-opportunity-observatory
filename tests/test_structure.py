@@ -471,7 +471,7 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(claim["document_number"], "GAD/2/0021/2024/GAD-101-(GAD)")
         self.assertEqual(claim["related_gazette_number"], "154")
         self.assertIn("website upload", claim["claim_text"])
-        self.assertIn("does not prove", claim["scope_limit"])
+        self.assertIn("does not establish actual upload, recipient action, implementation, compliance", claim["scope_limit"])
         self.assertIn("not a further Schedule amendment", order["note"])
         self.assertNotIn("GAD-101-(GAD)", [str(x.get("number")) for x in rules["identified_amendments"]])
 
