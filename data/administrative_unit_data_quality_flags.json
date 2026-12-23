@@ -188,6 +188,6 @@
       }
     ],
     "resolution_status": "public_index_partial_official_record_coverage_pending",
-    "publication_rule": "Show eight published links with page date. Do not infer missing tehsil, missing revenue record or missing office from absent links."
+    "publication_rule": "Show eight published links with page date. The public index does not establish the absence of a tehsil, its revenue records or an office; do not infer missing units from absent links."
   }
 ]

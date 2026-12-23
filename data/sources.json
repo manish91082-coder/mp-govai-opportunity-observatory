@@ -976,5 +976,35 @@
     "last_verified_at": "2026-12-23",
     "notes": "This is a public document-link index, not a complete tehsil registry. The two absent PDF links must not be interpreted as absence of a tehsil, absence of revenue records, or absence of an internal PDF.",
     "page_last_updated": "2021-10-04"
+  },
+  {
+    "source_id": "SRC-IGOD-INDORE-SUBDISTRICTS-LGD",
+    "publisher": "Integrated Government Online Directory, National Informatics Centre / Ministry of Electronics and Information Technology, Government of India",
+    "title": "Sub Districts — Indore (source: Local Government Directory)",
+    "url": "https://igod.gov.in/district/8522/sub_districts",
+    "host": "igod.gov.in",
+    "source_type": "official_nic_directory_lgd_name_crosscheck",
+    "scope": "The page displays 10 Indore sub-district names and explicitly labels the source as Local Government Directory. Individual LGD sub-district codes are not displayed on this page.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Use for current page-level name corroboration only. No unique LGD code values, current boundary polygons or village-level crosswalk are exposed. This is not a direct LGD bulk export; source reuse/monitoring terms remain pending manual review."
+  },
+  {
+    "source_id": "SRC-OGD-LGD-CATALOG",
+    "publisher": "Open Government Data Platform India; contributor Ministry of Panchayati Raj, Government of India",
+    "title": "Local Government Directory (LGD) dataset catalogue",
+    "url": "https://www.data.gov.in/catalog/local-government-directory-lgd",
+    "host": "www.data.gov.in",
+    "source_type": "official_ogd_catalog_metadata",
+    "scope": "Catalog page identifies Ministry of Panchayati Raj as contributor, published 22 Jul 2022 and updated 22 Dec 2026; displays Catalog API and Zip Download links. The page also warns that the platform is a sandbox and content/data/functionality may be incomplete or inaccurate. Dataset bytes have not been retrieved or validated.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Treat only as a candidate access route for the LGD bulk dataset. The page's explicit sandbox disclaimer and the fact that no CSV/ZIP bytes were retrieved prohibit treating this as imported or current Indore code data."
   }
 ]

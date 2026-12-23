@@ -1,3 +1,12 @@
+## 2.1 — 23 December 2026
+- Added the official NIC/MeitY IGOD Indore sub-district page as a name-level LGD source cross-check; all 10 roster names match.
+- Preserved individual LGD sub-district codes as null; code capture remains 0 because the listing does not expose code values.
+- Added the OGD LGD catalogue route and its 22 Dec 2026 catalogue update, with the explicit sandbox warning and no claim that dataset bytes were retrieved.
+- Linked the source/claim records to all ten tehsil roster rows and administrative candidates.
+- Updated Indore dashboard metrics to separate name-level corroboration from code capture and aligned the visible project stage to Phase 1.
+- Added two regression tests to prevent code fabrication and false dataset-import claims.
+- Corrected two existing structural checks to match the partial Gazette transfer scope and the wording of the historical Dhaaranadhikaar index limitation.
+
 # Changelog
 
 ## 1.0 — 23 December 2026

@@ -18,12 +18,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -33,7 +35,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-02",
@@ -54,12 +59,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -69,7 +76,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-03",
@@ -90,12 +100,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -105,7 +117,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-04",
@@ -126,12 +141,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -141,7 +158,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-05",
@@ -162,12 +182,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -177,7 +199,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-06",
@@ -198,12 +223,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -213,7 +240,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-07",
@@ -234,12 +264,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -249,7 +281,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-08",
@@ -270,12 +305,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -285,7 +322,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-09",
@@ -306,12 +346,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -321,7 +363,10 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   },
   {
     "roster_id": "INDORE-TEHSIL-10",
@@ -342,12 +387,14 @@
     "source_ids": [
       "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
       "SRC-INDORE-TEHSIL-LIST",
-      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY"
+      "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "SRC-IGOD-INDORE-SUBDISTRICTS-LGD"
     ],
     "claim_ids": [
       "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
       "CLM-INDORE-TEHSIL-LIST-10",
-      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      "CLM-INDORE-ROLE-DIRECTORY-2026-10-16",
+      "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
     ],
     "current_official_directory_status": "listed_on_district_tehsil_page_and_or_2026_officer_directory",
     "sd_m_office_directory_present": true,
@@ -357,6 +404,9 @@
     "jurisdiction_mapping_status": "pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk",
     "legal_evidence_status": "gazette_archive_transcription_reviewed_original_government_press_pdf_pending",
     "personal_data_stored": false,
-    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending."
+    "notes": "Current name roster evidence combines archived Gazette text and district official directories. Individual LGD codes, current Patwari Halka/village boundaries and 2026 office orders remain pending. The IGOD Indore Sub-Districts page (last updated 23 Dec 2026) lists this name and labels LGD as its source; the page does not expose the individual code, so lgd_subdistrict_code remains null and jurisdiction mapping remains pending.",
+    "lgd_name_crosscheck_status": "match_confirmed_on_igod_lgd_source_page",
+    "lgd_name_crosscheck_url": "https://igod.gov.in/district/8522/sub_districts",
+    "lgd_name_crosscheck_retrieved_at": "2026-12-23"
   }
 ]

@@ -960,5 +960,56 @@
     "confidence": "high_for_visible_link_list",
     "scope_limit": "The eight-link page is not a complete tehsil registry; absence of two links is not evidence of non-existence.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223",
+    "claim_text": "The NIC-developed Integrated Government Online Directory page 'Sub Districts - Indore' displays 10 results: Bicholi Hapsi, Depalpur, Dr. Ambedkar Nagar Mhow, Hatod, Juni Indore, Kanadia, Khudel, Malharganj, Rau and Sanwer. The page explicitly attributes the list to the Local Government Directory (LGD) and shows a last-updated date of 23 Dec 2026. These ten names match the Observatory's ten-name Indore revenue-tehsil candidate roster after punctuation/spacing normalization.",
+    "publisher": "Integrated Government Online Directory, National Informatics Centre / Ministry of Electronics and Information Technology, Government of India",
+    "source_url": "https://igod.gov.in/district/8522/sub_districts",
+    "published_date": "2026-12-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_lgd_source_name_listing_codes_not_displayed",
+    "confidence": "high_for_ten_name_display_and_explicit_lgd_source_attribution",
+    "scope_limit": "The page corroborates names and page-level LGD attribution only. It does not display individual LGD sub-district codes, code validity dates, village/Patwari Halka boundaries, legal creation orders or current jurisdiction geometry. The ten-name match must not be represented as a completed code crosswalk.",
+    "review_required": true,
+    "listed_names": [
+      "Bicholi Hapsi",
+      "Depalpur",
+      "Dr. Ambedkar Nagar Mhow",
+      "Hatod",
+      "Juni Indore",
+      "Kanadia",
+      "Khudel",
+      "Malharganj",
+      "Rau",
+      "Sanwer"
+    ],
+    "matched_roster_ids": [
+      "INDORE-TEHSIL-01",
+      "INDORE-TEHSIL-02",
+      "INDORE-TEHSIL-03",
+      "INDORE-TEHSIL-04",
+      "INDORE-TEHSIL-05",
+      "INDORE-TEHSIL-06",
+      "INDORE-TEHSIL-07",
+      "INDORE-TEHSIL-08",
+      "INDORE-TEHSIL-09",
+      "INDORE-TEHSIL-10"
+    ]
+  },
+  {
+    "claim_id": "CLM-OGD-LGD-CATALOG-METADATA-20261222",
+    "claim_text": "The Open Government Data Platform India catalogue entry for Local Government Directory identifies the Ministry of Panchayati Raj as contributor, shows publication date 22 Jul 2022 and update date 22 Dec 2026, and exposes Catalog API and Zip Download links. The same page carries a sandbox disclaimer warning that content, data and functionality may be incomplete or inaccurate.",
+    "publisher": "Open Government Data Platform India; contributor Ministry of Panchayati Raj, Government of India",
+    "source_url": "https://www.data.gov.in/catalog/local-government-directory-lgd",
+    "published_date": "2022-07-22",
+    "updated_on": "2026-12-22",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_catalog_metadata_observed_dataset_bytes_not_retrieved",
+    "confidence": "high_for_visible_catalog_metadata_and_sandbox_warning",
+    "scope_limit": "Only catalogue metadata and the presence of download/API links were observed. The resource file bytes were not retrieved, their checksum/schema were not validated, and no individual Indore LGD codes were captured. Treat as an access-route lead, not source data.",
+    "review_required": true
   }
 ]

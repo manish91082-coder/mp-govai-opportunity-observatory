@@ -371,7 +371,7 @@ class StructureTests(unittest.TestCase):
     def test_indore_rau_boundary_preserves_pigdamber_village_only_transfer(self):
         rows=load("indore_tehsil_gazette_jurisdiction_schedule.json")
         rau=next(x for x in rows if x["tehsil_name"]=="RAU")
-        components=[c for c in rau["incoming_components"] if "Pigdamber" in c["specific_villages"]]
+        components=[c for c in rau["incoming_components"] if any("Pigdamber" in village for village in c["specific_villages"])]
         self.assertEqual(len(components),1)
         self.assertEqual(components[0]["source_tehsil"],"Mhow (Dr Ambedkar Nagar)")
         self.assertEqual(components[0]["patwari_halka_numbers"],[1,2,3])
@@ -445,6 +445,31 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(old["DEPALPUR"]["outgoing_components"][0]["destination_tehsil"],"Rau")
         self.assertEqual(old["DR. AMBEDKAR NAGAR (MHOW)"]["outgoing_components"][0]["destination_tehsil"],"Rau")
         self.assertTrue(all(x["original_govtpress_pdf_retrieved"] is False for x in rows))
+    def test_indore_lgd_source_page_crosschecks_all_ten_names_without_fabricating_codes(self):
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-IGOD-INDORE-SUBDISTRICTS-LGD")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223")
+        rows = load("indore_current_revenue_tehsil_roster.json")
+        summary = load("indore_admin_pilot_summary.json")
+        self.assertFalse(source["enabled"])
+        self.assertEqual(claim["verification_status"], "official_lgd_source_name_listing_codes_not_displayed")
+        self.assertEqual(len(claim["listed_names"]), 10)
+        normalize = lambda value: "".join(ch for ch in value.upper() if ch.isalnum())
+        self.assertEqual({normalize(x) for x in claim["listed_names"]}, {normalize(x["tehsil_name"]) for x in rows})
+        self.assertTrue(all("SRC-IGOD-INDORE-SUBDISTRICTS-LGD" in x["source_ids"] for x in rows))
+        self.assertTrue(all(x["lgd_name_crosscheck_status"] == "match_confirmed_on_igod_lgd_source_page" for x in rows))
+        self.assertTrue(all(x["lgd_subdistrict_code"] is None for x in rows))
+        self.assertEqual(summary["data_quality"]["lgd_names_crosschecked"], 10)
+        self.assertEqual(summary["data_quality"]["lgd_codes_captured"], 0)
+        self.assertFalse(summary["lgd_bulk_dataset_access_route"]["dataset_bytes_retrieved"])
+
+    def test_lgd_ogd_catalog_route_is_not_misrepresented_as_retrieved_data(self):
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-OGD-LGD-CATALOG")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-OGD-LGD-CATALOG-METADATA-20261222")
+        self.assertFalse(source["enabled"])
+        self.assertEqual(claim["verification_status"], "official_catalog_metadata_observed_dataset_bytes_not_retrieved")
+        self.assertIn("sandbox", claim["scope_limit"].lower())
+        self.assertFalse(load("indore_admin_pilot_summary.json")["lgd_bulk_dataset_access_route"]["dataset_bytes_retrieved"])
+
     def test_historical_indore_role_structure_contains_no_people_or_current_workforce_claims(self):
         rows=load("historical_role_structure_observations.json")
         self.assertEqual(len(rows),5)

@@ -342,3 +342,22 @@ The Git repository currently contains the source-watch and validation workflows.
 2. Obtain an authorised current Revenue export/register for the ten tehsils, RIC circles, Patwari Halkas and village mappings; reconcile Gazette historical transfers to current units and LGD codes. Keep personal names/mobile/landholder details out of the public dataset.
 3. Resolve whether the Bicholi Hapsi and Khudel Dhaaranadhikaar PDFs are available from an official source or are simply omitted from the 2021 link index.
 4. Complete a pre-deployment static-site security/accessibility check, then configure Cloudflare Pages static-only through its approved account/project path. No public deployment is claimed until the live URL and deployed commit are verified.
+
+
+## Indore LGD source name-level cross-check and OGD access route — 23 December 2026
+
+The NIC/MeitY Integrated Government Online Directory page for Indore sub-districts (last updated 23 Dec 2026) displays 10 results and explicitly labels its source as the Local Government Directory (LGD). The ten displayed labels match the Observatory's ten Indore tehsil roster candidates after punctuation/spacing normalization: Bicholi Hapsi, Depalpur, Dr. Ambedkar Nagar Mhow, Hatod, Juni Indore, Kanadia, Khudel, Malharganj, Rau and Sanwer.
+
+This is an official NIC/MeitY page-level name cross-check, not an LGD code export. The page does not display individual LGD sub-district code values, their validity dates, village boundaries or legal jurisdiction geometry. Accordingly, all ten roster rows record lgd_name_crosscheck_status=match_confirmed_on_igod_lgd_source_page, while lgd_subdistrict_code remains null for all ten and lgd_codes_captured remains 0. No tehsil/subdivision equivalence or current boundary is inferred from a name match.
+
+The Open Government Data (OGD) catalogue entry for Local Government Directory identifies the Ministry of Panchayati Raj as contributor, shows an update date of 22 Dec 2026, and exposes Catalog API and Zip Download links. However, the page itself carries an explicit sandbox warning that content, data and functionality may be incomplete or inaccurate; the actual CSV/ZIP bytes have not been retrieved or checksum/schema-validated. Treat this only as an access-route lead, not as imported LGD data. Both sources remain disabled pending terms/manual review. The public LGD citizen lookup CAPTCHA remains a no-bypass boundary.
+
+The Government Press MP site states that its office publishes the State's ordinary and extraordinary Gazettes and makes them available on its departmental website, but the direct original PDF for Gazette No.52 Part I / notification F-1-49/2018/VII/6 has not yet been located and retrieved. The archival transcription remains grade S and original_govtpress_pdf_retrieved remains false.
+
+## Exact next execution point after the LGD name cross-check
+
+1. Locate and retrieve the original Government Press MP PDF for Gazette No.52 Part I / notification F-1-49/2018/VII/6; verify pages, publication details, schedule totals and checksum against the archive transcription.
+2. Verify whether the OGD LGD catalogue resource is accessible as a production/non-sandbox dataset; retrieve permitted CSV/ZIP bytes, validate metadata, schema, date and checksum before ingestion.
+3. Match all ten Indore names to unique LGD sub-district codes; store source row, code, district/state codes, source version/effective date and retrieval hash. Keep every code null until the official row itself is captured.
+4. Reconcile codes with current Revenue Department RI Circle, Patwari Halka and village records, including any post-2019 amendments; the Gazette transfer schedule remains a separate historical legal-text layer.
+5. Only after the Indore code and boundary crosswalk is stable, expand this model to all 55 districts, development blocks, local bodies, Gram Panchayats and villages. In parallel, continue Phase 1 master government-entity reconciliation; do not convert research-only hypotheses into approved automation opportunities.

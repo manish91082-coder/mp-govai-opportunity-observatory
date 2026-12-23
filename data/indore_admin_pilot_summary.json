@@ -14,7 +14,9 @@
     "confirmed_block_count": null,
     "lgd_codes_captured": 0,
     "open_flags": 14,
-    "best_supported_tehsil_roster_count": 10
+    "best_supported_tehsil_roster_count": 10,
+    "lgd_names_crosschecked": 10,
+    "lgd_code_values_pending": 10
   },
   "source_snapshots": {
     "tehsil_page_last_updated": "2020-03-22",
@@ -27,7 +29,9 @@
     "gazette_notification_date": "2018-12-17",
     "gazette_publication_date": "2018-12-28",
     "gazette_effective_date": "2019-01-01",
-    "tehsil_wise_dhaaranadhikar_page_last_updated": "2021-10-04"
+    "tehsil_wise_dhaaranadhikar_page_last_updated": "2021-10-04",
+    "igod_indore_subdistrict_page_last_updated": "2026-12-23",
+    "ogd_lgd_catalog_updated_on": "2026-12-22"
   },
   "source_count_conflicts": [
     "Demography page's five-tehsil aggregate is a stale snapshot (footer 08 Aug 2019), while Gazette notification text creates five additional tehsils effective 01 Jan 2019 and the official 2026-10-16 directory lists ten SDMs and ten Tehsildars across the ten-name roster. Original Government Press PDF and LGD boundary mapping still pending.",
@@ -37,10 +41,11 @@
     "Historical eFile manual states parked files are excluded from File Pendency; current production reporting semantics remain unverified.",
     "The official Revenue Department page (last updated 25 Feb 2022) reports 10 subdivisions, 46 RI Circles and 335 Patwari Halkas and exposes an online-search-only Revenue Contacts Directory; these are historical page values, not current certified totals or a bulk export.",
     "The official Tehsil Wise Dhaaranadhikaar index (last updated 04 Oct 2021) lists eight tehsil PDFs and omits Bicholi Hapsi and Khudel; this is a public link-list coverage gap, not evidence those tehsils lack records.",
-    "The Gazette schedule's 83 Patwari Halkas / 161 villages are historical 2019 notified transfer totals; current LGD codes, current PH registers and village boundary records remain pending."
+    "The Gazette schedule's 83 Patwari Halkas / 161 villages are historical 2019 notified transfer totals; current LGD codes, current PH registers and village boundary records remain pending.",
+    "The NIC/MeitY IGOD Indore Sub-Districts page (last updated 23 Dec 2026) now lists all 10 roster names and explicitly cites LGD as its source. This closes only the name-level source cross-check; the page does not display codes, so LGD code capture remains 0/10 and boundaries remain unresolved."
   ],
-  "parent_linkage_rule": "The Gazette archive transcription specifies historical source RIC / Patwari Halka transfers for five new tehsils (83 PHs, 161 villages) and boundary changes for five earlier tehsils. Reconcile these schedule rows to current Revenue RIC/PH records and LGD codes before current parent links or cadastral geometry are asserted.",
-  "next_step": "Retrieve the original Government Press MP Gazette PDF; obtain an authorised current Revenue Contacts Directory export or verified official register for ten tehsils / 46 RI Circles / Patwari Halkas; reconcile Gazette historical PH transfers to current records and LGD codes; investigate the two missing tehsil-wise PDF links without inferring non-existence.",
+  "parent_linkage_rule": "The ten-name roster is corroborated by the Gazette text, the 16 Oct 2026 District Officers Directory and the 23 Dec 2026 IGOD Indore sub-district page, which explicitly cites LGD. This is a name-level cross-check only: individual LGD codes, current geometry, Patwari Halka/village boundaries and exact tehsil/subdivision relationships remain unasserted until a validated official dataset/export and current Revenue records are obtained.",
+  "next_step": "Retrieve the original Government Press MP PDF for Gazette notification F-1-49/2018/VII/6. In parallel, verify the OGD LGD catalogue resource in a production/non-sandbox route, retrieve the actual authorised sub-district CSV/ZIP bytes, validate file metadata and checksum, and match all ten Indore names to unique LGD sub-district codes. Then reconcile those codes to current Revenue Inspector Circles, Patwari Halkas and village rows using permitted official records; do not merge same-name subdivisions without boundary proof.",
   "process_surface_research_candidates": 9,
   "manual_content_reviewed": true,
   "current_process_volumes_verified": false,
@@ -100,5 +105,26 @@
   "tehsil_wise_dhaaranadhikar_unlisted": [
     "Bicholi Hapsi",
     "Khudel"
-  ]
+  ],
+  "lgd_name_crosswalk": {
+    "source_id": "SRC-IGOD-INDORE-SUBDISTRICTS-LGD",
+    "claim_id": "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223",
+    "page_result_count": 10,
+    "roster_name_match_count": 10,
+    "unmatched_roster_names": [],
+    "codes_visible": false,
+    "code_values_captured": 0,
+    "verification_state": "name_level_crosscheck_only",
+    "note": "IGOD explicitly attributes the Indore sub-district list to LGD; it does not display individual code values."
+  },
+  "lgd_bulk_dataset_access_route": {
+    "source_id": "SRC-OGD-LGD-CATALOG",
+    "claim_id": "CLM-OGD-LGD-CATALOG-METADATA-20261222",
+    "catalog_updated_on": "2026-12-22",
+    "catalog_shows_zip_download": true,
+    "catalog_shows_api_link": true,
+    "dataset_bytes_retrieved": false,
+    "sandbox_warning_present": true,
+    "status": "candidate_access_route_not_ingested"
+  }
 }

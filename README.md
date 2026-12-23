@@ -248,3 +248,8 @@ The Git repository currently contains the source-watch and validation workflows.
 2. Obtain an authorised current Revenue export/register for the ten tehsils, RIC circles, Patwari Halkas and village mappings; reconcile Gazette historical transfers to current units and LGD codes. Keep personal names/mobile/landholder details out of the public dataset.
 3. Resolve whether the Bicholi Hapsi and Khudel Dhaaranadhikaar PDFs are available from an official source or are simply omitted from the 2021 link index.
 4. Complete a pre-deployment static-site security/accessibility check, then configure Cloudflare Pages static-only through its approved account/project path. No public deployment is claimed until the live URL and deployed commit are verified.
+
+
+## Indore LGD name-level cross-check — 23 December 2026
+
+The NIC/MeitY IGOD Indore Sub-Districts page now displays all ten roster names and labels LGD as its source (10/10 name matches). Individual LGD code values are not displayed: code capture remains 0/10 and the current jurisdiction crosswalk remains pending. The OGD catalogue shows an LGD download/API route updated 22 Dec 2026, but its page includes a sandbox warning and the dataset bytes have not been validated. This is a route for further verification, not imported data.
