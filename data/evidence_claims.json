@@ -1275,19 +1275,34 @@
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX",
-    "claim_text": "The third-party GAD Gazette index/detail page lists Gazette No.372 dated 04 Dec 2026 under the title 'मध्यप्रदेश शासन कार्य (आवंटन) नियम के अंतर्गत' ('under the Madhya Pradesh Government Business (Allocation) Rules'). The embedded Drive preview is named 2026-12-04-Ex_372_compressed.pdf and returns Loading/Sign in. The document's provisions, rule invoked, ministerial/portfolio effect and whether it amends the Schedule are not known from the available metadata.",
-    "publisher": "IndianEmployees.com (third-party GAD Gazette index)",
-    "source_url": "https://www.indianemployees.com/gazette-notifications/details/under-the-madhya-pradesh-government-business-allocation-rules-04-12-2026",
+    "claim_text": "The archive-rendered English text of Madhya Pradesh Gazette No.372, published 04 Dec 2026, records notification GAD-4-0007-2026-GAD-I-01(GAD). It partially modifies GAD notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 Dec 2023 and an even-numbered notification dated 14 Jul 2026. In pursuance of Rule 4 of the Madhya Pradesh Government Business (Allocation) Rules, the Governor assigns charge to the Chief Minister / Ministers of State (Independent Charge), identifying departments and/or items of business shown against their names. The rendered table displays row 1 for Dr. Mohan Yadav, Chief Minister, with General Administration, Home, Industrial Policy and Investment Promotion, Public Relations, Narmada Valley Development, Aviation, Mineral Resources, Public Service Management, Overseas Indian, Animal Husbandry and Dairy and departments not allotted to another Minister; row 26 for Shri Lakhan Patel, Minister of State (Independent Charge), with Anand Department and Jail Department. This is a dated ministerial charge/portfolio assignment under Rule 4, not a change to the legal identity or count of Secretariat departments and not an amendment to the State-wide Schedule.",
+    "publisher": "Servants of Knowledge eGazette archive reproducing Madhya Pradesh Gazette No.372; original Gazette issued by General Administration Department, Government of Madhya Pradesh",
+    "source_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2026-12-04.372.Extraordinary/",
     "published_date": "2026-12-04",
     "retrieved_at": "2026-12-23",
     "evidence_grade": "S",
-    "verification_status": "third_party_index_no372_under_rules_title_date_observed_pdf_signin_blocked",
-    "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "The title establishes that the Gazette is issued under/in the context of the Business (Allocation) Rules. It does not establish that the State-wide Schedule is amended, which rule is invoked, or which Minister/department is affected. The original Gazette text must be retrieved.",
+    "verification_status": "gazette_archive_text_extracted_rule4_ministerial_charge_assignment",
+    "confidence": "high_for_archive_rendered_notification_text; original_Government_Press_PDF_not_checksum_verified",
+    "scope_limit": "Evidence describes ministerial charge/portfolio responsibility on the Gazette date. It does not create/merge/rename a Secretariat department, change the Business (Allocation) Rules Schedule, prove a change in departmental administrative head/mandate, or establish that these portfolios remain current after 04 Dec 2026. The two table rows are the entries observed in this notification, not a complete roster of all ministers.",
     "review_required": true,
     "notification_number_as_indexed": "372",
     "pdf_preview_url": "https://drive.google.com/file/d/1ZPYgYhDohGZt5c4jEw4xxCw0_oS6bSvs/preview",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "paragraph_reference": "Notification heading and English operative paragraph; Gazette No.372, pp.743-744",
+    "rule_invoked": "Rule 4",
+    "modified_notifications": [
+      "GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 December 2023",
+      "Even-numbered notification dated 14 July 2026"
+    ],
+    "archive_text_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2026-12-04.372.Extraordinary/",
+    "archive_pdf_text_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2026-12-04.372.Extraordinary/pdf/",
+    "archive_text_retrieved": true,
+    "original_govtpress_pdf_verified": false,
+    "observed_assignment_rows": [
+      1,
+      26
+    ],
+    "not_a_schedule_amendment": true
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07-META",
