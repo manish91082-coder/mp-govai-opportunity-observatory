@@ -391,7 +391,17 @@ def main():
     if indore_summary.get("revenue_department_page_ri_circle_count")!=46 or indore_summary.get("revenue_department_page_patwari_halka_count")!=335 or indore_summary.get("revenue_department_page_last_updated")!="2022-02-25": ERRORS.append("Indore Revenue Department 46 RI Circle / 335 PH snapshot must retain its 25 Feb 2022 date")
     if indore_summary.get("tehsil_wise_dhaaranadhikar_pdf_listing_count")!=8 or indore_summary.get("tehsil_wise_dhaaranadhikar_pdf_listing_expected")!=10 or indore_summary.get("tehsil_wise_dhaaranadhikar_page_last_updated")!="2021-10-04": ERRORS.append("Indore Dhaaranadhikar PDF directory must retain the dated 8-of-10 partial coverage status")
     policy_controls=load("statewide_policy_control_observations") or []
-    if len(policy_controls)!=4: ERRORS.append("expected four GAD/Indore eOffice rollout and signature policy observations")
+    expected_policy_ids={
+        "POL-MP-EOFFICE-ESIGN-2025-02-14",
+        "POL-MP-EOFFICE-ROLLOUT-2025-01-09",
+        "POL-MP-EOFFICE-DISTRICT-DIVISION-ORDER-2025-01-16",
+        "POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16",
+        "POL-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-2025-06-02",
+        "POL-MP-GAD-EOFFICE-HOD-DISTRICT-DIVISION-2025-06-11",
+        "POL-MP-GAD-EOFFICE-DISTRICT-DIVISION-2025-07-02",
+        "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19"
+    }
+    if {x.get("observation_id") for x in policy_controls} != expected_policy_ids: ERRORS.append("statewide policy control observations must match the eight source-linked GAD/Indore eOffice and allocation metadata records")
     known_sources={x.get("source_id") for x in (load("sources") or [])}
     known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
     for i,item in enumerate(policy_controls):

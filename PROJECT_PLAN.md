@@ -264,3 +264,8 @@ The third-party GAD Rules index separately lists a Business (Allocation) Rules a
 ## Business (Allocation) Rules version chain: source-linked metadata status
 
 The 06 Oct 2023 base compilation now has source-linked amendment index records for No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), Nos.280 and 279 (26 Sep 2024), and No.317 (18 Nov 2024), plus Gazette No.369 (30 Dec 2025). The 2024 pages are third-party indexes with embedded Google Drive previews whose PDF contents were not extracted. Their dates/numbers are metadata only; no Schedule effects can be inferred. Primary Gazette/GAD PDFs and a line-by-line Schedule diff remain the Phase 1 acceptance blocker.
+
+
+## Gazette No.157 inclusion and legal scope pending
+
+The GAD Gazette index lists No.157 dated 19 Jun 2025 under the title "Amendment to Madhya Pradesh Government Business (Allocation) Rules". It is now added to the State-wide amendment chain as third-party title/date/number metadata. A related GAD circular GAD/2/0012/2024 dated 08 Jul 2025 refers to Parliamentary Affairs work-allocation rules published in that Gazette. Retrieve both primary texts and compare the exact Schedule provisions, affected Parliamentary Affairs functions and effective date; do not infer content from titles.

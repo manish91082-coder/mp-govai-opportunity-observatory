@@ -1,3 +1,9 @@
+## 2.8 — 23 December 2026
+- Correctly added Gazette No.157 dated 19 Jun 2025 to the State-wide Business (Allocation) Rules amendment chain based on the Gazette index title.
+- Reclassified GAD/2/0012/2024 dated 08 Jul 2025 as a related circular referring to Gazette No.157, not a separate department-only rules instrument.
+- Kept No.157 substantive provisions, Schedule rows, commencement and Parliamentary Affairs effect unverified until primary texts are retrieved.
+- Updated policy-control validator from a fixed four-record count to an explicit eight-record ID set after adding 2025 GAD observations.
+
 ## 2.7 — 23 December 2026
 - Added source-linked metadata for GAD eOffice steering committee (02 Jun 2025), HOD/district/division rollout (11 Jun 2025) and district/division rollout (02 Jul 2025).
 - Added a separate department-specific Parliamentary Affairs work-allocation rules reference (GAD/2/0012/2024, 08 Jul 2025; Gazette said to be 19 Jun 2025).

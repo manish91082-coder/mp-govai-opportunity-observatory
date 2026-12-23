@@ -373,15 +373,24 @@ class StructureTests(unittest.TestCase):
             self.assertFalse(source["enabled"])
             self.assertEqual(claim["verification_status"], "third_party_circular_title_date_reference_metadata_only_content_not_retrieved")
 
-    def test_parliamentary_affairs_work_allocation_rules_are_not_statewide_schedule_amendment(self):
+    def test_gazette_no157_is_statewide_business_allocation_amendment_and_july_circular_is_related(self):
         rules = load("rules_version_register.json")
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
         rows = load("statewide_policy_control_observations.json")
-        item = next(x for x in rows if x["observation_id"] == "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19")
-        order = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0012/2024")
-        self.assertEqual(item["implementation_status"], "content_not_retrieved")
-        self.assertIn("department-specific", item["directive_summary"])
-        self.assertNotIn("GAD/2/0012/2024", [str(x.get("number")) for x in rules["identified_amendments"]])
-        self.assertEqual(order["status"], "third_party_circular_index_metadata_only; original Gazette and departmental schedule not retrieved")
+        amendment = next(x for x in rules["identified_amendments"] if x["date"] == "2025-06-19" and str(x["number"]) == "157")
+        source = next(x for x in sources if x["source_id"] == "SRC-GAD-ALLOCATION-20250619-157")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-GAD-ALLOCATION-20250619-157-INDEX")
+        related = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0012/2024")
+        observation = next(x for x in rows if x["observation_id"] == "POL-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19")
+        self.assertEqual(amendment["source_id"], "SRC-GAD-ALLOCATION-20250619-157")
+        self.assertIn("State-wide", source["scope"])
+        self.assertEqual(claim["verification_status"], "third_party_index_no157_date_title_observed_content_not_retrieved")
+        self.assertFalse(claim["pdf_bytes_retrieved"])
+        self.assertIn("Gazette No.157", related["note"])
+        self.assertEqual(observation["observation_type"], "statewide_business_allocation_rules_amendment_metadata")
+        self.assertEqual(observation["implementation_status"], "content_not_retrieved")
+
 
     def test_indore_eoffice_rollout_is_secondary_preparation_not_live_go_live_proof(self):
         item=next(x for x in load("statewide_policy_control_observations.json") if x["observation_id"]=="POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16")

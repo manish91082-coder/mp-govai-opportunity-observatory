@@ -425,3 +425,438 @@ Exact next verification: obtain original signed GAD circulars/orders dated 02 Ju
 A third-party GAD index lists a Ministry-level eOffice steering-committee order (02 Jun 2025, F 19-37/2017/1/4), HOD/district/division eOffice implementation (11 Jun 2025, GAD/55/01/0002/2024), and district/division implementation (02 Jul 2025, same reference). These are metadata only until signed texts and annexures are obtained. Do not use them as proof of rollout completion.
 
 The same index lists an 08 Jul 2025 GAD letter GAD/2/0012/2024 referring to Parliamentary Affairs Department work-allocation rules published in the 19 Jun 2025 Extraordinary Gazette. Treat this as a separate department-specific instrument, not a State-wide Business (Allocation) Rules Schedule amendment until primary text proves otherwise.
+
+
+## Gazette No.157 / Parliamentary Affairs classification correction — 23 December 2026
+
+The GAD Gazette index page (page 2) identifies No.157 dated 19 Jun 2025 with the title "Amendment to Madhya Pradesh Government Business (Allocation) Rules". Its individual detail page repeats No.157/date/title and provides an embedded Google Drive preview, but the PDF content was not retrieved. Therefore No.157 now belongs in the State-wide Business (Allocation) Rules amendment version chain as grade S index metadata; exact schedule rows, Parliamentary Affairs scope and commencement date remain unknown.
+
+A separate GAD circular GAD/2/0012/2024 dated 08 Jul 2025 is indexed as concerning the Parliamentary Affairs Department work-allocation rules published in the 19 Jun Gazette. This circular is retained as a related communication, not as a separate department-only rules instrument. It appears to connect the State-wide No.157 amendment to Parliamentary Affairs, but the original circular and Gazette PDF must be read before determining actual effects. The previous provisional classification of the July 2025 item as a standalone department-specific rules instrument is superseded.
+
+# Project Continuity — MP GovAI Opportunity Observatory
+
+Canonical repository: https://github.com/manish91082-coder/mp-govai-opportunity-observatory  
+Branch: main · Visibility: Public  
+Stage: Phase 1 — Master Government Entity Registry reconciliation  
+Last updated: 23 December 2026
+
+## Mission
+Build an evidence-led, continuously updated research observatory for Madhya Pradesh government internal administrative operations. Map departments/public institutions; verify existing systems and role-family processes; discover feasible process/workflow/automation/analytics/AI opportunities; monitor public procurement; generate source-linked concept notes and Mini-DPR drafts.
+
+## Fixed boundaries
+Public/approved non-sensitive research only. No employee PII, confidential government data, credentials, private contracts, government-network access, live system integrations, citizen transaction services, official approvals/signatures/payments or automatic tender actions. No government endorsement claim. No TinyFish. No reuse of other projects' infrastructure, databases, secrets or workflows.
+
+## Canonical storage rule
+GitHub is the only canonical working location for code, data, schemas, workflows and continuity. Update tracked files in place. Do not create recurring ZIP exports or duplicate ChatGPT Library project files. Memory is a short repository/checkpoint pointer only.
+
+## Business (Allocation) Rules acquisition status
+The current consolidated Schedule as at 23 Dec 2026 has not yet been retrieved. A third-party rules index points to a 06 Oct 2023 compilation and amendment entries dated 12 Feb 2024, 22 Mar 2024 (No.110), 10 Jul 2024 (No.197), 26 Sep 2024 (Nos.280 and 279), 18 Nov 2024 (No.317) and 30 Dec 2025 (No.369). Gazette No.369 was opened and its Schedule heading 17 names Public Health and Medical Education Department. The 4 Dec 2026 Gazette No.372 modifies ministerial charge assignments under Rule 4 and must not be conflated with a full Schedule amendment.
+
+## Phase 1 findings
+- MP e-Service selector: 56 department-related labels; not a certified GAD department count.
+- IGOD departments: 54 results; IGOD directorates/commissionerates: 15 results.
+- MP Government portal: 47 visible sector-navigation links.
+- CAG Report No.6/2025: 55 departments in audit context for year ended 31 March 2023, with a tax aggregation footnote.
+These counts have different scopes and must not be merged/averaged. Authoritative current GAD master count remains null.
+
+## Verified merger crosswalk
+e-Service labels “Public Health and Family Welfare Department” and “Medical Education Department” are mapped to one canonical candidate, “Public Health and Medical Education Department”. A GAD merger/name-change record is dated 13 Feb 2024; the official department Administrative Report 2023-24 cites GAD letter F-1-5/2020 dated 12 Feb 2024 and uses the combined name; Gazette No.369 dated 30 Dec 2025 lists the combined department in the Business (Allocation) Rules Schedule. The original GAD circular download and commencement clause still require direct retrieval. Old labels remain preserved and crosswalked.
+
+## Worked department hierarchy
+The 2023-24 official administrative report lists the Public Health and Family Welfare Directorate, Medical Education Directorate, Controller Food and Drug Administration, National Health Mission, State Health Authority, MP Medical Science University, government/autonomous medical colleges and associated hospitals. Its org chart also shows Ayushman Bharat Niramayam, MP Public Health Services Corporation Ltd and State AIDS Control Society. These are candidates; 2026 legal form and parentage need rechecking.
+
+The report lists 13 Additional Directors, 24 Senior Joint Directors, 21 Deputy Directors and 52 CMHOs in the 2023-24 org chart. These are historical structure observations, not current filled staff counts. It says eight director posts in prose but enumerates nine; count is kept null.
+
+## MP portal navigation crosswalk
+The MP Government portal page (Last Update On: 23 Dec 2026) displays 47 visible department navigation links in nine sector groups. A manual crosswalk maps those 47 entries to 47 unique e-Service candidates. Nine e-Service labels do not appear in this particular menu: Tribal Affairs, Cottage and Village Industries, New and Renewable Energy, Denotified/Nomadic Tribes Development, Overseas Indian, MSME, Anand, GAD Personnel and Public Assets Management. This is only a directory mismatch and does not establish non-existence. Two possible alias matches remain to be checked against the GAD Schedule.
+
+## Evidence
+V1 primary official; V2 official operational confirmation; S secondary; I inference/proposal; U unverified. Retain URL, publisher/title, date, retrieval/verification date, scope, grade and reviewer status. Unknown remains unknown.
+
+## Dynamic model
+Static-hosted UI + versioned JSON + manually triggered GitHub source scan + metadata/hash change detection + review-only PR + human verification + merge + deploy. Not real-time. Sources remain disabled until terms/robots and lawful access/reuse checks are completed.
+
+## Next execution point
+1. Retrieve original GAD circular F-1-5/2020 dated 12/13 Feb 2024, including exact commencement clause.
+2. Retrieve original Govt Press Gazette No.369 and latest consolidated Business (Allocation) Rules/Schedule.
+3. Reconcile every directory candidate against current GAD Schedule and all department creation/merger/rename/transfer orders.
+4. Expand HOD/directorate/attached-office/statutory body/PSU/board/authority/society records using official instruments.
+5. Keep source monitoring disabled until terms/robots review.
+6. Connect Cloudflare Pages only through account-owner authorization; static only.
+
+
+## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
+NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.
+The original GAD Schedule amendment/Gazette and commencement dates have not yet been retrieved. Both changes are recorded as cabinet_approved_notification_pending. The old e-Service animal husbandry label is preserved and provisionally crosswalked to a canonical candidate. The procurement change is limited to allocation/administration of the Rules; it does not prove that all tender issuers, procurement operations or MP eProcurement administration moved to Finance. Do not mark either change legally effective until the original instrument is obtained.
+
+## IGOD category discovery snapshot
+130 raw memberships captured across nine non-department categories: 15 directorates/commissionerates, 4 attached/subordinated offices, 6 commissions/committees (stale page), 9 statutory/autonomous bodies, 25 boards/undertakings, 7 PSUs/JVs/companies/societies, 24 academies/institutions, 5 schemes/programmes/missions/applications and 25 visible Others entries out of 40 results. Districts page shows 55 results; first 25 names captured. Counts are non-additive, category labels may overlap, and raw memberships are not canonical entities. Parent links/legal form remain unresolved. 
+
+## Next execution point
+1. Retrieve original GAD notification/Gazette implementing the 17 Mar 2026 Cabinet decisions and effective dates.
+2. Extract remaining 15 Others entries and 30 district names from IGOD page continuation.
+3. Reconcile the 120 IGOD memberships against e-Service, portal navigation, nested department pages and statutory instruments; deduplicate only after legal identity review.
+4. Continue current GAD Schedule comparison and per-department HOD/attached office hierarchy.
+
+
+Correction dated 23 Dec 2026: direct opening of the IGOD Schemes / Programmes / Missions / Applications category shows 15 results, not the earlier partial capture of five. All 15 visible labels are now captured. Raw IGOD membership total is 130, not 120. This count remains directory memberships, not unique legal entities.
+
+## IGOD duplicate audit — first pass, 23 December 2026
+Across 130 raw membership rows, normalized display-name exact duplicates: 0; listed website domains: 108, unique domains: 108, repeated domains: 0; 22 records have no listed website. Two possible relationship cases are queued: Gwalior/Sagar divisional commissioners (distinct geographic offices; do not merge) and Environment Surveillance Centre vs MP Pollution Control Board (possible component/parent relationship, verify). This is not proof of 130 unique legal entities; semantic aliases, parent/subordinate relationships and legal status remain open.
+
+## IGOD Others continuation update — 23 December 2026
+Five additional named memberships were captured from the IGOD continuation URL organizations_more/25/5: Madhya Pradesh Police; Madhya Pradesh State Agricultural Marketing (Mandi) Board; Madhya Pradesh State Employment Guarantee Council (MGNREGA); Madhya Pradesh Warehousing and Logistics Corporation; MP Online Limited Citizen Services Portal. Others capture is now 30/40, with 10 records still outstanding. Total raw memberships are 135. The first-pass duplicate audit covers all 135 records; this is still not a unique legal-entity count.
+
+## Geographic directory baseline — 23 December 2026
+The official Government of Madhya Pradesh District Portal lists 55 districts and 10 divisions. The registry now contains all 55 district directory candidates and all 10 division candidates. The first 25 districts cross-match with IGOD's first visible group; 30 more are supplied from the State Portal list. “Khandwa” on the State Portal corresponds to IGOD's “Khandwa (East Nimar)” label and is kept as one candidate with a source-name variant. District-to-division parentage is not inferred; parent_division_id remains null until division-wise official orders/maps are reviewed. Current Revenue Department district creation/renaming effective dates also remain to be verified.
+
+## Next geographic execution point
+1. Reconcile each district to a division using current official division-wise orders/maps; do not infer by alphabetical or geographical proximity.
+2. Verify new-district creation/renaming notifications for Mauganj, Maihar, Pandhurna and other recent reorganisations; retain effective dates and superseded names.
+3. Extend hierarchy down from district to collectorate/HOD offices, subdivisions, tehsils, blocks, local bodies, while distinguishing IGOD, LGD and Revenue Department administrative taxonomies.
+
+
+## District-to-Revenue-Division relationship layer — 23 December 2026
+The 55 districts now have 55 source-linked relationship candidates across the 10 official divisional websites. 53 parent_division_id links are source-linked; two remain null due to conflicting official pages:
+- Pandhurna: Jabalpur Division home page lists it as the ninth district; its separate About Division page still says eight and omits it.
+- Maihar: Rewa Division's dedicated Divisional Districts page lists it among six districts; the division home page contains an older five-district narrative omitting it.
+For both, candidate_parent_division_id is populated but parent_division_id remains null pending current Revenue/GAD primary order verification. No effective dates are inferred. Division pages provide the source membership evidence, not legal commencement dates.
+
+## Next geography tasks
+1. Obtain primary Revenue/GAD orders for Pandhurna and Maihar and record effective dates.
+2. Reconcile any subsequent district renaming/creation notifications against the State Portal, LGD and Revenue records.
+3. Expand from districts to subdivisions, tehsils, blocks, collectorate/HOD and local-government offices; retain separate source taxonomies.
+
+
+## Authoritative geography source and Indore hierarchy pilot — 23 December 2026
+
+### LGD as the standard-location-code spine
+The Ministry of Panchayati Raj Local Government Directory (LGD) describes itself as a unified authoritative directory for land/revenue, rural and urban local-government geography, with standardized codes for districts, sub-districts, villages, development blocks, local bodies and wards. Its landing page showed data updated 23 Dec 2026 at 16:00 IST. The public sub-district, development-block and village lookup pages display CAPTCHA. The project will not bypass CAPTCHA or automate challenge solving; use official downloadable reports/exports or an approved state/LGD access route. No Madhya Pradesh LGD code dataset has yet been ingested.
+
+### Administrative restructuring freeze
+An indexed official Madhya Pradesh Assembly answer states the Administrative Unit Reorganisation Commission was constituted by Revenue Department Gazette dated 12 Mar 2024, its term was extended to 12 Mar 2027 by Revenue Department order dated 18 Mar 2026, and boundary changes were frozen from 31 Dec 2025 for Census 2027. The full Assembly page and original Gazette/order are still pending direct retrieval. Current unit proposals must not be presented as implemented boundary changes.
+
+### Indore pilot dataset
+24 source-listed unit candidates are stored: 10 Revenue Tehsil labels, 10 Revenue Subdivision labels and 4 Development Block labels. Their source page timestamps vary (2019, 2020, 2022 and 2026). The 10 tehsil names are historical candidates only: the Tehsil page (last updated 22 Mar 2020) lists 10; the Demography page (last updated 30 Jul 2026) says 5 Revenue Tehsils and 10 Revenue Subdivisions. The current verified Revenue Tehsil count is therefore null. The older tehsil/subdivision name crosswalk contains ten label matches only; it creates no administrative equivalence or parent links.
+
+The Indore Subdivision & Blocks page (last updated 16 Aug 2019) lists 10 subdivisions and four development blocks. The Revenue Department page (last updated 25 Feb 2022) lists ten subdivisions, 46 RI Circles and 335 Patwari Halkas. The Demography page (last updated 30 Jul 2026) reports 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 ULBs, 676 Revenue Villages and 621 Development Villages. A 2019 Tehsil & Village table lists five rows whose counts sum to 677. These historical page snapshots are not combined; current LGD codes and Revenue/Panchayat orders are required.
+
+### Existing digital system observation
+The Indore GIS official district page (last updated 16 Mar 2026) publicly describes a GIS system and links to indoregis.mp.gov.in, including spatial layers for roads, drinking water, sewerage, land use, government assets, schools, hospitals and public infrastructure. The dataset records it as a publicly described system only. Employee workflow use, integrations, live refresh, vendor/contract and security controls remain unverified.
+
+
+## Exact next execution point
+1. Acquire current Indore LGD code records for district, sub-districts, development blocks, villages and local bodies from permitted official exports/approved access.
+2. Retrieve current Indore Revenue Department orders explaining 10 vs 5 Revenue Tehsil discrepancy and current subdivision/tehsil boundaries.
+3. Obtain current Panchayat/Janpad crosswalk for the four development blocks.
+4. Retrieve the full MP Assembly answer and original Revenue Gazette/order behind the 31 Dec 2025 administrative-boundary freeze.
+5. Verify Indore GIS operational ownership, data refresh, internal employee use, integrations, security, contracts and procurement only from public official evidence or authorised confirmation.
+6. Continue IGOD Others remaining ten entries, then expand further districts using the same source/version controls.
+
+## Indore eOffice and role-family evidence layer — 23 December 2026
+
+### eOffice resource catalogue
+The District Administration Indore eOffice page (last updated 13 Jan 2022) publishes training tutorials for eOffice basics, Login/Logout, Letter Panji, File Creation, Part File and DFA; implementation artefacts for pre-implementation checklist, system configuration, email forms, Employee Master Data format, digitisation process and file movement; and eFile manuals for receipts, digitisation, file process and options. This establishes a public resource catalogue, not current deployment, adoption, active users, coverage or integration. Linked files have not yet been reviewed. The digital-system observation marks employee use, integrations, vendor, security and live refresh as not verified.
+
+### Role-family directory aggregates
+The Indore District Officers directory (last updated 16 Oct 2026) has 10 SDM designation rows, 10 Tehsildar designation rows and 4 Janpad Panchayat CEO designation rows. Only aggregate role-family counts are stored. Names and contact details are excluded. These counts are directory listings, not sanctioned strength, filled posts or employee headcount, and do not resolve the current 5-vs-10 Revenue Tehsil conflict.
+
+### Process-surface research candidates
+Four process surfaces are registered from the eOffice public resource catalogue: Letter Panji, eFile receipts, eFile digitisation and file movement. Workflow steps have not been extracted from manuals; roles are not mapped; transaction volume is unknown; and every row has status research_candidate_only. No automation opportunity is recommended until manuals, current routing/retention rules and actual deployment are reviewed.
+
+
+## Exact next execution point
+1. Inspect the linked eOffice pre-implementation checklist, Employee Master Data format, digitisation/process movement formats and eFile manuals from the public Indore eOffice page. Inspect actual pages before deriving workflow steps.
+2. Extract roles, documents, approvals, rework, exceptions, retention rules and handoffs from those manuals, citing each page/section.
+3. Confirm current eOffice deployment, covered offices, active user groups and system ownership from official operational evidence. The resource page alone is insufficient.
+4. Reconcile the 10 SDM/10 Tehsildar/4 Janpad CEO directory entries against current sanctioned/posted role counts only if official aggregate data is published. Do not ingest personal names or phone numbers.
+5. Keep process candidates unverified until process volumes and current operating procedures are established.
+
+
+## eOffice manual content review — supersedes earlier unextracted-step note (23 December 2026)
+The four linked historical manuals/process formats have now been inspected, including relevant page screenshots. The four Indore eOffice process-surface records have been upgraded from title-only catalogue topics to manual-described steps:
+1. Incoming letter receipt / Letter Panji: scan to PDF, Browse & Diarise, upload, mandatory metadata, Generate or Generate & Send, recipient routing, send-back, file attachment, dispatch and movement tracking.
+2. Physical file digitisation/eFile migration: arrange and paginate notesheets/correspondence, separate scans, PDF and grayscale/black-white 150–200 dpi specification, naming/folders, FTP upload, source→destination mapping, Verify Details and finalise.
+3. Notesheet/draft approval: Green/Yellow note persistence semantics, quick noting/reference, draft creation, preview/edit/approval; approved Word draft converts to non-editable PDF.
+4. File movement/dispatch: CRU or self-dispatch, follow-up/no-follow-up, movement history, Send Back, file/receipt attachment and detach controls.
+
+Manual references and claims are attached to each row. These are historical manual-described flows, not verified current Indore operations. Exact current role assignments and approval matrix remain unverified; generic manual-described roles are recorded, process volume remains unknown, and every item remains research_candidate_only. The manual page was last updated 13 Jan 2022 and linked documents are legacy resources; current deployment/version/SOP/access controls need confirmation.
+
+Security/privacy guardrails: the receipts manual says the ministry demo site is for practice only and formal documents must not be uploaded there. Legacy manuals include credential-like examples and screenshots with example user identifiers; none are copied or used. The page's “Employee Master Data Base Format” link opens a file titled “Sample Email Account Format”; only the label/filename mismatch and sensitive field categories are recorded. No employee rows, names, phone numbers, email addresses, DOBs, logins or credentials are stored. Two additional data-quality flags cover legacy manuals and sensitive examples.
+
+## Next process-research execution point
+1. Obtain current approved eOffice SOP/version, deployment coverage and operational owner for Indore; the 2021/2022 resource catalogue is not enough.
+2. Confirm whether Green/Yellow Notes, eFile receipt routing, CRU/self dispatch, migration and current editability/retention rules remain the same in the live version.
+3. Inspect the pre-implementation checklist and system configuration documents for deployment scope and prerequisites, without copying account credentials or personal data.
+4. Obtain published aggregate process volumes, turnaround times, file aging/return rates and office-level coverage if officially available; otherwise keep volumes null/unknown.
+5. Build a process map and automation alternatives only after these current operating controls and exception paths are validated.
+
+
+## eOffice operational control and implementation-readiness layer — 23 December 2026
+
+### Additional historical manual coverage
+The linked “More Modules in eFile” Hindi manual has been reviewed. It documents Inbox Receive/Send/Send Back, priority filters (Unread/Read, Physical/Electronic, Out Today, Immediate/Most Immediate), Move To folders, Park/Unpark with due-date and remarks, Bulk Closing up to 50 files with role-based Superior/Competent Authority approval, Closed histories and role-based reopening, RMS Inbox/Record Room transfer, physical-to-electronic conversion, Create Part, physical/P-file-only Create Volume, and privileged Initiated Action tracking.
+
+This expands the Indore eOffice process register to nine manual-described research surfaces. Each remains research_candidate_only; current Indore deployment, current version, current role assignments, permissions and process volumes remain unverified.
+
+### Pendency KPI control
+The historical manual states that Parked files do not appear in File Pendency. The Observatory must not use only the active inbox/pendency count as a workload total. Keep active, parked, closed, reopened, and RMS/Record Room states distinct until current live report semantics are verified. This is a material metric risk, not an observed count of current Indore files.
+
+### Historical implementation readiness and roles
+The officially linked eOffice pre-implementation checklist is version 1.0 dated 26 July 2019. It describes a Collector-chaired Project Implementation Committee, 2–3 prominent department representatives, DIO as Member Secretary, employee master data, government email accounts, file-head and organisation-unit masters, infrastructure gap reporting, hardware planning, approval-led file weeding, digitisation/migration strategy, File Custodian responsibility, DSC/eSign handling and master-trainer/hands-on training. These are historical requirements and not proof that Indore currently follows them.
+
+The project now records 8 manual-defined role responsibilities and 19 implementation-readiness requirements. All current local assignments/execution fields remain not_verified. No personal names, employee rows, phone numbers, email addresses, DOBs or credentials are stored.
+
+### Generic eOffice product suite
+The 2019-linked presentation describes eFile, eLeave, eServiceBook/PIMS, SPARROW/IPR, eTour, KMS and CAMS as generic product-suite modules. Each is registered as a capability reference with Indore and statewide deployment marked not_verified. Do not infer use from product availability.
+
+### Legacy technical specifications
+The one-page linked requirements sheet lists i3-equivalent, 4GB RAM, 512GB storage, 4Mbps, Windows 8.1+, and section-level ADF scanners at 30–50 pages/minute and 100–600 dpi. It is retained only as a historical document snapshot. It must not be used as a current procurement/security baseline without confirmation from NIC and MP State IT authorities.
+
+
+## New exact next execution point (supersedes the earlier manual-inspection step)
+1. Verify current production eOffice version, offices covered, module enablement and operational owner through current official evidence or authorised confirmation; historical manuals do not prove live use.
+2. Obtain the current approved role/permission matrix for Receive/Send/Send Back, Park/Unpark, bulk close, close/reopen, RMS, Create Part/Volume and Privileged Initiated Action.
+3. Obtain authorised, non-personal aggregate counts for active/inbox, parked, closed, pending reopen approval, RMS/Record Room, physical-to-electronic conversion and file movement/ageing; preserve lifecycle states separately.
+4. Confirm contemporary NIC/MP infrastructure, scanner, security and procurement requirements; do not copy the 2019/2021-linked minimum specifications into a DPR.
+5. Finish the remaining 10 IGOD Others directory labels (40 parent results; 30 named rows captured in this version) and retain each source label/URL.
+6. Only after current SOP and aggregate volumes are available, calculate process baselines and compare automation alternatives; do not yet claim savings or a sanctioned AI opportunity.
+
+
+## Evidence-linked opportunity hypotheses and IGOD source limitation — 23 December 2026
+
+### Five Indore eOffice discovery hypotheses
+The Observatory now carries five research hypotheses, all linked to historical eOffice manuals and the nine documented process surfaces:
+1. Incoming receipt metadata quality and routing assistance.
+2. Physical-file digitisation quality assurance and migration reconciliation.
+3. Complete lifecycle/pendency visibility, explicitly separating active, parked, closed, reopened and RMS/Record Room states.
+4. Secure notesheet/draft preparation assistance with officer review and approval intact.
+5. Privileged action and bulk-closure audit visibility.
+
+All five are deliberately tagged discovery_hypothesis_only, verification_status not_verified and workflow_gap_confirmed=false. Their benefits/costs are not calculated because there is no authorised baseline. Each has evidence claims/source IDs/process IDs, existing eOffice capability notes, a preferred first test, alternatives, data requirements, candidate metrics, human-control boundaries, rejection conditions, duplication check and procurement route still not assessed. Approved opportunity count remains zero; no savings are claimed. These are not DPR recommendations.
+
+### Existing-system-first rule
+Before any new automation, verify whether the current eOffice version/configuration already meets the requirement. Start with process redesign, configuration and rules-based validation; use read-only BI only when authorised data proves a visibility gap. Use OCR/ML/GenAI only where a measured need remains and approved hosting/security/data access exists. File closure, approval, dispatch, role grants, privileged actions and official noting remain human/role-controlled.
+
+### IGOD disclaimer
+IGOD's own About/website policy describes it as a directory/discovery service and states the directory should not be construed as a statement of law or used for legal purposes; it advises verification with relevant government departments. Thus, IGOD is used for URL/discovery crosswalks only, not sole proof of a legal entity, statutory status, ownership, or parent/child hierarchy. GAD orders, Gazette, Acts/Rules and department confirmation remain the controlling evidence.
+
+
+## Exact next execution point after the discovery-hypothesis layer
+1. Verify current Indore eOffice production version, covered offices, module enablement and system owner from current official evidence.
+2. Obtain the current role/permission matrix and approved SOP for receipt, send-back, park/unpark, bulk close, reopen, RMS, physical conversion and privileged actions.
+3. Obtain authorised, non-personal aggregate lifecycle state counts and timestamps (active, parked, closed, reopen-pending, RMS, conversion draft/completed). Keep mutually exclusive as-of state and event history distinct.
+4. Test native eOffice MIS/configuration against the five hypotheses; reject any hypothesis already met by native capability.
+5. Obtain baseline volumes, time, error, return and ageing aggregates before ROI calculations.
+6. Keep all five hypotheses discovery-only until evidence and governance gates are passed.
+7. Continue IGOD Others remaining ten names (40 results total, 30 captured) and use IGOD only as discovery evidence; verify legal status from GAD/department/Gazette sources.
+
+
+## Statewide eOffice/KMS/SPARROW coverage baseline — 23 February 2026
+
+The Madhya Pradesh Legislative Assembly proceedings PDF dated 23 February 2026 (printed pp.133–134) contains a ministerial statement by the Minister of State (General Administration):
+- Departmental circulars dated 9 Jan 2025 and 16 Jan 2025 were cited as directing government work, files and correspondence through eOffice at Mantralaya, district, division, HOD and office levels.
+- Reported eOffice/eFile rollout: 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts.
+- Reported usage/output: approximately 60,000 eFile users and approximately 8 lakh eFiles created.
+- KMS: more than 2.61 lakh files digitised/uploaded for 41 Mantralaya departments.
+- SPARROW: 26 departments using the application; about 34,000 employees submitting APARs online.
+
+Critical source-quality caveat: the official Assembly PDF repeatedly labels itself "अशोधित / प्रकाशन के लिए नहीं" (uncorrected / not for publication). These are dated ministerial statement figures, not an audited data export and not a December 2026 live status. The circulars dated 9/16 Jan 2025 have not yet been independently retrieved. No Indore-specific active-user count, office-by-office coverage, current version or role/module permission matrix is provided. Accordingly the project records them as official reported snapshots, with current Dec 2026 status not_verified and Indore office-specific active users null.
+
+This changes the research baseline: state-level eOffice implementation is no longer an unknown. It is reported across all 55 districts, 10 divisions, 56 Mantralaya departments and 276 HODs as of the 23 Feb 2026 Assembly statement. The unresolved question is now the exact current Indore office coverage, active usage, module configuration, workflow state reporting and authorised aggregate baseline.
+
+
+## Updated eOffice research sequence
+1. Retrieve the original GAD/department circulars dated 9 Jan 2025 and 16 Jan 2025 referenced in the Assembly statement.
+2. Obtain current Indore-specific eOffice office coverage, current version, enabled modules, authorised role/permission matrix and system owner.
+3. Obtain non-personal aggregate counts by lifecycle state (active/inbox, parked, closed, reopen-pending, RMS/Record Room, conversion draft/completed) and timestamps.
+4. Validate native eOffice MIS/report capability before accepting any of the five hypotheses as an opportunity.
+5. Obtain current KMS and SPARROW module coverage in Indore only from direct official evidence. Statewide totals are not district-specific proof.
+
+
+## eOffice statewide mandatory signature controls and Indore rollout evidence — 23 December 2026
+
+### Primary GAD circular (14 February 2025)
+GAD circular F 11-16/2021/01/09, issued 14 February 2025 and digitally signed, is addressed to all MP department Secretaries, HODs, Divisional Commissioners and Collectors. It states that digital signatures are necessary on eFiles for security/confidentiality and directs clerical assistants and senior officers at every level to use DSC/eSign and write their own opinion/note before forwarding; a Blank Note is explicitly prohibited. The annex identifies Aadhaar-based eSign and DSC-based signing and says a draft must be approved before the signing authority applies eSign. This is a statewide procedural mandate, not evidence that each Indore office is currently compliant.
+
+### Earlier rollout circulars (evidence grades kept separate)
+- 9 January 2025 GAD/55/01/0002/2024: a third-party mirror reports training, MPSEDC scanning/digitisation support, no physical files at the Chief Secretary's Office after 6 Jan, HOD target 31 Jan, district target 31 Mar and EMD update within 7 days. Original signed PDF not retrieved; these are secondary-reported deadlines, not proof of completion.
+- 16 January 2025 GAD/55/01/0002/2024: third-party index provides title/date for HOD/district/division rollout; embedded Drive preview did not load. The 14 Feb primary circular references it, but no substantive instruction is inferred until the original is read.
+
+### Indore-specific secondary preparation report
+Agniban, 16 March 2025, reports preparation for Collectorate/Commissioner Office eOffice file handling from 1 April 2025, two training groups for 22 clerical staff, government email ID preparation and Zila Panchayat CEO as district nodal officer. This is secondary evidence of preparation/planned go-live, not proof that the system went live as planned, covered all district offices or remains active in December 2026. Current official post-go-live verification is still required.
+
+### AI governance boundary
+The AI system can provide search, summarisation, drafting assistance, completeness checks and read-only analytics in an authorised secure environment. It must never create/forward a Blank Note, apply an officer's DSC/eSign, perform Aadhaar authentication, collect/store Aadhaar/OTP/TOTP/biometrics/DSC PIN/private keys, approve drafts, sign, dispatch, or act as the competent authority. A human officer must write their own opinion/note and make the authorised approval/signature action.
+
+## Exact next execution point
+1. Retrieve the original signed 9 Jan and 16 Jan 2025 GAD circular PDFs; the first is currently secondary text and the second title/date only.
+2. Obtain official post-go-live Indore Collectorate/Commissioner Office/NIC MP confirmation and current eOffice version, covered offices, enabled modules, role/permission matrix and system owner.
+3. Obtain authorised non-personal lifecycle aggregates for active/inbox, parked, closed, reopen-pending, RMS/Record Room, conversion draft/completed and file movements.
+4. Enforce the 14 Feb 2025 GAD mandate as an AI safety boundary: own human note, no Blank Note, human draft approval, human DSC/eSign; never ingest Aadhaar/OTP/biometrics/DSC secrets.
+5. Evaluate the five discovery hypotheses only after native eOffice coverage and current operational baseline are verified.
+
+
+## Indore historical administrative hierarchy baseline — 23 September 2021
+
+A Collector-forwarded Indore District Environment Plan hosted on the MP Pollution Control Board website carries Collector letter no. 2474/Steno/21 dated 23 Sep 2021. It reports:
+- Table: 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 Nagar Palika/Nagar Parishad, 676 Revenue Villages and 621 Development Villages.
+- Narrative: says “10 tehsils” but visibly names only nine (Indore, Mhow, Sanwer, Depalpur, Hatod, Kanadiya, Bicholi Hapsi, Khudel, Rau).
+- Historical role structure: Collector/DM heads district; SDMs placed at block level; Tehsildars as revenue officers in tehsils; CEO Zila Panchayat at district level; Janpad Panchayat offices at tehsil level under Janpad CEO.
+
+This is a 2021 historical administrative plan, not a current sanctioned office chart or legal roster. Its table's five-Revenue-Tehsil count and the 2019 Indore Demography page's five-tehsil count are historical snapshots, not the best-supported present operational roster. The best-supported operational candidate roster is ten names, corroborated by the 2018 Gazette archive transcription effective 01 Jan 2019, the District Officers Directory updated 16 Oct 2026 with ten SDM and ten Tehsildar designation entries, and the IGOD Indore sub-district page updated 23 Dec 2026 that explicitly cites LGD and lists ten names. The original Government Press Gazette PDF and individual LGD codes/current jurisdiction mapping remain unverified; therefore the legally verified current tehsil count remains null. The ten Revenue Subdivision candidates remain a separate layer, and no one-to-one equivalence is inferred.
+
+## Next Indore geography execution point
+1. Obtain the current Revenue Department/GAD orders, roster and jurisdiction maps for the ten best-supported tehsil candidates and the ten separately listed Revenue Subdivisions; retain the old five-count pages as historical snapshots and do not infer one-to-one equivalence.
+2. Obtain LGD codes for each sub-district, block, village and local body through permitted official export/access.
+3. Crosswalk the ten older tehsil-name candidates against the current five Revenue Tehsil legal roster and ten Revenue Subdivision roster; do not match by name alone.
+4. Reconcile the historical role structure (SDM at block level, Tehsildar at tehsil, Janpad CEO at tehsil, Zila Panchayat CEO at district) against current GAD/Revenue/Panchayat orders.
+
+
+## Indore ten-tehsil roster correction — 23 December 2026
+
+The former “5 vs 10” conflict is now interpreted as a stale-page metadata/data problem, not as evidence that only five tehsils currently exist.
+
+- Madhya Pradesh Gazette No.52 Part I (published 28 Dec 2018) reproduces Revenue notification F-1-49/2018/VII/6 dated 17 Dec 2018 under section 13(2) of the MP Land Revenue Code. It alters five existing Indore tehsil boundaries, creates five new tehsils (Kanadia, Bicholi Hapsi, Malharganj, Khudel and Rau) effective 01 Jan 2019, and renames the remaining Indore tehsil Juni Indore. Headquarters stated for the five new tehsils: Kanadia, Bicholi Hapsi, Chhota Bangarda (Malharganj), Kajipalasia (Khudel), Rau.
+- The official Indore Tehsil page lists ten names. Its own footer is 22 Mar 2020.
+- The official District Officers Directory updated 16 Oct 2026 shows ten SDM and ten Tehsildar designation entries matching the ten-name roster. Only aggregate counts are stored; no names or phone numbers.
+- The Demography page's “5 Revenue Tehsils” value is from a page with footer 08 Aug 2019, not 30 Jul 2026. The prior date extraction was wrong and is now corrected with a separate evidence claim.
+- The 2021 Collector-forwarded District Environment Plan also preserves an older five-tehsil table and an inconsistent ten-tehsil narrative (nine names visible). Keep it as a historical snapshot, not current roster evidence.
+
+The project therefore records 10 as the best-supported published/operational roster count, while the final legal sign-off field remains null because the original Government Press MP Gazette PDF was not downloaded directly. The Gazette text is currently reviewed via an archive transcription. Individual LGD sub-district codes, Patwari Halka/village jurisdictions, and exact tehsil/subdivision boundary crosswalks remain pending; same-name subdivisions are not automatically merged with tehsils.
+
+## Next execution point
+1. Retrieve the original Gazette PDF directly from Government Press MP (or obtain checksum-verifiable copy) for notification F-1-49/2018/VII/6.
+2. Reconcile each of ten tehsils to current LGD sub-district codes and current Revenue Inspector Circle / Patwari Halka / village rows through permitted official exports.
+3. Verify the five new tehsil headquarters against official current Revenue directory / Gazette original; the five pre-existing tehsil headquarters remain null until official evidence is captured.
+4. Keep ten revenue subdivisions as a distinct administrative layer; no one-to-one matching based on names.
+5. Extend the same pattern to current district-wise tehsil roster, blocks, ULBs, Gram Panchayats, villages and offices after Indore's legal/LGD crosswalk is stable.
+
+
+## Gazette-notified Indore tehsil jurisdiction schedule — 23 December 2026
+
+A ten-row historical jurisdiction schedule is now structured from the archived text of MP Gazette No.52 Part I, notification F-1-49/2018/VII/6, dated 17 Dec 2018, published 28 Dec 2018 and effective 01 Jan 2019. It records five new tehsils and the boundary changes/transfers out of Mhow, Sanwer, Depalpur and Hatod. For the five newly created tehsils it records the source schedule's Revenue Inspector Circle / Patwari Halka components and reported totals; where a transfer is a specific village within a Patwari Halka (Pigdamber within Mhow PH 3), that exception remains explicit.
+
+This is a transcription from an archival Gazette text source, not a direct original Government Press MP PDF download. Every row preserves original_govtpress_pdf_retrieved=false and lgd_crosswalk_status=pending. These are historical notified schedule elements, not current map polygons or current revenue-record certification. Before using for official jurisdiction, verify the original GovtPress Gazette PDF and reconcile to current LGD sub-district codes, RI Circles, Patwari Halkas, villages and current Revenue orders. Same-name Revenue Subdivisions are not automatically merged with Tehsils.
+
+## Next execution point after Gazette schedule extraction
+1. Obtain the original Government Press Madhya Pradesh PDF for Gazette notification F-1-49/2018/VII/6 and verify the archived text page-by-page.
+2. Reconcile every Gazette RIC/Patwari Halka reference to current Revenue Department registers and permitted LGD exports; individual LGD codes remain null.
+3. Obtain current village lists per tehsil and verify whether any post-2019 boundary amendments changed the Gazette schedule.
+4. Keep the schedule as a historical-notification layer, distinct from the current administrative geometry layer.
+
+
+## Indore Gazette boundary-transfer and revenue source audit — 23 December 2026
+
+### Gazette-notified 2019 transfers
+- Structured historical schedule: 10 rows total, covering five newly created tehsils and five prior tehsils whose limits were altered.
+- Five new tehsils: Kanadia, Bicholi Hapsi, Malharganj, Khudel and Rau; effective 01 Jan 2019 under notification F-1-49/2018/VII/6.
+- New-tehsil rows contain 14 RIC / Patwari Halka component entries. Gazette-reported totals across the five are 83 Patwari Halkas and 161 villages.
+- Rau includes Mhow PH 3 only for village Pigdamber; do not treat all villages in Mhow PH 3 as transferred.
+- These values are historical Gazette schedule totals transcribed from a third-party archive. They are not current live counts or present-day cadastral polygons. Original Government Press MP PDF remains not retrieved directly; evidence grade stays S until original PDF validation.
+
+### Official Revenue source surfaces
+- Indore Revenue Department page (last updated 25 Feb 2022) reports 10 Sub-Divisions, 46 RI Circles and 335 Patwari Halkas. It links an online-search-only Revenue Contacts Directory searchable by village, Patwari Halka and subdivision. These are historical page values, not current certified totals; no complete machine-readable export was captured.
+- Official Tehsil Wise Dhaaranadhikaar page (last updated 04 Oct 2021) lists eight tehsil-specific PDF links: Juni Indore, Kanadiya, Malharganj, Rau, Depalpur, Mhow, Sanwer and Hatod. Bicholi Hapsi and Khudel are not linked on this index. This is a public document-link coverage gap, not proof those tehsils or their records do not exist. Do not ingest personal landholder details from linked revenue PDFs into the public Observatory.
+- Existing ten tehsil / ten subdivision lists remain separate layers. Similar names do not automatically create legal equivalence or one-to-one parent links.
+
+### Current project data-quality boundary
+- Gazette schedule: 10 rows, 5 new units, 5 prior-unit boundary changes, 14 incoming RIC/PH components, 83 PH and 161 village schedule totals.
+- Revenue Department page snapshot: 46 RI Circles and 335 PH, dated 25 Feb 2022; not live.
+- Dhaaranadhikaar PDF link index: 8 of 10, dated 04 Oct 2021; incomplete.
+- LGD sub-district codes captured: 0. Current PH / village-to-LGD map reconciliation remains pending.
+- Original Government Press Gazette PDF retrieved directly: false.
+- Data-quality flags: 14.
+- Automated CAPTCHA bypass or scraping of interactive personal-data directories is prohibited. Use an approved official export or authorised data request.
+
+### Deployment state
+The Git repository currently contains the source-watch and validation workflows. No Cloudflare Pages deployment workflow, verified Pages project or live hosted dashboard URL was found in the repository audit. The dashboard code and JSON datasets are in GitHub, but hosted public MVP deployment is not yet verified or complete. Keep static-only Cloudflare Pages as the approved deployment direction; do not substitute another host or add Workers/Functions without a separate architecture decision and user approval.
+
+### Exact next execution point
+1. Retrieve the original Government Press MP Gazette PDF for F-1-49/2018/VII/6 and verify all schedule rows against the archival transcription.
+2. Obtain an authorised current Revenue export/register for the ten tehsils, RIC circles, Patwari Halkas and village mappings; reconcile Gazette historical transfers to current units and LGD codes. Keep personal names/mobile/landholder details out of the public dataset.
+3. Resolve whether the Bicholi Hapsi and Khudel Dhaaranadhikaar PDFs are available from an official source or are simply omitted from the 2021 link index.
+4. Complete a pre-deployment static-site security/accessibility check, then configure Cloudflare Pages static-only through its approved account/project path. No public deployment is claimed until the live URL and deployed commit are verified.
+
+
+## Indore LGD source name-level cross-check and OGD access route — 23 December 2026
+
+The NIC/MeitY Integrated Government Online Directory page for Indore sub-districts (last updated 23 Dec 2026) displays 10 results and explicitly labels its source as the Local Government Directory (LGD). The ten displayed labels match the Observatory's ten Indore tehsil roster candidates after punctuation/spacing normalization: Bicholi Hapsi, Depalpur, Dr. Ambedkar Nagar Mhow, Hatod, Juni Indore, Kanadia, Khudel, Malharganj, Rau and Sanwer.
+
+This is an official NIC/MeitY page-level name cross-check, not an LGD code export. The page does not display individual LGD sub-district code values, their validity dates, village boundaries or legal jurisdiction geometry. Accordingly, all ten roster rows record lgd_name_crosscheck_status=match_confirmed_on_igod_lgd_source_page, while lgd_subdistrict_code remains null for all ten and lgd_codes_captured remains 0. No tehsil/subdivision equivalence or current boundary is inferred from a name match.
+
+The Open Government Data (OGD) catalogue entry for Local Government Directory identifies the Ministry of Panchayati Raj as contributor, shows an update date of 22 Dec 2026, and exposes Catalog API and Zip Download links. However, the page itself carries an explicit sandbox warning that content, data and functionality may be incomplete or inaccurate; the actual CSV/ZIP bytes have not been retrieved or checksum/schema-validated. Treat this only as an access-route lead, not as imported LGD data. Both sources remain disabled pending terms/manual review. The public LGD citizen lookup CAPTCHA remains a no-bypass boundary.
+
+The Government Press MP site states that its office publishes the State's ordinary and extraordinary Gazettes and makes them available on its departmental website, but the direct original PDF for Gazette No.52 Part I / notification F-1-49/2018/VII/6 has not yet been located and retrieved. The archival transcription remains grade S and original_govtpress_pdf_retrieved remains false.
+
+## Exact next execution point after the LGD name cross-check
+
+1. Locate and retrieve the original Government Press MP PDF for Gazette No.52 Part I / notification F-1-49/2018/VII/6; verify pages, publication details, schedule totals and checksum against the archive transcription.
+2. Verify whether the OGD LGD catalogue resource is accessible as a production/non-sandbox dataset; retrieve permitted CSV/ZIP bytes, validate metadata, schema, date and checksum before ingestion.
+3. Match all ten Indore names to unique LGD sub-district codes; store source row, code, district/state codes, source version/effective date and retrieval hash. Keep every code null until the official row itself is captured.
+4. Reconcile codes with current Revenue Department RI Circle, Patwari Halka and village records, including any post-2019 amendments; the Gazette transfer schedule remains a separate historical legal-text layer.
+5. Only after the Indore code and boundary crosswalk is stable, expand this model to all 55 districts, development blocks, local bodies, Gram Panchayats and villages. In parallel, continue Phase 1 master government-entity reconciliation; do not convert research-only hypotheses into approved automation opportunities.
+
+
+## OGD LGD Sub-Districts CSV resource URL discovered — 23 December 2026
+
+The OGD catalogue page lists the monthly "Local Government Directory (LGD) - Sub-Districts" CSV resource and shows catalogue update date 22 Dec 2026. The catalogue page also exposes a Catalog API route. Its API details page shows a "Generate API Key" control; no key was generated, requested or stored.
+
+A direct CSV URL hosted on data.gov.in was observed as the target of a third-party page's "Download original dataset file" link:
+https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/datafile/lgd_subdistricts.csv
+
+This URL is a source-access lead only. The retrieval attempt from this execution environment failed during DNS resolution before response bytes were received; that is not evidence that the government server or file is unavailable. No CSV bytes, checksum, schema or Indore records were verified. The third-party mirror's record totals/sample data were not imported or treated as authoritative. All individual LGD code fields remain null; LGD codes captured remains 0.
+
+The OGD catalogue carries a sandbox warning in its page footer. Sources remain disabled pending terms/manual review. API use requires its own access/key review. Do not store keys in GitHub or public project files.
+
+## Exact next execution point
+
+1. Retrieve the official data.gov.in Sub-Districts CSV through an approved network/runtime or an owner-authorised API key route; validate HTTP response, file size, content type, CSV header/schema, SHA-256, published/updated metadata and row count before parsing.
+2. Filter the validated CSV for state name/code Madhya Pradesh and district Indore; reconcile all ten candidate names to unique official subdistrict codes. Record code, district code, state code, last_updated, file checksum and source date. Reject ambiguous or duplicate matches; do not guess.
+3. Reconcile those coded units to current MP Revenue Department RI Circle, Patwari Halka and village registers, while preserving historical Gazette transfers as a distinct time-bounded layer.
+4. Independently retrieve the original Government Press MP Gazette PDF for No.52 Part I / 28 Dec 2018 / notification F-1-49/2018/VII/6. No direct original-PDF URL has yet been verified; do not use a guessed filename or mirror PDF as primary evidence.
+5. Continue Phase 1 GAD/master institution reconciliation in parallel; geography is a supporting backbone, not a replacement for the full institution/workflow/IT/procurement intelligence goal.
+
+
+## Dated judicial reference for Secretariat department count — 23 December 2026
+
+The official Madhya Pradesh High Court, Bench at Indore, common order delivered 20 May 2025 (Neutral Citation 2025:MPHC-IND:13414; Writ Appeal No. 628 of 2025 and connected appeals) states in paragraph 11 that the State's business was allocated to 47 Secretariat Departments under the Business (Allocation) Rules. The paragraph identifies GAD at serial I and Law & Legislative Affairs at serial XXI.
+
+This is now captured as a V1 dated judicial observation, not a current master department count. The order does not append the full Schedule, predates the 30 Dec 2025 Gazette No.369 and the 2026 Cabinet/ministerial changes, and is distinct from the MP Government portal's 47 navigation links. Keep the GAD authoritative master department count null until the current consolidated Schedule and all effective amendments are reconciled. Do not merge 47 judicially described Secretariat Departments with 47 navigation links, 54 IGOD results, 55 CAG departments or 56 e-Service labels.
+
+
+## Business (Allocation) Rules chain correction — 23 December 2026
+
+The third-party GAD Rules index lists a Business (Allocation) Rules amendment dated 12 Feb 2024 with indexed notification No.30. Its embedded PDF preview on Google Drive displays a sign-in page in the current retrieval; substantive text and Schedule effects remain unverified. This is recorded as metadata only, evidence grade S.
+
+A separate GAD reference F-1-5/2020 dated 12 Feb 2024 relates to the Public Health and Family Welfare / Medical Education merger/name-change, corroborated by the official department Administrative Report 2023-24. The two same-date documents are now separate records. Do not use the PHME merger reference as the identifier for Rules amendment No.30, or infer that No.30 implemented the merger. Both original notifications remain required.
+
+
+## Business (Allocation) Rules amendment index chain — 23 December 2026
+
+The base 06 Oct 2023 Rules entry links individual third-party GAD Gazette pages. The following date/number metadata is now source-linked in the version register: No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), No.280 and No.279 (26 Sep 2024), and No.317 (18 Nov 2024). Each page embeds a Google Drive PDF preview; the PDF content was not obtained/read in this execution. These records are grade S metadata only. No Schedule edits, commencement dates or departmental allocation changes are inferred.
+
+Gazette No.369 (30 Dec 2025) is separately represented by the archived Gazette text and had its Schedule text inspected; original Government Press hosting remains preferred. The 4 Dec 2026 ministerial charge order under Rule 4 is separate from Schedule amendments. The F-1-5/2020 PHME merger/name-change reference is also separate from the Business (Allocation) Rules amendment No.30 dated 12 Feb 2024.
+
+The base rules file and all amendment index records form a retrieval chain, not yet an authoritative consolidated Schedule. Current master department count stays null until original primary instruments, effective dates and the complete Schedule are reconciled.
+
+
+## GAD eOffice implementation and Parliamentary Affairs allocation signals — 23 December 2026
+
+The IndianEmployees.com GAD circular index (page 8) lists three additional 2025 eOffice governance/implementation instruments:
+- 02 Jun 2025, F 19-37/2017/1/4: Ministry-level eOffice project steering committee for high-level monitoring/implementation.
+- 11 Jun 2025, GAD/55/01/0002/2024: eOffice implementation at HOD offices, districts and divisions.
+- 02 Jul 2025, GAD/55/01/0002/2024: eOffice implementation at district and division level.
+
+Only titles/reference/date were observed in the third-party index. Their signed circulars and annexures were not retrieved. They are now separate source-linked policy observations with content_not_retrieved and current_compliance_status=not_verified. No deadline, coverage, role assignment or live deployment is inferred.
+
+A separate GAD circular detail page lists GAD/2/0012/2024 dated 08 Jul 2025, referring to Parliamentary Affairs Department work-allocation rules reportedly published in the Extraordinary Gazette on 19 Jun 2025. This is provisionally registered as a department-specific work-allocation instrument, not as an amendment to the State-wide Business (Allocation) Rules Schedule. The Gazette and departmental schedule text have not been retrieved; no department count or parentage is updated.
+
+Exact next verification: obtain original signed GAD circulars/orders dated 02 Jun, 11 Jun and 02 Jul 2025; retrieve 19 Jun Gazette and the 08 Jul GAD letter with its departmental allocation schedule; compare legal effect and operational implementation separately.
+
+
+## 2025 GAD implementation instruments discovered for validation
+
+A third-party GAD index lists a Ministry-level eOffice steering-committee order (02 Jun 2025, F 19-37/2017/1/4), HOD/district/division eOffice implementation (11 Jun 2025, GAD/55/01/0002/2024), and district/division implementation (02 Jul 2025, same reference). These are metadata only until signed texts and annexures are obtained. Do not use them as proof of rollout completion.
+
+The same index lists an 08 Jul 2025 GAD letter GAD/2/0012/2024 referring to Parliamentary Affairs Department work-allocation rules published in the 19 Jun 2025 Extraordinary Gazette. Treat this as a separate department-specific instrument, not a State-wide Business (Allocation) Rules Schedule amendment until primary text proves otherwise.
