@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -130,6 +130,17 @@ def main():
                 if item.get("local_deployment_verification")!="not_verified": ERRORS.append(f"process_surface_observations[{i}]: local deployment must remain unverified")
                 if not item.get("manual_source_ids") or not item.get("manual_claim_ids"): ERRORS.append(f"process_surface_observations[{i}]: extracted workflow must point to manual source and claim")
                 if item.get("candidate_status")!="research_candidate_only": ERRORS.append(f"process_surface_observations[{i}]: catalogue topics are not verified workflow opportunities")
+        elif name=="opportunity_hypotheses":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["hypothesis_id","district_candidate_id","title","problem_hypothesis","evidence_basis","evidence_ids","source_ids","process_ids","verification_status","workflow_gap_confirmed","status","solution_options","preferred_first_test","human_control","data_requirements","candidate_metrics","benefit_and_cost_status","duplicate_check_required","procurement_route","rejection_conditions","no_auto_decisions"],f"opportunity_hypotheses[{i}]")
+                if item.get("hypothesis_id") in seen: ERRORS.append(f"opportunity_hypotheses[{i}]: duplicate hypothesis_id")
+                seen.add(item.get("hypothesis_id"))
+                if item.get("status")!="discovery_hypothesis_only": ERRORS.append(f"opportunity_hypotheses[{i}]: must remain discovery_hypothesis_only")
+                if item.get("verification_status")!="not_verified" or item.get("workflow_gap_confirmed") is not False: ERRORS.append(f"opportunity_hypotheses[{i}]: do not claim a confirmed workflow gap")
+                if item.get("benefit_and_cost_status")!="not_calculated_baseline_missing": ERRORS.append(f"opportunity_hypotheses[{i}]: do not claim benefit/cost without baseline")
+                if item.get("no_auto_decisions") is not True or item.get("duplicate_check_required") is not True: ERRORS.append(f"opportunity_hypotheses[{i}]: human-control and duplication guardrails required")
+                if not isinstance(item.get("solution_options"),list) or not item.get("solution_options"): ERRORS.append(f"opportunity_hypotheses[{i}]: at least one solution alternative required")
         elif name=="process_role_responsibility_map":
             seen=set()
             for i,item in enumerate(value):
@@ -273,7 +284,26 @@ def main():
     if not any(x.get("flag_id")=="DQ-INDORE-EOFFICE-PENDENCY-STATE-SEMANTICS" for x in unit_flags): ERRORS.append("parked-file pendency KPI caveat must remain flagged")
     summary=load("indore_admin_pilot_summary")
     if not isinstance(summary,dict) or summary.get("data_quality",{}).get("confirmed_current_tehsil_count") is not None: ERRORS.append("Indore pilot summary must not invent a current tehsil count")
+    hypotheses=load("opportunity_hypotheses") or []
+    if len(hypotheses)!=5: ERRORS.append("expected five Indore eOffice discovery hypotheses")
+    known_source_ids={x.get("source_id") for x in (load("sources") or [])}
+    known_claim_ids={x.get("claim_id") for x in (load("evidence_claims") or [])}
+    known_process_ids={x.get("process_observation_id") for x in (load("process_surface_observations") or [])}
+    for i,item in enumerate(hypotheses):
+        if any(x not in known_source_ids for x in item.get("source_ids",[])): ERRORS.append(f"opportunity_hypotheses[{i}]: missing source reference")
+        if any(x not in known_claim_ids for x in item.get("evidence_ids",[])): ERRORS.append(f"opportunity_hypotheses[{i}]: missing evidence claim reference")
+        if any(x not in known_process_ids for x in item.get("process_ids",[])): ERRORS.append(f"opportunity_hypotheses[{i}]: missing process reference")
+    summary=load("indore_admin_pilot_summary")
+    if not isinstance(summary,dict): ERRORS.append("indore_admin_pilot_summary.json must be an object")
+    else:
+        if summary.get("opportunity_hypothesis_count")!=5: ERRORS.append("Indore summary must report five discovery hypotheses")
+        if summary.get("approved_opportunity_count")!=0: ERRORS.append("no hypothesis has been approved as a verified opportunity")
+        if summary.get("confirmed_workflow_gap_count")!=0: ERRORS.append("no workflow gap has been confirmed yet")
+        if summary.get("hypotheses_are_discovery_only") is not True: ERRORS.append("Indore hypotheses must remain discovery-only")
+    igod_disclaimer=next((x for x in (load("evidence_claims") or []) if x.get("claim_id")=="CLM-IGOD-DIRECTORY-SCOPE-DISCLAIMER-2026"),None)
+    if not igod_disclaimer or "not be construed as a statement of law" not in igod_disclaimer.get("claim_text",""): ERRORS.append("IGOD non-legal-use disclaimer must remain in evidence register")
     nav_summary=load("navigation_crosswalk_summary")
+
     if not isinstance(nav_summary,dict): ERRORS.append("navigation_crosswalk_summary.json must be an object")
     else:
         if nav_summary.get("observed_link_count") != 47: ERRORS.append("navigation crosswalk expected 47 observed MP portal links")

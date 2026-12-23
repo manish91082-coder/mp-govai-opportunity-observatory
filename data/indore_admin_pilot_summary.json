@@ -13,7 +13,7 @@
     "confirmed_subdivision_count": 10,
     "confirmed_block_count": null,
     "lgd_codes_captured": 0,
-    "open_flags": 5
+    "open_flags": 9
   },
   "source_snapshots": {
     "tehsil_page_last_updated": "2020-03-22",
@@ -30,7 +30,7 @@
     "Historical eFile manual documents Parked files are excluded from File Pendency; any current dashboard/KPI must verify whether parked states are included separately."
   ],
   "parent_linkage_rule": "No individual tehsil/subdivision/block-to-LGD code or tehsil-block parentage is asserted until LGD codes and Revenue/Panchayat records are obtained.",
-  "next_step": "Obtain current eOffice production version, actual Indore role/permission matrix, state-approved SOP, and authorised non-personal aggregate counts for active/parked/closed/reopened/RMS files; verify current IT procurement baseline before any DPR.",
+  "next_step": "Verify current Indore eOffice production version, role matrix and lifecycle-state aggregates; then accept/reject each of five discovery hypotheses using measured baseline, native capability/duplication check, security and procurement gates. No opportunity or savings claim is yet approved.",
   "process_surface_research_candidates": 9,
   "manual_content_reviewed": true,
   "current_process_volumes_verified": false,
@@ -39,5 +39,9 @@
   "open_flags": 9,
   "implementation_prerequisite_count": 19,
   "eoffice_product_suite_reference_modules": 7,
-  "pendency_kpi_risk_flagged": true
+  "pendency_kpi_risk_flagged": true,
+  "opportunity_hypothesis_count": 5,
+  "approved_opportunity_count": 0,
+  "confirmed_workflow_gap_count": 0,
+  "hypotheses_are_discovery_only": true
 }

@@ -125,6 +125,13 @@
     const suiteModules = arr("eoffice_product_suite_reference");
     $("#eoffice-product-suite-table").innerHTML = suiteModules.map(x => "<tr><td>"+esc(x.module)+"</td><td>"+esc(x.description)+"</td><td>"+esc(x.deployment_status_indore)+"</td><td>"+esc(x.deployment_status_statewide)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     $("#eoffice-pendency-kpi-warning").textContent = "Historical eFile manual states parked files do not appear in File Pendency. Until current report semantics are verified, keep active, parked, closed, reopened and RMS/Record Room states separate. Do not publish a single total pendency number from the active inbox alone.";
+    const hypotheses = arr("opportunity_hypotheses");
+    const hypothesisSummary = data().indore_admin_pilot_summary || {};
+    $("#opportunity-hypothesis-summary").innerHTML = [
+      metric("Discovery hypotheses", hypotheses.length, "Evidence-linked; not confirmed gaps"),
+      metric("Approved opportunities", hypothesisSummary.approved_opportunity_count ?? 0, "No approvals or savings claimed")
+    ].join("");
+    $("#opportunity-hypothesis-table").innerHTML = hypotheses.map(x => "<tr><td><strong>"+esc(x.title)+"</strong><details><summary>View problem hypothesis, controls and rejection gates</summary><p>"+esc(x.problem_hypothesis)+"</p><p><strong>Existing capability:</strong> "+esc(x.current_system_capability)+"</p><p><strong>Human control:</strong> "+esc(x.human_control)+"</p><p><strong>Metrics to baseline:</strong> "+esc((x.candidate_metrics || []).join(" · "))+"</p><p><strong>Data needed:</strong> "+esc((x.data_requirements || []).join(" · "))+"</p><p><strong>Reject when:</strong> "+esc((x.rejection_conditions || []).join(" · "))+"</p><p><strong>Evidence claims:</strong> "+esc((x.evidence_ids || []).join(" · "))+"</p></details></td><td>"+esc(x.status)+"<br>"+esc(x.verification_status)+"<br>Gap confirmed: no</td><td>"+esc(x.preferred_first_test)+"</td><td>"+esc((x.solution_options || []).map(y=>y.class+": "+y.approach).join(" | "))+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const audit = arr("igod_duplicate_audit")[0] || {};
     $("#igod-duplicate-audit-summary").innerHTML = [
       metric(state.lang === "hi" ? "Normalized exact duplicates" : "Normalized exact duplicates", audit.exact_normalized_duplicate_group_count ?? "—", state.lang === "hi" ? "पहली exact-name जाँच; कानूनी de-duplication नहीं" : "First-pass exact-name check; not legal deduplication"),

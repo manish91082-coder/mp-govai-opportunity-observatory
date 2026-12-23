@@ -120,3 +120,36 @@ The historical eFile manual provides more than receipt and movement flows: Inbox
 Key metric rule: historical manual says Parked files do not appear in File Pendency. A production dashboard must separate active, parked, closed, reopened, and RMS/Record Room records. Current Indore implementation and reporting behaviour must be verified.
 
 Historical checklist responsibilities and prerequisites are recorded as 8 role responsibility observations and 19 readiness requirements. Generic eOffice suite modules (eFile, eLeave, eServiceBook/PIMS, SPARROW/IPR, eTour, KMS, CAMS) are references only, not deployment proof. Legacy hardware specifications must not be used as current procurement requirements.
+
+
+## Evidence-linked opportunity hypotheses and IGOD source limitation — 23 December 2026
+
+### Five Indore eOffice discovery hypotheses
+The Observatory now carries five research hypotheses, all linked to historical eOffice manuals and the nine documented process surfaces:
+1. Incoming receipt metadata quality and routing assistance.
+2. Physical-file digitisation quality assurance and migration reconciliation.
+3. Complete lifecycle/pendency visibility, explicitly separating active, parked, closed, reopened and RMS/Record Room states.
+4. Secure notesheet/draft preparation assistance with officer review and approval intact.
+5. Privileged action and bulk-closure audit visibility.
+
+All five are deliberately tagged discovery_hypothesis_only, verification_status not_verified and workflow_gap_confirmed=false. Their benefits/costs are not calculated because there is no authorised baseline. Each has evidence claims/source IDs/process IDs, existing eOffice capability notes, a preferred first test, alternatives, data requirements, candidate metrics, human-control boundaries, rejection conditions, duplication check and procurement route still not assessed. Approved opportunity count remains zero; no savings are claimed. These are not DPR recommendations.
+
+### Existing-system-first rule
+Before any new automation, verify whether the current eOffice version/configuration already meets the requirement. Start with process redesign, configuration and rules-based validation; use read-only BI only when authorised data proves a visibility gap. Use OCR/ML/GenAI only where a measured need remains and approved hosting/security/data access exists. File closure, approval, dispatch, role grants, privileged actions and official noting remain human/role-controlled.
+
+### IGOD disclaimer
+IGOD's own About/website policy describes it as a directory/discovery service and states the directory should not be construed as a statement of law or used for legal purposes; it advises verification with relevant government departments. Thus, IGOD is used for URL/discovery crosswalks only, not sole proof of a legal entity, statutory status, ownership, or parent/child hierarchy. GAD orders, Gazette, Acts/Rules and department confirmation remain the controlling evidence.
+
+
+## Evidence-linked opportunity hypothesis evaluation
+Five Indore eOffice discovery hypotheses are now visible: receipt metadata/routing, digitisation QA/migration, lifecycle/pendency analytics, draft assistance, and privileged-action audit visibility. All remain discovery_hypothesis_only; confirmed workflow gaps = 0, approved opportunities = 0, baseline benefit/cost = not calculated.
+
+Acceptance sequence per hypothesis:
+1. Confirm current production deployment/version and actual office coverage.
+2. Map current native eOffice feature, configuration, reports and access permissions; reject duplication.
+3. Obtain authorised non-personal baseline aggregates.
+4. Compare process redesign, configuration, rules-based automation and read-only BI before AI/agentic alternatives.
+5. Verify security, legal basis, records retention, role-based access, procurement path and human approval.
+6. Only then classify as verified opportunity and calculate cost/benefit with auditable assumptions.
+
+IGOD is a directory discovery tool, not a legal-entity proof source. Legal status/hierarchy must be confirmed with GAD, Gazette, Acts/Rules or direct department authorities.

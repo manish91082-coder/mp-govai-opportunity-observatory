@@ -186,3 +186,32 @@ The one-page linked requirements sheet lists i3-equivalent, 4GB RAM, 512GB stora
 4. Confirm contemporary NIC/MP infrastructure, scanner, security and procurement requirements; do not copy the 2019/2021-linked minimum specifications into a DPR.
 5. Finish the remaining 10 IGOD Others directory labels (40 parent results; 30 named rows captured in this version) and retain each source label/URL.
 6. Only after current SOP and aggregate volumes are available, calculate process baselines and compare automation alternatives; do not yet claim savings or a sanctioned AI opportunity.
+
+
+## Evidence-linked opportunity hypotheses and IGOD source limitation — 23 December 2026
+
+### Five Indore eOffice discovery hypotheses
+The Observatory now carries five research hypotheses, all linked to historical eOffice manuals and the nine documented process surfaces:
+1. Incoming receipt metadata quality and routing assistance.
+2. Physical-file digitisation quality assurance and migration reconciliation.
+3. Complete lifecycle/pendency visibility, explicitly separating active, parked, closed, reopened and RMS/Record Room states.
+4. Secure notesheet/draft preparation assistance with officer review and approval intact.
+5. Privileged action and bulk-closure audit visibility.
+
+All five are deliberately tagged discovery_hypothesis_only, verification_status not_verified and workflow_gap_confirmed=false. Their benefits/costs are not calculated because there is no authorised baseline. Each has evidence claims/source IDs/process IDs, existing eOffice capability notes, a preferred first test, alternatives, data requirements, candidate metrics, human-control boundaries, rejection conditions, duplication check and procurement route still not assessed. Approved opportunity count remains zero; no savings are claimed. These are not DPR recommendations.
+
+### Existing-system-first rule
+Before any new automation, verify whether the current eOffice version/configuration already meets the requirement. Start with process redesign, configuration and rules-based validation; use read-only BI only when authorised data proves a visibility gap. Use OCR/ML/GenAI only where a measured need remains and approved hosting/security/data access exists. File closure, approval, dispatch, role grants, privileged actions and official noting remain human/role-controlled.
+
+### IGOD disclaimer
+IGOD's own About/website policy describes it as a directory/discovery service and states the directory should not be construed as a statement of law or used for legal purposes; it advises verification with relevant government departments. Thus, IGOD is used for URL/discovery crosswalks only, not sole proof of a legal entity, statutory status, ownership, or parent/child hierarchy. GAD orders, Gazette, Acts/Rules and department confirmation remain the controlling evidence.
+
+
+## Exact next execution point after the discovery-hypothesis layer
+1. Verify current Indore eOffice production version, covered offices, module enablement and system owner from current official evidence.
+2. Obtain the current role/permission matrix and approved SOP for receipt, send-back, park/unpark, bulk close, reopen, RMS, physical conversion and privileged actions.
+3. Obtain authorised, non-personal aggregate lifecycle state counts and timestamps (active, parked, closed, reopen-pending, RMS, conversion draft/completed). Keep mutually exclusive as-of state and event history distinct.
+4. Test native eOffice MIS/configuration against the five hypotheses; reject any hypothesis already met by native capability.
+5. Obtain baseline volumes, time, error, return and ageing aggregates before ROI calculations.
+6. Keep all five hypotheses discovery-only until evidence and governance gates are passed.
+7. Continue IGOD Others remaining ten names (40 results total, 30 captured) and use IGOD only as discovery evidence; verify legal status from GAD/department/Gazette sources.

@@ -225,6 +225,39 @@ class StructureTests(unittest.TestCase):
         self.assertEqual({x["module"] for x in rows},{"eFile","eLeave","eServiceBook / PIMS","SPARROW / IPR","eTour","KMS","CAMS"})
         self.assertTrue(all(x["deployment_status_indore"]=="not_verified" for x in rows))
         self.assertTrue(all(x["deployment_status_statewide"]=="not_verified" for x in rows))
+    def test_indore_opportunity_hypotheses_remain_discovery_only(self):
+        rows=load("opportunity_hypotheses.json")
+        self.assertEqual(len(rows),5)
+        self.assertTrue(all(x["status"]=="discovery_hypothesis_only" for x in rows))
+        self.assertTrue(all(x["verification_status"]=="not_verified" for x in rows))
+        self.assertTrue(all(x["workflow_gap_confirmed"] is False for x in rows))
+        self.assertTrue(all(x["benefit_and_cost_status"]=="not_calculated_baseline_missing" for x in rows))
+    def test_indore_opportunity_hypotheses_have_resolved_process_source_and_claim_refs(self):
+        rows=load("opportunity_hypotheses.json")
+        source_ids={x["source_id"] for x in load("sources.json")}
+        claim_ids={x["claim_id"] for x in load("evidence_claims.json")}
+        process_ids={x["process_observation_id"] for x in load("process_surface_observations.json")}
+        self.assertTrue(all(set(x["source_ids"]).issubset(source_ids) for x in rows))
+        self.assertTrue(all(set(x["evidence_ids"]).issubset(claim_ids) for x in rows))
+        self.assertTrue(all(set(x["process_ids"]).issubset(process_ids) for x in rows))
+    def test_indore_hypotheses_preserve_human_control_and_no_automatic_decisions(self):
+        rows=load("opportunity_hypotheses.json")
+        self.assertTrue(all(x["no_auto_decisions"] is True for x in rows))
+        self.assertTrue(all(x["duplicate_check_required"] is True for x in rows))
+        self.assertTrue(all(x["human_control"] for x in rows))
+        self.assertTrue(all(x["rejection_conditions"] for x in rows))
+    def test_igod_directory_is_not_legal_entity_proof(self):
+        claim=next(x for x in load("evidence_claims.json") if x["claim_id"]=="CLM-IGOD-DIRECTORY-SCOPE-DISCLAIMER-2026")
+        self.assertIn("not be construed as a statement of law",claim["claim_text"])
+        self.assertIn("verify with the relevant government departments",claim["claim_text"])
+        source=next(x for x in load("sources.json") if x["source_id"]=="SRC-IGOD-ABOUT-DIRECTORY")
+        self.assertEqual(source["enabled"],False)
+    def test_indore_hypotheses_summary_does_not_claim_approved_opportunities(self):
+        summary=load("indore_admin_pilot_summary.json")
+        self.assertEqual(summary["opportunity_hypothesis_count"],5)
+        self.assertEqual(summary["approved_opportunity_count"],0)
+        self.assertEqual(summary["confirmed_workflow_gap_count"],0)
+        self.assertTrue(summary["hypotheses_are_discovery_only"])
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)

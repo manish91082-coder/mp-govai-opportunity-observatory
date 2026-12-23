@@ -131,3 +131,43 @@ The 2019-linked presentation describes eFile, eLeave, eServiceBook/PIMS, SPARROW
 ### Legacy technical specifications
 The one-page linked requirements sheet lists i3-equivalent, 4GB RAM, 512GB storage, 4Mbps, Windows 8.1+, and section-level ADF scanners at 30–50 pages/minute and 100–600 dpi. It is retained only as a historical document snapshot. It must not be used as a current procurement/security baseline without confirmation from NIC and MP State IT authorities.
 
+
+
+## Evidence-linked opportunity hypotheses and IGOD source limitation — 23 December 2026
+
+### Five Indore eOffice discovery hypotheses
+The Observatory now carries five research hypotheses, all linked to historical eOffice manuals and the nine documented process surfaces:
+1. Incoming receipt metadata quality and routing assistance.
+2. Physical-file digitisation quality assurance and migration reconciliation.
+3. Complete lifecycle/pendency visibility, explicitly separating active, parked, closed, reopened and RMS/Record Room states.
+4. Secure notesheet/draft preparation assistance with officer review and approval intact.
+5. Privileged action and bulk-closure audit visibility.
+
+All five are deliberately tagged discovery_hypothesis_only, verification_status not_verified and workflow_gap_confirmed=false. Their benefits/costs are not calculated because there is no authorised baseline. Each has evidence claims/source IDs/process IDs, existing eOffice capability notes, a preferred first test, alternatives, data requirements, candidate metrics, human-control boundaries, rejection conditions, duplication check and procurement route still not assessed. Approved opportunity count remains zero; no savings are claimed. These are not DPR recommendations.
+
+### Existing-system-first rule
+Before any new automation, verify whether the current eOffice version/configuration already meets the requirement. Start with process redesign, configuration and rules-based validation; use read-only BI only when authorised data proves a visibility gap. Use OCR/ML/GenAI only where a measured need remains and approved hosting/security/data access exists. File closure, approval, dispatch, role grants, privileged actions and official noting remain human/role-controlled.
+
+### IGOD disclaimer
+IGOD's own About/website policy describes it as a directory/discovery service and states the directory should not be construed as a statement of law or used for legal purposes; it advises verification with relevant government departments. Thus, IGOD is used for URL/discovery crosswalks only, not sole proof of a legal entity, statutory status, ownership, or parent/child hierarchy. GAD orders, Gazette, Acts/Rules and department confirmation remain the controlling evidence.
+
+
+
+## Evidence-linked opportunity hypotheses and IGOD source limitation — 23 December 2026
+
+### Five Indore eOffice discovery hypotheses
+The Observatory now carries five research hypotheses, all linked to historical eOffice manuals and the nine documented process surfaces:
+1. Incoming receipt metadata quality and routing assistance.
+2. Physical-file digitisation quality assurance and migration reconciliation.
+3. Complete lifecycle/pendency visibility, explicitly separating active, parked, closed, reopened and RMS/Record Room states.
+4. Secure notesheet/draft preparation assistance with officer review and approval intact.
+5. Privileged action and bulk-closure audit visibility.
+
+All five are deliberately tagged discovery_hypothesis_only, verification_status not_verified and workflow_gap_confirmed=false. Their benefits/costs are not calculated because there is no authorised baseline. Each has evidence claims/source IDs/process IDs, existing eOffice capability notes, a preferred first test, alternatives, data requirements, candidate metrics, human-control boundaries, rejection conditions, duplication check and procurement route still not assessed. Approved opportunity count remains zero; no savings are claimed. These are not DPR recommendations.
+
+### Existing-system-first rule
+Before any new automation, verify whether the current eOffice version/configuration already meets the requirement. Start with process redesign, configuration and rules-based validation; use read-only BI only when authorised data proves a visibility gap. Use OCR/ML/GenAI only where a measured need remains and approved hosting/security/data access exists. File closure, approval, dispatch, role grants, privileged actions and official noting remain human/role-controlled.
+
+### IGOD disclaimer
+IGOD's own About/website policy describes it as a directory/discovery service and states the directory should not be construed as a statement of law or used for legal purposes; it advises verification with relevant government departments. Thus, IGOD is used for URL/discovery crosswalks only, not sole proof of a legal entity, statutory status, ownership, or parent/child hierarchy. GAD orders, Gazette, Acts/Rules and department confirmation remain the controlling evidence.
+

@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence-linked opportunity discovery hypothesis",
+  "type": "object",
+  "required": [
+    "hypothesis_id",
+    "district_candidate_id",
+    "entity_scope",
+    "title",
+    "problem_hypothesis",
+    "evidence_basis",
+    "evidence_ids",
+    "source_ids",
+    "process_ids",
+    "current_system_capability",
+    "verification_status",
+    "workflow_gap_confirmed",
+    "status",
+    "solution_options",
+    "preferred_first_test",
+    "human_control",
+    "data_requirements",
+    "candidate_metrics",
+    "benefit_and_cost_status",
+    "duplicate_check_required",
+    "procurement_route",
+    "rejection_conditions",
+    "no_auto_decisions"
+  ],
+  "properties": {
+    "hypothesis_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "entity_scope": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "problem_hypothesis": {
+      "type": "string"
+    },
+    "evidence_basis": {
+      "type": "string"
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "process_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "current_system_capability": {
+      "type": "string"
+    },
+    "verification_status": {
+      "const": "not_verified"
+    },
+    "workflow_gap_confirmed": {
+      "const": false
+    },
+    "status": {
+      "const": "discovery_hypothesis_only"
+    },
+    "solution_options": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "minItems": 1
+    },
+    "preferred_first_test": {
+      "type": "string"
+    },
+    "human_control": {
+      "type": "string"
+    },
+    "data_requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "candidate_metrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "benefit_and_cost_status": {
+      "const": "not_calculated_baseline_missing"
+    },
+    "duplicate_check_required": {
+      "const": true
+    },
+    "procurement_route": {
+      "type": "string"
+    },
+    "rejection_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "no_auto_decisions": {
+      "const": true
+    }
+  },
+  "additionalProperties": true
+}

@@ -752,5 +752,18 @@
     "confidence": "high_for_manual_content",
     "scope_limit": "Current role grants and operational use unknown.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-IGOD-DIRECTORY-SCOPE-DISCLAIMER-2026",
+    "claim_text": "IGOD describes itself as a single-point directory of government websites at multiple levels and sectors, designed and maintained by NIC with content contributed by government organisations. Its own terms state that directory content should not be construed as a statement of law or used for legal purposes and advise users to verify with the relevant government departments. This project therefore uses IGOD for discovery and URL crosswalks, not as sole legal proof of entity existence, hierarchy or current statutory status.",
+    "publisher": "Integrated Government Online Directory / National Informatics Centre",
+    "source_url": "https://igod.gov.in/about_us",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_scope_and_disclaimer_observed",
+    "confidence": "high_for_published_site_policy",
+    "scope_limit": "Directory descriptions do not replace GAD orders, Gazette notifications, Acts/Rules or direct department confirmation.",
+    "review_required": true
   }
 ]

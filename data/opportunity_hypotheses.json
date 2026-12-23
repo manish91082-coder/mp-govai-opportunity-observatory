@@ -1,0 +1,383 @@
+[
+  {
+    "hypothesis_id": "HYP-INDORE-EOFFICE-RECEIPT-METADATA",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "entity_scope": "Indore District Administration (current office coverage not verified)",
+    "process_ids": [
+      "PROC-INDORE-EOFFICE-LETTER-PANJI",
+      "PROC-INDORE-EOFFICE-INBOX-TRIAGE"
+    ],
+    "title": "Incoming receipt metadata quality and routing assistance",
+    "problem_hypothesis": "Historical eOffice manual describes scanned receipt upload, mandatory diary metadata and Generate versus Generate & Send. A candidate bottleneck may exist in incomplete metadata, wrong file-head/recipient selection, duplicate receipts or manual re-entry; no actual defect or delay has yet been evidenced.",
+    "evidence_basis": "Historical Receipts manual documents the process and the existence of mandatory diary fields and routing actions.",
+    "evidence_ids": [
+      "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021",
+      "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021"
+    ],
+    "source_ids": [
+      "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF",
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
+    ],
+    "current_system_capability": "eOffice manuals already describe receipt diarisation, mandatory fields, receipt-number generation and recipient routing; any solution must first test whether current eOffice configuration already covers the need.",
+    "verification_status": "not_verified",
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "solution_options": [
+      {
+        "class": "process_redesign",
+        "approach": "review mandatory fields, file-head catalogue and responsibility matrix",
+        "sequence": 1
+      },
+      {
+        "class": "rules_based_validation",
+        "approach": "pre-submit completeness and format checks without changing authority",
+        "sequence": 2
+      },
+      {
+        "class": "BI_analytics",
+        "approach": "measure incomplete receipts, returns, duplicates and time-to-routing from authorised aggregates",
+        "sequence": 3
+      },
+      {
+        "class": "OCR_ML_assistance",
+        "approach": "suggest receipt metadata from scanned documents with human confirmation",
+        "sequence": 4
+      },
+      {
+        "class": "GenAI_assistance",
+        "approach": "optional summarisation/classification only inside an approved secure government environment",
+        "sequence": 5
+      }
+    ],
+    "preferred_first_test": "process_redesign_then_rules_based_validation",
+    "human_control": "A human diarising user confirms metadata and recipient; Generate & Send remains an explicit user action. No automatic sending or official classification.",
+    "data_requirements": [
+      "non-personal aggregate receipt counts",
+      "field completeness rates",
+      "duplicate/return counts",
+      "time from receipt to routing",
+      "current file-head list",
+      "current user/role matrix (role names only)"
+    ],
+    "candidate_metrics": [
+      "median receipt-to-diary time",
+      "mandatory-field error rate",
+      "Send Back rate",
+      "duplicate receipt rate",
+      "receipt-to-routing time"
+    ],
+    "benefit_and_cost_status": "not_calculated_baseline_missing",
+    "duplicate_check_required": true,
+    "procurement_route": "not_assessed",
+    "rejection_conditions": [
+      "current eOffice already meets the measured need",
+      "no material error/delay exists",
+      "authorised aggregate data cannot demonstrate a problem"
+    ],
+    "no_auto_decisions": true,
+    "notes": "Do not upload real government documents into a demo environment. The old manuals and local implementation status are not proof of current production workflow."
+  },
+  {
+    "hypothesis_id": "HYP-INDORE-EOFFICE-DIGITISATION-QA",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "entity_scope": "Indore District Administration physical-record digitisation (current activity not verified)",
+    "process_ids": [
+      "PROC-INDORE-EOFFICE-EFILE-RECEIPTS",
+      "PROC-INDORE-EOFFICE-DIGITISATION",
+      "PROC-INDORE-EOFFICE-PHYSICAL-CONVERSION"
+    ],
+    "title": "Physical-file digitisation quality assurance and migration reconciliation",
+    "problem_hypothesis": "Historical manuals describe manual page sequencing, separate notesheet/correspondence scans, PDF naming/folders, file migration, receipt-PDF prerequisite and Verify Details. A hypothesis is that migration may produce incomplete pages, missing attachments, wrong mapping or metadata gaps; none has yet been measured locally.",
+    "evidence_basis": "Digitisation migration and eFile conversion manuals document sequence, file separation, PDF naming, migration validation, and receipt-PDF dependency before conversion.",
+    "evidence_ids": [
+      "CLM-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-2021",
+      "CLM-INDORE-EOFFICE-PHYSICAL-CONVERSION-PART-VOLUME-2021"
+    ],
+    "source_ids": [
+      "SRC-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-PDF",
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
+    ],
+    "current_system_capability": "Manuals already describe migration and Verify Details. Confirm whether the current eOffice version has native validation or migration reports before proposing a separate tool.",
+    "verification_status": "not_verified",
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "solution_options": [
+      {
+        "class": "process_redesign",
+        "approach": "standardise scanning transition sheet, page sequence, naming and custody sign-off",
+        "sequence": 1
+      },
+      {
+        "class": "rules_based_validation",
+        "approach": "file/page count, folder map, receipt presence, metadata and checksum reconciliation",
+        "sequence": 2
+      },
+      {
+        "class": "OCR_document_AI",
+        "approach": "OCR, page classification and missing/duplicate page suggestions with human verification",
+        "sequence": 3
+      },
+      {
+        "class": "BI_analytics",
+        "approach": "migration batch progress, exception rate and rework reporting",
+        "sequence": 4
+      },
+      {
+        "class": "GenAI_assistance",
+        "approach": "optional summaries/index extraction only after secure data approval",
+        "sequence": 5
+      }
+    ],
+    "preferred_first_test": "process_redesign_then_rules_based_validation",
+    "human_control": "File Custodian/authorised user checks the physical-to-electronic mapping and approves migration. No automatic deletion, records disposition or finalisation.",
+    "data_requirements": [
+      "authorised non-personal batch counts",
+      "page/file counts",
+      "rework and exception counts",
+      "migration completion states",
+      "current retention and scanning standards",
+      "security-approved transfer mechanism"
+    ],
+    "candidate_metrics": [
+      "pages per batch",
+      "missing-page rate",
+      "metadata exception rate",
+      "migration rework rate",
+      "conversion cycle time"
+    ],
+    "benefit_and_cost_status": "not_calculated_baseline_missing",
+    "duplicate_check_required": true,
+    "procurement_route": "not_assessed",
+    "rejection_conditions": [
+      "current built-in migration checks already meet quality target",
+      "no material exception/rework exists",
+      "current SOP or retention policy prohibits proposed process"
+    ],
+    "no_auto_decisions": true,
+    "notes": "Legacy 150–200 dpi and FTP instructions must not be presumed current; validate current scanning/transfer standards with NIC/MP IT."
+  },
+  {
+    "hypothesis_id": "HYP-INDORE-EOFFICE-PENDENCY-ANALYTICS",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "entity_scope": "Indore District Administration eFile lifecycle (current production reports not obtained)",
+    "process_ids": [
+      "PROC-INDORE-EOFFICE-FILE-LIFECYCLE",
+      "PROC-INDORE-EOFFICE-BULK-CLOSING",
+      "PROC-INDORE-EOFFICE-FILE-MOVEMENT"
+    ],
+    "title": "Complete file lifecycle and pendency visibility",
+    "problem_hypothesis": "Historical manual says Parked files do not appear in File Pendency and describes distinct closed, reopening and RMS states. This creates a KPI-completeness risk if dashboard totals use only active pendency. Whether current Indore reporting already accounts for these states is unknown.",
+    "evidence_basis": "More Modules manual explicitly distinguishes Parked, Closed, reopening approval and RMS/Record Room states; Parked is stated to be excluded from file pendency.",
+    "evidence_ids": [
+      "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021",
+      "CLM-INDORE-EOFFICE-PARKED-PENDENCY-CONTROL",
+      "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021"
+    ],
+    "source_ids": [
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
+    ],
+    "current_system_capability": "eFile manuals document Park/Unpark, Closed/Role-based reopening and RMS inbox. Test whether current native MIS provides lifecycle-wide reporting before adding a new analytics layer.",
+    "verification_status": "not_verified",
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "solution_options": [
+      {
+        "class": "process_redesign",
+        "approach": "approve a common lifecycle-state definition and state transition ownership",
+        "sequence": 1
+      },
+      {
+        "class": "BI_analytics",
+        "approach": "reconcile active, parked, closed, pending reopen, RMS and physical-conversion states in a read-only dashboard",
+        "sequence": 2
+      },
+      {
+        "class": "rules_based_alerts",
+        "approach": "due-date reminders for parked files and ageing alerts for authorised queues",
+        "sequence": 3
+      },
+      {
+        "class": "anomaly_detection",
+        "approach": "detect unusual closure/reopen or state-transition patterns after baseline is available",
+        "sequence": 4
+      },
+      {
+        "class": "GenAI_assistance",
+        "approach": "not preferred for the core metric; natural-language explanation only after approved data access",
+        "sequence": 5
+      }
+    ],
+    "preferred_first_test": "process_redesign_then_read_only_BI",
+    "human_control": "Dashboard is read-only. Park/unpark, close, bulk close, reopening and RMS transfers remain within existing role-gated eOffice controls and human approval.",
+    "data_requirements": [
+      "authorised aggregate counts by lifecycle state",
+      "state transition timestamps",
+      "park due dates and reasons only if approved",
+      "closed/reopened/RMS counts",
+      "role-based report definitions",
+      "current native MIS field definitions"
+    ],
+    "candidate_metrics": [
+      "active pendency",
+      "parked inventory",
+      "overdue parked files",
+      "reopen rate",
+      "closure rate",
+      "RMS transfer count",
+      "unclassified state count"
+    ],
+    "benefit_and_cost_status": "not_calculated_baseline_missing",
+    "duplicate_check_required": true,
+    "procurement_route": "not_assessed",
+    "rejection_conditions": [
+      "current MIS already produces lifecycle-complete metrics",
+      "state-level aggregate extracts cannot be authorised",
+      "lifecycle states cannot be reconciled with a stable key"
+    ],
+    "no_auto_decisions": true,
+    "notes": "Do not sum lifecycle states blindly if the same file appears in multiple queues; define a mutually exclusive as-of status and event history first."
+  },
+  {
+    "hypothesis_id": "HYP-INDORE-EOFFICE-DRAFT-ASSISTANCE",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "entity_scope": "Indore eFile notesheet/draft workflows (current local use unverified)",
+    "process_ids": [
+      "PROC-INDORE-EOFFICE-DIGITISATION",
+      "PROC-INDORE-EOFFICE-FILE-MOVEMENT"
+    ],
+    "title": "Secure notesheet and draft preparation assistance",
+    "problem_hypothesis": "Historical eFile manual describes Green/Yellow Notes, references, draft creation, preview/edit/approval and conversion to non-editable PDF. A possible staff-support use case is approved-template retrieval, document summarisation and completeness checking; actual writing time, rework or knowledge-search pain has not been measured.",
+    "evidence_basis": "eFile process manual describes noting, reference, draft, preview/edit/approval and post-approval PDF conversion.",
+    "evidence_ids": [
+      "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021",
+      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021"
+    ],
+    "source_ids": [
+      "SRC-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-PDF",
+      "SRC-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-PDF"
+    ],
+    "current_system_capability": "eOffice already supports note and draft functions. Proposed assistance must not replace its approval process or create an unapproved alternative record system.",
+    "verification_status": "not_verified",
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "solution_options": [
+      {
+        "class": "process_redesign",
+        "approach": "standardise current approved templates and reference conventions",
+        "sequence": 1
+      },
+      {
+        "class": "search_and_retrieval",
+        "approach": "secure retrieval of approved circulars, formats and prior authorised templates",
+        "sequence": 2
+      },
+      {
+        "class": "GenAI_assistance",
+        "approach": "draft outline or summary with source links inside approved government environment",
+        "sequence": 3
+      },
+      {
+        "class": "rules_based_validation",
+        "approach": "check mandatory sections, references, enclosures and format rules",
+        "sequence": 4
+      }
+    ],
+    "preferred_first_test": "secure_search_and_retrieval_then_template_validation",
+    "human_control": "Officer writes/reviews/approves. AI must not create Yellow/Green notes in production, sign, approve, dispatch or convert the official draft without explicit authorised user action.",
+    "data_requirements": [
+      "approved template set",
+      "approved policy/circular corpus",
+      "redacted sample workflow for testing",
+      "document classification/access rules",
+      "current retention and approval matrix"
+    ],
+    "candidate_metrics": [
+      "time to locate approved precedent",
+      "draft rework rate",
+      "missing-reference rate",
+      "time from draft to approval"
+    ],
+    "benefit_and_cost_status": "not_calculated_baseline_missing",
+    "duplicate_check_required": true,
+    "procurement_route": "not_assessed",
+    "rejection_conditions": [
+      "eOffice native templates/search already solve the problem",
+      "no verified user pain point",
+      "government data cannot be hosted or processed in an approved environment"
+    ],
+    "no_auto_decisions": true,
+    "notes": "High confidentiality risk. No real file contents or employee data may be sent to public LLMs or the public research observatory."
+  },
+  {
+    "hypothesis_id": "HYP-INDORE-EOFFICE-PRIVILEGED-ACTION-AUDIT",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "entity_scope": "Indore eFile role-gated/privileged actions (current configuration unverified)",
+    "process_ids": [
+      "PROC-INDORE-EOFFICE-BULK-CLOSING",
+      "PROC-INDORE-EOFFICE-PRIVILEGED-ACTION"
+    ],
+    "title": "Privileged action and bulk-closure audit visibility",
+    "problem_hypothesis": "Historical manual describes role-based bulk closing, competent-authority approval and privileged initiated actions with details/close remarks. A candidate governance need is to monitor role assignments, approval completeness and unusual state transitions; no control failure is currently evidenced.",
+    "evidence_basis": "More Modules manual describes privileged actions, action details, closure remarks and role-based bulk closing up to 50 files with superior/competent authority approval.",
+    "evidence_ids": [
+      "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021",
+      "CLM-INDORE-EOFFICE-PRIVILEGED-INITIATED-ACTION-2021"
+    ],
+    "source_ids": [
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
+    ],
+    "current_system_capability": "eOffice manuals describe role-gated actions. Confirm current audit logs, access control and native admin reports before considering an additional tool.",
+    "verification_status": "not_verified",
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "solution_options": [
+      {
+        "class": "access_control_review",
+        "approach": "periodic review of role grants, privileged accounts and segregation-of-duties",
+        "sequence": 1
+      },
+      {
+        "class": "rules_based_audit",
+        "approach": "flag missing approval/remarks or out-of-policy bulk closure in read-only audit logs",
+        "sequence": 2
+      },
+      {
+        "class": "BI_analytics",
+        "approach": "privileged action ageing, closure and reopen dashboard",
+        "sequence": 3
+      },
+      {
+        "class": "anomaly_detection",
+        "approach": "detect atypical patterns only after a governed baseline and false-positive review",
+        "sequence": 4
+      }
+    ],
+    "preferred_first_test": "access_control_review_then_rules_based_audit",
+    "human_control": "No automated role grant, revoke, close, approve or privileged process initiation. Findings route to authorised human audit/IT security roles.",
+    "data_requirements": [
+      "current role matrix",
+      "approved delegation orders",
+      "read-only audit logs",
+      "bulk-close approval events",
+      "privileged action history",
+      "MFA and access review status"
+    ],
+    "candidate_metrics": [
+      "privileged role count",
+      "unreviewed privilege age",
+      "approval completeness rate",
+      "bulk-close exceptions",
+      "reopen-after-close rate"
+    ],
+    "benefit_and_cost_status": "not_calculated_baseline_missing",
+    "duplicate_check_required": true,
+    "procurement_route": "not_assessed",
+    "rejection_conditions": [
+      "current role/audit reports already provide the required oversight",
+      "no authorised log access",
+      "current delegated authority or legal framework not clarified"
+    ],
+    "no_auto_decisions": true,
+    "notes": "Do not use anomaly scores as misconduct findings. Require human investigation, contextual review and due process."
+  }
+]

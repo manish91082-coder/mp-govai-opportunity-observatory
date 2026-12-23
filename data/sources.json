@@ -838,5 +838,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
     "notes": "Historical manual linked by Indore eOffice page last updated 13 Jan 2022. Demonstrates documented product workflows only; not current local deployment, policy or actual staff adoption."
+  },
+  {
+    "source_id": "SRC-IGOD-ABOUT-DIRECTORY",
+    "publisher": "Integrated Government Online Directory / National Informatics Centre",
+    "title": "About IGOD Directory — scope, purpose and legal-use disclaimer",
+    "url": "https://igod.gov.in/about_us",
+    "host": "igod.gov.in",
+    "source_type": "official_directory_scope_and_disclaimer",
+    "scope": "IGOD states it is a single point source for Government websites across levels/sectors, developed and maintained by NIC; content is a collaborative effort from government organisations. The site expressly says the directory must not be construed as a statement of law or used for legal purposes and advises verification with relevant government departments.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Directory evidence supports discovery and website crosswalks, not legal status, sanctioned hierarchy or current controlling authority. Primary GAD/department/Gazette instruments remain necessary."
   }
 ]
