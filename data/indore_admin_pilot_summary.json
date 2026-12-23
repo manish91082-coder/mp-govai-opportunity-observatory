@@ -13,7 +13,7 @@
     "confirmed_subdivision_count": 10,
     "confirmed_block_count": null,
     "lgd_codes_captured": 0,
-    "open_flags": 9
+    "open_flags": 12
   },
   "source_snapshots": {
     "tehsil_page_last_updated": "2020-03-22",
@@ -30,7 +30,7 @@
     "Historical eFile manual documents Parked files are excluded from File Pendency; any current dashboard/KPI must verify whether parked states are included separately."
   ],
   "parent_linkage_rule": "No individual tehsil/subdivision/block-to-LGD code or tehsil-block parentage is asserted until LGD codes and Revenue/Panchayat records are obtained.",
-  "next_step": "Use the 23 Feb 2026 Assembly eOffice/KMS/SPARROW coverage snapshot as a dated baseline only; retrieve the original 9/16 Jan 2025 eOffice circulars and current Indore eOffice production/version/office coverage plus authorised role matrix and lifecycle-state aggregates before validating any opportunity.",
+  "next_step": "Obtain original signed 9 Jan and 16 Jan 2025 GAD orders and official post-go-live Indore eOffice confirmation/current version/office coverage/role matrix/aggregate lifecycle reports. Design AI only as human-reviewed assistance under the 14 Feb 2025 DSC/eSign and non-Blank-Note mandate.",
   "process_surface_research_candidates": 9,
   "manual_content_reviewed": true,
   "current_process_volumes_verified": false,
@@ -47,5 +47,8 @@
   "statewide_system_coverage_snapshot_date": "2026-02-23",
   "statewide_system_coverage_observation_count": 3,
   "current_indore_eoffice_specific_users": null,
-  "statewide_eoffice_coverage_source_status": "uncorrected_assembly_transcript_ministerial_statement"
+  "statewide_eoffice_coverage_source_status": "uncorrected_assembly_transcript_ministerial_statement",
+  "statewide_policy_control_observations": 4,
+  "local_rollout_preparation_observations": 1,
+  "current_indore_rollout_status": "secondary_preparation_reported_official_post_go_live_verification_pending"
 }

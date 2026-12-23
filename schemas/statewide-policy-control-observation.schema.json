@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Statewide eOffice policy control observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "observation_type",
+    "issuer",
+    "document_number",
+    "issued_on",
+    "scope",
+    "directive_summary",
+    "source_id",
+    "claim_ids",
+    "evidence_grade",
+    "reviewed_at"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "observation_type": {
+      "type": "string"
+    },
+    "issuer": {
+      "type": "string"
+    },
+    "document_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "issued_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "directive_summary": {
+      "type": "string"
+    },
+    "control_requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "signature_routes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_dates": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "human_approval_required": {
+      "type": "boolean"
+    },
+    "ai_signing_allowed": {
+      "type": "boolean"
+    },
+    "ai_approval_allowed": {
+      "type": "boolean"
+    },
+    "ai_dispatch_allowed": {
+      "type": "boolean"
+    },
+    "current_compliance_status": {
+      "type": "string"
+    },
+    "implementation_status": {
+      "type": "string"
+    },
+    "reported_training_count": {
+      "type": "integer"
+    },
+    "current_dec_2026_status": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "data_protection_rule": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

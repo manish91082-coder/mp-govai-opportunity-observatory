@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -130,6 +130,17 @@ def main():
                 if item.get("local_deployment_verification")!="not_verified": ERRORS.append(f"process_surface_observations[{i}]: local deployment must remain unverified")
                 if not item.get("manual_source_ids") or not item.get("manual_claim_ids"): ERRORS.append(f"process_surface_observations[{i}]: extracted workflow must point to manual source and claim")
                 if item.get("candidate_status")!="research_candidate_only": ERRORS.append(f"process_surface_observations[{i}]: catalogue topics are not verified workflow opportunities")
+        elif name=="statewide_policy_control_observations":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["observation_id","observation_type","issuer","document_number","issued_on","scope","directive_summary","source_id","claim_ids","evidence_grade","reviewed_at"],f"statewide_policy_control_observations[{i}]")
+                if item.get("observation_id") in seen: ERRORS.append(f"statewide_policy_control_observations[{i}]: duplicate observation id")
+                seen.add(item.get("observation_id"))
+                if item.get("current_compliance_status") not in (None,"not_verified") and item.get("implementation_status") not in ("not_verified","content_not_retrieved","secondary_report_only_planned_go_live_not_verified"): ERRORS.append(f"statewide_policy_control_observations[{i}]: do not infer current implementation from order/report")
+                if item.get("observation_id")=="POL-MP-EOFFICE-ESIGN-2025-02-14":
+                    if item.get("human_approval_required") is not True or item.get("ai_signing_allowed") is not False or item.get("ai_approval_allowed") is not False or item.get("ai_dispatch_allowed") is not False: ERRORS.append("GAD eSign control must prohibit AI signing/approval/dispatch and require human approval")
+                    if "Blank Note" not in " ".join(item.get("control_requirements",[])): ERRORS.append("GAD eSign control must preserve Blank Note prohibition")
+                    if "Aadhaar" not in item.get("data_protection_rule","") or "OTP" not in item.get("data_protection_rule",""): ERRORS.append("GAD eSign privacy rule must prohibit Aadhaar/OTP ingestion")
         elif name=="system_coverage_observations":
             seen=set()
             for i,item in enumerate(value):
@@ -256,7 +267,7 @@ def main():
     if len(name_crosswalk)!=10: ERRORS.append("Indore name-only tehsil/subdivision crosswalk must contain 10 candidates")
     if any(x.get("parent_link_created") is not False for x in name_crosswalk): ERRORS.append("Indore name match candidates must not create parent/equivalence links")
     unit_flags=load("administrative_unit_data_quality_flags") or []
-    if len(unit_flags)!=9: ERRORS.append("Indore pilot must keep nine explicit source-quality flags")
+    if len(unit_flags)!=12: ERRORS.append("Indore pilot must keep twelve explicit source-quality flags")
     if not any(x.get("flag_id")=="DQ-INDORE-TEHSIL-COUNT-CONFLICT" for x in unit_flags): ERRORS.append("Indore tehsil count conflict must remain flagged")
     lgd_sources=[x for x in (load("sources") or []) if x.get("source_id")=="SRC-LGD-MAIN"]
     if len(lgd_sources)!=1 or lgd_sources[0].get("enabled") is not False: ERRORS.append("LGD source must be registered and remain manual/disabled pending access review")
@@ -292,6 +303,17 @@ def main():
     if not any(x.get("flag_id")=="DQ-INDORE-EOFFICE-PENDENCY-STATE-SEMANTICS" for x in unit_flags): ERRORS.append("parked-file pendency KPI caveat must remain flagged")
     summary=load("indore_admin_pilot_summary")
     if not isinstance(summary,dict) or summary.get("data_quality",{}).get("confirmed_current_tehsil_count") is not None: ERRORS.append("Indore pilot summary must not invent a current tehsil count")
+    policy_controls=load("statewide_policy_control_observations") or []
+    if len(policy_controls)!=4: ERRORS.append("expected four GAD/Indore eOffice rollout and signature policy observations")
+    known_sources={x.get("source_id") for x in (load("sources") or [])}
+    known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
+    for i,item in enumerate(policy_controls):
+        if item.get("source_id") not in known_sources: ERRORS.append(f"statewide_policy_control_observations[{i}]: source reference missing")
+        if any(c not in known_claims for c in item.get("claim_ids",[])): ERRORS.append(f"statewide_policy_control_observations[{i}]: evidence claim reference missing")
+    esign=next((x for x in policy_controls if x.get("observation_id")=="POL-MP-EOFFICE-ESIGN-2025-02-14"),None)
+    if not esign or esign.get("current_compliance_status")!="not_verified" or esign.get("ai_signing_allowed") is not False: ERRORS.append("primary GAD eSign mandate or its AI restrictions missing")
+    if not any(x.get("observation_id")=="POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16" and x.get("implementation_status")=="secondary_report_only_planned_go_live_not_verified" for x in policy_controls): ERRORS.append("Indore local rollout report must remain secondary and unverified")
+    if not any(x.get("observation_id")=="POL-MP-EOFFICE-DISTRICT-DIVISION-ORDER-2025-01-16" and x.get("implementation_status")=="content_not_retrieved" for x in policy_controls): ERRORS.append("Jan 16 GAD order must remain content-unread until original is obtained")
     coverage=load("system_coverage_observations") or []
     if len(coverage)!=3: ERRORS.append("expected three statewide system coverage observations: eOffice, KMS and SPARROW")
     known_source_ids={x.get("source_id") for x in (load("sources") or [])}

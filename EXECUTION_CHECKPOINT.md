@@ -186,3 +186,19 @@ Critical source-quality caveat: the official Assembly PDF repeatedly labels itse
 
 This changes the research baseline: state-level eOffice implementation is no longer an unknown. It is reported across all 55 districts, 10 divisions, 56 Mantralaya departments and 276 HODs as of the 23 Feb 2026 Assembly statement. The unresolved question is now the exact current Indore office coverage, active usage, module configuration, workflow state reporting and authorised aggregate baseline.
 
+
+
+## eOffice statewide mandatory signature controls and Indore rollout evidence — 23 December 2026
+
+### Primary GAD circular (14 February 2025)
+GAD circular F 11-16/2021/01/09, issued 14 February 2025 and digitally signed, is addressed to all MP department Secretaries, HODs, Divisional Commissioners and Collectors. It states that digital signatures are necessary on eFiles for security/confidentiality and directs clerical assistants and senior officers at every level to use DSC/eSign and write their own opinion/note before forwarding; a Blank Note is explicitly prohibited. The annex identifies Aadhaar-based eSign and DSC-based signing and says a draft must be approved before the signing authority applies eSign. This is a statewide procedural mandate, not evidence that each Indore office is currently compliant.
+
+### Earlier rollout circulars (evidence grades kept separate)
+- 9 January 2025 GAD/55/01/0002/2024: a third-party mirror reports training, MPSEDC scanning/digitisation support, no physical files at the Chief Secretary's Office after 6 Jan, HOD target 31 Jan, district target 31 Mar and EMD update within 7 days. Original signed PDF not retrieved; these are secondary-reported deadlines, not proof of completion.
+- 16 January 2025 GAD/55/01/0002/2024: third-party index provides title/date for HOD/district/division rollout; embedded Drive preview did not load. The 14 Feb primary circular references it, but no substantive instruction is inferred until the original is read.
+
+### Indore-specific secondary preparation report
+Agniban, 16 March 2025, reports preparation for Collectorate/Commissioner Office eOffice file handling from 1 April 2025, two training groups for 22 clerical staff, government email ID preparation and Zila Panchayat CEO as district nodal officer. This is secondary evidence of preparation/planned go-live, not proof that the system went live as planned, covered all district offices or remains active in December 2026. Current official post-go-live verification is still required.
+
+### AI governance boundary
+The AI system can provide search, summarisation, drafting assistance, completeness checks and read-only analytics in an authorised secure environment. It must never create/forward a Blank Note, apply an officer's DSC/eSign, perform Aadhaar authentication, collect/store Aadhaar/OTP/TOTP/biometrics/DSC PIN/private keys, approve drafts, sign, dispatch, or act as the competent authority. A human officer must write their own opinion/note and make the authorised approval/signature action.

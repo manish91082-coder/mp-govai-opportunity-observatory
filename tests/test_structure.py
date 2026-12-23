@@ -143,7 +143,7 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["current_status"]=="contradictory_pending_lgd_revenue_reconciliation" for x in rows if x["unit_type"]=="revenue_tehsil"))
     def test_indore_data_quality_flags_expose_counts_and_census_freeze(self):
         flags=load("administrative_unit_data_quality_flags.json")
-        self.assertEqual(len(flags),9)
+        self.assertEqual(len(flags),12)
         ids={x["flag_id"] for x in flags}
         self.assertTrue({"DQ-INDORE-TEHSIL-COUNT-CONFLICT","DQ-INDORE-VILLAGE-COUNT-CONFLICT","DQ-LGD-CAPTCHA-ACCESS","DQ-MP-ADMIN-UNIT-CENSUS-FREEZE"}.issubset(ids))
     def test_lgd_source_registered_but_not_automated(self):
@@ -286,6 +286,44 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all("56 Mantralaya departments" in x["current_system_capability"] for x in rows))
         self.assertTrue(all(x["duplicate_check_required"] is True for x in rows))
         self.assertTrue(all(x["status"]=="discovery_hypothesis_only" for x in rows))
+    def test_gad_esign_circular_is_primary_and_blank_note_is_prohibited(self):
+        rows=load("statewide_policy_control_observations.json")
+        item=next(x for x in rows if x["observation_id"]=="POL-MP-EOFFICE-ESIGN-2025-02-14")
+        self.assertEqual(item["evidence_grade"],"V1")
+        self.assertEqual(item["current_compliance_status"],"not_verified")
+        self.assertTrue(item["human_approval_required"])
+        self.assertFalse(item["ai_signing_allowed"])
+        self.assertFalse(item["ai_approval_allowed"])
+        self.assertFalse(item["ai_dispatch_allowed"])
+        self.assertTrue(any("Blank Note" in x for x in item["control_requirements"]))
+    def test_eoffice_signing_policy_never_ingests_aadhaar_otp_or_dsc_secrets(self):
+        item=next(x for x in load("statewide_policy_control_observations.json") if x["observation_id"]=="POL-MP-EOFFICE-ESIGN-2025-02-14")
+        rule=item["data_protection_rule"]
+        self.assertIn("Aadhaar",rule)
+        self.assertIn("OTP",rule)
+        self.assertIn("DSC PINs",rule)
+        self.assertNotIn("aadhaar_number",item)
+    def test_jan09_deadlines_and_jan16_order_are_separately_evidenced(self):
+        rows=load("statewide_policy_control_observations.json")
+        jan9=next(x for x in rows if x["observation_id"]=="POL-MP-EOFFICE-ROLLOUT-2025-01-09")
+        jan16=next(x for x in rows if x["observation_id"]=="POL-MP-EOFFICE-DISTRICT-DIVISION-ORDER-2025-01-16")
+        self.assertEqual(jan9["evidence_grade"],"S")
+        self.assertEqual(jan9["implementation_status"],"not_verified")
+        self.assertEqual(jan16["implementation_status"],"content_not_retrieved")
+        self.assertIn("2025-03-31",{x["date"] for x in jan9["target_dates"]})
+    def test_indore_eoffice_rollout_is_secondary_preparation_not_live_go_live_proof(self):
+        item=next(x for x in load("statewide_policy_control_observations.json") if x["observation_id"]=="POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16")
+        self.assertEqual(item["evidence_grade"],"S")
+        self.assertEqual(item["implementation_status"],"secondary_report_only_planned_go_live_not_verified")
+        self.assertEqual(item["reported_training_count"],22)
+        self.assertEqual(item["current_dec_2026_status"],"not_verified")
+    def test_ai_hypotheses_obey_gad_non_blank_note_and_e_sign_human_control(self):
+        rows=load("opportunity_hypotheses.json")
+        for item in rows:
+            self.assertIn("Blank Note",item["human_control"])
+            self.assertIn("DSC/eSign",item["human_control"])
+            self.assertIn("must never",item["human_control"])
+            self.assertTrue(item["no_auto_decisions"])
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)

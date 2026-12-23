@@ -117,5 +117,27 @@
     "issue": "Implementation checklist is version 1.0 dated 26 Jul 2019 and per-user/scanner system requirements are legacy linked documents; current eOffice rollout and IT standards are not verified.",
     "resolution_status": "historical_reference_only_current_nic_mp_confirmation_pending",
     "publication_rule": "Do not reuse legacy hardware, bandwidth, OS or scanning specifications in procurements/DPRs without current NIC and State IT confirmation."
+  },
+  {
+    "flag_id": "DQ-INDORE-EOFFICE-LOCAL-GO-LIVE-UNVERIFIED",
+    "severity": "high",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "issue": "Agniban reported Mar 16 2025 training and planned Apr 1 go-live for Collectorate/Commissioner offices; no current official post-go-live office coverage, active users or usage export located.",
+    "resolution_status": "secondary_preparation_report_only_official_post_go_live_confirmation_pending",
+    "publication_rule": "Do not mark Collectorate, Commissioner Office or all Indore district offices as production-verified based on a pre-go-live news report."
+  },
+  {
+    "flag_id": "DQ-MP-EOFFICE-ORIGINAL-JAN-09-ORDER-PENDING",
+    "severity": "medium",
+    "issue": "Jan 9 2025 rollout deadlines and MPSEDC digitisation support captured from third-party mirror; original signed GAD PDF not retrieved.",
+    "resolution_status": "secondary_copy_only_original_signed_pdf_pending",
+    "publication_rule": "Show as reported deadlines, not certified completed milestones; do not use as legal proof without original circular."
+  },
+  {
+    "flag_id": "DQ-MP-EOFFICE-ORIGINAL-JAN-16-ORDER-UNREAD",
+    "severity": "medium",
+    "issue": "Jan 16 2025 GAD order is listed with title/date and cited by Feb 14 primary circular, but embedded Google Drive preview did not load and substantive content remains unread.",
+    "resolution_status": "title_date_only_original_text_pending",
+    "publication_rule": "Do not infer substantive content from title; do not describe it as reviewed until original signed PDF is obtained."
   }
 ]

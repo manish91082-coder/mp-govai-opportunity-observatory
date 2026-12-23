@@ -23,7 +23,8 @@
       "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF"
     ],
     "manual_claim_ids": [
-      "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021"
+      "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14"
     ],
     "manual_page_references": [
       "PDF printed pages 5–13",
@@ -33,7 +34,8 @@
       "Mandatory diary metadata",
       "Generate versus Generate & Send choice",
       "Recipient/department selection",
-      "Movement and Send Back history"
+      "Movement and Send Back history",
+      "Each-level eFile forwarder must enter their own opinion/note and DSC/eSign per GAD circular"
     ],
     "exception_paths": [
       "Send Back to original source",
@@ -113,7 +115,9 @@
     ],
     "manual_claim_ids": [
       "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021",
-      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021"
+      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14",
+      "CLM-MP-GAD-EOFFICE-DRAFT-APPROVAL-GATE-2025-02-14"
     ],
     "manual_page_references": [
       "eFile Process Manual PDF printed pages 14–17",
@@ -125,14 +129,24 @@
       "Reference page links",
       "Mandatory draft fields",
       "Human approval before PDF conversion",
-      "Post-approval immutability"
+      "Post-approval immutability",
+      "Statewide GAD rule: each-level officer must write their own opinion/note; Blank Note forbidden",
+      "DSC/eSign required before eFile forwarding",
+      "Draft must be Approved before signing"
     ],
     "exception_paths": [
       "Yellow Note can be edited/discarded before Confirm",
       "Draft can be edited before approval",
       "After approval, PDF is described as non-editable"
     ],
-    "local_deployment_verification": "not_verified"
+    "local_deployment_verification": "not_verified",
+    "governance_controls": [
+      "Human officer writes the official opinion/note; AI may only prepare a suggested draft for human review",
+      "No Blank Note may be forwarded",
+      "Officer applies their own DSC or Aadhaar-based eSign through the authorised process",
+      "Draft approval must precede eSign",
+      "AI must not handle Aadhaar authentication, OTP, biometrics, DSC private key/PIN, signing, approval or dispatch"
+    ]
   },
   {
     "process_observation_id": "PROC-INDORE-EOFFICE-FILE-MOVEMENT",
@@ -162,7 +176,8 @@
     "manual_claim_ids": [
       "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021",
       "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021",
-      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021"
+      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14"
     ],
     "manual_page_references": [
       "eFile Process Manual PDF printed pages 45–53 and 62–67",
@@ -174,7 +189,8 @@
       "CRU versus self-dispatch",
       "Follow-up versus no-follow-up choice",
       "Movement history",
-      "Send Back action and remarks"
+      "Send Back action and remarks",
+      "Each-level officer's own opinion/note and DSC/eSign before forwarding"
     ],
     "exception_paths": [
       "Send Back to previous sender",

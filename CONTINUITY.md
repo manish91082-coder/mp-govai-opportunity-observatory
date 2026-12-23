@@ -237,3 +237,26 @@ This changes the research baseline: state-level eOffice implementation is no lon
 3. Obtain non-personal aggregate counts by lifecycle state (active/inbox, parked, closed, reopen-pending, RMS/Record Room, conversion draft/completed) and timestamps.
 4. Validate native eOffice MIS/report capability before accepting any of the five hypotheses as an opportunity.
 5. Obtain current KMS and SPARROW module coverage in Indore only from direct official evidence. Statewide totals are not district-specific proof.
+
+
+## eOffice statewide mandatory signature controls and Indore rollout evidence — 23 December 2026
+
+### Primary GAD circular (14 February 2025)
+GAD circular F 11-16/2021/01/09, issued 14 February 2025 and digitally signed, is addressed to all MP department Secretaries, HODs, Divisional Commissioners and Collectors. It states that digital signatures are necessary on eFiles for security/confidentiality and directs clerical assistants and senior officers at every level to use DSC/eSign and write their own opinion/note before forwarding; a Blank Note is explicitly prohibited. The annex identifies Aadhaar-based eSign and DSC-based signing and says a draft must be approved before the signing authority applies eSign. This is a statewide procedural mandate, not evidence that each Indore office is currently compliant.
+
+### Earlier rollout circulars (evidence grades kept separate)
+- 9 January 2025 GAD/55/01/0002/2024: a third-party mirror reports training, MPSEDC scanning/digitisation support, no physical files at the Chief Secretary's Office after 6 Jan, HOD target 31 Jan, district target 31 Mar and EMD update within 7 days. Original signed PDF not retrieved; these are secondary-reported deadlines, not proof of completion.
+- 16 January 2025 GAD/55/01/0002/2024: third-party index provides title/date for HOD/district/division rollout; embedded Drive preview did not load. The 14 Feb primary circular references it, but no substantive instruction is inferred until the original is read.
+
+### Indore-specific secondary preparation report
+Agniban, 16 March 2025, reports preparation for Collectorate/Commissioner Office eOffice file handling from 1 April 2025, two training groups for 22 clerical staff, government email ID preparation and Zila Panchayat CEO as district nodal officer. This is secondary evidence of preparation/planned go-live, not proof that the system went live as planned, covered all district offices or remains active in December 2026. Current official post-go-live verification is still required.
+
+### AI governance boundary
+The AI system can provide search, summarisation, drafting assistance, completeness checks and read-only analytics in an authorised secure environment. It must never create/forward a Blank Note, apply an officer's DSC/eSign, perform Aadhaar authentication, collect/store Aadhaar/OTP/TOTP/biometrics/DSC PIN/private keys, approve drafts, sign, dispatch, or act as the competent authority. A human officer must write their own opinion/note and make the authorised approval/signature action.
+
+## Exact next execution point
+1. Retrieve the original signed 9 Jan and 16 Jan 2025 GAD circular PDFs; the first is currently secondary text and the second title/date only.
+2. Obtain official post-go-live Indore Collectorate/Commissioner Office/NIC MP confirmation and current eOffice version, covered offices, enabled modules, role/permission matrix and system owner.
+3. Obtain authorised non-personal lifecycle aggregates for active/inbox, parked, closed, reopen-pending, RMS/Record Room, conversion draft/completed and file movements.
+4. Enforce the 14 Feb 2025 GAD mandate as an AI safety boundary: own human note, no Blank Note, human draft approval, human DSC/eSign; never ingest Aadhaar/OTP/biometrics/DSC secrets.
+5. Evaluate the five discovery hypotheses only after native eOffice coverage and current operational baseline are verified.

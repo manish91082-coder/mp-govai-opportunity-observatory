@@ -12,13 +12,14 @@
     "evidence_basis": "Historical Receipts manual documents the process and the existence of mandatory diary fields and routing actions.",
     "evidence_ids": [
       "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021",
-      "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021"
+      "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14"
     ],
     "source_ids": [
       "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF",
       "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
     ],
-    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new. Statewide GAD mandate requires own officer remarks and DSC/eSign at every level; this is a mandatory process gate, not an AI automation target.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -50,7 +51,7 @@
       }
     ],
     "preferred_first_test": "process_redesign_then_rules_based_validation",
-    "human_control": "A human diarising user confirms metadata and recipient; Generate & Send remains an explicit user action. No automatic sending or official classification.",
+    "human_control": "A human diarising user confirms metadata and recipient; Generate & Send remains an explicit user action. No automatic sending or official classification. Statewide GAD circular dated 14 Feb 2025 requires each-level officer to write their own opinion/note (not Blank Note) and apply DSC/eSign. AI must never sign, authenticate, approve, send/dispatch or produce a Blank Note; no Aadhaar/OTP/biometric/DSC credential is collected.",
     "data_requirements": [
       "non-personal aggregate receipt counts",
       "field completeness rates",
@@ -91,13 +92,14 @@
     "evidence_basis": "Digitisation migration and eFile conversion manuals document sequence, file separation, PDF naming, migration validation, and receipt-PDF dependency before conversion.",
     "evidence_ids": [
       "CLM-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-2021",
-      "CLM-INDORE-EOFFICE-PHYSICAL-CONVERSION-PART-VOLUME-2021"
+      "CLM-INDORE-EOFFICE-PHYSICAL-CONVERSION-PART-VOLUME-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14"
     ],
     "source_ids": [
       "SRC-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-PDF",
       "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
     ],
-    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new. Statewide GAD mandate requires own officer remarks and DSC/eSign at every level; this is a mandatory process gate, not an AI automation target.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -129,7 +131,7 @@
       }
     ],
     "preferred_first_test": "process_redesign_then_rules_based_validation",
-    "human_control": "File Custodian/authorised user checks the physical-to-electronic mapping and approves migration. No automatic deletion, records disposition or finalisation.",
+    "human_control": "File Custodian/authorised user checks the physical-to-electronic mapping and approves migration. No automatic deletion, records disposition or finalisation. Statewide GAD circular dated 14 Feb 2025 requires each-level officer to write their own opinion/note (not Blank Note) and apply DSC/eSign. AI must never sign, authenticate, approve, send/dispatch or produce a Blank Note; no Aadhaar/OTP/biometric/DSC credential is collected.",
     "data_requirements": [
       "authorised non-personal batch counts",
       "page/file counts",
@@ -171,12 +173,13 @@
     "evidence_ids": [
       "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021",
       "CLM-INDORE-EOFFICE-PARKED-PENDENCY-CONTROL",
-      "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021"
+      "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14"
     ],
     "source_ids": [
       "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
     ],
-    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new. Statewide GAD mandate requires own officer remarks and DSC/eSign at every level; this is a mandatory process gate, not an AI automation target.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -208,7 +211,7 @@
       }
     ],
     "preferred_first_test": "process_redesign_then_read_only_BI",
-    "human_control": "Dashboard is read-only. Park/unpark, close, bulk close, reopening and RMS transfers remain within existing role-gated eOffice controls and human approval.",
+    "human_control": "Dashboard is read-only. Park/unpark, close, bulk close, reopening and RMS transfers remain within existing role-gated eOffice controls and human approval. Statewide GAD circular dated 14 Feb 2025 requires each-level officer to write their own opinion/note (not Blank Note) and apply DSC/eSign. AI must never sign, authenticate, approve, send/dispatch or produce a Blank Note; no Aadhaar/OTP/biometric/DSC credential is collected.",
     "data_requirements": [
       "authorised aggregate counts by lifecycle state",
       "state transition timestamps",
@@ -250,13 +253,14 @@
     "evidence_basis": "eFile process manual describes noting, reference, draft, preview/edit/approval and post-approval PDF conversion.",
     "evidence_ids": [
       "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021",
-      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021"
+      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14"
     ],
     "source_ids": [
       "SRC-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-PDF",
       "SRC-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-PDF"
     ],
-    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new. Statewide GAD mandate requires own officer remarks and DSC/eSign at every level; this is a mandatory process gate, not an AI automation target.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -283,7 +287,7 @@
       }
     ],
     "preferred_first_test": "secure_search_and_retrieval_then_template_validation",
-    "human_control": "Officer writes/reviews/approves. AI must not create Yellow/Green notes in production, sign, approve, dispatch or convert the official draft without explicit authorised user action.",
+    "human_control": "Officer writes/reviews/approves. AI must not create Yellow/Green notes in production, sign, approve, dispatch or convert the official draft without explicit authorised user action. Statewide GAD circular dated 14 Feb 2025 requires each-level officer to write their own opinion/note (not Blank Note) and apply DSC/eSign. AI must never sign, authenticate, approve, send/dispatch or produce a Blank Note; no Aadhaar/OTP/biometric/DSC credential is collected.",
     "data_requirements": [
       "approved template set",
       "approved policy/circular corpus",
@@ -321,12 +325,13 @@
     "evidence_basis": "More Modules manual describes privileged actions, action details, closure remarks and role-based bulk closing up to 50 files with superior/competent authority approval.",
     "evidence_ids": [
       "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021",
-      "CLM-INDORE-EOFFICE-PRIVILEGED-INITIATED-ACTION-2021"
+      "CLM-INDORE-EOFFICE-PRIVILEGED-INITIATED-ACTION-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14"
     ],
     "source_ids": [
       "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
     ],
-    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new.",
+    "current_system_capability": "State Assembly proceedings dated 23 Feb 2026 report eOffice/eFile implemented in 56 Mantralaya departments, 276 HODs, 10 divisions and 55 districts, with about 60,000 eFile users and about 8 lakh files created. Historical eOffice manuals also document native receipt, digitisation, lifecycle and draft controls. This statewide ministerial snapshot is uncorrected/not for publication, not audited, and does not disclose Indore-specific active-user or configuration details. Confirm current Indore version, office coverage and native capability before proposing anything new. Statewide GAD mandate requires own officer remarks and DSC/eSign at every level; this is a mandatory process gate, not an AI automation target.",
     "verification_status": "not_verified",
     "workflow_gap_confirmed": false,
     "status": "discovery_hypothesis_only",
@@ -353,7 +358,7 @@
       }
     ],
     "preferred_first_test": "access_control_review_then_rules_based_audit",
-    "human_control": "No automated role grant, revoke, close, approve or privileged process initiation. Findings route to authorised human audit/IT security roles.",
+    "human_control": "No automated role grant, revoke, close, approve or privileged process initiation. Findings route to authorised human audit/IT security roles. Statewide GAD circular dated 14 Feb 2025 requires each-level officer to write their own opinion/note (not Blank Note) and apply DSC/eSign. AI must never sign, authenticate, approve, send/dispatch or produce a Blank Note; no Aadhaar/OTP/biometric/DSC credential is collected.",
     "data_requirements": [
       "current role matrix",
       "approved delegation orders",

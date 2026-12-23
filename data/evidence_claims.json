@@ -804,5 +804,70 @@
     "confidence": "high_for_transcript_text; reported metrics_not_independently_audited",
     "scope_limit": "Does not specify current APAR cycle completion, unique active users, district-level deployment or integration details.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14",
+    "claim_text": "The signed MP GAD circular F 11-16/2021/01/09 dated 14 Feb 2025 is addressed to all Department Secretaries, HODs, Divisional Commissioners and Collectors. It states that eOffice was being implemented in phases across departments/HOD/division/district offices and that digital signatures are necessary on eFiles for security and confidentiality. It directs all clerical assistants and senior officers at every level to use DSC/eSign and write their own opinion/note before forwarding an eFile; forwarding a Blank Note is explicitly disallowed. This is a statewide procedural mandate, not proof of current compliance at a particular Indore office.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh",
+    "source_url": "https://cdn.s3waas.gov.in/s3e369853df766fa44e1ed0ff613f563bd/uploads/2025/02/2025022487.pdf",
+    "published_date": "2025-02-14",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "primary_signed_GAD_circular_reviewed",
+    "confidence": "high_for_directive_text",
+    "scope_limit": "Directive does not establish current Dec 2026 compliance, individual office coverage, exceptions, or actual signed-file counts.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-GAD-EOFFICE-DRAFT-APPROVAL-GATE-2025-02-14",
+    "claim_text": "The annexure to MP GAD circular F 11-16/2021/01/09 dated 14 Feb 2025 identifies two electronic-signature routes: Aadhaar-based eSign and DSC-based signing. It describes signing/sending notes through eSign(OTP)&Send or DSC Sign & Send, and states that a draft must already be Approved before the signing authority uses eSign on the draft. The annex also warns users to check the Green Note before forwarding because the note cannot be modified once sent. AI may assist with search, summarisation, drafting and completeness review, but must not authenticate the officer, obtain/store Aadhaar/OTP/biometric data, sign, approve, dispatch, or create/forward a Blank Note.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh",
+    "source_url": "https://cdn.s3waas.gov.in/s3e369853df766fa44e1ed0ff613f563bd/uploads/2025/02/2025022487.pdf",
+    "published_date": "2025-02-14",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "primary_circular_and_annex_reviewed",
+    "confidence": "high_for_documented_signing_procedure",
+    "scope_limit": "This describes the official procedure in the 2025 annex; current eOffice software UI/version and any later amendment must be checked.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-GAD-EOFFICE-ROLLOUT-DEADLINES-2025-01-09",
+    "claim_text": "A third-party mirror of MP GAD circular GAD/55/01/0002/2024 dated 09 Jan 2025 states that eOffice training had been provided to departments and scanning/digitisation facilities were made available by MPSEDC; after 06 Jan 2025 physical files would not be accepted in the Chief Secretary's Office; HOD offices were targeted for full implementation by 31 Jan 2025 and district offices by 31 Mar 2025; EMD updating was to be ensured within seven days. These are instructions/deadlines as reported by the mirror, not proof implementation milestones were achieved.",
+    "publisher": "IndianEmployees.com reproducing MP GAD circular text",
+    "source_url": "https://www.indianemployees.com/circular/details/regarding-implementation-of-e-office-praneel-in-all-departments-of-m-p-09-01-2025",
+    "published_date": "2025-01-09",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "secondary_text_copy_original_signed_pdf_not_retrieved",
+    "confidence": "medium_for_mirrored_text",
+    "scope_limit": "Original Government of MP signed PDF not retrieved. Do not claim these targets were met solely from this source.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-GAD-EOFFICE-ORDER-2025-01-16-METADATA",
+    "claim_text": "A third-party circular index lists MP GAD circular GAD/55/01/0002/2024 dated 16 Jan 2025 with the title 'Implementation of eOffice project at HOD offices, district and division level'. The linked Google Drive preview returned Loading/Sign in and the substantive PDF text was not retrieved. The signed 14 Feb 2025 GAD eSign circular independently cites the 16 Jan 2025 circular in its references. Only the existence/title/date metadata are recorded; no detailed instruction is inferred.",
+    "publisher": "IndianEmployees.com; cross-referenced by MP GAD circular dated 14 Feb 2025",
+    "source_url": "https://www.indianemployees.com/circular/details/regarding-implementation-of-e-office-project-at-department-head-office-district-and-division-level",
+    "published_date": "2025-01-16",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "title_date_listing_only_pdf_unread",
+    "confidence": "high_for_title_date_listing_low_for_content",
+    "scope_limit": "Original 16 Jan 2025 order text not read; do not derive any operational detail from the title alone.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16",
+    "claim_text": "Agniban article dated 16 Mar 2025 reports that Indore Collectorate and Commissioner Office were preparing for eOffice file handling from 01 Apr 2025; two training groups had been held for 22 clerical staff over the preceding two days, official email IDs were being prepared, and the Zila Panchayat CEO was designated as district nodal officer. This is a secondary report about planned rollout and training preparation. It does not prove that all Collectorate/Commissioner offices went live on 1 Apr, that all Indore district departments adopted eOffice, or that the system remains active in Dec 2026.",
+    "publisher": "Agniban local newspaper",
+    "source_url": "https://www.agniban.com/indore-collector-commissioner-office-files-online-from-april-1/",
+    "published_date": "2025-03-16",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "secondary_local_report_of_planned_go_live_and_training",
+    "confidence": "medium_for_reported_training_preparation_low_for_actual_rollout",
+    "scope_limit": "Needs corroboration from official Collectorate/DIO/NIC order, post-go-live eOffice records or departmental aggregate data. No employee names or contact details retained.",
+    "review_required": true
   }
 ]

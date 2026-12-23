@@ -158,3 +158,10 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Preserved source caveat: Assembly PDF is marked uncorrected/not for publication; 9/16 Jan 2025 circulars not independently retrieved; current Dec 2026 and Indore-specific counts remain unverified.
 - Added statewide coverage dashboard, schema, validator guardrails and four tests (44 total).
 - Updated all five discovery hypotheses to include statewide native eOffice capability in duplicate checks; no workflow gap or opportunity was upgraded.
+
+## 2.4 — 23 December 2026
+- Added primary signed GAD circular (14 Feb 2025) policy record and claims: DSC/eSign required at every level; officer must add their own opinion/note; Blank Note prohibited; draft approval precedes signing.
+- Added separate secondary evidence records for GAD 9 Jan 2025 deadlines, GAD 16 Jan 2025 order metadata only, and Indore 16 Mar 2025 rollout-preparation news report (22 clerks, planned 1 Apr go-live, Zila Panchayat CEO nodal).
+- Added 4 policy-control observations and 3 rollout/local-go-live data-quality flags; current Indore compliance and production coverage remain unverified.
+- Updated nine process/hypothesis governance controls to prohibit AI signing, approval, dispatch, Blank Note or identity authentication; no Aadhaar/OTP/biometric/DSC secrets may be ingested.
+- Added policy-control dashboard, schema, validator checks and five tests (49 total).

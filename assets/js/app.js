@@ -125,6 +125,13 @@
     const suiteModules = arr("eoffice_product_suite_reference");
     $("#eoffice-product-suite-table").innerHTML = suiteModules.map(x => "<tr><td>"+esc(x.module)+"</td><td>"+esc(x.description)+"</td><td>"+esc(x.deployment_status_indore)+"</td><td>"+esc(x.deployment_status_statewide)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     $("#eoffice-pendency-kpi-warning").textContent = "Historical eFile manual states parked files do not appear in File Pendency. Until current report semantics are verified, keep active, parked, closed, reopened and RMS/Record Room states separate. Do not publish a single total pendency number from the active inbox alone.";
+    const policyControls = arr("statewide_policy_control_observations");
+    const esignPolicy = policyControls.find(x => x.observation_id === "POL-MP-EOFFICE-ESIGN-2025-02-14") || {};
+    $("#statewide-policy-control-summary").innerHTML = [
+      metric("Primary signed GAD mandate", "14 Feb 2025", "DSC/eSign and own note at every level"),
+      metric("AI official-action boundary", "Prohibited", "No signing, approval, dispatch or Blank Note")
+    ].join("");
+    $("#statewide-policy-control-table").innerHTML = policyControls.map(x => "<tr><td><strong>"+esc(x.document_number || x.observation_id)+"</strong><br>"+esc(x.issued_on)+"</td><td>"+esc(x.directive_summary)+"</td><td>"+esc(x.evidence_grade)+" · "+esc(x.observation_type)+"</td><td>"+esc(x.current_compliance_status || x.implementation_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const statewideCoverage = arr("system_coverage_observations");
     $("#statewide-system-coverage-summary").innerHTML = [
       metric("eOffice / eFile", "56 departments · 276 HODs", "10 divisions · 55 districts reported"),
