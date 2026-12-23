@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD category observation",
+  "type": "object",
+  "required": [
+    "category_code",
+    "category_label",
+    "result_count",
+    "source_page_url",
+    "page_last_updated",
+    "retrieved_at",
+    "captured_named_entries",
+    "capture_status",
+    "evidence_id"
+  ],
+  "properties": {
+    "category_code": {
+      "type": "string"
+    },
+    "category_label": {
+      "type": "string"
+    },
+    "result_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "source_page_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "page_last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "captured_named_entries": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "capture_status": {
+      "enum": [
+        "page_results_count",
+        "complete_named_listing",
+        "complete_named_listing_from_stale_page",
+        "partial_visible_records",
+        "partial_first_visible_group"
+      ]
+    },
+    "evidence_id": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

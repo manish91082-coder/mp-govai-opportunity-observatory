@@ -49,3 +49,10 @@ A research-only version register now records the base compilation dated 06 Oct 2
 
 ## Phase 1 — MP portal navigation crosswalk
 The 47 visible MP Government portal departmental links across nine sectors are mapped to 47 distinct e-Service selector candidates. Mapping categories are 13 same-label, 30 normalized variants, two health legacy labels mapped to one combined successor, and two possible alias matches requiring GAD review. Nine e-Service labels are not visible in the portal menu: Tribal Affairs, Cottage and Village Industries, New and Renewable Energy, Denotified/Nomadic Tribes Development, Overseas Indian, MSME, Anand, GAD Personnel and Public Assets Management. Their non-appearance is not evidence of non-existence.
+
+
+## 2026 Cabinet change signals
+17 Mar 2026 Cabinet approvals reported by NDTV MPCG and TOI: (1) rename Animal Husbandry and Dairy Development Department and directorate to Cow Husbandry and Animal Husbandry; (2) allocate Stores Purchase and Service Procurement Rules from MSME to Finance. The original GAD notification/Gazette and commencement date are not yet retrieved. This is a change signal only. Do not update legal department identity or procurement authority as effective until primary instrument verification.
+
+## IGOD category records
+The repository now captures 120 raw memberships across 9 IGOD categories and 25 of 55 district results. These are raw source memberships, not unique entity totals. The category counts are non-additive, and parent/legal form remain unresolved.

@@ -70,5 +70,32 @@
   "latest_schedule_amendment_identified": "2025-12-30",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "Acquire original consolidated Rules and every listed amendment; create a machine-readable Schedule crosswalk only after page-by-page comparison."
+  "next_action": "Acquire original GAD/Gazette notification for 17 Mar 2026 Cabinet-approved amendments and confirm effective date; until then keep both changes as cabinet_approved_notification_pending.",
+  "cabinet_approvals_pending_publication": [
+    {
+      "date": "2026-03-17",
+      "subject": "Rename Animal Husbandry and Dairy Development Department and directorate",
+      "cabinet_approved_name": "Cow Husbandry and Animal Husbandry Department",
+      "hindi_name": "गौपालन एवं पशुपालन विभाग",
+      "directorate_approved_name": "Directorate of Cow Husbandry and Animal Husbandry",
+      "status": "cabinet_approved_notification_pending",
+      "basis_claim_id": "CLM-CABINET-ANIMAL-HUSBANDRY-RENAME-2026",
+      "original_gad_notification_url": null,
+      "gazette_number": null,
+      "effective_from": null,
+      "note": "Do not promote to legally verified active name until original GAD schedule amendment and commencement clause are obtained."
+    },
+    {
+      "date": "2026-03-17",
+      "subject": "Reallocate Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME Department to Finance Department",
+      "previous_allocated_department": "MSME Department",
+      "cabinet_approved_allocated_department": "Finance Department",
+      "status": "cabinet_approved_notification_pending",
+      "basis_claim_id": "CLM-CABINET-PROCUREMENT-RULES-TRANSFER-2026",
+      "original_gad_notification_url": null,
+      "gazette_number": null,
+      "effective_from": null,
+      "note": "This concerns allocation/administration of the Rules. It does not establish that every tender issuer/department has moved to Finance."
+    }
+  ]
 }

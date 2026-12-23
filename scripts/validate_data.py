@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","igod_category_observations","procurement_policy_changes"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -32,7 +32,7 @@ def main():
                 seen.add(item.get("entity_id"))
                 if item.get("record_status") != "directory_candidate": ERRORS.append(f"departments[{i}]: directory entries must remain candidates until GAD reconciliation")
                 if item.get("verification_status") == "verified": ERRORS.append(f"departments[{i}]: directory-list evidence alone cannot mark a master department verified")
-                if item.get("classification_status") == "merged_into_canonical_entity" and not item.get("canonical_entity_id"): ERRORS.append(f"departments[{i}]: merged alias needs canonical_entity_id")
+                if item.get("classification_status") in ("merged_into_canonical_entity","renamed_to_canonical_entity_pending_notification") and not item.get("canonical_entity_id"): ERRORS.append(f"departments[{i}]: merged alias needs canonical_entity_id")
         elif name=="directory_observations":
             for i,item in enumerate(value):
                 require(item,["observation_id","source_id","observed_value","unit","as_of_date","can_be_used_as_master_department_count"],f"directory_observations[{i}]")
@@ -59,6 +59,30 @@ def main():
                 if item.get("eservice_candidate_entity_id") in seen_candidates: ERRORS.append(f"navigation_crosswalk[{i}]: duplicate e-Service candidate mapping")
                 seen_navigation.add(item.get("navigation_id"))
                 seen_candidates.add(item.get("eservice_candidate_entity_id"))
+        elif name=="igod_directory_memberships":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["membership_id","directory_category","directory_category_code","display_name","source_page_url","capture_status","source_evidence_id","record_status","legal_form_status","parent_relationship_status"],f"igod_directory_memberships[{i}]")
+                if item.get("membership_id") in seen: ERRORS.append(f"igod_directory_memberships[{i}]: duplicate membership_id")
+                seen.add(item.get("membership_id"))
+                if item.get("record_status")!="raw_directory_membership_candidate": ERRORS.append(f"igod_directory_memberships[{i}]: keep raw membership as candidate until entity dedup/legal review")
+                if item.get("legal_form_status")!="not_determined_from_directory_category": ERRORS.append(f"igod_directory_memberships[{i}]: do not infer legal form from IGOD category")
+                if item.get("parent_entity_id") is not None: ERRORS.append(f"igod_directory_memberships[{i}]: parent must remain null until verified")
+        elif name=="district_directory_candidates":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["district_candidate_id","display_name","category_result_total","visible_position","capture_status","source_evidence_id"],f"district_directory_candidates[{i}]")
+                if item.get("district_candidate_id") in seen: ERRORS.append(f"district_directory_candidates[{i}]: duplicate district candidate id")
+                seen.add(item.get("district_candidate_id"))
+                if item.get("capture_status")!="first_visible_page_only": ERRORS.append(f"district_directory_candidates[{i}]: incomplete capture flag missing")
+        elif name=="igod_category_observations":
+            for i,item in enumerate(value):
+                require(item,["category_code","category_label","result_count","source_page_url","page_last_updated","captured_named_entries","capture_status","evidence_id"],f"igod_category_observations[{i}]")
+                if item.get("captured_named_entries",0)>item.get("result_count",0): ERRORS.append(f"igod_category_observations[{i}]: captured names exceed page result count")
+        elif name=="procurement_policy_changes":
+            for i,item in enumerate(value):
+                require(item,["policy_change_id","policy_name","change_type","cabinet_decision_date","previous_allocated_department","cabinet_approved_allocated_department","status","source_claim_ids","scope_limit","required_verification"],f"procurement_policy_changes[{i}]")
+                if item.get("status")=="cabinet_approved_notification_pending" and item.get("effective_from") is not None: ERRORS.append(f"procurement_policy_changes[{i}]: effective_from must remain null while notification is pending")
         elif name=="tenders":
             seen=set()
             for i,item in enumerate(value):
@@ -76,6 +100,22 @@ def main():
     rules_version=load("rules_version_register")
     if not isinstance(rules_version,dict): ERRORS.append("rules_version_register.json must be an object")
     elif rules_version.get("authoritative_department_count") is not None: ERRORS.append("rules_version_register must not assert an authoritative department count before GAD reconciliation")
+    pending_rules=load("rules_version_register")
+    if not isinstance(pending_rules,dict) or len(pending_rules.get("cabinet_approvals_pending_publication",[]))<2:
+        ERRORS.append("rules_version_register must retain the two 17 Mar 2026 cabinet approvals pending publication")
+    category_rows=load("igod_category_observations") or []
+    if len(category_rows)!=11: ERRORS.append("expected 11 IGOD category observations including departments and districts")
+    memberships=load("igod_directory_memberships") or []
+    if len(memberships)!=120: ERRORS.append("expected 120 raw IGOD membership candidates from captured categories")
+    districts=load("district_directory_candidates") or []
+    if len(districts)!=25: ERRORS.append("expected 25 visible first-page district candidates, not the full 55")
+    category_by_code={x.get("category_code"):x for x in category_rows}
+    expected={"directorates":15,"attached":4,"commissions":6,"statutory":9,"boards":25,"psus":7,"academies":24,"schemes":5,"others":40,"districts":55}
+    for code,total in expected.items():
+        row=category_by_code.get(code)
+        if not row or row.get("result_count")!=total: ERRORS.append(f"IGOD category {code} expected {total} directory results")
+    if category_by_code.get("others",{}).get("captured_named_entries")!=25: ERRORS.append("Others category must retain partial visible capture count 25/40")
+    if category_by_code.get("districts",{}).get("captured_named_entries")!=25: ERRORS.append("Districts category must retain partial visible capture count 25/55")
     nav_summary=load("navigation_crosswalk_summary")
     if not isinstance(nav_summary,dict): ERRORS.append("navigation_crosswalk_summary.json must be an object")
     else:

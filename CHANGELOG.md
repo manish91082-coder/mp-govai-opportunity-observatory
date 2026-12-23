@@ -24,3 +24,9 @@
 ## 0.7 — 23 December 2026
 - Added 56 e-Service selector labels as directory candidates.
 - Added five distinct directory observations and registry reconciliation guardrails.
+
+## 1.2 — 23 December 2026
+- Added 2026 Cabinet-approved Animal Husbandry department/directorate rename as a pending-notification candidate, with legacy e-Service crosswalk.
+- Added Store Purchase/Service Procurement Rules allocation change from MSME to Finance as Cabinet-approved, notification/commencement pending; scope limited to rule allocation.
+- Added IGOD category directory inventory: 120 raw memberships and 25 first-page district candidates; remaining 15 Others and 30 district names remain outstanding.
+- Added dashboard category tables, pending procurement-change panel, schemas and 18 structural QA tests.

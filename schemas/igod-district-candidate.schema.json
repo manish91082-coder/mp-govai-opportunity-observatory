@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD district directory candidate",
+  "type": "object",
+  "required": [
+    "district_candidate_id",
+    "display_name",
+    "directory_category",
+    "directory_page_url",
+    "category_result_total",
+    "visible_position",
+    "retrieved_at",
+    "page_last_updated",
+    "capture_status",
+    "source_evidence_id",
+    "record_status"
+  ],
+  "properties": {
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "directory_category": {
+      "const": "Districts"
+    },
+    "directory_page_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "category_result_total": {
+      "const": 55
+    },
+    "visible_position": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "page_last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "capture_status": {
+      "const": "first_visible_page_only"
+    },
+    "source_evidence_id": {
+      "type": "string"
+    },
+    "record_status": {
+      "const": "geography_directory_candidate"
+    }
+  },
+  "additionalProperties": true
+}

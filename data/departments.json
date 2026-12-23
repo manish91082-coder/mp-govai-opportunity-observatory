@@ -672,7 +672,7 @@
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 31,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "renamed_to_canonical_entity_pending_notification",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
@@ -680,7 +680,8 @@
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "e-Service selector still displays the legacy label 'पशुपालन विभाग'. Cabinet approval dated 17 Mar 2026 to rename Animal Husbandry and Dairy Development Department as 'गौपालन एवं पशुपालन विभाग' is reported by NDTV/TOI, but original GAD Gazette/order and commencement date are not yet retrieved. Preserve this old label as a legacy directory candidate and do not treat rename as legally effective until notification is checked.",
+    "canonical_entity_id": "MP-DEPT-COW_HUSBANDRY_ANIMAL"
   },
   {
     "entity_id": "MP-DEPT-FISHERIES",

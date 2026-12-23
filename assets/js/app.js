@@ -86,7 +86,27 @@
       </div>
       <div class="muted" style="margin-top:10px">${state.lang === "hi" ? "ये नौ नाम किसी दूसरी सरकारी सूची में हो सकते हैं; यहाँ न दिखना उनके अस्तित्व न होने का प्रमाण नहीं है।" : "These nine labels may appear in other government records; not appearing here is not proof that they do not exist."}</div>
       <div class="muted" style="margin-top:8px">${unmatchedLabels.map(esc).join(" · ")}</div>`;
+    const policyChanges = arr("procurement_policy_changes");
+    $("#procurement-policy-change-panel").innerHTML = policyChanges.length ? policyChanges.map(x => `
+      <div class="opportunity-top"><div><strong>${esc(x.policy_name)}</strong><div class="muted">${state.lang === "hi" ? "17 मार्च 2026 Cabinet approval का रिपोर्टेड बदलाव; मूल Gazette/order लंबित" : "Reported 17 Mar 2026 Cabinet approval; original Gazette/order pending"}</div></div><span class="badge badge-pending">${esc(x.status)}</span></div>
+      <div class="grid-two" style="margin-top:12px">
+        <div><strong>${esc(x.previous_allocated_department)}</strong><div class="muted">${state.lang === "hi" ? "पहले आवंटित" : "Previously allocated"}</div></div>
+        <div><strong>${esc(x.cabinet_approved_allocated_department)}</strong><div class="muted">${state.lang === "hi" ? "Cabinet-approved नया आवंटन" : "Cabinet-approved new allocation"}</div></div>
+      </div>
+      <p class="muted" style="margin-top:10px">${esc(x.scope_limit)}</p>
+      <p class="muted">${state.lang === "hi" ? "प्रभावी तिथि: अधिसूचना मिलने तक अपुष्ट" : "Effective date: unverified until notification is obtained"}</p>`).join("") : `<p class="muted">${t("noRecords")}</p>`;
+    const categories = arr("igod_category_observations");
+    const memberships = arr("igod_directory_memberships");
+    const districtCapture = arr("district_directory_candidates").length;
+    const igodTotal = memberships.length;
+    $("#igod-category-summary").innerHTML = [
+      metric(state.lang === "hi" ? "IGOD raw memberships" : "IGOD raw memberships", igodTotal, state.lang === "hi" ? "Entity count नहीं; category memberships" : "Not unique entities; category memberships"),
+      metric(state.lang === "hi" ? "जिले: नाम capture" : "District names captured", `${districtCapture} / 55`, state.lang === "hi" ? "पहले visible group तक; शेष extraction बाकी" : "First visible group only; remaining extraction pending")
+    ].join("");
+    $("#igod-category-table").innerHTML = categories.length ? categories.map(x => `<tr><td>${esc(x.category_label)}</td><td>${esc(x.result_count)}</td><td>${esc(x.captured_named_entries)} / ${esc(x.result_count)}</td><td>${esc(x.page_last_updated)}</td><td>${esc(x.capture_status)}</td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
     const q = state.query.toLowerCase();
+    const membershipRows = memberships.filter(x => `${x.display_name} ${x.directory_category}`.toLowerCase().includes(q));
+    $("#igod-membership-table").innerHTML = membershipRows.length ? membershipRows.map(x => `<tr><td>${esc(x.directory_category)}</td><td>${esc(x.display_name)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Website</a>` : "Not listed"}</td><td>${esc(x.parent_relationship_status)}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
     const rows = [...arr("departments"), ...arr("entities")].filter(x => {
       const text = `${x.name || ""} ${x.name_hi || ""} ${(x.aliases || []).join(" ")}`.toLowerCase();
       return text.includes(q) && (state.entityType === "all" || x.entity_type === state.entityType);

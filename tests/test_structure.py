@@ -57,6 +57,45 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(len({x["navigation_id"] for x in rows}),47)
         self.assertEqual(len({x["eservice_candidate_entity_id"] for x in rows}),47)
         self.assertTrue(all(x["eservice_candidate_entity_id"] in selector_ids for x in rows))
+    def test_igod_category_observations_keep_distinct_non_additive_counts(self):
+        rows=load("igod_category_observations.json")
+        by={x["category_code"]:x for x in rows}
+        self.assertEqual(by["directorates"]["result_count"],15)
+        self.assertEqual(by["boards"]["result_count"],25)
+        self.assertEqual(by["psus"]["result_count"],7)
+        self.assertEqual(by["commissions"]["result_count"],6)
+        self.assertEqual(by["others"]["result_count"],40)
+        self.assertEqual(by["others"]["captured_named_entries"],25)
+        self.assertEqual(by["districts"]["result_count"],55)
+        self.assertEqual(by["districts"]["captured_named_entries"],25)
+    def test_igod_memberships_are_raw_unclassified_candidates(self):
+        rows=load("igod_directory_memberships.json")
+        self.assertEqual(len(rows),120)
+        self.assertEqual(len({x["membership_id"] for x in rows}),120)
+        self.assertTrue(all(x["legal_form_status"]=="not_determined_from_directory_category" for x in rows))
+        self.assertTrue(all(x["parent_entity_id"] is None for x in rows))
+    def test_district_directory_capture_is_explicitly_partial(self):
+        rows=load("district_directory_candidates.json")
+        self.assertEqual(len(rows),25)
+        self.assertTrue(all(x["category_result_total"]==55 and x["capture_status"]=="first_visible_page_only" for x in rows))
+    def test_procurement_policy_change_is_pending_not_effective(self):
+        rows=load("procurement_policy_changes.json")
+        self.assertEqual(len(rows),1)
+        item=rows[0]
+        self.assertEqual(item["previous_allocated_department"],"Micro, Small and Medium Enterprises Department")
+        self.assertEqual(item["cabinet_approved_allocated_department"],"Finance Department")
+        self.assertEqual(item["status"],"cabinet_approved_notification_pending")
+        self.assertIsNone(item["effective_from"])
+        self.assertIn("does not prove",item["scope_limit"])
+    def test_animal_husbandry_rename_is_pending_notification(self):
+        rows=load("departments.json")
+        candidate=next(x for x in rows if x["entity_id"]=="MP-DEPT-ANIMAL_HUSBANDRY")
+        entities=load("entities.json")
+        canonical=next(x for x in entities if x["entity_id"]=="MP-DEPT-COW_HUSBANDRY_ANIMAL")
+        self.assertEqual(candidate["classification_status"],"renamed_to_canonical_entity_pending_notification")
+        self.assertEqual(candidate["canonical_entity_id"],canonical["entity_id"])
+        self.assertEqual(canonical["classification_status"],"cabinet_approved_pending_official_notification")
+        self.assertIsNone(canonical["effective_from"])
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Procurement rules allocation change",
+  "type": "object",
+  "required": [
+    "policy_change_id",
+    "policy_name",
+    "change_type",
+    "cabinet_decision_date",
+    "previous_allocated_department",
+    "cabinet_approved_allocated_department",
+    "status",
+    "source_claim_ids",
+    "scope_limit",
+    "required_verification"
+  ],
+  "properties": {
+    "policy_change_id": {
+      "type": "string"
+    },
+    "policy_name": {
+      "type": "string"
+    },
+    "change_type": {
+      "enum": [
+        "allocation_of_business",
+        "rule_amendment",
+        "procedure_change",
+        "portal_change"
+      ]
+    },
+    "cabinet_decision_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "previous_allocated_department": {
+      "type": "string"
+    },
+    "cabinet_approved_allocated_department": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "cabinet_approved_notification_pending",
+        "gazette_published_effective_date_pending",
+        "effective_verified",
+        "superseded",
+        "rejected"
+      ]
+    },
+    "implementing_notification_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "gazette_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "scope_limit": {
+      "type": "string"
+    },
+    "required_verification": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

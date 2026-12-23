@@ -48,3 +48,17 @@ Static-hosted UI + versioned JSON + manually triggered GitHub source scan + meta
 4. Expand HOD/directorate/attached-office/statutory body/PSU/board/authority/society records using official instruments.
 5. Keep source monitoring disabled until terms/robots review.
 6. Connect Cloudflare Pages only through account-owner authorization; static only.
+
+
+## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
+NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.
+The original GAD Schedule amendment/Gazette and commencement dates have not yet been retrieved. Both changes are recorded as cabinet_approved_notification_pending. The old e-Service animal husbandry label is preserved and provisionally crosswalked to a canonical candidate. The procurement change is limited to allocation/administration of the Rules; it does not prove that all tender issuers, procurement operations or MP eProcurement administration moved to Finance. Do not mark either change legally effective until the original instrument is obtained.
+
+## IGOD category discovery snapshot
+120 raw memberships captured across nine non-department categories: 15 directorates/commissionerates, 4 attached/subordinated offices, 6 commissions/committees (stale page), 9 statutory/autonomous bodies, 25 boards/undertakings, 7 PSUs/JVs/companies/societies, 24 academies/institutions, 5 schemes/programmes/missions/applications and 25 visible Others entries out of 40 results. Districts page shows 55 results; first 25 names captured. Counts are non-additive, category labels may overlap, and raw memberships are not canonical entities. Parent links/legal form remain unresolved. 
+
+## Next execution point
+1. Retrieve original GAD notification/Gazette implementing the 17 Mar 2026 Cabinet decisions and effective dates.
+2. Extract remaining 15 Others entries and 30 district names from IGOD page continuation.
+3. Reconcile the 120 IGOD memberships against e-Service, portal navigation, nested department pages and statutory instruments; deduplicate only after legal identity review.
+4. Continue current GAD Schedule comparison and per-department HOD/attached office hierarchy.

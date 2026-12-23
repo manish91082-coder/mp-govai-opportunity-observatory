@@ -32,5 +32,20 @@
     "effective_date_status": "exact commencement clause pending retrieval of original GAD circular",
     "verification_status": "officially_reported",
     "notes": "Legacy e-Service label; do not count as separate current department."
+  },
+  {
+    "crosswalk_id": "XW-MP-DEPT-ANIMAL-HUSBANDRY-TO-COW-HUSBANDRY",
+    "source_entity_id": "MP-DEPT-ANIMAL_HUSBANDRY",
+    "source_label": "पशुपालन विभाग (legacy e-Service selector label)",
+    "canonical_entity_id": "MP-DEPT-COW_HUSBANDRY_ANIMAL",
+    "relationship_type": "renamed_to",
+    "basis_claim_ids": [
+      "CLM-CABINET-ANIMAL-HUSBANDRY-RENAME-2026"
+    ],
+    "as_of_basis": "Cabinet approval reported 2026-03-17",
+    "effective_from": null,
+    "effective_date_status": "Cabinet approval reported; original Schedule amendment notification and commencement clause not retrieved",
+    "verification_status": "secondary",
+    "notes": "Provisional rename crosswalk only. Keep canonical_candidate pending until original GAD notification is verified."
   }
 ]

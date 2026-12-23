@@ -193,5 +193,32 @@
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
     "notes": "Shown as society/office under the combined department in the 2023-24 administrative report; current registration and parent relationship require confirmation."
+  },
+  {
+    "entity_id": "MP-DEPT-COW_HUSBANDRY_ANIMAL",
+    "name": "Cow Husbandry and Animal Husbandry Department",
+    "name_hi": "गौपालन एवं पशुपालन विभाग",
+    "aliases": [
+      "पशुपालन विभाग",
+      "पशुपालन एवं डेयरी विकास विभाग",
+      "Animal Husbandry Department",
+      "Animal Husbandry and Dairy Development Department"
+    ],
+    "entity_type": "department",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Government department",
+    "headquarters": "Bhopal, Madhya Pradesh",
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "secondary",
+    "record_status": "canonical_candidate",
+    "classification_status": "cabinet_approved_pending_official_notification",
+    "evidence_ids": [
+      "CLM-CABINET-ANIMAL-HUSBANDRY-RENAME-2026"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-07",
+    "notes": "Cabinet approval reported on 17 Mar 2026 to amend the Business (Allocation) Rules Schedule and rename Animal Husbandry and Dairy Development Department to Cow Husbandry and Animal Husbandry Department. Original Gazette/GAD notification and effective date not located as of this snapshot. This is a pending canonical candidate, not a legally final verified name."
   }
 ]

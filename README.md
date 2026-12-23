@@ -42,3 +42,11 @@ This repository is Public. Commit only code and public, non-sensitive research. 
 
 ## Current status
 Phase 1 directory reconciliation is underway. The authoritative statewide master department count remains null until current GAD Rules/Schedule and all relevant reorganization orders are reconciled.
+
+
+## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
+NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.
+The original GAD Schedule amendment/Gazette and commencement dates have not yet been retrieved. Both changes are recorded as cabinet_approved_notification_pending. The old e-Service animal husbandry label is preserved and provisionally crosswalked to a canonical candidate. The procurement change is limited to allocation/administration of the Rules; it does not prove that all tender issuers, procurement operations or MP eProcurement administration moved to Finance. Do not mark either change legally effective until the original instrument is obtained.
+
+## IGOD category discovery snapshot
+120 raw memberships captured across nine non-department categories: 15 directorates/commissionerates, 4 attached/subordinated offices, 6 commissions/committees (stale page), 9 statutory/autonomous bodies, 25 boards/undertakings, 7 PSUs/JVs/companies/societies, 24 academies/institutions, 5 schemes/programmes/missions/applications and 25 visible Others entries out of 40 results. Districts page shows 55 results; first 25 names captured. Counts are non-additive, category labels may overlap, and raw memberships are not canonical entities. Parent links/legal form remain unresolved. 

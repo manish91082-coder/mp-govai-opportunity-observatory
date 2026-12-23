@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD directory membership candidate",
+  "type": "object",
+  "required": [
+    "membership_id",
+    "directory_category",
+    "directory_category_code",
+    "category_result_total",
+    "visible_position",
+    "display_name",
+    "source_page_url",
+    "retrieved_at",
+    "capture_status",
+    "source_evidence_id",
+    "record_status",
+    "legal_form_status",
+    "parent_relationship_status",
+    "evidence_grade"
+  ],
+  "properties": {
+    "membership_id": {
+      "type": "string"
+    },
+    "directory_category": {
+      "type": "string"
+    },
+    "directory_category_code": {
+      "type": "string"
+    },
+    "category_result_total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "visible_position": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "official_website_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "source_page_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_page_last_updated": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "capture_status": {
+      "enum": [
+        "complete_named_listing",
+        "complete_named_listing_from_stale_page",
+        "partial_visible_records"
+      ]
+    },
+    "source_evidence_id": {
+      "type": "string"
+    },
+    "record_status": {
+      "const": "raw_directory_membership_candidate"
+    },
+    "legal_form_status": {
+      "const": "not_determined_from_directory_category"
+    },
+    "parent_entity_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parent_relationship_status": {
+      "const": "unresolved"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

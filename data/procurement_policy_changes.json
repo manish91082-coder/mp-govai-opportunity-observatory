@@ -1,0 +1,19 @@
+[
+  {
+    "policy_change_id": "MP-PROCUREMENT-RULES-ALLOCATION-2026-03-17",
+    "policy_name": "Madhya Pradesh Stores Purchase and Service Procurement Rules",
+    "change_type": "allocation_of_business",
+    "cabinet_decision_date": "2026-03-17",
+    "previous_allocated_department": "Micro, Small and Medium Enterprises Department",
+    "cabinet_approved_allocated_department": "Finance Department",
+    "status": "cabinet_approved_notification_pending",
+    "implementing_notification_date": null,
+    "effective_from": null,
+    "gazette_number": null,
+    "source_claim_ids": [
+      "CLM-CABINET-PROCUREMENT-RULES-TRANSFER-2026"
+    ],
+    "scope_limit": "Administrative allocation of the Rules only. Does not prove that all procurement operations, tender issuing authorities, MP eProcurement portal administration or departmental procurement powers transferred to Finance.",
+    "required_verification": "Original GAD amendment, Gazette publication and commencement date; compare with current official procurement rules and instructions."
+  }
+]
