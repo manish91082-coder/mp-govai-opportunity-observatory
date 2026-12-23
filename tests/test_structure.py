@@ -378,6 +378,31 @@ class StructureTests(unittest.TestCase):
         self.assertIn("01 Jan 2019",flag["issue"])
         self.assertIn("10 SDMs and 10 Tehsildars",flag["issue"])
         self.assertIn("original GovtPress PDF",flag["publication_rule"])
+    def test_indore_gazette_jurisdiction_schedule_has_ten_tehsil_rows(self):
+        rows=load("indore_tehsil_gazette_jurisdiction_schedule.json")
+        self.assertEqual(len(rows),10)
+        self.assertEqual(sum(x["schedule_action"]=="new_tehsil_created" for x in rows),5)
+        self.assertEqual({x["tehsil_name"] for x in rows},{"JUNI INDORE","KANADIA","BICHOLI HAPSI","MALHARGANJ","KHUDEL","RAU","DR. AMBEDKAR NAGAR (MHOW)","SANWER","DEPALPUR","HATOD"})
+        self.assertTrue(all(x["effective_from"]=="2019-01-01" for x in rows))
+    def test_indore_new_tehsil_gazette_patwari_halka_schedule_is_traceable(self):
+        rows=load("indore_tehsil_gazette_jurisdiction_schedule.json")
+        new={x["tehsil_name"]:x for x in rows if x["schedule_action"]=="new_tehsil_created"}
+        self.assertEqual(new["KANADIA"]["schedule_totals"],{"patwari_halkas":12,"villages":30})
+        self.assertEqual(new["BICHOLI HAPSI"]["schedule_totals"],{"patwari_halkas":17,"villages":27})
+        self.assertEqual(new["MALHARGANJ"]["headquarters"],"Chhota Bangarda")
+        self.assertEqual(new["KHUDEL"]["headquarters"],"Kajipalasia")
+        self.assertEqual(new["RAU"]["schedule_totals"],{"patwari_halkas":20,"villages":28})
+        rau=new["RAU"]["incoming_components"]
+        mhow=next(x for x in rau if x["source_tehsil"]=="Mhow (Dr Ambedkar Nagar)")
+        self.assertEqual(mhow["specific_villages"],["Pigdamber (part of PH 3 only)"])
+    def test_indore_old_tehsil_boundary_transfers_are_separately_registered(self):
+        rows=load("indore_tehsil_gazette_jurisdiction_schedule.json")
+        old={x["tehsil_name"]:x for x in rows if x["schedule_action"]=="existing_tehsil_limits_altered"}
+        self.assertEqual(old["SANWER"]["outgoing_components"][0]["destination_tehsil"],"Malharganj")
+        self.assertEqual(old["HATOD"]["outgoing_components"][0]["patwari_halka_numbers"],[17,36,37,38])
+        self.assertEqual(old["DEPALPUR"]["outgoing_components"][0]["destination_tehsil"],"Rau")
+        self.assertEqual(old["DR. AMBEDKAR NAGAR (MHOW)"]["outgoing_components"][0]["destination_tehsil"],"Rau")
+        self.assertTrue(all(x["original_govtpress_pdf_retrieved"] is False for x in rows))
     def test_historical_indore_role_structure_contains_no_people_or_current_workforce_claims(self):
         rows=load("historical_role_structure_observations.json")
         self.assertEqual(len(rows),5)

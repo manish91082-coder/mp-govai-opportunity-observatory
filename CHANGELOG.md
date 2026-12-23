@@ -180,3 +180,9 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Corrected Demography page footer metadata from 30 Jul 2026 to 08 Aug 2019; added explicit correction claim.
 - Updated all ten candidate records and name crosswalk notes; historical 2021 five-tehsil table remains unchanged as a historical snapshot.
 - Updated dashboard, schema, validator and five structural tests (57 total).
+
+## 2.6 — 23 December 2026
+- Added a ten-row Indore Gazette jurisdiction schedule, covering the remaining Juni Indore tehsil, five new tehsils, and boundary transfers affecting Mhow, Sanwer, Depalpur and Hatod.
+- Captured Gazette-described RIC / Patwari Halka components and schedule village/PH totals for the five new tehsils; preserved Pigdamber-only scope within Mhow PH 3 transfer to Rau.
+- Added dashboard table, source-linked schema, validator checks and three tests (60 total).
+- Retained caveat: archival Gazette transcription only; original GovtPress PDF not downloaded, LGD codes and current spatial jurisdiction mapping remain pending.

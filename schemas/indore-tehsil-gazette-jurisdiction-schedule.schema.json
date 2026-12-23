@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Indore Gazette tehsil jurisdiction schedule row",
+  "type": "object",
+  "required": [
+    "schedule_id",
+    "district_candidate_id",
+    "tehsil_name",
+    "schedule_action",
+    "effective_from",
+    "gazette_notification_no",
+    "gazette_date",
+    "gazette_published_on",
+    "incoming_components",
+    "outgoing_components",
+    "source_id",
+    "claim_id",
+    "original_govtpress_pdf_retrieved",
+    "lgd_crosswalk_status"
+  ],
+  "properties": {
+    "schedule_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "tehsil_name": {
+      "type": "string"
+    },
+    "schedule_action": {
+      "enum": [
+        "remaining_tehsil_renamed",
+        "new_tehsil_created",
+        "existing_tehsil_limits_altered"
+      ]
+    },
+    "prior_tehsil_names": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "effective_from": {
+      "type": "string",
+      "format": "date"
+    },
+    "gazette_notification_no": {
+      "type": "string"
+    },
+    "gazette_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "gazette_published_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "headquarters": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "incoming_components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_tehsil",
+          "revenue_inspector_circle",
+          "patwari_halka_numbers",
+          "specific_villages",
+          "component_type"
+        ]
+      }
+    },
+    "outgoing_components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "destination_tehsil",
+          "revenue_inspector_circle",
+          "patwari_halka_numbers",
+          "specific_villages",
+          "component_type"
+        ]
+      }
+    },
+    "schedule_totals": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "original_govtpress_pdf_retrieved": {
+      "const": false
+    },
+    "lgd_crosswalk_status": {
+      "const": "pending"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

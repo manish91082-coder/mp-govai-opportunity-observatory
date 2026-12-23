@@ -1,0 +1,515 @@
+[
+  {
+    "schedule_id": "GAZ-INDORE-JUNI-INDORE",
+    "tehsil_name": "JUNI INDORE",
+    "schedule_action": "remaining_tehsil_renamed",
+    "prior_tehsil_names": [
+      "Indore"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": "Indore",
+    "incoming_components": [],
+    "outgoing_components": [],
+    "schedule_totals": null,
+    "summary": "Remaining area of old Tehsil Indore receives the new name Juni Indore; headquarters Indore.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-KANADIA",
+    "tehsil_name": "KANADIA",
+    "schedule_action": "new_tehsil_created",
+    "prior_tehsil_names": [
+      "Indore"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": "Kanadia",
+    "incoming_components": [
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Indore-3",
+        "patwari_halka_numbers": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          48,
+          49
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      }
+    ],
+    "outgoing_components": [],
+    "schedule_totals": {
+      "patwari_halkas": 12,
+      "villages": 30
+    },
+    "summary": "Created from Tehsil Indore territory; Gazette schedule states 12 Patwari Halkas and 30 villages.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-BICHOLI-HAPSI",
+    "tehsil_name": "BICHOLI HAPSI",
+    "schedule_action": "new_tehsil_created",
+    "prior_tehsil_names": [
+      "Indore"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": "Bicholi Hapsi",
+    "incoming_components": [
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Indore-4",
+        "patwari_halka_numbers": [
+          52,
+          54,
+          55,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Indore-2",
+        "patwari_halka_numbers": [
+          23,
+          24
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Rau",
+        "patwari_halka_numbers": [
+          20,
+          21,
+          22
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      }
+    ],
+    "outgoing_components": [],
+    "schedule_totals": {
+      "patwari_halkas": 17,
+      "villages": 27
+    },
+    "summary": "Created from three Indore tehsil RI-circle components; Gazette schedule states 17 Patwari Halkas and 27 villages.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-MALHARGANJ",
+    "tehsil_name": "MALHARGANJ",
+    "schedule_action": "new_tehsil_created",
+    "prior_tehsil_names": [
+      "Indore",
+      "Sanwer",
+      "Hatod"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": "Chhota Bangarda",
+    "incoming_components": [
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Indore-2",
+        "patwari_halka_numbers": [
+          32
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Rau",
+        "patwari_halka_numbers": [
+          1,
+          2,
+          6,
+          7,
+          8
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Sanwer",
+        "revenue_inspector_circle": "Dharampuri-2",
+        "patwari_halka_numbers": [
+          36,
+          37,
+          38,
+          39
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Hatod",
+        "revenue_inspector_circle": "Hatod",
+        "patwari_halka_numbers": [
+          17,
+          36,
+          37,
+          38
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      }
+    ],
+    "outgoing_components": [],
+    "schedule_totals": {
+      "patwari_halkas": 14,
+      "villages": 26
+    },
+    "summary": "Created from Indore, Sanwer and Hatod territory; Gazette schedule states 14 Patwari Halkas and 26 villages.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-KHUDEL",
+    "tehsil_name": "KHUDEL",
+    "schedule_action": "new_tehsil_created",
+    "prior_tehsil_names": [
+      "Indore"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": "Kajipalasia",
+    "incoming_components": [
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Bicholi-5",
+        "patwari_halka_numbers": [
+          45,
+          50,
+          51,
+          61,
+          67,
+          68,
+          69,
+          70,
+          77,
+          78,
+          79
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Khudel",
+        "patwari_halka_numbers": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          80,
+          81,
+          82,
+          83
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      }
+    ],
+    "outgoing_components": [],
+    "schedule_totals": {
+      "patwari_halkas": 20,
+      "villages": 50
+    },
+    "summary": "Created from Indore tehsil territory; Gazette schedule states 20 Patwari Halkas and 50 villages.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-RAU",
+    "tehsil_name": "RAU",
+    "schedule_action": "new_tehsil_created",
+    "prior_tehsil_names": [
+      "Indore",
+      "Depalpur",
+      "Mhow"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": "Rau",
+    "incoming_components": [
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Rau",
+        "patwari_halka_numbers": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Indore",
+        "revenue_inspector_circle": "Indore-2",
+        "patwari_halka_numbers": [
+          17,
+          18,
+          19
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Depalpur",
+        "revenue_inspector_circle": "Betma",
+        "patwari_halka_numbers": [
+          86,
+          87,
+          88
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      },
+      {
+        "source_tehsil": "Mhow (Dr Ambedkar Nagar)",
+        "revenue_inspector_circle": "Mhow",
+        "patwari_halka_numbers": [
+          1,
+          2,
+          3
+        ],
+        "specific_villages": [
+          "Pigdamber (part of PH 3 only)"
+        ],
+        "component_type": "transferred_area_with_specific_village_scope"
+      }
+    ],
+    "outgoing_components": [],
+    "schedule_totals": {
+      "patwari_halkas": 20,
+      "villages": 28
+    },
+    "summary": "Created from Indore, Depalpur and Mhow territory; PH 3 from Mhow contributes only village Pigdamber. Gazette schedule states 20 Patwari Halkas and 28 villages.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-MHOW-BOUNDARY-CHANGE",
+    "tehsil_name": "DR. AMBEDKAR NAGAR (MHOW)",
+    "schedule_action": "existing_tehsil_limits_altered",
+    "prior_tehsil_names": [
+      "Mhow (Dr Ambedkar Nagar)"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": null,
+    "incoming_components": [],
+    "outgoing_components": [
+      {
+        "destination_tehsil": "Rau",
+        "revenue_inspector_circle": "Mhow",
+        "patwari_halka_numbers": [
+          1,
+          2,
+          3
+        ],
+        "specific_villages": [
+          "Pigdamber (PH 3 only)"
+        ],
+        "component_type": "transferred_area_with_specific_village_scope"
+      }
+    ],
+    "schedule_totals": null,
+    "summary": "Existing Mhow (Dr Ambedkar Nagar) tehsil is one of the five whose limits were altered; PH 1–2 and village Pigdamber within PH 3 are transferred to Rau.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-SANWER-BOUNDARY-CHANGE",
+    "tehsil_name": "SANWER",
+    "schedule_action": "existing_tehsil_limits_altered",
+    "prior_tehsil_names": [
+      "Sanwer"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": null,
+    "incoming_components": [],
+    "outgoing_components": [
+      {
+        "destination_tehsil": "Malharganj",
+        "revenue_inspector_circle": "Dharampuri-2",
+        "patwari_halka_numbers": [
+          36,
+          37,
+          38,
+          39
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      }
+    ],
+    "schedule_totals": null,
+    "summary": "Existing Sanwer tehsil is one of the five whose limits were altered; PH 36–39 of RI Circle Dharampuri-2 move to Malharganj.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-DEPALPUR-BOUNDARY-CHANGE",
+    "tehsil_name": "DEPALPUR",
+    "schedule_action": "existing_tehsil_limits_altered",
+    "prior_tehsil_names": [
+      "Depalpur"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": null,
+    "incoming_components": [],
+    "outgoing_components": [
+      {
+        "destination_tehsil": "Rau",
+        "revenue_inspector_circle": "Betma",
+        "patwari_halka_numbers": [
+          86,
+          87,
+          88
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      }
+    ],
+    "schedule_totals": null,
+    "summary": "Existing Depalpur tehsil is one of the five whose limits were altered; PH 86–88 of RI Circle Betma move to Rau.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  },
+  {
+    "schedule_id": "GAZ-INDORE-HATOD-BOUNDARY-CHANGE",
+    "tehsil_name": "HATOD",
+    "schedule_action": "existing_tehsil_limits_altered",
+    "prior_tehsil_names": [
+      "Hatod"
+    ],
+    "effective_from": "2019-01-01",
+    "headquarters": null,
+    "incoming_components": [],
+    "outgoing_components": [
+      {
+        "destination_tehsil": "Malharganj",
+        "revenue_inspector_circle": "Hatod",
+        "patwari_halka_numbers": [
+          17,
+          36,
+          37,
+          38
+        ],
+        "specific_villages": [],
+        "component_type": "transferred_area"
+      }
+    ],
+    "schedule_totals": null,
+    "summary": "Existing Hatod tehsil is one of the five whose limits were altered; PH 17 and PH 36–38 of RIC Hatod move to Malharganj.",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "gazette_notification_no": "F-1-49/2018/VII/6",
+    "gazette_date": "2018-12-17",
+    "gazette_published_on": "2018-12-28",
+    "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+    "claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+    "evidence_grade": "S",
+    "original_govtpress_pdf_retrieved": false,
+    "lgd_crosswalk_status": "pending",
+    "notes": "Transcribed from the Gazette archive text. Original Government Press MP PDF was not downloaded directly. Treat component schedule as historical legal-text evidence; confirm via original PDF and current LGD/Revenue exports before asserting current boundaries."
+  }
+]

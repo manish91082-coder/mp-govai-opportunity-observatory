@@ -204,3 +204,10 @@ The former “5 vs 10” conflict is now interpreted as a stale-page metadata/da
 - The 2021 Collector-forwarded District Environment Plan also preserves an older five-tehsil table and an inconsistent ten-tehsil narrative (nine names visible). Keep it as a historical snapshot, not current roster evidence.
 
 The project therefore records 10 as the best-supported published/operational roster count, while the final legal sign-off field remains null because the original Government Press MP Gazette PDF was not downloaded directly. The Gazette text is currently reviewed via an archive transcription. Individual LGD sub-district codes, Patwari Halka/village jurisdictions, and exact tehsil/subdivision boundary crosswalks remain pending; same-name subdivisions are not automatically merged with tehsils.
+
+
+## Gazette-notified Indore tehsil jurisdiction schedule — 23 December 2026
+
+A ten-row historical jurisdiction schedule is now structured from the archived text of MP Gazette No.52 Part I, notification F-1-49/2018/VII/6, dated 17 Dec 2018, published 28 Dec 2018 and effective 01 Jan 2019. It records five new tehsils and the boundary changes/transfers out of Mhow, Sanwer, Depalpur and Hatod. For the five newly created tehsils it records the source schedule's Revenue Inspector Circle / Patwari Halka components and reported totals; where a transfer is a specific village within a Patwari Halka (Pigdamber within Mhow PH 3), that exception remains explicit.
+
+This is a transcription from an archival Gazette text source, not a direct original Government Press MP PDF download. Every row preserves original_govtpress_pdf_retrieved=false and lgd_crosswalk_status=pending. These are historical notified schedule elements, not current map polygons or current revenue-record certification. Before using for official jurisdiction, verify the original GovtPress Gazette PDF and reconcile to current LGD sub-district codes, RI Circles, Patwari Halkas, villages and current Revenue orders. Same-name Revenue Subdivisions are not automatically merged with Tehsils.

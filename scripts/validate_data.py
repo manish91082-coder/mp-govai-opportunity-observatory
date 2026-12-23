@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -202,6 +202,22 @@ def main():
                 if item.get("module") in seen: ERRORS.append(f"eoffice_product_suite_reference[{i}]: duplicate module")
                 seen.add(item.get("module"))
                 if item.get("deployment_status_indore")!="not_verified" or item.get("deployment_status_statewide")!="not_verified": ERRORS.append(f"eoffice_product_suite_reference[{i}]: generic catalogue cannot establish live deployment")
+        elif name=="indore_tehsil_gazette_jurisdiction_schedule":
+            seen=set()
+            expected={"JUNI INDORE","KANADIA","BICHOLI HAPSI","MALHARGANJ","KHUDEL","RAU","DR. AMBEDKAR NAGAR (MHOW)","SANWER","DEPALPUR","HATOD"}
+            for i,item in enumerate(value):
+                require(item,["schedule_id","district_candidate_id","tehsil_name","schedule_action","effective_from","gazette_notification_no","gazette_date","gazette_published_on","incoming_components","outgoing_components","source_id","claim_id","original_govtpress_pdf_retrieved","lgd_crosswalk_status"],f"indore_tehsil_gazette_jurisdiction_schedule[{i}]")
+                if item.get("schedule_id") in seen: ERRORS.append(f"indore_tehsil_gazette_jurisdiction_schedule[{i}]: duplicate schedule id")
+                seen.add(item.get("schedule_id"))
+                if item.get("effective_from")!="2019-01-01" or item.get("gazette_notification_no")!="F-1-49/2018/VII/6": ERRORS.append(f"indore_tehsil_gazette_jurisdiction_schedule[{i}]: notification date/effective date mismatch")
+                if item.get("source_id") not in {x.get("source_id") for x in (load("sources") or [])}: ERRORS.append(f"indore_tehsil_gazette_jurisdiction_schedule[{i}]: source reference missing")
+                if item.get("claim_id") not in {x.get("claim_id") for x in (load("evidence_claims") or [])}: ERRORS.append(f"indore_tehsil_gazette_jurisdiction_schedule[{i}]: claim reference missing")
+                if item.get("original_govtpress_pdf_retrieved") is not False or item.get("lgd_crosswalk_status")!="pending": ERRORS.append(f"indore_tehsil_gazette_jurisdiction_schedule[{i}]: preserve original PDF/LGD caveats")
+                for component in item.get("incoming_components",[])+item.get("outgoing_components",[]):
+                    if not component.get("revenue_inspector_circle") or not isinstance(component.get("patwari_halka_numbers"),list) or not component.get("patwari_halka_numbers"): ERRORS.append(f"indore_tehsil_gazette_jurisdiction_schedule[{i}]: incomplete RIC/PH component")
+            if {x.get("tehsil_name") for x in value}!=expected: ERRORS.append("Indore Gazette jurisdiction schedule must cover all ten current tehsil names")
+            if sum(1 for x in value if x.get("schedule_action")=="new_tehsil_created")!=5: ERRORS.append("Indore Gazette schedule must contain five new tehsil rows")
+            if sum(len(x.get("incoming_components",[])) for x in value if x.get("schedule_action")=="new_tehsil_created")!=12: ERRORS.append("Indore Gazette new-tehsil schedule component count must be 12")
         elif name=="indore_current_revenue_tehsil_roster":
             seen=set()
             expected={"JUNI INDORE","KANADIA","BICHOLI HAPSI","MALHARGANJ","KHUDEL","RAU","DR. AMBEDKAR NAGAR (MHOW)","SANWER","DEPALPUR","HATOD"}

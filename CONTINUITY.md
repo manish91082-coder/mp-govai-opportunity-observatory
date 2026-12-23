@@ -296,3 +296,16 @@ The project therefore records 10 as the best-supported published/operational ros
 3. Verify the five new tehsil headquarters against official current Revenue directory / Gazette original; the five pre-existing tehsil headquarters remain null until official evidence is captured.
 4. Keep ten revenue subdivisions as a distinct administrative layer; no one-to-one matching based on names.
 5. Extend the same pattern to current district-wise tehsil roster, blocks, ULBs, Gram Panchayats, villages and offices after Indore's legal/LGD crosswalk is stable.
+
+
+## Gazette-notified Indore tehsil jurisdiction schedule — 23 December 2026
+
+A ten-row historical jurisdiction schedule is now structured from the archived text of MP Gazette No.52 Part I, notification F-1-49/2018/VII/6, dated 17 Dec 2018, published 28 Dec 2018 and effective 01 Jan 2019. It records five new tehsils and the boundary changes/transfers out of Mhow, Sanwer, Depalpur and Hatod. For the five newly created tehsils it records the source schedule's Revenue Inspector Circle / Patwari Halka components and reported totals; where a transfer is a specific village within a Patwari Halka (Pigdamber within Mhow PH 3), that exception remains explicit.
+
+This is a transcription from an archival Gazette text source, not a direct original Government Press MP PDF download. Every row preserves original_govtpress_pdf_retrieved=false and lgd_crosswalk_status=pending. These are historical notified schedule elements, not current map polygons or current revenue-record certification. Before using for official jurisdiction, verify the original GovtPress Gazette PDF and reconcile to current LGD sub-district codes, RI Circles, Patwari Halkas, villages and current Revenue orders. Same-name Revenue Subdivisions are not automatically merged with Tehsils.
+
+## Next execution point after Gazette schedule extraction
+1. Obtain the original Government Press Madhya Pradesh PDF for Gazette notification F-1-49/2018/VII/6 and verify the archived text page-by-page.
+2. Reconcile every Gazette RIC/Patwari Halka reference to current Revenue Department registers and permitted LGD exports; individual LGD codes remain null.
+3. Obtain current village lists per tehsil and verify whether any post-2019 boundary amendments changed the Gazette schedule.
+4. Keep the schedule as a historical-notification layer, distinct from the current administrative geometry layer.
