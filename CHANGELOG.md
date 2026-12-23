@@ -1,3 +1,9 @@
+## 2.6 — 23 December 2026
+- Added individual source and evidence-claim records for the six indexed 2024 Business (Allocation) Rules amendments.
+- Linked each date/number to its exact third-party Gazette index URL; embedded Drive PDF content remains unverified.
+- Kept all sources disabled and set no inferred Schedule effects or department-count changes.
+- Added regression tests for source/claim linkage, PDF-not-retrieved status and null authoritative count.
+
 ## 2.5 — 23 December 2026
 - Separated the third-party-indexed Business (Allocation) Rules amendment No.30 dated 12 Feb 2024 from the same-date F-1-5/2020 PHME merger reference.
 - Recorded the No.30 PDF preview sign-in barrier and kept its text/Schedule effects unverified.

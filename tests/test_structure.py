@@ -38,6 +38,23 @@ class StructureTests(unittest.TestCase):
         self.assertNotEqual(amendment["source_id"], phme["source_ids"][0])
         self.assertIsNone(rules["authoritative_department_count"])
 
+    def test_business_allocation_2024_amendments_have_separate_source_claims_and_no_inferred_effects(self):
+        rules = load("rules_version_register.json")
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        expected = [("2024-02-12", "30"), ("2024-03-22", "110"), ("2024-07-10", "197"),
+                    ("2024-09-26", "280"), ("2024-09-26", "279"), ("2024-11-18", "317")]
+        for date, number in expected:
+            row = next(x for x in rules["identified_amendments"] if x["date"] == date and str(x["number"]) == number)
+            source = next(x for x in sources if x["source_id"] == row["source_id"])
+            claim = next(x for x in claims if x["claim_id"] == row["claim_id"])
+            self.assertFalse(source["enabled"])
+            self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
+            self.assertFalse(claim["pdf_bytes_retrieved"])
+            self.assertIn("original Gazette", claim["scope_limit"])
+        self.assertIsNone(rules["authoritative_department_count"])
+        self.assertFalse(rules["current_consolidated_schedule_as_of_2026_12_23"])
+
     def test_rules_register_keeps_authoritative_count_null(self):
         rules=load("rules_version_register.json")
         self.assertIsNone(rules["authoritative_department_count"])

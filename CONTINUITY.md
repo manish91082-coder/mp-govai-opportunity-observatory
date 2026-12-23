@@ -395,3 +395,12 @@ This is now captured as a V1 dated judicial observation, not a current master de
 The third-party GAD Rules index lists a Business (Allocation) Rules amendment dated 12 Feb 2024 with indexed notification No.30. Its embedded PDF preview on Google Drive displays a sign-in page in the current retrieval; substantive text and Schedule effects remain unverified. This is recorded as metadata only, evidence grade S.
 
 A separate GAD reference F-1-5/2020 dated 12 Feb 2024 relates to the Public Health and Family Welfare / Medical Education merger/name-change, corroborated by the official department Administrative Report 2023-24. The two same-date documents are now separate records. Do not use the PHME merger reference as the identifier for Rules amendment No.30, or infer that No.30 implemented the merger. Both original notifications remain required.
+
+
+## Business (Allocation) Rules amendment index chain — 23 December 2026
+
+The base 06 Oct 2023 Rules entry links individual third-party GAD Gazette pages. The following date/number metadata is now source-linked in the version register: No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), No.280 and No.279 (26 Sep 2024), and No.317 (18 Nov 2024). Each page embeds a Google Drive PDF preview; the PDF content was not obtained/read in this execution. These records are grade S metadata only. No Schedule edits, commencement dates or departmental allocation changes are inferred.
+
+Gazette No.369 (30 Dec 2025) is separately represented by the archived Gazette text and had its Schedule text inspected; original Government Press hosting remains preferred. The 4 Dec 2026 ministerial charge order under Rule 4 is separate from Schedule amendments. The F-1-5/2020 PHME merger/name-change reference is also separate from the Business (Allocation) Rules amendment No.30 dated 12 Feb 2024.
+
+The base rules file and all amendment index records form a retrieval chain, not yet an authoritative consolidated Schedule. Current master department count stays null until original primary instruments, effective dates and the complete Schedule are reconciled.

@@ -259,3 +259,8 @@ An official MP High Court common order delivered 20 May 2025 (Neutral Citation 2
 ## GAD Rules-chain correction — February 2024
 
 The third-party GAD Rules index separately lists a Business (Allocation) Rules amendment as No.30 dated 12 Feb 2024. Its linked Google Drive preview is sign-in blocked; contents remain unverified. The PHME merger reference F-1-5/2020, also dated 12 Feb 2024, is a separate document corroborated by the department's 2023-24 report. Keep both records distinct and retrieve both primary instruments before updating the legal entity crosswalk or Schedule.
+
+
+## Business (Allocation) Rules version chain: source-linked metadata status
+
+The 06 Oct 2023 base compilation now has source-linked amendment index records for No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), Nos.280 and 279 (26 Sep 2024), and No.317 (18 Nov 2024), plus Gazette No.369 (30 Dec 2025). The 2024 pages are third-party indexes with embedded Google Drive previews whose PDF contents were not extracted. Their dates/numbers are metadata only; no Schedule effects can be inferred. Primary Gazette/GAD PDFs and a line-by-line Schedule diff remain the Phase 1 acceptance blocker.
