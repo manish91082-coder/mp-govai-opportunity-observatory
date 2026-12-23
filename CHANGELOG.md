@@ -1,3 +1,8 @@
+## 2.3 — 23 December 2026
+- Corrected stale plan/checkpoint language that still described five Indore Revenue Tehsils as the latest official count.
+- Distinguished historical five-count snapshots from the ten-name best-supported operational candidate roster, corroborated by Gazette transcription, 2026 officer directory and LGD-source IGOD listing.
+- Kept legally verified current count null pending original Government Press PDF and current LGD/Revenue jurisdiction evidence.
+
 ## 2.2 — 23 December 2026
 - Identified the official data.gov.in Sub-Districts CSV file URL via a secondary download-link discovery path.
 - Added a source record and evidence claim that explicitly classify the URL as an unverified access lead; API detail page exposes Generate API Key.
