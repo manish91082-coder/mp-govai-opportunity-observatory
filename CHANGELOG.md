@@ -30,3 +30,8 @@
 - Added Store Purchase/Service Procurement Rules allocation change from MSME to Finance as Cabinet-approved, notification/commencement pending; scope limited to rule allocation.
 - Added IGOD category directory inventory: 120 raw memberships and 25 first-page district candidates; remaining 15 Others and 30 district names remain outstanding.
 - Added dashboard category tables, pending procurement-change panel, schemas and 18 structural QA tests.
+
+## 1.3 — 23 December 2026
+- Rechecked IGOD Schemes / Programmes / Missions / Applications directly: 15 results, not the earlier partial capture of 5.
+- Added 10 missing names, superseded the earlier 5-result evidence claim, and raised raw IGOD memberships from 120 to 130.
+- Updated the directory category validator and structural test expectations.

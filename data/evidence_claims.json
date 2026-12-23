@@ -221,19 +221,6 @@
     "review_required": true
   },
   {
-    "claim_id": "CLM-IGOD-SCHEMES-5-20261223",
-    "claim_text": "The IGOD Madhya Pradesh Schemes / Programmes / Missions / Applications page displayed 5 results and Last Updated 23 Dec 2026. This is a programme/portal discovery category rather than a department or institution count.",
-    "publisher": "Integrated Government Online Directory",
-    "source_url": "https://igod.gov.in/sg/MP/SPMA/organizations",
-    "published_date": "2026-12-23",
-    "retrieved_at": "2026-12-23",
-    "evidence_grade": "V1",
-    "verification_status": "officially_reported",
-    "confidence": "high_for_page_result_count_only",
-    "scope_limit": "Programme/platform entries; not independent legal entities by default",
-    "review_required": true
-  },
-  {
     "claim_id": "CLM-IGOD-OTHERS-40-20261223",
     "claim_text": "The IGOD Madhya Pradesh Others category page displayed 40 results and Last Updated 23 Dec 2026. The current page-text extraction captured 25 visible named entries; candidate extraction is therefore incomplete.",
     "publisher": "Integrated Government Online Directory",
@@ -283,6 +270,19 @@
     "verification_status": "secondary",
     "confidence": "high_for_reported_cabinet_approval; legal_effective_date_pending",
     "scope_limit": "Rule-allocation change only; does not prove all tender procurement ownership or issuing authority shifted",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-IGOD-SCHEMES-15-20261223",
+    "claim_text": "The directly opened IGOD Madhya Pradesh Schemes / Programmes / Missions / Applications page displayed 15 named results and Last Updated 23 Dec 2026. The current extraction captures all 15 visible entries. A previous partial extraction recorded only five; that count has been superseded. This category contains mixed programmes, portals, missions and entities and must not be treated as 15 independent legal institutions.",
+    "publisher": "Integrated Government Online Directory",
+    "source_url": "https://igod.gov.in/sg/MP/SPMA/organizations",
+    "published_date": "2026-12-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_page_result_count_and_visible_labels",
+    "scope_limit": "Mixed programme/portal category; not legal-entity count and parentage not inferred",
     "review_required": true
   }
 ]

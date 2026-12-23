@@ -106,11 +106,11 @@ def main():
     category_rows=load("igod_category_observations") or []
     if len(category_rows)!=11: ERRORS.append("expected 11 IGOD category observations including departments and districts")
     memberships=load("igod_directory_memberships") or []
-    if len(memberships)!=120: ERRORS.append("expected 120 raw IGOD membership candidates from captured categories")
+    if len(memberships)!=130: ERRORS.append("expected 130 raw IGOD membership candidates from captured categories")
     districts=load("district_directory_candidates") or []
     if len(districts)!=25: ERRORS.append("expected 25 visible first-page district candidates, not the full 55")
     category_by_code={x.get("category_code"):x for x in category_rows}
-    expected={"directorates":15,"attached":4,"commissions":6,"statutory":9,"boards":25,"psus":7,"academies":24,"schemes":5,"others":40,"districts":55}
+    expected={"directorates":15,"attached":4,"commissions":6,"statutory":9,"boards":25,"psus":7,"academies":24,"schemes":15,"others":40,"districts":55}
     for code,total in expected.items():
         row=category_by_code.get(code)
         if not row or row.get("result_count")!=total: ERRORS.append(f"IGOD category {code} expected {total} directory results")

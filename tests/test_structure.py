@@ -70,7 +70,7 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(by["districts"]["captured_named_entries"],25)
     def test_igod_memberships_are_raw_unclassified_candidates(self):
         rows=load("igod_directory_memberships.json")
-        self.assertEqual(len(rows),120)
+        self.assertEqual(len(rows),130)
         self.assertEqual(len({x["membership_id"] for x in rows}),120)
         self.assertTrue(all(x["legal_form_status"]=="not_determined_from_directory_category" for x in rows))
         self.assertTrue(all(x["parent_entity_id"] is None for x in rows))

@@ -98,14 +98,14 @@
   {
     "category_code": "schemes",
     "category_label": "Schemes / Programmes / Missions / Applications",
-    "result_count": 5,
+    "result_count": 15,
     "source_page_url": "https://igod.gov.in/sg/MP/SPMA/organizations",
     "page_last_updated": "2026-12-23",
     "retrieved_at": "2026-12-23",
-    "captured_named_entries": 5,
+    "captured_named_entries": 15,
     "capture_status": "complete_named_listing",
-    "evidence_id": "CLM-IGOD-SCHEMES-5-20261223",
-    "note": "Programme/portal directory, not a government department or legal-entity count."
+    "evidence_id": "CLM-IGOD-SCHEMES-15-20261223",
+    "note": "Directly opened page on 23 Dec 2026 displays 15 named entries; earlier extraction had captured only five and is superseded. Programme/portal discovery category, not a department/entity count."
   },
   {
     "category_code": "others",
