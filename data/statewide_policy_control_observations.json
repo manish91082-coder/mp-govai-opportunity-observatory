@@ -104,6 +104,10 @@
     ],
     "evidence_grade": "S",
     "reviewed_at": "2026-12-23",
-    "notes": "Does not prove go-live completion, all-office coverage or current active use. Personal names and contact details excluded. The newspaper article does not state a government circular/order number; none is inferred."
+    "notes": "Does not prove go-live completion, all-office coverage or current active use. Personal names and contact details excluded. The newspaper article does not state a government circular/order number; none is inferred. Structured counts reflect only the newspaper's report; no actual go-live confirmation is implied.",
+    "reported_training_count": 22,
+    "reported_training_group_count": 2,
+    "planned_go_live_date": "2025-04-01",
+    "current_dec_2026_status": "not_verified"
   }
 ]
