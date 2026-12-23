@@ -69,3 +69,11 @@
 - Added 3 aggregate role-family observations: SDM 10, Tehsildar 10, Janpad Panchayat CEO 4; excluded all personal names/contact data; marked not workforce strength.
 - Added 4 eOffice process-surface research candidates: Letter Panji, eFile receipts, eFile digitisation and file movement; workflow steps/roles/volumes remain unknown and no verified opportunities are asserted.
 - Added dashboard role-family and process-surface tables, two schemas, validator guardrails and three structural tests (30 total).
+
+## 2.0 — 23 December 2026
+- Inspected four eOffice manuals/formats linked from Indore district's official page, including relevant PDF page screenshots.
+- Upgraded four eOffice process surfaces from catalogue topics to manual-described step sequences with generic role categories, control points, exception paths, page references and evidence claims.
+- Kept current Indore deployment, current role assignments, volumes and SOP verification unconfirmed; all four remain research candidates.
+- Added five historical manual/template source records and claims; flagged demo-site practice-only warning, legacy FTP credential examples and Employee Master Data link label/filename mismatch.
+- No personal or credential values entered into project datasets; added sensitive-example exclusion guardrails.
+- Dashboard displays expandable manual-described steps; validator and 31 structural tests enforce research-only status and manual provenance.

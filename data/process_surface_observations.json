@@ -3,13 +3,13 @@
     "process_observation_id": "PROC-INDORE-EOFFICE-LETTER-PANJI",
     "district_candidate_id": "MP-DISTRICT-021",
     "process_domain": "electronic office/file management",
-    "observed_process_topic": "Letter Panji",
+    "observed_process_topic": "Incoming letter receipt / Letter Panji / diarisation",
     "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
     "source_claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
     "source_page_last_updated": "2022-01-13",
-    "evidence_status": "training_topic_listed",
-    "workflow_steps": "not_extracted_from_manual",
-    "roles": "not_mapped",
+    "evidence_status": "steps_extracted_from_officially_linked_receipts_manual",
+    "workflow_steps": "1) Receive physical letter. 2) Scan to PDF (manual states grayscale or black-and-white). 3) Open Receipts → Browse & Diarise. 4) Upload the PDF. 5) Fill mandatory diary metadata. 6) Choose Generate (register and issue receipt number) OR Generate & Send (register and route). 7) Receipt becomes available in Created/Inbox. 8) Route to recipient by person/designation; CC may be used. 9) Further actions include Send Back, Put in File/Create File, Copy, Dispatch, Attach File/Receipt, Email Diarisation, acknowledgement and movement tracking.",
+    "roles": "Manual-described generic roles: receiving/diarising user; recipient officer or department; sender/source; dispatch/section function. Exact Indore role/designation mapping not verified.",
     "volume": "unknown",
     "systems": "eOffice described in public resource catalogue",
     "automation_class_candidates": [
@@ -18,19 +18,41 @@
       "search and retrieval"
     ],
     "candidate_status": "research_candidate_only",
-    "notes": "Training tutorial title only; do not present as proof of a live local process."
+    "notes": "Workflow extracted from a historical manual linked by Indore district page. Not verified as current live Indore process. Demo environment is practice-only; no formal documents should be uploaded there. Current routing, service levels and volumes unknown.",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021"
+    ],
+    "manual_page_references": [
+      "PDF printed pages 5–13",
+      "PDF printed pages 18–31"
+    ],
+    "control_points": [
+      "Mandatory diary metadata",
+      "Generate versus Generate & Send choice",
+      "Recipient/department selection",
+      "Movement and Send Back history"
+    ],
+    "exception_paths": [
+      "Send Back to original source",
+      "Put in File or Create File",
+      "Edit before movement; manual notes editability may be restricted after movement"
+    ],
+    "local_deployment_verification": "not_verified"
   },
   {
     "process_observation_id": "PROC-INDORE-EOFFICE-EFILE-RECEIPTS",
     "district_candidate_id": "MP-DISTRICT-021",
     "process_domain": "electronic office/file management",
-    "observed_process_topic": "eFile receipts",
+    "observed_process_topic": "Physical file digitisation and eFile migration",
     "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
     "source_claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
     "source_page_last_updated": "2022-01-13",
-    "evidence_status": "user_manual_listed",
-    "workflow_steps": "not_extracted_from_manual",
-    "roles": "not_mapped",
+    "evidence_status": "steps_extracted_from_officially_linked_digitisation_manual",
+    "workflow_steps": "1) Arrange physical notesheets and correspondence in sequence. 2) Paginate. 3) Remove pins/thread. 4) Create section/file folder structure. 5) Scan notesheet separately to Notesheet folder. 6) Scan correspondence separately to Correspondence folder. 7) Manual specifies PDF, black-and-white or grayscale, 150–200 dpi and page-count-based naming. 8) Upload scanned folders to manual-described FTP workspace. 9) In eOffice Migration, select file heads and import the source file. 10) Map correspondence PDF folder to destination Receipt folder and notesheet PDF folder to Note folder. 11) Verify Details. 12) Continue migration; edit/diary correspondence metadata and generate a unique registration number. 13) Finalise migration.",
+    "roles": "Manual-described generic roles: scanning/digitisation operator; section/user; eOffice migration user; technical support/PMU role referenced in manual. Actual Indore office assignments not verified.",
     "volume": "unknown",
     "systems": "eOffice described in public resource catalogue",
     "automation_class_candidates": [
@@ -39,19 +61,42 @@
       "metadata validation"
     ],
     "candidate_status": "research_candidate_only",
-    "notes": "User manual title is listed; manual content and operational workflow need inspection."
+    "notes": "Historical manual specifies 150–200 dpi grayscale/black-and-white scanning and FTP steps. Credentials/sample identifiers were not copied or used. Current file-transfer channel, security, retention and scanning rules must be reconfirmed.",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-2021"
+    ],
+    "manual_page_references": [
+      "PDF printed pages 2–3",
+      "PDF printed pages 11–23"
+    ],
+    "control_points": [
+      "Page sequence and pagination",
+      "Notesheet/correspondence separation",
+      "PDF naming and scan quality",
+      "Source-to-destination folder mapping",
+      "Verify Details before finalisation",
+      "Unique registration number"
+    ],
+    "exception_paths": [
+      "Manual refers users to technical support for scanning problems",
+      "Verify Details is the pre-finalisation check for source/destination folders"
+    ],
+    "local_deployment_verification": "not_verified"
   },
   {
     "process_observation_id": "PROC-INDORE-EOFFICE-DIGITISATION",
     "district_candidate_id": "MP-DISTRICT-021",
     "process_domain": "electronic office/file management",
-    "observed_process_topic": "eFile digitisation",
+    "observed_process_topic": "Notesheet preparation, noting and draft approval",
     "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
     "source_claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
     "source_page_last_updated": "2022-01-13",
-    "evidence_status": "process_format_and_user_manual_listed",
-    "workflow_steps": "not_extracted_from_manual",
-    "roles": "not_mapped",
+    "evidence_status": "steps_extracted_from_officially_linked_efile_process_manual",
+    "workflow_steps": "1) Open the related eFile. 2) Add Green Note (manual says saved automatically; after file movement it cannot be changed). 3) Add Yellow Note (not auto-saved; submit, then Edit/Discard/Confirm; Confirm converts to Green). 4) Quick Noting may use Hindi/English templates. 5) Reference correspondence by page number to create a hyperlink. 6) For a reply/draft, open Draft → Create New Draft. 7) Enter required draft/communication details and type/upload Word content; save. 8) View Draft → Preview/Edit/Approve. 9) Approving authority approves; manual says approval converts Word draft to PDF and further editing is not allowed. 10) Draft receives a computer file number.",
+    "roles": "Manual-described generic roles: file user/note writer; receiving/next file user; approving authority. Blank movement format separately shows clerk and three officer-level fields, but exact local designations and approval matrix are not verified.",
     "volume": "unknown",
     "systems": "eOffice described in public resource catalogue",
     "automation_class_candidates": [
@@ -61,19 +106,45 @@
       "exception routing"
     ],
     "candidate_status": "research_candidate_only",
-    "notes": "Do not design production automations until the source manual, legal retention rules and current implementation are verified."
+    "notes": "Manual-derived flow only. Do not automate or bypass designated approval. Current business rules, retention and role matrix require confirmation.",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-PDF",
+      "SRC-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021",
+      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021"
+    ],
+    "manual_page_references": [
+      "eFile Process Manual PDF printed pages 14–17",
+      "PDF printed pages 23–45",
+      "File Movement Format PDF printed page 1"
+    ],
+    "control_points": [
+      "Green/Yellow note save and editability differences",
+      "Reference page links",
+      "Mandatory draft fields",
+      "Human approval before PDF conversion",
+      "Post-approval immutability"
+    ],
+    "exception_paths": [
+      "Yellow Note can be edited/discarded before Confirm",
+      "Draft can be edited before approval",
+      "After approval, PDF is described as non-editable"
+    ],
+    "local_deployment_verification": "not_verified"
   },
   {
     "process_observation_id": "PROC-INDORE-EOFFICE-FILE-MOVEMENT",
     "district_candidate_id": "MP-DISTRICT-021",
     "process_domain": "electronic office/file management",
-    "observed_process_topic": "eFile file movement",
+    "observed_process_topic": "File movement, dispatch, follow-up and send-back",
     "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
     "source_claim_id": "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
     "source_page_last_updated": "2022-01-13",
-    "evidence_status": "process_format_listed",
-    "workflow_steps": "not_extracted_from_manual",
-    "roles": "not_mapped",
+    "evidence_status": "steps_extracted_from_officially_linked_efile_process_manual",
+    "workflow_steps": "1) Send file/draft to designated recipient or section. 2) Track movements and receipt details in file action tabs. 3) Approved draft dispatch may be by CRU (inward/outward section) or by self. 4) CRU dispatch requires dispatch details; follow-up or no-follow-up may be selected. 5) Dispatch/Send records appear in sent history. 6) Send Back returns a file to the sender/previous holder. 7) Attachments can include a complete file or a receipt; the manual distinguishes attached receipts from file content and describes remarks for detaching receipts.",
+    "roles": "Manual-described generic roles: sending user; receiving officer/section; CRU/inward-outward dispatch function; approving authority; original sender for Send Back. Current Indore role names and delegations not verified.",
     "volume": "unknown",
     "systems": "eOffice described in public resource catalogue",
     "automation_class_candidates": [
@@ -82,6 +153,34 @@
       "rules-based reminders"
     ],
     "candidate_status": "research_candidate_only",
-    "notes": "Listed process-format document; process routing and escalation rules must come from current approved manuals/circulars."
+    "notes": "Process extracted from historical manuals only. Not a verified current Indore SLA, routing or role-authorization policy.",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-PDF",
+      "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF",
+      "SRC-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021",
+      "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021",
+      "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021"
+    ],
+    "manual_page_references": [
+      "eFile Process Manual PDF printed pages 45–53 and 62–67",
+      "Receipts Manual PDF printed pages 13–21",
+      "File Movement Format PDF printed page 1"
+    ],
+    "control_points": [
+      "Recipient/section assignment",
+      "CRU versus self-dispatch",
+      "Follow-up versus no-follow-up choice",
+      "Movement history",
+      "Send Back action and remarks"
+    ],
+    "exception_paths": [
+      "Send Back to previous sender",
+      "Attachment/receipt detachment with remarks",
+      "Manual differentiates CRU dispatch and self-dispatch paths"
+    ],
+    "local_deployment_verification": "not_verified"
   }
 ]

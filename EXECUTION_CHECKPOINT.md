@@ -96,3 +96,15 @@ The Indore District Officers directory (last updated 16 Oct 2026) has 10 SDM des
 ### Process-surface research candidates
 Four process surfaces are registered from the eOffice public resource catalogue: Letter Panji, eFile receipts, eFile digitisation and file movement. Workflow steps have not been extracted from manuals; roles are not mapped; transaction volume is unknown; and every row has status research_candidate_only. No automation opportunity is recommended until manuals, current routing/retention rules and actual deployment are reviewed.
 
+
+
+## eOffice manual content review — supersedes earlier unextracted-step note (23 December 2026)
+The four linked historical manuals/process formats have now been inspected, including relevant page screenshots. The four Indore eOffice process-surface records have been upgraded from title-only catalogue topics to manual-described steps:
+1. Incoming letter receipt / Letter Panji: scan to PDF, Browse & Diarise, upload, mandatory metadata, Generate or Generate & Send, recipient routing, send-back, file attachment, dispatch and movement tracking.
+2. Physical file digitisation/eFile migration: arrange and paginate notesheets/correspondence, separate scans, PDF and grayscale/black-white 150–200 dpi specification, naming/folders, FTP upload, source→destination mapping, Verify Details and finalise.
+3. Notesheet/draft approval: Green/Yellow note persistence semantics, quick noting/reference, draft creation, preview/edit/approval; approved Word draft converts to non-editable PDF.
+4. File movement/dispatch: CRU or self-dispatch, follow-up/no-follow-up, movement history, Send Back, file/receipt attachment and detach controls.
+
+Manual references and claims are attached to each row. These are historical manual-described flows, not verified current Indore operations. Exact current role assignments and approval matrix remain unverified; generic manual-described roles are recorded, process volume remains unknown, and every item remains research_candidate_only. The manual page was last updated 13 Jan 2022 and linked documents are legacy resources; current deployment/version/SOP/access controls need confirmation.
+
+Security/privacy guardrails: the receipts manual says the ministry demo site is for practice only and formal documents must not be uploaded there. Legacy manuals include credential-like examples and screenshots with example user identifiers; none are copied or used. The page's “Employee Master Data Base Format” link opens a file titled “Sample Email Account Format”; only the label/filename mismatch and sensitive field categories are recorded. No employee rows, names, phone numbers, email addresses, DOBs, logins or credentials are stored. Two additional data-quality flags cover legacy manuals and sensitive examples.

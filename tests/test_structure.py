@@ -143,7 +143,7 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["current_status"]=="contradictory_pending_lgd_revenue_reconciliation" for x in rows if x["unit_type"]=="revenue_tehsil"))
     def test_indore_data_quality_flags_expose_counts_and_census_freeze(self):
         flags=load("administrative_unit_data_quality_flags.json")
-        self.assertEqual(len(flags),5)
+        self.assertEqual(len(flags),7)
         ids={x["flag_id"] for x in flags}
         self.assertTrue({"DQ-INDORE-TEHSIL-COUNT-CONFLICT","DQ-INDORE-VILLAGE-COUNT-CONFLICT","DQ-LGD-CAPTCHA-ACCESS","DQ-MP-ADMIN-UNIT-CENSUS-FREEZE"}.issubset(ids))
     def test_lgd_source_registered_but_not_automated(self):
@@ -172,14 +172,31 @@ class StructureTests(unittest.TestCase):
         rows=load("process_surface_observations.json")
         self.assertEqual(len(rows),4)
         self.assertTrue(all(x["candidate_status"]=="research_candidate_only" for x in rows))
-        self.assertTrue(all(x["workflow_steps"]=="not_extracted_from_manual" for x in rows))
-        self.assertTrue(all(x["roles"]=="not_mapped" and x["volume"]=="unknown" for x in rows))
+        self.assertTrue(all(len(x["workflow_steps"])>120 for x in rows))
+        self.assertTrue(all(len(x["roles"])>20 and x["volume"]=="unknown" for x in rows))
+        self.assertTrue(all(x["local_deployment_verification"]=="not_verified" for x in rows))
+        self.assertTrue(all(x["manual_source_ids"] and x["manual_claim_ids"] for x in rows))
+        topics={x["observed_process_topic"] for x in rows}
+        self.assertIn("Incoming letter receipt / Letter Panji / diarisation",topics)
+        self.assertIn("Physical file digitisation and eFile migration",topics)
+        self.assertIn("Notesheet preparation, noting and draft approval",topics)
+        self.assertIn("File movement, dispatch, follow-up and send-back",topics)
     def test_public_system_observations_do_not_infer_employee_usage(self):
         rows=load("digital_system_observations.json")
         self.assertEqual(len(rows),2)
         self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)"})
+        eoffice=next(x for x in rows if x["system_name"]=="eOffice (district resource catalogue)")
+        self.assertEqual(eoffice["manual_review_status"],"historical_published_manual_content_reviewed")
+        self.assertTrue(eoffice["sensitive_examples_excluded"])
+        self.assertEqual(len(eoffice["manuals_analysed"]),4)
         self.assertTrue(all(x["employee_workflow_usage"]=="not_verified" for x in rows))
         self.assertTrue(all(x["department_integrations"]=="not_verified" for x in rows))
+    def test_indore_sensitive_manual_examples_not_ingested(self):
+        flags=load("administrative_unit_data_quality_flags.json")
+        flag=next(x for x in flags if x["flag_id"]=="DQ-INDORE-EOFFICE-SENSITIVE-EXAMPLES")
+        self.assertIn("Do not copy credentials",flag["publication_rule"])
+        claim=next(x for x in load("evidence_claims.json") if x["claim_id"]=="CLM-INDORE-EMPLOYEE-EMAIL-TEMPLATE-PRIVACY-2021")
+        self.assertIn("No sample values",claim["claim_text"])
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)

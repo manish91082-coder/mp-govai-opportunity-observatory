@@ -25,8 +25,15 @@
   },
   "source_count_conflicts": [
     "10 tehsil names vs 5 Revenue Tehsils",
-    "2019 village-row sum 677 vs 2026 Revenue Villages 676"
+    "2019 village-row sum 677 vs 2026 Revenue Villages 676",
+    "eOffice resource catalogue page is dated 13 Jan 2022; manual content is historical and does not prove current Indore implementation or current policy."
   ],
   "parent_linkage_rule": "No individual tehsil/subdivision/block-to-LGD code or tehsil-block parentage is asserted until LGD codes and Revenue/Panchayat records are obtained.",
-  "next_step": "Acquire official Madhya Pradesh LGD exports/codes for Indore district, plus current Revenue Department tehsil/subdivision order and Panchayat/Janpad block crosswalk. Keep CAPTCHA protected public lookup manual."
+  "next_step": "Confirm current Indore eOffice deployment/version/coverage/owner with official operational evidence; inspect remaining checklist/System Requirements and DFA artefacts; use only aggregate non-personal evidence.",
+  "process_surface_research_candidates": 4,
+  "manual_content_reviewed": true,
+  "current_process_volumes_verified": false,
+  "current_indore_eoffice_deployment_verified": false,
+  "personal_employee_data_ingested": false,
+  "open_flags": 7
 }

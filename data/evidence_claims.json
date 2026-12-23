@@ -570,5 +570,70 @@
     "confidence": "high_for_directory_role_listing",
     "scope_limit": "No personal officer information is retained; role listings do not settle the tehsil-count discrepancy.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021",
+    "claim_text": "The officially linked 31-page eFile Receipts manual documents an incoming-letter flow: scan the received letter to PDF; use Browse & Diarise and upload; fill mandatory diary fields; choose Generate to register and receive a receipt number, or Generate & Send to register and route; subsequently use Inbox, Send, Send Back, Put in File/Create File, Copy, Dispatch, Movement, Edit, Close, Attach Receipt/File, Email Diarisation and Acknowledgement. This is a historical manual linked by Indore district eOffice page, not evidence that these steps are currently used in Indore offices.",
+    "publisher": "District Administration Indore / published eOffice manual",
+    "source_url": "https://cdn.s3waas.gov.in/s31385974ed5904a438616ff7bdb3f7439/uploads/2021/02/2021022534.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_linked_manual_describes_process",
+    "confidence": "high_for_manual_content",
+    "scope_limit": "Historical manual; current deployment, employee usage, approval hierarchy, volumes and current system version unverified. Demo site is practice-only; no formal documents should be uploaded there.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-2021",
+    "claim_text": "The officially linked 23-page digitisation/migration manual describes: arrange notesheets and correspondence in sequence; paginate; remove pins/thread; create section/file folders; scan notesheets and correspondence separately; save as PDF; use black-and-white or grayscale at 150–200 dpi; use page-count-based file naming; upload scanned files to an FTP workspace; migrate source folders into destination Notesheet/Receipt areas; run Verify Details; diary correspondence; generate a unique registration number; and finalise migration. The manual contains legacy FTP login examples in screenshots; credentials are excluded from project data and no FTP access is attempted.",
+    "publisher": "District Administration Indore / published eOffice manual",
+    "source_url": "https://cdn.s3waas.gov.in/s31385974ed5904a438616ff7bdb3f7439/uploads/2021/02/2021022530.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_linked_manual_describes_process",
+    "confidence": "high_for_manual_content",
+    "scope_limit": "Historical manual, not a current approved procedure. Validate current scanning standards, file size rules, transfer channel, retention, information security, volumes and deployment before solution design.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021",
+    "claim_text": "The officially linked 71-page eFile process manual describes Green Notes and Yellow Notes (Yellow requires explicit submit/confirm handling; conversion to Green changes persistence/editability), Quick Noting, references, draft creation, draft preview/edit/approval, approval conversion from Word to PDF after which the draft is not editable, dispatch by CRU or self, follow-up/no-follow-up options, movement/send-back, and attachment actions. This manual is a process description only; local office adoption, current version, actual approval matrix and operational policy are not verified.",
+    "publisher": "District Administration Indore / published eOffice manual",
+    "source_url": "https://cdn.s3waas.gov.in/s31385974ed5904a438616ff7bdb3f7439/uploads/2021/02/2021022579.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_linked_manual_describes_process",
+    "confidence": "high_for_manual_content",
+    "scope_limit": "Historical manual, not an approved current local SOP. Human approval remains a control point; do not infer authority titles or bypass approvals.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021",
+    "claim_text": "The officially linked two-page File Movement Process Format is a blank office-level form with fields for office and branch information, branch clerk name/designation, and first-, second- and third-level officers/designations to whom a file is submitted. It demonstrates that the published format contemplates multi-level presentation/approval fields; it does not establish any completed Indore office workflow or current named approval matrix.",
+    "publisher": "District Administration Indore / published eOffice resource",
+    "source_url": "https://cdn.s3waas.gov.in/s31385974ed5904a438616ff7bdb3f7439/uploads/2021/02/2021022541.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_linked_blank_process_format",
+    "confidence": "high_for_form_fields",
+    "scope_limit": "Blank form only; no completed office entries, current designations, routing rules or SLA values.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-EMPLOYEE-EMAIL-TEMPLATE-PRIVACY-2021",
+    "claim_text": "The Indore eOffice resource page labels link 87 as Employee Master Data Base Format, but the downloaded one-page file is titled Sample Email Account Format. It contains categories of personal/identity, contact, employment and account-identifying fields. The label/filename mismatch is flagged. No sample values or employee records are copied into the observatory; this template is retained only as a privacy and data-governance warning.",
+    "publisher": "District Administration Indore / published eOffice resource link",
+    "source_url": "https://cdn.s3waas.gov.in/s31385974ed5904a438616ff7bdb3f7439/uploads/2021/02/2021022528.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "officially_linked_template_label_mismatch",
+    "confidence": "high_for_file_title_and_sensitive_field_categories",
+    "scope_limit": "Do not ingest template values or personal data; link label/actual file purpose requires clarification.",
+    "review_required": true
   }
 ]

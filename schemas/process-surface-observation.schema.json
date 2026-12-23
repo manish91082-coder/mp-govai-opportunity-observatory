@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Publicly documented process-surface observation",
+  "title": "Manual-derived process-surface research observation",
   "type": "object",
   "required": [
     "process_observation_id",
@@ -14,7 +14,10 @@
     "roles",
     "volume",
     "candidate_status",
-    "automation_class_candidates"
+    "automation_class_candidates",
+    "manual_source_ids",
+    "manual_claim_ids",
+    "local_deployment_verification"
   ],
   "properties": {
     "process_observation_id": {
@@ -43,10 +46,12 @@
       "type": "string"
     },
     "workflow_steps": {
-      "const": "not_extracted_from_manual"
+      "type": "string",
+      "minLength": 120
     },
     "roles": {
-      "const": "not_mapped"
+      "type": "string",
+      "minLength": 20
     },
     "volume": {
       "const": "unknown"
@@ -62,6 +67,41 @@
     },
     "candidate_status": {
       "const": "research_candidate_only"
+    },
+    "manual_source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "manual_claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "manual_page_references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "control_points": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exception_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "local_deployment_verification": {
+      "const": "not_verified"
     },
     "notes": {
       "type": "string"

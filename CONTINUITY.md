@@ -136,3 +136,22 @@ Four process surfaces are registered from the eOffice public resource catalogue:
 3. Confirm current eOffice deployment, covered offices, active user groups and system ownership from official operational evidence. The resource page alone is insufficient.
 4. Reconcile the 10 SDM/10 Tehsildar/4 Janpad CEO directory entries against current sanctioned/posted role counts only if official aggregate data is published. Do not ingest personal names or phone numbers.
 5. Keep process candidates unverified until process volumes and current operating procedures are established.
+
+
+## eOffice manual content review — supersedes earlier unextracted-step note (23 December 2026)
+The four linked historical manuals/process formats have now been inspected, including relevant page screenshots. The four Indore eOffice process-surface records have been upgraded from title-only catalogue topics to manual-described steps:
+1. Incoming letter receipt / Letter Panji: scan to PDF, Browse & Diarise, upload, mandatory metadata, Generate or Generate & Send, recipient routing, send-back, file attachment, dispatch and movement tracking.
+2. Physical file digitisation/eFile migration: arrange and paginate notesheets/correspondence, separate scans, PDF and grayscale/black-white 150–200 dpi specification, naming/folders, FTP upload, source→destination mapping, Verify Details and finalise.
+3. Notesheet/draft approval: Green/Yellow note persistence semantics, quick noting/reference, draft creation, preview/edit/approval; approved Word draft converts to non-editable PDF.
+4. File movement/dispatch: CRU or self-dispatch, follow-up/no-follow-up, movement history, Send Back, file/receipt attachment and detach controls.
+
+Manual references and claims are attached to each row. These are historical manual-described flows, not verified current Indore operations. Exact current role assignments and approval matrix remain unverified; generic manual-described roles are recorded, process volume remains unknown, and every item remains research_candidate_only. The manual page was last updated 13 Jan 2022 and linked documents are legacy resources; current deployment/version/SOP/access controls need confirmation.
+
+Security/privacy guardrails: the receipts manual says the ministry demo site is for practice only and formal documents must not be uploaded there. Legacy manuals include credential-like examples and screenshots with example user identifiers; none are copied or used. The page's “Employee Master Data Base Format” link opens a file titled “Sample Email Account Format”; only the label/filename mismatch and sensitive field categories are recorded. No employee rows, names, phone numbers, email addresses, DOBs, logins or credentials are stored. Two additional data-quality flags cover legacy manuals and sensitive examples.
+
+## Next process-research execution point
+1. Obtain current approved eOffice SOP/version, deployment coverage and operational owner for Indore; the 2021/2022 resource catalogue is not enough.
+2. Confirm whether Green/Yellow Notes, eFile receipt routing, CRU/self dispatch, migration and current editability/retention rules remain the same in the live version.
+3. Inspect the pre-implementation checklist and system configuration documents for deployment scope and prerequisites, without copying account credentials or personal data.
+4. Obtain published aggregate process volumes, turnaround times, file aging/return rates and office-level coverage if officially available; otherwise keep volumes null/unknown.
+5. Build a process map and automation alternatives only after these current operating controls and exception paths are validated.

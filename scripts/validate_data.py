@@ -125,8 +125,10 @@ def main():
                 require(item,["process_observation_id","district_candidate_id","process_domain","observed_process_topic","source_id","source_claim_id","evidence_status","workflow_steps","roles","volume","candidate_status","automation_class_candidates"],f"process_surface_observations[{i}]")
                 if item.get("process_observation_id") in seen: ERRORS.append(f"process_surface_observations[{i}]: duplicate observation id")
                 seen.add(item.get("process_observation_id"))
-                if item.get("workflow_steps")!="not_extracted_from_manual": ERRORS.append(f"process_surface_observations[{i}]: workflow steps must remain unextracted until manuals are reviewed")
-                if item.get("roles")!="not_mapped" or item.get("volume")!="unknown": ERRORS.append(f"process_surface_observations[{i}]: roles and volumes must remain unknown")
+                if not isinstance(item.get("workflow_steps"),str) or len(item.get("workflow_steps",""))<120: ERRORS.append(f"process_surface_observations[{i}]: manual-derived workflow description must be captured with sufficient detail")
+                if not isinstance(item.get("roles"),str) or len(item.get("roles",""))<20 or item.get("volume")!="unknown": ERRORS.append(f"process_surface_observations[{i}]: generic manual-described role categories may be recorded but actual volume must remain unknown")
+                if item.get("local_deployment_verification")!="not_verified": ERRORS.append(f"process_surface_observations[{i}]: local deployment must remain unverified")
+                if not item.get("manual_source_ids") or not item.get("manual_claim_ids"): ERRORS.append(f"process_surface_observations[{i}]: extracted workflow must point to manual source and claim")
                 if item.get("candidate_status")!="research_candidate_only": ERRORS.append(f"process_surface_observations[{i}]: catalogue topics are not verified workflow opportunities")
         elif name=="administrative_unit_name_crosswalk":
             seen=set()
@@ -212,12 +214,14 @@ def main():
     if len(name_crosswalk)!=10: ERRORS.append("Indore name-only tehsil/subdivision crosswalk must contain 10 candidates")
     if any(x.get("parent_link_created") is not False for x in name_crosswalk): ERRORS.append("Indore name match candidates must not create parent/equivalence links")
     unit_flags=load("administrative_unit_data_quality_flags") or []
-    if len(unit_flags)!=5: ERRORS.append("Indore pilot must keep five explicit source-quality flags")
+    if len(unit_flags)!=7: ERRORS.append("Indore pilot must keep seven explicit source-quality flags")
     if not any(x.get("flag_id")=="DQ-INDORE-TEHSIL-COUNT-CONFLICT" for x in unit_flags): ERRORS.append("Indore tehsil count conflict must remain flagged")
     lgd_sources=[x for x in (load("sources") or []) if x.get("source_id")=="SRC-LGD-MAIN"]
     if len(lgd_sources)!=1 or lgd_sources[0].get("enabled") is not False: ERRORS.append("LGD source must be registered and remain manual/disabled pending access review")
     systems=load("digital_system_observations") or []
     if len(systems)!=2 or {x.get("system_name") for x in systems}!={"Indore GIS","eOffice (district resource catalogue)"}: ERRORS.append("expected Indore GIS and eOffice public resource observations")
+    eoffice_system=next((x for x in systems if x.get("system_name")=="eOffice (district resource catalogue)"),{})
+    if eoffice_system.get("manual_review_status")!="historical_published_manual_content_reviewed" or eoffice_system.get("sensitive_examples_excluded") is not True: ERRORS.append("eOffice manuals must be marked historical and sensitive example values excluded")
     if any(x.get("employee_workflow_usage")!="not_verified" or x.get("department_integrations")!="not_verified" for x in systems): ERRORS.append("public descriptions cannot establish internal employee usage or integrations")
     roles=load("role_family_observations") or []
     if len(roles)!=3: ERRORS.append("expected three Indore role-family aggregate observations")
@@ -227,6 +231,12 @@ def main():
     process_surfaces=load("process_surface_observations") or []
     if len(process_surfaces)!=4: ERRORS.append("expected four eOffice process-surface research candidates")
     if any(x.get("candidate_status")!="research_candidate_only" for x in process_surfaces): ERRORS.append("eOffice resource topics must not be promoted to verified opportunities")
+    source_ids={x.get("source_id") for x in (load("sources") or [])}
+    claim_ids={x.get("claim_id") for x in (load("evidence_claims") or [])}
+    for i,item in enumerate(process_surfaces):
+        if any(s not in source_ids for s in item.get("manual_source_ids",[])): ERRORS.append(f"process_surface_observations[{i}]: manual source reference missing")
+        if any(c not in claim_ids for c in item.get("manual_claim_ids",[])): ERRORS.append(f"process_surface_observations[{i}]: manual evidence claim missing")
+    if not any(x.get("flag_id")=="DQ-INDORE-EOFFICE-SENSITIVE-EXAMPLES" for x in unit_flags): ERRORS.append("sensitive legacy eOffice examples must remain excluded and flagged")
     summary=load("indore_admin_pilot_summary")
     if not isinstance(summary,dict) or summary.get("data_quality",{}).get("confirmed_current_tehsil_count") is not None: ERRORS.append("Indore pilot summary must not invent a current tehsil count")
     nav_summary=load("navigation_crosswalk_summary")
