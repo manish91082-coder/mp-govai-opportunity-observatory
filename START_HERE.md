@@ -1,12 +1,11 @@
 # Start Here
 
-The repository is active:
-https://github.com/manish91082-coder/mp-govai-opportunity-observatory
+Repository: https://github.com/manish91082-coder/mp-govai-opportunity-observatory
 
 - Branch: main
 - Visibility observed: Public
-- Latest verified commit: 10c194d53dfe0180faf52c5dd15c7ab43ea04b9d
-- GitHub Actions validation run #3: SUCCESS
+- Phase 0 scaffold and validation workflow are installed.
+- GitHub Actions validation runs #1 through #4 passed; the Actions tab is the live status source.
 
 ## Cloudflare Pages owner setup
 In the account owner's Cloudflare dashboard:
@@ -23,4 +22,4 @@ Do not share Cloudflare credentials or tokens in chat or commit them. Authorise 
 Every commit is public. Never commit credentials, employee personal data, confidential government material, restricted tender files or unpublished contracts.
 
 ## Current research stage
-Phase 0 scaffold and repository validation are complete. Continue with GAD, IGOD and MP e-Service organisation taxonomy reconciliation. All source monitors remain disabled pending manual terms/robots review. The source-watch workflow is manual-only.
+Phase 0 scaffold is complete. Continue with GAD, IGOD and MP e-Service organisation taxonomy reconciliation. All source monitors remain disabled pending manual terms/robots review. The source-watch workflow is manual-only.

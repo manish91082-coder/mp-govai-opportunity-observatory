@@ -2,9 +2,8 @@
 
 **Canonical repository:** https://github.com/manish91082-coder/mp-govai-opportunity-observatory  
 **Branch:** main · **Visibility:** Public  
-**Latest verified commit:** `10c194d53dfe0180faf52c5dd15c7ab43ea04b9d`  
-**Latest validation:** GitHub Actions run `51339307480`, SUCCESS  
-**Current stage:** Phase 0 complete; Phase 1 Master Government Entity Registry next.
+**Latest recorded validation:** GitHub Actions run #4, SUCCESS  
+**Current stage:** Phase 0 dashboard committed; Phase 1 Master Government Entity Registry next.
 
 ## Mission
 Build an evidence-led, continuously updated research observatory for Madhya Pradesh government internal administrative operations. Map departments/public institutions; verify existing systems and role-family processes; discover feasible process/workflow/automation/analytics/AI opportunities; monitor public procurement; and generate source-linked concept notes and Mini-DPR drafts.

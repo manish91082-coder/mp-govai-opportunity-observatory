@@ -4,9 +4,9 @@
 - Repository: https://github.com/manish91082-coder/mp-govai-opportunity-observatory
 - Branch: main
 - Visibility: Public
-- Latest verified commit: `10c194d53dfe0180faf52c5dd15c7ab43ea04b9d`
-- GitHub Actions run #3: `51339307480`, completed SUCCESS.
-- Workflow: Validate Observatory.
+- GitHub Actions validation runs #1 through #4: completed SUCCESS.
+- Latest recorded validation at this checkpoint: run #4, on commit `446e56efd6a6b690e7ba550b0d2bf9274cd98713`.
+- See the repository Actions tab for live status of later commits.
 
 ## Phase 0 installed
 - Hindi-first responsive bilingual dashboard with executive, entity, tender, opportunity, evidence and Concept Note/Mini-DPR views.
@@ -25,8 +25,7 @@
 - Entity, tender, process, system and opportunity registries remain empty pending source reconciliation and evidence verification. No data has been fabricated.
 
 ## QA
-- GitHub Actions run #3 passed Python data validation, four structural tests and JavaScript syntax checks.
-- Prior remote runs #1 and #2 also passed their then-current validation steps.
+- GitHub Actions runs #1 to #4 completed successfully. The strengthened workflow checks Python data validation, four structural tests and JavaScript syntax.
 - Local dry-run of source watcher passed; all source candidates skipped because disabled/pending manual terms review.
 - No automatic official source scraping currently enabled.
 
@@ -41,4 +40,4 @@ Static-hosted UI + versioned JSON + manually triggered GitHub source metadata sc
 5. Connect Cloudflare Pages only through account-owner authorization; static-only, no Functions/Workers/D1/R2.
 
 ## Storage rule
-GitHub is the sole canonical source of truth. Update existing tracked documents and datasets in place. Do not create recurring ZIP exports or duplicate Library files. ChatGPT Memory is a short continuity pointer, not a repository or file store.
+GitHub is the sole canonical source of truth. Update tracked documents and datasets in place. Do not create recurring ZIP exports or Library copies. ChatGPT Memory is a short continuity pointer, not a repository or file store.

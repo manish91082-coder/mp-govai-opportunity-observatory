@@ -8,7 +8,7 @@ Hindi-first evidence-led observatory for research into Madhya Pradesh government
 This Git repository is the single canonical working location for code, data, schemas, source registers, workflows and continuity:
 https://github.com/manish91082-coder/mp-govai-opportunity-observatory
 
-Update tracked files in place. Do not create recurring ZIP exports or duplicate ChatGPT Library project files. ChatGPT Memory is not project-file storage and should contain only a brief repository/next-step pointer.
+Update tracked files in place. Do not create recurring ZIP exports or duplicate ChatGPT Library project files. ChatGPT Memory is not project-file storage.
 
 ## Public MVP scope
 Research internal government operations and employee-support opportunities using public or expressly approved non-sensitive evidence. No employee PII, confidential government data, credentials, private contracts, production government integrations, official approvals, signatures, payments or tender submissions. Citizen-facing services are excluded from this phase.
@@ -29,4 +29,4 @@ Static HTML/CSS/JavaScript and versioned JSON. Cloudflare Pages is the static-ho
 This repository is Public. Commit only code and public, non-sensitive research. Never commit secrets, credentials, personal employee data, restricted documents or unpublished government contracts.
 
 ## Status
-Phase 0 dashboard scaffold is committed. Latest verified commit: `10c194d53dfe0180faf52c5dd15c7ab43ea04b9d`. GitHub Actions validation run #3 passed. Phase 1 is Master Government Entity Registry reconciliation.
+Phase 0 dashboard scaffold and validation workflow are installed on `main`. GitHub Actions is the live source for current validation status. Phase 1 is Master Government Entity Registry reconciliation.
