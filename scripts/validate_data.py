@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -130,6 +130,29 @@ def main():
                 if item.get("local_deployment_verification")!="not_verified": ERRORS.append(f"process_surface_observations[{i}]: local deployment must remain unverified")
                 if not item.get("manual_source_ids") or not item.get("manual_claim_ids"): ERRORS.append(f"process_surface_observations[{i}]: extracted workflow must point to manual source and claim")
                 if item.get("candidate_status")!="research_candidate_only": ERRORS.append(f"process_surface_observations[{i}]: catalogue topics are not verified workflow opportunities")
+        elif name=="process_role_responsibility_map":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["role_observation_id","district_candidate_id","role_family","responsibility","basis","source_id","claim_id","role_status","current_local_assignment","person_data_stored"],f"process_role_responsibility_map[{i}]")
+                if item.get("role_observation_id") in seen: ERRORS.append(f"process_role_responsibility_map[{i}]: duplicate role observation id")
+                seen.add(item.get("role_observation_id"))
+                if item.get("person_data_stored") is not False: ERRORS.append(f"process_role_responsibility_map[{i}]: no personal data may be stored")
+                if item.get("current_local_assignment")!="not_verified": ERRORS.append(f"process_role_responsibility_map[{i}]: historical role descriptions do not establish current local assignments")
+        elif name=="implementation_readiness_requirements":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["requirement_id","domain","requirement","historical_description","source_basis","verification_status","implementation_guardrail","source_id","claim_id","current_indore_execution"],f"implementation_readiness_requirements[{i}]")
+                if item.get("requirement_id") in seen: ERRORS.append(f"implementation_readiness_requirements[{i}]: duplicate requirement id")
+                seen.add(item.get("requirement_id"))
+                if item.get("current_indore_execution")!="not_verified": ERRORS.append(f"implementation_readiness_requirements[{i}]: historical checklist must not be treated as current execution")
+                if item.get("requirement_id","").startswith("IT-") and item.get("verification_status")!="historical_specification_not_currently_approved": ERRORS.append(f"implementation_readiness_requirements[{i}]: legacy IT spec must not become current procurement requirement")
+        elif name=="eoffice_product_suite_reference":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["module","description","source_id","claim_id","reference_type","deployment_status_indore","deployment_status_statewide","evidence_grade"],f"eoffice_product_suite_reference[{i}]")
+                if item.get("module") in seen: ERRORS.append(f"eoffice_product_suite_reference[{i}]: duplicate module")
+                seen.add(item.get("module"))
+                if item.get("deployment_status_indore")!="not_verified" or item.get("deployment_status_statewide")!="not_verified": ERRORS.append(f"eoffice_product_suite_reference[{i}]: generic catalogue cannot establish live deployment")
         elif name=="administrative_unit_name_crosswalk":
             seen=set()
             for i,item in enumerate(value):
@@ -214,7 +237,7 @@ def main():
     if len(name_crosswalk)!=10: ERRORS.append("Indore name-only tehsil/subdivision crosswalk must contain 10 candidates")
     if any(x.get("parent_link_created") is not False for x in name_crosswalk): ERRORS.append("Indore name match candidates must not create parent/equivalence links")
     unit_flags=load("administrative_unit_data_quality_flags") or []
-    if len(unit_flags)!=7: ERRORS.append("Indore pilot must keep seven explicit source-quality flags")
+    if len(unit_flags)!=9: ERRORS.append("Indore pilot must keep nine explicit source-quality flags")
     if not any(x.get("flag_id")=="DQ-INDORE-TEHSIL-COUNT-CONFLICT" for x in unit_flags): ERRORS.append("Indore tehsil count conflict must remain flagged")
     lgd_sources=[x for x in (load("sources") or []) if x.get("source_id")=="SRC-LGD-MAIN"]
     if len(lgd_sources)!=1 or lgd_sources[0].get("enabled") is not False: ERRORS.append("LGD source must be registered and remain manual/disabled pending access review")
@@ -229,7 +252,7 @@ def main():
     if {x.get("role_family"):x.get("directory_entry_count") for x in roles}!=expected_roles: ERRORS.append("Indore role-family directory counts do not match expected role aggregates")
     if any(x.get("personal_data_stored") is not False or x.get("not_workforce_strength") is not True for x in roles): ERRORS.append("role-family observations must exclude personal data and remain distinct from workforce strength")
     process_surfaces=load("process_surface_observations") or []
-    if len(process_surfaces)!=4: ERRORS.append("expected four eOffice process-surface research candidates")
+    if len(process_surfaces)!=9: ERRORS.append("expected nine eOffice process-surface research candidates")
     if any(x.get("candidate_status")!="research_candidate_only" for x in process_surfaces): ERRORS.append("eOffice resource topics must not be promoted to verified opportunities")
     source_ids={x.get("source_id") for x in (load("sources") or [])}
     claim_ids={x.get("claim_id") for x in (load("evidence_claims") or [])}
@@ -237,6 +260,17 @@ def main():
         if any(s not in source_ids for s in item.get("manual_source_ids",[])): ERRORS.append(f"process_surface_observations[{i}]: manual source reference missing")
         if any(c not in claim_ids for c in item.get("manual_claim_ids",[])): ERRORS.append(f"process_surface_observations[{i}]: manual evidence claim missing")
     if not any(x.get("flag_id")=="DQ-INDORE-EOFFICE-SENSITIVE-EXAMPLES" for x in unit_flags): ERRORS.append("sensitive legacy eOffice examples must remain excluded and flagged")
+    role_map=load("process_role_responsibility_map") or []
+    if len(role_map)!=8: ERRORS.append("expected eight historical eOffice role-responsibility observations")
+    if any(x.get("person_data_stored") is not False or x.get("current_local_assignment")!="not_verified" for x in role_map): ERRORS.append("historical role map must exclude people data and remain current-assignment pending")
+    readiness=load("implementation_readiness_requirements") or []
+    if len(readiness)!=19: ERRORS.append("expected 19 historical eOffice implementation-readiness requirements")
+    if any(x.get("current_indore_execution")!="not_verified" for x in readiness): ERRORS.append("historical checklist must not be represented as current local implementation")
+    if any(x.get("requirement_id","").startswith("IT-") and x.get("verification_status")!="historical_specification_not_currently_approved" for x in readiness): ERRORS.append("legacy IT requirements must not be current procurement baseline")
+    product_suite=load("eoffice_product_suite_reference") or []
+    if len(product_suite)!=7: ERRORS.append("expected seven generic eOffice product suite modules")
+    if any(x.get("deployment_status_indore")!="not_verified" or x.get("deployment_status_statewide")!="not_verified" for x in product_suite): ERRORS.append("generic eOffice modules must not be marked deployed without evidence")
+    if not any(x.get("flag_id")=="DQ-INDORE-EOFFICE-PENDENCY-STATE-SEMANTICS" for x in unit_flags): ERRORS.append("parked-file pendency KPI caveat must remain flagged")
     summary=load("indore_admin_pilot_summary")
     if not isinstance(summary,dict) or summary.get("data_quality",{}).get("confirmed_current_tehsil_count") is not None: ERRORS.append("Indore pilot summary must not invent a current tehsil count")
     nav_summary=load("navigation_crosswalk_summary")

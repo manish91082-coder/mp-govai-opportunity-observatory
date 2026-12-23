@@ -182,5 +182,219 @@
       "Manual differentiates CRU dispatch and self-dispatch paths"
     ],
     "local_deployment_verification": "not_verified"
+  },
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-INBOX-TRIAGE",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "efile inbox triage and receipt handling",
+    "observed_process_topic": "Inbox receipt, receive, prioritisation and foldering",
+    "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+    "source_claim_id": "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021",
+    "evidence_status": "steps_extracted_from_officially_linked_more_modules_manual",
+    "workflow_steps": "1) Incoming files from other users appear in Inbox. 2) For a physical file, select the file and use Receive; confirm in the Receive File confirmation box. 3) Send Back returns the file to its sender; Send routes to the relevant officer. 4) View filters may sort by Unread/Read, Physical/Electronic, Out Today, Immediate and Most Immediate. 5) Move To can create subject-based folders and move selected files. 6) Sent module retains items already marked/sent to a recipient.",
+    "roles": "Manual-described generic roles: receiving user; sending user; recipient officer; section user. Exact Indore role assignments and authority matrix not verified.",
+    "volume": "unknown",
+    "candidate_status": "research_candidate_only",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+      "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021",
+      "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021"
+    ],
+    "manual_page_references": [
+      "More Modules PDF printed pages 4–8",
+      "Receipts manual printed pages 13–21"
+    ],
+    "control_points": [
+      "Physical-file Receive confirmation",
+      "Send/Send Back action",
+      "Priority filters",
+      "Subject folder categorisation"
+    ],
+    "exception_paths": [
+      "Send Back to sender",
+      "Unread/read and priority views allow manual triage",
+      "Folder movement does not establish process completion"
+    ],
+    "local_deployment_verification": "not_verified",
+    "automation_class_candidates": [
+      "rules-based triage suggestions",
+      "SLA/age analytics",
+      "search and retrieval",
+      "workflow routing assistance"
+    ],
+    "notes": "Historical manual-described inbox flow. AI urgency recommendation must be explainable and subordinate to approved rules/officer priority; actual volumes and local use unknown."
+  },
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-FILE-LIFECYCLE",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "efile lifecycle and records management",
+    "observed_process_topic": "Park, Unpark, Close, Reopen and Record Room archive",
+    "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+    "source_claim_id": "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021",
+    "evidence_status": "steps_extracted_from_officially_linked_more_modules_manual",
+    "workflow_steps": "1) Park a file for a defined period by recording a due date and reason. 2) Parked files appear in Parked sub-module and manual states they do not appear in file pendency. 3) Change the parking due date when authorised/required. 4) Unpark with remarks; the file returns to active mode and Inbox. 5) Close a file when work is complete; closed histories are segmented By Me, By Others (Hierarchy), By Others (All) and Submitted Files for Reopening Approval. 6) Reopening is role-gated; closed-file views are also role-based. 7) RMS Inbox contains files sent from File Management System to the Record Room after they are no longer in active process.",
+    "roles": "Manual-described generic roles: file handler/user; section/hierarchy users; closing authority/privileged role; reopening approver; Record Room function. Exact current Indore designations and delegation rules unverified.",
+    "volume": "unknown",
+    "candidate_status": "research_candidate_only",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021",
+      "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021"
+    ],
+    "manual_page_references": [
+      "More Modules PDF printed pages 8–17"
+    ],
+    "control_points": [
+      "Park due date and reason",
+      "Unpark remarks",
+      "Closed status and closure history",
+      "Role-based reopening approval",
+      "Record Room transfer"
+    ],
+    "exception_paths": [
+      "Edit parking due date",
+      "Unpark with reason to reactivate",
+      "Submit file for reopening approval",
+      "Record Room archival after active work ends"
+    ],
+    "local_deployment_verification": "not_verified",
+    "automation_class_candidates": [
+      "parked-file due-date reminders",
+      "lifecycle state reconciliation",
+      "file-aging dashboards",
+      "records-retention checks",
+      "exception analytics"
+    ],
+    "notes": "Critical KPI caveat: parked files are excluded from manual-described pendency view. Any Observatory pendency measure must separately count active, parked, closed, reopened and RMS/record-room files. Current Indore report semantics unverified."
+  },
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-BULK-CLOSING",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "efile closure and authority control",
+    "observed_process_topic": "Bulk file closing and reopening approval",
+    "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+    "source_claim_id": "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021",
+    "evidence_status": "steps_extracted_from_officially_linked_more_modules_manual",
+    "workflow_steps": "1) Select two or more files for batch closing; the manual says a batch can include up to 50. 2) Enter the reason/remarks. 3) Submit selected files for closing/approval. 4) The feature is role-based and the manual states Superior/Competent Authority approval is required. 5) Closed-file lists distinguish self-closed, hierarchy-closed and department-wide closed records. 6) Reopening requests are listed separately and require designated role-based approval.",
+    "roles": "Manual-described generic roles: closing user; Superior/Competent Authority; users with hierarchy/department-wide closed-file visibility; reopening approver. Current Indore role names and delegated authority not verified.",
+    "volume": "unknown",
+    "candidate_status": "research_candidate_only",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021"
+    ],
+    "manual_page_references": [
+      "More Modules PDF printed pages 15–17"
+    ],
+    "control_points": [
+      "Maximum 50 files per manual-described batch",
+      "Reason/remarks",
+      "Role-based menu permission",
+      "Superior/Competent Authority approval",
+      "Separate reopening approval route"
+    ],
+    "exception_paths": [
+      "Rejected/returned approval handling not described; unknown",
+      "Reopening request follows separate authority route"
+    ],
+    "local_deployment_verification": "not_verified",
+    "automation_class_candidates": [
+      "closure-quality checks",
+      "duplicate/invalid closure detection",
+      "approval queue analytics",
+      "audit-log anomaly monitoring"
+    ],
+    "notes": "No AI system should close files or simulate approval. Human authority remains mandatory; current rules and system settings need verification."
+  },
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-PHYSICAL-CONVERSION",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "physical records conversion and file structure",
+    "observed_process_topic": "Physical-to-electronic conversion, Create Part and Create Volume",
+    "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+    "source_claim_id": "CLM-INDORE-EOFFICE-PHYSICAL-CONVERSION-PART-VOLUME-2021",
+    "evidence_status": "steps_extracted_from_officially_linked_more_modules_manual",
+    "workflow_steps": "1) Select physical file for conversion; incomplete conversion can remain in Draft and completed conversions are listed separately. 2) Upload scanned noting documents in the Noting section where applicable. 3) If a physical receipt inside the physical file has not already been uploaded as PDF, upload its PDF before conversion. 4) Run Convert; the file nature changes to Electronic File. 5) Create Part from an existing file where a user needs a part file; supply description/category/remarks. 6) Create Volume adds a new volume to an existing bulky physical file and is described as applicable only to physical/P-files, not eFiles.",
+    "roles": "Manual-described generic roles: file conversion user; scanning operator; section/file owner; eFile user. Current Indore authorisation and records policy unverified.",
+    "volume": "unknown",
+    "candidate_status": "research_candidate_only",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+      "SRC-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-PHYSICAL-CONVERSION-PART-VOLUME-2021",
+      "CLM-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-2021"
+    ],
+    "manual_page_references": [
+      "More Modules PDF printed pages 20–29",
+      "Digitisation Migration manual printed pages 11–23"
+    ],
+    "control_points": [
+      "Noting PDF upload before conversion",
+      "Draft versus Completed conversion state",
+      "Receipt PDF completeness",
+      "Create Part file taxonomy",
+      "Create Volume restricted to physical/P-file"
+    ],
+    "exception_paths": [
+      "Incomplete conversion remains Draft",
+      "Missing receipt PDF must be added before conversion",
+      "Physical file may require a new volume rather than eFile volume operation"
+    ],
+    "local_deployment_verification": "not_verified",
+    "automation_class_candidates": [
+      "OCR/document quality control",
+      "missing-receipt detection",
+      "file migration reconciliation",
+      "duplicate-page detection",
+      "metadata validation"
+    ],
+    "notes": "Historical manual flow. Legacy resolution specs are not current technical requirements without validation. No record contents included."
+  },
+  {
+    "process_observation_id": "PROC-INDORE-EOFFICE-PRIVILEGED-ACTION",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "process_domain": "privileged process tracking and audit",
+    "observed_process_topic": "Privileged Initiated Action tracking",
+    "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+    "source_claim_id": "CLM-INDORE-EOFFICE-PRIVILEGED-INITIATED-ACTION-2021",
+    "evidence_status": "steps_extracted_from_officially_linked_more_modules_manual",
+    "workflow_steps": "1) A Privileged User initiates one or more processes/actions against files. 2) Initiated Action lists files with action details. 3) Details opens the individual file's Action Details. 4) Close ends the action record; a closing confirmation asks for remarks. 5) The manual describes role-gated privileges and action visibility.",
+    "roles": "Manual-described role: Privileged User; file/section users may be action targets; exact current security administrator and approval designations are not provided.",
+    "volume": "unknown",
+    "candidate_status": "research_candidate_only",
+    "manual_source_ids": [
+      "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF"
+    ],
+    "manual_claim_ids": [
+      "CLM-INDORE-EOFFICE-PRIVILEGED-INITIATED-ACTION-2021"
+    ],
+    "manual_page_references": [
+      "More Modules PDF printed pages 30–32"
+    ],
+    "control_points": [
+      "Privileged role required",
+      "Action Details visibility",
+      "Closure confirmation with remarks"
+    ],
+    "exception_paths": [
+      "Manual does not document a full failed/expired action path; unknown"
+    ],
+    "local_deployment_verification": "not_verified",
+    "automation_class_candidates": [
+      "action aging dashboards",
+      "privileged action audit analytics",
+      "exception monitoring",
+      "role entitlement review"
+    ],
+    "notes": "Historical manual feature only. Does not imply agents may initiate privileged actions. Production access must remain least-privilege and human controlled."
   }
 ]

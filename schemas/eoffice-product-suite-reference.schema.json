@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generic eOffice product suite reference",
+  "type": "object",
+  "required": [
+    "module",
+    "description",
+    "source_id",
+    "claim_id",
+    "reference_type",
+    "deployment_status_indore",
+    "deployment_status_statewide",
+    "evidence_grade"
+  ],
+  "properties": {
+    "module": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "reference_type": {
+      "const": "generic_eOffice_product_suite_documented"
+    },
+    "deployment_status_indore": {
+      "const": "not_verified"
+    },
+    "deployment_status_statewide": {
+      "const": "not_verified"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -26,14 +26,18 @@
   "source_count_conflicts": [
     "10 tehsil names vs 5 Revenue Tehsils",
     "2019 village-row sum 677 vs 2026 Revenue Villages 676",
-    "eOffice resource catalogue page is dated 13 Jan 2022; manual content is historical and does not prove current Indore implementation or current policy."
+    "eOffice resource catalogue page is dated 13 Jan 2022; manual content is historical and does not prove current Indore implementation or current policy.",
+    "Historical eFile manual documents Parked files are excluded from File Pendency; any current dashboard/KPI must verify whether parked states are included separately."
   ],
   "parent_linkage_rule": "No individual tehsil/subdivision/block-to-LGD code or tehsil-block parentage is asserted until LGD codes and Revenue/Panchayat records are obtained.",
-  "next_step": "Confirm current Indore eOffice deployment/version/coverage/owner with official operational evidence; inspect remaining checklist/System Requirements and DFA artefacts; use only aggregate non-personal evidence.",
-  "process_surface_research_candidates": 4,
+  "next_step": "Obtain current eOffice production version, actual Indore role/permission matrix, state-approved SOP, and authorised non-personal aggregate counts for active/parked/closed/reopened/RMS files; verify current IT procurement baseline before any DPR.",
+  "process_surface_research_candidates": 9,
   "manual_content_reviewed": true,
   "current_process_volumes_verified": false,
   "current_indore_eoffice_deployment_verified": false,
   "personal_employee_data_ingested": false,
-  "open_flags": 7
+  "open_flags": 9,
+  "implementation_prerequisite_count": 19,
+  "eoffice_product_suite_reference_modules": 7,
+  "pendency_kpi_risk_flagged": true
 }

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Implementation readiness requirement (historical)",
+  "type": "object",
+  "required": [
+    "requirement_id",
+    "domain",
+    "requirement",
+    "historical_description",
+    "source_basis",
+    "verification_status",
+    "implementation_guardrail",
+    "source_id",
+    "claim_id",
+    "current_indore_execution"
+  ],
+  "properties": {
+    "requirement_id": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "requirement": {
+      "type": "string"
+    },
+    "historical_description": {
+      "type": "string"
+    },
+    "source_basis": {
+      "type": "string"
+    },
+    "verification_status": {
+      "type": "string"
+    },
+    "implementation_guardrail": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "current_indore_execution": {
+      "const": "not_verified"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

@@ -793,5 +793,50 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
     "notes": "Label/filename mismatch unresolved. Sensitive field categories recorded only as a data-protection warning. No sample values, names, phone numbers, login IDs, email addresses, DOBs or employee rows have been ingested."
+  },
+  {
+    "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+    "publisher": "District Administration Indore / officially linked eOffice resource",
+    "title": "eOffice Pre-Implementation Checklist and Presentation",
+    "url": "https://cdn.s3waas.gov.in/s31385974ed5904a438616ff7bdb3f7439/uploads/2021/02/2021022532.pdf",
+    "host": "cdn.s3waas.gov.in",
+    "source_type": "officially_linked_eoffice_preimplementation_document",
+    "scope": "Seven-page eOffice presentation; checklist version 1.0 dated 26 Jul 2019; implementation committee, employee master data, email accounts, file-head capture, infrastructure gap reports, hardware, file-weeding approval, digitisation/migration, DSC/eSign and training requirements.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Linked by official Indore eOffice resource page. Historic 2019 checklist. It identifies sensitive employee-data categories and demo-site guidance; no employee records, credentials or personal values are copied. Current validity and local execution status are unverified."
+  },
+  {
+    "source_id": "SRC-INDORE-EOFFICE-SYSTEM-REQUIREMENTS-PDF",
+    "publisher": "District Administration Indore / officially linked eOffice resource",
+    "title": "eOffice Minimum System Requirements (Per User / Per Section)",
+    "url": "https://cdn.s3waas.gov.in/s31385974ed5904a438616ff7bdb3f7439/uploads/2021/02/2021022510.pdf",
+    "host": "cdn.s3waas.gov.in",
+    "source_type": "officially_linked_legacy_it_requirements_pdf",
+    "scope": "One-page legacy specification lists per-user i3-equivalent processor, 4GB RAM, 512GB hard disk, 4Mbps internet and Windows 8.1+; per-section ADF scanner 30–50 pages/minute, PDF/JPG/JPEG/PNG, 100–600 dpi, colour and monochrome.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Historical 2021/2022-linked specification only; not a current procurement or cybersecurity baseline. Do not reuse for procurement without NIC/state IT confirmation and contemporary security standards."
+  },
+  {
+    "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+    "publisher": "District Administration Indore / officially linked eOffice resource",
+    "title": "More Modules in eFile",
+    "url": "https://cdn.s3waas.gov.in/s31385974ed5904a438616ff7bdb3f7439/uploads/2021/02/2021022590.pdf",
+    "host": "cdn.s3waas.gov.in",
+    "source_type": "officially_linked_eoffice_user_manual_pdf",
+    "scope": "32-page Hindi user guide describing Inbox actions, Receive/Send Back/Send/View/Move To, Park/Unpark, due-date edits, bulk closing (up to 50 files, role-based approval), Closed lists/reopening approval, RMS Inbox/record room, Sent, physical-to-electronic conversions, Create Part, Create Volume for physical/P-files only and privileged Initiated Action tracking.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "Historical manual linked by Indore eOffice page last updated 13 Jan 2022. Demonstrates documented product workflows only; not current local deployment, policy or actual staff adoption."
   }
 ]

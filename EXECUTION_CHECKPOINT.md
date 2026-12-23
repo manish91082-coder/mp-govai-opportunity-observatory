@@ -108,3 +108,26 @@ The four linked historical manuals/process formats have now been inspected, incl
 Manual references and claims are attached to each row. These are historical manual-described flows, not verified current Indore operations. Exact current role assignments and approval matrix remain unverified; generic manual-described roles are recorded, process volume remains unknown, and every item remains research_candidate_only. The manual page was last updated 13 Jan 2022 and linked documents are legacy resources; current deployment/version/SOP/access controls need confirmation.
 
 Security/privacy guardrails: the receipts manual says the ministry demo site is for practice only and formal documents must not be uploaded there. Legacy manuals include credential-like examples and screenshots with example user identifiers; none are copied or used. The page's “Employee Master Data Base Format” link opens a file titled “Sample Email Account Format”; only the label/filename mismatch and sensitive field categories are recorded. No employee rows, names, phone numbers, email addresses, DOBs, logins or credentials are stored. Two additional data-quality flags cover legacy manuals and sensitive examples.
+
+
+## eOffice operational control and implementation-readiness layer — 23 December 2026
+
+### Additional historical manual coverage
+The linked “More Modules in eFile” Hindi manual has been reviewed. It documents Inbox Receive/Send/Send Back, priority filters (Unread/Read, Physical/Electronic, Out Today, Immediate/Most Immediate), Move To folders, Park/Unpark with due-date and remarks, Bulk Closing up to 50 files with role-based Superior/Competent Authority approval, Closed histories and role-based reopening, RMS Inbox/Record Room transfer, physical-to-electronic conversion, Create Part, physical/P-file-only Create Volume, and privileged Initiated Action tracking.
+
+This expands the Indore eOffice process register to nine manual-described research surfaces. Each remains research_candidate_only; current Indore deployment, current version, current role assignments, permissions and process volumes remain unverified.
+
+### Pendency KPI control
+The historical manual states that Parked files do not appear in File Pendency. The Observatory must not use only the active inbox/pendency count as a workload total. Keep active, parked, closed, reopened, and RMS/Record Room states distinct until current live report semantics are verified. This is a material metric risk, not an observed count of current Indore files.
+
+### Historical implementation readiness and roles
+The officially linked eOffice pre-implementation checklist is version 1.0 dated 26 July 2019. It describes a Collector-chaired Project Implementation Committee, 2–3 prominent department representatives, DIO as Member Secretary, employee master data, government email accounts, file-head and organisation-unit masters, infrastructure gap reporting, hardware planning, approval-led file weeding, digitisation/migration strategy, File Custodian responsibility, DSC/eSign handling and master-trainer/hands-on training. These are historical requirements and not proof that Indore currently follows them.
+
+The project now records 8 manual-defined role responsibilities and 19 implementation-readiness requirements. All current local assignments/execution fields remain not_verified. No personal names, employee rows, phone numbers, email addresses, DOBs or credentials are stored.
+
+### Generic eOffice product suite
+The 2019-linked presentation describes eFile, eLeave, eServiceBook/PIMS, SPARROW/IPR, eTour, KMS and CAMS as generic product-suite modules. Each is registered as a capability reference with Indore and statewide deployment marked not_verified. Do not infer use from product availability.
+
+### Legacy technical specifications
+The one-page linked requirements sheet lists i3-equivalent, 4GB RAM, 512GB storage, 4Mbps, Windows 8.1+, and section-level ADF scanners at 30–50 pages/minute and 100–600 dpi. It is retained only as a historical document snapshot. It must not be used as a current procurement/security baseline without confirmation from NIC and MP State IT authorities.
+

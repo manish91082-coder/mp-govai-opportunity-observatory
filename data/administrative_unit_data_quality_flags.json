@@ -101,5 +101,21 @@
     "issue": "Legacy eOffice manuals contain demo-site practice warnings and credential-like examples/screenshots; linked Employee Master Data/Email template has a label/filename mismatch and sensitive personal/account field categories.",
     "resolution_status": "sensitive_values_excluded_from_project_data",
     "publication_rule": "Do not copy credentials, sample logins, names, phone numbers, email addresses, DOBs, employment dates or employee rows. Demo environment is practice-only and must not receive formal documents."
+  },
+  {
+    "flag_id": "DQ-INDORE-EOFFICE-PENDENCY-STATE-SEMANTICS",
+    "severity": "high",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "issue": "Historical eFile manual says Parked files do not appear in File Pendency. A simple active-pendency metric may undercount work when Parked items are not shown separately.",
+    "resolution_status": "documented_manual_semantics_live_report_validation_pending",
+    "publication_rule": "Separate active, parked, closed, reopened and record-room states in any KPI. Do not report total workload/pendency without reconciled lifecycle-state coverage."
+  },
+  {
+    "flag_id": "DQ-INDORE-EOFFICE-LEGACY-IMPLEMENTATION-SPECS",
+    "severity": "high",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "issue": "Implementation checklist is version 1.0 dated 26 Jul 2019 and per-user/scanner system requirements are legacy linked documents; current eOffice rollout and IT standards are not verified.",
+    "resolution_status": "historical_reference_only_current_nic_mp_confirmation_pending",
+    "publication_rule": "Do not reuse legacy hardware, bandwidth, OS or scanning specifications in procurements/DPRs without current NIC and State IT confirmation."
   }
 ]

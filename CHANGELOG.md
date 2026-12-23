@@ -77,3 +77,35 @@
 - Added five historical manual/template source records and claims; flagged demo-site practice-only warning, legacy FTP credential examples and Employee Master Data link label/filename mismatch.
 - No personal or credential values entered into project datasets; added sensitive-example exclusion guardrails.
 - Dashboard displays expandable manual-described steps; validator and 31 structural tests enforce research-only status and manual provenance.
+
+
+## eOffice operational control and implementation-readiness layer — 23 December 2026
+
+### Additional historical manual coverage
+The linked “More Modules in eFile” Hindi manual has been reviewed. It documents Inbox Receive/Send/Send Back, priority filters (Unread/Read, Physical/Electronic, Out Today, Immediate/Most Immediate), Move To folders, Park/Unpark with due-date and remarks, Bulk Closing up to 50 files with role-based Superior/Competent Authority approval, Closed histories and role-based reopening, RMS Inbox/Record Room transfer, physical-to-electronic conversion, Create Part, physical/P-file-only Create Volume, and privileged Initiated Action tracking.
+
+This expands the Indore eOffice process register to nine manual-described research surfaces. Each remains research_candidate_only; current Indore deployment, current version, current role assignments, permissions and process volumes remain unverified.
+
+### Pendency KPI control
+The historical manual states that Parked files do not appear in File Pendency. The Observatory must not use only the active inbox/pendency count as a workload total. Keep active, parked, closed, reopened, and RMS/Record Room states distinct until current live report semantics are verified. This is a material metric risk, not an observed count of current Indore files.
+
+### Historical implementation readiness and roles
+The officially linked eOffice pre-implementation checklist is version 1.0 dated 26 July 2019. It describes a Collector-chaired Project Implementation Committee, 2–3 prominent department representatives, DIO as Member Secretary, employee master data, government email accounts, file-head and organisation-unit masters, infrastructure gap reporting, hardware planning, approval-led file weeding, digitisation/migration strategy, File Custodian responsibility, DSC/eSign handling and master-trainer/hands-on training. These are historical requirements and not proof that Indore currently follows them.
+
+The project now records 8 manual-defined role responsibilities and 19 implementation-readiness requirements. All current local assignments/execution fields remain not_verified. No personal names, employee rows, phone numbers, email addresses, DOBs or credentials are stored.
+
+### Generic eOffice product suite
+The 2019-linked presentation describes eFile, eLeave, eServiceBook/PIMS, SPARROW/IPR, eTour, KMS and CAMS as generic product-suite modules. Each is registered as a capability reference with Indore and statewide deployment marked not_verified. Do not infer use from product availability.
+
+### Legacy technical specifications
+The one-page linked requirements sheet lists i3-equivalent, 4GB RAM, 512GB storage, 4Mbps, Windows 8.1+, and section-level ADF scanners at 30–50 pages/minute and 100–600 dpi. It is retained only as a historical document snapshot. It must not be used as a current procurement/security baseline without confirmation from NIC and MP State IT authorities.
+
+
+## 2.1 — 23 December 2026
+- Added the 32-page eFile More Modules manual as a source and extracted Inbox triage, Park/Unpark, lifecycle closure/reopening, RMS, bulk closing, physical-file conversion, part/volume and privileged-action process controls.
+- Expanded Indore eOffice process research candidates from 4 to 9.
+- Added a specific pendency KPI risk: the historical manual says Parked files do not appear in File Pendency; active, parked, closed, reopened and RMS states must be separated.
+- Added 8 historical role-responsibility definitions with no personal data and no assertion of current local assignment.
+- Added 19 implementation-readiness requirements based on a 2019 checklist and legacy system-requirements sheet; all current execution remains unverified.
+- Added 7 generic eOffice product-suite module references; deployment in Indore/statewide remains unverified.
+- Added three schemas, validator guardrails, dashboard tables, pendency warning and four structural tests (35 total).

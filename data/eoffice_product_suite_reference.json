@@ -1,0 +1,79 @@
+[
+  {
+    "module": "eFile",
+    "description": "Electronic tracking and movement of receipts, files and issues",
+    "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+    "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+    "reference_type": "generic_eOffice_product_suite_documented",
+    "deployment_status_indore": "not_verified",
+    "deployment_status_statewide": "not_verified",
+    "evidence_grade": "V1",
+    "notes": "Generic eOffice product suite capability described in a 2019-linked presentation; not proof of live deployment for Indore or all MP departments."
+  },
+  {
+    "module": "eLeave",
+    "description": "Electronic management of leave applications",
+    "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+    "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+    "reference_type": "generic_eOffice_product_suite_documented",
+    "deployment_status_indore": "not_verified",
+    "deployment_status_statewide": "not_verified",
+    "evidence_grade": "V1",
+    "notes": "Generic eOffice product suite capability described in a 2019-linked presentation; not proof of live deployment for Indore or all MP departments."
+  },
+  {
+    "module": "eServiceBook / PIMS",
+    "description": "Workflow-based maintenance of employee service-book details",
+    "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+    "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+    "reference_type": "generic_eOffice_product_suite_documented",
+    "deployment_status_indore": "not_verified",
+    "deployment_status_statewide": "not_verified",
+    "evidence_grade": "V1",
+    "notes": "Generic eOffice product suite capability described in a 2019-linked presentation; not proof of live deployment for Indore or all MP departments."
+  },
+  {
+    "module": "SPARROW / IPR",
+    "description": "Online ACRs and immovable property returns",
+    "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+    "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+    "reference_type": "generic_eOffice_product_suite_documented",
+    "deployment_status_indore": "not_verified",
+    "deployment_status_statewide": "not_verified",
+    "evidence_grade": "V1",
+    "notes": "Generic eOffice product suite capability described in a 2019-linked presentation; not proof of live deployment for Indore or all MP departments."
+  },
+  {
+    "module": "eTour",
+    "description": "Employee tour programme, approvals and bill settlement",
+    "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+    "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+    "reference_type": "generic_eOffice_product_suite_documented",
+    "deployment_status_indore": "not_verified",
+    "deployment_status_statewide": "not_verified",
+    "evidence_grade": "V1",
+    "notes": "Generic eOffice product suite capability described in a 2019-linked presentation; not proof of live deployment for Indore or all MP departments."
+  },
+  {
+    "module": "KMS",
+    "description": "Document repository with view, share and search",
+    "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+    "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+    "reference_type": "generic_eOffice_product_suite_documented",
+    "deployment_status_indore": "not_verified",
+    "deployment_status_statewide": "not_verified",
+    "evidence_grade": "V1",
+    "notes": "Generic eOffice product suite capability described in a 2019-linked presentation; not proof of live deployment for Indore or all MP departments."
+  },
+  {
+    "module": "CAMS",
+    "description": "Scheduling appointments, meetings and events",
+    "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+    "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+    "reference_type": "generic_eOffice_product_suite_documented",
+    "deployment_status_indore": "not_verified",
+    "deployment_status_statewide": "not_verified",
+    "evidence_grade": "V1",
+    "notes": "Generic eOffice product suite capability described in a 2019-linked presentation; not proof of live deployment for Indore or all MP departments."
+  }
+]

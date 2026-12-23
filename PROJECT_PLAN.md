@@ -90,3 +90,33 @@ Use the official Indore eOffice resource catalogue as an entry point for process
 Four linked historical manuals/formats have been read. The process register now records detailed historical manual flows for (1) incoming receipt/Letter Panji, (2) physical-file digitisation and eFile migration, (3) notesheet/draft approval, and (4) file movement/dispatch/send-back. These records cite manual claims/page references and generic roles; they are not proof of current Indore deployment. Transaction volumes remain unknown and each item remains research_candidate_only. No automation should bypass human approval or current retention/security controls.
 
 The receipts manual warns that its ministry demo site is practice-only and formal records must not be uploaded. A legacy digitisation guide includes FTP examples; credentials have been excluded. The Employee Master Data page link opens a file titled Sample Email Account Format; only the label/filename mismatch and sensitive-data risk are recorded. No employee names, contact details, DOBs, login identifiers or employee rows are stored.
+
+
+## eOffice operational control and implementation-readiness layer — 23 December 2026
+
+### Additional historical manual coverage
+The linked “More Modules in eFile” Hindi manual has been reviewed. It documents Inbox Receive/Send/Send Back, priority filters (Unread/Read, Physical/Electronic, Out Today, Immediate/Most Immediate), Move To folders, Park/Unpark with due-date and remarks, Bulk Closing up to 50 files with role-based Superior/Competent Authority approval, Closed histories and role-based reopening, RMS Inbox/Record Room transfer, physical-to-electronic conversion, Create Part, physical/P-file-only Create Volume, and privileged Initiated Action tracking.
+
+This expands the Indore eOffice process register to nine manual-described research surfaces. Each remains research_candidate_only; current Indore deployment, current version, current role assignments, permissions and process volumes remain unverified.
+
+### Pendency KPI control
+The historical manual states that Parked files do not appear in File Pendency. The Observatory must not use only the active inbox/pendency count as a workload total. Keep active, parked, closed, reopened, and RMS/Record Room states distinct until current live report semantics are verified. This is a material metric risk, not an observed count of current Indore files.
+
+### Historical implementation readiness and roles
+The officially linked eOffice pre-implementation checklist is version 1.0 dated 26 July 2019. It describes a Collector-chaired Project Implementation Committee, 2–3 prominent department representatives, DIO as Member Secretary, employee master data, government email accounts, file-head and organisation-unit masters, infrastructure gap reporting, hardware planning, approval-led file weeding, digitisation/migration strategy, File Custodian responsibility, DSC/eSign handling and master-trainer/hands-on training. These are historical requirements and not proof that Indore currently follows them.
+
+The project now records 8 manual-defined role responsibilities and 19 implementation-readiness requirements. All current local assignments/execution fields remain not_verified. No personal names, employee rows, phone numbers, email addresses, DOBs or credentials are stored.
+
+### Generic eOffice product suite
+The 2019-linked presentation describes eFile, eLeave, eServiceBook/PIMS, SPARROW/IPR, eTour, KMS and CAMS as generic product-suite modules. Each is registered as a capability reference with Indore and statewide deployment marked not_verified. Do not infer use from product availability.
+
+### Legacy technical specifications
+The one-page linked requirements sheet lists i3-equivalent, 4GB RAM, 512GB storage, 4Mbps, Windows 8.1+, and section-level ADF scanners at 30–50 pages/minute and 100–600 dpi. It is retained only as a historical document snapshot. It must not be used as a current procurement/security baseline without confirmation from NIC and MP State IT authorities.
+
+
+## Expanded Indore eOffice process and implementation control inventory
+The historical eFile manual provides more than receipt and movement flows: Inbox triage, urgency filters, Park/Unpark and due dates, bulk close (up to 50 files with role-based superior/competent authority approval), closed/reopen approvals, RMS/Record Room, physical-to-electronic conversion, Create Part, physical-only Create Volume, and privileged initiated actions. These have been mapped into nine process research surfaces.
+
+Key metric rule: historical manual says Parked files do not appear in File Pendency. A production dashboard must separate active, parked, closed, reopened, and RMS/Record Room records. Current Indore implementation and reporting behaviour must be verified.
+
+Historical checklist responsibilities and prerequisites are recorded as 8 role responsibility observations and 19 readiness requirements. Generic eOffice suite modules (eFile, eLeave, eServiceBook/PIMS, SPARROW/IPR, eTour, KMS, CAMS) are references only, not deployment proof. Legacy hardware specifications must not be used as current procurement requirements.

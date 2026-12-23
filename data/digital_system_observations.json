@@ -93,6 +93,121 @@
       "file dispatch/movement/send-back"
     ],
     "manual_review_status": "historical_published_manual_content_reviewed",
-    "sensitive_examples_excluded": true
+    "sensitive_examples_excluded": true,
+    "additional_manuals_analysed": [
+      {
+        "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-PREIMPLEMENTATION-2019",
+        "pages": 7
+      },
+      {
+        "source_id": "SRC-INDORE-EOFFICE-SYSTEM-REQUIREMENTS-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-SYSTEM-REQUIREMENTS-LEGACY",
+        "pages": 1
+      },
+      {
+        "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-MORE-MODULES-2021",
+        "pages": 32
+      }
+    ],
+    "product_suite_modules": [
+      {
+        "module": "eFile",
+        "description": "Electronic tracking and movement of receipts, files and issues",
+        "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+        "reference_type": "generic_eOffice_product_suite_documented",
+        "deployment_status_indore": "not_verified",
+        "deployment_status_statewide": "not_verified",
+        "evidence_grade": "V1",
+        "notes": "Generic suite capabilities, not proof of deployment."
+      },
+      {
+        "module": "eLeave",
+        "description": "Electronic management of leave applications",
+        "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+        "reference_type": "generic_eOffice_product_suite_documented",
+        "deployment_status_indore": "not_verified",
+        "deployment_status_statewide": "not_verified",
+        "evidence_grade": "V1",
+        "notes": "Generic suite capabilities, not proof of deployment."
+      },
+      {
+        "module": "eServiceBook / PIMS",
+        "description": "Workflow-based maintenance of employee service-book details",
+        "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+        "reference_type": "generic_eOffice_product_suite_documented",
+        "deployment_status_indore": "not_verified",
+        "deployment_status_statewide": "not_verified",
+        "evidence_grade": "V1",
+        "notes": "Generic suite capabilities, not proof of deployment."
+      },
+      {
+        "module": "SPARROW / IPR",
+        "description": "Online ACRs and immovable property returns",
+        "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+        "reference_type": "generic_eOffice_product_suite_documented",
+        "deployment_status_indore": "not_verified",
+        "deployment_status_statewide": "not_verified",
+        "evidence_grade": "V1",
+        "notes": "Generic suite capabilities, not proof of deployment."
+      },
+      {
+        "module": "eTour",
+        "description": "Employee tour programme, approvals and bill settlement",
+        "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+        "reference_type": "generic_eOffice_product_suite_documented",
+        "deployment_status_indore": "not_verified",
+        "deployment_status_statewide": "not_verified",
+        "evidence_grade": "V1",
+        "notes": "Generic suite capabilities, not proof of deployment."
+      },
+      {
+        "module": "KMS",
+        "description": "Document repository with view, share and search",
+        "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+        "reference_type": "generic_eOffice_product_suite_documented",
+        "deployment_status_indore": "not_verified",
+        "deployment_status_statewide": "not_verified",
+        "evidence_grade": "V1",
+        "notes": "Generic suite capabilities, not proof of deployment."
+      },
+      {
+        "module": "CAMS",
+        "description": "Scheduling appointments, meetings and events",
+        "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+        "claim_id": "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+        "reference_type": "generic_eOffice_product_suite_documented",
+        "deployment_status_indore": "not_verified",
+        "deployment_status_statewide": "not_verified",
+        "evidence_grade": "V1",
+        "notes": "Generic suite capabilities, not proof of deployment."
+      }
+    ],
+    "implementation_prerequisite_count": 17,
+    "process_control_topics_added": [
+      "Receive physical file",
+      "Priority-based inbox filters",
+      "Park/Unpark and due-date",
+      "Bulk closing with competent authority approval",
+      "Closed/reopening approval",
+      "Record Room/RMS",
+      "Physical-file conversion",
+      "Create Part / Create Volume",
+      "Privileged Initiated Action"
+    ],
+    "pendency_metric_caveat": "Historical manual states Parked files do not appear in file pendency. Track lifecycle states separately; live Indore reporting semantics remain unverified.",
+    "legacy_system_requirements": {
+      "per_user": "i3 equivalent+, 4GB RAM+, 512GB hard disk+, 4Mbps+, Windows 8.1+, MS Office 2007+, Acrobat Reader DC+",
+      "per_section_scanner": "ADF scanner, 30-50 pages/minute, formats PDF/JPG/JPEG/PNG, 100-600 dpi, colour and black-white",
+      "status": "historical_specification_not_currently_approved",
+      "current_procurement_use": "prohibited_until_current_NIC_and_MP_IT_validation"
+    }
   }
 ]

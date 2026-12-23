@@ -155,3 +155,34 @@ Security/privacy guardrails: the receipts manual says the ministry demo site is 
 3. Inspect the pre-implementation checklist and system configuration documents for deployment scope and prerequisites, without copying account credentials or personal data.
 4. Obtain published aggregate process volumes, turnaround times, file aging/return rates and office-level coverage if officially available; otherwise keep volumes null/unknown.
 5. Build a process map and automation alternatives only after these current operating controls and exception paths are validated.
+
+
+## eOffice operational control and implementation-readiness layer — 23 December 2026
+
+### Additional historical manual coverage
+The linked “More Modules in eFile” Hindi manual has been reviewed. It documents Inbox Receive/Send/Send Back, priority filters (Unread/Read, Physical/Electronic, Out Today, Immediate/Most Immediate), Move To folders, Park/Unpark with due-date and remarks, Bulk Closing up to 50 files with role-based Superior/Competent Authority approval, Closed histories and role-based reopening, RMS Inbox/Record Room transfer, physical-to-electronic conversion, Create Part, physical/P-file-only Create Volume, and privileged Initiated Action tracking.
+
+This expands the Indore eOffice process register to nine manual-described research surfaces. Each remains research_candidate_only; current Indore deployment, current version, current role assignments, permissions and process volumes remain unverified.
+
+### Pendency KPI control
+The historical manual states that Parked files do not appear in File Pendency. The Observatory must not use only the active inbox/pendency count as a workload total. Keep active, parked, closed, reopened, and RMS/Record Room states distinct until current live report semantics are verified. This is a material metric risk, not an observed count of current Indore files.
+
+### Historical implementation readiness and roles
+The officially linked eOffice pre-implementation checklist is version 1.0 dated 26 July 2019. It describes a Collector-chaired Project Implementation Committee, 2–3 prominent department representatives, DIO as Member Secretary, employee master data, government email accounts, file-head and organisation-unit masters, infrastructure gap reporting, hardware planning, approval-led file weeding, digitisation/migration strategy, File Custodian responsibility, DSC/eSign handling and master-trainer/hands-on training. These are historical requirements and not proof that Indore currently follows them.
+
+The project now records 8 manual-defined role responsibilities and 19 implementation-readiness requirements. All current local assignments/execution fields remain not_verified. No personal names, employee rows, phone numbers, email addresses, DOBs or credentials are stored.
+
+### Generic eOffice product suite
+The 2019-linked presentation describes eFile, eLeave, eServiceBook/PIMS, SPARROW/IPR, eTour, KMS and CAMS as generic product-suite modules. Each is registered as a capability reference with Indore and statewide deployment marked not_verified. Do not infer use from product availability.
+
+### Legacy technical specifications
+The one-page linked requirements sheet lists i3-equivalent, 4GB RAM, 512GB storage, 4Mbps, Windows 8.1+, and section-level ADF scanners at 30–50 pages/minute and 100–600 dpi. It is retained only as a historical document snapshot. It must not be used as a current procurement/security baseline without confirmation from NIC and MP State IT authorities.
+
+
+## New exact next execution point (supersedes the earlier manual-inspection step)
+1. Verify current production eOffice version, offices covered, module enablement and operational owner through current official evidence or authorised confirmation; historical manuals do not prove live use.
+2. Obtain the current approved role/permission matrix for Receive/Send/Send Back, Park/Unpark, bulk close, close/reopen, RMS, Create Part/Volume and Privileged Initiated Action.
+3. Obtain authorised, non-personal aggregate counts for active/inbox, parked, closed, pending reopen approval, RMS/Record Room, physical-to-electronic conversion and file movement/ageing; preserve lifecycle states separately.
+4. Confirm contemporary NIC/MP infrastructure, scanner, security and procurement requirements; do not copy the 2019/2021-linked minimum specifications into a DPR.
+5. Finish the remaining 10 IGOD Others directory labels (40 parent results; 30 named rows captured in this version) and retain each source label/URL.
+6. Only after current SOP and aggregate volumes are available, calculate process baselines and compare automation alternatives; do not yet claim savings or a sanctioned AI opportunity.

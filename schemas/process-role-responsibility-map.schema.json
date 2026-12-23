@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Process role responsibility observation",
+  "type": "object",
+  "required": [
+    "role_observation_id",
+    "district_candidate_id",
+    "role_family",
+    "responsibility",
+    "basis",
+    "source_id",
+    "claim_id",
+    "role_status",
+    "current_local_assignment",
+    "person_data_stored"
+  ],
+  "properties": {
+    "role_observation_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "role_family": {
+      "type": "string"
+    },
+    "responsibility": {
+      "type": "string"
+    },
+    "basis": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "role_status": {
+      "type": "string"
+    },
+    "current_local_assignment": {
+      "const": "not_verified"
+    },
+    "person_data_stored": {
+      "const": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -197,6 +197,34 @@ class StructureTests(unittest.TestCase):
         self.assertIn("Do not copy credentials",flag["publication_rule"])
         claim=next(x for x in load("evidence_claims.json") if x["claim_id"]=="CLM-INDORE-EMPLOYEE-EMAIL-TEMPLATE-PRIVACY-2021")
         self.assertIn("No sample values",claim["claim_text"])
+    def test_indore_extended_efile_process_surfaces_preserve_parked_pendency_risk(self):
+        rows=load("process_surface_observations.json")
+        self.assertEqual(len(rows),9)
+        self.assertTrue(all(x["candidate_status"]=="research_candidate_only" for x in rows))
+        lifecycle=next(x for x in rows if x["process_observation_id"]=="PROC-INDORE-EOFFICE-FILE-LIFECYCLE")
+        self.assertIn("do not appear in file pendency",lifecycle["workflow_steps"])
+        bulk=next(x for x in rows if x["process_observation_id"]=="PROC-INDORE-EOFFICE-BULK-CLOSING")
+        self.assertIn("approval",bulk["workflow_steps"].lower())
+    def test_indore_process_role_map_is_historical_and_contains_no_people_data(self):
+        rows=load("process_role_responsibility_map.json")
+        self.assertEqual(len(rows),8)
+        self.assertTrue(all(x["person_data_stored"] is False for x in rows))
+        self.assertTrue(all(x["current_local_assignment"]=="not_verified" for x in rows))
+        self.assertIn("Collector / District Collector",{x["role_family"] for x in rows})
+        self.assertIn("Privileged eFile User",{x["role_family"] for x in rows})
+    def test_indore_implementation_readiness_requirements_are_not_claimed_complete(self):
+        rows=load("implementation_readiness_requirements.json")
+        self.assertEqual(len(rows),19)
+        self.assertTrue(all(x["current_indore_execution"]=="not_verified" for x in rows))
+        it=[x for x in rows if x["requirement_id"].startswith("IT-")]
+        self.assertEqual(len(it),2)
+        self.assertTrue(all(x["verification_status"]=="historical_specification_not_currently_approved" for x in it))
+    def test_generic_eoffice_product_suite_does_not_claim_statewide_deployment(self):
+        rows=load("eoffice_product_suite_reference.json")
+        self.assertEqual(len(rows),7)
+        self.assertEqual({x["module"] for x in rows},{"eFile","eLeave","eServiceBook / PIMS","SPARROW / IPR","eTour","KMS","CAMS"})
+        self.assertTrue(all(x["deployment_status_indore"]=="not_verified" for x in rows))
+        self.assertTrue(all(x["deployment_status_statewide"]=="not_verified" for x in rows))
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)
