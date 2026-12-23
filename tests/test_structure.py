@@ -65,13 +65,13 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(by["psus"]["result_count"],7)
         self.assertEqual(by["commissions"]["result_count"],6)
         self.assertEqual(by["others"]["result_count"],40)
-        self.assertEqual(by["others"]["captured_named_entries"],25)
+        self.assertEqual(by["others"]["captured_named_entries"],30)
         self.assertEqual(by["districts"]["result_count"],55)
         self.assertEqual(by["districts"]["captured_named_entries"],25)
     def test_igod_memberships_are_raw_unclassified_candidates(self):
         rows=load("igod_directory_memberships.json")
-        self.assertEqual(len(rows),130)
-        self.assertEqual(len({x["membership_id"] for x in rows}),130)
+        self.assertEqual(len(rows),135)
+        self.assertEqual(len({x["membership_id"] for x in rows}),135)
         self.assertTrue(all(x["legal_form_status"]=="not_determined_from_directory_category" for x in rows))
         self.assertTrue(all(x["parent_entity_id"] is None for x in rows))
     def test_district_directory_capture_is_explicitly_partial(self):
@@ -80,11 +80,11 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["category_result_total"]==55 and x["capture_status"]=="first_visible_page_only" for x in rows))
     def test_igod_duplicate_audit_distinguishes_exact_duplicates_from_legal_entities(self):
         audit=load("igod_duplicate_audit.json")[0]
-        self.assertEqual(audit["raw_membership_count"],130)
-        self.assertEqual(audit["normalized_unique_display_names"],130)
+        self.assertEqual(audit["raw_membership_count"],135)
+        self.assertEqual(audit["normalized_unique_display_names"],135)
         self.assertEqual(audit["exact_normalized_duplicate_group_count"],0)
-        self.assertEqual(audit["listed_website_count"],108)
-        self.assertEqual(audit["unique_website_domains"],108)
+        self.assertEqual(audit["listed_website_count"],113)
+        self.assertEqual(audit["unique_website_domains"],113)
         self.assertEqual(audit["repeated_website_domain_group_count"],0)
         self.assertEqual(audit["records_without_listed_website"],22)
         self.assertEqual(len(audit["possible_relationship_reviews"]),2)

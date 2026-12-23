@@ -62,3 +62,6 @@ Correction dated 23 Dec 2026: direct opening of the IGOD Schemes / Programmes / 
 
 ## Phase 1 — First-pass duplicate audit
 A deterministic first-pass audit of the 130 captured IGOD memberships found 130 normalized unique display labels, 0 exact duplicate groups, 108 listed website domains with 0 repeated hostnames, and 22 records without listed website. Two possible relationship reviews remain. This does not establish unique legal-entity count; no automatic merge was performed.
+
+## IGOD Others continuation update — 23 December 2026
+Five additional named memberships were captured from the IGOD continuation URL organizations_more/25/5: Madhya Pradesh Police; Madhya Pradesh State Agricultural Marketing (Mandi) Board; Madhya Pradesh State Employment Guarantee Council (MGNREGA); Madhya Pradesh Warehousing and Logistics Corporation; MP Online Limited Citizen Services Portal. Others capture is now 30/40, with 10 records still outstanding. Total raw memberships are 135. The first-pass duplicate audit covers all 135 records; this is still not a unique legal-entity count.

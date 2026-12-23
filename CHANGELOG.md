@@ -40,3 +40,7 @@
 - Added first-pass IGOD duplicate audit for 130 raw membership rows: 0 exact normalized-name duplicates; 108 distinct listed website domains; 22 rows without listed website.
 - Added two manual relationship-review cases; no automatic entity merge performed.
 - Added duplicate audit metrics and relationship review table to dashboard; added validator and 19th structural test.
+
+## 1.5 — 23 December 2026
+- Added five more IGOD Others entries from continuation page, increasing capture from 25/40 to 30/40.
+- Total raw IGOD membership records increased to 135; duplicate audit refreshed; validation/test expectations updated.

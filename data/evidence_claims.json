@@ -222,15 +222,15 @@
   },
   {
     "claim_id": "CLM-IGOD-OTHERS-40-20261223",
-    "claim_text": "The IGOD Madhya Pradesh Others category page displayed 40 results and Last Updated 23 Dec 2026. The current page-text extraction captured 25 visible named entries; candidate extraction is therefore incomplete.",
+    "claim_text": "The IGOD Madhya Pradesh Others category page displays 40 results and Last Updated 23 Dec 2026. The initial page-text extraction captured 25 named records; a directly opened continuation URL (organizations_more/25/5) exposed five additional records. A total of 30 named records are now captured, with 10 results still not extracted. The category is mixed and not an entity/legal-form count.",
     "publisher": "Integrated Government Online Directory",
     "source_url": "https://igod.gov.in/sg/MP/OTHR/organizations",
     "published_date": "2026-12-23",
     "retrieved_at": "2026-12-23",
     "evidence_grade": "V1",
     "verification_status": "officially_reported",
-    "confidence": "high_for_page_total; partial_for_names_captured",
-    "scope_limit": "Only 25 visible names have been captured from 40 results; do not treat as complete directory",
+    "confidence": "high_for_category_total_and_30_visible_names; partial_for_full_listing",
+    "scope_limit": "30 of 40 directory result names captured across initial and continuation pages; 10 remaining entries not yet extracted; category membership is not a legal entity count",
     "review_required": true
   },
   {

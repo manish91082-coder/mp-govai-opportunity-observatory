@@ -3,12 +3,12 @@
     "audit_id": "IGOD-MP-DUPLICATE-AUDIT-2026-12-23",
     "based_on_dataset": "data/igod_directory_memberships.json",
     "audit_date": "2026-12-23",
-    "raw_membership_count": 130,
-    "normalized_unique_display_names": 130,
+    "raw_membership_count": 135,
+    "normalized_unique_display_names": 135,
     "exact_normalized_duplicate_group_count": 0,
     "exact_normalized_duplicate_groups": [],
-    "listed_website_count": 108,
-    "unique_website_domains": 108,
+    "listed_website_count": 113,
+    "unique_website_domains": 113,
     "repeated_website_domain_group_count": 0,
     "repeated_website_domain_groups": [],
     "records_without_listed_website": 22,
@@ -40,6 +40,6 @@
         "recommendation": "Do not merge. Verify whether Environment Surveillance Centre is a unit/facility operated by MPPCB and map parent relationship only with official evidence."
       }
     ],
-    "conclusion": "No exact normalized label duplicates or repeated listed website domains were found in this first-pass 130-row raw IGOD snapshot. This is not proof of 130 unique legal entities: aliases, abbreviations, parent/subordinate relations, missing URLs and cross-category semantics still require verification. Do not calculate a unique government institution total from these records."
+    "conclusion": "No exact normalized display-name duplicates were found in the first-pass 135-row snapshot. 113 rows have listed website URLs, mapping to 113 unique domains; 22 records have no listed website. This is not proof of 135 unique legal entities: aliases, abbreviations, parent/subordinate relationships and legal status still require verification."
   }
 ]

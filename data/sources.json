@@ -306,13 +306,13 @@
     "url": "https://igod.gov.in/sg/MP/OTHR/organizations",
     "host": "igod.gov.in",
     "source_type": "official_directory",
-    "scope": "40 results; page last updated 23 Dec 2026; only 25 visible records captured in current page extraction",
+    "scope": "40 results; page last updated 23 Dec 2026; 30 named records captured across first visible group and continuation URL organizations_more/25/5",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
-    "notes": "Partial visible candidate listing only; needs page continuation/extraction."
+    "notes": "40 result total; 30 named entries now captured (25 initial page + 5 from continuation page). Ten names remain to be extracted. Keep as partial."
   },
   {
     "source_id": "SRC-IGOD-MP-DISTRICTS",

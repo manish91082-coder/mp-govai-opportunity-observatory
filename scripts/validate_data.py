@@ -115,7 +115,7 @@ def main():
     category_rows=load("igod_category_observations") or []
     if len(category_rows)!=11: ERRORS.append("expected 11 IGOD category observations including departments and districts")
     memberships=load("igod_directory_memberships") or []
-    if len(memberships)!=130: ERRORS.append("expected 130 raw IGOD membership candidates from captured categories")
+    if len(memberships)!=135: ERRORS.append("expected 135 raw IGOD membership candidates from captured categories")
     districts=load("district_directory_candidates") or []
     if len(districts)!=25: ERRORS.append("expected 25 visible first-page district candidates, not the full 55")
     category_by_code={x.get("category_code"):x for x in category_rows}
@@ -123,7 +123,7 @@ def main():
     for code,total in expected.items():
         row=category_by_code.get(code)
         if not row or row.get("result_count")!=total: ERRORS.append(f"IGOD category {code} expected {total} directory results")
-    if category_by_code.get("others",{}).get("captured_named_entries")!=25: ERRORS.append("Others category must retain partial visible capture count 25/40")
+    if category_by_code.get("others",{}).get("captured_named_entries")!=30: ERRORS.append("Others category must retain partial visible capture count 30/40")
     if category_by_code.get("districts",{}).get("captured_named_entries")!=25: ERRORS.append("Districts category must retain partial visible capture count 25/55")
     nav_summary=load("navigation_crosswalk_summary")
     if not isinstance(nav_summary,dict): ERRORS.append("navigation_crosswalk_summary.json must be an object")

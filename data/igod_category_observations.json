@@ -114,10 +114,10 @@
     "source_page_url": "https://igod.gov.in/sg/MP/OTHR/organizations",
     "page_last_updated": "2026-12-23",
     "retrieved_at": "2026-12-23",
-    "captured_named_entries": 25,
+    "captured_named_entries": 30,
     "capture_status": "partial_visible_records",
     "evidence_id": "CLM-IGOD-OTHERS-40-20261223",
-    "note": "Page reports 40 results; only 25 named entries captured from visible page text. Extraction incomplete."
+    "note": "IGOD Others category reports 40 results. The initial page text contained 25 names; continuation URL organizations_more/25/5 exposed five more, so 30 named records are now captured. Ten result records remain to be extracted."
   },
   {
     "category_code": "districts",
