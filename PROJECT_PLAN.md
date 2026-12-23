@@ -178,3 +178,16 @@ The research gap shifts from “does statewide eOffice exist?” to “what is t
 The signed GAD circular dated 14 Feb 2025 requires DSC/eSign at every level and each officer's own opinion/note before forwarding; Blank Note is expressly disallowed. The annex states two signature routes (Aadhaar eSign/DSC) and draft approval must precede eSign. This is an absolute AI guardrail: no signing/authentication, no Aadhaar/OTP/biometric/DSC credential handling, no approval/dispatch and no Blank Note generation/forwarding.
 
 GAD 9 Jan 2025 implementation deadlines are currently secondary-mirrored only; 16 Jan 2025 order content remains unread. Agniban's 16 Mar 2025 Indore report says training/preparation for planned 1 Apr rollout, 22 clerks, email IDs and Zila Panchayat CEO nodal, but does not prove go-live. Current Indore operational confirmation remains pending.
+
+
+## Indore historical administrative hierarchy baseline — 23 September 2021
+
+A Collector-forwarded Indore District Environment Plan hosted on the MP Pollution Control Board website carries Collector letter no. 2474/Steno/21 dated 23 Sep 2021. It reports:
+- Table: 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 Nagar Palika/Nagar Parishad, 676 Revenue Villages and 621 Development Villages.
+- Narrative: says “10 tehsils” but visibly names only nine (Indore, Mhow, Sanwer, Depalpur, Hatod, Kanadiya, Bicholi Hapsi, Khudel, Rau).
+- Historical role structure: Collector/DM heads district; SDMs placed at block level; Tehsildars as revenue officers in tehsils; CEO Zila Panchayat at district level; Janpad Panchayat offices at tehsil level under Janpad CEO.
+
+This is a 2021 historical administrative plan, not a current sanctioned office chart or legal roster. The 5-Revenue-Tehsil table count is also reported by the latest Indore Demography page dated 30 Jul 2026, so the Observatory now displays “latest published official count = 5” with its date/source, but keeps “legally verified current count” null until current Revenue/GAD notification and LGD codes establish the roster. The ten historical tehsil labels are not merged with the ten revenue subdivisions.
+
+## Indore administrative hierarchy validation gate
+Before turning the five-revenue-tehsil published count into a master legal roster, retrieve current Revenue/GAD creation/allocation orders and LGD code exports. Keep 10 old Tehsil labels as historical candidates, five Revenue Tehsils as the latest official reported count, and ten Revenue Subdivisions as a separate category. Do not infer one-to-one equivalence or office parentage from similar labels.

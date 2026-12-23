@@ -1,0 +1,72 @@
+[
+  {
+    "observation_id": "ROLE-INDORE-DEP-2021-COLLECTOR",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "department_or_function": "District administration",
+    "role_family": "District Collector / District Magistrate",
+    "responsibility": "Heads the Indore district administrative setup",
+    "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
+    "source_claim_id": "CLM-INDORE-DEP-2021-ADMINISTRATIVE-ROLE-STRUCTURE",
+    "source_snapshot_date": "2021-09-23",
+    "role_status": "historical_official_structure_description",
+    "current_assignment": "not_verified",
+    "workforce_strength": null,
+    "personal_data_stored": false
+  },
+  {
+    "observation_id": "ROLE-INDORE-DEP-2021-SDM",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "department_or_function": "Revenue / district administration",
+    "role_family": "Sub-Divisional Magistrate (SDM)",
+    "responsibility": "SDMs described as posted at block level",
+    "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
+    "source_claim_id": "CLM-INDORE-DEP-2021-ADMINISTRATIVE-ROLE-STRUCTURE",
+    "source_snapshot_date": "2021-09-23",
+    "role_status": "historical_official_structure_description",
+    "current_assignment": "not_verified",
+    "workforce_strength": null,
+    "personal_data_stored": false
+  },
+  {
+    "observation_id": "ROLE-INDORE-DEP-2021-ZP-CEO",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "department_or_function": "Panchayat and Rural Development",
+    "role_family": "Chief Executive Officer, Zila Panchayat",
+    "responsibility": "CEO Zila Panchayat described as posted at district level",
+    "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
+    "source_claim_id": "CLM-INDORE-DEP-2021-ADMINISTRATIVE-ROLE-STRUCTURE",
+    "source_snapshot_date": "2021-09-23",
+    "role_status": "historical_official_structure_description",
+    "current_assignment": "not_verified",
+    "workforce_strength": null,
+    "personal_data_stored": false
+  },
+  {
+    "observation_id": "ROLE-INDORE-DEP-2021-TEHSILDAR",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "department_or_function": "Revenue",
+    "role_family": "Tehsildar",
+    "responsibility": "Tehsildars described as revenue officers posted in each tehsil",
+    "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
+    "source_claim_id": "CLM-INDORE-DEP-2021-ADMINISTRATIVE-ROLE-STRUCTURE",
+    "source_snapshot_date": "2021-09-23",
+    "role_status": "historical_official_structure_description",
+    "current_assignment": "not_verified",
+    "workforce_strength": null,
+    "personal_data_stored": false
+  },
+  {
+    "observation_id": "ROLE-INDORE-DEP-2021-JANPAD-CEO",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "department_or_function": "Panchayat and Rural Development",
+    "role_family": "Chief Executive Officer, Janpad Panchayat",
+    "responsibility": "Janpad Panchayat offices described as set up at tehsil level and headed by CEO Janpad Panchayat",
+    "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
+    "source_claim_id": "CLM-INDORE-DEP-2021-ADMINISTRATIVE-ROLE-STRUCTURE",
+    "source_snapshot_date": "2021-09-23",
+    "role_status": "historical_official_structure_description",
+    "current_assignment": "not_verified",
+    "workforce_strength": null,
+    "personal_data_stored": false
+  }
+]

@@ -324,6 +324,29 @@ class StructureTests(unittest.TestCase):
             self.assertIn("DSC/eSign",item["human_control"])
             self.assertIn("must never",item["human_control"])
             self.assertTrue(item["no_auto_decisions"])
+    def test_indore_official_historical_plan_separates_five_revenue_tehsils_from_ten_subdivisions(self):
+        rows=load("administrative_structure_observations.json")
+        self.assertEqual(len(rows),1)
+        item=rows[0]
+        self.assertEqual(item["snapshot_date"],"2021-09-23")
+        self.assertEqual(item["administrative_unit_counts"]["revenue_tehsils"],5)
+        self.assertEqual(item["administrative_unit_counts"]["revenue_subdivisions"],10)
+        self.assertEqual(item["textual_tehsil_claim"]["stated_count"],10)
+        self.assertEqual(item["textual_tehsil_claim"]["visible_name_count"],9)
+        self.assertEqual(item["current_dec_2026_status"],"not_verified")
+    def test_indore_latest_published_tehsil_count_is_distinct_from_legal_roster(self):
+        summary=load("indore_admin_pilot_summary.json")
+        self.assertEqual(summary["latest_published_revenue_tehsil_count"],5)
+        self.assertEqual(summary["latest_published_revenue_tehsil_count_as_of"],"2026-07-30")
+        self.assertIsNone(summary["legally_verified_current_revenue_tehsil_count"])
+        self.assertFalse(summary["legally_verified_current_tehsil_roster"])
+    def test_historical_indore_role_structure_contains_no_people_or_current_workforce_claims(self):
+        rows=load("historical_role_structure_observations.json")
+        self.assertEqual(len(rows),5)
+        self.assertTrue(all(x["current_assignment"]=="not_verified" for x in rows))
+        self.assertTrue(all(x["workforce_strength"] is None for x in rows))
+        self.assertTrue(all(x["personal_data_stored"] is False for x in rows))
+        self.assertIn("District Collector / District Magistrate",{x["role_family"] for x in rows})
     def test_navigation_crosswalk_summary_does_not_infer_absence(self):
         summary=load("navigation_crosswalk_summary.json")
         self.assertEqual(summary["observed_link_count"],47)

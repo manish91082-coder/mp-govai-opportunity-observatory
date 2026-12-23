@@ -3,21 +3,31 @@
     "flag_id": "DQ-INDORE-TEHSIL-COUNT-CONFLICT",
     "severity": "high",
     "district_candidate_id": "MP-DISTRICT-021",
-    "issue": "Conflicting official page counts for Revenue Tehsils",
+    "issue": "Official sources present separate unit categories and an intra-document contradiction: Indore Tehsil page (2020) lists 10 names; Collector-forwarded DEP dated 23 Sep 2021 says '10 tehsils' but shows only nine names while its table reports 5 Revenue Tehsils and 10 Revenue Subdivisions; latest Demography page (30 Jul 2026) reports 5 Revenue Tehsils and 10 Revenue Subdivisions.",
     "observations": [
       {
-        "value": 10,
         "source_claim_id": "CLM-INDORE-TEHSIL-LIST-10",
-        "page_last_updated": "2020-03-22"
+        "stated_count": 10,
+        "visible_names": 10,
+        "published_date": "2020-03-22"
       },
       {
-        "value": 5,
+        "source_claim_id": "CLM-INDORE-DEP-2021-TEHSIL-INTERNAL-CONFLICT",
+        "narrative_stated_count": 10,
+        "narrative_visible_name_count": 9,
+        "table_revenue_tehsils": 5,
+        "table_revenue_subdivisions": 10,
+        "published_date": "2021-09-23"
+      },
+      {
         "source_claim_id": "CLM-INDORE-DEMOGRAPHY-2026-07-30",
-        "page_last_updated": "2026-07-30"
+        "table_revenue_tehsils": 5,
+        "table_revenue_subdivisions": 10,
+        "published_date": "2026-07-30"
       }
     ],
-    "resolution_status": "open_pending_lgd_and_revenue_order",
-    "publication_rule": "Do not publish 10 as the current Revenue Tehsil count. Publish both source snapshots and the conflict."
+    "resolution_status": "latest_officially_reported_count_5_cross_source_supported_legal_roster_pending",
+    "publication_rule": "Dashboard may display latest published official snapshot as 5 Revenue Tehsils and 10 Revenue Subdivisions with date/source; legal effective roster and full names remain pending Revenue/GAD/LGD order. Keep 10 historical labels in candidate dataset and do not merge with 10 subdivisions."
   },
   {
     "flag_id": "DQ-INDORE-VILLAGE-COUNT-CONFLICT",

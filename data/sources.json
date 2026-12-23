@@ -928,5 +928,20 @@
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
     "notes": "Secondary media account of a planned go-live and preparation/training, not an official order, system log or evidence the rollout completed. It does not establish December 2026 active usage or office-by-office coverage. Personal names/contact details are not retained."
+  },
+  {
+    "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
+    "publisher": "Collector, District Indore; published by Madhya Pradesh Pollution Control Board",
+    "title": "Indore District Environment Plan (DEP), submitted by Collector letter dated 23 September 2021",
+    "url": "https://www.mppcb.mp.gov.in/proc/Tech/DEP%20Indore.pdf",
+    "host": "www.mppcb.mp.gov.in",
+    "source_type": "official_collector_submitted_district_environment_plan",
+    "scope": "Collector forwarding letter dated 23 Sep 2021 and administrative profile section. Text states a 10-tehsil narrative list (nine names visible) while the administrative table separately reports 10 Revenue Subdivisions and 5 Revenue Tehsils; also reports 312 Gram Panchayats, 9 Nagar Palika/Nagar Parishad, 676 Revenue Villages and 621 Development Villages. Narrative describes Collector, SDM at block level, CEO Zila Panchayat at district level, Tehsildar at each tehsil and Janpad Panchayat CEO at tehsil level.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "PDF cover letter identifies Collector Indore letter no. 2474/Steno/21 dated 23.09.2021 and says the plan was submitted to MPPCB under NGT/CPCB directions. Administrative section contains internal inconsistency: narrative says 10 tehsils but only nine names visible, while table reports Revenue Tehsils 5 and Revenue Subdivisions 10. Historical snapshot, not current legal roster."
   }
 ]

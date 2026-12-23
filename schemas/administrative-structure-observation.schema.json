@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Historical district administrative structure observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "district_candidate_id",
+    "snapshot_date",
+    "observation_type",
+    "administrative_unit_counts",
+    "textual_tehsil_claim",
+    "hierarchy_description",
+    "current_dec_2026_status",
+    "source_id",
+    "claim_ids"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "district_name": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "observation_type": {
+      "type": "string"
+    },
+    "administrative_unit_counts": {
+      "type": "object"
+    },
+    "textual_tehsil_claim": {
+      "type": "object"
+    },
+    "hierarchy_description": {
+      "type": "object"
+    },
+    "current_dec_2026_status": {
+      "const": "not_verified"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_grade": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "observation_id": "ORGOBS-INDORE-DEP-2021",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "district_name": "Indore",
+    "snapshot_date": "2021-09-23",
+    "observation_type": "historical_district_administrative_structure",
+    "administrative_unit_counts": {
+      "revenue_subdivisions": 10,
+      "revenue_tehsils": 5,
+      "gram_panchayats": 312,
+      "ulbs_nagar_palika_nagar_parishad": 9,
+      "revenue_villages": 676,
+      "development_villages": 621
+    },
+    "textual_tehsil_claim": {
+      "stated_count": 10,
+      "visible_names": [
+        "Indore",
+        "Mhow",
+        "Sanwer",
+        "Depalpur",
+        "Hatod",
+        "Kanadiya",
+        "Bicholi Hapsi",
+        "Khudel",
+        "Rau"
+      ],
+      "visible_name_count": 9,
+      "consistency_status": "narrative_says_10_but_only_9_names_visible"
+    },
+    "hierarchy_description": {
+      "district_head": "District Collector / District Magistrate",
+      "sdm_positioning": "at block level",
+      "tehsildar_positioning": "revenue officer in each tehsil",
+      "zilla_panchayat_ceo_positioning": "district level",
+      "janpad_panchayat_positioning": "Janpad Panchayat office at tehsil level under Janpad CEO"
+    },
+    "current_dec_2026_status": "not_verified",
+    "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
+    "claim_ids": [
+      "CLM-INDORE-DEP-2021-TEHSIL-INTERNAL-CONFLICT",
+      "CLM-INDORE-DEP-2021-ADMINISTRATIVE-ROLE-STRUCTURE",
+      "CLM-INDORE-DEP-2021-LOCAL-INSTITUTION-COUNTS"
+    ],
+    "evidence_grade": "V1_historical_official_collector_submitted_plan",
+    "notes": "Same official plan states 10 tehsils narratively but shows nine names; table says 5 Revenue Tehsils and 10 Revenue Subdivisions. Latest 2026 Demography page also reports 5 Revenue Tehsils. Current legal roster/effective order remains unverified."
+  }
+]

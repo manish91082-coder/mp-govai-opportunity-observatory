@@ -202,3 +202,13 @@ Agniban, 16 March 2025, reports preparation for Collectorate/Commissioner Office
 
 ### AI governance boundary
 The AI system can provide search, summarisation, drafting assistance, completeness checks and read-only analytics in an authorised secure environment. It must never create/forward a Blank Note, apply an officer's DSC/eSign, perform Aadhaar authentication, collect/store Aadhaar/OTP/TOTP/biometrics/DSC PIN/private keys, approve drafts, sign, dispatch, or act as the competent authority. A human officer must write their own opinion/note and make the authorised approval/signature action.
+
+
+## Indore historical administrative hierarchy baseline — 23 September 2021
+
+A Collector-forwarded Indore District Environment Plan hosted on the MP Pollution Control Board website carries Collector letter no. 2474/Steno/21 dated 23 Sep 2021. It reports:
+- Table: 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 Nagar Palika/Nagar Parishad, 676 Revenue Villages and 621 Development Villages.
+- Narrative: says “10 tehsils” but visibly names only nine (Indore, Mhow, Sanwer, Depalpur, Hatod, Kanadiya, Bicholi Hapsi, Khudel, Rau).
+- Historical role structure: Collector/DM heads district; SDMs placed at block level; Tehsildars as revenue officers in tehsils; CEO Zila Panchayat at district level; Janpad Panchayat offices at tehsil level under Janpad CEO.
+
+This is a 2021 historical administrative plan, not a current sanctioned office chart or legal roster. The 5-Revenue-Tehsil table count is also reported by the latest Indore Demography page dated 30 Jul 2026, so the Observatory now displays “latest published official count = 5” with its date/source, but keeps “legally verified current count” null until current Revenue/GAD notification and LGD codes establish the roster. The ten historical tehsil labels are not merged with the ten revenue subdivisions.

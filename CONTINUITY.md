@@ -260,3 +260,19 @@ The AI system can provide search, summarisation, drafting assistance, completene
 3. Obtain authorised non-personal lifecycle aggregates for active/inbox, parked, closed, reopen-pending, RMS/Record Room, conversion draft/completed and file movements.
 4. Enforce the 14 Feb 2025 GAD mandate as an AI safety boundary: own human note, no Blank Note, human draft approval, human DSC/eSign; never ingest Aadhaar/OTP/biometrics/DSC secrets.
 5. Evaluate the five discovery hypotheses only after native eOffice coverage and current operational baseline are verified.
+
+
+## Indore historical administrative hierarchy baseline — 23 September 2021
+
+A Collector-forwarded Indore District Environment Plan hosted on the MP Pollution Control Board website carries Collector letter no. 2474/Steno/21 dated 23 Sep 2021. It reports:
+- Table: 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 Nagar Palika/Nagar Parishad, 676 Revenue Villages and 621 Development Villages.
+- Narrative: says “10 tehsils” but visibly names only nine (Indore, Mhow, Sanwer, Depalpur, Hatod, Kanadiya, Bicholi Hapsi, Khudel, Rau).
+- Historical role structure: Collector/DM heads district; SDMs placed at block level; Tehsildars as revenue officers in tehsils; CEO Zila Panchayat at district level; Janpad Panchayat offices at tehsil level under Janpad CEO.
+
+This is a 2021 historical administrative plan, not a current sanctioned office chart or legal roster. The 5-Revenue-Tehsil table count is also reported by the latest Indore Demography page dated 30 Jul 2026, so the Observatory now displays “latest published official count = 5” with its date/source, but keeps “legally verified current count” null until current Revenue/GAD notification and LGD codes establish the roster. The ten historical tehsil labels are not merged with the ten revenue subdivisions.
+
+## Next Indore geography execution point
+1. Obtain the current Revenue Department/GAD order that defines the five Revenue Tehsils and the ten Revenue Subdivisions, including effective dates and jurisdiction maps.
+2. Obtain LGD codes for each sub-district, block, village and local body through permitted official export/access.
+3. Crosswalk the ten older tehsil-name candidates against the current five Revenue Tehsil legal roster and ten Revenue Subdivision roster; do not match by name alone.
+4. Reconcile the historical role structure (SDM at block level, Tehsildar at tehsil, Janpad CEO at tehsil, Zila Panchayat CEO at district) against current GAD/Revenue/Panchayat orders.

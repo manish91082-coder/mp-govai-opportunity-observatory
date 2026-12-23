@@ -869,5 +869,44 @@
     "confidence": "medium_for_reported_training_preparation_low_for_actual_rollout",
     "scope_limit": "Needs corroboration from official Collectorate/DIO/NIC order, post-go-live eOffice records or departmental aggregate data. No employee names or contact details retained.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-DEP-2021-TEHSIL-INTERNAL-CONFLICT",
+    "claim_text": "The Indore District Environment Plan forwarded by the Collector under letter no. 2474/Steno/21 dated 23 Sep 2021 contains an internal administrative-unit discrepancy: its narrative says there are 10 tehsils and visibly names Indore, Mhow, Sanwer, Depalpur, Hatod, Kanadiya, Bicholi Hapsi, Khudel and Rau (nine names visible); its administrative table separately reports 10 Revenue Subdivisions and 5 Revenue Tehsils. The same report describes tehsildars in tehsils and Janpad Panchayat offices at tehsil level. This demonstrates that Revenue Subdivision and Revenue Tehsil counts must remain separate and that the narrative list is not a clean legal roster.",
+    "publisher": "Collector, District Indore; MP Pollution Control Board hosted copy",
+    "source_url": "https://www.mppcb.mp.gov.in/proc/Tech/DEP%20Indore.pdf",
+    "published_date": "2021-09-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_historical_plan_with_internal_count_name_conflict",
+    "confidence": "high_for_pdf_text; historical_as_of_2021",
+    "scope_limit": "The plan is a 2021 snapshot and itself internally inconsistent; it cannot establish Dec 2026 legal tehsil roster or effective dates.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-DEP-2021-ADMINISTRATIVE-ROLE-STRUCTURE",
+    "claim_text": "The Indore District Environment Plan forwarded by the Collector on 23 Sep 2021 describes a district administrative structure in which the District Collector heads the district, SDMs are posted at block level, the CEO Zila Panchayat is posted at district level, Tehsildars are posted in tehsils as revenue officers, and Janpad Panchayat offices are set up at tehsil level under Janpad CEOs. This is a historical role-family structure description, not a current sanctioned office chart or named personnel roster.",
+    "publisher": "Collector, District Indore; MP Pollution Control Board hosted copy",
+    "source_url": "https://www.mppcb.mp.gov.in/proc/Tech/DEP%20Indore.pdf",
+    "published_date": "2021-09-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_historical_administrative_structure_description",
+    "confidence": "high_for_pdf_text; current_structure_unverified",
+    "scope_limit": "No current staff strength, sanctioned posts, current office orders, jurisdiction map or user counts are provided.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-DEP-2021-LOCAL-INSTITUTION-COUNTS",
+    "claim_text": "The 23 Sep 2021 Indore District Environment Plan administrative table reports 10 Revenue Subdivisions, 5 Revenue Tehsils, 312 Gram Panchayats, 9 Nagar Palika/Nagar Parishad, 676 Revenue Villages and 621 Development Villages. These figures are historical reported values; the 10-vs-5 tehsil narrative conflict remains visible in the same document.",
+    "publisher": "Collector, District Indore; MP Pollution Control Board hosted copy",
+    "source_url": "https://www.mppcb.mp.gov.in/proc/Tech/DEP%20Indore.pdf",
+    "published_date": "2021-09-23",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_historical_table_values_internal_tehsil_conflict",
+    "confidence": "high_for_table_text; historical_as_of_2021",
+    "scope_limit": "Not a current Dec 2026 administrative dataset; do not use as current count without Revenue/GAD/LGD confirmation.",
+    "review_required": true
   }
 ]

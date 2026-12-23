@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -130,6 +130,24 @@ def main():
                 if item.get("local_deployment_verification")!="not_verified": ERRORS.append(f"process_surface_observations[{i}]: local deployment must remain unverified")
                 if not item.get("manual_source_ids") or not item.get("manual_claim_ids"): ERRORS.append(f"process_surface_observations[{i}]: extracted workflow must point to manual source and claim")
                 if item.get("candidate_status")!="research_candidate_only": ERRORS.append(f"process_surface_observations[{i}]: catalogue topics are not verified workflow opportunities")
+        elif name=="administrative_structure_observations":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["observation_id","district_candidate_id","snapshot_date","observation_type","administrative_unit_counts","textual_tehsil_claim","hierarchy_description","current_dec_2026_status","source_id","claim_ids"],f"administrative_structure_observations[{i}]")
+                if item.get("observation_id") in seen: ERRORS.append(f"administrative_structure_observations[{i}]: duplicate observation id")
+                seen.add(item.get("observation_id"))
+                if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"administrative_structure_observations[{i}]: historical structure must not imply current status")
+                counts=item.get("administrative_unit_counts",{})
+                if counts.get("revenue_tehsils")!=5 or counts.get("revenue_subdivisions")!=10: ERRORS.append(f"administrative_structure_observations[{i}]: preserve table distinction 5 tehsils vs 10 subdivisions")
+                text_claim=item.get("textual_tehsil_claim",{})
+                if text_claim.get("stated_count")!=10 or text_claim.get("visible_name_count")!=9: ERRORS.append(f"administrative_structure_observations[{i}]: source internal narrative/name mismatch must remain visible")
+        elif name=="historical_role_structure_observations":
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["observation_id","district_candidate_id","department_or_function","role_family","responsibility","source_id","source_claim_id","source_snapshot_date","role_status","current_assignment","workforce_strength","personal_data_stored"],f"historical_role_structure_observations[{i}]")
+                if item.get("observation_id") in seen: ERRORS.append(f"historical_role_structure_observations[{i}]: duplicate observation id")
+                seen.add(item.get("observation_id"))
+                if item.get("current_assignment")!="not_verified" or item.get("workforce_strength") is not None or item.get("personal_data_stored") is not False: ERRORS.append(f"historical_role_structure_observations[{i}]: keep historical role only, no workforce or personal data")
         elif name=="statewide_policy_control_observations":
             seen=set()
             for i,item in enumerate(value):
@@ -303,6 +321,21 @@ def main():
     if not any(x.get("flag_id")=="DQ-INDORE-EOFFICE-PENDENCY-STATE-SEMANTICS" for x in unit_flags): ERRORS.append("parked-file pendency KPI caveat must remain flagged")
     summary=load("indore_admin_pilot_summary")
     if not isinstance(summary,dict) or summary.get("data_quality",{}).get("confirmed_current_tehsil_count") is not None: ERRORS.append("Indore pilot summary must not invent a current tehsil count")
+    structure_obs=load("administrative_structure_observations") or []
+    if len(structure_obs)!=1: ERRORS.append("expected one Indore 2021 official administrative structure observation")
+    known_sources={x.get("source_id") for x in (load("sources") or [])}
+    known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
+    historical_roles=load("historical_role_structure_observations") or []
+    if len(historical_roles)!=5: ERRORS.append("expected five historical Indore administrative role-family observations")
+    if any(x.get("current_assignment")!="not_verified" or x.get("personal_data_stored") is not False for x in historical_roles): ERRORS.append("historical Indore role structure must not claim current assignments or store personal data")
+    for i,item in enumerate(historical_roles):
+        if item.get("source_id") not in known_sources: ERRORS.append(f"historical_role_structure_observations[{i}]: source missing")
+        if item.get("source_claim_id") not in known_claims: ERRORS.append(f"historical_role_structure_observations[{i}]: claim missing")
+    structure=structure_obs[0] if structure_obs else {}
+    if structure.get("current_dec_2026_status")!="not_verified": ERRORS.append("Indore 2021 organization structure must remain historical")
+    indore_summary=load("indore_admin_pilot_summary")
+    if not isinstance(indore_summary,dict) or indore_summary.get("latest_published_revenue_tehsil_count")!=5 or indore_summary.get("latest_published_revenue_tehsil_count_as_of")!="2026-07-30": ERRORS.append("latest published Indore Revenue Tehsil count should be 5 as of 30 Jul 2026")
+    if indore_summary.get("legally_verified_current_revenue_tehsil_count") is not None or indore_summary.get("legally_verified_current_tehsil_roster") is not False: ERRORS.append("legal current Indore tehsil roster must remain unverified")
     policy_controls=load("statewide_policy_control_observations") or []
     if len(policy_controls)!=4: ERRORS.append("expected four GAD/Indore eOffice rollout and signature policy observations")
     known_sources={x.get("source_id") for x in (load("sources") or [])}

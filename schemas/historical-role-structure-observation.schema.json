@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Historical role structure observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "district_candidate_id",
+    "department_or_function",
+    "role_family",
+    "responsibility",
+    "source_id",
+    "source_claim_id",
+    "source_snapshot_date",
+    "role_status",
+    "current_assignment",
+    "workforce_strength",
+    "personal_data_stored"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "district_candidate_id": {
+      "type": "string"
+    },
+    "department_or_function": {
+      "type": "string"
+    },
+    "role_family": {
+      "type": "string"
+    },
+    "responsibility": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_claim_id": {
+      "type": "string"
+    },
+    "source_snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "role_status": {
+      "type": "string"
+    },
+    "current_assignment": {
+      "const": "not_verified"
+    },
+    "workforce_strength": {
+      "type": "null"
+    },
+    "personal_data_stored": {
+      "const": false
+    }
+  },
+  "additionalProperties": true
+}

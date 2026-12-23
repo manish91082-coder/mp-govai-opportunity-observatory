@@ -165,3 +165,10 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Added 4 policy-control observations and 3 rollout/local-go-live data-quality flags; current Indore compliance and production coverage remain unverified.
 - Updated nine process/hypothesis governance controls to prohibit AI signing, approval, dispatch, Blank Note or identity authentication; no Aadhaar/OTP/biometric/DSC secrets may be ingested.
 - Added policy-control dashboard, schema, validator checks and five tests (49 total).
+
+## 2.6 — 23 December 2026
+- Added Collector-forwarded Indore District Environment Plan dated 23 Sep 2021 (MPPCB-hosted PDF) as an official historical geography/structure source.
+- Added explicit internal discrepancy: narrative says 10 tehsils but nine names visible; table reports 5 Revenue Tehsils and 10 Revenue Subdivisions.
+- Latest published Revenue Tehsil count now displayed as 5 as of 30 Jul 2026, cross-supported by 2021 DEP table; legally verified current roster remains null.
+- Added five historical district role-family observations and one historical administrative structure snapshot, with no personal data/current workforce claim.
+- Added schemas, dashboard panel, three structural tests (52 total), and referential validation.

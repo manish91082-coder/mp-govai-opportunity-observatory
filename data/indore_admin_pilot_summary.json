@@ -50,5 +50,15 @@
   "statewide_eoffice_coverage_source_status": "uncorrected_assembly_transcript_ministerial_statement",
   "statewide_policy_control_observations": 4,
   "local_rollout_preparation_observations": 1,
-  "current_indore_rollout_status": "secondary_preparation_reported_official_post_go_live_verification_pending"
+  "current_indore_rollout_status": "secondary_preparation_reported_official_post_go_live_verification_pending",
+  "latest_published_revenue_tehsil_count": 5,
+  "latest_published_revenue_tehsil_count_as_of": "2026-07-30",
+  "latest_published_revenue_tehsil_count_source_ids": [
+    "SRC-INDORE-DEMOGRAPHY",
+    "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021"
+  ],
+  "legally_verified_current_revenue_tehsil_count": null,
+  "legally_verified_current_tehsil_roster": false,
+  "historical_admin_structure_observations": 1,
+  "historical_role_structure_observations": 5
 }
