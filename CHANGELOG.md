@@ -35,3 +35,8 @@
 - Rechecked IGOD Schemes / Programmes / Missions / Applications directly: 15 results, not the earlier partial capture of 5.
 - Added 10 missing names, superseded the earlier 5-result evidence claim, and raised raw IGOD memberships from 120 to 130.
 - Updated the directory category validator and structural test expectations.
+
+## 1.4 — 23 December 2026
+- Added first-pass IGOD duplicate audit for 130 raw membership rows: 0 exact normalized-name duplicates; 108 distinct listed website domains; 22 rows without listed website.
+- Added two manual relationship-review cases; no automatic entity merge performed.
+- Added duplicate audit metrics and relationship review table to dashboard; added validator and 19th structural test.

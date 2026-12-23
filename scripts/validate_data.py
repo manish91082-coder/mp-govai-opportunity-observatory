@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","igod_category_observations","procurement_policy_changes"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","igod_category_observations","procurement_policy_changes","igod_duplicate_audit"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -79,6 +79,11 @@ def main():
             for i,item in enumerate(value):
                 require(item,["category_code","category_label","result_count","source_page_url","page_last_updated","captured_named_entries","capture_status","evidence_id"],f"igod_category_observations[{i}]")
                 if item.get("captured_named_entries",0)>item.get("result_count",0): ERRORS.append(f"igod_category_observations[{i}]: captured names exceed page result count")
+        elif name=="igod_duplicate_audit":
+            for i,item in enumerate(value):
+                require(item,["audit_id","audit_date","raw_membership_count","normalized_unique_display_names","exact_normalized_duplicate_group_count","listed_website_count","unique_website_domains","repeated_website_domain_group_count","records_without_listed_website","possible_relationship_reviews","conclusion"],f"igod_duplicate_audit[{i}]")
+                if item.get("exact_normalized_duplicate_group_count") != 0: ERRORS.append(f"igod_duplicate_audit[{i}]: exact duplicate groups require review")
+                if item.get("repeated_website_domain_group_count") != 0: ERRORS.append(f"igod_duplicate_audit[{i}]: repeated website domains require review")
         elif name=="procurement_policy_changes":
             for i,item in enumerate(value):
                 require(item,["policy_change_id","policy_name","change_type","cabinet_decision_date","previous_allocated_department","cabinet_approved_allocated_department","status","source_claim_ids","scope_limit","required_verification"],f"procurement_policy_changes[{i}]")
@@ -103,6 +108,10 @@ def main():
     pending_rules=load("rules_version_register")
     if not isinstance(pending_rules,dict) or len(pending_rules.get("cabinet_approvals_pending_publication",[]))<2:
         ERRORS.append("rules_version_register must retain the two 17 Mar 2026 cabinet approvals pending publication")
+    duplicate_audit=load("igod_duplicate_audit") or []
+    memberships_for_audit=load("igod_directory_memberships") or []
+    if len(duplicate_audit)!=1: ERRORS.append("expected one IGOD duplicate audit record")
+    elif duplicate_audit[0].get("raw_membership_count")!=len(memberships_for_audit): ERRORS.append("IGOD duplicate audit raw count does not match raw membership dataset")
     category_rows=load("igod_category_observations") or []
     if len(category_rows)!=11: ERRORS.append("expected 11 IGOD category observations including departments and districts")
     memberships=load("igod_directory_memberships") or []

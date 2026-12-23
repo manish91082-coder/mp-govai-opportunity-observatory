@@ -50,3 +50,6 @@ Latest pending commit will be validated by GitHub Actions with 18 structural tes
 
 
 Correction dated 23 Dec 2026: direct opening of the IGOD Schemes / Programmes / Missions / Applications category shows 15 results, not the earlier partial capture of five. All 15 visible labels are now captured. Raw IGOD membership total is 130, not 120. This count remains directory memberships, not unique legal entities.
+
+## IGOD duplicate audit — first pass, 23 December 2026
+Across 130 raw membership rows, normalized display-name exact duplicates: 0; listed website domains: 108, unique domains: 108, repeated domains: 0; 22 records have no listed website. Two possible relationship cases are queued: Gwalior/Sagar divisional commissioners (distinct geographic offices; do not merge) and Environment Surveillance Centre vs MP Pollution Control Board (possible component/parent relationship, verify). This is not proof of 130 unique legal entities; semantic aliases, parent/subordinate relationships and legal status remain open.

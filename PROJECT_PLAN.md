@@ -58,3 +58,7 @@ The 47 visible MP Government portal departmental links across nine sectors are m
 The repository now captures 130 raw memberships across 9 IGOD categories and 25 of 55 district results. These are raw source memberships, not unique entity totals. The category counts are non-additive, and parent/legal form remain unresolved.
 
 Correction dated 23 Dec 2026: direct opening of the IGOD Schemes / Programmes / Missions / Applications category shows 15 results, not the earlier partial capture of five. All 15 visible labels are now captured. Raw IGOD membership total is 130, not 120. This count remains directory memberships, not unique legal entities.
+
+
+## Phase 1 — First-pass duplicate audit
+A deterministic first-pass audit of the 130 captured IGOD memberships found 130 normalized unique display labels, 0 exact duplicate groups, 108 listed website domains with 0 repeated hostnames, and 22 records without listed website. Two possible relationship reviews remain. This does not establish unique legal-entity count; no automatic merge was performed.

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD raw directory duplicate audit",
+  "type": "object",
+  "required": [
+    "audit_id",
+    "audit_date",
+    "raw_membership_count",
+    "normalized_unique_display_names",
+    "exact_normalized_duplicate_group_count",
+    "listed_website_count",
+    "unique_website_domains",
+    "repeated_website_domain_group_count",
+    "records_without_listed_website",
+    "possible_relationship_reviews",
+    "conclusion"
+  ],
+  "properties": {
+    "audit_id": {
+      "type": "string"
+    },
+    "audit_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "raw_membership_count": {
+      "type": "integer"
+    },
+    "normalized_unique_display_names": {
+      "type": "integer"
+    },
+    "exact_normalized_duplicate_group_count": {
+      "type": "integer"
+    },
+    "exact_normalized_duplicate_groups": {
+      "type": "array"
+    },
+    "listed_website_count": {
+      "type": "integer"
+    },
+    "unique_website_domains": {
+      "type": "integer"
+    },
+    "repeated_website_domain_group_count": {
+      "type": "integer"
+    },
+    "repeated_website_domain_groups": {
+      "type": "array"
+    },
+    "records_without_listed_website": {
+      "type": "integer"
+    },
+    "possible_relationship_reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "review_id",
+          "membership_ids",
+          "labels",
+          "relationship_hypothesis",
+          "recommendation"
+        ]
+      }
+    },
+    "conclusion": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

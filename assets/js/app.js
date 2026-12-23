@@ -95,6 +95,14 @@
       </div>
       <p class="muted" style="margin-top:10px">${esc(x.scope_limit)}</p>
       <p class="muted">${state.lang === "hi" ? "प्रभावी तिथि: अधिसूचना मिलने तक अपुष्ट" : "Effective date: unverified until notification is obtained"}</p>`).join("") : `<p class="muted">${t("noRecords")}</p>`;
+    const audit = arr("igod_duplicate_audit")[0] || {};
+    $("#igod-duplicate-audit-summary").innerHTML = [
+      metric(state.lang === "hi" ? "Normalized exact duplicates" : "Normalized exact duplicates", audit.exact_normalized_duplicate_group_count ?? "—", state.lang === "hi" ? "पहली exact-name जाँच; कानूनी de-duplication नहीं" : "First-pass exact-name check; not legal deduplication"),
+      metric(state.lang === "hi" ? "Repeated website domains" : "Repeated website domains", audit.repeated_website_domain_group_count ?? "—", state.lang === "hi" ? "सूचीबद्ध URLs में" : "Across listed URLs"),
+      metric(state.lang === "hi" ? "Website URL नहीं" : "No listed website", audit.records_without_listed_website ?? "—", state.lang === "hi" ? "22 records में URL सूचीबद्ध नहीं" : "No URL listed for these records"),
+      metric(state.lang === "hi" ? "Relationship review" : "Relationship review", (audit.possible_relationship_reviews || []).length, state.lang === "hi" ? "manual parent/component review" : "Manual parent/component review")
+    ].join("");
+    $("#igod-relationship-review-table").innerHTML = (audit.possible_relationship_reviews || []).map(x => `<tr><td>${esc((x.labels || [])[0] || "")}</td><td>${esc((x.labels || [])[1] || "")}</td><td>${esc(x.relationship_hypothesis)}</td><td>${esc(x.recommendation)}</td></tr>`).join("") || `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
     const categories = arr("igod_category_observations");
     const memberships = arr("igod_directory_memberships");
     const districtCapture = arr("district_directory_candidates").length;

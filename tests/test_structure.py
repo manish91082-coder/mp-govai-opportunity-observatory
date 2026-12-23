@@ -78,6 +78,17 @@ class StructureTests(unittest.TestCase):
         rows=load("district_directory_candidates.json")
         self.assertEqual(len(rows),25)
         self.assertTrue(all(x["category_result_total"]==55 and x["capture_status"]=="first_visible_page_only" for x in rows))
+    def test_igod_duplicate_audit_distinguishes_exact_duplicates_from_legal_entities(self):
+        audit=load("igod_duplicate_audit.json")[0]
+        self.assertEqual(audit["raw_membership_count"],130)
+        self.assertEqual(audit["normalized_unique_display_names"],130)
+        self.assertEqual(audit["exact_normalized_duplicate_group_count"],0)
+        self.assertEqual(audit["listed_website_count"],108)
+        self.assertEqual(audit["unique_website_domains"],108)
+        self.assertEqual(audit["repeated_website_domain_group_count"],0)
+        self.assertEqual(audit["records_without_listed_website"],22)
+        self.assertEqual(len(audit["possible_relationship_reviews"]),2)
+        self.assertIn("not proof",audit["conclusion"].lower())
     def test_procurement_policy_change_is_pending_not_effective(self):
         rows=load("procurement_policy_changes.json")
         self.assertEqual(len(rows),1)
