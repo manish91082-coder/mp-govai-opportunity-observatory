@@ -309,3 +309,36 @@ This is a transcription from an archival Gazette text source, not a direct origi
 2. Reconcile every Gazette RIC/Patwari Halka reference to current Revenue Department registers and permitted LGD exports; individual LGD codes remain null.
 3. Obtain current village lists per tehsil and verify whether any post-2019 boundary amendments changed the Gazette schedule.
 4. Keep the schedule as a historical-notification layer, distinct from the current administrative geometry layer.
+
+
+## Indore Gazette boundary-transfer and revenue source audit — 23 December 2026
+
+### Gazette-notified 2019 transfers
+- Structured historical schedule: 10 rows total, covering five newly created tehsils and five prior tehsils whose limits were altered.
+- Five new tehsils: Kanadia, Bicholi Hapsi, Malharganj, Khudel and Rau; effective 01 Jan 2019 under notification F-1-49/2018/VII/6.
+- New-tehsil rows contain 14 RIC / Patwari Halka component entries. Gazette-reported totals across the five are 83 Patwari Halkas and 161 villages.
+- Rau includes Mhow PH 3 only for village Pigdamber; do not treat all villages in Mhow PH 3 as transferred.
+- These values are historical Gazette schedule totals transcribed from a third-party archive. They are not current live counts or present-day cadastral polygons. Original Government Press MP PDF remains not retrieved directly; evidence grade stays S until original PDF validation.
+
+### Official Revenue source surfaces
+- Indore Revenue Department page (last updated 25 Feb 2022) reports 10 Sub-Divisions, 46 RI Circles and 335 Patwari Halkas. It links an online-search-only Revenue Contacts Directory searchable by village, Patwari Halka and subdivision. These are historical page values, not current certified totals; no complete machine-readable export was captured.
+- Official Tehsil Wise Dhaaranadhikaar page (last updated 04 Oct 2021) lists eight tehsil-specific PDF links: Juni Indore, Kanadiya, Malharganj, Rau, Depalpur, Mhow, Sanwer and Hatod. Bicholi Hapsi and Khudel are not linked on this index. This is a public document-link coverage gap, not proof those tehsils or their records do not exist. Do not ingest personal landholder details from linked revenue PDFs into the public Observatory.
+- Existing ten tehsil / ten subdivision lists remain separate layers. Similar names do not automatically create legal equivalence or one-to-one parent links.
+
+### Current project data-quality boundary
+- Gazette schedule: 10 rows, 5 new units, 5 prior-unit boundary changes, 14 incoming RIC/PH components, 83 PH and 161 village schedule totals.
+- Revenue Department page snapshot: 46 RI Circles and 335 PH, dated 25 Feb 2022; not live.
+- Dhaaranadhikaar PDF link index: 8 of 10, dated 04 Oct 2021; incomplete.
+- LGD sub-district codes captured: 0. Current PH / village-to-LGD map reconciliation remains pending.
+- Original Government Press Gazette PDF retrieved directly: false.
+- Data-quality flags: 14.
+- Automated CAPTCHA bypass or scraping of interactive personal-data directories is prohibited. Use an approved official export or authorised data request.
+
+### Deployment state
+The Git repository currently contains the source-watch and validation workflows. No Cloudflare Pages deployment workflow, verified Pages project or live hosted dashboard URL was found in the repository audit. The dashboard code and JSON datasets are in GitHub, but hosted public MVP deployment is not yet verified or complete. Keep static-only Cloudflare Pages as the approved deployment direction; do not substitute another host or add Workers/Functions without a separate architecture decision and user approval.
+
+### Exact next execution point
+1. Retrieve the original Government Press MP Gazette PDF for F-1-49/2018/VII/6 and verify all schedule rows against the archival transcription.
+2. Obtain an authorised current Revenue export/register for the ten tehsils, RIC circles, Patwari Halkas and village mappings; reconcile Gazette historical transfers to current units and LGD codes. Keep personal names/mobile/landholder details out of the public dataset.
+3. Resolve whether the Bicholi Hapsi and Khudel Dhaaranadhikaar PDFs are available from an official source or are simply omitted from the 2021 link index.
+4. Complete a pre-deployment static-site security/accessibility check, then configure Cloudflare Pages static-only through its approved account/project path. No public deployment is claimed until the live URL and deployed commit are verified.

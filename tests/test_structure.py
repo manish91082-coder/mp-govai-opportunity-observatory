@@ -143,7 +143,7 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["current_status"]=="gazette_notified_or_continued_and_current_directory_listed_lgd_mapping_pending" for x in rows if x["unit_type"]=="revenue_tehsil"))
     def test_indore_data_quality_flags_expose_counts_and_census_freeze(self):
         flags=load("administrative_unit_data_quality_flags.json")
-        self.assertEqual(len(flags),12)
+        self.assertEqual(len(flags),14)
         ids={x["flag_id"] for x in flags}
         self.assertTrue({"DQ-INDORE-TEHSIL-COUNT-CONFLICT","DQ-INDORE-VILLAGE-COUNT-CONFLICT","DQ-LGD-CAPTCHA-ACCESS","DQ-MP-ADMIN-UNIT-CENSUS-FREEZE"}.issubset(ids))
     def test_lgd_source_registered_but_not_automated(self):
@@ -360,6 +360,38 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["lgd_subdistrict_code"] is None for x in rows))
         self.assertTrue(all(x["jurisdiction_mapping_status"]=="pending_lgd_codes_patwari_halka_and_revenue_schedule_crosswalk" for x in rows))
         self.assertTrue(all(x["personal_data_stored"] is False for x in rows))
+    def test_indore_gazette_jurisdiction_schedule_totals_are_source_derived(self):
+        rows=load("indore_tehsil_gazette_jurisdiction_schedule.json")
+        new=[x for x in rows if x["schedule_action"]=="new_tehsil_created"]
+        self.assertEqual(len(new),5)
+        self.assertEqual(sum(x["schedule_totals"]["patwari_halkas"] for x in new),83)
+        self.assertEqual(sum(x["schedule_totals"]["villages"] for x in new),161)
+        self.assertEqual(sum(len(x["incoming_components"]) for x in new),14)
+        self.assertTrue(all(x["original_govtpress_pdf_retrieved"] is False for x in rows))
+    def test_indore_rau_boundary_preserves_pigdamber_village_only_transfer(self):
+        rows=load("indore_tehsil_gazette_jurisdiction_schedule.json")
+        rau=next(x for x in rows if x["tehsil_name"]=="RAU")
+        components=[c for c in rau["incoming_components"] if "Pigdamber" in c["specific_villages"]]
+        self.assertEqual(len(components),1)
+        self.assertEqual(components[0]["source_tehsil"],"Mhow (Dr Ambedkar Nagar)")
+        self.assertEqual(components[0]["patwari_halka_numbers"],[1,2,3])
+        self.assertEqual(components[0]["specific_villages"],["Pigdamber (part of PH 3 only)"])
+    def test_indore_revenue_department_counts_are_historical_not_live(self):
+        src=next(x for x in load("sources.json") if x["source_id"]=="SRC-INDORE-REVENUE-SETUP")
+        claim=next(x for x in load("evidence_claims.json") if x["claim_id"]=="CLM-INDORE-REVENUE-SETUP-20261223")
+        self.assertEqual(src["page_last_updated"],"2022-02-25")
+        self.assertIn("46 RI Circles",claim["claim_text"])
+        self.assertIn("335 Patwari Halkas",claim["claim_text"])
+        self.assertIn("online-only",claim["claim_text"])
+    def test_indore_dhaaranadhikar_pdf_listing_is_partial_not_absence_evidence(self):
+        src=next(x for x in load("sources.json") if x["source_id"]=="SRC-INDORE-TEHSIL-DHAARANADHIKAR-PDF-LIST")
+        claim=next(x for x in load("evidence_claims.json") if x["claim_id"]=="CLM-INDORE-TEHSIL-DHAARANADHIKAR-PDF-LIST-2021-10-04")
+        flag=next(x for x in load("administrative_unit_data_quality_flags.json") if x["flag_id"]=="DQ-INDORE-TEHSIL-DHAARANADHIKAR-PDF-COVERAGE")
+        self.assertEqual(src["page_last_updated"],"2021-10-04")
+        self.assertIn("eight",claim["claim_text"])
+        self.assertIn("not establish",claim["claim_text"])
+        self.assertIn("does not establish",flag["publication_rule"])
+        self.assertEqual(load("indore_admin_pilot_summary.json")["tehsil_wise_dhaaranadhikar_pdf_listing_count"],8)
     def test_indore_demography_five_tehsil_count_is_stale_2019_snapshot(self):
         src=next(x for x in load("sources.json") if x["source_id"]=="SRC-INDORE-DEMOGRAPHY")
         claim=next(x for x in load("evidence_claims.json") if x["claim_id"]=="CLM-INDORE-DEMOGRAPHY-2026-07-30")
@@ -378,6 +410,16 @@ class StructureTests(unittest.TestCase):
         self.assertIn("01 Jan 2019",flag["issue"])
         self.assertIn("10 SDMs and 10 Tehsildars",flag["issue"])
         self.assertIn("original GovtPress PDF",flag["publication_rule"])
+
+    def test_indore_gazette_dashboard_widgets_have_matching_dom_targets(self):
+        html=(ROOT/"index.html").read_text(encoding="utf-8")
+        js=(ROOT/"assets/js/app.js").read_text(encoding="utf-8")
+        self.assertIn('id="indore-gazette-schedule-summary"',html)
+        self.assertIn('id="indore-tehsil-dhaaranadhikar-note"',html)
+        self.assertIn('id="indore-gazette-jurisdiction-table"',html)
+        self.assertIn('#indore-gazette-schedule-summary',js)
+        self.assertIn('#indore-tehsil-dhaaranadhikar-note',js)
+        self.assertIn('#indore-gazette-jurisdiction-table',js)
     def test_indore_gazette_jurisdiction_schedule_has_ten_tehsil_rows(self):
         rows=load("indore_tehsil_gazette_jurisdiction_schedule.json")
         self.assertEqual(len(rows),10)

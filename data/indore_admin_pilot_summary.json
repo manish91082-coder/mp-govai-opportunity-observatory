@@ -13,7 +13,7 @@
     "confirmed_subdivision_count": 10,
     "confirmed_block_count": null,
     "lgd_codes_captured": 0,
-    "open_flags": 12,
+    "open_flags": 14,
     "best_supported_tehsil_roster_count": 10
   },
   "source_snapshots": {
@@ -26,23 +26,27 @@
     "district_officers_directory_last_updated": "2026-10-16",
     "gazette_notification_date": "2018-12-17",
     "gazette_publication_date": "2018-12-28",
-    "gazette_effective_date": "2019-01-01"
+    "gazette_effective_date": "2019-01-01",
+    "tehsil_wise_dhaaranadhikar_page_last_updated": "2021-10-04"
   },
   "source_count_conflicts": [
     "Demography page's five-tehsil aggregate is a stale snapshot (footer 08 Aug 2019), while Gazette notification text creates five additional tehsils effective 01 Jan 2019 and the official 2026-10-16 directory lists ten SDMs and ten Tehsildars across the ten-name roster. Original Government Press PDF and LGD boundary mapping still pending.",
     "2021 Collector-forwarded District Environment Plan is historical: its table says five tehsils and ten subdivisions while its narrative says ten tehsils but visibly names only nine. Preserve as historical discrepancy, not current roster.",
     "2019 village-row sum 677 versus Demography page's 676 revenue villages is a separate unresolved historical inconsistency.",
     "eOffice resource catalogue and manuals are historical; current Indore production deployment, active users and process volumes remain unverified.",
-    "Historical eFile manual states parked files are excluded from File Pendency; current production reporting semantics remain unverified."
+    "Historical eFile manual states parked files are excluded from File Pendency; current production reporting semantics remain unverified.",
+    "The official Revenue Department page (last updated 25 Feb 2022) reports 10 subdivisions, 46 RI Circles and 335 Patwari Halkas and exposes an online-search-only Revenue Contacts Directory; these are historical page values, not current certified totals or a bulk export.",
+    "The official Tehsil Wise Dhaaranadhikaar index (last updated 04 Oct 2021) lists eight tehsil PDFs and omits Bicholi Hapsi and Khudel; this is a public link-list coverage gap, not evidence those tehsils lack records.",
+    "The Gazette schedule's 83 Patwari Halkas / 161 villages are historical 2019 notified transfer totals; current LGD codes, current PH registers and village boundary records remain pending."
   ],
-  "parent_linkage_rule": "The ten-name tehsil roster is supported by Gazette text and current official directory, but individual tehsil-to-LGD sub-district codes, Patwari Halka/village boundaries and exact tehsil/subdivision relationships remain unasserted until official current exports/maps/orders are obtained.",
-  "next_step": "Retrieve the original Government Press MP PDF for notification F-1-49/2018/VII/6, then reconcile each of the ten tehsils to current LGD sub-district codes, Revenue Inspector Circles, Patwari Halkas and villages using permitted official exports; do not merge same-name subdivisions without boundary proof.",
+  "parent_linkage_rule": "The Gazette archive transcription specifies historical source RIC / Patwari Halka transfers for five new tehsils (83 PHs, 161 villages) and boundary changes for five earlier tehsils. Reconcile these schedule rows to current Revenue RIC/PH records and LGD codes before current parent links or cadastral geometry are asserted.",
+  "next_step": "Retrieve the original Government Press MP Gazette PDF; obtain an authorised current Revenue Contacts Directory export or verified official register for ten tehsils / 46 RI Circles / Patwari Halkas; reconcile Gazette historical PH transfers to current records and LGD codes; investigate the two missing tehsil-wise PDF links without inferring non-existence.",
   "process_surface_research_candidates": 9,
   "manual_content_reviewed": true,
   "current_process_volumes_verified": false,
   "current_indore_eoffice_deployment_verified": false,
   "personal_employee_data_ingested": false,
-  "open_flags": 12,
+  "open_flags": 14,
   "implementation_prerequisite_count": 19,
   "eoffice_product_suite_reference_modules": 7,
   "pendency_kpi_risk_flagged": true,
@@ -77,5 +81,24 @@
   "current_official_tehsil_directory_count": 10,
   "current_official_tehsil_directory_as_of": "2026-10-16",
   "current_official_sdm_directory_entries": 10,
-  "current_official_tehsildar_directory_entries": 10
+  "current_official_tehsildar_directory_entries": 10,
+  "gazette_jurisdiction_schedule_rows": 10,
+  "gazette_new_tehsil_schedule_rows": 5,
+  "gazette_preexisting_tehsil_limit_change_rows": 5,
+  "gazette_incoming_ric_ph_component_rows": 14,
+  "gazette_transferred_patwari_halkas": 83,
+  "gazette_transferred_villages": 161,
+  "gazette_schedule_evidence_grade": "S_archive_transcription",
+  "revenue_department_page_subdivision_count": 10,
+  "revenue_department_page_ri_circle_count": 46,
+  "revenue_department_page_patwari_halka_count": 335,
+  "revenue_department_page_last_updated": "2022-02-25",
+  "revenue_contacts_directory_mode": "online_search_only_no_bulk_export_captured",
+  "tehsil_wise_dhaaranadhikar_pdf_listing_count": 8,
+  "tehsil_wise_dhaaranadhikar_pdf_listing_expected": 10,
+  "tehsil_wise_dhaaranadhikar_page_last_updated": "2021-10-04",
+  "tehsil_wise_dhaaranadhikar_unlisted": [
+    "Bicholi Hapsi",
+    "Khudel"
+  ]
 }

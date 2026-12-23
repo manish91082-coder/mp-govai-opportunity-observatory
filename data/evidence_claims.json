@@ -495,15 +495,15 @@
   },
   {
     "claim_id": "CLM-INDORE-REVENUE-SETUP-20261223",
-    "claim_text": "The Indore District Revenue Department page reports 10 Sub-Divisions and states the district has 46 RI Circles and 335 Patwari Halkas. The page last updated 25 Feb 2022. These are historical aggregate observations and not a current verified employee count or complete office roster.",
+    "claim_text": "The official Indore Revenue Department page (footer last updated 25 Feb 2022) says the district has 10 Sub-Divisions, reports 46 RI Circles and 335 Patwari Halkas, and links an online-only Revenue Contacts Directory searchable by village, Patwari Halka, subdivision and officer level. These are historical page values and an interactive public search surface; no current certified aggregate or complete bulk export was retrieved.",
     "publisher": "District Administration Indore, Government of Madhya Pradesh",
     "source_url": "https://indore.nic.in/en/departments/revenue-department/",
     "published_date": "2022-02-25",
     "retrieved_at": "2026-12-23",
     "evidence_grade": "V1",
-    "verification_status": "officially_reported",
+    "verification_status": "official_historical_page_snapshot_and_online_search_directory",
     "confidence": "high_for_page_snapshot",
-    "scope_limit": "Historical page timestamp; current operational roster and counts need revalidation.",
+    "scope_limit": "Do not treat 46/335 as current live totals. No bulk dataset, effective dates or current row-level jurisdiction export has been captured.",
     "review_required": true
   },
   {
@@ -933,6 +933,32 @@
     "verification_status": "gazette_text_transcription_reviewed_original_govtpress_pdf_pending",
     "confidence": "high_for_archived_transcribed_text; original_pdf_not_directly_validated",
     "scope_limit": "Use as a strong legal-text lead for formation/effective date and headquarters, but the original Government Press MP PDF and each current LGD jurisdiction map are still pending.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-GAZETTE-PH-TRANSFER-SCHEDULE-2018-12-28",
+    "claim_text": "The archived transcription of MP Gazette No.52 Part I reproduces notification F-1-49/2018/VII/6 dated 17 Dec 2018, effective 01 Jan 2019. Its schedule creates five new Indore tehsils from specified components of prior Indore, Mhow, Sanwer, Depalpur and Hatod tehsils. Across the five new tehsils it lists 14 source Revenue Inspector Circle / Patwari Halka components and schedule totals of 83 Patwari Halkas and 161 villages: Kanadia 12 PH/30 villages; Bicholi Hapsi 17/27; Malharganj 14/26; Khudel 20/50; Rau 20/28. For Rau, Mhow PH 3 contributes only the village Pigdamber, not an assertion that the entire PH 3 moved. This schedule is transcribed from a third-party archive page, not directly validated against the original Government Press MP PDF; the numbers are historical notification schedule values, not current live totals.",
+    "publisher": "Government of Madhya Pradesh, Revenue Department; Gazette text reproduced by Indian Gazettes archive",
+    "source_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2018-12-28.52.Ordinary/",
+    "published_date": "2018-12-28",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "archived_gazette_transcription_reviewed_original_govtpress_pdf_pending",
+    "confidence": "high_for_transcribed_schedule_totals; original_pdf_not_directly_validated",
+    "scope_limit": "Historical boundary-transfer schedule only. Not current LGD codes, current cadastral polygons, current village list or current live Patwari Halka register.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-INDORE-TEHSIL-DHAARANADHIKAR-PDF-LIST-2021-10-04",
+    "claim_text": "The official Indore Tehsil Wise Dhaaranadhikaar page, footer last updated 04 Oct 2021, lists eight downloadable tehsil-wise revenue dhaaranadhikaar PDFs: Juni Indore, Kanadiya, Malharganj, Rau, Depalpur, Mhow, Sanwer and Hatod. Bicholi Hapsi and Khudel do not appear in this page's list. This is a gap in the public document-link listing only and does not establish that those tehsils have no revenue records or no internal documents.",
+    "publisher": "District Administration Indore, Government of Madhya Pradesh",
+    "source_url": "https://indore.nic.in/en/indore-tehsil-wise-dhaaranadhikaar/",
+    "published_date": "2021-10-04",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "V1",
+    "verification_status": "official_page_and_eight_links_reviewed",
+    "confidence": "high_for_visible_link_list",
+    "scope_limit": "The eight-link page is not a complete tehsil registry; absence of two links is not evidence of non-existence.",
     "review_required": true
   }
 ]

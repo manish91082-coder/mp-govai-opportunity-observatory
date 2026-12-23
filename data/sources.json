@@ -636,13 +636,14 @@
     "url": "https://indore.nic.in/en/departments/revenue-department/",
     "host": "indore.nic.in",
     "source_type": "official_district_administration_page",
-    "scope": "Lists 10 Sub-Divisions and 46 RI Circles / 335 Patwari Halkas; page last updated 25 Feb 2022.",
+    "scope": "Official Indore Revenue Department page, last updated 25 Feb 2022: states 10 Sub-Divisions and reports 46 RI Circles / 335 Patwari Halkas. Links an online-only Revenue Contacts Directory searchable by village, Patwari Halka, subdivision and officer level; no bulk export captured.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
-    "notes": "Historical aggregate/count and directory source. Does not provide a current named list of all RI circles/Patwari halkas in the captured text."
+    "notes": "Historical 2022 page snapshot. 46 RI Circles and 335 Patwari Halkas are not current certified totals. The public Revenue Contacts Directory is an interactive online-search surface; current rows/changes, effective dates and machine-readable export are not verified. Do not scrape or bypass access controls/CAPTCHA.",
+    "page_last_updated": "2022-02-25"
   },
   {
     "source_id": "SRC-INDORE-DEMOGRAPHY",
@@ -952,12 +953,28 @@
     "url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2018-12-28.52.Ordinary/",
     "host": "egazette.servantsofknowledge.in",
     "source_type": "official_gazette_text_transcription_in_third_party_archive",
-    "scope": "Notification F-1-49/2018/VII/6, Bhopal dated 17 Dec 2018, Gazette published 28 Dec 2018. Under section 13(2) of MP Land Revenue Code, limits of Indore, Mhow (Dr Ambedkar Nagar), Sanwer, Depalpur and Hatod altered; five new tehsils Kanadia, Bicholi Hapsi, Malharganj, Khudel and Rau formed from 1 Jan 2019. Remaining Indore tehsil renamed Juni Indore. Gazette schedule states headquarters Kanadia, Bicholi Hapsi, Chhota Bangarda (Malharganj), Kajipalasia (Khudel) and Rau.",
+    "scope": "Notification F-1-49/2018/VII/6 dated 17 Dec 2018, Gazette published 28 Dec 2018, effective 01 Jan 2019. Alters Indore, Mhow, Sanwer, Depalpur and Hatod limits; creates Kanadia, Bicholi Hapsi, Malharganj, Khudel and Rau; renames remaining Indore as Juni Indore. The schedule transcribes 14 Revenue Inspector Circle / Patwari Halka component entries for five new tehsils, with aggregate 83 Patwari Halkas and 161 villages, plus one specific village-only transfer (Pigdamber within PH 3) for Rau. Five new-tehsil headquarters: Kanadia, Bicholi Hapsi, Chhota Bangarda, Kajipalasia, Rau.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-23",
-    "notes": "The page identifies itself as MP Gazette No.52 Part I published 28 Dec 2018 and provides Gazette text in Hindi/English, including the signed-order formula and signatory. Search result says the Gazette is also downloadable from Government Press MP at govtpressmp.nic.in, but the direct original Government Press PDF was not retrieved in this run. Treat archive transcription as secondary reproduction of official Gazette text pending original PDF checksum/page validation."
+    "notes": "Gazette schedule text is read from a third-party archive transcription; the direct original Government Press MP PDF was not retrieved. All transferred components are historical notification descriptions, not current polygons or a current live PH register. Verify exact spelling/row boundaries against the original PDF before legal sign-off."
+  },
+  {
+    "source_id": "SRC-INDORE-TEHSIL-DHAARANADHIKAR-PDF-LIST",
+    "publisher": "District Administration Indore, Government of Madhya Pradesh",
+    "title": "Indore: Tehsil Wise Dhaaranaadhikaar — Revenue Dhaarnaadhikar PDF links",
+    "url": "https://indore.nic.in/en/indore-tehsil-wise-dhaaranadhikaar/",
+    "host": "indore.nic.in",
+    "source_type": "official_district_administration_page",
+    "scope": "Page last updated 04 Oct 2021. It lists eight tehsil-wise revenue dhaaranadhikaar PDFs: Juni Indore, Kanadiya, Malharganj, Rau, Depalpur, Mhow, Sanwer and Hatod. Bicholi Hapsi and Khudel are not listed on this page.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-23",
+    "notes": "This is a public document-link index, not a complete tehsil registry. The two absent PDF links must not be interpreted as absence of a tehsil, absence of revenue records, or absence of an internal PDF.",
+    "page_last_updated": "2021-10-04"
   }
 ]

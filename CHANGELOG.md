@@ -186,3 +186,12 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Captured Gazette-described RIC / Patwari Halka components and schedule village/PH totals for the five new tehsils; preserved Pigdamber-only scope within Mhow PH 3 transfer to Rau.
 - Added dashboard table, source-linked schema, validator checks and three tests (60 total).
 - Retained caveat: archival Gazette transcription only; original GovtPress PDF not downloaded, LGD codes and current spatial jurisdiction mapping remain pending.
+
+## 2.6 — 23 December 2026
+- Added Gazette-boundary evidence QA: five new Indore tehsils, 14 RIC/PH component references, 83 historical Patwari Halkas and 161 historical villages, with Pigdamber PH 3 village-only exception preserved.
+- Added official Revenue Department source provenance: 10 subdivisions, 46 RI Circles and 335 PH as a 25 Feb 2022 snapshot; online-search-only Revenue Contacts Directory noted.
+- Added official Tehsil Wise Dhaaranadhikaar public-link index: 8 of 10 tehsil PDFs as of 04 Oct 2021; Bicholi Hapsi and Khudel absence is treated only as public-link coverage gap.
+- Added two quality flags (14 total), Gazette source claim and partial PDF index source claim.
+- Dashboard now shows Gazette schedule totals, dated Revenue snapshot, and 8/10 link coverage caveat.
+- Expanded QA suite to 65 tests and added validator rules for the 83 PH / 161 village schedule totals and matching DOM targets.
+- Deployment audit: source-watch + validation workflows exist; no Cloudflare Pages deployment workflow or verified hosted dashboard URL yet.

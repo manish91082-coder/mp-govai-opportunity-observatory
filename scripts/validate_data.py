@@ -218,6 +218,13 @@ def main():
             if {x.get("tehsil_name") for x in value}!=expected: ERRORS.append("Indore Gazette jurisdiction schedule must cover all ten current tehsil names")
             if sum(1 for x in value if x.get("schedule_action")=="new_tehsil_created")!=5: ERRORS.append("Indore Gazette schedule must contain five new tehsil rows")
             if sum(len(x.get("incoming_components",[])) for x in value if x.get("schedule_action")=="new_tehsil_created")!=14: ERRORS.append("Indore Gazette new-tehsil schedule component count must be 14")
+            new_tehsil_rows=[x for x in value if x.get("schedule_action")=="new_tehsil_created"]
+            if sum((x.get("schedule_totals") or {}).get("patwari_halkas",0) for x in new_tehsil_rows)!=83: ERRORS.append("Indore Gazette new-tehsil transfer schedule must total 83 Patwari Halkas")
+            if sum((x.get("schedule_totals") or {}).get("villages",0) for x in new_tehsil_rows)!=161: ERRORS.append("Indore Gazette new-tehsil transfer schedule must total 161 villages")
+            if sum(len(x.get("outgoing_components",[])) for x in value if x.get("schedule_action")=="existing_tehsil_limits_altered")!=5: ERRORS.append("Indore Gazette schedule must retain five prior-tehsil outgoing boundary rows")
+            rau=next((x for x in new_tehsil_rows if x.get("tehsil_name")=="RAU"),{})
+            pigdamber=[c for c in rau.get("incoming_components",[]) if "Pigdamber" in c.get("specific_villages",[])]
+            if len(pigdamber)!=1 or pigdamber[0].get("patwari_halka_numbers")!=[1,2,3]: ERRORS.append("Rau Gazette schedule must preserve the Mhow PH 3 Pigdamber village-only scope")
         elif name=="indore_current_revenue_tehsil_roster":
             seen=set()
             expected={"JUNI INDORE","KANADIA","BICHOLI HAPSI","MALHARGANJ","KHUDEL","RAU","DR. AMBEDKAR NAGAR (MHOW)","SANWER","DEPALPUR","HATOD"}
@@ -319,7 +326,12 @@ def main():
     if len(name_crosswalk)!=10: ERRORS.append("Indore name-only tehsil/subdivision crosswalk must contain 10 candidates")
     if any(x.get("parent_link_created") is not False for x in name_crosswalk): ERRORS.append("Indore name match candidates must not create parent/equivalence links")
     unit_flags=load("administrative_unit_data_quality_flags") or []
-    if len(unit_flags)!=12: ERRORS.append("Indore pilot must keep twelve explicit source-quality flags")
+    if len(unit_flags)!=14: ERRORS.append("Indore pilot must keep fourteen explicit source-quality flags")
+    required_indore_flags={"DQ-INDORE-TEHSIL-COUNT-CONFLICT","DQ-INDORE-GAZETTE-ORIGINAL-PDF-UNVERIFIED","DQ-INDORE-TEHSIL-DHAARANADHIKAR-PDF-COVERAGE"}
+    if not required_indore_flags.issubset({x.get("flag_id") for x in unit_flags}): ERRORS.append("Indore Gazette and partial Dhaaranadhikar PDF coverage flags missing")
+    summary_flags=load("indore_admin_pilot_summary")
+    if not isinstance(summary_flags,dict) or summary_flags.get("open_flags")!=len(unit_flags) or summary_flags.get("data_quality",{}).get("open_flags")!=len(unit_flags): ERRORS.append("Indore summary open flag counts must match the data-quality register")
+
     if not any(x.get("flag_id")=="DQ-INDORE-TEHSIL-COUNT-CONFLICT" for x in unit_flags): ERRORS.append("Indore tehsil count conflict must remain flagged")
     lgd_sources=[x for x in (load("sources") or []) if x.get("source_id")=="SRC-LGD-MAIN"]
     if len(lgd_sources)!=1 or lgd_sources[0].get("enabled") is not False: ERRORS.append("LGD source must be registered and remain manual/disabled pending access review")
@@ -372,6 +384,10 @@ def main():
     if indore_summary.get("legally_verified_current_revenue_tehsil_count") is not None or indore_summary.get("legally_verified_current_tehsil_roster") is not False: ERRORS.append("legal final sign-off must remain pending the original Government Press Gazette PDF")
     if indore_summary.get("best_supported_operational_revenue_tehsil_count")!=10 or indore_summary.get("gazette_notified_new_tehsil_count")!=5 or indore_summary.get("gazette_effective_from")!="2019-01-01": ERRORS.append("Indore Gazette and current roster reconciliation fields mismatch")
     if indore_summary.get("gazette_original_government_press_pdf_retrieved") is not False: ERRORS.append("do not claim the original Government Press Gazette PDF was retrieved")
+    if indore_summary.get("gazette_jurisdiction_schedule_rows")!=10 or indore_summary.get("gazette_new_tehsil_schedule_rows")!=5 or indore_summary.get("gazette_preexisting_tehsil_limit_change_rows")!=5: ERRORS.append("Indore Gazette ten-row jurisdiction schedule summary mismatch")
+    if indore_summary.get("gazette_incoming_ric_ph_component_rows")!=14 or indore_summary.get("gazette_transferred_patwari_halkas")!=83 or indore_summary.get("gazette_transferred_villages")!=161: ERRORS.append("Indore Gazette 14-component / 83-PH / 161-village schedule totals mismatch")
+    if indore_summary.get("revenue_department_page_ri_circle_count")!=46 or indore_summary.get("revenue_department_page_patwari_halka_count")!=335 or indore_summary.get("revenue_department_page_last_updated")!="2022-02-25": ERRORS.append("Indore Revenue Department 46 RI Circle / 335 PH snapshot must retain its 25 Feb 2022 date")
+    if indore_summary.get("tehsil_wise_dhaaranadhikar_pdf_listing_count")!=8 or indore_summary.get("tehsil_wise_dhaaranadhikar_pdf_listing_expected")!=10 or indore_summary.get("tehsil_wise_dhaaranadhikar_page_last_updated")!="2021-10-04": ERRORS.append("Indore Dhaaranadhikar PDF directory must retain the dated 8-of-10 partial coverage status")
     policy_controls=load("statewide_policy_control_observations") or []
     if len(policy_controls)!=4: ERRORS.append("expected four GAD/Indore eOffice rollout and signature policy observations")
     known_sources={x.get("source_id") for x in (load("sources") or [])}

@@ -149,5 +149,45 @@
     "issue": "Jan 16 2025 GAD order is listed with title/date and cited by Feb 14 primary circular, but embedded Google Drive preview did not load and substantive content remains unread.",
     "resolution_status": "title_date_only_original_text_pending",
     "publication_rule": "Do not infer substantive content from title; do not describe it as reviewed until original signed PDF is obtained."
+  },
+  {
+    "flag_id": "DQ-INDORE-GAZETTE-ORIGINAL-PDF-UNVERIFIED",
+    "severity": "medium",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "issue": "The 2018 Gazette schedule has been transcribed from an archival text copy, but the original Government Press MP PDF for Gazette No.52 Part I / notification F-1-49/2018/VII/6 has not been retrieved and checksum/page-verified directly.",
+    "observations": [
+      {
+        "source_claim_id": "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+        "published_date": "2018-12-28",
+        "evidence_grade": "S"
+      },
+      {
+        "source_claim_id": "CLM-INDORE-GAZETTE-PH-TRANSFER-SCHEDULE-2018-12-28",
+        "effective_from": "2019-01-01",
+        "patwari_halkas": 83,
+        "villages": 161
+      }
+    ],
+    "resolution_status": "archived_text_transcribed_original_govtpress_pdf_pending",
+    "publication_rule": "Label boundary schedule evidence as archive transcription (S); never describe it as directly verified from the original Government Press PDF or as current cadastral geometry."
+  },
+  {
+    "flag_id": "DQ-INDORE-TEHSIL-DHAARANADHIKAR-PDF-COVERAGE",
+    "severity": "medium",
+    "district_candidate_id": "MP-DISTRICT-021",
+    "issue": "The official Tehsil Wise Dhaaranadhikaar page updated 04 Oct 2021 lists eight tehsil PDF links and does not list Bicholi Hapsi or Khudel. This indicates incomplete public link coverage only, not the absence of either tehsil or its records.",
+    "observations": [
+      {
+        "source_claim_id": "CLM-INDORE-TEHSIL-DHAARANADHIKAR-PDF-LIST-2021-10-04",
+        "listed_tehsil_pdf_count": 8,
+        "expected_tehsil_roster_count": 10,
+        "not_listed": [
+          "Bicholi Hapsi",
+          "Khudel"
+        ]
+      }
+    ],
+    "resolution_status": "public_index_partial_official_record_coverage_pending",
+    "publication_rule": "Show eight published links with page date. Do not infer missing tehsil, missing revenue record or missing office from absent links."
   }
 ]
