@@ -274,3 +274,12 @@ The NIC/MeitY IGOD Indore Sub-Districts page lists all 10 names in the existing 
 The OGD LGD catalogue shows the Ministry of Panchayati Raj as contributor, update date 22 Dec 2026 and Catalog API / Zip Download links. The page carries a sandbox disclaimer and no data bytes have been retrieved or validated. The catalogue is therefore an access-route lead only; it is not an imported source dataset. LGD and OGD sources remain disabled pending terms/manual review.
 
 Next: retrieve the original Government Press Gazette PDF; verify the OGD dataset in a production/non-sandbox route and checksum the actual file; capture ten unique LGD sub-district codes; crosswalk codes to current RI Circles, Patwari Halkas and village records without conflating historical Gazette text with present geometry.
+
+
+## OGD Sub-Districts CSV link located; data not imported — 23 December 2026
+
+The OGD catalogue shows a monthly Sub-Districts CSV resource and catalog update date 22 Dec 2026. Its API details page displays "Generate API Key". A data.gov.in CSV file URL was identified via a third-party page's "Download original dataset file" link. Retrieval from this execution environment failed before bytes were received (DNS resolution failure); this does not establish server unavailability. The third-party mirror's record count and sampled data were not imported.
+
+Current state: resource URL identified; CSV fetch unsuccessful; no response bytes; no checksum; schema not validated; imported rows 0; LGD codes captured 0/10. All ten roster code fields remain null. Sandbox warning and terms review remain in force; the API key route has not been activated.
+
+Next: retry from a permitted network/runtime or authorized API route; validate original bytes, checksum, schema and metadata; only then extract Indore codes. Retrieve Government Press Gazette original PDF via a verifiable official route, not a guessed URL.

@@ -361,3 +361,23 @@ The Government Press MP site states that its office publishes the State's ordina
 3. Match all ten Indore names to unique LGD sub-district codes; store source row, code, district/state codes, source version/effective date and retrieval hash. Keep every code null until the official row itself is captured.
 4. Reconcile codes with current Revenue Department RI Circle, Patwari Halka and village records, including any post-2019 amendments; the Gazette transfer schedule remains a separate historical legal-text layer.
 5. Only after the Indore code and boundary crosswalk is stable, expand this model to all 55 districts, development blocks, local bodies, Gram Panchayats and villages. In parallel, continue Phase 1 master government-entity reconciliation; do not convert research-only hypotheses into approved automation opportunities.
+
+
+## OGD LGD Sub-Districts CSV resource URL discovered — 23 December 2026
+
+The OGD catalogue page lists the monthly "Local Government Directory (LGD) - Sub-Districts" CSV resource and shows catalogue update date 22 Dec 2026. The catalogue page also exposes a Catalog API route. Its API details page shows a "Generate API Key" control; no key was generated, requested or stored.
+
+A direct CSV URL hosted on data.gov.in was observed as the target of a third-party page's "Download original dataset file" link:
+https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/datafile/lgd_subdistricts.csv
+
+This URL is a source-access lead only. The retrieval attempt from this execution environment failed during DNS resolution before response bytes were received; that is not evidence that the government server or file is unavailable. No CSV bytes, checksum, schema or Indore records were verified. The third-party mirror's record totals/sample data were not imported or treated as authoritative. All individual LGD code fields remain null; LGD codes captured remains 0.
+
+The OGD catalogue carries a sandbox warning in its page footer. Sources remain disabled pending terms/manual review. API use requires its own access/key review. Do not store keys in GitHub or public project files.
+
+## Exact next execution point
+
+1. Retrieve the official data.gov.in Sub-Districts CSV through an approved network/runtime or an owner-authorised API key route; validate HTTP response, file size, content type, CSV header/schema, SHA-256, published/updated metadata and row count before parsing.
+2. Filter the validated CSV for state name/code Madhya Pradesh and district Indore; reconcile all ten candidate names to unique official subdistrict codes. Record code, district code, state code, last_updated, file checksum and source date. Reject ambiguous or duplicate matches; do not guess.
+3. Reconcile those coded units to current MP Revenue Department RI Circle, Patwari Halka and village registers, while preserving historical Gazette transfers as a distinct time-bounded layer.
+4. Independently retrieve the original Government Press MP Gazette PDF for No.52 Part I / 28 Dec 2018 / notification F-1-49/2018/VII/6. No direct original-PDF URL has yet been verified; do not use a guessed filename or mirror PDF as primary evidence.
+5. Continue Phase 1 GAD/master institution reconciliation in parallel; geography is a supporting backbone, not a replacement for the full institution/workflow/IT/procurement intelligence goal.

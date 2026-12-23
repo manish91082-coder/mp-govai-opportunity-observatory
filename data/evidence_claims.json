@@ -1011,5 +1011,26 @@
     "confidence": "high_for_visible_catalog_metadata_and_sandbox_warning",
     "scope_limit": "Only catalogue metadata and the presence of download/API links were observed. The resource file bytes were not retrieved, their checksum/schema were not validated, and no individual Indore LGD codes were captured. Treat as an access-route lead, not source data. The OGD catalogue page also carries an explicit sandbox warning that content, data and functionality may be incomplete or inaccurate.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-OGD-LGD-SUBDISTRICT-CSV-LINK-20261223",
+    "claim_text": "The OGD catalogue for Local Government Directory lists a monthly 'Local Government Directory (LGD) - Sub-Districts' CSV resource and shows the catalogue updated on 22 Dec 2026. A direct https://www.data.gov.in CSV URL was observed as the target of a third-party page's 'Download original dataset file' link. Attempts to retrieve the file from this execution environment failed before any response bytes were received; this does not establish that the official server or file is unavailable. The official API details page displays a Generate API Key control. No dataset bytes, checksum, schema or Indore rows have been validated, and no LGD code is imported.",
+    "publisher": "Open Government Data Platform India; dataset contributor Ministry of Panchayati Raj",
+    "source_url": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/datafile/lgd_subdistricts.csv",
+    "published_date": "2022-07-22",
+    "updated_on": "2026-12-22",
+    "retrieved_at": "2026-12-23",
+    "evidence_grade": "S",
+    "verification_status": "official_csv_url_identified_not_fetched_api_key_route_observed",
+    "confidence": "high_for_catalogue_resource_listing_and_link_destination; no confidence assigned to data content",
+    "scope_limit": "The catalogue lists the resource and monthly update policy, but actual CSV bytes were not retrieved. The URL was surfaced as a download target by a third-party page, not independently resolved from the OGD resource card. The API page displays Generate API Key and requires further access/terms review. Keep code fields null until original OGD bytes and checksum are validated.",
+    "review_required": true,
+    "api_detail_url": "https://www.data.gov.in/apis/5aefd6b6-f0ed-4b11-aa87-a2f2f7277227",
+    "third_party_link_source": "https://datakhoj.in/resource/local-government-directory-lgd-sub-districts/6be51a29-876a-403a-a6da-42fde795e751",
+    "third_party_resource_identifier": "6be51a29-876a-403a-a6da-42fde795e751",
+    "dataset_bytes_retrieved": false,
+    "checksum": null,
+    "schema_validated": false,
+    "imported_records": 0
   }
 ]

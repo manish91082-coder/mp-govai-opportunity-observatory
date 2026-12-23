@@ -1,3 +1,10 @@
+## 2.2 — 23 December 2026
+- Identified the official data.gov.in Sub-Districts CSV file URL via a secondary download-link discovery path.
+- Added a source record and evidence claim that explicitly classify the URL as an unverified access lead; API detail page exposes Generate API Key.
+- Recorded that the current execution environment failed before receiving data bytes; did not treat this as server outage.
+- Preserved zero imported records, null checksum, unvalidated schema and 0/10 LGD code capture.
+- Added regression test preventing CSV URL discovery from being treated as dataset ingestion.
+
 ## 2.1 — 23 December 2026
 - Added the official NIC/MeitY IGOD Indore sub-district page as a name-level LGD source cross-check; all 10 roster names match.
 - Preserved individual LGD sub-district codes as null; code capture remains 0 because the listing does not expose code values.

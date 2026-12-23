@@ -462,6 +462,20 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(summary["data_quality"]["lgd_codes_captured"], 0)
         self.assertFalse(summary["lgd_bulk_dataset_access_route"]["dataset_bytes_retrieved"])
 
+    def test_ogd_subdistrict_csv_url_is_a_lead_not_imported_data(self):
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-OGD-LGD-SUBDISTRICT-CSV-URL")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-OGD-LGD-SUBDISTRICT-CSV-LINK-20261223")
+        route = load("indore_admin_pilot_summary.json")["lgd_bulk_dataset_access_route"]
+        self.assertFalse(source["enabled"])
+        self.assertTrue(source["url"].startswith("https://www.data.gov.in/"))
+        self.assertEqual(claim["verification_status"], "official_csv_url_identified_not_fetched_api_key_route_observed")
+        self.assertFalse(route["csv_fetch_succeeded"])
+        self.assertFalse(route["dataset_bytes_retrieved"])
+        self.assertIsNone(route["checksum"])
+        self.assertFalse(route["schema_validated"])
+        self.assertEqual(route["imported_records"], 0)
+        self.assertEqual(load("indore_admin_pilot_summary.json")["data_quality"]["lgd_codes_captured"], 0)
+
     def test_lgd_ogd_catalog_route_is_not_misrepresented_as_retrieved_data(self):
         source = next(x for x in load("sources.json") if x["source_id"] == "SRC-OGD-LGD-CATALOG")
         claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-OGD-LGD-CATALOG-METADATA-20261222")

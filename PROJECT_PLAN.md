@@ -244,3 +244,8 @@ The Git repository currently contains the source-watch and validation workflows.
 2. Obtain an authorised current Revenue export/register for the ten tehsils, RIC circles, Patwari Halkas and village mappings; reconcile Gazette historical transfers to current units and LGD codes. Keep personal names/mobile/landholder details out of the public dataset.
 3. Resolve whether the Bicholi Hapsi and Khudel Dhaaranadhikaar PDFs are available from an official source or are simply omitted from the 2021 link index.
 4. Complete a pre-deployment static-site security/accessibility check, then configure Cloudflare Pages static-only through its approved account/project path. No public deployment is claimed until the live URL and deployed commit are verified.
+
+
+## LGD bulk-access execution note — 23 December 2026
+
+The OGD catalogue exposes a monthly Sub-Districts CSV resource; an exact data.gov.in file URL has been identified through a secondary download-link path. The file has not been retrieved in this execution environment, so no records or LGD codes have been imported. A Generate API Key control is visible on the API details page. The access route is a lead, not an accepted data feed. Acceptance remains: authorised retrieval, validated file response and schema, SHA-256, date/version, duplicate/uniqueness checks, then exact Indore code match. Do not import third-party mirror samples.

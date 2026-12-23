@@ -44,7 +44,7 @@
     "The Gazette schedule's 83 Patwari Halkas / 161 villages are historical 2019 notified transfer totals; current LGD codes, current PH registers and village boundary records remain pending.",
     "The NIC/MeitY IGOD Indore Sub-Districts page (last updated 23 Dec 2026) now lists all 10 roster names and explicitly cites LGD as its source. This closes only the name-level source cross-check; the page does not display codes, so LGD code capture remains 0/10 and boundaries remain unresolved."
   ],
-  "parent_linkage_rule": "The ten-name roster is corroborated by the Gazette text, the 16 Oct 2026 District Officers Directory and the 23 Dec 2026 IGOD Indore sub-district page, which explicitly cites LGD. This is a name-level cross-check only: individual LGD codes, current geometry, Patwari Halka/village boundaries and exact tehsil/subdivision relationships remain unasserted until a validated official dataset/export and current Revenue records are obtained.",
+  "parent_linkage_rule": "The ten-name roster is corroborated by the Gazette text, the 16 Oct 2026 District Officers Directory and the 23 Dec 2026 IGOD Indore sub-district page, which explicitly cites LGD. This is a name-level cross-check only: individual LGD codes, current geometry, Patwari Halka/village boundaries and exact tehsil/subdivision relationships remain unasserted until a validated official dataset/export and current Revenue records are obtained. The OGD Sub-Districts CSV resource URL has been identified, but no bytes/checksum/schema have been validated; individual LGD code fields therefore remain null.",
   "next_step": "Retrieve the original Government Press MP PDF for Gazette notification F-1-49/2018/VII/6. In parallel, verify the OGD LGD catalogue resource in a production/non-sandbox route, retrieve the actual authorised sub-district CSV/ZIP bytes, validate file metadata and checksum, and match all ten Indore names to unique LGD sub-district codes. Then reconcile those codes to current Revenue Inspector Circles, Patwari Halkas and village rows using permitted official records; do not merge same-name subdivisions without boundary proof.",
   "process_surface_research_candidates": 9,
   "manual_content_reviewed": true,
@@ -118,13 +118,25 @@
     "note": "IGOD explicitly attributes the Indore sub-district list to LGD; it does not display individual code values."
   },
   "lgd_bulk_dataset_access_route": {
-    "source_id": "SRC-OGD-LGD-CATALOG",
-    "claim_id": "CLM-OGD-LGD-CATALOG-METADATA-20261222",
+    "source_id": "SRC-OGD-LGD-SUBDISTRICT-CSV-URL",
+    "claim_id": "CLM-OGD-LGD-SUBDISTRICT-CSV-LINK-20261223",
     "catalog_updated_on": "2026-12-22",
     "catalog_shows_zip_download": true,
     "catalog_shows_api_link": true,
     "dataset_bytes_retrieved": false,
     "sandbox_warning_present": true,
-    "status": "candidate_access_route_not_ingested"
+    "status": "official_resource_url_identified_download_not_verified",
+    "subdistrict_resource_listed": true,
+    "official_csv_url": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/datafile/lgd_subdistricts.csv",
+    "official_api_detail_url": "https://www.data.gov.in/apis/5aefd6b6-f0ed-4b11-aa87-a2f2f7277227",
+    "csv_url_discovery": "third_party_download_link_target_to_official_data_gov_in_host",
+    "csv_fetch_attempted": true,
+    "csv_fetch_succeeded": false,
+    "csv_fetch_failure_class": "execution_environment_dns_resolution_failure",
+    "api_key_control_observed": true,
+    "api_key_generated": false,
+    "checksum": null,
+    "schema_validated": false,
+    "imported_records": 0
   }
 }

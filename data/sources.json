@@ -1005,6 +1005,25 @@
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-23",
-    "notes": "Treat only as a candidate access route for the LGD bulk dataset. The page's explicit sandbox disclaimer and the fact that no CSV/ZIP bytes were retrieved prohibit treating this as imported or current Indore code data."
+    "notes": "Treat only as a candidate access route for the LGD bulk dataset. The page's explicit sandbox disclaimer and the fact that no CSV/ZIP bytes were retrieved prohibit treating this as imported or current Indore code data. A direct CSV URL hosted on www.data.gov.in was observed as the target of a third-party page's 'Download original dataset file' link. The official catalogue card independently lists the Sub-Districts CSV resource. The URL was not successfully fetched in this execution environment; do not import or infer codes from it until bytes, checksum and schema are validated. The official API details page displays Generate API Key; no API key was generated or stored.",
+    "subdistrict_csv_resource_url": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/datafile/lgd_subdistricts.csv",
+    "subdistrict_api_detail_url": "https://www.data.gov.in/apis/5aefd6b6-f0ed-4b11-aa87-a2f2f7277227",
+    "catalog_last_updated_on": "2026-12-22",
+    "subdistrict_csv_resource_status": "url_observed_via_secondary_download_link_bytes_not_retrieved"
+  },
+  {
+    "source_id": "SRC-OGD-LGD-SUBDISTRICT-CSV-URL",
+    "publisher": "Open Government Data (OGD) Platform India; dataset contributor Ministry of Panchayati Raj",
+    "title": "Local Government Directory (LGD) - Sub-Districts CSV resource URL",
+    "url": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/datafile/lgd_subdistricts.csv",
+    "host": "www.data.gov.in",
+    "source_type": "official_ogd_csv_resource_url_secondary_link_discovery",
+    "scope": "The OGD catalogue lists a monthly Local Government Directory - Sub-Districts CSV resource, updated 22 Dec 2026. The exact data.gov.in CSV URL was observed as the target of a third-party page's 'Download original dataset file' link. The URL has not been fetched in this execution environment; no bytes, checksum, schema or records were verified.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-23",
+    "notes": "URL discovery is a lead only. The linking third-party page identifies the destination as the original OGD dataset file, but primary file retrieval and checksum/schema validation remain mandatory before ingestion. No LGD codes are imported from third-party content."
   }
 ]
