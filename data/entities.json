@@ -220,5 +220,79 @@
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-07",
     "notes": "Cabinet approval reported on 17 Mar 2026 to amend the Business (Allocation) Rules Schedule and rename Animal Husbandry and Dairy Development Department to Cow Husbandry and Animal Husbandry Department. Original Gazette/GAD notification and effective date not located as of this snapshot. This is a pending canonical candidate, not a legally final verified name."
+  },
+  {
+    "entity_id": "MP-DEPT-REVENUE",
+    "name": "Revenue Department",
+    "name_hi": "राजस्व विभाग",
+    "name_en": "Revenue Department",
+    "aliases": [],
+    "entity_type": "department",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Government department",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "canonical_candidate",
+    "classification_status": "schedule_heading_observed_full_current_GAD_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
+      "CLM-ESERVICE-DEPTLIST-56-20261223"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Canonical Revenue Department candidate grounded in the Seven-Revenue Department Schedule heading in Gazette No.239 (26 Aug 2025) and official MP e-Service selector. Full current GAD Schedule reconciliation and complete office hierarchy remain pending."
+  },
+  {
+    "entity_id": "MP-DEPT-FINANCE",
+    "name": "Finance Department",
+    "name_hi": "वित्त विभाग",
+    "name_en": "Finance Department",
+    "aliases": [],
+    "entity_type": "department",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Government department",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "canonical_candidate",
+    "classification_status": "schedule_heading_observed_full_current_GAD_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE",
+      "CLM-ESERVICE-DEPTLIST-56-20261223"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Canonical Finance Department candidate grounded in the Four-Finance Department Schedule heading observed on Gazette No.154 page 307 and official MP e-Service selector. Complete No.154 Schedule extent and full current GAD reconciliation remain pending."
+  },
+  {
+    "entity_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
+    "name": "Commissioner, Land Resource Management",
+    "name_hi": "आयुक्त, भू-संसाधन प्रबंधन",
+    "aliases": [
+      "आयुक्त भू-संसाधन प्रबंधन, ग्वालियर",
+      "Commissioner, Land Resource Management, Gwalior"
+    ],
+    "entity_type": "commissionerate",
+    "parent_entity_id": "MP-DEPT-REVENUE",
+    "legal_form": null,
+    "ownership_status": null,
+    "headquarters": "Gwalior (location cited in official Assembly ministerial answer)",
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "schedule_listed_and_later_legislatively_referenced_operational_candidate",
+    "evidence_ids": [
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
+      "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12"
+    ],
+    "last_reviewed_at": "2026-12-23",
+    "next_review_at": "2027-01-23",
+    "notes": "Listed at serial 08 under Revenue Department in Gazette No.239 (26 Aug 2025). Official MP Assembly proceedings dated 09 Dec 2026 refer to the Commissioner, Land Resource Management, Gwalior and order No.789 dated 12 Jul 2026. Exact sanctioned establishment, subordinate office chart, current mandate and any predecessor relationship to deleted entries remain unverified."
   }
 ]

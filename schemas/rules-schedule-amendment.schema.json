@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MP Business (Allocation) Rules Schedule amendment observation",
+  "type": "object",
+  "required": [
+    "amendment_id",
+    "gazette_number",
+    "gazette_date",
+    "notification_number",
+    "department_entity_id",
+    "schedule_heading_hi",
+    "section_changes",
+    "effect_classification",
+    "source_id",
+    "claim_id",
+    "evidence_grade",
+    "verification_status"
+  ],
+  "properties": {
+    "amendment_id": {
+      "type": "string"
+    },
+    "gazette_number": {
+      "type": "string"
+    },
+    "gazette_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "notification_number": {
+      "type": "string"
+    },
+    "article_basis": {
+      "type": "string"
+    },
+    "department_entity_id": {
+      "type": "string"
+    },
+    "schedule_heading_hi": {
+      "type": "string"
+    },
+    "schedule_heading_en": {
+      "type": "string"
+    },
+    "section_changes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object"
+      }
+    },
+    "effect_classification": {
+      "type": "string"
+    },
+    "no_department_creation_or_abolition_inferred": {
+      "type": "boolean"
+    },
+    "no_predecessor_successor_link_inferred": {
+      "type": "boolean"
+    },
+    "commencement_clause_status": {
+      "type": "string"
+    },
+    "legal_effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "claim_id": {
+      "type": "string"
+    },
+    "page_image_retrieved": {
+      "type": "boolean"
+    },
+    "gazette_page_numbers_observed": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "complete_operative_text_visible_on_observed_page": {
+      "type": "boolean"
+    },
+    "complete_document_extent_verified": {
+      "type": "boolean"
+    },
+    "original_government_press_pdf_verified": {
+      "type": "boolean"
+    },
+    "pdf_bytes_retrieved": {
+      "type": "boolean"
+    },
+    "sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "verification_status": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

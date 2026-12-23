@@ -77,12 +77,16 @@
       "date": "2025-08-26",
       "number": "239",
       "subject": "Amendment to Madhya Pradesh Government Business (Allocation) Rules",
-      "text_status": "third_party index title/date/number observed; embedded Google Drive preview sign-in blocked; provisions, Schedule changes and commencement/effective date unknown",
+      "text_status": "Gazette page 477 image read; exact Revenue Department Schedule delta transcribed; original Government Press PDF bytes/checksum and express commencement date pending",
       "source_id": "SRC-GAD-ALLOCATION-20250826-239",
-      "claim_id": "CLM-GAD-ALLOCATION-20250826-239-INDEX",
+      "claim_id": "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
       "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-26-08-2025",
       "pdf_preview_url": "https://drive.google.com/file/d/1GoaWsgHogBdsuUcGj4INoGfL3xBWPGje/preview",
-      "original_govtpress_pdf_retrieved": false
+      "original_govtpress_pdf_retrieved": false,
+      "notification_number": "GAD-2-0003-2025-GAD-I-01(GAD)",
+      "page_image_preview_url": "https://drive.google.com/drive-viewer/AKGpihaM8Vjhg-DnGRjeGahf2qfZhBQK1O9lkGJYVyGuaGVmbrhI8_3F5VID_8dG8e1Clb9NwfIN6X4TVtF7NrkipPpvjzRY5Gt4BP2z=s1600-rw-v1",
+      "page_image_retrieved": true,
+      "complete_operative_text_visible_on_observed_page": true
     },
     {
       "date": "2025-12-30",
@@ -95,12 +99,16 @@
       "date": "2026-06-12",
       "number": "154",
       "subject": "Amendment to Madhya Pradesh Government Business (Allocation) Rules",
-      "text_status": "third_party index title/date/number observed; embedded Google Drive preview sign-in blocked; provisions, Schedule changes and commencement/effective date unknown",
+      "text_status": "first Gazette page image 307 read; notification reference and eight Finance policy subjects transcribed; complete document extent and original Government Press PDF/hash pending",
       "source_id": "SRC-GAD-ALLOCATION-20260612-154",
-      "claim_id": "CLM-GAD-ALLOCATION-20260612-154-INDEX",
+      "claim_id": "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE",
       "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-to-the-madhya-pradesh-government-business-allocation-rules-12-06-2026",
       "pdf_preview_url": "https://drive.google.com/file/d/13Z5_GasLQ7SHDhzFSqklXYqa0xSlhX5h/preview",
-      "original_govtpress_pdf_retrieved": false
+      "original_govtpress_pdf_retrieved": false,
+      "notification_number": "GAD/2/0021/2024/GAD-I-01(GAD)",
+      "page_image_preview_url": "https://drive.google.com/drive-viewer/AKGpiha1Lt0iRgLP4WXqVrDNM6CRS7JmFgM_8g--nMTES3QqbfftHurMlRixppboPUoyp3xt8W3jJJsflmqW4z8h6q6oJnxRl7y9E90WdQ=s1600-rw-v1",
+      "page_image_retrieved": true,
+      "complete_operative_text_visible_on_observed_page": false
     }
   ],
   "related_but_distinct_2026_order": {
@@ -112,7 +120,7 @@
   "latest_schedule_amendment_identified": "2026-06-12",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "Retrieve original Government Press/GAD texts and Schedule diffs for No.30 (12 Feb 2024), No.110 (22 Mar 2024), No.197 (10 Jul 2024), No.280 and No.279 (26 Sep 2024), No.317 (18 Nov 2024), No.157 (19 Jun 2025), No.239 (26 Aug 2025), Gazette No.369 (30 Dec 2025), and No.154 (12 Jun 2026). Separately retrieve GAD/2/0008/2024 (12 Jul 2024 Railway-project work-allocation circular), GAD/2/0012/2024 (07 Jan 2026 follow-up to Gazette No.369), and Gazette No.372 (04 Dec 2026 under the Rules) to determine their exact legal role. All embedded Drive previews are sign-in blocked; current consolidated Schedule and authoritative department count remain unverified.",
+  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",

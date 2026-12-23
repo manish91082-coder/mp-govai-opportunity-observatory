@@ -77,15 +77,16 @@
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 4,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "schedule_heading_observed; full_current_GAD_reconciliation_pending",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE"
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.154 (12 Jun 2026) begins replacing the Four-Finance Department Schedule heading and lists eight policy subjects on the first observed page. Complete Schedule extent and original PDF/hash remain pending; this does not complete the current department master."
   },
   {
     "entity_id": "MP-DEPT-COMMERCIAL_TAX",
@@ -121,15 +122,16 @@
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 6,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "schedule_heading_observed; full_current_GAD_reconciliation_pending",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.239 (26 Aug 2025) explicitly carries the Seven-Revenue Department Schedule heading and changes its directorates/offices entries. This confirms a Schedule heading and specific Commissioner, Land Resource Management entry, but the e-Service record remains a directory candidate until full GAD reconciliation."
   },
   {
     "entity_id": "MP-DEPT-TRANSPORT",

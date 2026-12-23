@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "relationship_id": "REL-REVENUE-DEPT-TO-LAND-RESOURCE-COMMISSIONER",
+    "from_entity_id": "MP-DEPT-REVENUE",
+    "to_entity_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
+    "relationship_type": "schedule_listed_office_under_department",
+    "basis_claim_ids": [
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
+      "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12"
+    ],
+    "effective_from": null,
+    "effective_date_status": "schedule_listing observed 26 Aug 2025; commencement clause not explicit on observed Gazette page",
+    "verification_status": "officially_reported",
+    "notes": "Parent relationship based on the Revenue Department Schedule entry. Does not assert separate legal-person status or transfer/renaming of another office."
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "amendment_id": "MP-GAD-BA-RULES-NO239-2025-08-26",
+    "gazette_number": "239",
+    "gazette_date": "2025-08-26",
+    "notification_number": "GAD-2-0003-2025-GAD-I-01(GAD)",
+    "article_basis": "Article 166(2) and (3)",
+    "department_entity_id": "MP-DEPT-REVENUE",
+    "schedule_heading_hi": "सात-राजस्व विभाग",
+    "schedule_heading_en": "Seven-Revenue Department",
+    "section_changes": [
+      {
+        "section_path": "Schedule / Seven-Revenue Department / (ई) Directorates and offices under the department",
+        "operation": "delete_and_insert",
+        "deletions": [
+          {
+            "serial": "05",
+            "entry_hi": "आयुक्त, भू-अभिलेख तथा भू-परिमाप और बंदोबस्त",
+            "entry_en": "Commissioner, Land Records and Survey & Settlement",
+            "meaning": "Removed from this Revenue Department Schedule list only."
+          },
+          {
+            "serial": "07",
+            "entry_hi": "प्रमुख राजस्व आयुक्त",
+            "entry_en": "Principal Revenue Commissioner",
+            "meaning": "Removed from this Revenue Department Schedule list only."
+          }
+        ],
+        "insertions": [
+          {
+            "serial": "08",
+            "entry_hi": "आयुक्त, भू-संसाधन प्रबंधन",
+            "entry_en": "Commissioner, Land Resource Management",
+            "meaning": "New office/designation listed at serial 08 under Revenue Department."
+          }
+        ]
+      },
+      {
+        "section_path": "Schedule / Seven-Revenue Department / (क) service / service-regulation, order or standing-instruction provision",
+        "operation": "replace_serial_entry",
+        "deletions": [
+          {
+            "serial": "01",
+            "entry_hi": "आयुक्त, भू-अभिलेख तथा भू-परिमाप और बंदोबस्त कार्यालय के अधीनस्थ कार्यालयों की स्थापना, वेतन आदि",
+            "entry_en": "Establishment and pay etc. of subordinate offices under the Commissioner, Land Records and Survey & Settlement office"
+          }
+        ],
+        "insertions": [
+          {
+            "serial": "01",
+            "entry_hi": "आयुक्त, भू-संसाधन प्रबंधन कार्यालय की स्थापना",
+            "entry_en": "Establishment of the Commissioner, Land Resource Management office"
+          }
+        ]
+      }
+    ],
+    "effect_classification": "revenue_department_schedule_office_listing_and_office_establishment_provision_change",
+    "no_department_creation_or_abolition_inferred": true,
+    "no_predecessor_successor_link_inferred": true,
+    "commencement_clause_status": "no express commencement clause visible on observed page",
+    "legal_effective_from": null,
+    "source_id": "SRC-GAD-ALLOCATION-20250826-239",
+    "claim_id": "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
+    "page_image_retrieved": true,
+    "gazette_page_numbers_observed": [
+      477
+    ],
+    "complete_operative_text_visible_on_observed_page": true,
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false,
+    "sha256": null,
+    "evidence_grade": "S",
+    "verification_status": "schedule_delta_transcribed_from_complete_observed_gazette_page_original_pdf_hash_pending",
+    "notes": "This modifies entries in the Revenue Department Schedule. Deletions are not evidence of abolition or transfer throughout government. The new Commissioner, Land Resource Management is not assumed to be a rename/successor of either deleted office."
+  },
+  {
+    "amendment_id": "MP-GAD-BA-RULES-NO154-2026-06-12",
+    "gazette_number": "154",
+    "gazette_date": "2026-06-12",
+    "notification_number": "GAD/2/0021/2024/GAD-I-01(GAD)",
+    "article_basis": "Article 166(2) and (3)",
+    "department_entity_id": "MP-DEPT-FINANCE",
+    "schedule_heading_hi": "चार-वित्त विभाग",
+    "schedule_heading_en": "Four-Finance Department",
+    "section_changes": [
+      {
+        "section_path": "Schedule / Four-Finance Department / (अ) policy matters within the department",
+        "operation": "replace_heading_and_related_entries_observed_on_first_page",
+        "deletions": [],
+        "insertions": [],
+        "policy_subjects_observed": [
+          {
+            "serial": "1",
+            "subject_hi": "राज्य की संचित निधि",
+            "subject_en": "State Consolidated Fund"
+          },
+          {
+            "serial": "2",
+            "subject_hi": "राज्य की आकस्मिकता निधि",
+            "subject_en": "State Contingency Fund"
+          },
+          {
+            "serial": "3",
+            "subject_hi": "राज्य का लोक लेखा",
+            "subject_en": "State Public Account"
+          },
+          {
+            "serial": "4",
+            "subject_hi": "राज्य का लोक ऋण",
+            "subject_en": "State Public Debt"
+          },
+          {
+            "serial": "5",
+            "subject_hi": "वार्षिक वित्तीय विवरण के प्रारूप तथा विषय वस्तु, अनुपूरक, अतिरिक्त या अधिक अनुदान, लेखानुदान और बजट प्रक्रिया से संबंधित सभी विषय",
+            "subject_en": "All matters relating to the form and content of the annual financial statement, supplementary/additional/excess grants, vote on account and budget process"
+          },
+          {
+            "serial": "6",
+            "subject_hi": "विनियोग बिल",
+            "subject_en": "Appropriation Bill"
+          },
+          {
+            "serial": "7",
+            "subject_hi": "पुनर्विनियोजन",
+            "subject_en": "Re-appropriation"
+          },
+          {
+            "serial": "8",
+            "subject_hi": "प्राकृतिक आपदा सहायता निधि, उसमें धन का विनियोग और उससे धन के प्रत्याहरण का प्राधिकरण",
+            "subject_en": "Natural Calamity Assistance Fund, investment of money in it and authority for withdrawal"
+          }
+        ]
+      }
+    ],
+    "effect_classification": "finance_department_policy_subject_schedule_replacement_observed_first_page",
+    "no_department_creation_or_abolition_inferred": true,
+    "commencement_clause_status": "not determined; only first observed page reviewed",
+    "legal_effective_from": null,
+    "source_id": "SRC-GAD-ALLOCATION-20260612-154",
+    "claim_id": "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE",
+    "page_image_retrieved": true,
+    "gazette_page_numbers_observed": [
+      307
+    ],
+    "complete_operative_text_visible_on_observed_page": false,
+    "complete_document_extent_verified": false,
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false,
+    "sha256": null,
+    "evidence_grade": "S",
+    "verification_status": "first_page_schedule_policy_items_transcribed_document_extent_pending",
+    "notes": "Only first scanned page (Gazette page 307) has been read. It begins the replacement of the Four-Finance Department Schedule entries and sets out eight policy subjects. Further sections/pages, if any, have not been inspected; do not treat this as the complete Finance Department Schedule."
+  }
+]
