@@ -217,7 +217,7 @@ def main():
                     if not component.get("revenue_inspector_circle") or not isinstance(component.get("patwari_halka_numbers"),list) or not component.get("patwari_halka_numbers"): ERRORS.append(f"indore_tehsil_gazette_jurisdiction_schedule[{i}]: incomplete RIC/PH component")
             if {x.get("tehsil_name") for x in value}!=expected: ERRORS.append("Indore Gazette jurisdiction schedule must cover all ten current tehsil names")
             if sum(1 for x in value if x.get("schedule_action")=="new_tehsil_created")!=5: ERRORS.append("Indore Gazette schedule must contain five new tehsil rows")
-            if sum(len(x.get("incoming_components",[])) for x in value if x.get("schedule_action")=="new_tehsil_created")!=12: ERRORS.append("Indore Gazette new-tehsil schedule component count must be 12")
+            if sum(len(x.get("incoming_components",[])) for x in value if x.get("schedule_action")=="new_tehsil_created")!=14: ERRORS.append("Indore Gazette new-tehsil schedule component count must be 14")
         elif name=="indore_current_revenue_tehsil_roster":
             seen=set()
             expected={"JUNI INDORE","KANADIA","BICHOLI HAPSI","MALHARGANJ","KHUDEL","RAU","DR. AMBEDKAR NAGAR (MHOW)","SANWER","DEPALPUR","HATOD"}
