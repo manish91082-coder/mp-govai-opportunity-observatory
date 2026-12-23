@@ -26,8 +26,8 @@ class StructureTests(unittest.TestCase):
 
     def test_february_2024_allocation_rule_no30_is_separate_from_phme_merger_order(self):
         rules = load("rules_version_register.json")
-        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-2024-02-12-30")
-        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-2024-02-12-30-INDEX")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-20240212-30")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-20240212-30-INDEX")
         amendment = next(x for x in rules["identified_amendments"] if x["date"] == "2024-02-12")
         phme = next(x for x in rules["related_but_distinct_orders"] if x["date"] == "2024-02-12")
         self.assertEqual(amendment["number"], "30")
