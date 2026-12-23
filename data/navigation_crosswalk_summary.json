@@ -1,0 +1,33 @@
+{
+  "observation_id": "XW-MPGOV-47-ESERVICE-56",
+  "source_id": "SRC-MP-GOV-DEPARTMENT-NAV",
+  "source_url": "https://mp.gov.in/department",
+  "observed_link_count": 47,
+  "source_as_of": "2026-12-23",
+  "target_source_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+  "target_source_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
+  "target_selector_count": 56,
+  "crosswalk_record_count": 47,
+  "unique_eservice_candidates_mapped": 47,
+  "mapping_status_counts": {
+    "same_label": 13,
+    "normalised_variant": 30,
+    "legacy_label_merged": 2,
+    "possible_department_alias_review": 2
+  },
+  "unmatched_e_service_candidate_ids": [
+    "MP-DEPT-TRIBAL_AFFAIRS",
+    "MP-DEPT-COTTAGE_GRAMODYOG",
+    "MP-DEPT-NEW_RENEWABLE",
+    "MP-DEPT-DENOTIFIED_NOMADIC",
+    "MP-DEPT-OVERSEAS_INDIAN",
+    "MP-DEPT-MSME",
+    "MP-DEPT-ANAND",
+    "MP-DEPT-GAD_PERSONNEL",
+    "MP-DEPT-PUBLIC_ASSETS"
+  ],
+  "unmatched_count": 9,
+  "unmatched_interpretation": "These nine selector candidates are not present among the 47 visible portal navigation links in this snapshot. This does not prove that the departments/entities do not exist or are absent from other government portals.",
+  "mapping_caveat": "47 portal links have been manually crosswalked to 47 distinct e-Service candidate IDs. Some are normalized label variants; two are possible identity/alias matches needing GAD Schedule review; two health labels are legacy labels mapped to one canonical successor. A portal link is not a legal determination of department identity.",
+  "last_reviewed_at": "2026-12-23"
+}

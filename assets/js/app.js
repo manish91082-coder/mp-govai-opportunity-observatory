@@ -72,6 +72,20 @@
   }
 
   function renderEntities() {
+    const navSummary = data().navigation_crosswalk_summary || {};
+    const departments = arr("departments");
+    const unmatchedLabels = (navSummary.unmatched_e_service_candidate_ids || [])
+      .map(id => departments.find(x => x.entity_id === id))
+      .filter(Boolean)
+      .map(x => x.name_hi || x.name);
+    $("#navigation-crosswalk-summary").innerHTML = `
+      <div class="opportunity-top"><div><strong>${state.lang === "hi" ? "MP पोर्टल ↔ e-Service directory crosswalk" : "MP portal ↔ e-Service directory crosswalk"}</strong><div class="muted">${state.lang === "hi" ? "दिखाई गई navigation entries का label-level मिलान; कानूनी GAD निर्धारण नहीं।" : "Label-level comparison of visible navigation entries; not a GAD legal determination."}</div></div><span class="badge badge-pending">${state.lang === "hi" ? "प्रारंभिक मिलान" : "Provisional mapping"}</span></div>
+      <div class="grid-two" style="margin-top:14px">
+        <div><div class="metric-value">${esc(navSummary.crosswalk_record_count || 0)} / ${esc(navSummary.observed_link_count || 0)}</div><div class="muted">${state.lang === "hi" ? "MP portal navigation links का मिलान" : "MP portal navigation links crosswalked"}</div></div>
+        <div><div class="metric-value">${esc(navSummary.unmatched_count || 0)}</div><div class="muted">${state.lang === "hi" ? "e-Service labels जो इस navigation snapshot में नहीं दिखे" : "e-Service labels not visible in this navigation snapshot"}</div></div>
+      </div>
+      <div class="muted" style="margin-top:10px">${state.lang === "hi" ? "ये नौ नाम किसी दूसरी सरकारी सूची में हो सकते हैं; यहाँ न दिखना उनके अस्तित्व न होने का प्रमाण नहीं है।" : "These nine labels may appear in other government records; not appearing here is not proof that they do not exist."}</div>
+      <div class="muted" style="margin-top:8px">${unmatchedLabels.map(esc).join(" · ")}</div>`;
     const q = state.query.toLowerCase();
     const rows = [...arr("departments"), ...arr("entities")].filter(x => {
       const text = `${x.name || ""} ${x.name_hi || ""} ${(x.aliases || []).join(" ")}`.toLowerCase();

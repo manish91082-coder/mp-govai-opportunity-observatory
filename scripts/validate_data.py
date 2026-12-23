@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -50,6 +50,15 @@ def main():
         elif name=="organizational_observations":
             for i,item in enumerate(value):
                 require(item,["observation_id","entity_id","metric","unit","source_url","report_period","evidence_grade","interpretation"],f"organizational_observations[{i}]")
+        elif name=="navigation_crosswalk":
+            seen_navigation=set()
+            seen_candidates=set()
+            for i,item in enumerate(value):
+                require(item,["navigation_id","portal_label_hi","portal_url","eservice_candidate_entity_id","mapping_status","mapping_confidence","evidence_id"],f"navigation_crosswalk[{i}]")
+                if item.get("navigation_id") in seen_navigation: ERRORS.append(f"navigation_crosswalk[{i}]: duplicate navigation_id")
+                if item.get("eservice_candidate_entity_id") in seen_candidates: ERRORS.append(f"navigation_crosswalk[{i}]: duplicate e-Service candidate mapping")
+                seen_navigation.add(item.get("navigation_id"))
+                seen_candidates.add(item.get("eservice_candidate_entity_id"))
         elif name=="tenders":
             seen=set()
             for i,item in enumerate(value):
@@ -67,6 +76,18 @@ def main():
     rules_version=load("rules_version_register")
     if not isinstance(rules_version,dict): ERRORS.append("rules_version_register.json must be an object")
     elif rules_version.get("authoritative_department_count") is not None: ERRORS.append("rules_version_register must not assert an authoritative department count before GAD reconciliation")
+    nav_summary=load("navigation_crosswalk_summary")
+    if not isinstance(nav_summary,dict): ERRORS.append("navigation_crosswalk_summary.json must be an object")
+    else:
+        if nav_summary.get("observed_link_count") != 47: ERRORS.append("navigation crosswalk expected 47 observed MP portal links")
+        if nav_summary.get("crosswalk_record_count") != 47: ERRORS.append("navigation crosswalk must contain 47 portal rows")
+        if nav_summary.get("target_selector_count") != 56: ERRORS.append("navigation crosswalk selector comparison must preserve 56 e-Service labels")
+        if nav_summary.get("unmatched_count") != 9: ERRORS.append("navigation crosswalk currently expects 9 unmatched selector entries")
+        if not nav_summary.get("unmatched_interpretation"): ERRORS.append("navigation crosswalk must explain unmatched entries are not proof of non-existence")
+    navigation=load("navigation_crosswalk") or []
+    selector_ids={x.get("entity_id") for x in (load("departments") or [])}
+    for i,item in enumerate(navigation):
+        if item.get("eservice_candidate_entity_id") not in selector_ids: ERRORS.append(f"navigation_crosswalk[{i}]: target is not an e-Service selector candidate")
     reconciliation=load("registry_reconciliation")
     if not isinstance(reconciliation,dict): ERRORS.append("registry_reconciliation.json must be an object")
     elif reconciliation.get("authoritative_master_department_count") is not None: ERRORS.append("authoritative department count must remain null until GAD reconciliation completes")

@@ -45,3 +45,7 @@ A worked hierarchy includes the combined department and reported directorates/of
 
 ## Business (Allocation) Rules version chain
 A research-only version register now records the base compilation dated 06 Oct 2023 and amendments listed for 12 Feb 2024, 22 Mar 2024 (No.110), 10 Jul 2024 (No.197), 26 Sep 2024 (Nos.280 and 279), 18 Nov 2024 (No.317), and 30 Dec 2025 (No.369). The index is secondary and does not replace the original notifications. The consolidated Schedule as at 23 Dec 2026 has not yet been acquired; the master department count remains null. The Gazette No.372 on 4 Dec 2026 is a ministerial charge-assignment amendment under Rule 4 and is tracked separately.
+
+
+## Phase 1 — MP portal navigation crosswalk
+The 47 visible MP Government portal departmental links across nine sectors are mapped to 47 distinct e-Service selector candidates. Mapping categories are 13 same-label, 30 normalized variants, two health legacy labels mapped to one combined successor, and two possible alias matches requiring GAD review. Nine e-Service labels are not visible in the portal menu: Tribal Affairs, Cottage and Village Industries, New and Renewable Energy, Denotified/Nomadic Tribes Development, Overseas Indian, MSME, Anand, GAD Personnel and Public Assets Management. Their non-appearance is not evidence of non-existence.

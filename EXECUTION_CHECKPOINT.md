@@ -25,6 +25,12 @@
 - Internal inconsistency: report says eight Director positions but enumerates nine; count remains null.
 - Original GAD merger circular and original Government Press Gazette PDF still need retrieval.
 
+## MP Government portal navigation crosswalk
+- All 47 visible MP Government portal navigation links (nine sector headings) crosswalked to 47 distinct e-Service selector candidate IDs.
+- Mapping distribution: 13 same-label, 30 normalized label variants, two legacy health labels merged into the combined successor, two possible alias matches requiring GAD Schedule review.
+- Nine selector candidates are not visible in this menu snapshot: Tribal Affairs, Cottage and Village Industries, New and Renewable Energy, Denotified/Nomadic Tribes Development, Overseas Indian, MSME, Anand, GAD Personnel and Public Assets Management.
+- This is not proof those entities do not exist or are absent from other government records.
+
 ## Next
 1. Obtain original GAD merger circular and exact effective date.
 2. Obtain current consolidated Business (Allocation) Rules/Schedule and amendments.

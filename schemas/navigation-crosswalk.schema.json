@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MP portal to e-Service directory crosswalk",
+  "type": "object",
+  "required": [
+    "navigation_id",
+    "portal_sector_hi",
+    "portal_label_hi",
+    "portal_url",
+    "eservice_candidate_entity_id",
+    "mapping_status",
+    "mapping_confidence",
+    "evidence_id"
+  ],
+  "properties": {
+    "navigation_id": {
+      "type": "string"
+    },
+    "portal_sector_hi": {
+      "type": "string"
+    },
+    "portal_label_hi": {
+      "type": "string"
+    },
+    "portal_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "eservice_candidate_entity_id": {
+      "type": "string"
+    },
+    "canonical_entity_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mapping_status": {
+      "enum": [
+        "same_label",
+        "normalised_variant",
+        "legacy_label_merged",
+        "possible_department_alias_review",
+        "unmatched"
+      ]
+    },
+    "mapping_confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "evidence_id": {
+      "type": "string"
+    },
+    "legal_department_status": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

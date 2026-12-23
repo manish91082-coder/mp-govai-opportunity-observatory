@@ -25,6 +25,9 @@ Research internal government operations and employee-support opportunities using
 ## Business (Allocation) Rules version control
 A separate rules-version register tracks the 06 Oct 2023 compiled Rules index and later amendments listed through Gazette No.369 dated 30 Dec 2025. It is an incomplete version chain, not a consolidated 2026 Schedule. Gazette No.372 dated 4 Dec 2026 is a ministerial charge assignment under Rule 4, not by itself a full department roster. The authoritative department count remains null.
 
+## Directory navigation crosswalk
+The MP Government portal displays 47 visible departmental links grouped in nine sectors. A manually reviewed label-level crosswalk maps these 47 links to 47 unique e-Service selector candidates. Nine e-Service labels are not visible in that navigation snapshot: Tribal Affairs, Cottage and Village Industries, New and Renewable Energy, Denotified/Nomadic Tribes Development, Overseas Indian, MSME, Anand, GAD Personnel and Public Assets Management. This does not prove non-existence or legal department status. Two possible alias matches remain for GAD Schedule review.
+
 ## Dynamic update model
 Official source allowlist → manual/scheduled metadata scan → hash/change detection → candidate review → human evidence verification → versioned JSON commit → static-site deployment. Updates are not real-time; discovered changes are not automatically verified facts.
 

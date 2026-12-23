@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0 — 23 December 2026
+- Added 47-row crosswalk from MP Government portal sector navigation to 47 unique e-Service candidates.
+- Corrected unmatched list to nine selector entries not visible in the portal navigation snapshot.
+- Dashboard entity view displays the coverage and the nine unmatched labels with an explicit non-existence caveat.
+- Added schema and validation/tests for unique navigation rows, unique target candidates and source linkage.
+
+
+
 ## 0.9 — 23 December 2026
 - Added a version register for Madhya Pradesh Government Business (Allocation) Rules.
 - Recorded the 06 Oct 2023 compiled version and seven amendments listed through 30 Dec 2025.

@@ -50,6 +50,19 @@ class StructureTests(unittest.TestCase):
         health=[x for x in entities if x.get("parent_entity_id")=="MP-DEPT-HEALTH_MEDICAL"]
         self.assertGreaterEqual(len(health),9)
         self.assertTrue(all(x.get("evidence_ids") for x in health))
+    def test_portal_navigation_crosswalk_is_47_unique_links_to_selector_candidates(self):
+        rows=load("navigation_crosswalk.json")
+        selector_ids={x["entity_id"] for x in load("departments.json")}
+        self.assertEqual(len(rows),47)
+        self.assertEqual(len({x["navigation_id"] for x in rows}),47)
+        self.assertEqual(len({x["eservice_candidate_entity_id"] for x in rows}),47)
+        self.assertTrue(all(x["eservice_candidate_entity_id"] in selector_ids for x in rows))
+    def test_navigation_crosswalk_summary_does_not_infer_absence(self):
+        summary=load("navigation_crosswalk_summary.json")
+        self.assertEqual(summary["observed_link_count"],47)
+        self.assertEqual(summary["target_selector_count"],56)
+        self.assertEqual(summary["unmatched_count"],9)
+        self.assertIn("does not prove",summary["unmatched_interpretation"])
     def test_health_report_internal_director_count_conflict_not_averaged(self):
         rows=load("organizational_observations.json")
         item=next(x for x in rows if x["observation_id"]=="OBS-PHME-DIRECTOR-COUNT-INTERNAL-CONFLICT")

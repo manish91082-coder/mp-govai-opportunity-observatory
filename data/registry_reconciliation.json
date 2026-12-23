@@ -48,7 +48,8 @@
     "The 4 December 2026 Gazette notification updates ministerial portfolio assignments under Rule 4; it is not itself a full department/entity inventory.",
     "The MP e-Service selector contains separate Public Health and Family Welfare and Medical Education labels, but a GAD merger/name-change record dated 13 Feb 2024, the department's 2023-24 administrative report and Gazette No.369 dated 30 Dec 2025 identify the combined Public Health and Medical Education Department. The two selector labels are crosswalked to one canonical candidate; do not count both as separate current departments.",
     "The 2023-24 Public Health and Medical Education Department report lists its directorates/offices/institutions, but this is a historical organisational snapshot. Current 2026 parentage/legal status and staffing need revalidation.",
-    "The third-party GAD rules index identifies a 06 Oct 2023 compiled Business (Allocation) Rules copy and amendments through Gazette No.369 dated 30 Dec 2025. This establishes a document acquisition/version-control trail, but not a fully consolidated Rules Schedule as at 23 Dec 2026."
+    "The third-party GAD rules index identifies a 06 Oct 2023 compiled Business (Allocation) Rules copy and amendments through Gazette No.369 dated 30 Dec 2025. This establishes a document acquisition/version-control trail, but not a fully consolidated Rules Schedule as at 23 Dec 2026.",
+    "The MP Government portal navigation page displays 47 visible links in nine sector headings. A label-level crosswalk maps all 47 to 47 distinct e-Service selector candidates; nine e-Service labels are not visible in this navigation snapshot. Non-appearance in this menu does not prove non-existence or absence from other government records."
   ],
   "next_required_authorities": [
     "Obtain the full Business (Allocation) Rules compiled through 06 Oct 2023 and individually retrieve/compare amendments dated 12 Feb 2024, 22 Mar 2024, 10 Jul 2024, 26 Sep 2024 (Nos.280 and 279), 18 Nov 2024 (No.317), and 30 Dec 2025 (No.369); then check for 2026 Schedule amendments.",
@@ -56,7 +57,8 @@
     "Current full Madhya Pradesh Government Business (Allocation) Rules and Schedule, including every amendment effective on 23 December 2026.",
     "Current GAD orders creating, merging, renaming or transferring administrative departments.",
     "Current department-wise HOD/directorate and attached/subordinate office directories.",
-    "Department-specific orders and statutory instruments for corporations, boards, authorities, missions and societies."
+    "Department-specific orders and statutory instruments for corporations, boards, authorities, missions and societies.",
+    "For the nine e-Service labels not present in the MP portal navigation menu, independently verify their current GAD department status and parent office; do not infer non-existence from the menu mismatch."
   ],
   "merge_rule": "Promote a directory candidate to verified master entity only after exact name, legal/administrative status, parent department and effective date are supported by current primary official orders or authoritative department confirmation."
 }

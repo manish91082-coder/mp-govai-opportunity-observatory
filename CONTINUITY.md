@@ -32,6 +32,9 @@ The 2023-24 official administrative report lists the Public Health and Family We
 
 The report lists 13 Additional Directors, 24 Senior Joint Directors, 21 Deputy Directors and 52 CMHOs in the 2023-24 org chart. These are historical structure observations, not current filled staff counts. It says eight director posts in prose but enumerates nine; count is kept null.
 
+## MP portal navigation crosswalk
+The MP Government portal page (Last Update On: 23 Dec 2026) displays 47 visible department navigation links in nine sector groups. A manual crosswalk maps those 47 entries to 47 unique e-Service candidates. Nine e-Service labels do not appear in this particular menu: Tribal Affairs, Cottage and Village Industries, New and Renewable Energy, Denotified/Nomadic Tribes Development, Overseas Indian, MSME, Anand, GAD Personnel and Public Assets Management. This is only a directory mismatch and does not establish non-existence. Two possible alias matches remain to be checked against the GAD Schedule.
+
 ## Evidence
 V1 primary official; V2 official operational confirmation; S secondary; I inference/proposal; U unverified. Retain URL, publisher/title, date, retrieval/verification date, scope, grade and reviewer status. Unknown remains unknown.
 

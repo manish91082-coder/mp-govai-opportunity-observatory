@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MP portal navigation crosswalk summary",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "source_id",
+    "source_url",
+    "observed_link_count",
+    "target_selector_count",
+    "crosswalk_record_count",
+    "unmatched_e_service_candidate_ids",
+    "unmatched_count",
+    "unmatched_interpretation"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "observed_link_count": {
+      "const": 47
+    },
+    "target_selector_count": {
+      "const": 56
+    },
+    "crosswalk_record_count": {
+      "const": 47
+    },
+    "unmatched_e_service_candidate_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unmatched_count": {
+      "const": 9
+    },
+    "unmatched_interpretation": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
