@@ -71,7 +71,7 @@ class StatewideSystemResearchTests(unittest.TestCase):
         self.assertTrue(all(x["no_duplicate_build_rule"] and x["unresolved_items"] for x in rows))
 
     def test_hr_stack_overlap_relations_are_separate_from_product_identity(self):
-        rows = {x['relationship_id']: x for x in load('system_relationship_observations')}
+        rows = {x['relationship_id']: x for x in load('system_relationship_observations.json')}
         expected = {
             'SYSREL-EHRMS-EMANDI-HR-OVERLAP-2026-12',
             'SYSREL-EHRMS-EOFFICE-PIMS-OVERLAP-2026-12',
