@@ -1,3 +1,10 @@
+## 4.10 — 24 December 2026
+- Added a structured source-access audit for MP Tenders, GeM and CPPP; all three remain disabled/manual-review-only because robots/terms/automated-access permission is not established.
+- Added manual CSV/JSON tender candidate intake with registered-source/host validation, issuer resolution boundaries, offline technology classification, duplicate/no-match review queue and raw source-value preservation.
+- Candidate records remain lifecycle unknown, verification pending, last_verified_at null and unpublished until human review; the canonical tender dataset is not modified by the importer.
+- Added intake regression tests and strengthened dataset validation for procurement source assessments, tender source/entity/category references and pending verification semantics.
+- Made tender schema last_verified_at nullable for an unverified candidate.
+
 ## 4.9 — 24 December 2026
 - Implemented the source-linked Concept Note / preliminary Mini-DPR composer over 18 discovery hypotheses.
 - Added Concept Note and Mini-DPR draft formats, record selection, evidence/source register references, current-system overlap, validation requirements, human controls, risk/rejection conditions and KPI/cost caveats.

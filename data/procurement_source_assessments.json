@@ -1,0 +1,92 @@
+[
+  {
+    "assessment_id": "PROC-ACCESS-MP-TENDERS-2026-12-24",
+    "source_id": "SRC-MP-TENDERS",
+    "reviewed_at": "2026-12-24",
+    "robots_status": "not_verified",
+    "public_search_interface_status": "Official Tender Status search page indexed with mandatory CAPTCHA; direct research-session access may return session-expired or unauthorised-access errors.",
+    "automation_permission_status": "not_established",
+    "monitoring_decision": "manual_review_only",
+    "allowed_current_actions": [
+      "Manual review of publicly accessible notices",
+      "Outbound link to official tender detail page in a new browser window",
+      "Human-entered CSV/JSON intake of publicly viewed notice metadata"
+    ],
+    "not_authorised_or_not_established": [
+      "Automated bulk crawling",
+      "CAPTCHA solving or bypass",
+      "Session/token reuse",
+      "Login-required access",
+      "Undocumented endpoint use",
+      "Automated bid submission"
+    ],
+    "evidence_urls": [
+      "https://mptenders.gov.in/nicgep/app?page=WebTenderStatusLists&service=page",
+      "https://mptenders.gov.in/nicgep/app?page=Disclaimer&service=page"
+    ],
+    "limitations": [
+      "The indexed official Tender Status page displayed a CAPTCHA field.",
+      "Direct research-session opens returned session/unauthorised-access responses; this does not prove every public page is inaccessible.",
+      "robots.txt was not verified in this review; do not infer allow or disallow.",
+      "The disclaimer's direct-link and no-frame statements do not establish permission for automated extraction."
+    ],
+    "next_gate": "Obtain a documented permitted public export/API or written source-owner permission and verify robots/terms before enabling automation."
+  },
+  {
+    "assessment_id": "PROC-ACCESS-GEM-2026-12-24",
+    "source_id": "SRC-GEM-PORTAL",
+    "reviewed_at": "2026-12-24",
+    "robots_status": "not_verified",
+    "public_search_interface_status": "Not technically assessed in this review.",
+    "automation_permission_status": "not_established",
+    "monitoring_decision": "manual_review_only",
+    "allowed_current_actions": [
+      "Manual research of relevant publicly accessible notices",
+      "Issuer/entity applicability check for each MP public body"
+    ],
+    "not_authorised_or_not_established": [
+      "Automated bulk crawling",
+      "Login-required access",
+      "Undocumented API or endpoint use",
+      "Assuming every MP public entity procures through GeM"
+    ],
+    "evidence_urls": [
+      "https://gem.gov.in",
+      "https://assets-bg.gem.gov.in/resources/pdf/GTC_on_GeM_3.0_v1.14.pdf"
+    ],
+    "limitations": [
+      "GeM is supplementary only where MP entity use/onboarding and procurement applicability are evidenced.",
+      "The located General Terms document is a buyer/seller procurement terms document, not crawler permission.",
+      "robots.txt and automated-access permission remain unverified."
+    ],
+    "next_gate": "Review current GeM website use/automation terms, robots directives and documented public export/API facilities; verify issuer applicability."
+  },
+  {
+    "assessment_id": "PROC-ACCESS-CPPP-2026-12-24",
+    "source_id": "SRC-CPPP-PORTAL",
+    "reviewed_at": "2026-12-24",
+    "robots_status": "not_verified",
+    "public_search_interface_status": "Public search route registered; full public issuer/detail workflow not technically validated in this review.",
+    "automation_permission_status": "not_established",
+    "monitoring_decision": "manual_review_only",
+    "allowed_current_actions": [
+      "Manual discovery of records whose issuing authority is explicitly an MP Government entity",
+      "Outbound link to official CPPP notice for human review"
+    ],
+    "not_authorised_or_not_established": [
+      "Automated bulk crawling",
+      "CAPTCHA/session bypass",
+      "Assuming every CPPP notice relates to Madhya Pradesh",
+      "Issuer attribution by title or location alone"
+    ],
+    "evidence_urls": [
+      "https://eprocure.gov.in/eprocure/app"
+    ],
+    "limitations": [
+      "Only notices with demonstrable MP Government issuer attribution belong in the MP dataset.",
+      "robots.txt and automated-access permission remain unverified.",
+      "A public search interface does not itself establish permission for unattended extraction."
+    ],
+    "next_gate": "Validate public issuer search and notice links without bypassing controls; obtain a documented permitted export/API or written permission."
+  }
+]

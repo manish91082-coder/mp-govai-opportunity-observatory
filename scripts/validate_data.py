@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["tender_taxonomy","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates"]
+ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -547,12 +547,36 @@ def main():
             for i,item in enumerate(value):
                 require(item,["policy_change_id","policy_name","change_type","cabinet_decision_date","previous_allocated_department","cabinet_approved_allocated_department","status","source_claim_ids","scope_limit","required_verification"],f"procurement_policy_changes[{i}]")
                 if item.get("status")=="cabinet_approved_notification_pending" and item.get("effective_from") is not None: ERRORS.append(f"procurement_policy_changes[{i}]: effective_from must remain null while notification is pending")
+
+        elif name=="procurement_source_assessments":
+            seen=set()
+            known_sources={x.get("source_id"):x for x in (load("sources") or [])}
+            for i,item in enumerate(value):
+                require(item,["assessment_id","source_id","reviewed_at","robots_status","automation_permission_status","monitoring_decision","evidence_urls","limitations","next_gate"],f"procurement_source_assessments[{i}]")
+                if item.get("assessment_id") in seen: ERRORS.append(f"procurement_source_assessments[{i}]: duplicate assessment_id")
+                seen.add(item.get("assessment_id"))
+                source=known_sources.get(item.get("source_id"))
+                if source is None: ERRORS.append(f"procurement_source_assessments[{i}]: source_id is not registered")
+                elif item.get("monitoring_decision")!="approved_for_automated_monitoring" and source.get("enabled"): ERRORS.append(f"procurement_source_assessments[{i}]: source enabled without approved access assessment")
+                if item.get("monitoring_decision")!="approved_for_automated_monitoring" and item.get("automation_permission_status")=="confirmed": ERRORS.append(f"procurement_source_assessments[{i}]: permission state conflicts with manual-review decision")
         elif name=="tenders":
             seen=set()
             for i,item in enumerate(value):
-                require(item,["tender_id","title","current_status","verification_status","official_portal_url","last_verified_at"],f"tenders[{i}]")
+                required=["tender_id","title","issuer_name_as_published","issuer_resolution_status","source_id","official_portal_url","category","technology_relevance_candidate","classification_status","current_status","verification_status","first_discovered_at","evidence_ids"]
+                for key in required:
+                    if key not in item or item[key] in (None,""): ERRORS.append(f"tenders[{i}]: missing required field {key}")
+                if "issuing_entity_id" not in item or "last_verified_at" not in item: ERRORS.append(f"tenders[{i}]: nullable issuer/verification fields must still be present")
                 if item.get("tender_id") in seen: ERRORS.append(f"tenders[{i}]: duplicate tender_id {item.get('tender_id')}")
                 seen.add(item.get("tender_id"))
+                source_ids={x.get("source_id") for x in (load("sources") or [])}
+                entity_ids={x.get("entity_id") for x in (load("entities") or [])} | {x.get("entity_id") for x in (load("departments") or [])}
+                category_ids={x.get("category_id") for x in (load("tender_taxonomy") or [])}
+                if item.get("source_id") not in source_ids: ERRORS.append(f"tenders[{i}]: source reference is not registered")
+                if item.get("issuing_entity_id") is not None and item.get("issuing_entity_id") not in entity_ids: ERRORS.append(f"tenders[{i}]: issuing entity reference is unresolved")
+                if item.get("issuer_resolution_status")=="unresolved" and item.get("issuing_entity_id") is not None: ERRORS.append(f"tenders[{i}]: unresolved issuer must not carry canonical entity ID")
+                if not isinstance(item.get("category"),list) or not set(item.get("category",[])).issubset(category_ids): ERRORS.append(f"tenders[{i}]: category is outside the controlled taxonomy")
+                if item.get("last_verified_at") is None and (item.get("current_status")!="unknown" or item.get("verification_status")!="pending"): ERRORS.append(f"tenders[{i}]: unverified intake must remain unknown/pending")
+                if item.get("classification_status")=="human_reviewed_technology" and item.get("review",{}).get("review_status")!="accepted": ERRORS.append(f"tenders[{i}]: human-reviewed classification needs accepted review")
         elif name=="opportunities":
             seen=set()
             for i,item in enumerate(value):

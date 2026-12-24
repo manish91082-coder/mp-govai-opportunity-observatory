@@ -163,3 +163,12 @@ The relationship must have a reason, evidence and confidence. Procurement demand
 - Daily report discloses sources checked, skipped, failed and stale.
 - Cross-links do not invent entity parentage, procurement intent or opportunity gaps.
 - No bid submission or official procurement action is automated.
+
+
+## 11. Source-access gate and manual candidate intake — 24 December 2026
+
+Current access review does not establish permission for unattended crawling of MP Tenders, GeM or CPPP. MP Tenders indexed status search presents CAPTCHA/session controls; its direct-hyperlink disclaimer is not crawler permission. GeM and CPPP remain conditional supplementary sources with source-specific automation and issuer attribution review outstanding.
+
+The repository provides a manual CSV/JSON intake tool for publicly obtained notices. It validates the registered source and host, preserves issuer/title/raw date/status values, applies the offline candidate classifier, leaves official lifecycle unknown and verification pending, and routes duplicates/no-matches to human review. It does not modify the canonical tender dataset or publish a candidate.
+
+The access register is `data/procurement_source_assessments.json`; the audit narrative is `docs/PROCUREMENT_SOURCE_ACCESS_AUDIT_2026-12-24.md`. A source can move to automated monitoring only after documented robots/terms/access permission or a permitted official export/API is established.

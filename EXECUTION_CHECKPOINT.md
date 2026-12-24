@@ -526,3 +526,34 @@ Delivered:
 - Markdown download and browser print/save-to-PDF.
 
 Important boundary: deterministic structured generation only. No AI model/provider/backend is connected. Drafts are marked Draft for review, preserve the underlying discovery status, and do not claim that gaps are confirmed or that costs/savings have been measured.
+
+
+## Procurement source access and manual tender-intake checkpoint — 24 Dec 2026
+
+**Scope:** safe bridge from manually viewed public tender notices to structured candidate records; no crawler activation.
+
+### Source access decision
+- MP Tenders is the primary MP portal candidate. Indexed official status search presents CAPTCHA; direct research-session access may return session/unauthorised errors. The official disclaimer's direct-link permission does not establish bulk extraction permission.
+- GeM is supplementary only when MP issuer applicability is evidenced.
+- CPPP is supplementary only when an MP Government issuing authority is identified.
+- For all three sources, robots status and permission for automated monitoring remain unverified/not established. All remain `enabled=false`, `manual_review_only`.
+- No CAPTCHA, login, session, private endpoint or bidder credential bypass is permitted.
+
+### Delivered in this increment
+- CSV/JSON manual candidate intake tool: `scripts/ingest_tender_candidates.py`.
+- Intake regression suite: `tests/test_tender_intake.py`.
+- Structured procurement source assessments: `data/procurement_source_assessments.json` with schema.
+- Dedicated source-access audit: `docs/PROCUREMENT_SOURCE_ACCESS_AUDIT_2026-12-24.md`.
+- Tender schema allows `last_verified_at=null` for an unverified candidate.
+- Validator enforces source references, source assessments, controlled taxonomy, entity-link boundaries and unknown/pending lifecycle semantics.
+
+### Import safety behavior
+- Input must refer to a registered source and contain a title, issuer as published and HTTPS detail URL hosted on that registered source.
+- Classifier provides candidate category labels only.
+- Unresolved entity IDs remain null; directory-only matches remain candidates.
+- Raw portal status/date text is preserved. Current status remains unknown, verification pending, last verified null and evidence IDs empty until human review.
+- Duplicates and technology no-match records go to review queue.
+- The CLI writes candidate/review artifacts only. It never writes to `data/tenders.json` or publishes to the dashboard.
+
+### Acceptance gate
+This increment is not complete until the GitHub Actions validation run on the resulting commit passes. No live source monitoring or tender ingestion is claimed.

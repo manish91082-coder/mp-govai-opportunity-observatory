@@ -25,3 +25,5 @@ This directory contains the canonical product specification for the MP GovAI Opp
 ## Authority and change control
 
 These documents express the recovered product intent and approved research-prototype scope. They do not certify that every described feature has already been implemented. Implementation state must always be read from the latest Git commit, data records, tests, workflow runs and verified deployment state. When a requirement changes, update the relevant specification and CHANGELOG in the same logical change. Do not silently alter project scope.
+
+- [Procurement Source Access Audit — 24 December 2026](PROCUREMENT_SOURCE_ACCESS_AUDIT_2026-12-24.md) — per-portal access status and safe operating boundary.
