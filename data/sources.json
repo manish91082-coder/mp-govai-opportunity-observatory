@@ -56,8 +56,8 @@
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
-    "last_verified_at": "2026-12-23",
-    "notes": "Directory snapshot displayed 54 results. Directory-specific count; not interchangeable with e-Service or GAD roster."
+    "last_verified_at": "2026-12-24",
+    "notes": "Rechecked 24 Dec 2026: page displayed 54 results and footer Last Updated: Dec 24, 2026. Directory-specific count only, not interchangeable with e-Service or GAD roster. The inspected rendering exposed only a portion of the 54 results; profile/legal mapping remains separate. Source remains manual-review-only and disabled."
   },
   {
     "source_id": "SRC-IGOD-MP-DIRECTORATES",
