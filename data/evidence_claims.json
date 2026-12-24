@@ -2033,5 +2033,55 @@
       "State Commission for Backward Classes, Madhya Pradesh",
       "State Human Rights Commission, Madhya Pradesh"
     ]
+  },
+  {
+    "claim_id": "CLM-IGOD-MP-PRD-DETAIL-20261224",
+    "claim_text": "The IGOD organization detail page for Panchayat and Rural Development Department, Madhya Pradesh (organization ID 10113) displays the department's website and three category totals under the department: Boards / Undertakings (1), Schemes / Programmes / Missions / Applications (2), and Others (1). The category-specific child pages list Madhya Pradesh Rural Road Development Authority; Madhya Pradesh Rajya Aajeevika Forum and Panchayat Darpan 2.0; and Swachh Bharat Mission (Gramin), respectively. This establishes IGOD directory placement only and does not establish statutory/legal parentage, ownership, administrative reporting, budget control or legal personhood.",
+    "publisher": "Integrated Government Online Directory (IGOD), National Informatics Centre",
+    "source_url": "https://igod.gov.in/organization/10113",
+    "related_source_urls": [
+      "https://igod.gov.in/organization/10113",
+      "https://igod.gov.in/organization/10113/E011/list",
+      "https://igod.gov.in/organization/10113/SPMA/list",
+      "https://igod.gov.in/organization/10113/OTHR/list"
+    ],
+    "published_date": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_visible_directory_parent_and_child_category_placement_only",
+    "scope_limit": "IGOD directory taxonomy is not legal parentage evidence. Ownership, reporting, statutory status, budget control, legal personhood, operating status and effective dates remain unverified.",
+    "review_required": true,
+    "department_organization_id": "10113",
+    "department_entity_candidate_id": "MP-DEPT-PANCHAYAT_RURAL",
+    "category_counts": {
+      "boards": 1,
+      "schemes": 2,
+      "others": 1
+    },
+    "listed_children": [
+      {
+        "name": "Madhya Pradesh Rural Road Development Authority, Madhya Pradesh",
+        "category_code": "boards",
+        "membership_id": "IGOD-MP-BOARDS-015"
+      },
+      {
+        "name": "Madhya Pradesh Rajya Aajeevika Forum",
+        "category_code": "schemes",
+        "membership_id": "IGOD-MP-SCHEMES-013"
+      },
+      {
+        "name": "Panchayat Darpan 2.0, Madhya Pradesh",
+        "category_code": "schemes",
+        "membership_id": "IGOD-MP-SCHEMES-003"
+      },
+      {
+        "name": "Swachh Bharat Mission (Gramin), Madhya Pradesh",
+        "category_code": "others",
+        "membership_id": null
+      }
+    ],
+    "legal_parentage_verified": false,
+    "automated_access_permission_established": false
   }
 ]
