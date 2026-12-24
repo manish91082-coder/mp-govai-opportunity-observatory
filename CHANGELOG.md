@@ -582,3 +582,10 @@ This changes the research baseline: state-level eOffice implementation is no lon
 
 ## CI acceptance — digital service leads — 24 December 2026
 - GitHub Actions run #259 passed 110-source dataset validation, all 176 tests and both JavaScript syntax checks.
+
+
+## Workflow evidence refinement — 24 December 2026
+- Added current e-Mandi role-login evidence and historical NIC Secretary manual; moved e-Mandi to P1 owner validation while keeping active use unverified.
+- Added e-Uparjan six-stage public process and Aadhaar/bank data exclusion caveat.
+- Classified Forest Safari as citizen-facing reservation dependency only, not an internal workforce opportunity.
+- Updated digital service candidate schema, validator and regression tests.
