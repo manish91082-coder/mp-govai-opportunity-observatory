@@ -486,8 +486,12 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all("immediate_effect" in x for x in rows))
         unknown = [x for x in rows if x["immediate_effect"] is None]
         self.assertGreaterEqual(len(unknown), 8)
-        for item in unknown:
-            self.assertIn("commencement", item["caveat"].lower() + " " + item["legal_effect_summary"].lower())
+        by_id = {x["event_id"]: x for x in rows}
+        self.assertIn("commencement", by_id["CLRM-TL-2025-08-26-GAZETTE-239"]["caveat"].lower())
+        self.assertIn("not independently obtained", by_id["CLRM-TL-2025-09-03-ORDER299-CITED"]["caveat"].lower())
+        snapshots = [x for x in unknown if x["event_type"] == "gazette_office_heading_and_operative_authority_snapshot"]
+        self.assertEqual(len(snapshots), 6)
+        self.assertTrue(all("mixed labels do not" in x["caveat"].lower() for x in snapshots))
         formation = next(x for x in rows if x["event_type"] == "formal_department_head_office_integration_and_establishment")
         self.assertIs(formation["immediate_effect"], True)
 
