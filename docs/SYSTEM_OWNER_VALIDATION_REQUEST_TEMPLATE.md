@@ -22,7 +22,7 @@ Where disclosure is permitted, please provide or identify the current, approved,
 2. Current deployment/status statement, version or release identifier, scope and as-of date.
 3. Module catalogue with a short description of each module and the organisation/process it supports.
 4. High-level process/SOP or user-manual references, preferably public or sanitised copies with document title, owner, version and effective date.
-5. Role-family/designation matrix: who initiates, prepares, reviews, approves, monitors and closes each process. Designations or role groups are sufficient; individual employee names, IDs, phone numbers and personal contact details are not requested.
+5. Role-family/designation matrix: who initiates, prepares, reviews, approves, monitors and closes each process. Designations or role groups are sufficient; individual employee names, employee IDs, phone numbers and personal contact details are not requested.
 6. High-level system-of-record and interface map: which system creates the authoritative record, which systems consume or display it, and the documented interface/API/file-exchange boundary. A non-sensitive diagram or table is sufficient.
 7. Process lifecycle: trigger, stages, ordinary exceptions/return states, due-date/SLA rules and closure condition, to the extent safe to disclose.
 8. Aggregate operational measures, only where already authorised for disclosure: reporting period, numerator, denominator, unit, definition, extraction date, owner and caveats. No case-level or employee-level rows are needed.
@@ -76,7 +76,7 @@ Please clarify:
 - Publicly disclosable retention, audit and records-management policy references.
 - Whether any AI/automation capability is officially documented, what its approved purpose is, and what data class it may process. A product brochure or public statement alone should not be treated as a technical/security approval.
 
-**Confidentiality restriction:** this request does not seek Cabinet agenda papers, Cabinet notes, deliberations, decisions not already public, restricted annexures, meeting credentials, device details or any confidential content. A sanitised module/role/interface summary is sufficient.
+**Confidentiality restriction:** this request does not seek Cabinet agenda papers, Cabinet notes, deliberations, decisions not already public, restricted annexures, meeting credentials, device details or any confidential content. A sanitised module/role/interface summary is sufficient. The Observatory will not propose a duplicate Cabinet document/decision archive or meeting portal until the current component boundary and authoritative record are confirmed.
 
 ### D. Chief Minister Office CM Dashboard
 
@@ -92,7 +92,7 @@ Please clarify:
 - Current process role families, review/closure boundaries and non-sensitive aggregate metric definitions.
 - Which workflow areas are not appropriate for this public research exercise and must remain excluded.
 
-**Data restriction:** do not send personal beneficiary/case data, relief-fund applicant records, individual grievance records, confidential monitoring comments or employee-level performance information. Aggregate definitions and sanitised process descriptions are sufficient.
+**Data restriction:** do not send personal beneficiary/case data, relief-fund applicant records, individual grievance records, confidential monitoring comments or employee-level performance information. Aggregate definitions and sanitised process descriptions are sufficient. The Observatory will not propose a new monitoring or meeting dashboard until the CM Dashboard and CS Office MIS module/data-lineage boundaries are verified.
 
 ## 4. Cross-system identity and anti-duplication questions
 

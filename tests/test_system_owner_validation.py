@@ -44,9 +44,9 @@ class SystemOwnerValidationPacketTests(unittest.TestCase):
         combined = packet + checklist
         for row in relationships:
             self.assertIn(row["relationship_id"], combined)
-        self.assertIn("Do not develop a parallel legislative", packet)
-        self.assertIn("Do not propose a duplicate Cabinet", packet)
-        self.assertIn("Do not create a new monitoring", packet)
+        self.assertIn("will not propose a parallel MLA question/notice", packet)
+        self.assertIn("will not propose a duplicate Cabinet", packet)
+        self.assertIn("will not propose a new monitoring", packet)
 
     def test_request_is_explicitly_not_sent(self):
         packet = read_doc("SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md")
