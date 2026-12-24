@@ -1525,3 +1525,14 @@ Expand the profile/child-list method to the remaining departments where stable I
 - Housing and Environment (organization ID 4556): six children across directorates, boards, statutory and others; possible selector hypotheses Urban Development and Housing / Environment remain unassigned.
 - Root profile pages were not directly retrieved; organization IDs derive from category-list URLs beneath the directory headings.
 - Added evidence claim, validator controls, schema and tests. No legal master count or entity relationship is inferred.
+
+
+## Latest accepted CI checkpoint — 24 December 2026
+
+- GitHub Actions run #236: **SUCCESS** — commit `6b1bb399aee8ecd1ffe2802131d777c20c1ff2a1`.
+- Registered sources: **110**; dataset validator PASS.
+- Automated tests: **170 PASS**; `assets/js/app.js` and `assets/js/data.js` syntax checks PASS.
+- IGOD department profile queue: 1 directly reviewed, 14 IDs resolved from official category-link paths (root profiles not directly retrieved), 41 not yet located.
+- Directory relationship dataset: 75 rows; 67 link to raw membership IDs, 8 remain detail-only. All edges remain directory-only, not legal parentage.
+- Two additional unmatched listing headings are held separately (IDs 799 and 4556); neither was forced into the 56-selector crosswalk.
+- Legal department master count remains null; Gazette and procurement source access gates remain unchanged.
