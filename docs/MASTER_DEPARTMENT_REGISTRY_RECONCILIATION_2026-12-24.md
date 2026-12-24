@@ -8,7 +8,7 @@
 
 The e-Service selector, IGOD directory, portal navigation, CAG grouping, High Court reference and Business (Allocation) Rules Schedule are separate source taxonomies. They must not be added, averaged or treated as interchangeable department counts.
 
-The current authoritative master department count remains **null**. The complete consolidated Government Business (Allocation) Rules Schedule effective as of 24 December 2026 has not yet been obtained and validated against all later GAD orders and commencement clauses.
+The current authoritative master department count remains **null**. This partial crosswalk is **not a legal master count** and does not certify the current legal number of departments. The complete consolidated Government Business (Allocation) Rules Schedule effective as of 24 December 2026 has not yet been obtained and validated against all later GAD orders and commencement clauses.
 
 ## 2. Evidence surfaces checked
 
