@@ -898,5 +898,77 @@
     "legal_entity_identity_inferred": false,
     "automatic_merge": false,
     "notes": "Existing raw membership ID is preserved from the relationship record. This does not certify legal identity or parentage."
+  },
+  {
+    "reconciliation_id": "IGOD-MATCH-IGOD-REL-4556-DIRECTORATES-001",
+    "relationship_id": "IGOD-REL-4556-DIRECTORATES-001",
+    "child_display_name": "Directorate of Town and Country Planning, Madhya Pradesh",
+    "linked_membership_id": "IGOD-MP-DIRECTORATES-008",
+    "candidate_membership_id": null,
+    "match_basis": "existing_relationship_membership_id",
+    "resolution_status": "exact_membership_link_reused",
+    "legal_entity_identity_inferred": false,
+    "automatic_merge": false,
+    "notes": "Existing raw membership ID reused from the relationship record. This does not certify legal identity or parentage."
+  },
+  {
+    "reconciliation_id": "IGOD-MATCH-IGOD-REL-4556-BOARDS-001",
+    "relationship_id": "IGOD-REL-4556-BOARDS-001",
+    "child_display_name": "Capital Project Administration, Bhopal, Madhya Pradesh",
+    "linked_membership_id": "IGOD-MP-BOARDS-003",
+    "candidate_membership_id": null,
+    "match_basis": "existing_relationship_membership_id",
+    "resolution_status": "exact_membership_link_reused",
+    "legal_entity_identity_inferred": false,
+    "automatic_merge": false,
+    "notes": "Existing raw membership ID reused from the relationship record. This does not certify legal identity or parentage."
+  },
+  {
+    "reconciliation_id": "IGOD-MATCH-IGOD-REL-4556-BOARDS-002",
+    "relationship_id": "IGOD-REL-4556-BOARDS-002",
+    "child_display_name": "M.P. Housing and Infrastructure Development Board, Madhya Pradesh",
+    "linked_membership_id": "IGOD-MP-BOARDS-008",
+    "candidate_membership_id": null,
+    "match_basis": "existing_relationship_membership_id",
+    "resolution_status": "exact_membership_link_reused",
+    "legal_entity_identity_inferred": false,
+    "automatic_merge": false,
+    "notes": "Existing raw membership ID reused from the relationship record. This does not certify legal identity or parentage."
+  },
+  {
+    "reconciliation_id": "IGOD-MATCH-IGOD-REL-4556-BOARDS-003",
+    "relationship_id": "IGOD-REL-4556-BOARDS-003",
+    "child_display_name": "Madhya Pradesh Pollution Control Board, Madhya Pradesh",
+    "linked_membership_id": "IGOD-MP-BOARDS-012",
+    "candidate_membership_id": null,
+    "match_basis": "existing_relationship_membership_id",
+    "resolution_status": "exact_membership_link_reused",
+    "legal_entity_identity_inferred": false,
+    "automatic_merge": false,
+    "notes": "Existing raw membership ID reused from the relationship record. This does not certify legal identity or parentage."
+  },
+  {
+    "reconciliation_id": "IGOD-MATCH-IGOD-REL-4556-STATUTORY-001",
+    "relationship_id": "IGOD-REL-4556-STATUTORY-001",
+    "child_display_name": "Environmental Planning & Coordination Organisation (EPCO), Madhya Pradesh",
+    "linked_membership_id": "IGOD-MP-STATUTORY-001",
+    "candidate_membership_id": null,
+    "match_basis": "existing_relationship_membership_id",
+    "resolution_status": "exact_membership_link_reused",
+    "legal_entity_identity_inferred": false,
+    "automatic_merge": false,
+    "notes": "Existing raw membership ID reused from the relationship record. This does not certify legal identity or parentage."
+  },
+  {
+    "reconciliation_id": "IGOD-MATCH-IGOD-REL-4556-OTHERS-001",
+    "relationship_id": "IGOD-REL-4556-OTHERS-001",
+    "child_display_name": "Environment Surveillance Centre (M.P Pollution Control Board), Madhya Pradesh",
+    "linked_membership_id": "IGOD-MP-OTHERS-015",
+    "candidate_membership_id": null,
+    "match_basis": "existing_relationship_membership_id",
+    "resolution_status": "exact_membership_link_reused",
+    "legal_entity_identity_inferred": false,
+    "automatic_merge": false,
+    "notes": "Existing raw membership ID reused from the relationship record. This does not certify legal identity or parentage."
   }
 ]
