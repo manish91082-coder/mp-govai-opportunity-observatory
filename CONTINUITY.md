@@ -1644,7 +1644,7 @@ Next execution point: build and validate an authoritative role-level responsibil
 
 ## Seven-system responsibility crosswalk and Department Enquiry mapping - 24 December 2026
 
-Canonical snapshot: 126 sources, 148 claims, 13 digital-system observations, 10 coverage observations, 10 unresolved relationships and seven first-pass responsibility observations. All sources remain disabled/manual-review-only where source access/terms gates are not cleared.
+Earlier accepted snapshot (superseded by 24 Dec 2026, 17:12 IST): 126 sources, 148 claims, 13 digital-system observations, 10 coverage observations, 10 unresolved relationships and seven first-pass responsibility observations. All sources remain disabled/manual-review-only where source access/terms gates are not cleared.
 
 The responsibility matrix is stored in data/system_responsibility_observations.json. It separates policy owner, administrative owner, process owner, application developer, implementation agency, host/operator, data controller and record authority. Public source attributions are not promoted to legal owner/current assignment.
 
@@ -1667,7 +1667,7 @@ The Gazette text reviewed does not enumerate covered departments/classes or name
 
 Department Enquiry System is the first existing portal to assess. Its 2024 manual describes one Department Admin and one Nodal Officer per department, and one or more Disciplinary Authorities at department-authorised office levels. Its public Nodal Officer roster on 24 Dec 2026 showed 52 rows: 40 appointment-awaited, 11 non-placeholder populated and one Test placeholder; no page-specific last-updated timestamp. Do not turn this into a legal department denominator, a certified appointment list or a non-compliance claim.
 
-The 20-point statutory/workflow control matrix lives in data/department_enquiry_compliance_controls.json. All 20 controls are owner_confirmation_required=true and verification_status=not_verified. No replacement portal is proposed. Dedicated owner queue: SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12; draft_not_sent, not_contacted, approved_to_send=false. Draft: docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md.
+The 21-point statutory/workflow and historical-policy control matrix lives in data/department_enquiry_compliance_controls.json. All 21 controls are owner_confirmation_required=true and verification_status=not_verified. No replacement portal is proposed. Dedicated owner queue: SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12; draft_not_sent, not_contacted, approved_to_send=false. Draft: docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md.
 
 Next execution point: secure the original GovtPress Gazette PDF and readable 16 Mar GAD circular; obtain competent GAD order identifying covered departments/classes and portal designation; test the existing portal's end-to-end digital stages, Rule 30 service proof, Rule 14(7) VC permission, role onboarding, official record custody, retention/legal-hold, operator and data controller with authorised role-level/aggregate evidence. No employee/case data, no contact, no legal action, no new software procurement.
 
@@ -1683,3 +1683,8 @@ Source/claim registers now include three pre-Rule-30A records:
 3. GAD circular एफ-6-1-2022-3-एक, 14 Jul 2023: index metadata references CCA Rule 10 amendment and show-cause notice through an online portal. Original content unread; no identity or current usage inferred.
 
 These records are historical administrative/metadata evidence and remain distinct from statutory Rule 30A (09 Mar 2026). New policy observations are POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30 and POL-MP-DE-RULE10-ONLINE-SCN-INDEX-2023-07-14. New control DE-CCA-21 asks whether the 2024 portal is the current hrms.mp.gov.in Department Enquiry System or a predecessor/different platform; it also asks for owner-authorised aggregate evidence of 2024 onboarding. All 21 controls remain not_verified. The 2024 MAP_IT support label is historic and does not override the 2021 MPSeDC transfer order.
+
+
+## Latest accepted main checkpoint — 24 December 2026, 17:12 IST
+
+Latest HEAD: eac0bcad1f3e7354477c9a504e3e88f02ef5d64e. Counts: 136 sources, 160 claims, 13 system observations, 11 coverage observations, 10 unresolved system relationships, 12 policy-control observations, 7 responsibility crosswalk rows, 3 owner-validation queue entries, and 21 DE/CCA compliance controls. All sources remain disabled/manual-review-only; all 21 DE controls remain not_verified; DE Rule 30A owner request remains draft_not_sent / not_contacted / approved_to_send=false. All compliance-control source/claim references resolve. CI #395 SUCCESS: dataset validation passed, 208 tests passed, JS syntax passed. Historical portal instruction DE-CCA-21 is separate from current Rule 30A statutory controls.

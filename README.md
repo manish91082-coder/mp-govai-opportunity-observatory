@@ -72,7 +72,7 @@ Current research snapshot:
 - IGOD department profile queue: 1 profile reviewed, 14 organization IDs resolved from category links, 41 not yet located. A new 24 Dec observation records 54 IGOD department-list results and that page's update footer; it is not a department master count and the complete result names are not extracted.
 - Operational research includes 6 statewide process observations, 11 dated system-coverage observations and 13 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
 - Tender taxonomy/classifier has 18 categories; manual CSV/JSON candidate intake is implemented. No verified tender records have been ingested.
-- 132 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
+- 136 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
 - The public dashboard and deterministic draft composer exist. No AI provider/backend, live daily crawler, government production integration or verified hosted deployment is connected.
 
 Do not present IGOD/e-Service counts as the official department count, directory links as legal parentage, published process observations as validated gaps, or tender candidates as verified procurement lifecycle records. The 24 Dec IGOD refresh and its limitations are documented in `PROJECT_PLAN.md` and the evidence registry.
@@ -381,3 +381,8 @@ A third-party archive page reproduces GAD circular F 11-05/2021/1-10 dated 30 Ap
 The 26 Apr 2024 circular is confirmed by index metadata and attachment preview only; its body is unread. No specific deadline or time limit is inferred from it. A 14 Jul 2023 index entry lists GAD circular एफ-6-1-2022-3-एक as concerning CCA Rule 10 amendment and show-cause notices through an online portal; the circular body is unread and the product identity remains unknown.
 
 New historic policy observations are POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30 and POL-MP-DE-RULE10-ONLINE-SCN-INDEX-2023-07-14. New compliance control DE-CCA-21 validates the prior administrative portal instruction and historic-to-current product continuity. All controls remain not_verified; no current compliance or 2024 rollout completion is claimed.
+
+
+## Latest accepted repository checkpoint — 24 December 2026, 17:12 IST
+
+Current counts: 136 sources; 160 evidence claims; 13 digital-system observations; 11 system-coverage observations; 10 unresolved system relationships; 12 statewide policy-control observations; 7 system-responsibility rows; 3 owner-validation queues; 21 Department Enquiry compliance controls. All 136 sources remain disabled/manual-review-only. All 21 DE controls remain not_verified. GitHub Actions #395 passed dataset validation, 208 tests and JavaScript syntax checks.
