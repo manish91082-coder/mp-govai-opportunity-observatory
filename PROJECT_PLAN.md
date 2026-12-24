@@ -512,3 +512,17 @@ Next dependency: use the official Gazette search portal to retrieve source docum
 ## Official Gazette source-access gate — 24 December 2026
 
 The Government Press Terms of Use and Hyperlink Policy pages were reviewed; both are effectively placeholders last updated 15 Nov 2018. They provide no operative unattended-download/API permission conditions. Continue individual human-reviewed public-document retrieval only; seek written/source-owner clarification before automated access.
+
+
+## Zero-cost toolchain decision and IGOD reconciliation increment — 24 December 2026
+
+The project execution stack is now formally no-TinyFish and no-paid-browser-agent: native web search/open for discovery and manual review, Python standard-library scripts for deterministic processing, GitHub as canonical storage, GitHub Actions for bounded tests/builds, and GitHub Pages for delivery. See `docs/ZERO_COST_RESEARCH_AND_INGESTION_STACK.md`.
+
+Delivered:
+- Rechecked IGOD Commissions / Committees: 7 named results, page last updated 23 Dec 2026, inspected 24 Dec 2026.
+- Reconciled all seven category memberships to page order; added Staff Selection Commission as a raw directory membership candidate.
+- Recomputed audit: 136 raw memberships; 114 listed URLs / 114 unique normalized domains; 22 missing URLs; no exact normalized name duplicates in the first pass.
+- Retained Others at 30/40 and Districts at 25/55 as partial extraction, rather than fabricating missing memberships.
+- Added cross-file tests for observation/claim/source consistency and audit counts.
+
+Next: obtain the remaining IGOD names through reliable public page results, then map each raw membership to the existing candidate registry with distinct parent/unit/ownership/jurisdiction/system relationship types. Do not promote directory categories to legal classifications.
