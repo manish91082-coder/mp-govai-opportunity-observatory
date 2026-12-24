@@ -50,7 +50,8 @@ class EMandiNicCoverageTests(unittest.TestCase):
         self.assertIn("not_resolved", row["owner_entity_mapping_status"])
         self.assertIn("2026-09", row["operational_status"])
         self.assertIn("not independently reverified", row["status_currency"])
-        self.assertIn("not published or independently verified", row["employee_workflow_usage"])
+        self.assertEqual(row["employee_workflow_usage"], "not_verified")
+        self.assertEqual(row["department_integrations"], "not_verified")
 
     def test_candidate_is_updated_without_promoting_an_opportunity(self):
         row = next(x for x in load("igod_digital_service_candidates") if x["candidate_id"] == self.CANDIDATE_ID)

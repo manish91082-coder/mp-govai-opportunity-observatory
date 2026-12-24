@@ -328,7 +328,7 @@
     "system_category": "statewide_agricultural_market_transaction_and_internal_workforce_modules",
     "scope": "Madhya Pradesh statewide; NIC State Profile September 2026; integrated platform across APMCs and MPSAMB offices, divisions and technical wings",
     "snapshot_date": "2026-09-01",
-    "snapshot_date_precision": "publication_month_only; exact publication day and metric-period basis not stated",
+    "snapshot_date_precision": "publication_month_only; source does not specify metric-period basis",
     "metric_values": [
       {
         "metric": "eMANDI implementation coverage",
