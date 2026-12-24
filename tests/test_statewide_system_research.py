@@ -100,7 +100,7 @@ class StatewideSystemResearchTests(unittest.TestCase):
         rows = {x['relationship_id']: x for x in load('system_relationship_observations.json')}
         item = rows['SYSREL-EHRMS-DEPARTMENT-ENQUIRY-IDENTITY-2026-12']
         self.assertEqual(item['relationship_status'], 'identity_mapping_unresolved')
-        self.assertIn('same hrms.mp.gov.in host', item['evidence_basis'])
+        self.assertIn('hosted under hrms.mp.gov.in', item['evidence_basis'])
         self.assertTrue(item['no_duplicate_build_rule'])
         self.assertTrue(item['unresolved_items'])
 
