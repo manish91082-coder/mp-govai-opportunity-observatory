@@ -542,3 +542,8 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Added a 56-row profile discovery queue covering the department-selector candidates.
 - Marked only the PRD IGOD profile as found/reviewed; retained 55 as not yet located, not absent.
 - Added JSON Schema, validator controls and regression tests.
+
+
+## Final CI acceptance — 24 December 2026
+- Corrected IGOD parent candidate validation to use the department-selector candidate registry rather than the separate entity registry.
+- GitHub Actions run #200 passed: 110 registered sources, 167 tests, both JavaScript syntax checks.
