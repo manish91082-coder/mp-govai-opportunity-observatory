@@ -269,3 +269,8 @@ The Git repository currently contains the source-watch and validation workflows.
 ## Indore LGD name-level cross-check — 23 December 2026
 
 The NIC/MeitY IGOD Indore Sub-Districts page now displays all ten roster names and labels LGD as its source (10/10 name matches). Individual LGD code values are not displayed: code capture remains 0/10 and the current jurisdiction crosswalk remains pending. The OGD catalogue shows an LGD download/API route updated 22 Dec 2026, but its page includes a sandbox warning and the dataset bytes have not been validated. This is a route for further verification, not imported data.
+
+
+## Mini-DPR Studio status — 24 December 2026
+
+A deterministic, source-linked Concept Note / preliminary Mini-DPR composer is now implemented for the 18 discovery hypotheses. It supports record selection, structured sections, evidence/source references, explicit missing-data and human-control caveats, Markdown export and browser print/save-to-PDF. It is not AI-generated: no AI model/provider/backend is connected yet. Drafts remain research documents, not official or approved DPRs.
