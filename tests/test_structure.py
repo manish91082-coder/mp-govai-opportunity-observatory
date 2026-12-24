@@ -83,7 +83,7 @@ class StructureTests(unittest.TestCase):
                 self.assertEqual(source["gazette_page_number"], 393)
                 self.assertEqual(claim["verification_status"], "gazette_page_393_image_read_transport_serial6_deleted_pwd_serial10_railway_function_added_original_pdf_hash_pending")
                 self.assertFalse(source["pdf_bytes_retrieved"])
-                self.assertIn("deleted Transport serial 6 wording is not legible", claim["scope_limit"])
+                self.assertIn("Transport serial 6 content is not available", claim["scope_limit"])
             else:
                 self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
                 self.assertFalse(claim["pdf_bytes_retrieved"])
@@ -514,7 +514,7 @@ class StructureTests(unittest.TestCase):
         self.assertIn("strongly_correlated", reconciliation["assessment"])
         self.assertFalse(circular["pdf_bytes_retrieved"])
         self.assertFalse(reconciliation["original_signed_circular_pdf_retrieved"])
-        self.assertIn("10 Jul vs circular index 12 Jul", claim["scope_limit"])
+        self.assertIn("10 Jul 2024 and 12 Jul 2024", reconciliation["notes"])
 
     def test_no239_revenue_schedule_delta_is_exact_and_does_not_infer_abolition(self):
         rows = load("rules_schedule_amendments.json")
