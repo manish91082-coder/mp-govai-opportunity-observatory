@@ -692,3 +692,17 @@ Next: authorised human review and routing of the request through verified offici
 - No process owner has been contacted; zero confirmations, zero newly verified SOPs and zero confirmed gaps are claimed.
 
 Next: human-authorised official request routing, then evidence-led owner responses and process-specific record updates. Do not populate current workflow/volume/approval fields from inference.
+
+
+## Acceptance record — owner-validation instruments and six process worksheets — 24 Dec 2026
+
+- Functional/content commit: `86999837ce04b325b007caea5925659284395a83`.
+- GitHub Actions Run #141: **SUCCESS**.
+- Data validator: 108 registered sources; no fabricated entity/tender/opportunity totals.
+- Automated tests: **143 passed**.
+- JavaScript syntax checks: `assets/js/app.js` and `assets/js/data.js` passed.
+- Added system-owner request, six-process checklist worksheets and corresponding regression coverage.
+- Request is draft-only/not sent; zero owner confirmations, zero newly verified SOPs, zero confirmed workflow gaps.
+- Three system-overlap relationships remain unresolved and continue to block duplicate-build proposals.
+
+Next: authorised human review/routing of the request, while continuing Phase 1 legal entity reconciliation and procurement source-permission research. Preserve all unknowns until attributable dated evidence is received.

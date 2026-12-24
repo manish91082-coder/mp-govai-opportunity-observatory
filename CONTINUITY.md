@@ -1361,3 +1361,24 @@ A regression test verifies all six process IDs and their source/claim references
 2. When a response is received, update only the affected worksheet, source/evidence claims and process/system records with version/date/attribution.
 3. Resolve product identity and system-of-record boundaries before a workflow is shortlisted.
 4. Continue Phase 1 legal entity reconciliation and the independent procurement-source permission track in parallel.
+
+
+## Accepted process-validation worksheet increment — 24 December 2026
+
+**Accepted functional/content commit:** `86999837ce04b325b007caea5925659284395a83`  
+**GitHub Actions:** [Run #141 — SUCCESS](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions/runs/51573048635)
+
+- Dataset validation passed: 108 registered sources; no fabricated entity/tender/opportunity totals.
+- Automated regression suite: **143 tests passed**.
+- JavaScript syntax checks passed for `assets/js/app.js` and `assets/js/data.js`.
+- Four-system owner-validation request and process-owner checklist are present.
+- Six pre-filled process validation worksheets are source/claim linked and preserve all three unresolved system overlaps.
+- The request is still **NOT SENT**; no owner response or process confirmation is claimed.
+- All six process observations remain unverified and `verified_gap=false`; tender monitoring remains disabled pending source-specific permission.
+
+### Exact next execution point
+
+1. Obtain human-authorised review/routing of the four-system validation request through verified official channels; do not send it automatically.
+2. Record any owner response with authority, date, scope and permitted evidence reference; update only the affected systems/processes.
+3. Continue Phase 1 legal entity registry reconciliation and procurement source-permission work in parallel.
+4. Do not shortlist or design a new workflow until identity, current SOP, role/approval, system-of-record and overlap gates are evidenced.
