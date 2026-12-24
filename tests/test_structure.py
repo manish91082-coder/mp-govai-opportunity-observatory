@@ -487,7 +487,7 @@ class StructureTests(unittest.TestCase):
         unknown = [x for x in rows if x["immediate_effect"] is None]
         self.assertGreaterEqual(len(unknown), 8)
         by_id = {x["event_id"]: x for x in rows}
-        self.assertIn("commencement", by_id["CLRM-TL-2025-08-26-GAZETTE-239"]["caveat"].lower())
+        self.assertIn("commencement", by_id["CLRM-TL-2025-08-26-GAZETTE-239-SCHEDULE"]["caveat"].lower())
         self.assertIn("not independently obtained", by_id["CLRM-TL-2025-09-03-ORDER299-CITED"]["caveat"].lower())
         snapshots = [x for x in unknown if x["event_type"] == "gazette_office_heading_and_operative_authority_snapshot"]
         self.assertEqual(len(snapshots), 6)
