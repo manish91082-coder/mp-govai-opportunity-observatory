@@ -508,3 +508,11 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Inspected the official Terms of Use and Hyperlink Policy pages; both display only an “information will be shared soon” placeholder and a 15 Nov 2018 last-updated date.
 - Recorded the pages as evidence of an unresolved access-policy gap, not as proof that automation is allowed or prohibited.
 - Added regression assertions that the Gazette portal remains disabled/manual-review-only and no automated-access permission is inferred.
+
+
+## Zero-cost execution architecture and IGOD refresh — 24 December 2026
+- Formally excluded TinyFish and paid browser-agent dependencies; added the approved native web + Python + GitHub Actions + GitHub Pages architecture and source-permission gates.
+- Refreshed IGOD Commissions / Committees from the older 6-result snapshot to 7 current named entries and added the missing Staff Selection Commission directory membership.
+- Recomputed IGOD audit: 136 raw memberships, 114 listed URLs across 114 normalized domains, 22 rows without listed URLs.
+- Explicitly retained partial coverage for IGOD Others (30/40) and Districts (25/55); no legal-entity totals inferred.
+- Added regression tests for refreshed directory/evidence/audit integrity and the zero-cost research stack guide.
