@@ -526,3 +526,10 @@ Delivered:
 - Added cross-file tests for observation/claim/source consistency and audit counts.
 
 Next: obtain the remaining IGOD names through reliable public page results, then map each raw membership to the existing candidate registry with distinct parent/unit/ownership/jurisdiction/system relationship types. Do not promote directory categories to legal classifications.
+
+
+## IGOD strict name/alias crosswalk — 24 December 2026
+
+Delivered a 136-row strict crosswalk from raw IGOD directory memberships to the current 67-record entity candidate registry. Matching uses only normalized exact registered aliases, not fuzzy matching. Initial result: zero exact entity-name matches, one alias candidate (historical Principal Revenue Commissioner office), and 135 no-safe-name-match rows. Every row explicitly prohibits automatic merging or legal-form/parent inference. Schema, data-validator checks and tests added.
+
+Next: review the Revenue Commissioner/CLRM historical alias and continue manual primary-source classification of boards, statutory bodies, institutions, portals, offices and missions.
