@@ -15,7 +15,8 @@
       "igod_name_match_status",
       "next_action",
       "nonexistence_inferred",
-      "legal_master_status"
+      "legal_master_status",
+      "profile_page_directly_retrieved"
     ],
     "properties": {
       "queue_id": {
@@ -55,6 +56,7 @@
       "profile_discovery_status": {
         "enum": [
           "profile_found_and_reviewed",
+          "profile_id_resolved_from_category_links",
           "not_yet_located"
         ]
       },
@@ -90,6 +92,12 @@
       },
       "legal_master_status": {
         "const": "not_established_by_igod_profile_discovery"
+      },
+      "profile_page_directly_retrieved": {
+        "type": "boolean"
+      },
+      "profile_id_resolution_method": {
+        "type": "string"
       }
     }
   }
