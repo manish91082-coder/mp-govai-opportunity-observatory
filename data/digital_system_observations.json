@@ -701,6 +701,6 @@
     "evidence_grade": "V1",
     "last_reviewed_at": "2026-12-24",
     "next_verification": "Confirm current app identity/product boundary relative to eHRMS, application/system owner, GAD vs department disciplinary policy authority, designated process owner, department coverage, actual role assignments, approved SOP, record authority, retention, legal hold, data classification and audit controls. Do not collect employee identities, charges, witness/evidence records, confidential case files or decisions.",
-    "notes": "This is a separately named public application path under hrms.mp.gov.in. The common domain does not prove it is an eHRMS module, shares a database or has a unified identity layer. It is an existing capability signal; do not propose another disciplinary case-management system until current owner and coverage are validated. No personnel or case-level records are stored."
+    "notes": "This is a separately named public application path under hrms.mp.gov.in. The common domain does not prove it is an eHRMS module, shares a database or has a unified identity layer. It is an existing capability signal; do not propose another disciplinary case-management system until current owner and coverage are validated. No case IDs, employee names, charges, witness identities, evidence records, personnel, decisions or orders are stored."
   }
 ]
