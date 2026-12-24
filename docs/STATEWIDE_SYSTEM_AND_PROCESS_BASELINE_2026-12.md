@@ -157,3 +157,37 @@ The signed Directorate letter dated 03 Feb 2026 states that 640 officer/employee
 - Obtain current department-wise workforce denominators and role-level process owners for eHRMS adoption, leave, annual property returns and ACR.
 - Distinguish developer, implementer, operator/host, policy owner, process owner and data controller for SARTHAK, MandiBoard Upasthiti, eMANDI, SPARROW and eOffice.
 - No new HRMS, disciplinary case, attendance, leave, APAR or payroll platform is approved; the no-duplicate gate remains in force.
+## CCA Rules 1966 amended: Department Enquiry portal statutory readiness - 24 December 2026
+
+Madhya Pradesh Gazette (Extraordinary) No.62 dated 09 Mar 2026, GAD Notification F 6-2-0002-2026-GAD-3-I, amends the MP Civil Services (Classification, Control and Appeal) Rules, 1966:
+- Rule 14(7): the Inquiring Authority may permit appearance through video conference. This is discretionary, not an automatic right.
+- Rule 30: an order, notice or other process may be served personally, by registered/speed post, or by email to the Government servant's official email ID. These are alternative modes; email is not exclusive.
+- Rule 30A: all procedures relating to departmental inquiry/disciplinary proceedings for Government employees of a particular department/class shall be conducted electronically through a departmental portal.
+
+The Gazette text reviewed does not enumerate covered departments/classes or name a particular portal. The exact original GovtPress PDF has not yet been retrieved; current legal text is recorded from a Gazette archive mirror. A GAD forwarding circular dated 16 Mar 2026 (No. F-6-2/0002/2026) is presently metadata-only because its linked Google Drive preview did not reveal contents. Do not infer detailed implementation directions from its title.
+
+### Existing Department Enquiry System portal
+
+The public portal identifies GAD and other departments as its scope and publishes disciplinary case entry/status, hearing dates, witness/evidence, orders/decisions and pending-case monitoring. Its footer credits CoE MPSEDC. The 2024 Office/User Onboarding Manual describes:
+- one Ministry-level Department Admin per department;
+- one Ministry-level Nodal Officer per department;
+- one or more Disciplinary Authorities per department, created at a department-authorised office level;
+- Charged Official, Investigating/Presenting Officer role families and an Admin-to-Nodal-to-authorised-office onboarding sequence.
+
+The public Nodal Officer roster retrieved 24 Dec 2026 contained 52 displayed rows: 40 appointment-awaited, 11 non-placeholder populated entries and one Test placeholder. It has no page-specific last-updated timestamp. This roster is not a current verified appointment list, a full legal department count, a live active-use audit or a non-compliance finding.
+
+### Twenty-point Rule 30A control baseline
+
+The dedicated dataset is data/department_enquiry_compliance_controls.json. It separates Rule 30A scope/applicability and designated portal per covered class; Department Admin/Nodal/Disciplinary Authority onboarding/delegation; case initiation, charge memo, notice service and proof under Rule 30; written defence/reply and Inquiry/Presenting Officer appointment; hearings, Rule 14(7) discretionary VC permission, witnesses and evidence; inquiry report, human disciplinary decision, final order and service; appeal/review, stage status and ageing; audit trail, retention/legal hold, role access/data governance; and current department/office coverage/end-to-end electronic completeness.
+
+All 20 individual controls remain not_verified and require owner confirmation. Public portal capability descriptions do not certify that all stages are electronic for all covered classes. The first decision is retain existing portal pending assessment; no replacement platform or AI adjudication is approved.
+
+### Next evidence gates
+
+- Retrieve the original GovtPress PDF of Gazette No.62 and its checksum/publication metadata.
+- Retrieve and read the GAD circular dated 16 Mar 2026 and GAD order/designation identifying Rule 30A covered department/classes and portal(s).
+- Validate the 20 controls with authorised GAD/department/system-owner evidence and aggregate-only metrics.
+- Verify Rule 30 service-mode evidence, official-email identity and timestamp retention.
+- Verify Rule 14(7) permission as a human Inquiring Authority decision.
+- Confirm role delegation, operator/host, data controller, official record custodian, retention/legal hold, access controls, audit and security.
+- Do not infer non-compliance from the public roster snapshot; do not collect identities or case records.

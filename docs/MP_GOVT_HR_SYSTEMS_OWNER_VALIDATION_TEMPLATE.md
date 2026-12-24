@@ -79,3 +79,11 @@ The Social Justice Directorate signed letter dated 03 Feb 2026 reports 640 eHRMS
 The separately named Department Enquiry System is publicly documented under hrms.mp.gov.in/s_a_p/DE/ and its footer credits CoE MPSEDC. It describes disciplinary case files, hearings, witnesses/evidence, final decisions/orders and pending-case tracking. Please confirm whether it is a module, companion app or separate application from eHRMS; establish the current legal record custodian, data-controller, retention/legal-hold authority and access boundary. The shared domain does not prove a shared database.
 
 The official CPCT portal reproduces a DoST order stating that MAP_IT projects and mandates were transferred to MPSEDC on 08 Feb 2021; the original signed order is still required. Please distinguish legacy branding from current developer, implementer and operator responsibilities.
+ 
+## Separate statutory validation track: CCA Rules 1966 Rule 30A
+
+The Department Enquiry System/Rule 30A compliance request is maintained separately at docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md and in owner queue SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12. It is not a Government communication and remains not_contacted / draft_not_sent / approved_to_send=false.
+
+Gazette No.62 dated 09 Mar 2026 adds Rule 30A for a particular department/class and permits electronic processing through a departmental portal. Rule 30 supplies alternative personal, registered/speed post or official-email service modes; Rule 14(7) allows discretionary video-conference appearance by permission of the Inquiring Authority. The Gazette text reviewed does not identify covered classes or name this public portal as their formally designated portal. The original GovtPress PDF and the 16 Mar GAD circular attachment remain retrieval gates.
+
+The dedicated 20-control matrix is data/department_enquiry_compliance_controls.json. The HR-system owner request should not conflate eHRMS and the disciplinary enquiry record. The shared hrms.mp.gov.in host does not prove shared product, SSO, database or record authority.

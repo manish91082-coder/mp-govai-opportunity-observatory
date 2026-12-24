@@ -1655,3 +1655,18 @@ Social Justice Directorate letter dated 03 Feb 2026 reports 640 eHRMS registrati
 MAP_IT to MPSEDC transfer: CPCT official portal reproduces DoST order 10-1/2019/41-2 dated 08 Feb 2021 transferring MAP_IT projects, assets and mandates to MPSEDC. Original S&T signed order remains pending. eHRMS Video Manual credits CoE MPSEDC; legacy homepage footer remains MAP_IT. This is an institutional continuity clue, not proof of product policy/data ownership.
 
 Next execution: validate original GAD/S&T orders, product identities, systems of record, record custodians and data-controller/operator roles; use authorised aggregate/role-level evidence only. No Government contact made; owner-validation draft remains unsent.
+## CCA Rule 30A statutory portal compliance readiness - 24 December 2026
+
+Latest accepted data layer includes 132 registered sources, 156 evidence claims, 13 digital-system observations, 11 system-coverage observations, 10 unresolved system relationships, 10 statewide policy controls, 7 system-responsibility rows, 3 owner-validation queue entries and 20 Department Enquiry compliance controls. Sources remain disabled/manual-review-only; no procurement automation is enabled.
+
+Gazette No.62 (Extraordinary) dated 09 Mar 2026, GAD Notification F 6-2-0002-2026-GAD-3-I:
+- Rule 14(7) permits the Inquiring Authority to allow video-conference appearance; discretion remains human.
+- Rule 30 permits personal service, registered/speed post or email to official email ID as alternative modes.
+- Rule 30A requires all departmental inquiry/disciplinary procedures for Government employees of a particular department/class to be conducted electronically through a departmental portal.
+The Gazette text reviewed does not enumerate covered departments/classes or name a specific portal. Original GovtPress PDF retrieval is pending; the legal text is currently recorded from a Gazette archive mirror. GAD forwarding circular dated 16 Mar 2026 is metadata-only because its attached PDF was not readable.
+
+Department Enquiry System is the first existing portal to assess. Its 2024 manual describes one Department Admin and one Nodal Officer per department, and one or more Disciplinary Authorities at department-authorised office levels. Its public Nodal Officer roster on 24 Dec 2026 showed 52 rows: 40 appointment-awaited, 11 non-placeholder populated and one Test placeholder; no page-specific last-updated timestamp. Do not turn this into a legal department denominator, a certified appointment list or a non-compliance claim.
+
+The 20-point statutory/workflow control matrix lives in data/department_enquiry_compliance_controls.json. All 20 controls are owner_confirmation_required=true and verification_status=not_verified. No replacement portal is proposed. Dedicated owner queue: SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12; draft_not_sent, not_contacted, approved_to_send=false. Draft: docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md.
+
+Next execution point: secure the original GovtPress Gazette PDF and readable 16 Mar GAD circular; obtain competent GAD order identifying covered departments/classes and portal designation; test the existing portal's end-to-end digital stages, Rule 30 service proof, Rule 14(7) VC permission, role onboarding, official record custody, retention/legal-hold, operator and data controller with authorised role-level/aggregate evidence. No employee/case data, no contact, no legal action, no new software procurement.

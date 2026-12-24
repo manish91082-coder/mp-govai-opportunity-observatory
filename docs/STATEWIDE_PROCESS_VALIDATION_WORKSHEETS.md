@@ -335,3 +335,11 @@ The public Department Enquiry System portal describes an internal disciplinary-e
 The same hrms.mp.gov.in host as eHRMS is not proof of the same product, SSO, database or record authority. Before any workflow proposal, validate product IDs, interfaces, department/role coverage, legal custodian, data controller, retention and legal-hold duties. No new disciplinary case-management application is proposed.
 
 The 03 Feb 2026 Social Justice Directorate letter reports 640 eHRMS registrations across 52 districts and one FY2025-26 annual property-return upload from Panna by that date. The workforce denominator and active-use period are not reported. Do not extrapolate, and do not treat the property-return figure as an ACR filing count.
+ 
+## CCA Rule 30A: electronic Department Enquiry statutory-control matrix - 24 December 2026
+
+Gazette No.62 dated 09 Mar 2026 adds Rule 30A to the MP Civil Services (CCA) Rules, 1966: all departmental inquiry/disciplinary procedures for Government employees of a particular department/class must be conducted electronically through a departmental portal. Rule 30 sets alternative service modes (personal, registered/speed post or official email ID); Rule 14(7) permits the Inquiring Authority to allow video-conference appearance. The Gazette text reviewed does not enumerate covered classes or identify this portal by name.
+
+A public Department Enquiry System exists and its 2024 manual defines Department Admin/Nodal/Disciplinary Authority role topology. Its roster retrieved 24 Dec 2026 has 52 rows, 40 appointment-awaited, 11 non-placeholder entries and one Test placeholder; no page-specific update date. Treat this as a role-readiness signal, not proof of appointments, covered-class count, active use or non-compliance.
+
+The 20-point compliance matrix is stored in data/department_enquiry_compliance_controls.json. All controls remain not_verified and owner_confirmation_required. The dedicated owner-validation draft is docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md and queue ID SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12; no contact has been made and approval to send is false. No new portal is proposed before the existing portal is assessed against the statutory and owner-confirmed end-to-end workflow.
