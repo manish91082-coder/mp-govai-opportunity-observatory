@@ -547,3 +547,11 @@ This changes the research baseline: state-level eOffice implementation is no lon
 ## Final CI acceptance — 24 December 2026
 - Corrected IGOD parent candidate validation to use the department-selector candidate registry rather than the separate entity registry.
 - GitHub Actions run #200 passed: 110 registered sources, 167 tests, both JavaScript syntax checks.
+
+
+## IGOD profile-link expansion — 24 December 2026
+- Resolved 14 additional department organization IDs from category-link paths and captured 71 child directory entries.
+- Added 71 relationship candidates; total directory-only relationship dataset is now 75 rows including the PRD pilot.
+- Distinguished one directly reviewed profile, 14 link-resolved profiles and 41 not-yet-located profiles.
+- Eight child records remain detail-only; no global membership inflation or legal entity promotion.
+- Added validator/test coverage for provenance and direct-retrieval status.
