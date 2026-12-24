@@ -839,3 +839,11 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - 14 directory-named portal/platform/registry leads captured separately.
 - Exact-name comparison against 7 digital-system observations and 8 coverage observations found no matches.
 - Internal workforce use, intended audience, owner, deployment and capabilities remain unverified. No opportunity promotion.
+
+
+## CI acceptance — 24 Dec 2026
+
+- GitHub Actions #259: **SUCCESS**.
+- Sources validated: 110; automated tests: **176 PASS**.
+- JavaScript syntax: app.js PASS, data.js PASS.
+- Fourteen portal/platform candidates are registered as discovery leads only; no internal-workforce or deployment claim.
