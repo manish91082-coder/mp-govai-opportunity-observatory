@@ -59,5 +59,16 @@
     "interpretation": "Dated judicial description of the Business (Allocation) Rules at the time of the order; the 47-row Schedule is not reproduced and this is not the current Dec 2026 master count.",
     "can_be_used_as_master_department_count": false,
     "evidence_id": "CLM-MPHC-47-SECRETARIAT-DEPARTMENTS-2025-05-20"
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPARTMENTS-54-20261224",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "observed_value": 54,
+    "unit": "directory search results",
+    "as_of_date": "2026-12-24",
+    "source_page_last_update": "2026-12-24",
+    "interpretation": "IGOD department-directory result count; directory taxonomy only",
+    "can_be_used_as_master_department_count": false,
+    "evidence_id": "CLM-IGOD-MP-DEPARTMENTS-54-20261224"
   }
 ]
