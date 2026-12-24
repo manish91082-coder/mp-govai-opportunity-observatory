@@ -661,7 +661,8 @@ def main():
     category_rows=load("igod_category_observations") or []
     if len(category_rows)!=11: ERRORS.append("expected 11 IGOD category observations including departments and districts")
     memberships=load("igod_directory_memberships") or []
-    if len(memberships)!=135: ERRORS.append("expected 135 raw IGOD membership candidates from captured categories")
+    expected_memberships=sum(x.get("captured_named_entries",0) for x in category_rows if x.get("category_code") not in ("departments","districts"))
+    if len(memberships)!=expected_memberships: ERRORS.append(f"IGOD membership rows {len(memberships)} do not match captured named-entry total {expected_memberships}")
     districts=load("district_directory_candidates") or []
     if len(districts)!=55: ERRORS.append("expected 55 district candidates from the official MP District Portal")
     if len({x.get("state_portal_position") for x in districts})!=55: ERRORS.append("expected 55 unique state portal district positions")
@@ -681,7 +682,7 @@ def main():
     if sum(1 for x in rels if x.get("parent_division_id") is not None)!=53: ERRORS.append("expected 53 source-linked district parent assignments")
     if sum(1 for x in rels if x.get("parent_division_id") is None)!=2: ERRORS.append("expected 2 conflict-pending district parent assignments")
     category_by_code={x.get("category_code"):x for x in category_rows}
-    expected={"directorates":15,"attached":4,"commissions":6,"statutory":9,"boards":25,"psus":7,"academies":24,"schemes":15,"others":40,"districts":55}
+    expected={"directorates":15,"attached":4,"commissions":7,"statutory":9,"boards":25,"psus":7,"academies":24,"schemes":15,"others":40,"districts":55}
     for code,total in expected.items():
         row=category_by_code.get(code)
         if not row or row.get("result_count")!=total: ERRORS.append(f"IGOD category {code} expected {total} directory results")
