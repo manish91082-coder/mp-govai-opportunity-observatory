@@ -798,3 +798,12 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - JavaScript syntax checks: both app.js and data.js PASS.
 - Includes the IGOD department-detail relationship pilot and 56-candidate profile discovery queue.
 - Parent candidate validation intentionally references `data/departments.json`; no legal entity promotion is required for a directory parent candidate.
+
+
+## IGOD profile-link expansion — 24 Dec 2026
+
+- 14 additional IDs resolved from department-linked category URLs; 71 child names recorded.
+- Added 71 directory-only relationship records; total: 75 including PRD's original four.
+- 67 edges reuse existing raw membership IDs; 8 profile-detail-only children remain outside the global membership count.
+- Profile queue: 1 direct, 14 link-resolved, 41 not yet located.
+- Two unmatched headings (Bio Diversity/Bio Technology and Housing/Environment) remain unmapped rather than forced.
