@@ -472,13 +472,13 @@
     "effective_to": null,
     "verification_status": "officially_reported",
     "record_status": "canonical_candidate",
-    "classification_status": "schedule_heading_observed; full_current_GAD_reconciliation_pending",
+    "classification_status": "2024_schedule_heading_observed; 2026_rename_notification_pending",
     "evidence_ids": [
       "CLM-GAD-ALLOCATION-20240926-279-INDEX"
     ],
     "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Legal department Schedule heading observed in Gazette No.279 dated 2024-09-26; first-page image only, full current GAD Schedule and office hierarchy pending."
+    "notes": "Legal department Schedule heading 'Animal Husbandry and Dairy Department' observed in Gazette No.279 dated 26 Sep 2024. A 17 Mar 2026 cabinet-approved rename to Cow Husbandry and Animal Husbandry Department is separately reported, but the formal GAD/Gazette notification and commencement clause have not been retrieved. Do not collapse the 2024 Schedule heading and 2026 proposed canonical name until the original notification is verified."
   },
   {
     "entity_id": "MP-DEPT-ENERGY",
