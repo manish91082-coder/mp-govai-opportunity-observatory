@@ -26,6 +26,15 @@ class IGODChildMembershipReconciliationTests(unittest.TestCase):
         self.assertTrue(all(x["automatic_merge"] is False for x in subset))
         self.assertTrue(all(x["legal_entity_identity_inferred"] is False for x in subset))
 
+
+    def test_biodiversity_unmapped_parent_child_reuses_existing_raw_membership(self):
+        rows = load("igod_relationship_membership_reconciliation")
+        row = next(x for x in rows if x["relationship_id"] == "IGOD-REL-799-OTHERS-001")
+        self.assertEqual(row["linked_membership_id"], "IGOD-MP-OTHERS-018")
+        self.assertIsNone(row["candidate_membership_id"])
+        self.assertFalse(row["automatic_merge"])
+        self.assertFalse(row["legal_entity_identity_inferred"])
+
     def test_one_suffix_variant_candidate_is_not_auto_linked(self):
         rows = load("igod_relationship_membership_reconciliation")
         candidates = [x for x in rows if x["resolution_status"] == "single_suffix_variant_candidate_pending_manual_review"]
