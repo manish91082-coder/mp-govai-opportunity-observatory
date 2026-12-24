@@ -382,5 +382,31 @@
     "last_reviewed_at": "2026-12-24",
     "next_review_at": null,
     "notes": "Historical departmental-head office component expressly named in the 27 Oct 2025 Revenue Department order F-3-3/2022/सात/4. This does not imply every function/post was extinguished; Annexures 2 and 3 were not obtained."
+  },
+  {
+    "entity_id": "MP-DEPT-MSME",
+    "name": "Micro, Small and Medium Enterprises Department",
+    "name_hi": "सूक्ष्म, लघु और मध्यम उद्यम विभाग",
+    "name_en": "Micro, Small and Medium Enterprises Department",
+    "aliases": [
+      "MSME Department"
+    ],
+    "entity_type": "department",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Government department",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "canonical_candidate",
+    "classification_status": "schedule_heading_observed_full_current_GAD_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20240322-110-INDEX"
+    ],
+    "last_reviewed_at": "2026-12-24",
+    "next_review_at": "2027-01-23",
+    "notes": "Schedule heading Six—Micro, Small and Medium Enterprises Department is visible on Gazette No.110 page 219. The Schedule inserts policy serial 14 for State assistance to startup/incubation centres, their promotion and related infrastructure development/management. Keep as canonical candidate until the full current GAD Schedule and office hierarchy are reconciled."
   }
 ]

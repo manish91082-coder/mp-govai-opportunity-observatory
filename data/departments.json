@@ -1097,15 +1097,16 @@
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 50,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "schedule_heading_observed_full_current_GAD_reconciliation_pending",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20240322-110-INDEX"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.110 page 219 adds Schedule policy subject serial 14 for state assistance to startup/incubation centres, their promotion and related infrastructure development/management. This confirms the legal Schedule function, not any current scheme, eligibility, delivery process or branch/system capability."
   },
   {
     "entity_id": "MP-DEPT-ENVIRONMENT",

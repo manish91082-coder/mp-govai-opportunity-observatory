@@ -101,6 +101,49 @@
     "notes": "The first term of the deleted old Rule 2/Schedule entry is a low-confidence scan transcription and must not be normalized from this image alone. The visible PHFW-to-PHME replacement is clear and corroborated by the official 2023-24 PHME report. Gazette page 59 is not a complete notification; original GovtPress PDF, reference normalization, continuation and commencement remain pending. The third-party circular index date 13 Feb and Gazette/report date 12 Feb are not treated as two legal events."
   },
   {
+    "amendment_id": "MP-GAD-BA-RULES-NO110-2024-03-22",
+    "gazette_number": "110",
+    "gazette_date": "2024-03-22",
+    "notification_number": "GAD-2-0001-2024-GAD-1-01-(GAD)",
+    "article_basis": "Article 166(2) and (3)",
+    "department_entity_id": "MP-DEPT-MSME",
+    "schedule_heading_hi": "छठ-सूक्ष्म, लघु और मध्यम उद्यम विभाग",
+    "schedule_heading_en": "Six—Micro, Small and Medium Enterprises Department",
+    "section_changes": [
+      {
+        "section_path": "Schedule / Six—MSME Department / (अ) policy matters within the department",
+        "operation": "insert_after_existing_serial_13",
+        "prior_serial": "13",
+        "deletions": [],
+        "insertions": [
+          {
+            "serial": "14",
+            "entry_hi": "स्टार्टअप एवं इन्क्यूबेशन सेंटर को राज्य सहायता, उनका संवर्धन और उससे संबंधित अधोसंरचना विकास एवं प्रबंधन",
+            "entry_en": "State assistance to startup and incubation centres, their promotion, and related infrastructure development and management"
+          }
+        ]
+      }
+    ],
+    "effect_classification": "additional_startup_and_incubation_support_policy_function_allocated_to_msme_department",
+    "no_department_creation_or_abolition_inferred": true,
+    "commencement_clause_status": "No express commencement clause visible on the observed Gazette page",
+    "legal_effective_from": null,
+    "source_id": "SRC-GAD-ALLOCATION-20240322-110",
+    "claim_id": "CLM-GAD-ALLOCATION-20240322-110-INDEX",
+    "page_image_retrieved": true,
+    "gazette_page_numbers_observed": [
+      219
+    ],
+    "complete_operative_text_visible_on_observed_page": true,
+    "complete_document_extent_verified": false,
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false,
+    "sha256": null,
+    "evidence_grade": "S",
+    "verification_status": "operative_serial_14_transcribed_from_signed_gazette_page_original_pdf_hash_and_effective_date_pending",
+    "notes": "Adds Schedule policy subject serial 14. It does not define current startup/incubator assistance schemes, eligibility, operating process, budget or branch ownership. Page 219 contains the operative amendment, Article 348(3) publication paragraph and Under Secretary signature; original PDF bytes/hash remain pending."
+  },
+  {
     "amendment_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
     "gazette_number": "157",
     "gazette_date": "2025-06-19",

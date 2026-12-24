@@ -32,11 +32,19 @@
     {
       "date": "2024-03-22",
       "number": "110",
-      "subject": "Business (Allocation) Rules amendment",
-      "text_status": "third_party_index_metadata_only; embedded PDF content not retrieved; original Gazette/GAD text and Schedule effects pending",
+      "subject": "MSME Department Schedule adds policy responsibility for state assistance and promotion of startup/incubation centres and related infrastructure",
+      "text_status": "Gazette page 219 image read; complete operative text and signature visible; original Government Press PDF bytes/checksum and express commencement date pending",
       "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-22-03-2024",
       "source_id": "SRC-GAD-ALLOCATION-20240322-110",
-      "claim_id": "CLM-GAD-ALLOCATION-20240322-110-INDEX"
+      "claim_id": "CLM-GAD-ALLOCATION-20240322-110-INDEX",
+      "notification_number": "GAD-2-0001-2024-GAD-1-01-(GAD)",
+      "page_image_retrieved": true,
+      "page_image_preview_url": "https://drive.google.com/drive-viewer/AKGpihYV3S-zEHjGeJT8b1pJEByNHp4j-VNWwtdoecfpyAeh4tZAgHXnnEvORvLi_PToUpR7HKIAoQZ8NDIQEAVmZKyAAs9PO1PqDlOifQ=s1600-rw-v1",
+      "gazette_page_numbers_observed": [
+        219
+      ],
+      "complete_operative_text_visible_on_observed_page": true,
+      "original_govtpress_pdf_retrieved": false
     },
     {
       "date": "2024-07-10",

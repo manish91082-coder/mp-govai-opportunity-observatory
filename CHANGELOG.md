@@ -1,3 +1,9 @@
+## 3.8 — 24 December 2026
+- Read Gazette No.110 page 219 and transcribed Schedule serial 14 under MSME Department: State assistance to startup/incubation centres, promotion and related infrastructure development/management.
+- Added the MSME department entity candidate and linked the department/source/claim records.
+- Kept current scheme, eligibility, branch ownership, approval/delegation, budget, portal, actual workflow, baseline and gap unverified. No benefits or procurement claim is made.
+- Original Government Press PDF/hash and exact legal effective date remain pending.
+
 ## 3.7 — 24 December 2026
 - Read Gazette No.30 page 59 image: Rule 2 and Schedule PHFW-to-PHME replacement.
 - Corrected earlier classification that treated No.30 and PHME merger reference as separate legal changes. They are now linked as one strongly correlated underlying GAD instrument.
