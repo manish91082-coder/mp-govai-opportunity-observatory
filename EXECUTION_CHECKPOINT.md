@@ -620,3 +620,16 @@ Run the manual intake workflow with a genuinely public official tender notice af
 - It excludes private/bidder credentials, non-public bid material, CAPTCHA/session bypass and all write/approval/bid-submission actions.
 - **Not sent:** the template is a project artifact only; it is not a request, approval or access grant.
 - The next external dependency is an authorised source-owner response. Keep all procurement sources disabled until then.
+
+
+## Final handoff checkpoint — 24 Dec 2026
+
+- Accepted repo checkpoint: `f3a3df75716393593e2f4456a9b6d0c631bfb775`.
+- CI Run #130: SUCCESS (data validation, 124 automated tests, JavaScript syntax checks).
+- Public procurement source-owner access-request template prepared but not sent.
+- Manual tender intake CLI and read-only cloud workflow are implemented and tested; no actual public tender notice has yet been processed, and canonical tender dataset is empty.
+- MP Tenders/CPPP/GeM remain disabled for unattended monitoring; no documented automated read permission/API/export currently established.
+- User-facing Mini-DPR composer is deterministic, source-linked and draft-only; no LLM or AI provider connected.
+- Full project scope and next handoff are in `docs/PRODUCT_CHARTER.md`, `docs/OPERATIONAL_AUTOMATION_INTELLIGENCE.md`, `docs/TECHNOLOGY_TENDER_INTELLIGENCE.md`, `docs/AI_WORKBENCH_AND_DASHBOARD.md`, `docs/MINI_DPR_STUDIO.md` and `docs/CONTINUITY_AUDIT_2026-12-24.md`.
+
+Next: obtain a permitted public tender feed/API/export or written access conditions; manually trial the intake workflow with a real official notice; continue full MP entity and process discovery in parallel.

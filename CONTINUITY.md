@@ -1235,3 +1235,33 @@ Latest accepted code/workflow checkpoint before this documentation addendum: mai
 A source-owner request template is now stored at `docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md`. It asks MP Tenders/NIC, CPPP/GePNIC and GeM source owners for a documented public read-only API/feed/export or written, limited metadata access permission. It explicitly excludes bidder accounts, restricted bid material, CAPTCHA/session bypass, bid submission and write capabilities.
 
 The request template is **not sent** and no permission has been obtained. The user/authorised sender must review and route it through the relevant official portal/helpdesk channel. Automated source monitoring remains disabled until an official response or documented published permission is received.
+
+
+## Final handoff — 24 December 2026 (Run #130)
+
+**Latest accepted checkpoint:** `f3a3df75716393593e2f4456a9b6d0c631bfb775`  
+**CI:** [Run #130 — SUCCESS](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions/runs/51563166937). Dataset validation, 124 automated tests and JavaScript syntax checks passed.
+
+### Goal continuity
+The product remains the dual-engine MP Government Opportunity Observatory:
+1. Operational Automation Intelligence across all eligible MP departments, HODs, directorates, subordinate/field offices, nigams, boards, corporations, PSUs, authorities, commissions, missions and societies.
+2. Technology Tender Intelligence by issuing department/organisation for IT, AI, automation, software and technology-bearing public procurement.
+3. Interactive research/AI workbench, evidence and review centre, and source-linked Concept Note / Mini-DPR Studio.
+
+### Implemented vs outstanding
+- Tender taxonomy/classifier and filterable tender UI: implemented.
+- 18 cross-department/sector discovery hypotheses and 9 process-surface observations: implemented as research-only, not validated gaps.
+- Mini-DPR composer: implemented, deterministic and source-linked; not AI-generated or formally approved.
+- Manual tender intake CLI and read-only GitHub Actions workflow: implemented and CI-tested. Uses committed files under `intake/inbox/`; outputs candidate/review/summary artifacts for seven days; does not publish to dashboard.
+- Procurement source access audit and source-owner access-request template: committed. The request template is **not sent**.
+- Actual tender records: 0. No real tender notice has yet been manually processed through the workflow.
+- Automated source monitoring: not enabled; MP Tenders, CPPP and GeM remain manual-review-only and disabled.
+- AI provider/RAG/backend, daily tender crawler, hosted public deployment and government integration: not implemented/verified.
+- Raw full transcripts of the original threads “MP Govt Automation 1” and “2” were not found in the accessible Library; this handoff is based on the available v0.1–v0.5 continuity artifacts, conversation context and repository audit, not a verbatim read of every message.
+
+### Exact next execution point
+1. Use the source-owner request template after human review to seek an official read-only API/export/feed or written limited-access permission from the portal owners.
+2. When a public tender notice is manually reviewed, place its CSV/JSON metadata under `intake/inbox/`, run **Actions → Manual Tender Candidate Intake**, and inspect the generated artifacts.
+3. Publish a candidate into `data/tenders.json` only through a separately reviewed evidence/entity/lifecycle validation change.
+4. Continue Phase 1 legal entity registry reconciliation and expand process-level operational coverage; do not replace that work with generic use-case lists.
+5. Add AI backend only after provider, hosting, cost/privacy controls and evaluation plan are approved; no browser-embedded secrets.

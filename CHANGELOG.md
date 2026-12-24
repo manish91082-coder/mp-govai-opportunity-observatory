@@ -1,3 +1,8 @@
+## 4.16 — 24 December 2026
+- Synced README, CONTINUITY, PROJECT_PLAN and EXECUTION_CHECKPOINT to latest accepted Run #130 state.
+- Clarified that the formal source-owner access request is prepared but not sent, that no real tender record has yet been imported, and that no daily crawler/AI provider/deployment is active.
+- Preserved exact next execution point and dual-engine project goal for future continuity.
+
 ## 4.15 — 24 December 2026
 - Added a source-owner permission request template for MP Tenders, CPPP/GePNIC and GeM, requesting only read-only public metadata access/feed/export and documenting strict no-bypass/no-write boundaries.
 - Added the template to the documentation index and continuity/project handoff.

@@ -439,3 +439,13 @@ The CPPP June 2025 newsletter reports GeM bids are also surfaced on CPPP, which 
 ## Source-owner permission request
 
 Use `docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md` to request a supported public read-only API/feed/export or written permission from MP Tenders/NIC, CPPP/GePNIC and GeM. The template is not sent and does not imply permission. A human-authorised project representative must review/send it through the official channel and record the response and conditions in the source assessment registry. Do not activate a crawler until permission and robots/terms gates are satisfied.
+
+
+## Final execution handoff — 24 December 2026
+
+Latest accepted CI checkpoint is Run #130 SUCCESS on the tender-source access-request template commit. The request template is ready for human review but has not been sent. No source permission has been obtained. Next:
+1. Send the appropriate request through official source-owner channels after review.
+2. Run the manual cloud intake with an actual publicly viewable tender notice.
+3. Keep candidate/review/published lifecycle separate; no unreviewed candidate enters the canonical dataset.
+4. Continue all-MP entity and process discovery in parallel.
+5. Implement the AI analyst only after an approved provider/hosting/privacy/evaluation choice.
