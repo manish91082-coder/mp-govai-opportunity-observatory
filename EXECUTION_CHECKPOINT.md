@@ -815,3 +815,13 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Linked child counts: 1 and 6 respectively. Root profile pages were not directly retrieved.
 - Housing and Environment has two selector hypotheses but no canonical mapping. Both records remain unassigned.
 - Separate data file, evidence claim, JSON Schema, validator guard and regression tests added.
+
+
+## Latest CI acceptance — 24 Dec 2026
+
+- Run #236: **SUCCESS** — 110 registered sources validated.
+- Tests: **170 PASS**.
+- JS syntax checks: app.js PASS, data.js PASS.
+- Dataset includes 15 profile observations (1 direct, 14 link-resolved), 75 directory-only relationships and two separately tracked unmatched IGOD department headings.
+- Profile discovery queue: 1 direct, 14 link-resolved, 41 not yet located.
+- No legal parentage or current GAD department total inferred.
