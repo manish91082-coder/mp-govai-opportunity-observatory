@@ -192,7 +192,39 @@
         </article>
       </section>
       <section id="view-evidence" class="view"><div class="section-head"><div><div class="eyebrow">SOURCE TRACEABILITY</div><h3>Evidence centre</h3><p>Every material claim must map to an attributable source and review date.</p></div></div><div class="table-panel table-wrap"><table><thead><tr><th>Claim ID</th><th>Claim</th><th>Grade</th><th>Retrieved</th><th>Source</th></tr></thead><tbody id="evidence-table"></tbody></table></div></section>
-      <section id="view-studio" class="view"><div class="section-head"><div><div class="eyebrow">EXECUTIVE DEMO & DPR STUDIO</div><h3>Concept Note / Mini-DPR Studio</h3><p>Source-linked draft generation will unlock after entity, process and opportunity records are verified.</p></div></div><div class="studio-box"><article class="panel"><h3>Draft generation gates</h3><ol class="steps"><li>Verified department/entity and mandate.</li><li>Current-state process and system inventory.</li><li>Evidence-backed gap and alternative options.</li><li>Security, legal and procurement route review.</li><li>Cost, KPI baseline and human approval points.</li><li>Source-linked draft with unknowns clearly marked.</li></ol><p id="studio-note" class="panel-sub"></p></article><div class="demo-box"><h3>Illustrative workflow narration</h3><p class="panel-sub">यह synthetic demonstration है, live government system नहीं।</p><div class="toolbar"><button id="voice-play" class="btn primary">▶ Demo सुनें</button><button id="voice-stop" class="btn">Stop</button></div><p id="voice-status" class="panel-sub" aria-live="polite"></p><h4 id="transcript-heading">डेमो ट्रांसक्रिप्ट</h4><div class="transcript" id="demo-transcript">Demo शुरू करने पर हिंदी या अंग्रेज़ी transcript यहाँ दिखेगा।</div></div></div></section>
+      <section id="view-studio" class="view">
+        <div class="section-head"><div><div class="eyebrow">EXECUTIVE DEMO & DPR STUDIO</div><h3>Concept Note / Mini-DPR Studio</h3><p>Evidence-grounded structured draft builder. The public dashboard has no connected AI provider or secure backend; this version composes drafts from existing source-linked research records and preserves unknowns.</p></div></div>
+        <div class="studio-box">
+          <article class="panel">
+            <h3>Source-linked draft composer</h3>
+            <p class="panel-sub">एक research hypothesis चुनें। Draft में unverified स्थिति, existing system, validation data, human control और source references बने रहेंगे।</p>
+            <label for="dpr-hypothesis">Department / workflow hypothesis</label>
+            <select id="dpr-hypothesis" class="select" style="width:100%;margin:8px 0 12px"></select>
+            <label for="dpr-format">Draft type</label>
+            <select id="dpr-format" class="select" style="width:100%;margin:8px 0 12px"><option value="concept_note">Concept Note</option><option value="mini_dpr">Mini-DPR (preliminary draft)</option></select>
+            <div class="toolbar">
+              <button id="dpr-generate" class="btn primary">Generate structured draft</button>
+              <button id="dpr-print" class="btn" disabled>Print / Save PDF</button>
+              <button id="dpr-download" class="btn" disabled>Download Markdown</button>
+            </div>
+            <p id="dpr-status" class="panel-sub" aria-live="polite"></p>
+            <p id="studio-note" class="panel-sub"></p>
+            <div id="dpr-output-panel" class="hidden">
+              <h4>Generated draft preview</h4>
+              <pre id="dpr-output" class="transcript" style="white-space:pre-wrap;max-height:680px;overflow:auto"></pre>
+            </div>
+            <hr>
+            <h4>Governance / generation gates</h4>
+            <ol class="steps"><li>Department/entity and function source.</li><li>Current-state process and system validation.</li><li>Evidence-backed problem and non-duplication review.</li><li>Security, legal and procurement review.</li><li>Cost and KPI baselines measured, not guessed.</li><li>Human officer review before any formal submission.</li></ol>
+          </article>
+          <div class="demo-box">
+            <h3>Illustrative workflow narration</h3><p class="panel-sub">यह synthetic demonstration है, live government system नहीं।</p>
+            <div class="toolbar"><button id="voice-play" class="btn primary">▶ Demo सुनें</button><button id="voice-stop" class="btn">Stop</button></div>
+            <p id="voice-status" class="panel-sub" aria-live="polite"></p><h4 id="transcript-heading">डेमो ट्रांसक्रिप्ट</h4>
+            <div class="transcript" id="demo-transcript">Demo शुरू करने पर हिंदी या अंग्रेज़ी transcript यहाँ दिखेगा।</div>
+          </div>
+        </div>
+      </section>
     </div>
     <footer class="footer">Independent research prototype • No government endorsement • No live government integration • Data shown only after evidence review</footer>
   </main>

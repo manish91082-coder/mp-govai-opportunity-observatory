@@ -1,6 +1,6 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
-  const state = { tab: "overview", lang: "hi", query: "", tenderQuery: "", opportunityQuery: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
+  const state = { tab: "overview", lang: "hi", query: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -11,7 +11,7 @@
     voice: "डेमो सुनें", voiceStop: "रोकें", transcript: "डेमो ट्रांसक्रिप्ट", lastRun: "अंतिम स्रोत जाँच",
     evidenceGrade: "साक्ष्य स्तर", source: "स्रोत", status: "स्थिति", name: "नाम", type: "प्रकार",
     title: "शीर्षक", department: "विभाग", date: "तिथि", details: "विवरण", all: "सभी",
-    proposalNote: "यह स्टूडियो सत्यापित डेटा आने के बाद स्रोत-आधारित ड्राफ्ट बनाएगा। अभी केवल संरचना उपलब्ध है।",
+    proposalNote: "यह structured, source-linked draft builder है। इसमें चुनी गई research hypothesis साफ तौर पर unverified रहेगी; dashboard में अभी कोई AI provider/backend जुड़ा नहीं है।",
     scope: "वर्तमान दायरा: विभागों के आंतरिक प्रशासनिक और कर्मचारी कार्यप्रवाह। नागरिक सेवाएँ शामिल नहीं हैं।"
   };
   const en = {
@@ -24,7 +24,7 @@
     voice: "Play demo narration", voiceStop: "Stop", transcript: "Demo transcript", lastRun: "Last source check",
     evidenceGrade: "Evidence grade", source: "Source", status: "Status", name: "Name", type: "Type",
     title: "Title", department: "Department", date: "Date", details: "Details", all: "All",
-    proposalNote: "This studio will generate source-linked drafts after verified data is available. Structure only at this stage.",
+    proposalNote: "This is a structured, source-linked draft builder. Selected research hypotheses remain explicitly unverified; no AI provider/backend is connected to the dashboard yet.",
     scope: "Current scope: internal administrative and employee workflows. Citizen services are excluded."
   };
   const t = (key) => (state.lang === "hi" ? hi : en)[key] || key;
@@ -453,6 +453,177 @@
     $("#evidence-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.claim_id)}</td><td>${esc(x.claim_text)}</td><td>${esc(x.evidence_grade || "U")}</td><td>${esc(x.retrieved_at || "")}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
   }
 
+
+  function collectDprRecords() {
+    const entities = new Map([...arr("departments"), ...arr("entities")].map(x => [x.entity_id, x]));
+    const districts = new Map(arr("district_directory_candidates").map(x => [x.district_candidate_id, x]));
+    const out = [];
+    arr("opportunity_hypotheses").forEach(x => {
+      const district = districts.get(x.district_candidate_id);
+      out.push({
+        id:x.hypothesis_id, title:x.title, scope:x.entity_scope || district?.name_en || "Indore district candidate",
+        functionText:x.problem_hypothesis || "", evidenceBasis:x.evidence_basis || "",
+        currentSystem:x.current_system_capability || "Not obtained",
+        options:(x.solution_options || []).map(v => typeof v === "string" ? v : (v.class || "Option") + ": " + (v.approach || "")),
+        firstTest:x.preferred_first_test || "", nextAction:x.notes || "",
+        human:x.human_control || "", prohibited:[], dataNeeds:x.data_requirements || [],
+        metrics:x.candidate_metrics || [], rejection:x.rejection_conditions || [],
+        claimIds:x.evidence_ids || [], sourceIds:x.source_ids || [],
+        status:x.status || "discovery_hypothesis_only", gapConfirmed:x.workflow_gap_confirmed === true,
+        evidenceGrade:x.evidence_grade || "Not graded"
+      });
+    });
+    arr("department_workflow_hypotheses").forEach(x => {
+      const entity = entities.get(x.department_entity_id);
+      out.push({
+        id:x.hypothesis_id, title:x.candidate_workflow_title || x.official_function_en || x.hypothesis_id,
+        scope:entity ? (entity.name_hi || entity.name) : (x.department_entity_id || "Department unresolved"),
+        functionText:x.official_function_en || "", evidenceBasis:x.evidence_scope || "",
+        currentSystem:x.current_system_and_eoffice_capability || x.existing_process_workflow_state || "Not obtained",
+        options:x.candidate_ai_support || [], firstTest:x.next_research_action || "",
+        nextAction:x.next_research_action || "", human:x.human_decision_requirements || "",
+        prohibited:x.prohibited_ai_actions || [], dataNeeds:x.data_requirements_for_validation || [],
+        metrics:x.candidate_metrics || [], rejection:x.rejection_conditions || [],
+        claimIds:x.claim_ids || [], sourceIds:x.source_ids || [],
+        status:x.status || "discovery_hypothesis_only", gapConfirmed:x.workflow_gap_confirmed === true,
+        evidenceGrade:x.evidence_grade || "Not graded"
+      });
+    });
+    arr("msme_workflow_hypotheses").forEach(x => {
+      const entity = entities.get(x.department_entity_id);
+      out.push({
+        id:x.hypothesis_id, title:x.candidate_workflow_title || x.official_function_en || x.hypothesis_id,
+        scope:entity ? (entity.name_hi || entity.name) : (x.department_entity_id || "MSME Department"),
+        functionText:x.official_function_en || "", evidenceBasis:x.evidence_scope || "",
+        currentSystem:x.current_system_and_eoffice_capability || x.existing_process_workflow_state || "Not obtained",
+        options:x.candidate_ai_support || [], firstTest:x.next_research_action || "",
+        nextAction:x.next_research_action || "", human:x.human_decision_requirements || "",
+        prohibited:x.prohibited_ai_actions || [], dataNeeds:x.data_requirements_for_validation || [],
+        metrics:x.candidate_metrics || [], rejection:x.rejection_conditions || [],
+        claimIds:x.claim_ids || [], sourceIds:x.source_ids || [],
+        status:x.status || "discovery_hypothesis_only", gapConfirmed:x.workflow_gap_confirmed === true,
+        evidenceGrade:x.evidence_grade || "Not graded"
+      });
+    });
+    arr("statewide_legal_workflow_hypotheses").forEach(x => {
+      out.push({
+        id:x.hypothesis_id, title:x.title, scope:"Statewide cross-department (" + (x.affected_department_ids || []).length + " Schedule department references)",
+        functionText:x.legal_trigger || "", evidenceBasis:x.legal_trigger || "",
+        currentSystem:x.current_process_workflow_state || "Not obtained",
+        options:x.candidate_ai_support || [], firstTest:x.next_research_action || "",
+        nextAction:x.next_research_action || "", human:x.human_decision_requirements || "",
+        prohibited:x.forbidden_ai_actions || [], dataNeeds:x.data_requirements_for_validation || [],
+        metrics:x.candidate_metrics || [], rejection:x.rejection_conditions || [],
+        claimIds:x.legal_basis_claim_ids || [], sourceIds:x.legal_basis_source_ids || [],
+        status:x.status || "discovery_hypothesis_only", gapConfirmed:x.workflow_gap_confirmed === true,
+        evidenceGrade:"Not graded"
+      });
+    });
+    return out;
+  }
+
+  function renderDprStudio() {
+    const records = collectDprRecords();
+    const select = $("#dpr-hypothesis");
+    const prior = select.value || "";
+    select.innerHTML = records.map(x => "<option value=\"" + esc(x.id) + "\">" + esc(x.scope + " · " + x.title) + "</option>").join("");
+    if (records.some(x => x.id === prior)) select.value = prior;
+    $("#dpr-format").value = state.dprFormat;
+    $("#studio-note").textContent = t("proposalNote");
+  }
+
+  function buildDprMarkdown(record, format) {
+    const claims = new Map(arr("evidence_claims").map(x => [x.claim_id, x]));
+    const sources = new Map(arr("sources").map(x => [x.source_id, x]));
+    const today = new Date().toISOString().slice(0,10);
+    const isMini = format === "mini_dpr";
+    const lines = [];
+    const section = (heading, value) => { lines.push("## " + heading, value || "Not obtained / Data required.", ""); };
+    const bullets = values => (values && values.length) ? values.map(x => "- " + x).join("\\n") : "- Not recorded; validation required.";
+    lines.push("# " + (isMini ? "Preliminary Mini-DPR (Research Draft)" : "Concept Note (Research Draft)"), "");
+    lines.push("**Document status:** DRAFT FOR REVIEW · NOT AN OFFICIAL DPR · NOT GOVERNMENT-APPROVED  ");
+    lines.push("**Generated on:** " + today + "  ");
+    lines.push("**Selected record:** " + record.id + "  ");
+    lines.push("**Research state:** " + record.status + "  ");
+    lines.push("**Workflow gap confirmed:** " + (record.gapConfirmed ? "Yes, subject to referenced evidence" : "No. This remains a discovery hypothesis."), "");
+    section("1. Executive summary and decision requested",
+      "This draft records a research hypothesis for " + record.scope + ". The immediate decision requested is to nominate an authorised process owner for validation, provide the current approved SOP/system configuration and confirm whether a measurable operational problem exists. This document does not recommend procurement or production deployment.");
+    section("2. Department / institutional scope", record.scope);
+    section("3. Function / problem context", (record.functionText || "Function details not separately recorded.") + "\\n\\n" + (record.evidenceBasis || "Evidence basis not recorded."));
+    section("4. Evidence-backed status and limitation",
+      "Status: " + record.status + ". Evidence grade: " + record.evidenceGrade + ". A Schedule function, public directory entry or historical manual is not proof of a current operational process, a live system configuration or a workflow gap. Every source and claim must be rechecked before formal submission.");
+    section("5. Current process and existing systems", record.currentSystem);
+    section("6. Candidate solution options (not approved)", bullets(record.options));
+    section("7. First validation action", record.firstTest || record.nextAction);
+    section("8. Data required before design", bullets(record.dataNeeds));
+    section("9. Human control and prohibited actions", (record.human || "Competent human authority and role matrix must be established.") + "\\n\\nProhibited actions:\\n" + bullets(record.prohibited));
+    section("10. Candidate KPIs (baseline not obtained)", bullets(record.metrics) + "\\n\\nNo baseline values or performance targets are asserted.");
+    section("11. Costs, benefits and financial assumptions",
+      "Not calculated. Transaction volumes, staffing allocation, current costs, integration needs, hosting, licensing, support and security costs have not been established. No savings, ROI or payback period is claimed.");
+    section("12. Procurement and legal position",
+      "Not assessed. Any procurement route requires project-specific review of the current MP rules, the purchasing entity's legal status and delegated powers, finance/procurement/legal advice and applicable portal conditions. This research draft does not assert any tender exemption or bypass.");
+    section("13. Risks and rejection conditions", bullets(record.rejection));
+    if (isMini) {
+      section("14. Proposed architecture and integration questions",
+        "Architecture is not selected. First verify the system of record, available approved APIs, identity/role model, hosting classification, data sensitivity, audit/retention needs and existing NIC/MPSeDC/department/vendor capability. Prefer process redesign or existing-system configuration where sufficient.");
+      section("15. Implementation stages (planning template only)",
+        "Stage A: process-owner validation and current SOP collection.\\nStage B: existing-system and duplication assessment.\\nStage C: baseline/time-and-motion measurement.\\nStage D: data/security/legal/procurement review.\\nStage E: approved sandbox/POC request, if justified.\\nStage F: pilot evaluation and independent acceptance. No stage is authorised by this draft.");
+      section("16. Total cost of ownership headings",
+        "Estimate only after scope and baseline are validated: discovery/design, software, compute/hosting, integration, data preparation/digitisation, cybersecurity and audit, training/change management, O&M/support, backup/DR, tax and exit/portability.");
+      section("17. Acceptance and outcome measurement",
+        "Define baseline and target only after authorised data collection. Measure median/P90 task time, first-pass completeness, rework/return rate, backlog age, SLA adherence, cost per accepted output, human override rate and security/privacy incidents.");
+    }
+    const claimLines = record.claimIds.map(id => {
+      const claim = claims.get(id);
+      return claim ? "- " + id + ": " + claim.claim_text + " (grade " + (claim.evidence_grade || "not stated") + ")" : "- " + id + ": claim record not found in current evidence registry.";
+    });
+    section("Evidence claim references", claimLines.join("\\n"));
+    const sourceLines = record.sourceIds.map(id => {
+      const source = sources.get(id);
+      return source ? "- " + id + ": " + source.title + " — " + source.url + " (last verified " + (source.last_verified_at || "not recorded") + ")" : "- " + id + ": source record not found in current registry.";
+    });
+    section("Source register", sourceLines.join("\\n"));
+    lines.push("---", "This is an independent research draft generated from repository records. Unknown values remain unknown. It is not an official Government of Madhya Pradesh document or endorsement.");
+    return lines.join("\\n");
+  }
+
+  function generateDprDraft() {
+    const record = collectDprRecords().find(x => x.id === $("#dpr-hypothesis").value);
+    if (!record) { $("#dpr-status").textContent = "No research record selected."; return; }
+    state.dprFormat = $("#dpr-format").value;
+    state.currentDprMarkdown = buildDprMarkdown(record, state.dprFormat);
+    $("#dpr-output").textContent = state.currentDprMarkdown;
+    $("#dpr-output-panel").classList.remove("hidden");
+    $("#dpr-print").disabled = false;
+    $("#dpr-download").disabled = false;
+    $("#dpr-status").textContent = state.lang === "hi"
+      ? "Draft तैयार है। यह source-linked research draft है, AI-generated या approved DPR नहीं।"
+      : "Draft generated. This is a source-linked research draft, not an AI-generated or approved DPR.";
+  }
+
+  function printDprDraft() {
+    if (!state.currentDprMarkdown) return;
+    const win = window.open("", "_blank");
+    if (!win) { $("#dpr-status").textContent = "Print window blocked by browser."; return; }
+    win.document.write("<!doctype html><html><head><meta charset=\"utf-8\"><title>MP GovAI Draft</title><style>body{font:14px/1.6 Arial,sans-serif;margin:36px;color:#222}pre{white-space:pre-wrap;word-wrap:break-word;font:13px/1.6 Arial,sans-serif}</style></head><body><pre>" + esc(state.currentDprMarkdown) + "</pre></body></html>");
+    win.document.close();
+    win.focus();
+    win.print();
+  }
+
+  function downloadDprDraft() {
+    if (!state.currentDprMarkdown) return;
+    const blob = new Blob([state.currentDprMarkdown], {type:"text/markdown;charset=utf-8"});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "MP-GovAI-" + $("#dpr-hypothesis").value + "-" + state.dprFormat + ".md";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+  }
+
   function badge(status) {
     const s = String(status || "pending").toLowerCase();
     return `<span class="badge badge-${esc(s.replace(/[^a-z0-9_-]/g,"-"))}">${esc(status || "pending")}</span>`;
@@ -460,7 +631,7 @@
 
   function render() {
     if (!window.GOVAI) return;
-    renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence();
+    renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence(); renderDprStudio();
     $("#studio-note").textContent = t("proposalNote");
     $("#nav-label-overview").textContent = t("overview");
     $("#nav-label-entities").textContent = t("entities");
@@ -505,5 +676,10 @@
   $("#opportunity-search").addEventListener("input", e => { state.opportunityQuery = e.target.value; renderOpportunities(); });
   $("#opportunity-entity").addEventListener("change", e => { state.opportunityEntity = e.target.value; renderOpportunities(); });
   $("#opportunity-status").addEventListener("change", e => { state.opportunityStatus = e.target.value; renderOpportunities(); });
+  $("#dpr-hypothesis").addEventListener("change", () => { state.currentDprMarkdown = ""; $("#dpr-output-panel").classList.add("hidden"); $("#dpr-print").disabled = true; $("#dpr-download").disabled = true; });
+  $("#dpr-format").addEventListener("change", e => { state.dprFormat = e.target.value; });
+  $("#dpr-generate").addEventListener("click", generateDprDraft);
+  $("#dpr-print").addEventListener("click", printDprDraft);
+  $("#dpr-download").addEventListener("click", downloadDprDraft);
   window.GOVAI.ready.then(render);
 })();

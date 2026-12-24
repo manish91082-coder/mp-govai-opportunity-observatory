@@ -1266,4 +1266,17 @@ class StructureTests(unittest.TestCase):
             self.assertEqual(by_id[source_id]["terms_review_status"], "pending_manual_review")
             self.assertEqual(by_id[source_id]["monitoring_mode"], "manual_review_only")
 
+
+    def test_mini_dpr_research_inputs_are_not_claimed_as_verified_gaps(self):
+        groups = [
+            load("opportunity_hypotheses.json"),
+            load("department_workflow_hypotheses.json"),
+            load("msme_workflow_hypotheses.json"),
+            load("statewide_legal_workflow_hypotheses.json")
+        ]
+        records = [x for group in groups for x in group]
+        self.assertEqual(len(records), 18)
+        self.assertTrue(all(x.get("status") == "discovery_hypothesis_only" for x in records))
+        self.assertTrue(all(x.get("workflow_gap_confirmed") is False for x in records))
+        self.assertTrue(all((x.get("source_ids") or x.get("legal_basis_source_ids")) for x in records))
 if __name__=="__main__": unittest.main()
