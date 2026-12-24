@@ -633,3 +633,16 @@ Added three relationship records: eHRMS and SARTHAK attendance/interoperability;
 SPARROW source metadata corrected: NIC MP page footer displays 04.12.2026; its ten-department figure has no stated measurement cutoff. A separate 23 Feb 2026 uncorrected Assembly transcript reports 26 departments and about 34,000 ACR submitters. Do not compare or average without denominator/definition reconciliation.
 
 The cross-system owner-validation queue remains draft-only and unsent. No opportunity or savings claim was approved.
+
+
+## System responsibility crosswalk and departmental eHRMS implementation evidence - 24 December 2026
+
+Added data/system_responsibility_observations.json with seven source-linked system rows: eHRMS, SARTHAK, MandiBoard Upasthiti, eMANDI/eANUGYA, SPARROW, Department Enquiry System and the eOffice reference layer. Each row separates policy, administrative and process owner from application developer, implementation agency, hosting/operator, data controller and record authority. Each field states what is published and what remains unresolved. No legal owner or current assignment is inferred.
+
+Added the Department Enquiry System as a separate public-system observation. Its portal describes disciplinary case documentation and roles for Nodal Officer, Disciplinary Officer, Delinquent Officer and Inquiry Officer; its footer credits CoE MPSEDC as designer/developer. It shares the hrms.mp.gov.in domain with eHRMS, but product ID, shared identity/database, legal record authority and current deployment are unresolved. A new relationship ID blocks duplicate disciplinary case-system proposals until validated.
+
+The 03 Feb 2026 Social Justice Directorate letter provides a department-specific eHRMS adoption snapshot: 640 officer/employee records registered in 52 districts and one FY 2025-26 annual property declaration uploaded (Panna) by that date. The denominator and active-user measure are absent. This is not statewide adoption rate, not an ACR filing count and not a verified workflow gap.
+
+The 08 Feb 2021 S&T order reproduced on the official CPCT portal says MAP_IT assets/projects/agreements/MOUs/mandates were transferred to MPSEDC. The original signed order remains pending. This helps understand legacy MAP_IT attribution versus CoE MPSEDC on the eHRMS Video Manual, but does not assign policy owner or data-controller status.
+
+Next execution: validate current cross-system authority and record-custody matrix with original GAD orders, official system ownership orders, entity/department coverage and owner-authorised aggregates. No new HRMS, disciplinary case, attendance, leave, APAR or payroll application is approved.
