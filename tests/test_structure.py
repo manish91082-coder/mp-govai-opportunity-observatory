@@ -1279,4 +1279,21 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x.get("status") == "discovery_hypothesis_only" for x in records))
         self.assertTrue(all(x.get("workflow_gap_confirmed") is False for x in records))
         self.assertTrue(all((x.get("source_ids") or x.get("legal_basis_source_ids")) for x in records))
+
+    def test_igod_department_directory_refresh_is_not_master_roster(self):
+        sources = {x["source_id"]: x for x in load("sources.json")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims.json")}
+        observations = {x["observation_id"]: x for x in load("directory_observations.json")}
+        source = sources["SRC-IGOD-MP-DEPARTMENTS"]
+        claim = claims["CLM-IGOD-MP-DEPARTMENTS-54-20261224"]
+        obs = observations["OBS-IGOD-DEPARTMENTS-54-20261224"]
+        self.assertEqual(source["last_verified_at"], "2026-12-24")
+        self.assertFalse(source["enabled"])
+        self.assertEqual(claim["displayed_result_count"], 54)
+        self.assertFalse(claim["rendered_full_result_set"])
+        self.assertFalse(claim["can_be_used_as_master_department_count"])
+        self.assertEqual(obs["observed_value"], 54)
+        self.assertEqual(obs["source_page_last_update"], "2026-12-24")
+        self.assertFalse(obs["can_be_used_as_master_department_count"])
+
 if __name__=="__main__": unittest.main()
