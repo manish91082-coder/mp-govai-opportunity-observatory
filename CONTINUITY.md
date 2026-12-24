@@ -1494,3 +1494,15 @@ Expand the profile/child-list method to the remaining departments where stable I
 - Added `data/igod_department_profile_research_queue.json` with one row for each of 56 department-selector candidates.
 - One reviewed profile: PRD / IGOD organization 10113. Fifty-five remain `not_yet_located`; this does not imply that a profile does not exist.
 - Added schema, validator coverage/consistency checks and regression tests. Legal master status remains unestablished by this discovery queue.
+
+
+## Department-detail and profile-queue CI acceptance — 24 December 2026
+
+- Accepted implementation commit: `7efef0cf047e8bab5d59e41be94d5784dd757e76`.
+- GitHub Actions run #200: **SUCCESS**.
+- Dataset validator: PASS; registered sources: **110**.
+- Automated tests: **167 PASS**.
+- JavaScript syntax checks: `assets/js/app.js` and `assets/js/data.js` PASS.
+- Validator uses the department selector candidate registry for IGOD profile parents; it does not require an unverified directory candidate to be promoted into the separate entity registry.
+- Current parentage pilot: one PRD profile, four directory-only child edges; no legal parentage, ownership or legal-personhood assertion.
+- Profile discovery queue: 56 selector candidates; one reviewed profile; 55 not yet located. No absence inference.
