@@ -1562,3 +1562,11 @@ Expand the profile/child-list method to the remaining departments where stable I
 - **176 automated tests passed**; both JavaScript syntax checks passed.
 - Added 14 IGOD name-based digital service/platform discovery leads for anti-duplication research. Exact-name comparison against seven digital-system observations and eight system-coverage observations found no matches; functional overlap remains unassessed.
 - No lead is treated as an internal workforce system, verified deployment or automation opportunity. Owner, audience, capabilities and actual employee use remain unknown.
+
+
+## Official workflow evidence for digital candidates — 24 December 2026
+
+- e-Mandi is priority P1 for owner validation: current official homepage exposes multiple office/employee-role login routes; a historical NIC/Board Secretary manual documents employee and Secretary workflows. Active current use and deployment details remain unverified.
+- e-Uparjan's official page documents a six-stage farmer/MSP procurement chain, including Aadhaar-linked bank payment. Treat as a public-service dependency; no personal/Aadhaar/bank data collection.
+- Forest Safari booking portal exposes citizen booking and 2026-27 rulebook information. Keep outside internal workforce automation scope; Department Login link alone is not employee workflow evidence.
+- Four official sources/claims added. None creates a verified opportunity.
