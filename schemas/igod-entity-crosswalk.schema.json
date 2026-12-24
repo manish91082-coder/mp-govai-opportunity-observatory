@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD raw directory membership to existing entity candidate crosswalk",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "crosswalk_id",
+      "membership_id",
+      "source_display_name",
+      "directory_category_code",
+      "candidate_entity_ids",
+      "candidate_match_details",
+      "match_basis",
+      "resolution_status",
+      "automatic_merge",
+      "legal_form_inferred",
+      "parent_relationship_inferred",
+      "notes"
+    ],
+    "properties": {
+      "crosswalk_id": {
+        "type": "string",
+        "pattern": "^IGOD-XW-MP-[0-9]{4}$"
+      },
+      "membership_id": {
+        "type": "string"
+      },
+      "source_display_name": {
+        "type": "string"
+      },
+      "directory_category_code": {
+        "type": "string"
+      },
+      "candidate_entity_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "candidate_match_details": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "entity_id",
+            "name",
+            "entity_type",
+            "record_status"
+          ],
+          "properties": {
+            "entity_id": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "entity_type": {
+              "type": "string"
+            },
+            "record_status": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "match_basis": {
+        "enum": [
+          "none",
+          "normalized_registered_alias_exact"
+        ]
+      },
+      "resolution_status": {
+        "enum": [
+          "no_safe_candidate_name_match",
+          "candidate_historical_alias_requires_manual_review"
+        ]
+      },
+      "automatic_merge": {
+        "const": false
+      },
+      "legal_form_inferred": {
+        "const": false
+      },
+      "parent_relationship_inferred": {
+        "const": false
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  }
+}
