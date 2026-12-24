@@ -58,3 +58,16 @@ Accordingly, all four edges use `directory_listed_under_department` and remain c
 ## Next step
 
 Repeat this detail-profile method across the remaining departments only where a stable IGOD profile URL and readable child pages can be established. Maintain a source/coverage ledger with three states: profile found and reviewed, profile found but child pages incomplete, and profile URL not yet located. Do not infer missing children from department websites, portal ownership, or broad category similarity.
+
+
+## Statewide profile discovery queue
+
+The initial profile discovery queue is built from the 56 e-Service department selector candidates. It is a work queue only, not a claim that IGOD has exactly 56 department profiles.
+
+- 56 selector candidates in the queue.
+- 1 profile found and reviewed: Panchayat and Rural Development Department (IGOD organization 10113).
+- 55 profile URLs not yet located.
+- “Not yet located” is not treated as “does not exist”; profile IDs and URLs remain null until a stable IGOD page is observed.
+- Discovery status does not establish legal master status.
+
+Canonical data: `data/igod_department_profile_research_queue.json`.
