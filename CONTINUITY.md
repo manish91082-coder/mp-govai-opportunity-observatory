@@ -1506,3 +1506,13 @@ Expand the profile/child-list method to the remaining departments where stable I
 - Validator uses the department selector candidate registry for IGOD profile parents; it does not require an unverified directory candidate to be promoted into the separate entity registry.
 - Current parentage pilot: one PRD profile, four directory-only child edges; no legal parentage, ownership or legal-personhood assertion.
 - Profile discovery queue: 56 selector candidates; one reviewed profile; 55 not yet located. No absence inference.
+
+
+## IGOD profile-link discovery expansion — 24 December 2026
+
+- Resolved 14 additional IGOD department organization IDs from category-link paths shown beneath named department headings.
+- Captured 71 child names across 14 linked category groups; added 71 directory-only edges. With four PRD pilot edges, total relationship dataset is 75 rows.
+- 67 of 75 edges reuse an existing raw membership ID; 8 remain detail-page-only and are not added to the global raw membership count.
+- Queue: 1 directly reviewed profile, 14 link-resolved IDs (root pages not directly read), 41 not yet located.
+- Bio Diversity/Bio Technology (ID 799) and Housing/Environment (ID 4556) remain unmapped to a single selector candidate. No forced mapping.
+- Legal parentage, ownership, legal form and operating control remain unverified.
