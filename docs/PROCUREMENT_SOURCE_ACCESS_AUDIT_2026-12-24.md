@@ -50,3 +50,38 @@ Portal: https://eprocure.gov.in/eprocure/app
 - CPPP portal: https://eprocure.gov.in/eprocure/app
 
 No tender was created from these access observations. All three sources remain disabled.
+
+
+## 24 December 2026 — additional official interface research
+
+### MP Tenders search structure
+
+The portal exposes distinct **Tenders by Organisation** and **Tenders by Classification** pages. Their indexed forms display CAPTCHA fields before search. The organisation page can show organisation names and counts, but those figures are a search result/navigation surface, not a verified complete export. Individual tender detail pages may also be indexed separately and expose scope, value, dates, documents and corrigenda; any search-engine indexed page may be stale and must be rechecked against the portal's current official detail page and latest corrigendum.
+
+Official routes:
+- Tenders by Organisation: https://mptenders.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page
+- Tenders by Classification: https://mptenders.gov.in/nicgep/app?page=FrontEndTendersByClassification&service=page
+- Tender Status: https://mptenders.gov.in/nicgep/app?page=WebTenderStatusLists&service=page
+
+**Decision remains:** direct official links may be used, but search submissions remain human-operated until an authorised, permitted feed/export/API or written source-owner permission is established. No CAPTCHA bypass.
+
+### CPPP public search vs XML upload: different capabilities
+
+The official CPPP FAQ says public-domain tender information can be searched by organisation, location/city and product category, and award information is available. That establishes a human-readable public search route. It does not, by itself, grant permission for unattended harvesting.
+
+The official **XML Upload in CPPP** guide describes a publisher-side process: an organisation using another eProcurement provider creates an XML user, authenticates, tests and uploads its own tender/corrigendum/AOC metadata to CPPP. This is an inbound publishing facility, not a public read API or a bulk download mechanism for Observatory users.
+
+The CPPP June 2025 newsletter states that GeM bids are also shown on CPPP. That creates a possible cross-source duplicate-detection signal, but it is a dated integration claim and does not prove that every MP entity procures through GeM or that GeM exposes an approved automated data client.
+
+Official references:
+- CPPP FAQ: https://eprocure.gov.in/cppp-old/sites/default/files/eproc/CPPP-FAQs.pdf
+- CPPP XML Upload guide: https://eprocure.gov.in/cppp/sites/default/files/eproc/XMLStepbyStepDocument.pdf
+- CPPP June 2025 newsletter: https://eprocure.gov.in/cppp/newsletterdisp/kbadqkdlcswfjdelrquehwuxcfmijmuixngudufgbuubgubfugbububjxcgfvsbdihbgfGhdfgFHytyhRtNjM5
+
+### Updated source decisions
+
+- MP Tenders: manual review only; search CAPTCHA observed; official detail/link navigation available; automated permission and robots remain unverified.
+- CPPP: manual review only; public human search routes documented; XML is publisher-side upload, not a consumer API; automated permission and robots remain unverified.
+- GeM: manual review only; GeM bids are reported as cross-listed on CPPP (June 2025); standalone API/automation permission and issuer applicability remain unverified.
+
+**No source is enabled by this research.** The manual CSV/JSON intake workflow remains the only implemented tender-data intake mechanism; it does not fetch or publish records.

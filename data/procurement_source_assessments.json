@@ -4,7 +4,7 @@
     "source_id": "SRC-MP-TENDERS",
     "reviewed_at": "2026-12-24",
     "robots_status": "not_verified",
-    "public_search_interface_status": "Official Tender Status search page indexed with mandatory CAPTCHA; direct research-session access may return session-expired or unauthorised-access errors.",
+    "public_search_interface_status": "Official Tenders by Organisation and Tenders by Classification pages exist, but indexed forms show CAPTCHA before search results. Some individual tender detail pages are separately indexed; their freshness/status must be rechecked on the official page.",
     "automation_permission_status": "not_established",
     "monitoring_decision": "manual_review_only",
     "allowed_current_actions": [
@@ -22,22 +22,26 @@
     ],
     "evidence_urls": [
       "https://mptenders.gov.in/nicgep/app?page=WebTenderStatusLists&service=page",
-      "https://mptenders.gov.in/nicgep/app?page=Disclaimer&service=page"
+      "https://mptenders.gov.in/nicgep/app?page=Disclaimer&service=page",
+      "https://mptenders.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page",
+      "https://mptenders.gov.in/nicgep/app?page=FrontEndTendersByClassification&service=page"
     ],
     "limitations": [
       "The indexed official Tender Status page displayed a CAPTCHA field.",
       "Direct research-session opens returned session/unauthorised-access responses; this does not prove every public page is inaccessible.",
       "robots.txt was not verified in this review; do not infer allow or disallow.",
-      "The disclaimer's direct-link and no-frame statements do not establish permission for automated extraction."
+      "The disclaimer's direct-link and no-frame statements do not establish permission for automated extraction.",
+      "The Tenders by Organisation and Classification pages show CAPTCHA inputs before search; visible organisation counts are not a complete extractable tender feed.",
+      "Search-indexed individual tender detail pages can be stale; publication dates and deadlines must be rechecked against the official detail page and latest corrigendum before any status claim."
     ],
-    "next_gate": "Obtain a documented permitted public export/API or written source-owner permission and verify robots/terms before enabling automation."
+    "next_gate": "Seek a permitted official export/feed or written source-owner access permission. Until then, keep portal search human-operated and use the manual candidate-intake workflow."
   },
   {
     "assessment_id": "PROC-ACCESS-GEM-2026-12-24",
     "source_id": "SRC-GEM-PORTAL",
     "reviewed_at": "2026-12-24",
     "robots_status": "not_verified",
-    "public_search_interface_status": "Not technically assessed in this review.",
+    "public_search_interface_status": "The CPPP June 2025 newsletter says GeM bids are also displayed on CPPP. GeM's standalone public bid search and its current automated-access conditions were not independently validated in this review.",
     "automation_permission_status": "not_established",
     "monitoring_decision": "manual_review_only",
     "allowed_current_actions": [
@@ -52,21 +56,23 @@
     ],
     "evidence_urls": [
       "https://gem.gov.in",
-      "https://assets-bg.gem.gov.in/resources/pdf/GTC_on_GeM_3.0_v1.14.pdf"
+      "https://assets-bg.gem.gov.in/resources/pdf/GTC_on_GeM_3.0_v1.14.pdf",
+      "https://eprocure.gov.in/cppp/newsletterdisp/kbadqkdlcswfjdelrquehwuxcfmijmuixngudufgbuubgubfugbububjxcgfvsbdihbgfGhdfgFHytyhRtNjM5"
     ],
     "limitations": [
       "GeM is supplementary only where MP entity use/onboarding and procurement applicability are evidenced.",
       "The located General Terms document is a buyer/seller procurement terms document, not crawler permission.",
-      "robots.txt and automated-access permission remain unverified."
+      "robots.txt and automated-access permission remain unverified.",
+      "The CPPP newsletter's GeM integration statement is historical (June 2025) and does not prove every MP entity uses GeM or that GeM permits an unattended data client."
     ],
-    "next_gate": "Review current GeM website use/automation terms, robots directives and documented public export/API facilities; verify issuer applicability."
+    "next_gate": "Prefer the CPPP cross-listing as a possible duplicate-detection signal, while separately verifying the MP issuer and source-specific access permission; do not assume a GeM API."
   },
   {
     "assessment_id": "PROC-ACCESS-CPPP-2026-12-24",
     "source_id": "SRC-CPPP-PORTAL",
     "reviewed_at": "2026-12-24",
     "robots_status": "not_verified",
-    "public_search_interface_status": "Public search route registered; full public issuer/detail workflow not technically validated in this review.",
+    "public_search_interface_status": "Official CPPP FAQ describes public search by organisation, location/city and product category, with award information available. The CPPP XML documentation describes authenticated/publisher-side bulk XML upload of an organisation's own tender metadata; it is not a public reader/download API.",
     "automation_permission_status": "not_established",
     "monitoring_decision": "manual_review_only",
     "allowed_current_actions": [
@@ -80,13 +86,18 @@
       "Issuer attribution by title or location alone"
     ],
     "evidence_urls": [
-      "https://eprocure.gov.in/eprocure/app"
+      "https://eprocure.gov.in/eprocure/app",
+      "https://eprocure.gov.in/cppp-old/sites/default/files/eproc/CPPP-FAQs.pdf",
+      "https://eprocure.gov.in/cppp/sites/default/files/eproc/XMLStepbyStepDocument.pdf",
+      "https://eprocure.gov.in/cppp/newsletterdisp/kbadqkdlcswfjdelrquehwuxcfmijmuixngudufgbuubgubfugbububjxcgfvsbdihbgfGhdfgFHytyhRtNjM5"
     ],
     "limitations": [
       "Only notices with demonstrable MP Government issuer attribution belong in the MP dataset.",
       "robots.txt and automated-access permission remain unverified.",
-      "A public search interface does not itself establish permission for unattended extraction."
+      "A public search interface does not itself establish permission for unattended extraction.",
+      "The FAQ establishes public human search/view routes, not permission for unattended extraction; robots and automated-access conditions are still unverified.",
+      "The XML upload guide concerns authorised organisations publishing metadata into CPPP using created user credentials; it must not be misrepresented as an inbound tender-data API."
     ],
-    "next_gate": "Validate public issuer search and notice links without bypassing controls; obtain a documented permitted export/API or written permission."
+    "next_gate": "Test public search and issuer-detail navigation manually; request an official read-only export/feed or written permission before any automated collection. Use the XML upload guide only to understand publisher-side ingestion, not for Observatory downloads."
   }
 ]

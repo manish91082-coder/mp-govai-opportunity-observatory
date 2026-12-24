@@ -275,3 +275,8 @@ The NIC/MeitY IGOD Indore Sub-Districts page now displays all ten roster names a
 ## Mini-DPR Studio status — 24 December 2026
 
 A deterministic, source-linked Concept Note / preliminary Mini-DPR composer is now implemented for the 18 discovery hypotheses. It supports record selection, structured sections, evidence/source references, explicit missing-data and human-control caveats, Markdown export and browser print/save-to-PDF. It is not AI-generated: no AI model/provider/backend is connected yet. Drafts remain research documents, not official or approved DPRs.
+
+
+## Procurement-source access refinement — 24 December 2026
+
+MP Tenders organisation/classification search forms are CAPTCHA-gated. CPPP public human search is documented, but the CPPP XML upload guide is for authenticated publisher-side metadata publication, not a reader API. CPPP's June 2025 newsletter reports GeM bid cross-listing. These findings do not authorise automated collection; MP Tenders, GeM and CPPP remain disabled pending source-specific permission.

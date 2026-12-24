@@ -414,3 +414,13 @@ After this, evaluate documented official APIs/exports/feed options by source. Bu
 The manual cloud bridge is implemented and CI-tested. A user can commit a CSV/JSON notice under `intake/inbox/`, invoke Actions → Manual Tender Candidate Intake, and download candidate/review/summary artifacts retained for seven days. The action validates the input path, has read-only repository permission and never commits/publishes records. This is a manual research bridge, not a daily crawler or AI extraction service.
 
 Acceptance recorded at Run #126: validator pass, 124 automated tests pass, JavaScript syntax pass. Next practical test is a human-reviewed real public tender notice. Automated source discovery remains blocked until source-specific permission/API/export and robots rules are established.
+
+
+## Procurement-source access research refinement — 24 Dec 2026
+
+Official interface research has distinguished:
+- MP Tenders organisation/classification search (CAPTCHA-gated) from individual detail pages.
+- CPPP public human search (organisation/location/category) from the XML publisher upload process (authenticated inbound metadata publication, not a read API).
+- CPPP's reported GeM bid cross-listing (June 2025) as a dated duplicate-detection signal, not evidence of universal MP use or API permission.
+
+No crawler is enabled. Next investigate a documented read-only official export/feed/API or written source-owner permission, and verify source-specific robots/terms. Preserve manual intake until then.

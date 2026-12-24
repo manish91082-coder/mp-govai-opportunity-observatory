@@ -179,3 +179,11 @@ The access register is `data/procurement_source_assessments.json`; the audit nar
 A manual, read-only GitHub Actions workflow accepts a public CSV/JSON file committed under `intake/inbox/`. The workflow path-checks the file, invokes `scripts/ingest_tender_candidates.py`, and uploads candidate/review JSON artifacts for seven days. It uses read-only repository permissions and never updates `data/tenders.json`.
 
 Detailed instructions and the blank CSV template are in `docs/TENDER_CANDIDATE_INTAKE.md` and `templates/tender-intake-template.csv`. This is a manual cloud intake, not automated daily source monitoring.
+
+
+## 13. Additional source discovery findings
+
+- MP Tenders has separate organisation and classification search pages; indexed forms show CAPTCHA. Individual indexed tender detail pages are not a substitute for current detail/corrigendum rechecks.
+- CPPP's public FAQ documents human search by organisation, location/city and product category. Its XML upload guide is a publisher-side authenticated metadata-upload process, not a public read API.
+- CPPP's June 2025 newsletter states GeM bids are also displayed on CPPP. Treat this only as a dated cross-source/duplicate-detection signal, not as proof of issuer applicability or GeM API permission.
+- These findings do not change the automated access decision: all three procurement sources stay manual-review-only until the appropriate source-specific permission/feed/API and robots conditions are established.

@@ -1198,3 +1198,16 @@ A manual GitHub Actions workflow is now being added for a committed CSV/JSON fil
 1. Run the manual workflow on a genuine, publicly viewable notice only after an authorised human has reviewed its details, then inspect downloaded candidate/review artifacts.
 2. Complete the source-specific terms/robots/API/export permission gate; do not enable automated fetching before it passes.
 3. Continue both operational process discovery and tender intelligence alongside Phase 1 entity registry reconciliation.
+
+
+## Procurement source discovery refinement — 24 December 2026
+
+Further official research refined, but did not lift, the source-access restrictions:
+- MP Tenders has separate organisation and classification search routes; indexed forms show CAPTCHA. Individual search-indexed detail pages must not be trusted for current status without official recheck.
+- CPPP's official FAQ documents public search by organisation, location/city and product category.
+- CPPP's official XML guide documents authenticated publisher-side metadata upload into CPPP, not a consumer read API.
+- CPPP's June 2025 newsletter states that GeM bids are also displayed on CPPP; preserve this as a dated cross-source relationship only.
+- MP Tenders, CPPP and GeM remain `manual_review_only`, `enabled=false`. Robots/automated permission are not established.
+- Source assessments are updated in `data/procurement_source_assessments.json`; full findings in `docs/PROCUREMENT_SOURCE_ACCESS_AUDIT_2026-12-24.md`.
+
+Latest accepted code/workflow checkpoint before this documentation addendum: main HEAD `b145cee785c93c9175df30af0047768c1ef903fa`; Run #127 SUCCESS. Run #126 completed 124 automated tests including manual workflow security contract tests.

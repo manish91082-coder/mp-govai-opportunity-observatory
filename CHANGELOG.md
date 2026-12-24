@@ -1,3 +1,9 @@
+## 4.13 — 24 December 2026
+- Refined procurement access assessment using official MP Tenders organisation/classification pages, CPPP FAQ, CPPP XML upload guide and CPPP June 2025 newsletter.
+- Distinguished CPPP public human search from its publisher-side XML metadata upload process; no public read API inferred.
+- Recorded GeM-to-CPPP bid cross-listing as a dated duplicate-detection signal only.
+- Kept all three procurement sources disabled/manual-review-only; robots and automated-access permission remain unverified.
+
 ## 4.12 — 24 December 2026
 - Fixed GitHub Actions input interpolation in Manual Tender Candidate Intake.
 - Added workflow contract tests for expression interpolation, read-only repository permission, input path confinement, seven-day artifact retention and pinned upload action.

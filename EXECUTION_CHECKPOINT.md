@@ -587,3 +587,13 @@ Add the manual cloud workflow: commit the public-notice CSV/JSON under `intake/i
 
 ### Next step
 Run the workflow using a human-reviewed, publicly viewed official notice placed under `intake/inbox/`. Review the artifact; only a separately approved human-reviewed commit may populate the canonical tender dataset. In parallel, continue source permission/API research and entity registry reconciliation.
+
+
+## Official procurement interface research refinement — 24 Dec 2026
+
+- MP Tenders exposes organisation/classification search routes; indexed forms show CAPTCHA. Individual indexed tender pages can be stale and require official detail/latest-corrigendum recheck.
+- CPPP public FAQ documents human search by organisation, location/city and product category.
+- CPPP XML guide is publisher-side authenticated bulk metadata upload, not a read/download API.
+- CPPP June 2025 newsletter says GeM bids also appear on CPPP, a dated cross-source signal useful for deduplication, not an issuer or automated-access authorisation.
+- All procurement portals remain manual-review-only; robots and unattended access permission are not established.
+- Source assessments and access-audit document updated. No tender records created or crawler enabled.
