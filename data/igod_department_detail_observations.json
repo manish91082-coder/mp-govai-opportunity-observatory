@@ -1,0 +1,35 @@
+[
+  {
+    "observation_id": "OBS-IGOD-PRD-DETAIL-10113-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-PANCHAYAT_RURAL",
+    "parent_igod_organization_id": "10113",
+    "parent_display_name": "Panchayat and Rural Development Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10113",
+    "official_department_website_url": "https://prd.mp.gov.in",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
+    "evidence_claim_id": "CLM-IGOD-MP-PRD-DETAIL-20261224",
+    "category_counts": {
+      "boards": 1,
+      "schemes": 2,
+      "others": 1
+    },
+    "category_names": {
+      "boards": "Boards / Undertakings",
+      "schemes": "Schemes / Programmes / Missions / Applications",
+      "others": "Others"
+    },
+    "child_record_count": 4,
+    "contacts_displayed": {
+      "address": "blank_on_page",
+      "phone": "blank_on_page",
+      "fax": "blank_on_page",
+      "email": "blank_on_page"
+    },
+    "interpretation": "IGOD detail page and category child lists record directory classification under this department. This is not proof of legal ownership, statutory control, administrative reporting, budget control or current operational parentage.",
+    "record_status": "official_directory_detail_observation",
+    "legal_parentage_verified": false,
+    "review_required": true
+  }
+]
