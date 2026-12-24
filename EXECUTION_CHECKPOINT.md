@@ -659,3 +659,13 @@ Obtain an authorised current system/module catalogue, role/SOP and integration m
 - All new records preserve unknowns and no-duplicate rules. None is a confirmed operational gap or current Dec 2026 usage audit.
 
 Next: get current NIC/system-owner catalogues, SOPs, process role matrices, integration maps and approved non-personal aggregate metrics; resolve three system identity/overlap questions before selecting any new automation.
+
+
+## Coverage evidence UI accepted — 24 Dec 2026
+
+- Latest HEAD: `30478417b991a9a396535b6039ba93031463daf6`.
+- GitHub Actions Run #136: SUCCESS — 108 sources validated, 131 tests passed, app.js/data.js syntax passed.
+- Coverage summary is now data-driven across all 8 source-linked snapshots, showing source, date precision, reported metrics/units, provenance, current status and caveats.
+- No hard-coded statewide live KPI is asserted; old Assembly statement, NIC July 2025 and NIC September 2026 profile remain separately dated.
+
+Next step: prepare official owner-validation packet and a reusable process-owner evidence checklist; seek current SOP/module/role/integration maps and authorised aggregate metrics. Keep the request as a draft until an authorised sender reviews it.

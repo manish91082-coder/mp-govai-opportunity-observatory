@@ -1,3 +1,9 @@
+## 4.19 — 24 December 2026
+- Rebuilt statewide system coverage summary/table to render all eight records dynamically with source link, snapshot date and precision, reported metrics/units, provenance, evidence grade, current Dec 2026 status and source caveat.
+- Added regression test for source-date/caveat rendering.
+- Run #136 accepted: 108 sources validated, 131 tests passed, app.js/data.js syntax checks passed.
+- Synced README/continuity/project plan/execution checkpoint to main HEAD 30478417b9.
+
 ## 4.18 — 24 December 2026
 - Recorded acceptance of the statewide systems/process dashboard increment at Run #134 SUCCESS (108 sources, 130 tests, JS syntax checks).
 - Updated canonical README, continuity, project plan and execution checkpoint to HEAD 9091b51e.

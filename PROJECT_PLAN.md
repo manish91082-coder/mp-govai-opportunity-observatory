@@ -461,3 +461,8 @@ Next priority: obtain authorised current SOP/module maps and role/approval/integ
 ## Acceptance record — statewide system/process increment
 
 The September 2026 NIC system/process baseline was accepted at main HEAD `9091b51ec4335fac8b2120e43d9f34306d7e8f12`, GitHub Actions Run #134 SUCCESS. Validation: 108 sources, 130 tests and JavaScript syntax checks. The next work is owner-authorised current SOP/module/integration validation and full legal-entity/process coverage, not duplicate app development.
+
+
+## Measurement / evidence layer acceptance — 24 December 2026
+
+Run #136 accepted the coverage presentation increment. All eight system-coverage observations now render with their publication date/precision, source link, reported metrics/units, evidence provenance and caveat. This prevents mixed-period metrics from being interpreted as a common Dec 2026 baseline. Next: build a reusable owner-validation packet and evidence checklist, then validate one non-duplicative workflow using authorised non-personal aggregate information.

@@ -293,3 +293,8 @@ The Operational Automation Engine now includes a dated NIC September 2026 baseli
 Latest accepted main HEAD: `9091b51ec4335fac8b2120e43d9f34306d7e8f12`; GitHub Actions Run #134 SUCCESS. The repository now registers 108 sources, four additional statewide systems (eUttar, Chief Secretary Office MIS, eCabinet, CM Dashboard), six statewide system-backed process observations and three explicit unresolved system-overlap/anti-duplication records. Dataset validation passed, 130 automated tests passed and both JavaScript files passed syntax checks.
 
 All new processes remain public-system observations only: current Dec 2026 usage, workflow owner, SOP, roles, active volume and integrations are unverified; no confirmed gap or new system proposal is asserted.
+
+
+## Latest accepted checkpoint — 24 December 2026
+
+Main HEAD `30478417b991a9a396535b6039ba93031463daf6`; GitHub Actions Run #136 SUCCESS. Validation reports 108 registered sources, 131 automated tests passed and both JavaScript syntax checks passed. The system coverage view now displays eight dated snapshots with source, publication precision, evidence status and interpretation caveats; it no longer presents the February 2026 Assembly transcript as the sole source or a live statewide KPI.

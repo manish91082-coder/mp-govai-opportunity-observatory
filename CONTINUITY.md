@@ -1294,3 +1294,19 @@ Canonical detail: `docs/STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md`.
 
 ### Exact next execution point
 Obtain authorised, current process/SOP/module and integration maps from NIC/system owners. Resolve (1) eUttar vs e-VidhanSabha identity, (2) CS Office MIS Cabinet Decisions Archival vs eCabinet boundary, and (3) CM Dashboard CM-Monit/Meeting Timeline vs CS Office MIS CS-Monit/Meeting Management. Then select a genuinely non-duplicative workflow for evidence-based owner validation. Continue MP legal entity registry reconciliation and tender-source permission work in parallel.
+
+
+## Coverage evidence presentation accepted — 24 December 2026
+
+**Latest accepted main HEAD:** `30478417b991a9a396535b6039ba93031463daf6`  
+**CI:** [Run #136 — SUCCESS](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions/runs/51567856331).
+
+- Dataset validator passed: 108 registered sources.
+- Automated tests: 131 passed.
+- JavaScript syntax checks passed for `assets/js/app.js` and `assets/js/data.js`.
+- Statewide system coverage UI is now data-driven from all eight records, rather than hard-coded to four older systems.
+- Each row displays snapshot date/precision, source link, exact reported metrics/units, statement provenance, evidence grade, current Dec 2026 verification state and the source caveat.
+- February 2026 uncorrected Assembly proceedings, NIC July 2025 e-VidhanSabha and NIC September 2026 system profiles remain separate source snapshots.
+
+### Next execution
+Prepare a reusable, non-sensitive system-owner validation request and process-owner evidence checklist for eUttar, CS Office MIS, eCabinet and CM Dashboard. Seek current module/SOP/role/integration documentation and aggregate metric definitions through authorised channels. Do not request personal, Cabinet-confidential or restricted case data. No external request is sent automatically.

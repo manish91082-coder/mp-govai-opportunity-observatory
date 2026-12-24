@@ -150,3 +150,8 @@ Anti-duplication gates: resolve eUttar vs e-VidhanSabha identity; CS Office MIS 
 - JavaScript syntax checks passed for app.js and data.js.
 - The four new statewide systems, six process observations and three unresolved overlap records are linked, schema-checked, validator-checked and displayed by the dashboard.
 - This is a research prototype increment, not proof of complete statewide coverage or current live workflow validation.
+
+
+## 14. Accepted system coverage UI update — Run #136
+
+Latest accepted HEAD `30478417b991a9a396535b6039ba93031463daf6`. GitHub Actions Run #136 passed source/data validation, 131 automated tests and both JavaScript syntax checks. The system coverage table now displays all eight dated observations, source links, publication precision, metrics, evidence provenance, current status and interpretation caveats. Historical Assembly transcript data, NIC July 2025 and NIC September 2026 profiles are not collapsed into a single live metric.
