@@ -557,3 +557,8 @@ Next: directly retrieve the 14 root pages where possible, resolve two unassigned
 ## Unmatched IGOD directory headings — 24 December 2026
 
 Two additional IGOD department headings are now separately tracked outside the 56-selector mapping. Bio Diversity and Bio Technology remains unmatched; Housing and Environment remains ambiguous between Urban Development and Housing and Environment selector candidates. Next: search original GAD establishment/reorganisation records and directly retrieve the profile root pages before creating any crosswalk edge.
+
+
+## IGOD relationship membership reconciliation — 24 December 2026
+
+Completed a strict 75-edge to raw-membership comparison: 67 existing membership links; one unique suffix-only match candidate still pending manual review; seven detail-only names without safe matches. Next: review the suffix candidate and investigate the seven detail-only entries without creating new membership/legal-entity records.
