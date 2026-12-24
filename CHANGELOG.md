@@ -523,3 +523,8 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Used normalized exact registered-alias matching only; no fuzzy matching or domain-based merging.
 - Found one historical-alias review candidate and retained 135 unresolved names.
 - Added JSON Schema, validator integrity checks, regression tests and a crosswalk methodology note.
+
+
+## CI acceptance — 24 December 2026
+- Updated stale IGOD validator/test assertions from 135 to 136 memberships and from 6 to 7 Commissions results.
+- GitHub Actions run #172 passed dataset validation (109 registered sources), all 160 tests and both JavaScript syntax checks.
