@@ -118,9 +118,10 @@ def main():
             known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
             seen=set()
             for i,item in enumerate(value):
-                require(item,["heading_record_id","igod_organization_id","directory_heading","selector_candidate_ids","canonical_selector_candidate_id","resolution_status","profile_url_derived","profile_root_directly_retrieved","listed_categories","child_directory_entry_count","evidence_claim_id","source_ids","automatic_merge","legal_parentage_verified"],f"igod_unmatched_department_heading_reconciliation[{i}]")
+                require(item,["heading_record_id","igod_organization_id","directory_heading","selector_candidate_ids","resolution_status","profile_url_derived","profile_root_directly_retrieved","listed_categories","child_directory_entry_count","evidence_claim_id","source_ids","automatic_merge","legal_parentage_verified"],f"igod_unmatched_department_heading_reconciliation[{i}]")
                 if item.get("heading_record_id") in seen: ERRORS.append(f"igod_unmatched_department_heading_reconciliation[{i}]: duplicate heading id")
                 seen.add(item.get("heading_record_id"))
+                if "canonical_selector_candidate_id" not in item: ERRORS.append(f"igod_unmatched_department_heading_reconciliation[{i}]: explicit null canonical mapping field required")
                 if any(x not in known_candidates for x in item.get("selector_candidate_ids",[])): ERRORS.append(f"igod_unmatched_department_heading_reconciliation[{i}]: candidate reference missing")
                 if any(x not in known_sources for x in item.get("source_ids",[])): ERRORS.append(f"igod_unmatched_department_heading_reconciliation[{i}]: source reference missing")
                 if item.get("evidence_claim_id") not in known_claims: ERRORS.append(f"igod_unmatched_department_heading_reconciliation[{i}]: evidence claim missing")
