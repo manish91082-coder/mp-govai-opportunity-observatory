@@ -788,3 +788,13 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - 1 detail profile found and reviewed (Panchayat and Rural Development Department, IGOD ID 10113).
 - 55 profile URLs remain not yet located. No non-existence inference.
 - Added validator and three tests to keep the queue complete and the unknown state explicit.
+
+
+## Final validation — 24 Dec 2026
+
+- Run #200: **SUCCESS**.
+- Registered sources: 110; data validation PASS.
+- Automated tests: **167 PASS**.
+- JavaScript syntax checks: both app.js and data.js PASS.
+- Includes the IGOD department-detail relationship pilot and 56-candidate profile discovery queue.
+- Parent candidate validation intentionally references `data/departments.json`; no legal entity promotion is required for a directory parent candidate.
