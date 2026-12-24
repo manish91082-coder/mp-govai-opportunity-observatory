@@ -42,3 +42,26 @@ No replacement/new system should be proposed until these mappings are resolved w
   https://www.ecabinet.mp.gov.in/
 
 Exact NIC publication day and metric-period basis are not supplied. Current December 2026 operation is not independently verified. The eCabinet portal's AI, paperless and video-conferencing statements are its public self-description, not a technical or security audit.
+
+
+## Integrated eMANDI/eANUGYA, HR, Payroll and Attendance — NIC September 2026 snapshot
+
+The NIC Madhya Pradesh State Profile (printed pages 32–33 of 53) reports the Integrated eMANDI and eANUGYA project for APMC commodity sales, covering the process from gate entry through generation of the final ANUGYA permit. It reports:
+- eMANDI implemented in 259 APMCs.
+- HR module implemented in 259 Mandi offices, seven divisional offices and 13 technical division offices.
+- HR application fixes, division/technical-division HR dashboards, Mandi-login HR functionality and additional HR reports.
+- Mandi Board Upasthiti App rolled out in Division and Technical Wings.
+- Payroll Module developed and implemented for MPSAMB.
+
+The same project section lists Payment Gateway Integration and Finance Management System as under development; work on eMANDI rollout to all 301 Sub-APMCs; and integrations with AGRMARKET 2.0 and CRISP as work items. These are **not** counted as completed deployment. The 301 Sub-APMC number is not a completed rollout count.
+
+### Anti-duplication decision
+
+Do not propose a separate GovAI HRIS, payroll, attendance, mandi transaction, finance or reporting platform from directory or manual evidence alone. Map exact module boundaries, system owner/operator, office coverage, current SOP, role permissions, exception handling, integrations and planned work first. Only owner-confirmed, measurable internal-workforce gaps can enter the opportunity pipeline.
+
+### Unverified items
+
+NIC's September 2026 profile is a publisher-reported snapshot, not a December 2026 live audit. Active employee counts, actual usage, current version, module availability by office, detailed HR/payroll/attendance workflow, process volumes, role access, data classes, retention, security controls, vendor/contract and integration status remain unverified. The older Secretary manual remains historical process evidence, not a current HR or payroll SOP. No employee, trader, farmer, payment or identity-level records are collected.
+
+Source: NIC Madhya Pradesh State Profile at a Glance, September 2026, printed pages 32–33:
+https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf#page=32

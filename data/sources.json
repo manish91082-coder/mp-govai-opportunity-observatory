@@ -1853,14 +1853,14 @@
     "url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf",
     "host": "cdnbbs.s3waas.gov.in",
     "source_type": "official_nic_state_profile",
-    "scope": "NIC Madhya Pradesh published implementation descriptions for eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard. Printed pages 15–16 contain system implementation details; printed pages 15–16 contain the CM Dashboard and eUttar project entries.",
+    "scope": "NIC Madhya Pradesh published implementation descriptions for eUttar, Chief Secretary Office MIS, eCabinet, CM Dashboard and Integrated eMANDI/eANUGYA. Printed pages 15–16 contain the four administrative/monitoring system descriptions; printed pages 32–33 contain eMANDI/eANUGYA APMC, HR, Payroll and attendance implementation details.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
     "published_month": "2026-09",
     "last_verified_at": "2026-12-24",
-    "notes": "Official NIC MP profile, September 2026. It is a dated publisher-reported implementation snapshot, not a live system audit. Exact publication day and period basis for reported totals are not stated. Current December 2026 usage, system identity/integration and security configuration remain unverified."
+    "notes": "Official NIC MP profile, September 2026. It is a dated publisher-reported implementation snapshot, not a live system audit. Exact publication day and period basis for reported totals are not stated. Current December 2026 usage, system identity/integration and security configuration remain unverified. Printed pages 32–33 inspected on 24 Dec 2026 for eMANDI/eANUGYA in 259 APMCs, HR module in 259 Mandi offices / 7 divisions / 13 technical division offices, MPSAMB Payroll and Upasthiti App rollout. This remains a September 2026 publisher-reported snapshot, not a Dec live audit. Payment Gateway, Finance Management System, rollout to 301 Sub-APMCs, AGRMARKET 2.0 and CRISP items are listed as development/work items, not completed deployment."
   },
   {
     "source_id": "SRC-SIDHI-GOVT-WEBSITES-2026-05",

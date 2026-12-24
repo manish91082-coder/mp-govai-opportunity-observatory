@@ -27,7 +27,11 @@ To avoid proposing duplicate software or disrupting an existing system, could th
 7. **Data governance:** What broad data classes are processed, what are retention and audit-log rules, and which categories may not be exported? No row-level or personally identifiable data is requested.
 8. **Integration and access:** Is a documented read-only API, approved aggregate report/export or sandbox available? What written terms, authentication, rate limits, approvals and security controls apply?
 9. **Current initiatives:** Are upgrades, replacement projects, integrations, cybersecurity remediation or vendor changes already planned? The Observatory must not duplicate existing funded work.
-10. **Validation contact:** Which authorised office/role can validate future process questions? Please provide a role or office contact channel, not employee personal details.
+10. **Module boundary and existing work:** Please distinguish eMANDI/eANUGYA, MP Farm Gate, HR, Payroll, Mandi Board Upasthiti App, Payment Gateway, Finance Management System, AGRMARKET 2.0 and CRISP. Which are separate products, modules or integrations?
+11. **Coverage and rollout status:** Please confirm the NIC profile's 259 APMCs, 259 Mandi offices, seven divisional offices and 13 technical division offices. What is the present status of the 301 Sub-APMC rollout item: completed, pilot, pending or planned?
+12. **HR, attendance and payroll:** Which current role-level processes are supported, what maker-checker/exception paths exist, and which reports/dashboards are active? Please distinguish MPSAMB Payroll from Mandi-office HR and Division/Technical-Wing attendance scope.
+13. **Development items:** What is the current status and owner of Payment Gateway Integration, Finance Management System, AGRMARKET 2.0 and CRISP integration work?
+14. **Validation contact:** Which authorised office/role can validate future process questions? Please provide a role or office contact channel, not employee personal details.
 
 ## Privacy and security boundary
 
