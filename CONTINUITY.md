@@ -1587,3 +1587,12 @@ Expand the profile/child-list method to the remaining departments where stable I
 - The selector registry separates `MP-DEPT-URBAN_HOUSING` and `MP-DEPT-ENVIRONMENT`; neither is selected as parent.
 - Added one unresolved observation and six edges with parent null and both candidate IDs retained. All six child references reuse existing global IGOD membership IDs.
 - Legal parentage and ownership remain unknown; no forced selector crosswalk was created.
+
+
+## IGOD profile mapping increment and CI acceptance — 24 December 2026
+
+- Added one additional unmatched parent-label observation: Bio Diversity and Bio Technology Department, IGOD organization ID 799, with one Others child (M.P. Biotechnology Council). No exact e-Service selector candidate exists; canonical parent remains null and no candidate is inferred. Existing membership ID `IGOD-MP-OTHERS-018` is reused.
+- Combined Housing and Environment label (org 4556) remains unresolved between `MP-DEPT-URBAN_HOUSING` and `MP-DEPT-ENVIRONMENT`; six children remain under null canonical parent.
+- Current totals: 17 profile/label observations; 82 directory child edges; 75 mapped to a single selector candidate; 7 unresolved parent edges (6 multi-candidate, 1 no exact selector match); 82 membership-reconciliation rows.
+- 56-department queue remains 1 directly reviewed, 14 profile IDs resolved from category links, and 41 not yet located. Two unmatched IGOD labels are separately tracked and are not forced into the selector queue.
+- GitHub Actions run #309: **SUCCESS** — 114 registered sources; 189 tests passed; JS syntax checks passed.
