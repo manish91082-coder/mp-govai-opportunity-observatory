@@ -1640,3 +1640,18 @@ Three added relationships:
 SPARROW correction: the NIC MP page footer is 04.12.2026, not 05 Feb 2025. The body says ten departments but no metric cutoff. The separate Assembly transcript of 23 Feb 2026 says 26 departments and about 34,000 ACR submitters and is marked uncorrected/not for publication. Keep source-specific values separate and unresolved.
 
 Next execution point: build and validate an authoritative role-level responsibility and system-of-record crosswalk for employee master, attendance, leave, transfer, appraisal, payroll and tour/activity events. Separate policy owner, process owner, application developer, implementing agency, host/operator, data controller and record owner. No new platform, biometric analytics or integration is approved. Owner-validation request remains draft_not_sent; no Government communication made.
+
+
+## Seven-system responsibility crosswalk and Department Enquiry mapping - 24 December 2026
+
+Canonical snapshot: 126 sources, 148 claims, 13 digital-system observations, 10 coverage observations, 10 unresolved relationships and seven first-pass responsibility observations. All sources remain disabled/manual-review-only where source access/terms gates are not cleared.
+
+The responsibility matrix is stored in data/system_responsibility_observations.json. It separates policy owner, administrative owner, process owner, application developer, implementation agency, host/operator, data controller and record authority. Public source attributions are not promoted to legal owner/current assignment.
+
+Department Enquiry System is added as a separate internal employee disciplinary-enquiry tool. Published functions include case/charge entry, hearings, witnesses/evidence, final decisions/orders and pending monitoring; roles include Department Admin, Nodal, Disciplinary, Delinquent and Inquiry Officer. A new relationship to eHRMS is unresolved because sharing hrms.mp.gov.in as a domain does not prove product/database/SSO identity. No duplicate case-management system is proposed.
+
+Social Justice Directorate letter dated 03 Feb 2026 reports 640 eHRMS registrations across 52 districts and one FY 2025-26 annual property-declaration upload from Panna by that date. It lacks workforce denominator and active use. It is not statewide adoption rate and the property return is not an ACR count.
+
+MAP_IT to MPSEDC transfer: CPCT official portal reproduces DoST order 10-1/2019/41-2 dated 08 Feb 2021 transferring MAP_IT projects, assets and mandates to MPSEDC. Original S&T signed order remains pending. eHRMS Video Manual credits CoE MPSEDC; legacy homepage footer remains MAP_IT. This is an institutional continuity clue, not proof of product policy/data ownership.
+
+Next execution: validate original GAD/S&T orders, product identities, systems of record, record custodians and data-controller/operator roles; use authorised aggregate/role-level evidence only. No Government contact made; owner-validation draft remains unsent.
