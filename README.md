@@ -70,9 +70,9 @@ Current research snapshot:
 - 67 entity candidates and 56 selector-to-Schedule crosswalk rows are maintained; legal master department count remains null.
 - IGOD has 136 raw directory memberships and 82 department-profile child edges; 75 edges have a single selector-candidate mapping and 7 remain unresolved. These are directory-only relationships, not confirmed legal parentage.
 - IGOD department profile queue: 1 profile reviewed, 14 organization IDs resolved from category links, 41 not yet located. A new 24 Dec observation records 54 IGOD department-list results and that page's update footer; it is not a department master count and the complete result names are not extracted.
-- Operational research includes 6 statewide process observations and 8 system-coverage observations. Confirmed opportunity records remain empty; hypotheses remain hypotheses until process-owner validation.
+- Operational research includes 6 statewide process observations, 9 dated system-coverage observations and 8 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
 - Tender taxonomy/classifier has 18 categories; manual CSV/JSON candidate intake is implemented. No verified tender records have been ingested.
-- 114 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled.
+- 114 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
 - The public dashboard and deterministic draft composer exist. No AI provider/backend, live daily crawler, government production integration or verified hosted deployment is connected.
 
 Do not present IGOD/e-Service counts as the official department count, directory links as legal parentage, published process observations as validated gaps, or tender candidates as verified procurement lifecycle records. The 24 Dec IGOD refresh and its limitations are documented in `PROJECT_PLAN.md` and the evidence registry.
@@ -313,3 +313,12 @@ All new processes remain public-system observations only: current Dec 2026 usage
 ## Latest accepted checkpoint — 24 December 2026
 
 Main HEAD `30478417b991a9a396535b6039ba93031463daf6`; GitHub Actions Run #136 SUCCESS. Validation reports 108 registered sources, 131 automated tests passed and both JavaScript syntax checks passed. The system coverage view now displays eight dated snapshots with source, publication precision, evidence status and interpretation caveats; it no longer presents the February 2026 Assembly transcript as the sole source or a live statewide KPI.
+
+
+## Latest research increment — eMANDI/eANUGYA coverage and anti-duplication — 24 December 2026
+
+NIC Madhya Pradesh State Profile (September 2026, printed pages 32–33) reports eMANDI in 259 APMCs; HR module in 259 Mandi offices, seven divisional offices and 13 technical division offices; MPSAMB Payroll; and Mandi Board Upasthiti App rollout in Division/Technical Wings. Payment Gateway and Finance Management System are listed as under development; rollout to 301 Sub-APMCs and AGRMARKET 2.0 / CRISP integrations are work items, not completed deployment.
+
+The canonical data includes evidence claim `CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09`, coverage observation `SYS-COVERAGE-EMANDI-NIC-2026-09`, and system record `SYSOBS-MP-EMANDI-EANUGYA-2026-09`. The existing discovery lead and owner-validation queue were updated. Existing HR/payroll/attendance/transaction functionality creates a strict anti-duplication gate; no new opportunity was promoted. The four older Secretary-manual workflow hypotheses remain historical-only. Current owner, SOP, role permissions, active usage, security, integrations and December 2026 status remain unverified.
+
+See [Project Continuity](CONTINUITY.md) and [Statewide System / Process Baseline](docs/STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md).
