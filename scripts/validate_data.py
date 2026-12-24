@@ -165,7 +165,9 @@ def main():
             source_ids={x.get("source_id") for x in load("sources") or []}
             claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
             for i,item in enumerate(value):
-                require(item,["event_id","event_date","event_type","identity_dimension","legal_effect_summary","immediate_effect","formal_office_establishment","source_ids","claim_ids","evidence_grade","caveat"],f"office_identity_timeline[{i}]")
+                require(item,["event_id","event_date","event_type","identity_dimension","legal_effect_summary","formal_office_establishment","source_ids","claim_ids","evidence_grade","caveat"],f"office_identity_timeline[{i}]")
+                if "immediate_effect" not in item: ERRORS.append(f"office_identity_timeline[{i}]: missing required field immediate_effect")
+                elif item.get("immediate_effect") is not None and not isinstance(item.get("immediate_effect"), bool): ERRORS.append(f"office_identity_timeline[{i}]: immediate_effect must be true, false or null")
                 if item.get("event_id") in seen: ERRORS.append(f"office_identity_timeline[{i}]: duplicate event_id")
                 seen.add(item.get("event_id"))
                 if not item.get("source_ids") or not set(item.get("source_ids",[])).issubset(source_ids): ERRORS.append(f"office_identity_timeline[{i}]: unresolved source IDs")

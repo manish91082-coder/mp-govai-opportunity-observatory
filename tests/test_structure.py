@@ -480,6 +480,17 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(by_serial["08"]["successor_relationship_status"], "not_established")
         self.assertIsNone(by_serial["08"]["legal_effective_from"])
 
+    def test_office_identity_timeline_allows_unknown_immediacy_as_explicit_null(self):
+        rows = load("office_identity_timeline.json")
+        self.assertEqual(len(rows), 14)
+        self.assertTrue(all("immediate_effect" in x for x in rows))
+        unknown = [x for x in rows if x["immediate_effect"] is None]
+        self.assertGreaterEqual(len(unknown), 8)
+        for item in unknown:
+            self.assertIn("commencement", item["caveat"].lower() + " " + item["legal_effect_summary"].lower())
+        formation = next(x for x in rows if x["event_type"] == "formal_department_head_office_integration_and_establishment")
+        self.assertIs(formation["immediate_effect"], True)
+
     def test_clrm_identity_timeline_keeps_september_orders_distinct_and_october_integration_formal(self):
         rows = load("office_identity_timeline.json")
         events = {x["event_id"]: x for x in rows}
