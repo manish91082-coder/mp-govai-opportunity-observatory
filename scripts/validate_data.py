@@ -600,7 +600,7 @@ def main():
                 if item.get("statement_status")=="official_department_directorate_letter_2026-02-03":
                     if item.get("source_id")!="SRC-MP-SOCIAL-JUSTICE-EHRMS-LETTER-2026-02-03" or item.get("snapshot_date")!="2026-02-03": ERRORS.append(f"system_coverage_observations[{i}]: Social Justice eHRMS row must retain the exact 03 Feb 2026 source/date")
                     if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"system_coverage_observations[{i}]: directorate snapshot cannot prove current Dec 2026 status")
-                    if not any(x.get("metric")=="Officers/employees with information registered in eHRMS" and x.get("value")==640 for x in item.get("metric_values",[])): ERRORS.append(f"system_coverage_observations[{i}]: preserve the 640 registration figure and its unit/caveat")
+                    if not any(x.get("metric")=="Officer/employee information registered in eHRMS" and x.get("value")==640 for x in item.get("metric_values",[])): ERRORS.append(f"system_coverage_observations[{i}]: preserve the 640 registration figure and its unit/caveat")
                     if not any(x.get("metric")=="FY 2025-26 annual property declarations uploaded" and x.get("value")==1 for x in item.get("metric_values",[])): ERRORS.append(f"system_coverage_observations[{i}]: preserve the single property-return upload separately from ACR")
                 if item.get("statement_status")=="uncorrected_assembly_proceedings_not_for_publication" and item.get("source_id")!="SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23": ERRORS.append(f"system_coverage_observations[{i}]: Assembly transcript rows must retain source-specific caveat")
                 if item.get("statement_status")=="official_nic_state_profile_july_2025":
