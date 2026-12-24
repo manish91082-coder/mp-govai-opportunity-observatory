@@ -60,7 +60,22 @@ Static HTML/CSS/JavaScript and versioned JSON. Cloudflare Pages is the static-ho
 This repository is Public. Commit only code and public, non-sensitive research. Never commit secrets, credentials, personal employee data, restricted documents or unpublished government contracts.
 
 ## Current status
-Latest accepted main HEAD at 24 Dec 2026: `f3a3df75716393593e2f4456a9b6d0c631bfb775`; GitHub Actions Run #130 passed dataset validation, 124 automated tests and JavaScript syntax checks. The product has two intelligence engines: operational automation opportunity discovery across MP Government institutions, and public IT/AI/automation/technology tender intelligence, connected by an interactive research dashboard and source-linked Mini-DPR Studio. Implemented: 18-category tender taxonomy/classifier and filters; 18 discovery-only automation hypotheses and 9 source-derived process observations; deterministic Concept Note/preliminary Mini-DPR generation with Markdown/print export; CSV/JSON manual tender candidate intake; active read-only GitHub Actions intake workflow; source-access assessments and access-request template. No real tender records have been ingested; all procurement portals remain disabled for automation. The access-request template is prepared but not sent. No AI provider/backend, live daily tender crawler, confirmed opportunity records, government integration or verified hosted dashboard deployment is connected. The authoritative statewide master department count remains null pending GAD reconciliation.
+
+The canonical product has two intelligence engines: (1) operational automation opportunity discovery across MP Government institutions, and (2) public IT/AI/automation/technology tender intelligence. Both feed the interactive research dashboard, evidence centre and source-linked Concept Note / preliminary Mini-DPR Studio.
+
+Latest accepted research baseline before the 24 Dec directory-refresh commit: main HEAD `28feba515b53a1e6c769731b85f53a415d3f7ab7`; GitHub Actions Run #314 succeeded with dataset validation, 189 automated tests and JavaScript syntax checks. The live [Actions page](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions) is authoritative for validation of subsequent commits.
+
+Current research snapshot:
+- 56 MP e-Service selector labels are preserved as candidates; not a certified GAD count.
+- 67 entity candidates and 56 selector-to-Schedule crosswalk rows are maintained; legal master department count remains null.
+- IGOD has 136 raw directory memberships and 82 department-profile child edges; 75 edges have a single selector-candidate mapping and 7 remain unresolved. These are directory-only relationships, not confirmed legal parentage.
+- IGOD department profile queue: 1 profile reviewed, 14 organization IDs resolved from category links, 41 not yet located. A new 24 Dec observation records 54 IGOD department-list results and that page's update footer; it is not a department master count and the complete result names are not extracted.
+- Operational research includes 6 statewide process observations and 8 system-coverage observations. Confirmed opportunity records remain empty; hypotheses remain hypotheses until process-owner validation.
+- Tender taxonomy/classifier has 18 categories; manual CSV/JSON candidate intake is implemented. No verified tender records have been ingested.
+- 114 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled.
+- The public dashboard and deterministic draft composer exist. No AI provider/backend, live daily crawler, government production integration or verified hosted deployment is connected.
+
+Do not present IGOD/e-Service counts as the official department count, directory links as legal parentage, published process observations as validated gaps, or tender candidates as verified procurement lifecycle records. The 24 Dec IGOD refresh and its limitations are documented in `PROJECT_PLAN.md` and the evidence registry.
 
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
 NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.
