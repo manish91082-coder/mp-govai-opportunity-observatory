@@ -80,6 +80,51 @@
       },
       "review_required": {
         "type": "boolean"
+      },
+      "profile_page_directly_retrieved": {
+        "type": "boolean"
+      },
+      "profile_id_resolution_method": {
+        "type": "string"
+      },
+      "parent_listing_page_url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "listed_categories": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "category_code",
+            "category_label",
+            "result_count",
+            "category_page_url",
+            "listed_child_names"
+          ],
+          "properties": {
+            "category_code": {
+              "type": "string"
+            },
+            "category_label": {
+              "type": "string"
+            },
+            "result_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "category_page_url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "listed_child_names": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
       }
     }
   },
