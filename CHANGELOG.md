@@ -1,3 +1,9 @@
+## 4.6 — 24 December 2026
+- Connected the controlled tender taxonomy to the frontend dataset loader.
+- Rebuilt Tender Intelligence view with issuer, technology category, lifecycle and full-text filters; added reset control, source-monitoring health and issuer/category/deadline columns.
+- Empty tender view now explicitly distinguishes “no records ingested” from “no tenders issued”.
+- No source activation or tender ingestion performed.
+
 ## 4.5 — 24 December 2026
 - Added a bilingual, controlled technology tender taxonomy with 18 categories for direct and embedded IT/AI/digital procurement.
 - Added an offline, deterministic candidate classifier preserving matched terms and source-text fields; it does not fetch, verify, or publish tenders.

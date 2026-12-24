@@ -1136,3 +1136,8 @@ See docs/README.md for the document index. GitHub remains the only canonical wor
 ## Tender taxonomy increment — 24 December 2026
 
 The next execution after the dual-engine product specification is a controlled tender classification layer. The implementation adds 18 bilingual taxonomy categories, a tender schema with issuer/source/status/evidence/review fields, and an offline rule-based candidate classifier. It must not be described as a live tender crawler or AI extraction engine. MP Tenders remains disabled pending source terms/access review. The classifier does not infer tender status, award, deadline or procurement legality. Human review remains mandatory.
+
+
+## Tender dashboard integration — 24 December 2026
+
+The Tender Intelligence UI is now wired to the controlled 18-category taxonomy and supports search, issuer/entity, technology category and lifecycle filters. It displays source-monitoring health and explicitly identifies the difference between an empty dataset and an absence of tenders. Tender records remain empty; source monitoring remains disabled; no AI tender extraction is connected. See latest execution checkpoint and GitHub Actions run after commit.

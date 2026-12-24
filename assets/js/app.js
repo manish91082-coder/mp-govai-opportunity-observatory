@@ -1,6 +1,6 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
-  const state = { tab: "overview", lang: "hi", query: "", entityType: "all", tenderStatus: "all" };
+  const state = { tab: "overview", lang: "hi", query: "", tenderQuery: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -259,9 +259,68 @@
   }
 
   function renderTenders() {
-    const q = state.query.toLowerCase();
-    const rows = arr("tenders").filter(x => `${x.title || ""} ${x.reference_number || ""}`.toLowerCase().includes(q) && (state.tenderStatus === "all" || x.current_status === state.tenderStatus));
-    $("#tender-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.title)}</td><td>${esc(x.reference_number || "Not disclosed")}</td><td>${badge(x.current_status || "unknown")}</td><td>${esc(x.last_verified_at || "")}</td><td><a href="${esc(x.official_portal_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
+    const allTenders = arr("tenders");
+    const entityRows = [...arr("departments"), ...arr("entities")];
+    const entityById = new Map(entityRows.map(x => [x.entity_id, x]));
+    const taxonomy = arr("tender_taxonomy");
+    const categoryById = new Map(taxonomy.map(x => [x.category_id, x]));
+    const sourceRows = arr("sources").filter(x => x.source_type === "official_procurement_portal" || /tender|procurement/i.test(x.source_id || ""));
+    const enabledSources = sourceRows.filter(x => x.enabled === true && x.terms_review_status === "approved").length;
+
+    const sourceHealth = $("#tender-source-health");
+    if (sourceHealth) {
+      sourceHealth.innerHTML = sourceRows.length
+        ? sourceRows.map(x => {
+            const status = x.enabled === true && x.terms_review_status === "approved"
+              ? (state.lang === "hi" ? "मॉनिटरिंग सक्षम" : "Monitoring enabled")
+              : (state.lang === "hi" ? "अनुमति/शर्त समीक्षा लंबित" : "Access/terms review pending");
+            return `<div class="health-line"><span>${esc(x.title)} · ${esc(x.publisher)}</span><strong>${esc(status)}</strong></div>`;
+          }).join("") + `<div class="muted">${state.lang === "hi" ? "सक्रिय स्वीकृत स्रोत" : "Approved enabled sources"}: ${enabledSources} / ${sourceRows.length}. ${state.lang === "hi" ? "जब तक source-specific access/terms review पूरा नहीं होता, कोई automatic daily fetch नहीं चलेगा।" : "No automatic daily fetch runs until source-specific access/terms review is complete."}</div>`
+        : `<div class="muted">${state.lang === "hi" ? "अभी कोई procurement source registry में दर्ज नहीं है।" : "No procurement sources are registered yet."}</div>`;
+    }
+
+    const issuerOptions = [...new Map(allTenders.map(x => {
+      const rawName = x.issuer_name_as_published || x.issuing_entity_name || "Unresolved issuer";
+      const key = x.issuing_entity_id || `raw:${rawName.toLowerCase()}`;
+      const entity = x.issuing_entity_id ? entityById.get(x.issuing_entity_id) : null;
+      return [key, { key, label: entity ? (entity.name_hi || entity.name) : rawName }];
+    })).values()].sort((a,b) => a.label.localeCompare(b.label));
+    $("#tender-issuer").innerHTML = `<option value="all">${state.lang === "hi" ? "सभी विभाग / संगठन" : "All departments / organisations"}</option>` +
+      issuerOptions.map(x => `<option value="${esc(x.key)}">${esc(x.label)}</option>`).join("");
+    if (!issuerOptions.some(x => x.key === state.tenderIssuer)) state.tenderIssuer = "all";
+    $("#tender-issuer").value = state.tenderIssuer;
+
+    $("#tender-category").innerHTML = `<option value="all">${state.lang === "hi" ? "सभी तकनीकी श्रेणियाँ" : "All technology categories"}</option>` +
+      taxonomy.map(x => `<option value="${esc(x.category_id)}">${esc(state.lang === "hi" ? x.label_hi : x.label_en)}</option>`).join("");
+    if (state.tenderCategory !== "all" && !categoryById.has(state.tenderCategory)) state.tenderCategory = "all";
+    $("#tender-category").value = state.tenderCategory;
+
+    const q = state.tenderQuery.toLowerCase().trim();
+    const rows = allTenders.filter(x => {
+      const entity = x.issuing_entity_id ? entityById.get(x.issuing_entity_id) : null;
+      const issuerName = entity ? (entity.name_hi || entity.name) : (x.issuer_name_as_published || x.issuing_entity_name || "");
+      const categoryNames = (x.category || []).map(id => {
+        const category = categoryById.get(id);
+        return category ? `${category.label_en} ${category.label_hi} ` : id;
+      }).join(" ");
+      const searchable = `${x.title || ""} ${x.description || ""} ${x.reference_number || ""} ${issuerName} ${x.issuer_name_as_published || ""} ${categoryNames}`.toLowerCase();
+      const issuerKey = x.issuing_entity_id || `raw:${(x.issuer_name_as_published || x.issuing_entity_name || "Unresolved issuer").toLowerCase()}`;
+      return searchable.includes(q)
+        && (state.tenderStatus === "all" || x.current_status === state.tenderStatus)
+        && (state.tenderIssuer === "all" || issuerKey === state.tenderIssuer)
+        && (state.tenderCategory === "all" || (x.category || []).includes(state.tenderCategory));
+    });
+
+    $("#tender-table").innerHTML = rows.length ? rows.map(x => {
+      const entity = x.issuing_entity_id ? entityById.get(x.issuing_entity_id) : null;
+      const issuerName = entity ? (entity.name_hi || entity.name) : (x.issuer_name_as_published || x.issuing_entity_name || "Unresolved issuer");
+      const categories = (x.category || []).map(id => {
+        const category = categoryById.get(id);
+        return esc(category ? (state.lang === "hi" ? category.label_hi : category.label_en) : id);
+      }).join(", ") || (state.lang === "hi" ? "श्रेणी समीक्षा लंबित" : "Classification pending");
+      const deadline = x.revised_deadline || x.original_deadline || "Not published";
+      return `<tr><td><strong>${esc(x.title)}</strong><div class="muted">${esc(x.reference_number || "Reference not disclosed")}</div></td><td>${esc(issuerName)}${x.issuer_resolution_status ? `<div class="muted">${esc(x.issuer_resolution_status)}</div>` : ""}</td><td>${categories}</td><td>${esc(deadline)}</td><td>${badge(x.current_status || "unknown")}</td><td>${esc(x.last_verified_at || "Not verified")}</td><td><a href="${esc(x.official_portal_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`;
+    }).join("") : `<tr><td colspan="7" class="empty">${t("noRecords")}<div class="muted">${state.lang === "hi" ? "खाली सूची का अर्थ यह नहीं कि कोई टेंडर जारी नहीं हुआ; पहले स्रोत समीक्षा और data ingestion पूरा होना चाहिए।" : "An empty list does not mean no tenders were issued; source review and data ingestion are still pending."}</div></td></tr>`;
   }
 
   function renderOpportunities() {
@@ -317,8 +376,11 @@
     if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   });
   $("#entity-search").addEventListener("input", e => { state.query = e.target.value; renderEntities(); });
-  $("#tender-search").addEventListener("input", e => { state.query = e.target.value; renderTenders(); });
+  $("#tender-search").addEventListener("input", e => { state.tenderQuery = e.target.value; renderTenders(); });
   $("#entity-type").addEventListener("change", e => { state.entityType = e.target.value; renderEntities(); });
   $("#tender-status").addEventListener("change", e => { state.tenderStatus = e.target.value; renderTenders(); });
+  $("#tender-issuer").addEventListener("change", e => { state.tenderIssuer = e.target.value; renderTenders(); });
+  $("#tender-category").addEventListener("change", e => { state.tenderCategory = e.target.value; renderTenders(); });
+  $("#tender-reset").addEventListener("click", () => { state.tenderQuery = ""; state.tenderStatus = "all"; state.tenderIssuer = "all"; state.tenderCategory = "all"; $("#tender-search").value = ""; $("#tender-status").value = "all"; renderTenders(); });
   window.GOVAI.ready.then(render);
 })();

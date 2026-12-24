@@ -470,3 +470,19 @@ Delivered:
 - `docs/TENDER_TAXONOMY_RULES.md`: operating rules and limitations.
 
 No source was enabled. No tender record was fabricated. This increment is complete only after the commit's GitHub Actions validation run succeeds.
+
+
+## Tender dashboard integration — 24 Dec 2026
+
+**Starting HEAD:** e0b1989cc2b04d7e4e6b2eeb55516f86ff1a233d  
+**Scope:** Connect taxonomy and future records to the existing Tender Intelligence UI.
+
+Delivered:
+- Frontend loader now loads `data/tender_taxonomy.json`.
+- Tender filters: free-text, issuer/entity, technology category and lifecycle state.
+- Tender table displays issuer/entity resolution state, technology category, latest known deadline, lifecycle, last verified date and official source.
+- Source monitoring health shows registered procurement sources and whether terms/access review permits monitoring.
+- Reset control added; tender search state is separate from entity search state.
+- Empty state explicitly states that no ingested records is not proof that no tender exists.
+
+No tender sources were enabled and no active tender records were fabricated. AI tender summarisation and scheduled source crawling remain future increments.

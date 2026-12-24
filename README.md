@@ -57,7 +57,7 @@ Static HTML/CSS/JavaScript and versioned JSON. Cloudflare Pages is the static-ho
 This repository is Public. Commit only code and public, non-sensitive research. Never commit secrets, credentials, personal employee data, restricted documents or unpublished government contracts.
 
 ## Current status
-Phase 1 Master Government Entity Registry reconciliation is underway. Latest verified main commit at 24 Dec 2026 is 7b783ab7236ad4fd045871795077ada2becdc5be; GitHub Actions Run #105 passed 105 structural tests. The authoritative statewide master department count remains null until current GAD Rules/Schedule and relevant reorganisation orders are reconciled. Tender monitoring and AI runtime are specified but not yet live.
+Phase 1 Master Government Entity Registry reconciliation is underway. Latest verified main commit at 24 Dec 2026: e0b1989cc2b04d7e4e6b2eeb55516f86ff1a233d; GitHub Actions Run #107 passed. A controlled 18-category tender taxonomy and offline candidate classifier now exist. Tender dashboard supports issuer/category/status filtering, but tender records remain empty and source monitoring remains disabled pending source-specific review. AI runtime and Mini-DPR generation are not yet live. The authoritative statewide master department count remains null pending GAD reconciliation.
 
 
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
