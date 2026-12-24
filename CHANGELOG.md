@@ -561,3 +561,8 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Added separate reconciliation for Bio Diversity and Bio Technology (ID 799) and Housing and Environment (ID 4556).
 - Preserved one unmatched and one composite/ambiguous mapping status; no forced mapping to the e-Service selector candidates.
 - Recorded seven visible child entries and added schema, validator and regression tests.
+
+
+## CI acceptance after unmatched IGOD heading register — 24 December 2026
+- GitHub Actions run #236 passed: dataset validator, 170 tests and both JavaScript syntax checks.
+- The explicit-null canonical mapping validation for unresolved headings is now accepted.
