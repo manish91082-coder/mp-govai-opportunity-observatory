@@ -847,3 +847,11 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Sources validated: 110; automated tests: **176 PASS**.
 - JavaScript syntax: app.js PASS, data.js PASS.
 - Fourteen portal/platform candidates are registered as discovery leads only; no internal-workforce or deployment claim.
+
+
+## e-Mandi / e-Uparjan / Safari evidence refinement — 24 Dec 2026
+
+- e-Mandi: current role-login surface + historical NIC employee/Secretary manual; P1 owner-validation candidate, current active use unknown.
+- e-Uparjan: six-stage public procurement chain documented; Aadhaar-linked/bank data excluded.
+- Safari booking: current citizen booking and 2026-27 rulebook surface; out-of-scope internal-workforce dependency only.
+- Added four sources/claims, candidate metadata enrichment, schema/test updates. No verified opportunities created.
