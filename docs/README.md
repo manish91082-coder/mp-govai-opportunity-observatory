@@ -11,6 +11,7 @@ This directory contains the canonical product specification for the MP GovAI Opp
 5. [Mini-DPR Studio](MINI_DPR_STUDIO.md) — concept-note and Mini-DPR generation requirements and quality gates.
 6. [Zero-cost Research and Ingestion Stack](ZERO_COST_RESEARCH_AND_INGESTION_STACK.md) — approved no-TinyFish, no-paid-browser-agent operating model and source-permission gates.
 7. [IGOD Entity Crosswalk — first strict pass](IGOD_ENTITY_CROSSWALK_2026-12-24.md) — 136 raw memberships mapped against the existing entity registry without fuzzy or automatic merges.
+8. [Unmatched IGOD department headings](../data/igod_unmatched_department_heading_reconciliation.json) — two extra directory headings retained outside the selector crosswalk.
 8. [IGOD Department Detail Parentage Research — 24 December 2026](IGOD_DEPARTMENT_PARENTAGE_RESEARCH_2026-12-24.md) — one source-verified department profile and four child-directory edges, explicitly not legal parentage.
 9. [Continuity Audit — 24 December 2026](CONTINUITY_AUDIT_2026-12-24.md) — recovered intent, actual implementation status, limitations and exact handoff point.
 
