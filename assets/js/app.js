@@ -382,7 +382,7 @@
       const affected = (x.affected_department_ids || []).map(id => entityById.get(id)).filter(Boolean);
       hypotheses.push({
         id: x.hypothesis_id, scopeKey: "statewide",
-        scopeLabel: state.lang === "hi" ? `राज्यव्यापी · ${affected.length} department references` : `Statewide · ${affected.length} department references`,
+        scopeLabel: state.lang === "hi" ? `राज्यव्यापी · ${(x.affected_department_ids || []).length} विभाग अनुसूची संदर्भ` : `Statewide · ${(x.affected_department_ids || []).length} Schedule department references`,
         title: x.title, problem: x.legal_trigger || "",
         existing: x.current_process_workflow_state || "Not obtained",
         candidateSupport: x.candidate_ai_support || [], firstTest: x.next_research_action || "",

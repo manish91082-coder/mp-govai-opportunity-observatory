@@ -500,3 +500,13 @@ Delivered:
 - Adds regression tests to enforce 18 discovery-only hypotheses, zero confirmed workflow gaps and nine research-only process observations.
 
 This view is an evidence inventory, not a claim that these workflows are currently deployed or that an operational gap has been confirmed. The canonical process dataset remains empty pending process-owner validation and normalised process records.
+
+
+## Source register correction — 24 Dec 2026
+
+The procurement source register now contains 105 total public source records, including three official procurement portal candidates:
+- MP Tenders — primary MP portal candidate.
+- GeM — supplementary/conditional source; confirm MP issuer applicability.
+- CPPP — supplementary source; confirm MP issuer publication.
+
+All three remain `enabled=false`, `terms_review_status=pending_manual_review`, `monitoring_mode=manual_review_only`. No automated daily tender fetch is running. The Automation Explorer summary layout is aligned to the existing metrics CSS and the statewide legal hypothesis now reports its underlying Schedule department-reference count, not the count of entities matched in the partial directory.

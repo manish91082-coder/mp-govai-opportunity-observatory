@@ -1146,3 +1146,8 @@ The Tender Intelligence UI is now wired to the controlled 18-category taxonomy a
 ## Operational automation explorer integration — 24 December 2026
 
 The Automation Opportunities view now aggregates the 18 existing discovery hypotheses and nine source-derived process observations. It exposes scope/entity and research-state filters, current-system overlap, candidate AI support, first validation action, data requirements, human controls, metrics and source links. All 18 remain discovery_hypothesis_only and workflow_gap_confirmed=false; all nine process observations remain research_candidate_only with unknown volumes. The canonical processes/opportunities datasets remain empty pending normalised and process-owner-validated records. This is not a verified statewide opportunities catalogue.
+
+
+## Source registry expansion and dashboard polish — 24 December 2026
+
+The source register contains 105 records, including MP Tenders, GeM and CPPP as the three procurement portal candidates. All three are disabled pending source-specific access/terms review. No daily tender monitoring is active. The Automation Explorer's statewide legal hypothesis label reports the Schedule's department-reference count rather than partial registry join matches.
