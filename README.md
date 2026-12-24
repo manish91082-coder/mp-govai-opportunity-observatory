@@ -369,6 +369,15 @@ Madhya Pradesh Gazette (Extraordinary) No.62 dated 09 March 2026, GAD Notificati
 
 The existing Government Department Enquiry System is the first portal to assess, not automatically a Rule 30A compliance certificate. Its 2024 onboarding manual describes one Ministry-level Department Admin and one Nodal Officer per department, plus one or more Disciplinary Authorities at authorised office levels. The public Nodal Officer roster retrieved 24 Dec 2026 showed 52 rows: 40 appointment-awaited, 11 non-placeholder populated and one Test placeholder. The roster has no page-specific last-updated date. This is a role-readiness signal only, not a legal department count, proof of appointments, active use or a non-compliance finding.
 
-A 20-point control matrix is stored at data/department_enquiry_compliance_controls.json; all 20 controls remain not_verified. A separate P1 owner-validation queue entry is SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12, draft-only, not contacted and not approved to send. The dedicated draft is docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md. No replacement portal is proposed; no disciplinary records or personal data are ingested.
+A 21-point control matrix is stored at data/department_enquiry_compliance_controls.json; all 21 controls remain not_verified. A separate P1 owner-validation queue entry is SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12, draft-only, not contacted and not approved to send. The dedicated draft is docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md. No replacement portal is proposed; no disciplinary records or personal data are ingested.
 
 A second third-party index (SRS Govt row 913) independently lists the 16 Mar 2026 GAD CCA amendment circular as F-6-2/0002/2026-GAD-03-01. This is bibliographic corroboration only; the circular attachment remains unread and no implementation instructions are inferred.
+
+
+## 2023–2024 Department Enquiry portal antecedents — 24 December 2026
+
+A third-party archive page reproduces GAD circular F 11-05/2021/1-10 dated 30 Apr 2024, citing GAD circular 425/1840713/2022/3/1 dated 26 Apr 2024. Its visible body says all departments were to bring pending departmental enquiry cases online on the portal created for those cases by 30 Apr 2024, and all departmental enquiry proceedings were to be conducted only on that portal. The linked Drive PDF is sign-in gated; the product name/ID is not in the accessible excerpt. It refers to MAP_IT technical assistance; this is historic attribution and must be reconciled with the 2021 MAP_IT-to-MPSeDC transfer.
+
+The 26 Apr 2024 circular is confirmed by index metadata and attachment preview only; its body is unread. No specific deadline or time limit is inferred from it. A 14 Jul 2023 index entry lists GAD circular एफ-6-1-2022-3-एक as concerning CCA Rule 10 amendment and show-cause notices through an online portal; the circular body is unread and the product identity remains unknown.
+
+New historic policy observations are POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30 and POL-MP-DE-RULE10-ONLINE-SCN-INDEX-2023-07-14. New compliance control DE-CCA-21 validates the prior administrative portal instruction and historic-to-current product continuity. All controls remain not_verified; no current compliance or 2024 rollout completion is claimed.

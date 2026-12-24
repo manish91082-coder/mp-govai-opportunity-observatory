@@ -1673,3 +1673,13 @@ Next execution point: secure the original GovtPress Gazette PDF and readable 16 
 
 
 Additional source cross-check: SRS Govt index row 913 also lists the GAD CCA amendment circular dated 16 Mar 2026 with reference F-6-2/0002/2026-GAD-03-01. This independently corroborates metadata already found via IndianEmployees; its attachment remains unread. Treat as metadata-only, not as a source of compliance instructions.
+
+
+## Historical Department Enquiry portal instruction trail — 24 December 2026
+
+Source/claim registers now include three pre-Rule-30A records:
+1. GAD circular F 11-05/2021/1-10, 30 Apr 2024: third-party archive reproduces text citing GAD circular 425/1840713/2022/3/1 dated 26 Apr 2024. The visible text says every department was to bring pending DE cases online by 30 Apr 2024 on the portal created for that purpose, and all DE proceedings were to be conducted only on that portal. The attached Drive PDF is sign-in gated. The portal product identity is not in the excerpt.
+2. GAD circular 425/1840713/2022/3/1, 26 Apr 2024: title, number and date are indexed; attachment unread. No case-ageing deadline or procedural rule is inferred.
+3. GAD circular एफ-6-1-2022-3-एक, 14 Jul 2023: index metadata references CCA Rule 10 amendment and show-cause notice through an online portal. Original content unread; no identity or current usage inferred.
+
+These records are historical administrative/metadata evidence and remain distinct from statutory Rule 30A (09 Mar 2026). New policy observations are POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30 and POL-MP-DE-RULE10-ONLINE-SCN-INDEX-2023-07-14. New control DE-CCA-21 asks whether the 2024 portal is the current hrms.mp.gov.in Department Enquiry System or a predecessor/different platform; it also asks for owner-authorised aggregate evidence of 2024 onboarding. All 21 controls remain not_verified. The 2024 MAP_IT support label is historic and does not override the 2021 MPSeDC transfer order.

@@ -655,3 +655,12 @@ The Department Enquiry System was extended using its 2024 onboarding manual and 
 Added 20 explicit controls in data/department_enquiry_compliance_controls.json. Every control requires owner confirmation and remains not_verified; duplicate_build_decision remains retain_existing_portal_pending_assessment. Dashboard and validator are being aligned to this dataset. A dedicated P1 validation queue entry SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12 and unsent draft docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md are now present.
 
 Next milestone: obtain original GovtPress Gazette PDF and the 16 Mar 2026 GAD forwarding circular; identify Rule 30A covered department/classes and formal portal designation; validate end-to-end stage coverage and Rule 30 / Rule 14 controls with authorised owners and non-identifying aggregates. No portal replacement, AI adjudication, legal action, notices or Government contact is authorised.
+
+
+## Pre-Rule 30A portal-adoption evidence and product-identity gate — 24 December 2026
+
+A third-party archive page reproduces GAD circular F 11-05/2021/1-10 dated 30 Apr 2024. It cites GAD circular 425/1840713/2022/3/1 dated 26 Apr 2024 and says all departments were to bring pending departmental enquiry cases online on the portal created for that purpose by 30 Apr 2024, with all DE proceedings thereafter to be conducted only on that portal. The attached PDF is sign-in gated. The portal product/application ID is not in the accessible excerpt, and actual department onboarding was not verified.
+
+The 26 Apr 2024 circular is metadata-only because its attachment is unread. A separate 14 Jul 2023 GAD index entry references CCA Rule 10 amendment and show-cause notice via an online portal; its body is unread. These antecedents are not proof that the 2023/2024 portal is the current hrms.mp.gov.in Department Enquiry System.
+
+Added historic policy observations POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30 and POL-MP-DE-RULE10-ONLINE-SCN-INDEX-2023-07-14, plus DE-CCA-21 in the 21-control compliance matrix. Next validation must reconcile (a) 2023 online Rule 10 SCN process, (b) 2024 pending-case portal and all-DE-action instruction, (c) current Department Enquiry System product identity, and (d) 2026 Rule 30A covered classes and portal designation. The 30 Apr 2024 circular's MAP_IT technical-assistance label is treated as historic and must be reconciled with the 2021 MPSeDC successor order. No current support owner is inferred.
