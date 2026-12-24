@@ -722,8 +722,8 @@
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
-    "last_verified_at": "2026-12-23",
-    "notes": "The page is a catalogue of training and implementation artefacts. It does not establish current live deployment, number of active users, district-wide adoption, department coverage, integrations or actual file workflow volumes. Linked PDFs/videos have not yet been opened or analysed."
+    "last_verified_at": "2026-12-24",
+    "notes": "Official Indore district page manually re-opened 24 Dec 2026. It is a catalogue last updated 13 Jan 2022. Linked 31-page receipt manual, 71-page eFile process manual, 23-page digitisation/migration manual and two-page blank file-movement format were inspected. This does not establish current live deployment, active users, district-wide adoption, integrations or current SOP."
   },
   {
     "source_id": "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
@@ -767,7 +767,7 @@
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
-    "last_verified_at": "2026-12-23",
+    "last_verified_at": "2026-12-24",
     "notes": "Linked from official Indore eOffice page. Contains legacy FTP login examples/credentials in sample screenshots; none are reproduced or used. Verify current approved transfer mechanisms and access controls before using this as current procedure."
   },
   {
@@ -782,7 +782,7 @@
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
-    "last_verified_at": "2026-12-23",
+    "last_verified_at": "2026-12-24",
     "notes": "Linked from official Indore eOffice page. Historical user manual; screenshots contain example user identifiers/person details, not copied. Also references a demo/practice site; do not use it for formal documents."
   },
   {
@@ -797,7 +797,7 @@
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
-    "last_verified_at": "2026-12-23",
+    "last_verified_at": "2026-12-24",
     "notes": "Blank form only, not completed office workflow data. Shows approval-level fields but not current Indore role titles or routing rules."
   },
   {

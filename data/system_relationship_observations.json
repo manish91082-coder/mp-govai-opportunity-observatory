@@ -78,5 +78,89 @@
     ],
     "evidence_grade": "V1",
     "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-EHRMS-EMANDI-HR-OVERLAP-2026-12",
+    "system_a_id": "SYSOBS-MP-EHRMS-2022",
+    "system_b_id": "SYSOBS-MP-EMANDI-EANUGYA-2026-09",
+    "relationship_type": "possible_functional_overlap_or_separate_workforce_domains",
+    "relationship_status": "integration_and_boundary_not_published",
+    "evidence_basis": "eHRMS portal content last updated 25 Jul 2022 lists eServiceBook, employee information, transfer history, ACR and leave records. NIC Sep 2026 profile reports eMANDI HR in 259 Mandi offices, seven divisions and 13 technical division offices, MPSAMB Payroll and an attendance app in Division/Technical Wings. These publications do not establish shared employees or records.",
+    "overlap_scope": "Employee master/service records, establishment/HR, leave/transfer/ACR domain, payroll and attendance may touch related workforce processes. Board/market committee populations may be separate from state department employees.",
+    "no_duplicate_build_rule": "Do not propose another state HRMS, Mandi HRIS, service-book, payroll or attendance platform until employee-population boundaries, system of record, native modules and owner-approved integration map are confirmed.",
+    "unresolved_items": [
+      "Current eHRMS owner/operator and entity coverage",
+      "Whether MPSAMB/Mandi/APMC staff are included in eHRMS",
+      "eMANDI HR versus eHRMS service-book/leave/transfer/ACR boundaries",
+      "Employee master identifiers and data lineage (field names only; no values)",
+      "Approved interfaces, data controller and processor roles"
+    ],
+    "source_ids": [
+      "SRC-MP-EHRMS-PORTAL-2022-07-25",
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026"
+    ],
+    "claim_ids": [
+      "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25",
+      "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-EHRMS-EOFFICE-PIMS-OVERLAP-2026-12",
+    "system_a_id": "SYSOBS-MP-EHRMS-2022",
+    "system_b_id": "SYSOBS-INDORE-EOFFICE-RESOURCES-2026",
+    "relationship_type": "possible_module_scope_overlap_not_deployment_identity",
+    "relationship_status": "integration_and_boundary_not_published",
+    "evidence_basis": "eHRMS portal describes eServiceBook and leave records. The Indore eOffice pre-implementation product-suite reference lists generic eServiceBook/PIMS and eLeave modules, but the district source does not prove those modules are deployed locally or statewide. This is product/module scope overlap requiring owner mapping, not proof of duplicate live systems.",
+    "overlap_scope": "Service-book, personnel record and leave-management modules.",
+    "no_duplicate_build_rule": "Do not commission a separate employee service-book or leave application until eHRMS and eOffice product/module deployment by entity, current system-of-record and data ownership are validated. Generic eOffice suite reference is not deployment proof.",
+    "unresolved_items": [
+      "Whether eOffice eServiceBook/PIMS and eLeave are deployed currently",
+      "Whether these modules are separate from, integrated with or superseded by eHRMS",
+      "Current eHRMS entity coverage and operator",
+      "System-of-record and retention rules for service-book/leave data"
+    ],
+    "source_ids": [
+      "SRC-MP-EHRMS-PORTAL-2022-07-25",
+      "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+      "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE"
+    ],
+    "claim_ids": [
+      "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25",
+      "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+      "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-EHRMS-SPARROW-APAR-BOUNDARY-2026-12",
+    "system_a_id": "SYSOBS-MP-EHRMS-2022",
+    "system_b_id": "SYSOBS-MP-SPARROW-2025",
+    "relationship_type": "possible_performance_record_domain_overlap_not_identity",
+    "relationship_status": "integration_and_boundary_not_published",
+    "evidence_basis": "eHRMS portal lists annual confidential report (ACR) records. NIC MP describes SPARROW as handling Annual Performance Appraisal Reports (APAR/PAR) and Immovable Property Returns. Similar performance-record terminology does not prove ACR/APAR are the same artefact, that applications share employee populations or that data is exchanged.",
+    "overlap_scope": "Employee appraisal/performance-record workflows, appraisal-cycle metadata and possible service-book references.",
+    "no_duplicate_build_rule": "Do not create a new appraisal or employee performance portal or assume ACR/APAR equivalence. Obtain current policy terminology, record authority, application identity, role/approval map and integration/data-lineage evidence first.",
+    "unresolved_items": [
+      "Current policy meaning/relationship between ACR and APAR",
+      "Current SPARROW service and employee-category coverage",
+      "Whether eHRMS stores same appraisal artefact or a service-book reference",
+      "APAR workflow, review hierarchy, due dates, exceptions and DPC hand-offs",
+      "Data classification, access controls, retention and public IPR disclosure boundaries"
+    ],
+    "source_ids": [
+      "SRC-MP-EHRMS-PORTAL-2022-07-25",
+      "SRC-NIC-MP-SPARROW-IMPLEMENTATION-2025-02-05",
+      "SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23"
+    ],
+    "claim_ids": [
+      "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25",
+      "CLM-NIC-MP-SPARROW-10-DEPARTMENTS-2025-02-05",
+      "CLM-MP-SPARROW-STATE-COVERAGE-2026-02-23"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
   }
 ]

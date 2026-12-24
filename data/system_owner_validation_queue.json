@@ -38,5 +38,49 @@
     "acceptance_gate": "No process is treated as current, no gap or AI opportunity is approved, and no integration is designed until an authorised owner confirms current facts and access scope.",
     "approved_to_send": false,
     "notes": "Research template only. New NIC September 2026 evidence records existing HR, Payroll and attendance components; this strengthens the anti-duplication gate and narrows validation to boundaries/current SOP/coverage. No external request sent, no government contact made; approval remains false."
+  },
+  {
+    "validation_id": "SYS-OWNER-VALIDATION-HR-STACK-2026-12",
+    "system_candidate_id": "SYSOBS-MP-EHRMS-2022",
+    "system_name": "MP employee HR / service-book / leave / APAR landscape: eHRMS, eMANDI HR, SPARROW and eOffice product-suite modules",
+    "priority": "P1_cross_system_boundary_validation",
+    "nominated_owner_hypothesis": "MAP_IT / MPSeDC / NIC MP, MPSAMB and line departments/boards may each hold different policy, application, hosting or operational responsibilities; no current owner matrix is verified.",
+    "nominated_owner_verified": false,
+    "owner_identity_status": "not_confirmed",
+    "validation_status": "draft_not_sent",
+    "external_contact_status": "not_contacted",
+    "request_template_path": "docs/MP_GOVT_HR_SYSTEMS_OWNER_VALIDATION_TEMPLATE.md",
+    "linked_evidence_claim_ids": [
+      "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25",
+      "CLM-NEGD-MP-EHRMS-IMPLEMENTING-AGENCY",
+      "CLM-NIC-MP-SPARROW-10-DEPARTMENTS-2025-02-05",
+      "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09",
+      "CLM-MP-SPARROW-STATE-COVERAGE-2026-02-23",
+      "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021"
+    ],
+    "required_confirmation_topics": [
+      "current policy, administrative, application, operating, hosting and data-controller roles for each system",
+      "current eHRMS entity coverage, employee groups, version, modules and rollout date",
+      "MAP_IT/CoE, MPSeDC, NIC MP and MPSAMB responsibilities; separate publisher, developer, implementer, host and operator",
+      "whether MPSAMB/Mandi Board/APMC staff are included in eHRMS or managed through eMANDI HR/payroll/attendance",
+      "whether eOffice eServiceBook/PIMS and eLeave are deployed and how they relate to eHRMS",
+      "whether eHRMS ACR and SPARROW APAR/PAR are the same artefact or distinct processes",
+      "current role-family workflows for joining/exit, service-book updates, leave, transfer, attendance correction, payroll and APAR; maker-checker and exception paths",
+      "system of record and field ownership for employee master, service book, leave, transfer, qualification, appraisal, attendance and payroll metadata; no field values",
+      "approved APIs/exports and whether systems exchange records; written access scopes and data minimisation",
+      "dated aggregate coverage and usage measures with denominator and population",
+      "data classification, retention, access, audit, privacy restrictions and security controls",
+      "planned upgrades/procurements/integrations and existing capabilities",
+      "measurable owner-confirmed internal workforce gaps; close as no-build if native systems meet the need or populations are distinct"
+    ],
+    "privacy_and_security_boundaries": [
+      "No employee names, IDs, mobile numbers, email addresses, Aadhaar, PAN, family/nominee details, dates of birth, home addresses or bank/payroll values.",
+      "No APAR/ACR ratings or narratives, property-return contents, confidential notesheets or service-book documents.",
+      "No passwords, OTPs, cookies, DSC keys, Aadhaar eSign data, secrets, authenticated access or private API endpoints.",
+      "Only public documentation and owner-authorised aggregate/role-level descriptions; no production integration or employee-record extraction."
+    ],
+    "acceptance_gate": "No shared HRMS, service-book, leave, appraisal, payroll or attendance system; AI copilot; integration; cost/savings estimate; or verified opportunity is approved until authorised owners confirm system boundaries, population coverage, current SOPs, data/security controls and a measurable internal-workforce gap.",
+    "approved_to_send": false,
+    "notes": "Internal research queue only. No communication sent and no Government contact made. Objective is to prevent duplicate HRMS/service-book/leave/APAR/payroll/attendance proposals and establish system-of-record boundaries."
   }
 ]
