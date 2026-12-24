@@ -2674,5 +2674,90 @@
     "root_profiles_directly_retrieved": false,
     "unmatched_heading_count": 2,
     "listed_child_count": 7
+  },
+  {
+    "claim_id": "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
+    "claim_text": "The official e-Anugya/e-Mandi homepage inspected on 24 December 2026 displays separate role-login routes for Mandi, Division, Mandi Board, Trader, Exporter, Mandi Board Programmer, OIC and State Statistics Commission. A further e-Mandi section lists entry-gate, auctioneer, weighman, Mandi Secretary, farmer and arhtiya logins. This confirms a current public role-login surface only; it does not establish active user counts, current role permissions, successful production operations or the current system owner/legal control.",
+    "publisher": "Madhya Pradesh State Agricultural Marketing Board, Government of Madhya Pradesh / National Informatics Centre",
+    "source_url": "https://eanugya.mp.gov.in/",
+    "published_date": null,
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported_current_homepage_role_links_observed",
+    "confidence": "high_for_visible_login_link_labels_only",
+    "scope_limit": "No authentication or login was attempted. Role link presence does not establish active users, actual permissions, current process execution, department ownership, production health or internal workforce use at specific locations.",
+    "review_required": true,
+    "observed_role_labels": [
+      "Mandi Login",
+      "Division Login",
+      "Mandi Board Login",
+      "Trader Login",
+      "Exporter Login",
+      "Mandi Board Programmer Login",
+      "OIC Login",
+      "State Statistics Commission Login",
+      "Entry Gate Login",
+      "Auctioneer Login",
+      "Weighman Login",
+      "Mandi Secretary Login",
+      "Farmer Login",
+      "Arhtiya Login"
+    ]
+  },
+  {
+    "claim_id": "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224",
+    "claim_text": "The official e-Mandi/e-Anugya Secretary User Manual published under the Madhya Pradesh State Agriculture Marketing Board and NIC identifies employee-login and Secretary-login training. It describes Mandi Board, divisional office, Mandi Secretary and employee login routes, employee registration and activation/deactivation, employee details, RO/challan entry, verification/cancellation, trader registration/account activation and related screens. The manual's second page includes an example date 03-01-2019. This is historical process documentation; it does not prove that each screen, role or workflow remains active in the December 2026 production system.",
+    "publisher": "Madhya Pradesh State Agricultural Marketing Board / National Informatics Centre",
+    "source_url": "https://eanugya.mp.gov.in/HR/Doc/User_ManualForMandiSecretary.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_manual_historical_workflow_described",
+    "confidence": "high_for_manual_content_and_role_descriptions",
+    "scope_limit": "Current SOP, current production deployment, user roles, active usage, data classification, retention, access controls and legal owner must be confirmed with the authorised system owner. Do not use manual credentials or sample values.",
+    "review_required": true,
+    "manual_page_references": [
+      "cover",
+      "2",
+      "4 onwards"
+    ],
+    "current_deployment_verified": false,
+    "employee_workflow_documented": true
+  },
+  {
+    "claim_id": "CLM-EUPARJAN-MP-CURRENT-PUBLIC-PROCESS-20261224",
+    "claim_text": "The official e-Uparjan portal inspected on 24 December 2026 describes a six-stage process: farmer registration, slot booking, procurement at procurement centres, transportation, storage at warehouses and direct payment to the farmer's registered Aadhaar-linked bank account. The public page also states the Rabi Marketing Year 2026-27 wheat registration window as 07 February to 10 March 2026. This establishes a public process description and seasonal information shown on the page; it does not establish the internal employee role matrix, active office usage, controls or current transaction volumes.",
+    "publisher": "Government of Madhya Pradesh / National Informatics Centre",
+    "source_url": "https://mpeuparjan.nic.in/",
+    "published_date": null,
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported_public_process_description",
+    "confidence": "high_for_visible_process_steps_and_season_dates",
+    "scope_limit": "No farmer data, Aadhaar number, bank account, transaction record or authenticated process was accessed. Internal workforce use and current operational configuration remain unverified.",
+    "review_required": true,
+    "process_steps": [
+      "farmer_registration",
+      "slot_booking",
+      "procurement_at_centre",
+      "transportation",
+      "warehouse_storage",
+      "payment_to_registered_bank_account"
+    ],
+    "personal_data_handling_warning": "No personal, Aadhaar-linked or bank data collection or ingestion permitted in this research."
+  },
+  {
+    "claim_id": "CLM-MP-FOREST-SAFARI-CITIZEN-BOOKING-20261224",
+    "claim_text": "The official MPOnline-hosted Madhya Pradesh Forest Department safari portal inspected on 24 December 2026 displays citizen booking and permit/re-ticket functionality, references a new 2026-27 rulebook and states citizen booking constraints. This supports classification as a citizen-facing reservation/transaction surface in the Observatory's anti-duplication inventory, not as a confirmed internal workforce automation target. A Department Login link is displayed, but no authenticated access or internal workflow was tested.",
+    "publisher": "Madhya Pradesh Forest Department / MPOnline",
+    "source_url": "https://forest.mponline.gov.in/ReTicketSearch.aspx?action=login",
+    "published_date": null,
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported_citizen_booking_surface_observed",
+    "confidence": "high_for_visible_booking_labels_and_2026_27_rulebook_reference",
+    "scope_limit": "No booking, login, payment or availability transaction was attempted. Internal department workflows and staff use remain unverified.",
+    "review_required": true,
+    "project_scope_treatment": "citizen_facing_dependency_only_no_new_internal_workforce_opportunity"
   }
 ]
