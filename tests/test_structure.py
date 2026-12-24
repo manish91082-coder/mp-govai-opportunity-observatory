@@ -279,7 +279,7 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(evidhan["operational_status"],"implemented_as_reported_in_NIC_State_Profile_July_2025")
         self.assertEqual(evidhan["reported_department_onboarding_count"],54)
     def test_ehrms_and_sparrow_snapshots_keep_dates_and_unknown_current_status(self):
-        rows = {x['system_observation_id']: x for x in load('digital_system_observations')}
+        rows = {x['system_observation_id']: x for x in load('digital_system_observations.json')}
         ehrms = rows['SYSOBS-MP-EHRMS-2022']
         sparrow = rows['SYSOBS-MP-SPARROW-2025']
         self.assertEqual(ehrms['public_description_last_updated'], '2022-07-25')
