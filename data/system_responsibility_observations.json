@@ -1,0 +1,544 @@
+[
+  {
+    "responsibility_observation_id": "SYSRESP-MP-EHRMS-2026-12",
+    "system_observation_id": "SYSOBS-MP-EHRMS-2022",
+    "system_name": "Madhya Pradesh eHRMS",
+    "roles": {
+      "policy_owner": {
+        "status": "cited_instruction_source_not_owner_verified",
+        "named_as_published": [
+          "GAD is cited as an instruction source in the Social Justice Directorate letter dated 03 Feb 2026; the original 21 Nov 2024 GAD direction was not retrieved."
+        ],
+        "note": "A cited instruction issuer is not automatically the policy owner or data controller for all modules/entities."
+      },
+      "administrative_owner": {
+        "status": "department_specific_process_authority_documented_statewide_owner_unresolved",
+        "named_as_published": [
+          "Participating line departments; Social Justice Directorate issued a department-specific implementation letter."
+        ],
+        "note": "No statewide administrative owner matrix was reviewed."
+      },
+      "process_owner": {
+        "status": "department_scope_and_roles_partially_published",
+        "named_as_published": [
+          "Line-department establishment/personnel authorities; Social Justice Directorate and district officers for its own onboarding/leave/property/ACR directions."
+        ],
+        "note": "Module-wise competent authority, approval delegation and current SOP remain unverified."
+      },
+      "application_developer": {
+        "status": "current_manual_credit_and_legacy_home_footer_attribution",
+        "named_as_published": [
+          "CoE, MPSeDC (eHRMS Video Manual footer)",
+          "CoE, MAP_IT (legacy homepage footer)"
+        ],
+        "note": "A reproduced S&T order says MAP_IT projects/assets/agreements/mandates transferred to MPSEDC on 08 Feb 2021; original signed order not retrieved."
+      },
+      "implementation_agency": {
+        "status": "NeGD_directory_named_not_contract_verified",
+        "named_as_published": [
+          "MPSEDC (NeGD India Stack Local eHRMS entry)"
+        ],
+        "note": "Implementer is not policy owner, host/operator or data controller."
+      },
+      "hosting_and_operations": {
+        "status": "portal_domain_observed_operator_not_published",
+        "named_as_published": [
+          "hrms.mp.gov.in public portal"
+        ],
+        "note": "Hosting provider, production operator, backup/DR and service contract not disclosed."
+      },
+      "data_controller": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "Controller/processor split among GAD, departments, MPSEDC and service providers is not established."
+      },
+      "record_authority": {
+        "status": "published_record_functions_authoritative_custodian_not_verified",
+        "named_as_published": [
+          "eServiceBook, employee/service information, leave, transfer history and ACR; historical manual also lists attendance/orderbook."
+        ],
+        "note": "Legal custodian, source-of-truth field matrix and retention authority remain unverified."
+      }
+    },
+    "source_ids": [
+      "SRC-MP-EHRMS-PORTAL-2022-07-25",
+      "SRC-MP-EHRMS-VIDEO-MANUAL-2022-07-25",
+      "SRC-NEGD-INDIASTACK-EHRMS-MP",
+      "SRC-MPSEDC-MAPIT-ASSETS-TRANSFER-2021-02-08",
+      "SRC-MP-SOCIAL-JUSTICE-EHRMS-LETTER-2026-02-03"
+    ],
+    "claim_ids": [
+      "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25",
+      "CLM-MP-EHRMS-ATTENDANCE-MODULE-2022-07-25",
+      "CLM-NEGD-MP-EHRMS-IMPLEMENTING-AGENCY",
+      "CLM-MPSEDC-MAPIT-ASSETS-PROJECTS-TRANSFER-2021-02-08",
+      "CLM-MP-SOCIAL-JUSTICE-EHRMS-ADOPTION-2026-02-03"
+    ],
+    "owner_identity_verified": false,
+    "current_dec_2026_assignment_verified": false,
+    "notes": "The 03 Feb 2026 Social Justice letter reports 640 records across 52 districts and one FY2025-26 annual property-return upload by that date. No workforce denominator; not an active-user or statewide metric.",
+    "next_validation_actions": [
+      "Retrieve original GAD direction dated 21 Nov 2024.",
+      "Obtain current entity-wise module/role and system-of-record matrix.",
+      "Separate policy, departmental process, developer, implementer, host/operator, controller and record custodian."
+    ]
+  },
+  {
+    "responsibility_observation_id": "SYSRESP-MP-SARTHAK-2026-12",
+    "system_observation_id": "SYSOBS-MP-SARTHAK-ATTENDANCE-2026",
+    "system_name": "SARTHAK — GIS Attendance Management System",
+    "roles": {
+      "policy_owner": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "MPSEDC is named as developer/implementer, not policy owner."
+      },
+      "administrative_owner": {
+        "status": "participating_departments_implied_not_mapped",
+        "named_as_published": [
+          "Participating government offices; State Admin, Office Admin and Reporting Officer roles described by NeGD."
+        ],
+        "note": "No administrative allocation order or competent authority list."
+      },
+      "process_owner": {
+        "status": "published_role_families_delegation_not_verified",
+        "named_as_published": [
+          "State Admin",
+          "Office Admin",
+          "Reporting Officer",
+          "Individual user"
+        ],
+        "note": "Attendance correction, remote attendance and tour-approval authority by department is not published."
+      },
+      "application_developer": {
+        "status": "NeGD_current_attribution_historical_MAPIT_manual",
+        "named_as_published": [
+          "MPSEDC (NeGD)",
+          "MAP_IT (historical SARTHAK manual cover)"
+        ],
+        "note": "The 2021 reproduced transfer notice is an institutional-continuity clue; current release maintainer should be confirmed."
+      },
+      "implementation_agency": {
+        "status": "named_by_NeGD_directory",
+        "named_as_published": [
+          "MPSEDC"
+        ],
+        "note": "Current implementation contract/operational scope not disclosed."
+      },
+      "hosting_and_operations": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "GIS demo manual hosting and NeGD directory do not identify production host/operator."
+      },
+      "data_controller": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "Controller for location, image, attendance, activity/tour data is unknown."
+      },
+      "record_authority": {
+        "status": "attendance_functions_described_authority_not_verified",
+        "named_as_published": [
+          "Geo-tagged check-in/out, office location, activity/tour marking, reports and HRMS API capability."
+        ],
+        "note": "No source identifies the legal attendance record or connected HRMS instances."
+      }
+    },
+    "source_ids": [
+      "SRC-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+      "SRC-MP-SARTHAK-MOBILE-MANUAL-HISTORICAL",
+      "SRC-MPSEDC-MAPIT-ASSETS-TRANSFER-2021-02-08"
+    ],
+    "claim_ids": [
+      "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+      "CLM-SARTHAK-LEGACY-MAPIT-USER-MANUAL-2026-12-24",
+      "CLM-MPSEDC-MAPIT-ASSETS-PROJECTS-TRANSFER-2021-02-08"
+    ],
+    "owner_identity_verified": false,
+    "current_dec_2026_assignment_verified": false,
+    "notes": "NeGD reports about 1.10 lakh users, 55 districts and 1,090+ offices without cutoff/denominator. API capability is not proof of eHRMS integration. No GPS trails, images, biometric templates or attendance rows stored.",
+    "next_validation_actions": [
+      "Obtain dated office/department coverage and denominator.",
+      "Identify attendance regularisation, remote-attendance and tour process owners.",
+      "Obtain current approved APIs and connected HRMS product identities.",
+      "Confirm data controller, retention and privacy/security controls."
+    ]
+  },
+  {
+    "responsibility_observation_id": "SYSRESP-MP-MANDIBOARD-UPASTHITI-2026-12",
+    "system_observation_id": "SYSOBS-MP-MANDIBOARD-UPASTHITI-2024",
+    "system_name": "MandiBoard Upasthiti App",
+    "roles": {
+      "policy_owner": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "Mandi Board branding and eMANDI context do not establish legal policy ownership."
+      },
+      "administrative_owner": {
+        "status": "MandiBoard_context_published_current_assignment_unverified",
+        "named_as_published": [
+          "MandiBoard Upasthiti manual; NIC Sep 2026 profile separately names an Upasthiti app in Division and Technical Wings."
+        ],
+        "note": "Exact app identity and current office owner unresolved."
+      },
+      "process_owner": {
+        "status": "published_role_families_delegation_not_verified",
+        "named_as_published": [
+          "Employee",
+          "Head Office (HO)",
+          "HR"
+        ],
+        "note": "These labels do not establish competent attendance approval/correction authority."
+      },
+      "application_developer": {
+        "status": "named_in_manual",
+        "named_as_published": [
+          "MPSC NIC (Bhopal)"
+        ],
+        "note": "Current maintainer/application owner not verified."
+      },
+      "implementation_agency": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "Formal implementing agency and contract not stated."
+      },
+      "hosting_and_operations": {
+        "status": "manual_hosted_under_eanugya_app_backend_not_verified",
+        "named_as_published": [
+          "Manual PDF hosted under eanugya.mp.gov.in"
+        ],
+        "note": "Manual hosting is not proof of app backend host/operator."
+      },
+      "data_controller": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "Controller for selfie/location/attendance/working-hour data unknown."
+      },
+      "record_authority": {
+        "status": "attendance_reports_described_authority_not_verified",
+        "named_as_published": [
+          "Geo-tagged/selfie attendance, attendance reports and daily working-hour count."
+        ],
+        "note": "Authoritative attendance event or payroll hand-off not published."
+      }
+    },
+    "source_ids": [
+      "SRC-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026"
+    ],
+    "claim_ids": [
+      "CLM-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
+      "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09"
+    ],
+    "owner_identity_verified": false,
+    "current_dec_2026_assignment_verified": false,
+    "notes": "Manual displays literal date 06/09/2024. Exact identity with NIC's 2026 Mandi Board Upasthiti reference is unresolved. No face, location or attendance data stored.",
+    "next_validation_actions": [
+      "Get application ID/version crosswalk with NIC's eMANDI app.",
+      "Confirm employee cohort, office coverage and approval/correction roles.",
+      "Verify backend host/operator, data controller, retention and payroll/HR interfaces."
+    ]
+  },
+  {
+    "responsibility_observation_id": "SYSRESP-MP-EMANDI-2026-12",
+    "system_observation_id": "SYSOBS-MP-EMANDI-EANUGYA-2026-09",
+    "system_name": "Integrated eMANDI and eANUGYA",
+    "roles": {
+      "policy_owner": {
+        "status": "project_scope_label_not_legal_owner",
+        "named_as_published": [
+          "NIC Sep 2026 project profile lists project under Krishi MANDI Samiti; Secretary manual identifies MPSAMB and NIC."
+        ],
+        "note": "Project placement/publisher credits do not settle statutory policy or legal ownership of each module."
+      },
+      "administrative_owner": {
+        "status": "board_and_mandi_context_published_module_delegation_unverified",
+        "named_as_published": [
+          "MPSAMB / Mandi Board context; NIC reports Mandi, Divisional and Technical Division coverage."
+        ],
+        "note": "eMANDI, HR, Payroll, Upasthiti, payment and finance may have different accountable offices."
+      },
+      "process_owner": {
+        "status": "role_families_published_current_SOP_unverified",
+        "named_as_published": [
+          "Mandi Secretary",
+          "Mandi employees",
+          "Mandi/Divisional/Board portal roles"
+        ],
+        "note": "Historical manual roles are not proof of current SOP or permissions."
+      },
+      "application_developer": {
+        "status": "NIC_publisher_manual_credit_not_formal_developer_contract",
+        "named_as_published": [
+          "NIC appears on Secretary manual and Sep 2026 project profile."
+        ],
+        "note": "Current developer/maintenance contract not disclosed."
+      },
+      "implementation_agency": {
+        "status": "not_published_as_single_agency_for_all_modules",
+        "named_as_published": [],
+        "note": "Reviewed sources do not establish one implementer/contract for all modules."
+      },
+      "hosting_and_operations": {
+        "status": "public_portal_observed_operator_not_published",
+        "named_as_published": [
+          "eanugya.mp.gov.in portal"
+        ],
+        "note": "App host, database operator, DR and module operator not published."
+      },
+      "data_controller": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "Controller for market, employee, farmer/trader, payroll and attendance data not identified."
+      },
+      "record_authority": {
+        "status": "functional_record_domains_described_authority_not_verified",
+        "named_as_published": [
+          "APMC sale gate-entry to ANUGYA permit; Mandi HR; MPSAMB Payroll; Upasthiti references."
+        ],
+        "note": "Legal source-of-record for permits, employee master, attendance, payroll and payments remains unverified."
+      }
+    },
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+      "SRC-EMANDI-MP-PORTAL-2026-12-24",
+      "SRC-EMANDI-MP-SECRETARY-USER-MANUAL"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09",
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224",
+      "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224"
+    ],
+    "owner_identity_verified": false,
+    "current_dec_2026_assignment_verified": false,
+    "notes": "NIC reports eMANDI in 259 APMCs; HR in 259 Mandi offices, 7 Divisional and 13 Technical Division offices; MPSAMB Payroll. Rollout to 301 Sub-APMCs remains work-in-progress.",
+    "next_validation_actions": [
+      "Obtain project/administrative orders and owner/operator matrix by module.",
+      "Resolve employee populations versus eHRMS, SARTHAK and Upasthiti.",
+      "Obtain current SOP/system-of-record matrix for market transaction, HR, payroll, attendance and payment."
+    ]
+  },
+  {
+    "responsibility_observation_id": "SYSRESP-MP-SPARROW-2026-12",
+    "system_observation_id": "SYSOBS-MP-SPARROW-2025",
+    "system_name": "SPARROW / APAR and Immovable Property Returns",
+    "roles": {
+      "policy_owner": {
+        "status": "government_adoption_mandate_reported_administering_department_unidentified",
+        "named_as_published": [
+          "NIC MP says Government of Madhya Pradesh mandated adoption across departments."
+        ],
+        "note": "Issuing authority and current policy administration department not identified."
+      },
+      "administrative_owner": {
+        "status": "participating_departments_implied_not_mapped",
+        "named_as_published": [
+          "Participating Government departments and officer services"
+        ],
+        "note": "Department nodal offices and responsibilities not published."
+      },
+      "process_owner": {
+        "status": "workflow_domain_published_role_authority_unverified",
+        "named_as_published": [
+          "State Administrative Service and State Police Service were early rollouts; APAR/PAR and IPR functions described."
+        ],
+        "note": "Reviewing/accepting authorities and department process owners not mapped."
+      },
+      "application_developer": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "SDC deployment does not identify developer."
+      },
+      "implementation_agency": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "No current implementation agency named."
+      },
+      "hosting_and_operations": {
+        "status": "State_Data_Centre_deployment_reported_operator_not_verified",
+        "named_as_published": [
+          "NIC MP page reports SPARROW at State Data Centre in 2017."
+        ],
+        "note": "Hosting contract, runtime operator and maintenance not specified."
+      },
+      "data_controller": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "Controller/record custodian for APAR/ACR/IPR contents unknown."
+      },
+      "record_authority": {
+        "status": "APAR_and_IPR_functions_described_authority_not_verified",
+        "named_as_published": [
+          "Online APAR/PAR workflow and IPR filing/disclosure."
+        ],
+        "note": "Legal custody, approval authority, retention and ACR/APAR equivalence unresolved."
+      }
+    },
+    "source_ids": [
+      "SRC-NIC-MP-SPARROW-IMPLEMENTATION-2025-02-05",
+      "SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-SPARROW-10-DEPARTMENTS-2025-02-05",
+      "CLM-MP-SPARROW-STATE-COVERAGE-2026-02-23"
+    ],
+    "owner_identity_verified": false,
+    "current_dec_2026_assignment_verified": false,
+    "notes": "NIC footer is 04.12.2026 but ten-department metric cutoff is unstated. Assembly 26 departments/~34,000 ACR submitters dated 23 Feb 2026 is uncorrected/not for publication.",
+    "next_validation_actions": [
+      "Acquire Government adoption order and current nodal/administrative owner.",
+      "Verify active department denominator and reporting period.",
+      "Map ACR/APAR terminology, eHRMS linkages, approval hierarchy and record custody."
+    ]
+  },
+  {
+    "responsibility_observation_id": "SYSRESP-MP-DEPARTMENT-ENQUIRY-2026-12",
+    "system_observation_id": "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024",
+    "system_name": "Madhya Pradesh Department Enquiry System",
+    "roles": {
+      "policy_owner": {
+        "status": "department_scope_published_policy_owner_unmapped",
+        "named_as_published": [
+          "Public portal says GAD and other departments."
+        ],
+        "note": "Applicable conduct/disciplinary rules and policy issuer not identified."
+      },
+      "administrative_owner": {
+        "status": "department_admin_role_design_published_assignments_unverified",
+        "named_as_published": [
+          "One Ministry-level Department Admin per department; may create Nodal Officers."
+        ],
+        "note": "Role design is not proof of current appointment or legal delegation."
+      },
+      "process_owner": {
+        "status": "published_role_families_delegation_unverified",
+        "named_as_published": [
+          "Nodal Officer",
+          "Disciplinary Officer",
+          "Delinquent Officer",
+          "Inquiry Officer"
+        ],
+        "note": "Competent authority and delegation require applicable service/disciplinary rules."
+      },
+      "application_developer": {
+        "status": "named_in_public_portal_footer",
+        "named_as_published": [
+          "CoE, MPSEDC"
+        ],
+        "note": "Current maintainer/contract not specified."
+      },
+      "implementation_agency": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "MPSeDC onboarding assistance does not establish implementation contract."
+      },
+      "hosting_and_operations": {
+        "status": "public_path_observed_host_operator_unpublished",
+        "named_as_published": [
+          "hrms.mp.gov.in/s_a_p/DE/"
+        ],
+        "note": "Same domain does not prove shared database/platform/operator with eHRMS."
+      },
+      "data_controller": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "Disciplinary records are sensitive; controller/processor and custody not stated."
+      },
+      "record_authority": {
+        "status": "case_documentation_described_custodian_unverified",
+        "named_as_published": [
+          "Enquiry details, charges, hearing dates, witnesses, evidence, decisions/orders and pending case status."
+        ],
+        "note": "Case-file system of record, retention/legal hold and disclosure authority unresolved."
+      }
+    },
+    "source_ids": [
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024",
+      "SRC-MP-DEPARTMENT-ENQUIRY-DEPT-ADMIN-ROLES-2026-12-24"
+    ],
+    "claim_ids": [
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
+      "CLM-MP-DEPARTMENT-ENQUIRY-ADMIN-ROLE-DESIGN-2026-12-24"
+    ],
+    "owner_identity_verified": false,
+    "current_dec_2026_assignment_verified": false,
+    "notes": "Publicly described internal disciplinary-enquiry tool. No case IDs, charges, witness/evidence, personnel or orders collected. Same hrms.mp.gov.in domain is not proof of shared eHRMS application.",
+    "next_validation_actions": [
+      "Confirm product ID and whether companion app or separate application from eHRMS.",
+      "Retrieve applicable GAD/service disciplinary orders and competent authorities.",
+      "Verify deployment, controller, operator, audit, retention and legal-hold requirements using role/aggregate evidence."
+    ]
+  },
+  {
+    "responsibility_observation_id": "SYSRESP-MP-EOFFICE-RESOURCES-2026-12",
+    "system_observation_id": "SYSOBS-INDORE-EOFFICE-RESOURCES-2026",
+    "system_name": "eOffice (district resource catalogue)",
+    "roles": {
+      "policy_owner": {
+        "status": "GAD_process_mandate_published_software_owner_unidentified",
+        "named_as_published": [
+          "GAD 14 Feb 2025 eSign/process circular is a workflow-control mandate."
+        ],
+        "note": "Process mandate does not identify software ownership."
+      },
+      "administrative_owner": {
+        "status": "district_resource_catalogue_only",
+        "named_as_published": [
+          "District Administration Indore page lists training and eOffice manuals."
+        ],
+        "note": "No statewide platform owner or current Indore administrator identified."
+      },
+      "process_owner": {
+        "status": "historical_manual_roles_published_current_assignment_unverified",
+        "named_as_published": [
+          "Receipt/file handlers, section/branch and approving officers in historical manuals."
+        ],
+        "note": "Current assignments and delegation not verified."
+      },
+      "application_developer": {
+        "status": "not_published_for_current_MP_deployment",
+        "named_as_published": [],
+        "note": "Generic product references and historical Indore manuals do not establish a current MP customisation developer."
+      },
+      "implementation_agency": {
+        "status": "not_published_for_current_indore_deployment",
+        "named_as_published": [],
+        "note": "Catalogue is not evidence of current implementation contract."
+      },
+      "hosting_and_operations": {
+        "status": "not_published_in_reviewed_sources",
+        "named_as_published": [],
+        "note": "No current host/operator or deployment boundary verified."
+      },
+      "data_controller": {
+        "status": "department_records_role_not_formally_mapped",
+        "named_as_published": [],
+        "note": "Department record and retention authorities need entity-specific orders."
+      },
+      "record_authority": {
+        "status": "historical_file_and_receipt_functions_documented_current_record_authority_unverified",
+        "named_as_published": [
+          "Historical manuals describe receipts, eFile, notesheets, drafts, approvals, dispatch and movement."
+        ],
+        "note": "Current production use, version, authoritative record location and retention remain not_verified."
+      }
+    },
+    "source_ids": [
+      "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
+      "SRC-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-PDF",
+      "SRC-MP-GAD-EOFFICE-ESIGN-CIRCULAR-2025-02-14"
+    ],
+    "claim_ids": [
+      "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026",
+      "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021",
+      "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14"
+    ],
+    "owner_identity_verified": false,
+    "current_dec_2026_assignment_verified": false,
+    "notes": "This is a public resource catalogue plus historical manuals, not proof of deployment in every Indore or MP office. Generic eServiceBook/PIMS/eLeave capability remains separate from deployment evidence.",
+    "next_validation_actions": [
+      "Obtain current NIC/MP eOffice product identity, deployment list, version, host and contract.",
+      "Confirm departmental record authority, retention, eSign responsibilities and routing configuration.",
+      "Map generic eServiceBook/PIMS/eLeave deployment separately from eHRMS."
+    ]
+  }
+]
