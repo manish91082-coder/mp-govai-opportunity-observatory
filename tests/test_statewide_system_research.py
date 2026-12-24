@@ -49,7 +49,7 @@ class StatewideSystemResearchTests(unittest.TestCase):
 
     def test_statewide_processes_remain_observations_not_gaps(self):
         rows = load("statewide_process_observations.json")
-        self.assertEqual(len(rows), 9)
+        self.assertEqual(len(rows), 6)
         sources = {x["source_id"] for x in load("sources.json")}
         claims = {x["claim_id"] for x in load("evidence_claims.json")}
         systems = {x["system_observation_id"] for x in load("digital_system_observations.json")}
@@ -65,7 +65,7 @@ class StatewideSystemResearchTests(unittest.TestCase):
 
     def test_system_overlaps_are_unresolved_and_block_duplicate_build(self):
         rows = load("system_relationship_observations.json")
-        self.assertEqual(len(rows), 6)
+        self.assertEqual(len(rows), 9)
         allowed = {"identity_mapping_unresolved","integration_and_boundary_not_published","product_and_data_lineage_unresolved"}
         self.assertTrue(all(x["relationship_status"] in allowed for x in rows))
         self.assertTrue(all(x["no_duplicate_build_rule"] and x["unresolved_items"] for x in rows))
