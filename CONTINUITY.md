@@ -1621,3 +1621,22 @@ System inventory now has 10 digital-system observations, 117 sources and 139 evi
 These relations are possible functional overlaps only. Shared employee populations, application identity, system-of-record, interface and current owner remain unverified. Employee workflow use/integrations remain not_verified.
 
 A P1 cross-system owner-validation queue item and draft template at docs/MP_GOVT_HR_SYSTEMS_OWNER_VALIDATION_TEMPLATE.md have been prepared. It is not sent and no Government contact has been made. No HR system, AI copilot or integration has been approved. Next step: verify current HR system population and module boundaries, then assess whether any owner-confirmed process gap survives native capability/anti-duplication review.
+
+## Attendance architecture and HR system-of-record continuation - 24 December 2026
+
+Latest accepted data checkpoint before this increment: main was at the HR overlap checkpoint with 10 digital-system observations and 6 relationships. This increment expands the evidence layer to 12 digital-system observations and 9 relationships.
+
+New/current evidence:
+- SARTHAK: NeGD India Stack Local names MPSEDC as developer and implementing agency; reports about 1.10 lakh active users, 55 districts and 1,090+ government offices. Measurement cutoff and denominator methodology are not stated; specific HRMS integrations are not identified. Treat counts as publisher-reported directory claims, not audited current values.
+- eHRMS: its video-manual index lists attendance configuration/apply/update topics as well as leave and orderbook workflows; displayed page update date 25 Jul 2022. This is historical module documentation, not proof of present use.
+- MandiBoard Upasthiti: official eAnugya-hosted manual displays update date 06/09/2024 and credits MPSC NIC (Bhopal) as developer; describes Android, employee/HO/HR roles, geotagging, selfie/eye-blink attendance, location address, attendance report and daily working hours. Do not ingest faces, location or attendance rows.
+- MPSEDC is identified as under DoST in the MP Semiconductor Policy 2025, as a policy-specific institutional affiliation clue only; it does not confer eHRMS/SARTHAK policy ownership or data-controller status.
+
+Three added relationships:
+1. eHRMS attendance module and SARTHAK API-based attendance/HRMS integration capability (actual MP eHRMS connection not established).
+2. Integrated eMANDI/eANUGYA and MandiBoard Upasthiti manual identity (likely related naming, exact product/version boundary unresolved).
+3. SARTHAK and MandiBoard Upasthiti (possible population/attendance overlap; whether MPSAMB/board offices are in SARTHAK footprint unknown).
+
+SPARROW correction: the NIC MP page footer is 04.12.2026, not 05 Feb 2025. The body says ten departments but no metric cutoff. The separate Assembly transcript of 23 Feb 2026 says 26 departments and about 34,000 ACR submitters and is marked uncorrected/not for publication. Keep source-specific values separate and unresolved.
+
+Next execution point: build and validate an authoritative role-level responsibility and system-of-record crosswalk for employee master, attendance, leave, transfer, appraisal, payroll and tour/activity events. Separate policy owner, process owner, application developer, implementing agency, host/operator, data controller and record owner. No new platform, biometric analytics or integration is approved. Owner-validation request remains draft_not_sent; no Government communication made.
