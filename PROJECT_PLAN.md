@@ -574,3 +574,8 @@ Created 14 name-based IGOD digital service/platform discovery leads. Exact-name 
 e-Mandi is now the highest-priority system for owner validation because the current official homepage exposes office/employee-role login routes and the historical NIC/Board manual documents employee/Secretary workflows. Next, obtain current owner confirmation of operating department/board, module list, current SOP/version, active role families (not employee identities), authorised aggregate volumes, data classification, and official access/API terms. Do not propose new AI until native workflow capability and verified gaps are known.
 
 e-Uparjan remains a public procurement dependency and Safari remains a citizen booking dependency. Neither is promoted as an internal-workforce opportunity on current evidence.
+
+
+## IGOD combined Housing and Environment label — 24 December 2026
+
+Captured the combined IGOD label, its six child entries and the category-link paths resolving to organization ID 4556. Because the selector inventory lists separate Urban Development and Housing and Environment candidates, no one-to-one identity mapping was made. Keep parent null and both candidates visible until GAD allocation/organisation documents resolve it.
