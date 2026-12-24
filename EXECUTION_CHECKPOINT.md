@@ -739,3 +739,16 @@ Next: retrieve and checksum original Government Press Gazette PDFs starting with
 - Official Terms of Use and Hyperlink Policy pages inspected; both contain no substantive policy text and show last updated 15 Nov 2018.
 - No API/export or unattended-access permission is established by the pages.
 - Portal remains disabled/manual-review-only. This does not mean access is prohibited; permission status remains unknown.
+
+
+## Zero-cost stack and IGOD directory refresh — 24 Dec 2026
+
+- TinyFish is not used. Canonical architecture: native web search/open for source discovery and manual page review; Python standard-library processing; GitHub repository; GitHub Actions for deterministic validation; GitHub Pages for static dashboard delivery.
+- Full policy, source-gate and cost controls: `docs/ZERO_COST_RESEARCH_AND_INGESTION_STACK.md`.
+- IGOD Commissions / Committees now has a current snapshot of 7 named entries (page footer 23 Dec 2026; inspected 24 Dec 2026). The older 6-entry capture is superseded.
+- IGOD raw memberships: 136; website URLs: 114; unique normalized domains: 114; records without website URL: 22. Duplicate audit does not establish distinct legal entities.
+- IGOD Others: 30/40 named rows; IGOD Districts: 25/55 named rows. Both extraction statuses remain partial.
+- State District Portal's separate 55 geography candidates remain in `data/district_directory_candidates.json`; do not confuse this with the incomplete IGOD 55-record membership snapshot.
+- Added regression tests for current Commission count, evidence linkage, audit consistency and partial-coverage flags.
+
+Next: complete approved/manual IGOD pagination, then entity-to-directory crosswalk and parentage verification. Keep Gazette and procurement automated fetching disabled until the source-permission gate passes.
