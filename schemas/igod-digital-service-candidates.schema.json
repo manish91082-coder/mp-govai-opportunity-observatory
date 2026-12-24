@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD digital service and platform discovery leads",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "candidate_id",
+      "igod_directory_label",
+      "department_candidate_id",
+      "department_directory_heading",
+      "igod_organization_id",
+      "directory_category_code",
+      "directory_category_label",
+      "department_category_page_url",
+      "source_relationship_id",
+      "evidence_claim_ids",
+      "evidence_source_ids",
+      "candidate_type",
+      "functional_scope",
+      "intended_audience",
+      "internal_workforce_use_status",
+      "citizen_transaction_scope_status",
+      "system_owner_status",
+      "deployment_status",
+      "current_capabilities_status",
+      "existing_inventory_exact_name_match",
+      "potential_overlap_status",
+      "project_scope_treatment",
+      "opportunity_status",
+      "automatic_opportunity_generation",
+      "legal_entity_or_system_status_inferred",
+      "notes"
+    ],
+    "properties": {
+      "candidate_id": {
+        "type": "string"
+      },
+      "igod_directory_label": {
+        "type": "string"
+      },
+      "department_candidate_id": {
+        "type": "string"
+      },
+      "department_directory_heading": {
+        "type": "string"
+      },
+      "igod_organization_id": {
+        "type": "string"
+      },
+      "directory_category_code": {
+        "type": "string"
+      },
+      "directory_category_label": {
+        "type": "string"
+      },
+      "department_category_page_url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "official_website_url": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "source_relationship_id": {
+        "type": "string"
+      },
+      "evidence_claim_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_source_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "discovery_basis": {
+        "type": "string"
+      },
+      "candidate_type": {
+        "const": "digital_service_or_platform_discovery_lead"
+      },
+      "functional_scope": {
+        "const": "not_assessed_from_directory_label"
+      },
+      "intended_audience": {
+        "const": "not_verified"
+      },
+      "internal_workforce_use_status": {
+        "const": "not_verified"
+      },
+      "citizen_transaction_scope_status": {
+        "const": "not_assessed"
+      },
+      "system_owner_status": {
+        "const": "not_verified"
+      },
+      "deployment_status": {
+        "const": "not_verified"
+      },
+      "current_capabilities_status": {
+        "const": "not_verified"
+      },
+      "existing_inventory_exact_name_match": {
+        "type": "boolean"
+      },
+      "existing_inventory_match_names": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "potential_overlap_status": {
+        "const": "not_assessed_beyond_exact_name"
+      },
+      "project_scope_treatment": {
+        "const": "dependency_and_anti_duplication_inventory_only_until_internal_workforce_use_is_verified"
+      },
+      "opportunity_status": {
+        "const": "not_a_verified_automation_opportunity"
+      },
+      "automatic_opportunity_generation": {
+        "const": false
+      },
+      "legal_entity_or_system_status_inferred": {
+        "const": false
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  }
+}
