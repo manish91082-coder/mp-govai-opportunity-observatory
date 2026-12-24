@@ -34,7 +34,7 @@ jobs:
 
       - name: Validate input path
         env:
-          INPUT_PATH: \${{ inputs.input_path }}
+          INPUT_PATH: ${{ inputs.input_path }}
         run: |
           python - <<'PY'
           import os
@@ -53,8 +53,8 @@ jobs:
 
       - name: Build candidate and review artifacts
         env:
-          INPUT_PATH: \${{ inputs.input_path }}
-          DEFAULT_SOURCE_ID: \${{ inputs.default_source_id }}
+          INPUT_PATH: ${{ inputs.input_path }}
+          DEFAULT_SOURCE_ID: ${{ inputs.default_source_id }}
         run: |
           mkdir -p artifacts/intake
           python scripts/ingest_tender_candidates.py \
@@ -107,7 +107,7 @@ jobs:
         if: success()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: mp-govai-tender-intake-\${{ github.run_number }}
+          name: mp-govai-tender-intake-${{ github.run_number }}
           path: artifacts/intake/
           if-no-files-found: error
           retention-days: 7
