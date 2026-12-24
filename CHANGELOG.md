@@ -589,3 +589,9 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Added e-Uparjan six-stage public process and Aadhaar/bank data exclusion caveat.
 - Classified Forest Safari as citizen-facing reservation dependency only, not an internal workforce opportunity.
 - Updated digital service candidate schema, validator and regression tests.
+
+
+## Unresolved Housing and Environment IGOD label — 24 December 2026
+- Added combined IGOD label (organization ID 4556), six child edges and one profile observation.
+- Kept selector parent unresolved between Urban Development and Housing and Environment; no canonical assignment.
+- Added validator and schema support for source-backed null-parent observations and regression tests.
