@@ -157,3 +157,10 @@ The current official page describes six stages: farmer registration, slot bookin
 The official Forest Department / MPOnline page displays citizen booking, permits/re-ticket and 2026-27 rulebook information. A Department Login link is present, but no authenticated workflow was inspected. Keep it outside the internal-workforce opportunity scope unless separately authorised employee-process evidence is obtained.
 
 The e-Mandi, e-Uparjan and Safari source/claim references are registered in `data/sources.json` and `data/evidence_claims.json`. The 14 digital-service candidate rows have been enriched without promoting any to a verified opportunity.
+
+
+## Unresolved combined department label added — 24 December 2026
+
+The IGOD listing also exposes **Housing and Environment Department, Madhya Pradesh** with four child categories: Directorates (1), Boards (3), Statutory/Autonomous Bodies (1), and Others (1). The category-link paths resolve to organization ID `4556`.
+
+The 56-row e-Service candidate inventory contains separate **Urban Development and Housing Department** (`MP-DEPT-URBAN_HOUSING`) and **Environment Department** (`MP-DEPT-ENVIRONMENT`) candidates. The combined IGOD label cannot be safely mapped to either one from the evidence reviewed. One observation and six directory edges therefore retain a null canonical parent and both candidate IDs. The six children reuse existing raw membership IDs. Legal parentage, ownership and administrative control remain unverified.
