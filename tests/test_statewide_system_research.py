@@ -39,7 +39,7 @@ class StatewideSystemResearchTests(unittest.TestCase):
 
     def test_source_metric_period_and_current_status_caveats_are_preserved(self):
         rows = [x for x in load("system_coverage_observations.json") if x["statement_status"] == "official_nic_state_profile_september_2026"]
-        self.assertEqual(len(rows), 4)
+        self.assertEqual(len(rows), 5)
         self.assertTrue(all(x["snapshot_date_precision"] == "publication_month_only; source does not specify metric-period basis" for x in rows))
         self.assertTrue(all(x["current_dec_2026_status"] == "not_verified" for x in rows))
         euttar = next(x for x in rows if x["observation_id"] == "SYS-COVERAGE-MP-EUTTAR-NIC-2026-09")
