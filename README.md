@@ -70,9 +70,9 @@ Current research snapshot:
 - 67 entity candidates and 56 selector-to-Schedule crosswalk rows are maintained; legal master department count remains null.
 - IGOD has 136 raw directory memberships and 82 department-profile child edges; 75 edges have a single selector-candidate mapping and 7 remain unresolved. These are directory-only relationships, not confirmed legal parentage.
 - IGOD department profile queue: 1 profile reviewed, 14 organization IDs resolved from category links, 41 not yet located. A new 24 Dec observation records 54 IGOD department-list results and that page's update footer; it is not a department master count and the complete result names are not extracted.
-- Operational research includes 6 statewide process observations, 9 dated system-coverage observations and 10 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
+- Operational research includes 6 statewide process observations, 9 dated system-coverage observations and 12 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
 - Tender taxonomy/classifier has 18 categories; manual CSV/JSON candidate intake is implemented. No verified tender records have been ingested.
-- 117 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
+- 121 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
 - The public dashboard and deterministic draft composer exist. No AI provider/backend, live daily crawler, government production integration or verified hosted deployment is connected.
 
 Do not present IGOD/e-Service counts as the official department count, directory links as legal parentage, published process observations as validated gaps, or tender candidates as verified procurement lifecycle records. The 24 Dec IGOD refresh and its limitations are documented in `PROJECT_PLAN.md` and the evidence registry.
@@ -337,3 +337,18 @@ The public system inventory now records eHRMS and SPARROW separately. eHRMS port
 The system-overlap review now has six relationships, including eHRMS with eMANDI HR, eHRMS with eOffice eServiceBook/eLeave references, and eHRMS with SPARROW ACR/APAR. They are possible functional overlaps, not proof of identity, duplicate records or integration. No new HR platform or AI opportunity is approved. A cross-system owner-validation packet is drafted but not sent; it requests aggregate and role-level evidence only.
 
 See the [HR system owner-validation draft](docs/MP_GOVT_HR_SYSTEMS_OWNER_VALIDATION_TEMPLATE.md) and [Statewide system baseline](docs/STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md).
+
+## Attendance stack and source-date correction - 24 December 2026
+
+The system inventory now records 12 digital-system observations and 9 possible identity/integration/functional-overlap relationships. Three attendance-related records were added or expanded:
+
+- **SARTHAK:** NeGD India Stack Local says MPSEDC developed it and names MPSEDC as implementing agency; reports about 1.10 lakh active users, 55 districts and 1,090+ government offices. The entry gives no metric cut-off or denominator methodology and does not identify which HRMS instances are connected. Treat these as publisher-reported directory values, not an independent current audit.
+- **eHRMS attendance module:** the historical eHRMS video-manual index lists attendance configuration, applying attendance, configuration updates and employee-data updates. Its footer date is 25 July 2022; current use/deployment remains unverified.
+- **MandiBoard Upasthiti:** the eAnugya-hosted manual (displayed update date 06/09/2024) identifies an Android attendance app developed by MPSC NIC (Bhopal), with geo-tagging, selfie/eye-blink attendance, reports and working-hour count. No biometric, image, location or employee-level values are stored. Its exact identity as the Mandi Board Upasthiti App in NIC's eMANDI profile remains a crosswalk question.
+
+MPSEDC's institutional affiliation under the Department of Science and Technology is supported by the 2025 Semiconductor Policy; that policy-specific nodal role does not establish MPSEDC/DoST as the business-policy owner or data controller for eHRMS/SARTHAK.
+
+**SPARROW correction:** the NIC MP webpage footer now displays Last Updated 04.12.2026, not 05 Feb 2025. Its body still reports ten departments but gives no metric cut-off. A separate Assembly transcript dated 23 Feb 2026 reports 26 departments and about 34,000 ACR submitters and is marked uncorrected/not for publication. These are source-specific, potentially non-comparable figures; do not average or treat either as a verified Dec 2026 active count.
+
+No new attendance solution or verified opportunity is approved. The next gate is a role-level system-of-record / attendance event / correction / leave / tour / payroll hand-off map across eHRMS, SARTHAK, eMANDI HR and MandiBoard Upasthiti.
+See the HR system owner-validation draft and Statewide system baseline.
