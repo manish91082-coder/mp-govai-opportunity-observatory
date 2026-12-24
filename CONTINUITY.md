@@ -1400,3 +1400,33 @@ A regression test verifies all six process IDs and their source/claim references
 2. Obtain the complete current consolidated GAD Schedule and reconcile it against all 56 selector candidates and separate historical amendment records.
 3. Resolve Forest/Panchayat and GAD-Personnel status using current primary GAD orders.
 4. Continue legal parentage/attached-entity reconciliation and technology-procurement source-permission research in parallel. Keep procurement automation disabled.
+
+
+## Accepted Phase 1 partial department registry reconciliation — 24 December 2026
+
+**Latest accepted data commit:** `f974cca564f70b5127ee366b600574ceaea809a3`  
+**Documentation clarification commit:** `0a8ceeeb35da402c319cb89cfdbaf4893687c0ac`  
+**GitHub Actions:** [Run #144 — SUCCESS](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions/runs/51575650570)
+
+- Dataset validator passed with **109 registered sources** and no fabricated entity/tender/opportunity totals.
+- Automated test suite: **152 passed**.
+- JavaScript syntax checks passed for `assets/js/app.js` and `assets/js/data.js`.
+- Added 42 previously missing Gazette No.369 Schedule candidate identities; all 48 No.369 Schedule candidates are represented in `entities.json`.
+- Added one crosswalk record for each of the 56 e-Service selector labels:
+  - 47 direct matches to No.369 candidate IDs.
+  - Two PHME legacy selector labels map to one canonical PHME candidate.
+  - Three additional partial Schedule headings are preserved separately: Energy (No.280), BGTRR (No.317), Parliamentary Affairs (No.157).
+  - Animal Husbandry No.279 remains a historical heading candidate; reported 2026 rename is not treated as legally effective.
+  - Forest and Panchayat remain unmatched only within the reviewed amendment subset; this is not evidence of absence.
+  - GAD-Personnel remains a possible functional unit, not a separate department.
+- Official Government Press Gazette search interface is registered as a source, last-updated 23 Dec 2026 on the 24 Dec observation. It remains disabled/manual-review-only; the interface observation does not establish original PDF retrieval, an API, or unattended-access permission.
+- `registry_reconciliation.status=OPEN_NOT_RECONCILED`; `authoritative_master_department_count=null`. The complete consolidated GAD Schedule and commencement/effective-date verification remain outstanding.
+- No external Government request was sent, no procurement source was enabled, and no department candidate was promoted to verified master solely from a directory or partial Schedule amendment.
+
+### Exact next execution point
+
+1. Use the official Government Press Gazette search interface to retrieve original Gazette PDFs, starting with No.369 and No.30; capture download URLs, document extent, page count, hash/checksum and commencement clauses.
+2. Obtain the complete current consolidated Government Business (Allocation) Rules Schedule effective as of 24 December 2026 and reconcile all subsequent GAD orders.
+3. Resolve Forest/Panchayat identity and GAD-Personnel unit status using primary GAD records; obtain the formal 2026 Cow Husbandry rename notification before changing legal names.
+4. In parallel, continue IGOD attached-office/directorate/board/PSU entity reconciliation, with legal parentage, ownership, reporting, audit grouping and jurisdiction stored as separate relationship types.
+5. Continue procurement source-owner permission research; MP Tenders, CPPP and GeM monitoring remain disabled until each source's permission and access gates pass.
