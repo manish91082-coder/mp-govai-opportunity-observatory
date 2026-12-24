@@ -770,3 +770,13 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Automated tests: **160 PASS**.
 - JavaScript syntax: `assets/js/app.js` PASS; `assets/js/data.js` PASS.
 - Older baseline assertions were updated after the IGOD directory refresh; this run is the accepted green checkpoint.
+
+
+## IGOD department-profile parentage pilot — 24 Dec 2026
+
+- Profile reviewed: Panchayat and Rural Development Department, IGOD organization ID 10113.
+- Visible category counts: Boards 1; Schemes/Programmes 2; Others 1; total 4 child entries.
+- Names checked through linked category pages: Madhya Pradesh Rural Road Development Authority; Madhya Pradesh Rajya Aajeevika Forum; Panchayat Darpan 2.0; Swachh Bharat Mission (Gramin).
+- Added 1 department profile observation and 4 directory-only relationship candidates with source-linked evidence. Three existing membership IDs reused; Swachh Bharat Mission retained as a profile-only child because it is not in the first 30 captured global Others rows.
+- Legal parentage, operational control, ownership, legal personhood and effective dates remain unverified. No new entity or legal classification created.
+- Added 5 regression tests, two schemas and validator reference/scope checks. Full design note: `docs/IGOD_DEPARTMENT_PARENTAGE_RESEARCH_2026-12-24.md`.
