@@ -562,3 +562,8 @@ Two additional IGOD department headings are now separately tracked outside the 5
 ## IGOD relationship membership reconciliation — 24 December 2026
 
 Completed a strict 75-edge to raw-membership comparison: 67 existing membership links; one unique suffix-only match candidate still pending manual review; seven detail-only names without safe matches. Next: review the suffix candidate and investigate the seven detail-only entries without creating new membership/legal-entity records.
+
+
+## Digital service anti-duplication inventory — 24 December 2026
+
+Created 14 name-based IGOD digital service/platform discovery leads. Exact-name comparison against current digital-system observations and coverage found no duplicates. Do not infer deployment, ownership, employee workflow use or opportunity status. Next: obtain official descriptions and authorised owner validation before adding capabilities or use cases.
