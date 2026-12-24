@@ -586,3 +586,17 @@ Captured the combined IGOD label, its six child entries and the category-link pa
 Accepted baseline: 17 department/profile-label observations, 82 child edges and 82 membership reconciliation rows. Seventy-five edges map to one selector candidate; six remain under the unresolved combined Housing and Environment label; one remains under the unmatched Bio Diversity and Bio Technology label. Keep canonical parent IDs null for the seven unresolved edges. The department selector discovery queue remains at 1 direct, 14 link-resolved and 41 not yet located. Next research should locate additional profiles through official category links and reconcile the two combined/unmatched labels against GAD and current allocation instruments.
 
 Latest CI run #309 passed with 114 registered sources and 189 tests.
+
+
+## IGOD department index refresh and profile-retrieval gate — 24 December 2026
+
+Reopened the official IGOD Madhya Pradesh Departments listing on 24 December 2026. It displayed **54 Results** and the footer showed **Last Updated: Dec 24, 2026**. Added a new dated observation and V1 evidence claim (`OBS-IGOD-DEPARTMENTS-54-20261224`, `CLM-IGOD-MP-DEPARTMENTS-54-20261224`) and refreshed the source's `last_verified_at`.
+
+Interpretation controls:
+- The 54 is an IGOD directory-result count, not the authoritative GAD department count and not the 56-row e-Service selector count.
+- The page rendering exposed only a portion of the result set; the complete 54-name inventory was not captured in this retrieval.
+- Fourteen previously resolved organization IDs were attempted through direct IGOD root URLs. The current retrieval channel returned an inaccessible response for those URLs. This is a tool-access limitation, not evidence that the profiles or departments do not exist.
+- No direct-profile status, legal parent, ownership, legal form or effective date was promoted. The discovery queue remains 1 reviewed profile, 14 link-resolved profiles and 41 not yet located; the 82 directory edges remain unchanged.
+- The official IGOD About page describes a government-website directory and says its content is a collaborative effort. IGOD remains discovery evidence, not a substitute for GAD/Gazette instruments.
+
+Next execution: retrieve a complete result-name set through additional stable official page results or permitted page navigation; then resolve profile IDs and primary-source legal/administrative links without guessing. Keep the authoritative department count null until the consolidated GAD Schedule and commencement instruments are verified.
