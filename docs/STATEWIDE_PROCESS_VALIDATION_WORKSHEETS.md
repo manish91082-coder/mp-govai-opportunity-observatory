@@ -324,3 +324,14 @@ The following three relationship records extend the system-overlap map. These ar
 - SYSREL-SARTHAK-MANDIBOARD-UPASTHITI-ATTENDANCE-2026-12: determine whether MPSAMB/Mandi Board offices or employees fall inside SARTHAK's reported 55-district / 1,090+ office footprint and whether any employee cohort uses both systems.
 
 Do not create a separate attendance app, biometric tracker or attendance consolidation product before owner-confirmed cohort, system-of-record and lawful data-governance mapping. SARTHAK directory metrics are publisher-reported with no stated measurement cut-off; MandiBoard manual examples are not ingested. Employee/location/face data remains excluded.
+
+
+## Department Enquiry and eHRMS ownership boundary - 24 December 2026
+
+New relationship: SYSREL-EHRMS-DEPARTMENT-ENQUIRY-IDENTITY-2026-12.
+
+The public Department Enquiry System portal describes an internal disciplinary-enquiry process for GAD and other departments, including charge/case entry, hearing dates, witnesses/evidence, final orders and pending status. Published portal roles include Nodal Officer, Disciplinary Officer, Delinquent Officer and Inquiry Officer; one Ministry-level Department Admin per department may create Nodal Officers and view district/case-ID reports. The portal credits CoE MPSEDC as designer/developer.
+
+The same hrms.mp.gov.in host as eHRMS is not proof of the same product, SSO, database or record authority. Before any workflow proposal, validate product IDs, interfaces, department/role coverage, legal custodian, data controller, retention and legal-hold duties. No new disciplinary case-management application is proposed.
+
+The 03 Feb 2026 Social Justice Directorate letter reports 640 eHRMS registrations across 52 districts and one FY2025-26 annual property-return upload from Panna by that date. The workforce denominator and active-use period are not reported. Do not extrapolate, and do not treat the property-return figure as an ACR filing count.
