@@ -145,15 +145,16 @@
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 7,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "schedule_heading_observed_full_current_GAD_reconciliation_pending",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20240710-197-INDEX"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.197 page 393 deletes Transport Schedule policy serial 6; the deleted entry's wording is not visible on the observed page. No specific function-transfer conclusion is drawn."
   },
   {
     "entity_id": "MP-DEPT-SPORTS_YOUTH",
@@ -389,15 +390,16 @@
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 18,
     "record_status": "directory_candidate",
-    "classification_status": "pending_GAD_reconciliation",
+    "classification_status": "schedule_heading_observed_full_current_GAD_reconciliation_pending",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20240710-197-INDEX"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.197 page 393 inserts Schedule serial 10 for new railway-line proposals/construction and Railway Department coordination. Current project workflow, implementing branch and sanctioned authority remain unverified."
   },
   {
     "entity_id": "MP-DEPT-SCHOOL_ED",

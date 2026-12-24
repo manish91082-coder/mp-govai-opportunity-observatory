@@ -352,3 +352,8 @@ No.30 is no longer treated as separate from the PHME merger/name-change referenc
 Gazette No.110 dated 22 Mar 2024 adds Schedule serial 14 for State assistance to startup/incubation centres, promotion and related infrastructure development/management. This is a legal allocation of policy subject matter. It does not establish a current assistance scheme, eligibility, active application route, implementing branch, approval hierarchy or measured workflow gap.
 
 Validation must obtain the current Startup Policy and amendments, formal scheme guidelines, MSME department organisation chart, branch-wise SOPs and delegation/financial powers, official forms/registers, current portals/eOffice routing, and authorised aggregate throughput/decision/monitoring metrics. AI support, if validated, is limited to secure metadata, completeness, reminders and aggregate tracking. Eligibility, beneficiary selection, funding, sanction, payment, procurement and infrastructure decisions stay with competent humans.
+
+
+## Verified legal Schedule change — Gazette No.197 / Railway-project allocation
+
+Gazette No.197 (10 Jul 2024) has been transcribed from page 393 image: deletes Transport Department policy serial 6 (content unknown) and inserts PWD Department serial 10 for new railway-line proposals/construction and Railway Department coordination. The related 12 Jul GAD/2/0008/2024 circular is treated as the same strongly correlated instrument family, not an additional amendment; its role/date relation remains unresolved. Current railway-project process, nodal branch, approval authority, eOffice routing and performance data must be separately obtained before proposing automation.

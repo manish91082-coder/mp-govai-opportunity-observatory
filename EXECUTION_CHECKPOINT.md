@@ -386,3 +386,12 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Complete operative text and Under Secretary signature visible on the observed page; original Government Press PDF bytes/hash and commencement clause pending.
 - MSME department candidate linked to legal Schedule evidence.
 - One separate discovery-only workflow hypothesis added; current schemes, eligibility, process, branch owner, delegation, budget, systems and metrics remain unverified. No gap or benefits asserted.
+
+
+## No.197 railway-related allocation checkpoint — 24 Dec 2026
+
+- Gazette page 393, No.197 dated 10 Jul 2024, GAD ref GAD-2-0008-2024-GAD-1-एक-(GAD), image reviewed.
+- Transport Department policy serial 6 deleted; its wording is not available from the observed page.
+- PWD Department policy serial 10 added for proposals/new railway-line construction and coordination with Railway Department for construction works.
+- GAD circular GAD/2/0008/2024 indexed 12 Jul 2024 is linked as a strongly correlated instrument family due shared reference root and same subject. Two-day date difference and circular role unresolved; do not count it as a separate Schedule amendment.
+- No function transfer from Transport to PWD is claimed; legal effective date null; original Government Press Gazette PDF/hash and signed circular PDF pending.

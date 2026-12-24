@@ -1,3 +1,10 @@
+## 3.9 — 24 December 2026
+- Read Gazette No.197 page 393 image: Transport Department Schedule serial 6 deletion and PWD Department serial 10 addition for new railway-line proposals/construction and Railway Department coordination.
+- Added Gazette No.197 page-image Schedule delta to rules_schedule_amendments and linked Transport/PWD candidate entities.
+- Reconciled GAD/2/0008/2024 circular index dated 12 Jul 2024 with Gazette reference GAD-2-0008-2024-GAD-1-एक-(GAD), dated 10 Jul 2024, as one strongly correlated instrument family rather than two amendments; two-day date discrepancy and circular role pending original circular.
+- Preserved deleted Transport serial 6 wording as unknown and did not infer function transfer to PWD.
+- Added validator and regression tests; original Government Press PDF/hash and circular signed PDF remain pending.
+
 ## 3.8 — 24 December 2026
 - Read Gazette No.110 page 219 and transcribed Schedule serial 14 under MSME Department: State assistance to startup/incubation centres, promotion and related infrastructure development/management.
 - Added the MSME department entity candidate and linked the department/source/claim records.

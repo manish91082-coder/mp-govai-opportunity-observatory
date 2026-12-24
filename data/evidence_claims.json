@@ -1121,20 +1121,36 @@
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-20240710-197-INDEX",
-    "claim_text": "The third-party IndianEmployees.com GAD Gazette index lists a Madhya Pradesh Government Business (Allocation) Rules amendment No. 197 dated 2024-07-10. Its page links an embedded PDF preview on Google Drive, but the amendment text, Gazette pages, commencement clause and Schedule effects were not extracted during this review. This is third-party index metadata only.",
-    "publisher": "IndianEmployees.com (third-party Gazette index)",
+    "claim_text": "The scanned page 393 of Madhya Pradesh Gazette No.197, Bhopal, 10 Jul 2024, records GAD notification GAD-2-0008-2024-GAD-1-एक-(GAD), under Article 166(2) and (3). In the Schedule: (1) under Eight—Transport Department, Part (अ) policy matters, existing serial 6 and its related entries are deleted; the content of the deleted serial 6 is not legible/available from the observed page and is deliberately not inferred. (2) under Twenty-Nine—Public Works Department, Part (अ) policy matters, after serial 9 a new serial 10 is inserted concerning proposals for new railway lines, their construction, and coordination with the Railway Department for construction works. The page includes the concluding authority/signature text. A separate GAD circular index lists GAD/2/0008/2024 dated 12 Jul 2024 with a Railway-project work-allotment amendment title; the shared reference root and subject strongly correlate the two records, but exact document relationship and date discrepancy remain unresolved pending the original circular. Do not infer that the removed Transport serial 6 was the exact same function added under PWD.",
+    "publisher": "Government of Madhya Pradesh, General Administration Department; Gazette page image reproduced via IndianEmployees.com / Google Drive preview",
     "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-10-07-2024",
     "published_date": "2024-07-10",
-    "retrieved_at": "2026-12-23",
+    "retrieved_at": "2026-12-24",
     "evidence_grade": "S",
-    "verification_status": "third_party_index_date_number_observed_content_not_retrieved",
-    "confidence": "high_for_indexed_title_date_and_number_only",
-    "scope_limit": "No substantive amendment, effective date, department creation/merger, allocation transfer or change to parentage may be inferred. The original GAD/Government Press instrument must be retrieved and compared with the consolidated Schedule. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
+    "verification_status": "gazette_page_393_image_read_transport_serial6_deleted_pwd_serial10_railway_function_added_original_pdf_hash_pending",
+    "confidence": "high_for_visible_transport_serial6_deletion_pwd_serial10_insertion_and_printed_notification_reference; exact_deleted_serial6_subject_not_known",
+    "scope_limit": "Only the visible page image has been read. Transport serial 6 content is not available from the observed page. Do not say that a particular Transport function was transferred to PWD, or that Transport lost all railway-related responsibilities. No commencement/effective date is claimed. Original Government Press PDF/bytes/hash and the related 12 Jul circular original remain pending.",
     "review_required": true,
     "notification_number_as_indexed": "197",
     "pdf_preview_status": "not_retrieved",
     "pdf_bytes_retrieved": false,
-    "pdf_preview_url": "https://drive.google.com/file/d/19YyAwjTPOuK2VMTKv5P1F6cJypGacHjH/preview"
+    "pdf_preview_url": "https://drive.google.com/file/d/19YyAwjTPOuK2VMTKv5P1F6cJypGacHjH/preview",
+    "notification_number": "GAD-2-0008-2024-GAD-1-एक-(GAD)",
+    "gazette_number": "197",
+    "gazette_page_number": 393,
+    "page_image_preview_url": "https://drive.google.com/drive-viewer/AKGpihZQgL0q_Y_GuFi42BVjaHuUoCd7N5Ml4R0vJ8RRONW_wDTzFxIHr9FwcrlTJcZ_S5GKEOlg5kGLWNIp3K3W3LtWP8qJ5euA-U7Uog=s1600-rw-v1",
+    "page_image_retrieved": true,
+    "complete_operative_text_visible_on_observed_page": true,
+    "complete_document_extent_verified": false,
+    "original_government_press_pdf_verified": false,
+    "sha256": null,
+    "related_source_ids": [
+      "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12"
+    ],
+    "related_claim_ids": [
+      "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META"
+    ],
+    "commencement_clause_status": "not_visible_on_observed_page"
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-20240926-280-INDEX",
@@ -1282,19 +1298,23 @@
   },
   {
     "claim_id": "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META",
-    "claim_text": "The IndianEmployees.com GAD circular detail page lists reference GAD/2/0008/2024 dated 12 Jul 2024 under the title 'Amendment in the work-allotment rules for works related to Railway projects'. The page contains an embedded Google Drive PDF preview; the preview returned Loading/Sign in during this review. No amended clauses, departments/functions affected, approval route, commencement date or legal effect were extracted.",
+    "claim_text": "The IndianEmployees.com GAD circular detail page lists reference GAD/2/0008/2024 dated 12 Jul 2024 under the title 'Amendment in the work-allotment rules for works related to Railway projects'. Gazette No.197 dated 10 Jul 2024, page 393, prints the closely matching GAD reference GAD-2-0008-2024-GAD-1-एक-(GAD) and visibly deletes Transport Department Schedule serial 6 while inserting Public Works Department serial 10 for new railway-line proposals and construction, including coordination with the Railway Department. The shared GAD/2/0008/2024 reference root and railway-work-allocation subject strongly correlate the circular and Gazette as one instrument family rather than two separate legal changes. The Gazette/report date difference (10 Jul vs circular index 12 Jul) and exact role of the 12 Jul circular remain unresolved pending its signed original PDF.",
     "publisher": "IndianEmployees.com (third-party GAD circular index)",
     "source_url": "https://www.indianemployees.com/circular/details/amendment-in-the-work-allotment-rules-for-works-related-to-railway-projects",
     "published_date": "2024-07-12",
     "retrieved_at": "2026-12-23",
     "evidence_grade": "S",
-    "verification_status": "third_party_circular_title_date_reference_metadata_only_pdf_signin_blocked",
-    "confidence": "high_for_indexed_title_date_and_reference_only",
-    "scope_limit": "Do not infer current ownership or parentage of Railway project functions, approval/coordination authority, department transfers, or a change to the State-wide Business (Allocation) Rules Schedule until the signed GAD instrument and any referenced Gazette/Schedule are retrieved and read. The linked Google Drive preview is reachable as a URL but returns Loading/Sign in; no PDF bytes were retrieved.",
+    "verification_status": "linked_to_gazette_no197_by_shared_gad_reference_and_railway_schedule_subject_original_circular_pending",
+    "confidence": "high_for_circular_index_date_reference_title; high_for_subject_correlation; exact_document_role_pending",
+    "scope_limit": "The third-party circular page does not yet prove whether the 12 Jul document is a forwarding circular, explanatory instruction or separate implementation order. Do not count it as another Schedule amendment or assert that it independently transfers functions. Original signed circular PDF and Government Press Gazette PDF/hash are pending.",
     "review_required": true,
     "document_number": "GAD/2/0008/2024",
     "pdf_preview_url": "https://drive.google.com/file/d/1VK8o68Pl7zeSSsahrX5N5K_XDaQ3ujGK/preview",
-    "pdf_bytes_retrieved": false
+    "pdf_bytes_retrieved": false,
+    "related_gazette_source_id": "SRC-GAD-ALLOCATION-20240710-197",
+    "related_gazette_claim_id": "CLM-GAD-ALLOCATION-20240710-197-INDEX",
+    "gazette_date": "2024-07-10",
+    "circular_index_date": "2024-07-12"
   },
   {
     "claim_id": "CLM-GAD-ALLOCATION-20250826-239-INDEX",

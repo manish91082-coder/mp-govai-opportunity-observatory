@@ -240,6 +240,17 @@ def main():
                     parts=str(item.get("section_changes"))
                     if "लोक स्वास्थ्य एवं परिवार कल्याण" not in parts or "लोक स्वास्थ्य एवं चिकित्सा शिक्षा" not in parts: ERRORS.append("No.30 PHFW-to-PHME Schedule replacement missing")
                     if "normalization_status" not in parts: ERRORS.append("No.30 low-confidence deleted Rule 2/Schedule literal must remain unnormalized")
+                if item.get("gazette_number")=="197":
+                    if item.get("notification_number")!="GAD-2-0008-2024-GAD-1-एक-(GAD)": ERRORS.append("No.197 notification reference mismatch")
+                    if item.get("gazette_page_numbers_observed")!=[393]: ERRORS.append("No.197 image provenance must preserve Gazette page 393")
+                    if item.get("department_entity_id")!="MP-DEPT-PWD" or item.get("related_department_entity_ids")!=["MP-DEPT-TRANSPORT"]: ERRORS.append("No.197 must preserve both PWD addition and Transport deletion")
+                    if item.get("complete_operative_text_visible_on_observed_page") is not True: ERRORS.append("No.197 visible operative page should be marked complete")
+                    if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.197 full document extent must remain unverified")
+                    if item.get("legal_effective_from") is not None: ERRORS.append("No.197 effective date must remain null until commencement is verified")
+                    if item.get("transport_deleted_serial_6_subject_known") is not False or item.get("function_transfer_from_transport_to_pwd_confirmed") is not False: ERRORS.append("No.197 must not invent deleted Transport serial 6 wording or infer a function transfer")
+                    parts=str(item.get("section_changes"))
+                    if "रेल लाइन" not in parts or "रेल विभाग" not in parts: ERRORS.append("No.197 PWD railway-line policy subject missing")
+                    if not any(x.get("reconciliation_id")=="DOC-ID-GAD-NO197-RAILWAY-WORK-ALLOCATION-2024-07-10_12" and x.get("do_not_count_as_two_schedule_amendments") is True for x in (load("rules_version_register") or {}).get("document_identity_reconciliations",[])): ERRORS.append("No.197 / 12 Jul railway circular document identity reconciliation missing")
                 if item.get("gazette_number")=="239":
                     if item.get("notification_number")!="GAD-2-0003-2025-GAD-I-01(GAD)": ERRORS.append("No.239 notification reference mismatch")
                     if not item.get("complete_operative_text_visible_on_observed_page"): ERRORS.append("No.239 observed operative page should be marked complete")

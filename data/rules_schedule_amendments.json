@@ -144,6 +144,74 @@
     "notes": "Adds Schedule policy subject serial 14. It does not define current startup/incubator assistance schemes, eligibility, operating process, budget or branch ownership. Page 219 contains the operative amendment, Article 348(3) publication paragraph and Under Secretary signature; original PDF bytes/hash remain pending."
   },
   {
+    "amendment_id": "MP-GAD-BA-RULES-NO197-2024-07-10",
+    "gazette_number": "197",
+    "gazette_date": "2024-07-10",
+    "notification_number": "GAD-2-0008-2024-GAD-1-एक-(GAD)",
+    "article_basis": "Article 166(2) and (3)",
+    "department_entity_id": "MP-DEPT-PWD",
+    "related_department_entity_ids": [
+      "MP-DEPT-TRANSPORT"
+    ],
+    "schedule_heading_hi": "आठ—परिवहन विभाग; उनतीस—लोक निर्माण विभाग",
+    "schedule_heading_en": "Eight—Transport Department; Twenty-Nine—Public Works Department",
+    "section_changes": [
+      {
+        "section_path": "Schedule / Eight—Transport Department / (अ) policy matters",
+        "operation": "delete_existing_serial",
+        "deletions": [
+          {
+            "serial": "6",
+            "entry_text_status": "not_visible_or_not_transcribed_from_observed_page",
+            "entry_text": null,
+            "meaning": "The Gazette directs deletion of existing serial 6 and related entries. Its subject is not asserted because the deleted text is not available on the observed page."
+          }
+        ],
+        "insertions": []
+      },
+      {
+        "section_path": "Schedule / Twenty-Nine—Public Works Department / (अ) policy matters",
+        "operation": "insert_after_existing_serial_9",
+        "prior_serial": "9",
+        "deletions": [],
+        "insertions": [
+          {
+            "serial": "10",
+            "entry_hi": "रेल लाइनें, नई रेल लाइनों के प्रस्ताव और उनका निर्माण शामिल है एवं निर्माण कार्यों हेतु रेल विभाग से समन्वय",
+            "entry_en": "Railway lines, including proposals for new railway lines and their construction, and coordination with the Railway Department for construction works."
+          }
+        ]
+      }
+    ],
+    "effect_classification": "transport_policy_serial_deletion_and_pwd_new_railway_line_proposal_construction_coordination_policy_serial_added",
+    "no_department_creation_or_abolition_inferred": true,
+    "function_transfer_from_transport_to_pwd_confirmed": false,
+    "transport_deleted_serial_6_subject_known": false,
+    "railway_circular_linkage": "same_underlying_gad_instrument_strongly_correlated_reference_root_and_subject_two_day_date_variance_and_circular_role_pending_original",
+    "commencement_clause_status": "No express commencement clause visible on observed Gazette page",
+    "legal_effective_from": null,
+    "source_id": "SRC-GAD-ALLOCATION-20240710-197",
+    "claim_id": "CLM-GAD-ALLOCATION-20240710-197-INDEX",
+    "related_source_ids": [
+      "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12"
+    ],
+    "related_claim_ids": [
+      "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META"
+    ],
+    "page_image_retrieved": true,
+    "gazette_page_numbers_observed": [
+      393
+    ],
+    "complete_operative_text_visible_on_observed_page": true,
+    "complete_document_extent_verified": false,
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false,
+    "sha256": null,
+    "evidence_grade": "S",
+    "verification_status": "gazette_page_393_image_read_transport_deletion_and_pwd_railway_serial10_original_pdf_hash_and_circular_identity_pending",
+    "notes": "Page 393 shows the two Schedule actions and concluding signature: delete Transport serial 6; insert PWD serial 10 for railway-line proposals/construction and Railway Department coordination. Deleted Transport serial 6 wording is not legible/available on the observed page; do not assert the same function transferred to PWD. The separate 12 Jul 2024 circular indexed under GAD/2/0008/2024 is strongly correlated by reference root and subject but its original text is unread; the 10/12 Jul date difference remains unresolved."
+  },
+  {
     "amendment_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
     "gazette_number": "157",
     "gazette_date": "2025-06-19",

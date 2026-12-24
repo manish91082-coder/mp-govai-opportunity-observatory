@@ -49,11 +49,22 @@
     {
       "date": "2024-07-10",
       "number": "197",
-      "subject": "Business (Allocation) Rules amendment",
-      "text_status": "third_party_index_metadata_only; embedded PDF content not retrieved; original Gazette/GAD text and Schedule effects pending",
+      "subject": "Transport Department serial 6 deletion and PWD serial 10 addition for new railway-line proposals/construction and Railway Department coordination",
+      "text_status": "Gazette page 393 image read; visible Transport deletion and PWD serial 10 insertion transcribed; original Government Press PDF/hash, deleted serial 6 wording and effective date pending",
       "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-10-07-2024",
       "source_id": "SRC-GAD-ALLOCATION-20240710-197",
-      "claim_id": "CLM-GAD-ALLOCATION-20240710-197-INDEX"
+      "claim_id": "CLM-GAD-ALLOCATION-20240710-197-INDEX",
+      "notification_number": "GAD-2-0008-2024-GAD-1-एक-(GAD)",
+      "page_image_retrieved": true,
+      "page_image_preview_url": "https://drive.google.com/drive-viewer/AKGpihZQgL0q_Y_GuFi42BVjaHuUoCd7N5Ml4R0vJ8RRONW_wDTzFxIHr9FwcrlTJcZ_S5GKEOlg5kGLWNIp3K3W3LtWP8qJ5euA-U7Uog=s1600-rw-v1",
+      "gazette_page_numbers_observed": [
+        393
+      ],
+      "complete_operative_text_visible_on_observed_page": true,
+      "original_govtpress_pdf_retrieved": false,
+      "related_claim_ids": [
+        "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META"
+      ]
     },
     {
       "date": "2024-09-26",
@@ -154,7 +165,7 @@
   "latest_schedule_amendment_identified": "2026-06-12",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count. Related circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, is now transcribed as a one-page transmission/website-upload instruction for No.154; confirm the official website upload independently and obtain the original signed circular PDF/hash. Gazette No.157 (19 Jun 2025) page 313 has now been read: Schedule heading Forty-Eight—Parliamentary Affairs Department is replaced and 11 policy subjects are visible. The 08 Jul 2025 GAD forwarding circular has been read and its full reference is GAD/2/0012/2024-GAD-1-01(GAD); it requests website upload, but does not prove upload. Retrieve continuation pages and original Government Press PDF/hash for No.157. No.30 page 59 is now read and linked to the PHME merger/name-change record as one strongly correlated GAD instrument. Obtain the original signed GAD/Government Press PDF to normalize F-1-05-2020-एक (1) vs F-1-5/2020/एक (1), resolve the secondary circular index date 13 Feb vs Gazette/report date 12 Feb, read the continuation and deleted legacy Rule 2 label, and verify commencement.",
+  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count. Related circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, is now transcribed as a one-page transmission/website-upload instruction for No.154; confirm the official website upload independently and obtain the original signed circular PDF/hash. Gazette No.157 (19 Jun 2025) page 313 has now been read: Schedule heading Forty-Eight—Parliamentary Affairs Department is replaced and 11 policy subjects are visible. The 08 Jul 2025 GAD forwarding circular has been read and its full reference is GAD/2/0012/2024-GAD-1-01(GAD); it requests website upload, but does not prove upload. Retrieve continuation pages and original Government Press PDF/hash for No.157. No.30 page 59 is now read and linked to the PHME merger/name-change record as one strongly correlated GAD instrument. Obtain the original signed GAD/Government Press PDF to normalize F-1-05-2020-एक (1) vs F-1-5/2020/एक (1), resolve the secondary circular index date 13 Feb vs Gazette/report date 12 Feb, read the continuation and deleted legacy Rule 2 label, and verify commencement. No.197 page 393 now transcribed: Transport Department serial 6 removed (deleted wording unknown) and PWD serial 10 added for new railway line proposals/construction and Railway Department coordination. Gazette reference GAD-2-0008-2024-GAD-1-एक-(GAD) and 12 Jul circular GAD/2/0008/2024 share the same reference root and Railway-project subject; treat as one strongly correlated instrument family pending original circular and Government Press PDF. Do not infer the exact deleted Transport function transferred to PWD.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",
@@ -215,19 +226,6 @@
       "page_image_retrieved": true,
       "circular_page_image_url": "https://drive.google.com/drive-viewer/AKGpihYq6-dqyoGLF4WuKztZIDdob8ubzis_1j5bnSrVGQ5hw69lcxAX7fhDlJPJ3tyM-CVLTwBgPts3MZArmGI-fMnuCtL_95mnu6nRWg=s1600-rw-v1",
       "pdf_bytes_retrieved": false
-    },
-    {
-      "date": "2024-07-12",
-      "document_reference": "GAD/2/0008/2024",
-      "subject": "Work-allotment rules amendment for works related to Railway projects",
-      "status": "third_party_index_metadata_only; embedded Drive preview sign-in blocked; clauses and legal effect not retrieved",
-      "source_ids": [
-        "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12"
-      ],
-      "claim_ids": [
-        "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META"
-      ],
-      "note": "Do not merge with No.197 (10 Jul 2024) State-wide Business (Allocation) Rules Gazette-index entry. Keep separately pending signed GAD text and any referenced Gazette/Schedule."
     },
     {
       "date": "2026-12-04",
@@ -312,6 +310,34 @@
       "original_signed_gad_pdf_retrieved": false,
       "exact_reference_normalization_verified": false,
       "notes": "Gazette No.30 page 59, official PHME Administrative Report page 7 and the third-party circular index share the same PHFW/Medical Education-to-PHME work-allocation amendment subject and strongly correlate to one GAD instrument. Exact file-number formatting differs in transcriptions and the circular page lists 13 Feb while Gazette/report say 12 Feb. Original signed GAD PDF is required to close identity normalization."
+    },
+    {
+      "reconciliation_id": "DOC-ID-GAD-NO197-RAILWAY-WORK-ALLOCATION-2024-07-10_12",
+      "legal_instrument_family": "GAD Schedule amendment concerning railway-line proposals/construction and Railway Department coordination",
+      "gazette_number": "197",
+      "gazette_date": "2024-07-10",
+      "gazette_notification_reference": "GAD-2-0008-2024-GAD-1-एक-(GAD)",
+      "related_circular_reference": "GAD/2/0008/2024",
+      "related_circular_index_date": "2024-07-12",
+      "source_ids": [
+        "SRC-GAD-ALLOCATION-20240710-197",
+        "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12"
+      ],
+      "claim_ids": [
+        "CLM-GAD-ALLOCATION-20240710-197-INDEX",
+        "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META"
+      ],
+      "assessment": "same_underlying_gad_instrument_family_strongly_correlated_by_reference_root_and_railway_subject_but_exact_circular_role_and_two_day_date_variance_unresolved",
+      "do_not_count_as_two_schedule_amendments": true,
+      "original_signed_circular_pdf_retrieved": false,
+      "original_government_press_gazette_pdf_retrieved": false,
+      "exact_reference_normalization_verified": false,
+      "schedule_effects_observed": [
+        "Transport Department serial 6 and related entries deleted; deleted text not available on observed page.",
+        "Public Works Department serial 10 inserted for proposals of new railway lines, their construction and coordination with the Railway Department for construction works."
+      ],
+      "function_transfer_from_transport_to_pwd_confirmed": false,
+      "notes": "The Gazette image dated 10 Jul 2024 prints GAD-2-0008-2024-GAD-1-एक-(GAD) and the circular index lists GAD/2/0008/2024 dated 12 Jul 2024. Shared reference root and same railway work-allocation subject strongly correlate the two records. Original signed circular must be read to establish whether it is forwarding/explanatory/implementation material and why the index date differs. Do not add it as a separate State-wide Schedule amendment."
     }
   ]
 }
