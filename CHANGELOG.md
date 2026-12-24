@@ -484,3 +484,12 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Explicitly retained all three unresolved system identity/integration boundaries and no-duplicate-build gates.
 - Added regression tests covering system/process crosswalks, anti-duplication links, privacy exclusions, unverified status and the unsent request state.
 - No external request was sent; no owner response, current SOP, access grant, verified gap or savings claim is asserted.
+
+
+## Statewide process validation worksheets — 24 December 2026
+- Added six pre-filled owner-validation worksheets, one for each existing statewide process observation.
+- Cross-linked each worksheet to canonical process/system/source/claim IDs.
+- Separated published-source baseline from unknown current SOP, roles, integrations and aggregate operational measures.
+- Preserved all three unresolved system-overlap relationships and `verified_gap=false` for every process.
+- Added regression tests for process coverage, source/claim traceability, overlap gates, unknown-state preservation and restricted-data exclusions.
+- No process owner was contacted and no new opportunity or savings claim was created.

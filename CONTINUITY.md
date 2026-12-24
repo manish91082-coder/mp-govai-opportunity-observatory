@@ -1337,3 +1337,27 @@ The six process observations remain published-source observations only. `verifie
 2. In parallel, use the process checklist to prepare a validation record for each of the six processes; accept no current SOP/role/metric claim without attributable dated evidence.
 3. Continue entity registry reconciliation and procurement source-permission work without enabling restricted/unapproved collection.
 4. After an owner response is received through an authorised channel, update the relevant system/process observations, evidence claims and tests; resolve the three overlap records before selecting a non-duplicative workflow for deeper validation.
+
+
+## Six process validation worksheets prepared — 24 December 2026
+
+The process-owner evidence checklist has now been instantiated as six separate, pre-filled worksheets in `docs/STATEWIDE_PROCESS_VALIDATION_WORKSHEETS.md`. Each worksheet carries the existing process ID, linked system IDs, source IDs, claim IDs, the limited published-source baseline, unresolved fields and questions for an authorised owner.
+
+Coverage:
+- Assembly question / departmental reply / compilation.
+- Ashwasan, Dhyanakarshan and Zero Hour module surfaces.
+- Departmental CS-Monit reply.
+- CS Office meeting request and approval.
+- eCabinet agenda/document sharing and meeting-day support.
+- CM Dashboard workflow portfolio.
+
+All six remain published-observation-only. Current SOPs and roles are not verified, volumes remain unknown, owner responses are not requested/received, and `verified_gap=false`. The three system-overlap relationships remain unresolved. No opportunity or savings claim is created.
+
+A regression test verifies all six process IDs and their source/claim references against the canonical JSON registry, all three relationship IDs, the unverified state and privacy exclusions.
+
+### Next execution point
+
+1. Keep the owner request as a human-reviewed draft; dispatch only through a verified official channel by an authorised sender.
+2. When a response is received, update only the affected worksheet, source/evidence claims and process/system records with version/date/attribution.
+3. Resolve product identity and system-of-record boundaries before a workflow is shortlisted.
+4. Continue Phase 1 legal entity reconciliation and the independent procurement-source permission track in parallel.

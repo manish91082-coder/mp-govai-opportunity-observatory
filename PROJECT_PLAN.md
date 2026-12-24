@@ -484,3 +484,12 @@ Next sequence:
 3. Validate each process with current owner-confirmed SOP and non-sensitive aggregate measures.
 4. Keep the entity registry and tender-source access work moving in parallel.
 5. Only then shortlist one non-duplicative workflow for a measured, low-risk validation study.
+
+
+## Six process-owner worksheets instantiated — 24 December 2026
+
+The reusable checklist is now instantiated into six source-linked worksheets for the six canonical statewide process observations. Each worksheet includes the published baseline, known unknowns, owner-specific validation questions, linked source/claim/system IDs and an explicit no-gap decision state.
+
+The worksheets do not upgrade evidence or create opportunities. All six retain `verified_gap=false`, current volume unknown where not sourced, and owner confirmation pending. The three system-identity/overlap questions remain unresolved.
+
+Next: seek authorised owner confirmation through the draft request after human review; in parallel continue the legal entity master registry and procurement source-permission work.

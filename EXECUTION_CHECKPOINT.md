@@ -681,3 +681,14 @@ Next step: prepare official owner-validation packet and a reusable process-owner
 - All six processes remain observations; `verified_gap=false`; no opportunity or savings claim is created.
 
 Next: authorised human review and routing of the request through verified official channels. In parallel, maintain the six-process evidence checklist and continue legal entity registry and procurement-source permission research. Do not design a duplicate workflow until each relevant system boundary is resolved.
+
+
+## Six process validation worksheets delivered — 24 Dec 2026
+
+- Added `docs/STATEWIDE_PROCESS_VALIDATION_WORKSHEETS.md` with one pre-filled worksheet for each canonical process observation.
+- Each worksheet is traceable to its existing process ID, system IDs, source IDs and evidence claim IDs.
+- The worksheets separate published-source facts from current owner-confirmation requirements, SOP/role uncertainty, unknown volumes and unresolved system boundaries.
+- Added `tests/test_statewide_process_validation_worksheets.py` to validate the six process records, source/claim crosswalks, three overlap IDs, unverified gap status and data-minimisation rules.
+- No process owner has been contacted; zero confirmations, zero newly verified SOPs and zero confirmed gaps are claimed.
+
+Next: human-authorised official request routing, then evidence-led owner responses and process-specific record updates. Do not populate current workflow/volume/approval fields from inference.
