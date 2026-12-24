@@ -42,7 +42,7 @@
   {
     "validation_id": "SYS-OWNER-VALIDATION-HR-STACK-2026-12",
     "system_candidate_id": "SYSOBS-MP-EHRMS-2022",
-    "system_name": "MP employee HR / service-book / leave / APAR landscape: eHRMS, eMANDI HR, SPARROW and eOffice product-suite modules",
+    "system_name": "MP employee HR / service-book / leave / attendance / APAR landscape: eHRMS, SARTHAK, eMANDI HR/Payroll/Upasthiti, SPARROW and eOffice product-suite modules",
     "priority": "P1_cross_system_boundary_validation",
     "nominated_owner_hypothesis": "MAP_IT / MPSeDC / NIC MP, MPSAMB and line departments/boards may each hold different policy, application, hosting or operational responsibilities; no current owner matrix is verified.",
     "nominated_owner_verified": false,
@@ -56,7 +56,11 @@
       "CLM-NIC-MP-SPARROW-10-DEPARTMENTS-2025-02-05",
       "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09",
       "CLM-MP-SPARROW-STATE-COVERAGE-2026-02-23",
-      "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021"
+      "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021",
+      "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+      "CLM-MP-EHRMS-ATTENDANCE-MODULE-2022-07-25",
+      "CLM-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
+      "CLM-MPSEDC-DOST-NODAL-AGENCY-2025"
     ],
     "required_confirmation_topics": [
       "current policy, administrative, application, operating, hosting and data-controller roles for each system",
@@ -71,15 +75,22 @@
       "dated aggregate coverage and usage measures with denominator and population",
       "data classification, retention, access, audit, privacy restrictions and security controls",
       "planned upgrades/procurements/integrations and existing capabilities",
-      "measurable owner-confirmed internal workforce gaps; close as no-build if native systems meet the need or populations are distinct"
+      "measurable owner-confirmed internal workforce gaps; close as no-build if native systems meet the need or populations are distinct",
+      "whether SARTHAK is integrated with MP eHRMS specifically, or only supports generic HRMS APIs; list actual connected HRMS products and authorised interfaces",
+      "whether eHRMS Attendance module is used in any entity also covered by SARTHAK; identify the system of record for attendance event, correction, leave/absence and employee master",
+      "whether the MandiBoard Upasthiti app in the 2024 manual is the exact Mandi Board Upasthiti App referenced in NIC's Sep 2026 eMANDI profile",
+      "whether MPSAMB/Mandi Board/APMC/Sub-APMC workforce is included in SARTHAK's 55-district / 1,090+ office footprint, and whether any staff cohort uses both systems",
+      "which system owns the attendance source of record for MandiBoard users and whether attendance flows into eMANDI HR or MPSAMB Payroll"
     ],
     "privacy_and_security_boundaries": [
       "No employee names, IDs, mobile numbers, email addresses, Aadhaar, PAN, family/nominee details, dates of birth, home addresses or bank/payroll values.",
       "No APAR/ACR ratings or narratives, property-return contents, confidential notesheets or service-book documents.",
       "No passwords, OTPs, cookies, DSC keys, Aadhaar eSign data, secrets, authenticated access or private API endpoints.",
-      "Only public documentation and owner-authorised aggregate/role-level descriptions; no production integration or employee-record extraction."
+      "Only public documentation and owner-authorised aggregate/role-level descriptions; no production integration or employee-record extraction.",
+      "No SARTHAK GPS trails, location history, selfies, face/eye-blink templates or biometric identifiers.",
+      "No MandiBoard Upasthiti attendance rows, employee images, precise coordinates, attendance times or personal device identifiers."
     ],
-    "acceptance_gate": "No shared HRMS, service-book, leave, appraisal, payroll or attendance system; AI copilot; integration; cost/savings estimate; or verified opportunity is approved until authorised owners confirm system boundaries, population coverage, current SOPs, data/security controls and a measurable internal-workforce gap.",
+    "acceptance_gate": "No shared or replacement HRMS, service-book, leave, attendance, appraisal, payroll or attendance-tracking system; no biometric/location analytics; no AI copilot; no integration; no cost/savings estimate; and no verified opportunity is approved until authorised owners confirm system boundaries, workforce populations, system-of-record, current SOPs, approved APIs, data/security controls and a measurable internal-workforce gap.",
     "approved_to_send": false,
     "notes": "Internal research queue only. No communication sent and no Government contact made. Objective is to prevent duplicate HRMS/service-book/leave/APAR/payroll/attendance proposals and establish system-of-record boundaries."
   }

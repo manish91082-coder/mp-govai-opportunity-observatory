@@ -162,5 +162,89 @@
     ],
     "evidence_grade": "V1",
     "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-EHRMS-SARTHAK-ATTENDANCE-OVERLAP-2026-12",
+    "system_a_id": "SYSOBS-MP-EHRMS-2022",
+    "system_b_id": "SYSOBS-MP-SARTHAK-ATTENDANCE-2026",
+    "relationship_type": "possible_attendance_module_overlap_and_hrms_interoperability",
+    "relationship_status": "integration_and_boundary_not_published",
+    "evidence_basis": "eHRMS historical video-manual index lists attendance configuration, applying attendance and employee-data update. NeGD describes SARTHAK as an API-based attendance system that can integrate with any HRMS. Neither source identifies eHRMS as a connected SARTHAK instance or explains which system is authoritative for attendance events.",
+    "overlap_scope": "Attendance configuration and capture, employee master reference, reporting hierarchy, work-hour data and attendance-event exchange.",
+    "no_duplicate_build_rule": "Do not procure or build another statewide employee attendance tool until eHRMS native attendance usage, SARTHAK deployment by entity, actual HRMS integrations, system-of-record and attendance-correction authority are mapped.",
+    "unresolved_items": [
+      "Whether eHRMS and SARTHAK are integrated in any named MP entity",
+      "Which HRMS products are actually connected to SARTHAK",
+      "Which record is authoritative for employee master, attendance event, correction and approved absence",
+      "Current coverage by department, office and employee group",
+      "API direction, field ownership, consent/legal basis, data retention and audit rules"
+    ],
+    "source_ids": [
+      "SRC-MP-EHRMS-VIDEO-MANUAL-2022-07-25",
+      "SRC-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24"
+    ],
+    "claim_ids": [
+      "CLM-MP-EHRMS-ATTENDANCE-MODULE-2022-07-25",
+      "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-EMANDI-MANDIBOARD-UPASTHITI-IDENTITY-2026-12",
+    "system_a_id": "SYSOBS-MP-EMANDI-EANUGYA-2026-09",
+    "system_b_id": "SYSOBS-MP-MANDIBOARD-UPASTHITI-2024",
+    "relationship_type": "possible_named_component_or_separate_app_identity",
+    "relationship_status": "identity_mapping_unresolved",
+    "evidence_basis": "NIC's September 2026 integrated eMANDI/eANUGYA profile says the Mandi Board Upasthiti App was rolled out in Division and Technical Wings. The eAnugya-hosted 2024 manual describes a product named MandiBoard Upasthiti App developed by MPSC NIC (Bhopal). The names are close and fit the same Mandi Board context, but the publications do not supply a product ID, version crosswalk or explicit statement that they are the exact same app instance.",
+    "overlap_scope": "Mandi Board attendance app identity, rollout scope, HR integration and linkage to the eMANDI/eANUGYA project.",
+    "no_duplicate_build_rule": "Do not create a new Mandi attendance app or treat the manual as the exact NIC-profile component until the product identity, release and deployment boundary are confirmed.",
+    "unresolved_items": [
+      "Whether the app in the 2024 manual is the app reported by NIC in Sep 2026",
+      "Current app version and backend/application identifier",
+      "Divisional/Technical Wing versus Mandi office coverage",
+      "Whether app attendance events feed eMANDI HR, MPSAMB Payroll or another record",
+      "Current process owner, operator and data controller"
+    ],
+    "source_ids": [
+      "SRC-EMANDI-MP-SECRETARY-USER-MANUAL",
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+      "SRC-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09",
+      "CLM-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-SARTHAK-MANDIBOARD-UPASTHITI-ATTENDANCE-2026-12",
+    "system_a_id": "SYSOBS-MP-SARTHAK-ATTENDANCE-2026",
+    "system_b_id": "SYSOBS-MP-MANDIBOARD-UPASTHITI-2024",
+    "relationship_type": "possible_attendance_population_or_product_overlap",
+    "relationship_status": "integration_and_boundary_not_published",
+    "evidence_basis": "NeGD describes SARTHAK as a multi-department attendance system reporting 55 districts and 1,090+ government offices; the MandiBoard manual describes a separate Board-specific app. No source reviewed says whether MPSAMB/Mandi Board offices or employees are included in SARTHAK's reported office/user metrics.",
+    "overlap_scope": "Employee attendance, geo-location/photo capture, working hours, tours/activity and reporting.",
+    "no_duplicate_build_rule": "Do not assume that the Board-specific app and SARTHAK are complementary or duplicates; verify staff/office populations and system-of-record before any attendance procurement, consolidation or integration proposal.",
+    "unresolved_items": [
+      "Whether MPSAMB, APMC, Mandi Board or Sub-APMC employees are within SARTHAK coverage",
+      "Whether the 1,090+ offices include any Mandi Board sites",
+      "Whether the same employee can use both systems",
+      "Who adjudicates attendance corrections, leave/absence and tour entries",
+      "How face/location data is governed and whether data is shared"
+    ],
+    "source_ids": [
+      "SRC-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+      "SRC-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026"
+    ],
+    "claim_ids": [
+      "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+      "CLM-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
+      "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
   }
 ]

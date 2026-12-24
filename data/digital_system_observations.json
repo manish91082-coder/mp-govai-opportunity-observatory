@@ -481,7 +481,7 @@
     "system_observation_id": "SYSOBS-MP-EHRMS-2022",
     "system_name": "Madhya Pradesh eHRMS",
     "owner_entity_candidate_id": null,
-    "owner_named_as_published": "eHRMS portal credits Centre of Excellence (CoE), MAP_IT as designed/developed by; NeGD India Stack Local lists MPSeDC as implementing agency and SeMT as publisher. Current administrative owner, operator, host and support responsibility are not verified.",
+    "owner_named_as_published": "eHRMS portal credits CoE, MAP_IT as designed/developed by; NeGD India Stack Local lists MPSEDC as implementing agency and SeMT as publisher. The MP Semiconductor Policy 2025 identifies MPSEDC as under the Department of Science and Technology, but that policy-specific institutional fact does not identify eHRMS business-policy owner, current operator, host or data controller.",
     "owner_entity_mapping_status": "not_resolved_to_canonical_owner",
     "system_category": "government_employee_human_resource_and_service_book_management",
     "public_portal_url": "https://hrms.mp.gov.in/",
@@ -498,7 +498,11 @@
       "annual confidential report records",
       "leave records",
       "registration and contractual registration routes",
-      "SSO, OTP, username and DE login routes displayed on public homepage"
+      "SSO, OTP, username and DE login routes displayed on public homepage",
+      "Historical eHRMS Video Manual index lists Leave module configuration, employee request, recommendation and approval topics",
+      "Historical eHRMS Video Manual index lists Attendance Configuration, Applying Attendance, Attendance Configuration Updation and Employee Data Update",
+      "Historical eHRMS Video Manual index lists Orderbook configuration, approval and verification",
+      "Historical eHRMS Video Manual index lists office mapping and unmapping"
     ],
     "observed_scope": "The 2022-07-25 portal content reports deployment in PRD, Civil Supplies Corporation, NHM, Health Directorate, Revenue etc. and more than one lakh employees onboarded. NeGD repeats the statement and lists MPSeDC as implementing agency. Named scope is incomplete and historical.",
     "operational_status": "historically_reported_deployed_in_named_entities_as_of_portal_content_last_updated_2022_07_25",
@@ -510,8 +514,21 @@
     "security_and_access_controls": "Public homepage displays SSO, OTP, username and DE login routes; current identity architecture, data classification, retention, audit logs and security controls are not described in reviewed public pages.",
     "evidence_grade": "V1",
     "last_reviewed_at": "2026-12-24",
-    "next_verification": "Obtain current owner-confirmed entity coverage, active module catalogue, service-book/leave/transfer/ACR workflow boundaries, current data controller/operator, authorized aggregate usage, security controls, retention rules and official integration terms. Compare against eMANDI HR/Payroll/attendance, eOffice eServiceBook/eLeave references and SPARROW APAR/IPR before any new HR platform or AI layer.",
-    "notes": "The public portal content footer is dated 25 Jul 2022; a 2026 copyright footer does not refresh that content date. The more-than-one-lakh statement is historical and lacks a current measurement cut-off. eHRMS handles sensitive employee/family/service information. The Observatory stores no employee records, names, numbers, addresses, family, nominee, payroll or APAR values."
+    "next_verification": "Obtain owner-confirmed entity coverage, active module catalogue, service-book/leave/transfer/ACR and attendance workflow boundaries, current data controller/operator, authorised aggregate usage, security controls, retention and official integration terms. Specifically verify whether eHRMS attendance is used in any entity also covered by SARTHAK or MandiBoard Upasthiti; no integration may be inferred from API capability alone.",
+    "notes": "The public portal content footer is dated 25 Jul 2022; a 2026 copyright footer does not refresh that content date. The more-than-one-lakh statement is historical and lacks a current measurement cut-off. eHRMS handles sensitive employee/family/service information. The Observatory stores no employee records, names, numbers, addresses, family, nominee, payroll or APAR values. The public video-manual index also lists eHRMS Attendance, Leave and Orderbook topics, with its own Last Updated date of 25 Jul 2022. These are historical module references, not current proof of deployment or usage. SARTHAK is separately described as HRMS-integrable via API, but no specific eHRMS↔SARTHAK connection is confirmed.",
+    "historical_module_documentation": {
+      "source_id": "SRC-MP-EHRMS-VIDEO-MANUAL-2022-07-25",
+      "claim_id": "CLM-MP-EHRMS-ATTENDANCE-MODULE-2022-07-25",
+      "page_last_updated": "2022-07-25",
+      "modules": [
+        "employee onboarding and service-book upload",
+        "leave configuration/request/recommendation/approval",
+        "attendance configuration/apply/update",
+        "orderbook configuration/approval/verification",
+        "office mapping/unmapping"
+      ],
+      "caveat": "The public video-manual index documents topics only; current deployment, active use, module availability by entity and integration status remain not_verified."
+    }
   },
   {
     "system_observation_id": "SYSOBS-MP-SPARROW-2025",
@@ -523,17 +540,17 @@
     "public_portal_url": null,
     "official_description_url": "https://mpstate.nic.in/news/successful-implementations-of-sparrow-in-madhya-pradesh/",
     "source_claim_id": "CLM-NIC-MP-SPARROW-10-DEPARTMENTS-2025-02-05",
-    "public_description_last_updated": "2025-02-05",
-    "public_description_date_precision": "NIC MP page footer explicitly displays 05 Feb 2025",
+    "public_description_last_updated": "2026-12-04",
+    "public_description_date_precision": "NIC MP page footer displays 04.12.2026; underlying 10-department metric measurement cut-off is not stated",
     "publicly_described_capabilities": [
       "Online Annual Performance Appraisal Report (APAR/PAR) workflow",
       "Online Immovable Property Return (IPR) filing and public disclosure on respective departmental websites",
       "NIC MP page describes rollout beginning with State Administrative Service and State Police Service officers",
       "NIC MP page reports replication across 10 departments as of its last-updated footer"
     ],
-    "observed_scope": "NIC MP page updated 05 Feb 2025 reports rollout across 10 departments; MP Legislative Assembly proceedings dated 23 Feb 2026 contain an uncorrected/not-for-publication ministerial statement reporting 26 departments and about 34,000 employees submitting APARs online. Neither is an independently audited Dec 2026 active-use measure.",
+    "observed_scope": "NIC MP page footer displays Last Updated 04.12.2026. Its body reports SPARROW deployment at State Data Centre from 2017 and replication across 10 departments, but does not state the measurement cut-off for that figure. Separate MP Assembly proceedings on 23 Feb 2026 report 26 departments and about 34,000 employees submitting ACRs online in an uncorrected/not-for-publication transcript. The scopes/denominators are not reconciled.",
     "operational_status": "state_data_centre_deployment_reported_2017_and_dated_department_rollout_snapshots_available",
-    "status_currency": "2025 NIC snapshot and Feb 2026 uncorrected Assembly statement preserved separately; current Dec 2026 status not verified.",
+    "status_currency": "Page retrieved 24 Dec 2026; footer last updated 04 Dec 2026, but the ten-department metric's measurement date is unspecified. The Feb 2026 Assembly statement is a separate, uncorrected snapshot. Current active use remains not_verified.",
     "employee_workflow_usage": "not_verified",
     "department_integrations": "not_verified",
     "live_data_refresh": "not described in sources reviewed",
@@ -544,19 +561,113 @@
     "next_verification": "Obtain current APAR/IPR workflow catalogue and roles, current active department/service coverage, due-date and exception controls, DPC hand-off, data retention/security rules and overlap with eHRMS ACR and eOffice suite references. Use aggregate metrics only; do not collect appraisals, performance ratings, property-return contents or employee identifiers.",
     "reported_coverage_snapshots": [
       {
-        "snapshot_date": "2025-02-05",
+        "page_last_updated": "2026-12-04",
         "reported_department_count": 10,
+        "metric_cutoff": "not_stated",
         "source_claim_id": "CLM-NIC-MP-SPARROW-10-DEPARTMENTS-2025-02-05",
-        "status": "NIC MP page footer last updated 05 Feb 2025"
+        "status": "NIC MP page footer is 04 Dec 2026; body reports 10 departments but does not date the measure."
       },
       {
         "snapshot_date": "2026-02-23",
         "reported_department_count": 26,
         "reported_apar_submitters_approx": 34000,
+        "metric_cutoff": "Assembly statement; specific APAR reporting period not stated",
         "source_claim_id": "CLM-MP-SPARROW-STATE-COVERAGE-2026-02-23",
-        "status": "uncorrected Assembly transcript; not independently audited"
+        "status": "Uncorrected/not-for-publication Assembly transcript; not independently audited."
       }
     ],
-    "notes": "Do not average 10 and 26 or equate department rollout with unique active users. ACR in eHRMS and APAR in SPARROW may share a performance-record domain but do not prove same system/population. No employee ratings, property-return contents, personal identifiers or row-level data are stored."
+    "notes": "Corrected page-date metadata: on 24 Dec 2026 the NIC MP page footer displayed 04.12.2026, not 05 Feb 2025. Its body still reports 10 departments but does not state when that metric was measured. The Feb 23 2026 Assembly transcript reports 26 departments and ~34,000 ACR submitters and is explicitly uncorrected/not for publication. Treat them as separate, potentially non-comparable measures; do not select or average either as current verified coverage. No employee/appraisal data is stored."
+  },
+  {
+    "system_observation_id": "SYSOBS-MP-SARTHAK-ATTENDANCE-2026",
+    "system_name": "SARTHAK — GIS Attendance Management System",
+    "owner_entity_candidate_id": null,
+    "owner_named_as_published": "NeGD India Stack Local describes SARTHAK as developed by MPSEDC and lists MPSEDC as implementing agency; its entry lists an Additional Project Director of MPSEDC, Department of Science & Technology. The MP Semiconductor Policy 2025 identifies MPSEDC as under DoST. The administrative/process owner for each participating department, current operating/hosting entity and data controller remain unresolved.",
+    "owner_entity_mapping_status": "not_resolved_to_canonical_owner",
+    "system_category": "statewide_government_employee_attendance_activity_and_tour_management",
+    "public_portal_url": null,
+    "official_description_url": "https://negd.gov.in/isl/Directory/statedata/182",
+    "source_claim_id": "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+    "public_description_last_updated": null,
+    "public_description_date_precision": "NeGD entry has no page-specific last-updated date; retrieved 24 Dec 2026",
+    "publicly_described_capabilities": [
+      "GIS-enabled employee attendance management via Android and iOS mobile apps",
+      "Activity and tour marking",
+      "Role-based web administration and reporting for State Admin, Office Admin, Reporting Officers and individual users",
+      "GPS location, GPS lock/geofencing and image capture as described by NeGD",
+      "Check-in/check-out, online/offline check-in and later synchronization",
+      "Remote attendance with a selected reason",
+      "Attendance reports and statistical dashboards",
+      "API-based services described as integrable with HRMS systems"
+    ],
+    "observed_scope": "NeGD India Stack Local reports around 1.10 lakh active users across 55 districts and 1,090+ government department offices. The directory does not specify the measurement date, denominator methodology, participating department list or the precise HRMS products actually connected.",
+    "operational_status": "NeGD_directory_reports_broad_statewide_use; current_dec_2026_operational_status_not_independently_verified",
+    "status_currency": "NeGD listing retrieved 24 Dec 2026; no page-specific update date or metric cutoff disclosed. Publisher-reported counts are not an independent live audit.",
+    "employee_workflow_usage": "not_verified",
+    "department_integrations": "not_verified",
+    "live_data_refresh": "Not stated for coverage metrics",
+    "vendor_and_contract": "MPSEDC named as developer and implementing agency in NeGD directory; contract and current support terms not verified.",
+    "security_and_access_controls": "Published description includes GPS/geofencing and image capture. Security architecture, purpose/retention, role access, biometric processing, consent/notice and data-controller responsibilities are not established by the public listing.",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "next_verification": "Confirm department-by-department office and workforce scope with denominators; identify process owner and system/data controller; distinguish Sarthak's own attendance record from employee master records in each HRMS; obtain the approved field-level API contract and list of actually connected HRMS instances; verify offline sync, remote attendance exception policy, retention, access controls, audit logs and privacy impact controls. Do not collect any employee-level location, image, biometric or attendance data.",
+    "reported_coverage_snapshots": [
+      {
+        "metric": "Users",
+        "value_approx": 110000,
+        "unit": "users",
+        "source_claim_id": "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+        "measurement_date": "not_stated"
+      },
+      {
+        "metric": "Districts",
+        "value": 55,
+        "unit": "districts",
+        "source_claim_id": "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+        "measurement_date": "not_stated"
+      },
+      {
+        "metric": "Government offices",
+        "value_approx": 1090,
+        "unit": "offices",
+        "source_claim_id": "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+        "measurement_date": "not_stated"
+      }
+    ],
+    "notes": "NeGD itself says State digital-solution content is gathered from States and/or online. The 'around 1.10 lakh' / '1,090+' metrics are therefore retained as publisher-reported directory claims, not verified current unique active users or audited coverage. API compatibility with 'any HRMS' is a capability statement; no specific eHRMS or eMANDI integration is established. The Observatory does not store faces, selfies, GPS trails, precise employee locations or attendance data."
+  },
+  {
+    "system_observation_id": "SYSOBS-MP-MANDIBOARD-UPASTHITI-2024",
+    "system_name": "MandiBoard Upasthiti App",
+    "owner_entity_candidate_id": null,
+    "owner_named_as_published": "The app manual identifies the product as MandiBoard Upasthiti and states 'Developed By: MPSC NIC (Bhopal)'. Its hosting path is under the eAnugya portal. The current policy/process owner, production operator, app backend owner and data controller are not verified.",
+    "owner_entity_mapping_status": "not_resolved_to_canonical_owner",
+    "system_category": "mandi_board_employee_attendance_and_working_hours",
+    "public_portal_url": "https://eanugya.mp.gov.in/",
+    "official_description_url": "https://eanugya.mp.gov.in/UpasthitiApp/assets/Upasthiti_App_doc_hindi.pdf",
+    "source_claim_id": "CLM-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
+    "public_description_last_updated": null,
+    "public_description_date_precision": "Manual displays Document Updated Date: 06/09/2024; date retained literally without locale normalization",
+    "publicly_described_capabilities": [
+      "Android app",
+      "Employee, Head Office and HR login roles",
+      "Geo-tagged attendance",
+      "Selfie-based attendance with eye-blink feature as described in manual",
+      "Real-time address based on device latitude and longitude",
+      "Attendance reports",
+      "Daily working-hour count"
+    ],
+    "observed_scope": "Manual identifies the app as MandiBoard Upasthiti and shows Mandi Board branding. NIC September 2026 profile separately names a Mandi Board Upasthiti App rolled out in Division and Technical Wings. Exact product/version identity and present office/employee coverage have not been independently crosswalked.",
+    "operational_status": "official_app_manual_describes_android_attendance_app; current_production_status_not_verified",
+    "status_currency": "Manual date displayed as 06/09/2024; current Dec 2026 version, production use and office coverage not verified.",
+    "employee_workflow_usage": "not_verified",
+    "department_integrations": "not_verified",
+    "live_data_refresh": "Manual describes reports but does not state current data refresh cadence.",
+    "vendor_and_contract": "Manual says developed by MPSC NIC (Bhopal); current contract, hosting operator and support responsibility not verified.",
+    "security_and_access_controls": "Manual describes geotagging, selfie-based attendance and eye-blink feature. Data purpose, biometric processing, retention, exception policy, role access, consent/notice, security controls and privacy impact assessment are not disclosed in the reviewed manual.",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "next_verification": "Confirm whether this is exactly the Mandi Board Upasthiti App referenced in NIC's eMANDI September 2026 profile; confirm deployment in Divisional/Technical Wings and other Mandi offices, current version, Mandi employee population, process owner, app/backend operator, data controller, integration with eMANDI HR/Payroll or SARTHAK, and biometric/location governance. Obtain role-level and aggregate-only evidence.",
+    "notes": "PDF screenshots show illustrative employee IDs, photos, attendance records and precise Bhopal locations; none are copied into Observatory data. No face/eye template, selfie, GPS coordinates, home/office location, employee identity or attendance record is ingested."
   }
 ]
