@@ -74,7 +74,7 @@ The Madhya Pradesh eHRMS portal states that eHRMS was deployed in PRD, Civil Sup
 
 ### SPARROW
 
-The NIC Madhya Pradesh page (footer last updated 5 February 2025) says SPARROW was deployed at the State Data Centre in 2017 and replicated across 10 departments in that dated page. It describes online APAR/PAR and IPR workflows. A separate MP Legislative Assembly transcript dated 23 February 2026 reports SPARROW in 26 departments and about 34,000 employees submitting APARs online, but that transcript is marked uncorrected/not for publication. Preserve both dated snapshots; do not average them or present either as a verified December 2026 active count.
+The NIC Madhya Pradesh page currently displays footer Last Updated: 04.12.2026. Its body says SPARROW was deployed at the State Data Centre in 2017 and reports replication across 10 departments, but the ten-department metric's measurement cutoff is not stated. A separate MP Legislative Assembly transcript dated 23 February 2026 reports 26 departments and about 34,000 employees submitting ACRs online; that transcript is marked uncorrected/not for publication. The metric definitions, denominators and reporting periods have not been reconciled. Do not average the figures or present either as a verified December 2026 active count.
 
 ### Anti-duplication relationships
 
@@ -99,3 +99,34 @@ Sources:
 - NeGD India Stack Local eHRMS entry: https://negd.gov.in/isl/Directory/statedata/64
 - NIC MP SPARROW implementation note: https://mpstate.nic.in/news/successful-implementations-of-sparrow-in-madhya-pradesh/
 - NIC MP eMANDI/HR/Payroll snapshot: https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf#page=32
+
+## Statewide attendance architecture: SARTHAK, eHRMS and MandiBoard Upasthiti - 24 December 2026
+
+### SARTHAK
+
+NeGD India Stack Local describes SARTHAK as a GIS-enabled attendance, activity and tour-marking system developed by MPSEDC; it names MPSEDC as implementing agency. The entry reports approximately 1.10 lakh active users, 55 districts and 1,090+ government offices; describes Android/iOS attendance, role-based web administration/reporting, GPS/geofencing and image capture, offline check-in synchronisation, remote-attendance reasons and API-based HRMS integration. The NeGD page does not provide a measurement cutoff, denominator methodology or the list of connected HRMS systems. The entry also says State solution content is gathered from States and/or online. Record these as publisher-reported directory claims, not an independent live audit. In particular, do not infer that SARTHAK is integrated with MP eHRMS simply because its APIs can integrate with HRMS.
+
+### eHRMS attendance module
+
+The eHRMS video-manual index (page footer Last Updated 25 July 2022) lists Attendance Configuration, Applying Attendance, Attendance Configuration Updation and Employee Data Update. It also lists leave workflow and employee/service-book onboarding topics. This is historical module documentation; current entity deployment, usage, policy authority and integration remain unknown.
+
+### MandiBoard Upasthiti App
+
+The eAnugya-hosted Hindi manual displays Document Updated Date: 06/09/2024 and credits MPSC NIC (Bhopal) as developer. It describes an Android app with Employee, HO and HR logins, geotagging, selfie/eye-blink attendance, address from device location, attendance reports and daily working-hour count. NIC's September 2026 eMANDI profile separately names a Mandi Board Upasthiti App rolled out in Division and Technical Wings. The naming and context suggest a relationship, but product/version identity and current deployed scope still need an owner crosswalk. No screenshot demonstration identity, face, employee ID, precise location or attendance row has been ingested.
+
+### MPSEDC institutional affiliation clue
+
+The Madhya Pradesh Semiconductor Policy 2025 states MPSEDC is under the Department of Science and Technology and is the nodal agency for that policy. This supports the corporation's institutional affiliation but does not make DoST or MPSEDC the eHRMS/SARTHAK policy owner, process owner or data controller by implication.
+
+### Attendance anti-duplication decision
+
+The three additional relationship records are:
+- SYSREL-EHRMS-SARTHAK-ATTENDANCE-OVERLAP-2026-12: eHRMS historical attendance-module documentation versus SARTHAK's API-based HRMS interoperability; actual connection not established.
+- SYSREL-EMANDI-MANDIBOARD-UPASTHITI-IDENTITY-2026-12: confirm whether the manual's app is exactly the Mandi Board Upasthiti App named in NIC's eMANDI profile.
+- SYSREL-SARTHAK-MANDIBOARD-UPASTHITI-ATTENDANCE-2026-12: determine whether Mandi Board/MPSAMB offices and employee cohorts fall within SARTHAK's reported footprint and whether any employee cohort uses both systems.
+
+Before any attendance solution is proposed, owners must identify each covered employee cohort and the authoritative record for attendance event, correction, leave/absence, tour/activity and payroll hand-off. No new attendance app, biometric analytics or integration is approved.
+
+### Privacy and governance boundary
+
+The reviewed descriptions include precise location, photos and eye-blink/selfie features. The Observatory stores no employee face images, biometric templates, GPS trails, precise locations, attendance timestamps, personal identifiers or payroll data. Any later design would require owner-confirmed lawful basis, necessity/proportionality review, role and retention rules, auditability and a documented exception process.
