@@ -572,3 +572,9 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Reconciled 75 department-directory edges to 136 raw membership rows.
 - Kept 67 existing membership links, one suffix-variant candidate unlinked, and seven detail-only children unmatched.
 - Added full-coverage reconciliation dataset, schema, validator checks and tests.
+
+
+## IGOD digital service discovery leads — 24 December 2026
+- Added 14 named portal/platform/registry leads from department directory relationships.
+- Exact-name comparison against current system observations and coverage found no matches; functional overlap remains unassessed.
+- Kept internal workforce use and deployment unverified; no opportunity promotion.
