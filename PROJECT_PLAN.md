@@ -619,3 +619,17 @@ Added two public-system records: Madhya Pradesh eHRMS and SPARROW/APAR/IPR. eHRM
 Added three cross-system relationships: eHRMS and eMANDI HR/Payroll/attendance; eHRMS and generic eOffice eServiceBook/PIMS/eLeave references; eHRMS and SPARROW ACR/APAR/IPR. These are possible functional overlaps, not identity or proof of duplicate records. All six relationships are visible in the dashboard review table; each requires owner/system-of-record confirmation.
 
 A P1 cross-system owner-validation queue item and unsent draft are prepared. No contact was made. The next research candidate is validation of HR system-of-record and module boundaries; only a measurable owner-confirmed gap can become an opportunity. No HR platform replacement, AI copilot, integration or savings claim is approved.
+
+## Attendance system-of-record and ownership boundary increment - 24 December 2026
+
+Added two public-system observations: SARTHAK GIS Attendance Management System and MandiBoard Upasthiti App. The eHRMS observation now includes its historical video-manual attendance module (attendance configuration, application, configuration update and employee-data update). The eMANDI observation already records NIC's September 2026 report of the Mandi Board Upasthiti App in Divisional/Technical Wings.
+
+NeGD India Stack Local names MPSEDC as SARTHAK developer and implementing agency and reports around 1.10 lakh active users, 55 districts and 1,090+ government offices. Metric cutoff, denominator methodology and actual connected HRMS instances are not stated. The same page says state solution content is gathered from States and/or online. These remain publisher-reported values, not independently audited current coverage. SARTHAK API capability does not prove integration with MP eHRMS.
+
+The MandiBoard Upasthiti manual displays 06/09/2024, credits MPSC NIC (Bhopal), and describes employee/HO/HR logins, geo-tagging, selfie/eye-blink attendance, location display, reports and daily working-hour count. No employee/location/biometric values are stored. Its exact identity with the app named in the NIC eMANDI profile remains unresolved.
+
+Added three relationship records: eHRMS and SARTHAK attendance/interoperability; eMANDI and MandiBoard Upasthiti product identity; SARTHAK and MandiBoard Upasthiti population/attendance scope. The full relationship inventory is now nine. Do not procure or build a new attendance, HRMS, payroll or employee-tracking platform before owners confirm actual deployed modules, populations, system-of-record, integration and privacy/security controls.
+
+SPARROW source metadata corrected: NIC MP page footer displays 04.12.2026; its ten-department figure has no stated measurement cutoff. A separate 23 Feb 2026 uncorrected Assembly transcript reports 26 departments and about 34,000 ACR submitters. Do not compare or average without denominator/definition reconciliation.
+
+The cross-system owner-validation queue remains draft-only and unsent. No opportunity or savings claim was approved.
