@@ -65,10 +65,23 @@ class StatewideSystemResearchTests(unittest.TestCase):
 
     def test_system_overlaps_are_unresolved_and_block_duplicate_build(self):
         rows = load("system_relationship_observations.json")
-        self.assertEqual(len(rows), 3)
+        self.assertEqual(len(rows), 6)
         allowed = {"identity_mapping_unresolved","integration_and_boundary_not_published","product_and_data_lineage_unresolved"}
         self.assertTrue(all(x["relationship_status"] in allowed for x in rows))
         self.assertTrue(all(x["no_duplicate_build_rule"] and x["unresolved_items"] for x in rows))
+
+    def test_hr_stack_overlap_relations_are_separate_from_product_identity(self):
+        rows = {x['relationship_id']: x for x in load('system_relationship_observations')}
+        expected = {
+            'SYSREL-EHRMS-EMANDI-HR-OVERLAP-2026-12',
+            'SYSREL-EHRMS-EOFFICE-PIMS-OVERLAP-2026-12',
+            'SYSREL-EHRMS-SPARROW-APAR-BOUNDARY-2026-12'
+        }
+        self.assertTrue(expected.issubset(rows))
+        for key in expected:
+            self.assertEqual(rows[key]['relationship_status'], 'integration_and_boundary_not_published')
+            self.assertTrue(rows[key]['no_duplicate_build_rule'])
+            self.assertTrue(rows[key]['unresolved_items'])
 
     def test_dashboard_loads_and_renders_new_datasets(self):
         data_js = (ROOT / "assets" / "js" / "data.js").read_text(encoding="utf-8")
