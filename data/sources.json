@@ -1982,5 +1982,50 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-24",
     "notes": "Page manually inspected 24 Dec 2026. No authenticated login, booking, CAPTCHA, availability check or form submission was performed. Department Login link presence does not establish internal workflow use."
+  },
+  {
+    "source_id": "SRC-MP-EHRMS-PORTAL-2022-07-25",
+    "publisher": "Government of Madhya Pradesh; portal footer credits Centre of Excellence (CoE), MAP_IT",
+    "title": "Madhya Pradesh eHRMS public portal",
+    "url": "https://hrms.mp.gov.in/",
+    "host": "hrms.mp.gov.in",
+    "source_type": "official_state_hrms_portal",
+    "scope": "The portal describes eHRMS service-book and employee-record functions; lists deployment in PRD, Civil Supplies Corporation, NHM, Health Directorate and Revenue etc. with more than one lakh employees onboarded; and shows SSO, OTP, username and DE login routes. Portal content footer states Last Updated 25 Jul 2022. Historical statement only, not current deployment or usage proof.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Opened 24 Dec 2026. Page content date is 25 Jul 2022 despite a 2026 copyright footer. Dashboard widgets did not expose readable current totals. Employee/family/nominee, qualification, transfer, ACR and leave categories are sensitive; no records or sample values are collected."
+  },
+  {
+    "source_id": "SRC-NEGD-INDIASTACK-EHRMS-MP",
+    "publisher": "National e-Governance Division (NeGD), MeitY; entry states Published By: SeMT",
+    "title": "India Stack Local directory entry — eHRMS, Madhya Pradesh",
+    "url": "https://negd.gov.in/isl/Directory/statedata/64",
+    "host": "negd.gov.in",
+    "source_type": "official_central_government_digital_solution_directory",
+    "scope": "Directory entry classifies eHRMS as a Madhya Pradesh Government Internal Functioning / HRMS solution, says Published By SeMT, lists MPSEDC as implementing agency, and repeats historical deployment statements for PRD, Civil Supplies Corporation, NHM, Health Directorate and Revenue etc. Not a current live-system audit or contract/ownership instrument.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Official NeGD India Stack Local entry inspected 24 Dec 2026. Treat MPSeDC as implementing agency named in this directory entry, not a verified current application owner/operator or current contract statement. Contact details were not copied to project data."
+  },
+  {
+    "source_id": "SRC-NIC-MP-SPARROW-IMPLEMENTATION-2025-02-05",
+    "publisher": "National Informatics Centre, Madhya Pradesh State Centre",
+    "title": "Successful Implementations of SPARROW in Madhya Pradesh",
+    "url": "https://mpstate.nic.in/news/successful-implementations-of-sparrow-in-madhya-pradesh/",
+    "host": "mpstate.nic.in",
+    "source_type": "official_nic_state_system_implementation_note",
+    "scope": "NIC MP page states SPARROW was deployed at the State Data Centre in 2017; after State Administrative Service and State Police Service rollouts, Government mandated adoption across departments; and the page reports replication across 10 departments. Footer says Last Updated 05 Feb 2025. A later Feb 2026 uncorrected Assembly transcript separately reports 26 departments and about 34,000 APAR submitters.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Official NIC MP page opened 24 Dec 2026; its last-updated footer is 05 Feb 2025. The reported 10-department count remains a dated snapshot, not a replacement for the later, separately caveated Assembly statement. No current Dec 2026 live count inferred."
   }
 ]

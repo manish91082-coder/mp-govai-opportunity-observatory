@@ -2872,5 +2872,48 @@
     "confidence": "high_for_exactly_reported_NIC_snapshot; current_active_usage_and_technical_details_not_independently_verified",
     "scope_limit": "This claim records the NIC September 2026 profile, not independent December 2026 verification. It does not establish active users, current usage, HR/payroll process steps, sanctioned employee counts, role permissions, data fields, security controls, vendor/contract, current integrations or current legal system ownership. The 301 Sub-APMC item, Payment Gateway, Finance Management System, AGRMARKET 2.0 and CRISP items are listed as work in progress/development and must not be presented as completed.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25",
+    "claim_text": "The Government of Madhya Pradesh eHRMS portal describes an HR system intended to replace manual legacy HR processes. Its About section states that eHRMS was successfully deployed in Panchayat & Rural Development (PRD), Civil Supplies Corporation, NHM, Health Directorate, Revenue etc. with more than one lakh employees onboarded. It lists eServiceBook, employee personal information, family details, nominees, education, qualifications, transfer history, annual confidential reports and leave records. The page displays SSO, OTP, username and DE login routes. The same page footer states Last Updated: 25-07-2022. This is a historical portal statement; it does not establish current December 2026 deployment, active employees, covered entities, current modules or integrations.",
+    "publisher": "Government of Madhya Pradesh; portal credits CoE, MAP_IT",
+    "source_url": "https://hrms.mp.gov.in/",
+    "published_date": "2022-07-25",
+    "retrieved_at": "2026-12-24",
+    "page_reference": "Portal About section and footer",
+    "evidence_grade": "V1",
+    "verification_status": "official_portal_historical_deployment_and_function_statement_last_updated_2022_07_25",
+    "confidence": "high_for_page_text_and_displayed_last_updated_date; current_deployment_and_usage_not_verified",
+    "scope_limit": "The phrase etc. does not enumerate a complete entity list. The more-than-one-lakh figure is historical and lacks a current measurement cut-off. Personal/family/nominee/qualification/transfer/ACR/leave information is sensitive; no employee-level data is collected.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-NEGD-MP-EHRMS-IMPLEMENTING-AGENCY",
+    "claim_text": "The NeGD India Stack Local directory entry for Madhya Pradesh lists eHRMS under Solution for Government Internal Functioning and category HRMS, identifies SeMT as publisher and MPSeDC as implementing agency, and repeats the historical statement that eHRMS was deployed in PRD, Civil Supplies Corporation, NHM, Health Directorate, Revenue etc. with more than one lakh employees onboarded. This is a directory listing, not current contract, application ownership, operations or active-use verification.",
+    "publisher": "National e-Governance Division (NeGD), Ministry of Electronics and Information Technology, Government of India",
+    "source_url": "https://negd.gov.in/isl/Directory/statedata/64",
+    "published_date": null,
+    "published_date_precision": "Directory record; page does not state a verified current deployment cut-off",
+    "retrieved_at": "2026-12-24",
+    "page_reference": "eHRMS directory entry and Implementing Agency Details",
+    "evidence_grade": "V1",
+    "verification_status": "official_NeGD_directory_lists_MPSeDC_as_implementing_agency_current_contract_not_verified",
+    "confidence": "high_for_directory_listing_text; present responsibility_not_verified",
+    "scope_limit": "Do not treat implementing agency listing as current legal owner, operator, host or contracted support entity. No personal contact details or employee data retained.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-NIC-MP-SPARROW-10-DEPARTMENTS-2025-02-05",
+    "claim_text": "The NIC Madhya Pradesh State Centre page Successful Implementations of SPARROW in Madhya Pradesh states that SPARROW was deployed at the State Data Centre in 2017, initially rolled out for State Administrative Service and State Police Service officers, and then replicated across 10 MP departments till now. The page describes G2E support for Annual Performance Appraisal Reports and Immovable Property Returns and says IPR filing/public disclosure and timely DPCs are facilitated. The page footer states Last Updated: 05 Feb 2025. This dated NIC snapshot must be retained separately from the 23 Feb 2026 uncorrected Assembly transcript, which reports 26 departments and about 34,000 employees submitting APARs online.",
+    "publisher": "National Informatics Centre, Madhya Pradesh State Centre",
+    "source_url": "https://mpstate.nic.in/news/successful-implementations-of-sparrow-in-madhya-pradesh/",
+    "published_date": "2025-02-05",
+    "retrieved_at": "2026-12-24",
+    "page_reference": "NIC MP SPARROW implementation page, footer and implementation text",
+    "evidence_grade": "V1",
+    "verification_status": "official_NIC_MP_page_reports_10_departments_as_of_2025_02_05",
+    "confidence": "high_for_page_text_and_footer_date; current_coverage_not_verified",
+    "scope_limit": "A later 23 Feb 2026 Assembly statement reports 26 departments and about 34,000 APAR submitters but is explicitly marked uncorrected/not for publication and is not independently audited. Do not average the snapshots or present either as a verified Dec 2026 active count.",
+    "review_required": true
   }
 ]
