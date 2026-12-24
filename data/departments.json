@@ -678,7 +678,7 @@
     "source_directory_url": "https://services.mp.gov.in/eservice/departmentservice?dept=13",
     "directory_entry_number": 31,
     "record_status": "directory_candidate",
-    "classification_status": "schedule_heading_observed; full_current_GAD_reconciliation_pending",
+    "classification_status": "renamed_to_canonical_entity_pending_notification",
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
@@ -687,7 +687,7 @@
     ],
     "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "e-Service selector still displays the legacy label 'पशुपालन विभाग'. Cabinet approval dated 17 Mar 2026 to rename Animal Husbandry and Dairy Development Department as 'गौपालन एवं पशुपालन विभाग' is reported by NDTV/TOI, but original GAD Gazette/order and commencement date are not yet retrieved. Preserve this old label as a legacy directory candidate and do not treat rename as legally effective until notification is checked. Gazette No.279 page 557 shows the Schedule heading and policy matters; first page only, full Schedule and current operations remain unverified.",
+    "notes": "e-Service selector still displays the legacy label 'पशुपालन विभाग'. Cabinet approval dated 17 Mar 2026 to rename Animal Husbandry and Dairy Development Department as 'गौपालन एवं पशुपालन विभाग' is reported by NDTV/TOI, but original GAD Gazette/order and commencement date are not yet retrieved. Preserve this old label as a legacy directory candidate and do not treat rename as legally effective until notification is checked. The 2024 Gazette No.279 identifies the Schedule heading 'Animal Husbandry and Dairy Department'; this 2024 heading is kept distinct from the reported 2026 cabinet-approved rename. The legacy e-Service selector label remains crosswalked to the new canonical candidate pending the formal 2026 notification.",
     "canonical_entity_id": "MP-DEPT-COW_HUSBANDRY_ANIMAL"
   },
   {
