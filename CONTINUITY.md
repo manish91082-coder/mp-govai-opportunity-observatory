@@ -1452,3 +1452,16 @@ The Government Press Terms of Use and Hyperlink Policy pages were inspected. Bot
 2. Reconcile the 136 raw IGOD memberships with existing candidate entities using separate edge types for parent, unit, jurisdiction, ownership, audit grouping and portal/system relationships; do not merge on name similarity alone.
 3. Continue primary-source legal Schedule acquisition. Gazette portal access stays manual until terms/permission and individual original PDFs are established.
 4. Complete source-access reviews for IGOD, MP Tenders, CPPP and GeM before any scheduled retrieval or procurement monitoring is enabled.
+
+
+## IGOD entity crosswalk — strict first pass — 24 December 2026
+
+- Created a 136-row crosswalk covering every raw IGOD directory membership against the 67 current entity candidate records.
+- Matching method is limited to normalized exact registered-alias matching; no fuzzy name matching, website-domain matching or category-based inferred merges.
+- Result: zero exact entity-name matches, one exact registered-alias candidate, 135 no-safe-name-match rows.
+- The single candidate is the IGOD Principal Revenue Commissioner label against the registered alias of the historical office record `MP-HISTORICAL-OFFICE-PRINCIPAL-REVENUE-COMMISSIONER`; status remains manual-review-only due the office's historical/integrated record status.
+- Every crosswalk row sets automatic_merge=false, legal_form_inferred=false and parent_relationship_inferred=false.
+- Added schema, validator integrity checks and regression tests. See `docs/IGOD_ENTITY_CROSSWALK_2026-12-24.md`.
+
+### Next execution point
+Manually review the historical Revenue Commissioner / CLRM 2025 identity timeline, then classify the directory entries into offices, statutory bodies, boards/PSUs, institutions, schemes and portals using primary sources. Preserve every unresolved parent/ownership/jurisdiction edge as null.
