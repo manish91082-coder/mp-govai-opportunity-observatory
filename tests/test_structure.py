@@ -514,7 +514,8 @@ class StructureTests(unittest.TestCase):
         self.assertIn("strongly_correlated", reconciliation["assessment"])
         self.assertFalse(circular["pdf_bytes_retrieved"])
         self.assertFalse(reconciliation["original_signed_circular_pdf_retrieved"])
-        self.assertIn("10 Jul 2024 and 12 Jul 2024", reconciliation["notes"])
+        self.assertIn("dated 10 Jul 2024", reconciliation["notes"])
+        self.assertIn("dated 12 Jul 2024", reconciliation["notes"])
 
     def test_no239_revenue_schedule_delta_is_exact_and_does_not_infer_abolition(self):
         rows = load("rules_schedule_amendments.json")
