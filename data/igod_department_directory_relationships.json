@@ -2531,5 +2531,38 @@
     "effective_from": null,
     "relationship_status": "unresolved_parent_label_not_mapped_to_single_selector_candidate",
     "notes": "The IGOD listing places this category under the combined Housing and Environment label. The selector inventory keeps Urban Development and Housing and Environment as separate candidates. No canonical parent is selected."
+  },
+  {
+    "relationship_id": "IGOD-REL-799-OTHERS-001",
+    "parent_entity_candidate_id": null,
+    "candidate_parent_entity_ids": [],
+    "parent_resolution_status": "no_selector_candidate_match",
+    "parent_igod_organization_id": "799",
+    "parent_display_name": "Bio Diversity and Bio Technology Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-OTHERS-018",
+    "child_display_name": "M.P. Biotechnology Council, Bhopal, Madhya Pradesh",
+    "child_category_code": "others",
+    "child_category_label": "Others",
+    "child_igod_category_url": "https://igod.gov.in/organization/799/OTHR/list_all",
+    "relationship_type": "directory_listed_under_unmapped_department_label",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-OTHERS"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-BIODIVERSITY-BIOTECH-DEPT-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "parent_profile_url_derived": "https://igod.gov.in/organization/799",
+    "parent_profile_page_directly_retrieved": false,
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "unmapped_department_label_not_linked_to_selector_candidate",
+    "notes": "The IGOD listing shows this category under Bio Diversity and Bio Technology Department. No exact selector candidate exists; the relationship is retained under the observed label only."
   }
 ]
