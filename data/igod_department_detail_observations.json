@@ -964,5 +964,43 @@
     "record_status": "department_label_identity_unresolved_multiple_selector_candidates",
     "legal_parentage_verified": false,
     "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-799-UNMAPPED-PARENT-20261224",
+    "parent_entity_candidate_id": null,
+    "candidate_selector_entity_ids": [],
+    "parent_resolution_status": "no_selector_candidate_match",
+    "parent_igod_organization_id": "799",
+    "parent_display_name": "Bio Diversity and Bio Technology Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/799",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "Organization ID extracted from the Others category-list URL linked beneath Bio Diversity and Bio Technology Department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-BIODIVERSITY-BIOTECH-DEPT-20261224",
+    "category_counts": {
+      "others": 1
+    },
+    "category_names": {
+      "others": "Others"
+    },
+    "listed_categories": [
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/799/OTHR/list_all",
+        "listed_child_names": [
+          "M.P. Biotechnology Council, Bhopal, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 1,
+    "interpretation": "The displayed combined Bio Diversity and Bio Technology label has no exact one-to-one match in the e-Service selector inventory. Keep the parent candidate null; do not infer Environment or Science and Technology ownership.",
+    "record_status": "department_label_not_mapped_to_selector_candidate",
+    "legal_parentage_verified": false,
+    "review_required": true
   }
 ]
