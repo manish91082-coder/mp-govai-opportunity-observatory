@@ -90,7 +90,7 @@ def main():
                 if item.get("legal_form_status")!="not_determined_from_directory_category": ERRORS.append(f"igod_directory_memberships[{i}]: do not infer legal form from IGOD category")
                 if item.get("parent_entity_id") is not None: ERRORS.append(f"igod_directory_memberships[{i}]: parent must remain null until verified")
         elif name=="igod_department_detail_observations":
-            known_entities={x.get("entity_id") for x in (load("entities") or [])}
+            known_entities={x.get("entity_id") for x in (load("departments") or [])}
             known_sources={x.get("source_id") for x in (load("sources") or [])}
             known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
             seen=set()
@@ -104,7 +104,7 @@ def main():
                 if item.get("legal_parentage_verified") is not False: ERRORS.append(f"igod_department_detail_observations[{i}]: IGOD detail cannot verify legal parentage")
                 if item.get("child_record_count") != sum(item.get("category_counts",{}).values()): ERRORS.append(f"igod_department_detail_observations[{i}]: category total mismatch")
         elif name=="igod_department_directory_relationships":
-            known_entities={x.get("entity_id") for x in (load("entities") or [])}
+            known_entities={x.get("entity_id") for x in (load("departments") or [])}
             known_memberships={x.get("membership_id") for x in (load("igod_directory_memberships") or [])}
             known_sources={x.get("source_id") for x in (load("sources") or [])}
             known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
