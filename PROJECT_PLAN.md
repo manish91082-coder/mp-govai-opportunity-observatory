@@ -493,3 +493,17 @@ The reusable checklist is now instantiated into six source-linked worksheets for
 The worksheets do not upgrade evidence or create opportunities. All six retain `verified_gap=false`, current volume unknown where not sourced, and owner confirmation pending. The three system-identity/overlap questions remain unresolved.
 
 Next: seek authorised owner confirmation through the draft request after human review; in parallel continue the legal entity master registry and procurement source-permission work.
+
+
+## Phase 1 — partial Schedule-linked master candidate reconciliation — 24 December 2026
+
+Delivered:
+- A 56-row crosswalk for every e-Service selector label.
+- 47 direct candidate matches against the 48 No.369 Schedule amendment rows; two PHME legacy aliases to one canonical entity; separate partial evidence for Energy, BGTRR, Parliamentary Affairs and historical Animal Husbandry.
+- 42 missing Schedule-linked candidate entities added; all 48 No.369 heading identities represented as candidates, not verified master entities.
+- Forest and Panchayat explicitly unmatched in the reviewed amendment subset (not absent); GAD Personnel remains a functional-unit candidate.
+- Official Government Press Gazette search interface recorded as a public source-discovery route; disabled/manual-review-only.
+
+The legal master remains open because the complete consolidated Schedule, original Gazette PDFs/checksums and applicable commencement clauses are still pending. Keep the authoritative count null.
+
+Next dependency: use the official Gazette search portal to retrieve source documents; then reconcile the full current Schedule and GAD orders before any candidate is promoted. Continue IGOD subordinate institution reconciliation and tender-source permission research in parallel.

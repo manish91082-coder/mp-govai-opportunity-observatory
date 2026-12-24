@@ -1,0 +1,71 @@
+# Madhya Pradesh Department Registry Reconciliation — 24 December 2026
+
+**Project:** MP GovAI Opportunity Observatory  
+**Registry status:** Partial evidence crosswalk delivered; legal master still open  
+**Canonical repository:** https://github.com/manish91082-coder/mp-govai-opportunity-observatory
+
+## 1. Decision
+
+The e-Service selector, IGOD directory, portal navigation, CAG grouping, High Court reference and Business (Allocation) Rules Schedule are separate source taxonomies. They must not be added, averaged or treated as interchangeable department counts.
+
+The current authoritative master department count remains **null**. The complete consolidated Government Business (Allocation) Rules Schedule effective as of 24 December 2026 has not yet been obtained and validated against all later GAD orders and commencement clauses.
+
+## 2. Evidence surfaces checked
+
+| Evidence surface | Current observation | Interpretation |
+|---|---|---|
+| MP e-Service selector | 56 department-related labels; footer says last update 12 Jan 2026 | Service-navigation labels, including legacy labels and a Personnel unit; not a certified legal department roster. |
+| IGOD Madhya Pradesh Departments | 54 results; page last updated 24 Dec 2026 | Directory taxonomy only; not a GAD legal master. |
+| MP Government navigation | 47 visible department links | Curated portal navigation, not a complete administrative roster. |
+| High Court reference | 47 Secretariat Departments described on 20 May 2025 | Dated judicial description; not the December 2026 consolidated Schedule. |
+| CAG grouping | 55 departments in FY2022–23 report context | Audit/reporting grouping with tax-related administrative grouping; not a current legal count. |
+| Gazette No.369 | 48 numbered Schedule amendment clauses touching 48 headings | Partial amendment of existing allocation entries, not 48 department creations or a complete department list. |
+| Official Government Press Gazette search page | Search interface observed; page says last updated 23 Dec 2026 | Official document-discovery route only. No individual Gazette PDF, API/export or unattended-access permission is established by this observation. |
+
+The official Gazette search page is registered as `SRC-MP-GOVTPRESS-GAZETTE-SEARCH-PORTAL`, with evidence claim `CLM-MP-GOVTPRESS-GAZETTE-PORTAL-OBSERVED-2026-12-24`. It remains disabled and manual-review-only.
+
+## 3. Partial reconciliation of 56 selector labels
+
+The new `data/department_schedule_registry_crosswalk.json` contains exactly one record for each e-Service selector label.
+
+| Reconciliation group | Labels | Interpretation |
+|---|---:|---|
+| Direct selector-to-No.369 Schedule candidate matches | 47 | Exact candidate IDs map to one of the 48 No.369 amendment rows. |
+| PHME legacy aliases | 2 | Public Health and Family Welfare and Medical Education labels map to one PHME canonical candidate. The 48th No.369 heading is PHME, not a separate selector label. |
+| Other partial Schedule headings | 3 | Energy (No.280), BGTRR (No.317), and Parliamentary Affairs (No.157). Each remains first-page/partial-document evidence. |
+| Animal Husbandry historical heading | 1 | No.279 first-page heading observed; reported 2026 rename remains pending formal GAD/Gazette notification and commencement. |
+| No direct match in the reviewed amendment subset | 2 | Forest and Panchayat & Rural Development. This is not evidence of absence from the complete Schedule or Government. |
+| Possible functional unit, not counted as department | 1 | General Administration Department – Personnel; separate departmental status needs current GAD confirmation. |
+| **Total selector labels** | **56** | Every label is accounted for without asserting a final legal count. |
+
+The 53 mapped selector labels point to 52 distinct Schedule-heading candidate identities because the two PHME legacy labels point to one canonical candidate. Across reviewed amendment records, 52 distinct Schedule-heading candidates are now represented. This is **not** a claim that Madhya Pradesh has exactly 52 departments.
+
+## 4. Entity registry work delivered
+
+- All 48 candidate identities appearing in the Gazette No.369 amendment matrix are now represented in `data/entities.json`.
+- 42 of these were new candidate entity records; six were already present.
+- All 42 additions remain `canonical_candidate`, `officially_reported`, with `effective_from=null`.
+- The 47 direct selector rows remain `directory_candidate` in `data/departments.json`; Schedule evidence does not promote them to verified master entities.
+- The two PHME alias rows continue to point to `MP-DEPT-HEALTH_MEDICAL`.
+- The reported 2026 Cow Husbandry/Animal Husbandry rename remains separate and provisional; the 2024 No.279 Schedule heading is not silently rewritten.
+- Forest and Panchayat remain directory candidates pending a complete Rules Schedule and current GAD identity evidence.
+- GAD Personnel remains a possible functional unit under the GAD candidate; it is not converted into a department entity.
+
+## 5. Legal and evidence limitations
+
+1. The No.369 text is complete in the archive-rendered extract (528 lines; printed pages 737 and 738(1)–738(26)), but the original Government Press PDF and checksum are not yet verified.
+2. No separate commencement clause is visible in the reviewed No.369 text. No `effective_from` date is asserted.
+3. Gazette Nos.279, 280, 317 and 157 are first-page-only observations in this evidence set. The remainder of each Schedule amendment and commencement must be retrieved before treating the document as complete.
+4. Gazette No.30 page 59 and the official PHME administrative report strongly correlate to one merger/name-change instrument; exact reference formatting and the original signed PDF remain pending.
+5. Gazette No.372 is a Rule 4 ministerial charge/portfolio instrument, not a department Schedule amendment. Portfolio assignments remain separate from legal entity identity.
+6. A Schedule allocation entry establishes allocation-of-business evidence, not an individual signatory, current HOD, directorate chain, office chart, current operational process or verified digital workflow.
+
+## 6. Next execution sequence
+
+1. Use the official Government Press Gazette search page to retrieve original PDF bytes for Gazette No.369, No.30 and priority amendments. Record original URL, download date, page count, hash/checksum, printed page range and any commencement clause.
+2. Obtain the complete current consolidated Government Business (Allocation) Rules Schedule as of 24 December 2026 and reconcile every Schedule heading against the 56 selector candidates and additional official entity sources.
+3. Resolve Forest and Panchayat identities and confirm whether Personnel is a GAD branch/unit or a separately constituted entity.
+4. Obtain the formal 2026 notification for the Cow Husbandry/Animal Husbandry rename and the Stores Purchase/Service Procurement Rules allocation decision; retain Cabinet approvals as pending until publication and commencement are proven.
+5. Only after the legal master is established, reconcile IGOD attached offices/directorates/boards/PSUs and other public institutions to legal parentage, ownership, reporting, audit grouping and geographic jurisdiction as separate edge types.
+
+**No procurement source was enabled, no Government request was sent, no current legal department total was asserted, and no directory label was promoted to a verified master solely from a search result.**

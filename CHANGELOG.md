@@ -493,3 +493,12 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Preserved all three unresolved system-overlap relationships and `verified_gap=false` for every process.
 - Added regression tests for process coverage, source/claim traceability, overlap gates, unknown-state preservation and restricted-data exclusions.
 - No process owner was contacted and no new opportunity or savings claim was created.
+
+
+## Phase 1 partial department registry reconciliation — 24 December 2026
+- Added a 56-row e-Service label to Schedule-evidence crosswalk.
+- Mapped 47 selector labels directly to No.369 Schedule candidates; two PHME legacy labels to one canonical candidate; kept Energy, BGTRR, Parliamentary Affairs and Animal Husbandry historical Schedule headings distinct.
+- Added 42 previously missing No.369 Schedule candidate entities; all 48 No.369 heading identities now exist as candidate records.
+- Preserved Forest and Panchayat as unresolved in the reviewed amendment subset and GAD-Personnel as a possible functional unit.
+- Registered the official Government Press Gazette search interface with a page-level last-updated observation; source remains disabled/manual-review-only.
+- Added crosswalk JSON Schema and regression/data-validator controls. No current legal master department count is asserted.

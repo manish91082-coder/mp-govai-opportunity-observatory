@@ -1382,3 +1382,21 @@ A regression test verifies all six process IDs and their source/claim references
 2. Record any owner response with authority, date, scope and permitted evidence reference; update only the affected systems/processes.
 3. Continue Phase 1 legal entity registry reconciliation and procurement source-permission work in parallel.
 4. Do not shortlist or design a new workflow until identity, current SOP, role/approval, system-of-record and overlap gates are evidenced.
+
+
+## Phase 1 partial department registry crosswalk delivered — 24 December 2026
+
+- Added `data/department_schedule_registry_crosswalk.json` with one record for each of the 56 MP e-Service selector labels.
+- Matched 47 selector candidates directly to 47 No.369 Schedule candidate IDs. The 48th No.369 heading is the canonical PHME department; two legacy selector labels point to that one candidate.
+- Added separate partial heading links for Energy (No.280), BGTRR (No.317), Parliamentary Affairs (No.157) and the historical Animal Husbandry & Dairy heading (No.279). The reported 2026 Cow Husbandry rename remains pending formal notification.
+- Forest and Panchayat remain unmatched in the reviewed amendment subset; this is not evidence of absence. GAD-Personnel remains a possible functional unit, not a separate department.
+- Added 42 previously missing No.369 Schedule candidate entities. All 48 Schedule candidate identities are now represented in `entities.json`, but all remain candidates; selector rows remain directory candidates.
+- Registered the official Government Press Gazette search interface, which displayed a 23 Dec 2026 last-updated date on 24 Dec inspection. The source remains disabled/manual-review-only; this observation does not prove an API, document download or unattended access permission.
+- Added schema, deterministic data-validator checks and regression tests. Current consolidated GAD Schedule remains unverified and `authoritative_master_department_count=null`.
+
+### Exact next execution point
+
+1. Retrieve and hash original Government Press Gazette PDFs (start with No.369 and No.30) through the official search portal; verify complete page extent and commencement.
+2. Obtain the complete current consolidated GAD Schedule and reconcile it against all 56 selector candidates and separate historical amendment records.
+3. Resolve Forest/Panchayat and GAD-Personnel status using current primary GAD orders.
+4. Continue legal parentage/attached-entity reconciliation and technology-procurement source-permission research in parallel. Keep procurement automation disabled.

@@ -37,3 +37,4 @@ These documents express the recovered product intent and approved research-proto
 - [Statewide System-Owner Validation Request](SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md) — draft request for current, non-sensitive owner confirmation of four statewide systems; not sent.
 - [Process-Owner Evidence Checklist](PROCESS_OWNER_EVIDENCE_CHECKLIST.md) — repeatable six-process validation worksheet and acceptance gates.
 \n- [Statewide Process Validation Worksheets](STATEWIDE_PROCESS_VALIDATION_WORKSHEETS.md) — six pre-filled, source-linked worksheets that preserve current unknowns and owner-validation gates.\n
+- [Master Department Registry Reconciliation — 24 Dec 2026](MASTER_DEPARTMENT_REGISTRY_RECONCILIATION_2026-12-24.md) — 56-label evidence crosswalk, 48 No.369 Schedule clauses and unresolved legal-master gates.

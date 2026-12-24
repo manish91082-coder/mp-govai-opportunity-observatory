@@ -1977,5 +1977,28 @@
     "confidence": "high_for_public_landing_page_text; technical_and_operational_claims_not_independently_verified",
     "scope_limit": "Public landing page description only; not a security/architecture audit and not permission to access Cabinet material.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-GOVTPRESS-GAZETTE-PORTAL-OBSERVED-2026-12-24",
+    "claim_text": "The official Government of Madhya Pradesh Government Press Gazette search page at https://govtpress.mp.gov.in/gazette was inspected on 24 December 2026. The page identifies the Controller, Government Printing and Stationery, Madhya Pradesh, displays a Gazette heading, a name-search input, three selection controls and Search/Reset buttons, and states 'Last Updated: 23 Dec, 2026'. This confirms the existence and displayed freshness of the official search interface only. It does not prove retrieval of any individual Gazette PDF, a public API/export, automated access permission, or the legal completeness of a consolidated Business (Allocation) Rules Schedule.",
+    "publisher": "Controller, Government Printing and Stationery, Madhya Pradesh (Revenue Department)",
+    "source_url": "https://govtpress.mp.gov.in/gazette",
+    "published_date": null,
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_search_interface_observed_individual_document_retrieval_and_automation_permission_not_established",
+    "confidence": "high_for_official_interface_and_displayed_last_updated_date_only",
+    "scope_limit": "Page-level interface observation only. Individual Gazette notices must be separately retrieved, page-checked, checksum-verified where possible, and assessed for commencement and complete document extent. No bulk or unattended access permission is inferred.",
+    "review_required": true,
+    "page_last_updated": "2026-12-23",
+    "controls_observed": [
+      "name search input",
+      "three selectors",
+      "search button",
+      "reset button"
+    ],
+    "individual_gazette_pdf_retrieved": false,
+    "api_or_feed_established": false,
+    "unattended_access_permission_established": false
   }
 ]

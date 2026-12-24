@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates"]
+ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates","department_schedule_registry_crosswalk"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -60,6 +60,14 @@ def main():
             for i,item in enumerate(value):
                 require(item,["crosswalk_id","source_entity_id","canonical_entity_id","relationship_type","basis_claim_ids"],f"entity_crosswalk[{i}]")
                 if item.get("relationship_type")=="merged_into" and not item.get("effective_date_status"): ERRORS.append(f"entity_crosswalk[{i}]: merge date caveat missing")
+        elif name=="department_schedule_registry_crosswalk":
+            seen_selector=set()
+            for i,item in enumerate(value):
+                require(item,["crosswalk_id","source_entity_id","source_label","source_directory","relationship_type","reconciliation_status","verification_status","evidence_ids","effective_date_status"],f"department_schedule_registry_crosswalk[{i}]")
+                if item.get("source_entity_id") in seen_selector: ERRORS.append(f"department_schedule_registry_crosswalk[{i}]: selector label mapped more than once")
+                seen_selector.add(item.get("source_entity_id"))
+                if any(c not in {x.get("claim_id") for x in (load("evidence_claims") or [])} for c in item.get("evidence_ids",[])): ERRORS.append(f"department_schedule_registry_crosswalk[{i}]: missing evidence claim")
+                if item.get("canonical_entity_id") is not None and item.get("canonical_entity_id") not in {x.get("entity_id") for x in (load("entities") or [])}: ERRORS.append(f"department_schedule_registry_crosswalk[{i}]: canonical entity is missing")
         elif name=="organizational_observations":
             for i,item in enumerate(value):
                 require(item,["observation_id","entity_id","metric","unit","source_url","report_period","evidence_grade","interpretation"],f"organizational_observations[{i}]")
@@ -815,6 +823,41 @@ def main():
         for i,item in enumerate(crosswalk):
             if item.get("source_entity_id") not in department_ids: ERRORS.append(f"entity_crosswalk[{i}]: source entity is missing from departments.json")
             if item.get("canonical_entity_id") not in entity_ids: ERRORS.append(f"entity_crosswalk[{i}]: canonical target is missing from entities.json")
+    schedule_crosswalk=load("department_schedule_registry_crosswalk") or []
+    selector_rows=load("departments") or []
+    selector_ids={x.get("entity_id") for x in selector_rows}
+    entity_ids={x.get("entity_id") for x in (load("entities") or [])}
+    matrix=[x for x in (load("legal_function_allocation_matrix") or []) if str(x.get("gazette_number"))=="369"]
+    matrix_by_id={x.get("department_candidate_id"):x for x in matrix}
+    if len(selector_rows)!=56: ERRORS.append("partial department registry crosswalk expects 56 e-Service selector labels")
+    if len(schedule_crosswalk)!=56: ERRORS.append("department Schedule registry crosswalk must contain one row per 56 selector labels")
+    if {x.get("source_entity_id") for x in schedule_crosswalk}!=selector_ids: ERRORS.append("department Schedule crosswalk must cover all and only the 56 selector candidates")
+    direct=[x for x in schedule_crosswalk if x.get("relationship_type")=="schedule_heading_observed_direct_match"]
+    if len(matrix)!=48 or len(matrix_by_id)!=48: ERRORS.append("Gazette No.369 matrix must retain 48 unique amendment clauses/headings")
+    if len(direct)!=47: ERRORS.append("expected 47 direct selector-to-No.369 candidate matches")
+    for item in direct:
+        m=matrix_by_id.get(item.get("source_entity_id"))
+        if not m or item.get("canonical_entity_id")!=item.get("source_entity_id") or item.get("schedule_clause_number")!=m.get("clause_number"): ERRORS.append("direct Schedule crosswalk identity/clause mismatch: "+str(item.get("source_entity_id")))
+    if not set(matrix_by_id).issubset(entity_ids): ERRORS.append("all 48 No.369 Schedule candidate identities must exist in entities.json")
+    phme_aliases=[x for x in schedule_crosswalk if x.get("relationship_type")=="legacy_alias_merged_into_canonical"]
+    if {x.get("source_entity_id") for x in phme_aliases}!={"MP-DEPT-HEALTH_FAMILY","MP-DEPT-MEDICAL_ED"} or any(x.get("canonical_entity_id")!="MP-DEPT-HEALTH_MEDICAL" for x in phme_aliases): ERRORS.append("PHME legacy selector labels must crosswalk to one canonical candidate")
+    if len(phme_aliases)!=2: ERRORS.append("expected two legacy selector aliases for PHME")
+    extra_headings=[x for x in schedule_crosswalk if x.get("relationship_type")=="additional_schedule_heading_observed"]
+    if {x.get("source_entity_id") for x in extra_headings}!={"MP-DEPT-ENERGY","MP-DEPT-BGTRR","MP-DEPT-PARLIAMENTARY"}: ERRORS.append("Energy, BGTRR and Parliamentary Affairs No.280/317/157 heading evidence must remain separate")
+    animal=next((x for x in schedule_crosswalk if x.get("source_entity_id")=="MP-DEPT-ANIMAL_HUSBANDRY"),{})
+    if animal.get("relationship_type")!="historical_schedule_heading_candidate" or animal.get("verification_status")!="secondary" or animal.get("effective_from") is not None: ERRORS.append("Animal Husbandry 2024 Schedule heading and pending 2026 rename must remain distinct")
+    unmatched={x.get("source_entity_id") for x in schedule_crosswalk if x.get("relationship_type")=="unmatched_in_reviewed_amendment_ledger"}
+    if unmatched!={"MP-DEPT-FOREST","MP-DEPT-PANCHAYAT_RURAL"}: ERRORS.append("Forest/Panchayat unmatched status must remain bounded to reviewed amendment ledger, not absence")
+    personnel=next((x for x in schedule_crosswalk if x.get("source_entity_id")=="MP-DEPT-GAD_PERSONNEL"),{})
+    if personnel.get("canonical_entity_id") is not None or personnel.get("relationship_type")!="possible_functional_unit_not_separate_department": ERRORS.append("GAD Personnel selector entry must not become a separate department entity")
+    partial=(load("registry_reconciliation") or {}).get("partial_schedule_identity_reconciliation",{})
+    counts=partial.get("selector_crosswalk",{})
+    if counts.get("crosswalk_records")!=56 or counts.get("no369_direct_label_matches")!=47 or counts.get("distinct_schedule_heading_candidates_observed_across_reviewed_instruments")!=52: ERRORS.append("registry reconciliation partial crosswalk counts do not match the evidence registry")
+    if partial.get("authoritative_master_department_count") is not None or (load("registry_reconciliation") or {}).get("authoritative_master_department_count") is not None: ERRORS.append("partial Schedule reconciliation must never populate the authoritative department master count")
+    portal_source=next((x for x in (load("sources") or []) if x.get("source_id")=="SRC-MP-GOVTPRESS-GAZETTE-SEARCH-PORTAL"),{})
+    portal_claim=next((x for x in (load("evidence_claims") or []) if x.get("claim_id")=="CLM-MP-GOVTPRESS-GAZETTE-PORTAL-OBSERVED-2026-12-24"),{})
+    if not portal_source or portal_source.get("enabled") is not False or portal_source.get("monitoring_mode")!="manual_review_only" or portal_source.get("terms_review_status")!="pending_manual_review": ERRORS.append("official Government Press search portal must remain manual-review-only and disabled")
+    if not portal_claim or portal_claim.get("individual_gazette_pdf_retrieved") is not False or portal_claim.get("unattended_access_permission_established") is not False: ERRORS.append("official Gazette portal claim must not imply individual PDF retrieval or automated access permission")
     if ERRORS:
         print("VALIDATION FAILED"); [print("- "+e) for e in ERRORS]; return 1
     print(f"VALIDATION PASSED | registered sources: {len(load('sources'))} | no fabricated entity/tender/opportunity totals")

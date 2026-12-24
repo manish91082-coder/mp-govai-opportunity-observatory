@@ -1,0 +1,94 @@
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def load(name):
+    return json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))
+
+
+class DepartmentRegistryReconciliationTests(unittest.TestCase):
+    def test_all_56_selector_labels_have_one_crosswalk_row(self):
+        selector = load("departments")
+        crosswalk = load("department_schedule_registry_crosswalk")
+        self.assertEqual(len(selector), 56)
+        self.assertEqual(len(crosswalk), 56)
+        self.assertEqual({x["entity_id"] for x in selector}, {x["source_entity_id"] for x in crosswalk})
+        self.assertEqual(len({x["source_entity_id"] for x in crosswalk}), 56)
+
+    def test_no369_has_48_schedule_rows_and_47_direct_selector_matches(self):
+        matrix = [x for x in load("legal_function_allocation_matrix") if str(x.get("gazette_number")) == "369"]
+        crosswalk = load("department_schedule_registry_crosswalk")
+        direct = [x for x in crosswalk if x["relationship_type"] == "schedule_heading_observed_direct_match"]
+        self.assertEqual(len(matrix), 48)
+        self.assertEqual(len({x["department_candidate_id"] for x in matrix}), 48)
+        self.assertEqual(len(direct), 47)
+        self.assertEqual({x["source_entity_id"] for x in direct}, {x["department_candidate_id"] for x in matrix if x["department_candidate_id"] != "MP-DEPT-HEALTH_MEDICAL"})
+
+    def test_all_no369_schedule_candidates_are_entities_but_not_verified_master(self):
+        entities = {x["entity_id"]: x for x in load("entities")}
+        matrix = [x for x in load("legal_function_allocation_matrix") if str(x.get("gazette_number")) == "369"]
+        self.assertTrue({x["department_candidate_id"] for x in matrix}.issubset(set(entities)))
+        for row in matrix:
+            entity = entities[row["department_candidate_id"]]
+            self.assertEqual(entity["entity_type"], "department")
+            self.assertEqual(entity["record_status"], "canonical_candidate")
+            self.assertIsNone(entity.get("effective_from"))
+            self.assertNotEqual(entity["verification_status"], "verified")
+
+    def test_phme_legacy_labels_map_to_one_canonical_entity(self):
+        rows = [x for x in load("department_schedule_registry_crosswalk") if x["relationship_type"] == "legacy_alias_merged_into_canonical"]
+        self.assertEqual({x["source_entity_id"] for x in rows}, {"MP-DEPT-HEALTH_FAMILY", "MP-DEPT-MEDICAL_ED"})
+        self.assertEqual({x["canonical_entity_id"] for x in rows}, {"MP-DEPT-HEALTH_MEDICAL"})
+
+    def test_other_partial_schedule_headings_remain_separate(self):
+        rows = {x["source_entity_id"]: x for x in load("department_schedule_registry_crosswalk")}
+        self.assertEqual(rows["MP-DEPT-ENERGY"]["gazette_number"], "280")
+        self.assertEqual(rows["MP-DEPT-BGTRR"]["gazette_number"], "317")
+        self.assertEqual(rows["MP-DEPT-PARLIAMENTARY"]["gazette_number"], "157")
+        animal = rows["MP-DEPT-ANIMAL_HUSBANDRY"]
+        self.assertEqual(animal["gazette_number"], "279")
+        self.assertEqual(animal["verification_status"], "secondary")
+        self.assertIsNone(animal["effective_from"])
+        self.assertIn("pending", animal["reconciliation_status"])
+
+    def test_unmatched_labels_and_gad_personnel_are_not_absence_or_department_claims(self):
+        rows = {x["source_entity_id"]: x for x in load("department_schedule_registry_crosswalk")}
+        for entity_id in ("MP-DEPT-FOREST", "MP-DEPT-PANCHAYAT_RURAL"):
+            self.assertIsNone(rows[entity_id]["canonical_entity_id"])
+            self.assertIn("not_absence_evidence", rows[entity_id]["reconciliation_status"])
+        personnel = rows["MP-DEPT-GAD_PERSONNEL"]
+        self.assertIsNone(personnel["canonical_entity_id"])
+        self.assertEqual(personnel["relationship_type"], "possible_functional_unit_not_separate_department")
+
+    def test_official_gazette_search_portal_is_registered_but_not_enabled(self):
+        source = next(x for x in load("sources") if x["source_id"] == "SRC-MP-GOVTPRESS-GAZETTE-SEARCH-PORTAL")
+        claim = next(x for x in load("evidence_claims") if x["claim_id"] == "CLM-MP-GOVTPRESS-GAZETTE-PORTAL-OBSERVED-2026-12-24")
+        self.assertEqual(source["url"], "https://govtpress.mp.gov.in/gazette")
+        self.assertFalse(source["enabled"])
+        self.assertEqual(source["monitoring_mode"], "manual_review_only")
+        self.assertFalse(claim["individual_gazette_pdf_retrieved"])
+        self.assertFalse(claim["unattended_access_permission_established"])
+
+    def test_registry_master_count_remains_null(self):
+        registry = load("registry_reconciliation")
+        summary = registry["partial_schedule_identity_reconciliation"]
+        self.assertEqual(summary["selector_crosswalk"]["crosswalk_records"], 56)
+        self.assertEqual(summary["selector_crosswalk"]["no369_direct_label_matches"], 47)
+        self.assertEqual(summary["selector_crosswalk"]["distinct_schedule_heading_candidates_observed_across_reviewed_instruments"], 52)
+        self.assertIsNone(registry["authoritative_master_department_count"])
+        self.assertIsNone(summary["authoritative_master_department_count"])
+        self.assertFalse(summary["complete_current_consolidated_schedule"])
+
+    def test_crosswalk_schema_file_parses_and_documentation_preserves_limitations(self):
+        schema = json.loads((ROOT / "schemas" / "department-schedule-registry-crosswalk.schema.json").read_text(encoding="utf-8"))
+        doc = (ROOT / "docs" / "MASTER_DEPARTMENT_REGISTRY_RECONCILIATION_2026-12-24.md").read_text(encoding="utf-8")
+        self.assertEqual(schema["title"], "MP department selector to legal Schedule evidence crosswalk (partial)")
+        self.assertIn("not a legal master count", doc.lower())
+        self.assertIn("not evidence of absence", doc.lower())
+
+
+if __name__ == "__main__":
+    unittest.main()

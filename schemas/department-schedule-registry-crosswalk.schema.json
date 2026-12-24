@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MP department selector to legal Schedule evidence crosswalk (partial)",
+  "type": "object",
+  "required": [
+    "crosswalk_id",
+    "source_entity_id",
+    "source_label",
+    "source_directory",
+    "relationship_type",
+    "reconciliation_status",
+    "verification_status",
+    "evidence_ids",
+    "effective_date_status"
+  ],
+  "properties": {
+    "crosswalk_id": {
+      "type": "string"
+    },
+    "source_entity_id": {
+      "type": "string"
+    },
+    "source_label": {
+      "type": "string"
+    },
+    "source_label_hi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_directory": {
+      "type": "string"
+    },
+    "canonical_entity_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parent_candidate_entity_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "relationship_type": {
+      "enum": [
+        "schedule_heading_observed_direct_match",
+        "legacy_alias_merged_into_canonical",
+        "additional_schedule_heading_observed",
+        "historical_schedule_heading_candidate",
+        "possible_functional_unit_not_separate_department",
+        "unmatched_in_reviewed_amendment_ledger"
+      ]
+    },
+    "reconciliation_status": {
+      "type": "string"
+    },
+    "verification_status": {
+      "enum": [
+        "verified",
+        "officially_reported",
+        "secondary",
+        "pending",
+        "contradictory"
+      ]
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "gazette_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gazette_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "gazette_page": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "schedule_clause_number": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "schedule_heading_raw": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "schedule_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "other_identity_gazette_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "other_identity_gazette_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "other_identity_page": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "proposed_2026_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "proposed_2026_entity_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "effective_date_status": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

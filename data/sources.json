@@ -1892,5 +1892,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-24",
     "notes": "Public landing page was accessible on 24 Dec 2026. The site does not publish the model architecture, security design, active-user counts, audit logs or departmental integration map."
+  },
+  {
+    "source_id": "SRC-MP-GOVTPRESS-GAZETTE-SEARCH-PORTAL",
+    "publisher": "Controller, Government Printing and Stationery, Madhya Pradesh (Revenue Department)",
+    "title": "Official Madhya Pradesh Government Gazette Search Portal",
+    "url": "https://govtpress.mp.gov.in/gazette",
+    "host": "govtpress.mp.gov.in",
+    "source_type": "official_state_gazette_search_interface",
+    "scope": "Official Gazette search page observed on 24 Dec 2026. Page shows name search, three selectors, Search and Reset controls, and a last-updated date of 23 Dec 2026. This is interface evidence only; no individual Gazette document download, API, bulk export permission or unattended access permission is established by this observation.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Official Government Press Gazette search interface. Keep manual-review-only. A visible search form is not a read API or unattended extraction permission. Individual original Gazette PDFs and checksums still require document-level retrieval and verification."
   }
 ]

@@ -706,3 +706,16 @@ Next: human-authorised official request routing, then evidence-led owner respons
 - Three system-overlap relationships remain unresolved and continue to block duplicate-build proposals.
 
 Next: authorised human review/routing of the request, while continuing Phase 1 legal entity reconciliation and procurement source-permission research. Preserve all unknowns until attributable dated evidence is received.
+
+
+## Phase 1 partial department registry crosswalk delivered — 24 Dec 2026
+
+- Added a 56-row crosswalk from MP e-Service department-related labels to Schedule evidence and candidate entities.
+- 47 direct selector-to-No.369 candidate matches; two PHME legacy labels map to one canonical PHME candidate; three additional headings mapped from Nos.280/317/157; one historical No.279 Animal Husbandry heading preserved with the 2026 rename still pending.
+- Forest and Panchayat remain unmatched in the reviewed amendment subset, not treated as absent. GAD-Personnel remains a functional-unit candidate.
+- Added 42 candidate entities so all 48 No.369 Schedule identities are present in `entities.json`; no candidate is promoted to verified.
+- Registered the official Government Press Gazette search portal and its displayed 23 Dec 2026 last-updated date. It remains disabled/manual-review-only; original individual PDF retrieval and automated access permission are not established.
+- Added crosswalk schema, validator checks and regression tests.
+- `registry_reconciliation.status=OPEN_NOT_RECONCILED`; `authoritative_master_department_count=null`; full current consolidated Schedule remains pending.
+
+Next: retrieve/checksum original Government Press PDFs, verify commencement, obtain the complete current consolidated GAD Schedule, and resolve the two unmatched labels plus Personnel unit through primary orders. In parallel continue public entity parentage and procurement-source permission research.

@@ -1,6 +1,6 @@
 {
   "status": "OPEN_NOT_RECONCILED",
-  "as_of_date": "2026-12-23",
+  "as_of_date": "2026-12-24",
   "authoritative_master_department_count": null,
   "counts_must_not_be_merged_or_averaged": true,
   "current_observations": [
@@ -106,9 +106,13 @@
     "A related GAD circular index lists GAD/2/0008/2024 dated 12 Jul 2024 with a Railway-project work-allocation amendment title. It shares the Gazette No.197 reference root and subject. These are treated as one strongly correlated instrument family, not two Schedule amendments; circular role and two-day date variance remain unresolved pending original signed circular.",
     "Gazette No.279 dated 26 Sep 2024, page 557, notification GAD/2/0005/2024/GAD-1-01(GAD), first-page image lists three policy subjects under the Animal Husbandry and Dairy Department: veterinary services/livestock protection and improvement; prevention/treatment of animal diseases; and teaching/research/extension in veterinary medicine and animal husbandry. Do not confuse this 2024 Schedule heading with the reported 2026 cabinet-approved rename; formal 2026 notification remains pending.",
     "Gazette No.280 dated 26 Sep 2024, page 559, notification GAD/2/0006/2024/GAD-1-01(GAD), first-page image lists Energy Department policy subjects: thermal power; hydroelectric schemes above 25 MW; transmission/distribution; and specified service matters subject to Finance/GAD allocation exceptions. Full document extent and current branch ownership remain pending.",
-    "Gazette No.317 dated 18 Nov 2024, page 633, notification GAD/2/0010/2024/GAD-1-01(GAD), first-page image lists three policy subjects under Bhopal Gas Tragedy Relief and Rehabilitation Department: specific health problems caused by gas tragedy; relief/rehabilitation of affected persons; and matters relating to resulting losses/damage. Full document extent and current delivery/processes remain pending."
+    "Gazette No.317 dated 18 Nov 2024, page 633, notification GAD/2/0010/2024/GAD-1-01(GAD), first-page image lists three policy subjects under Bhopal Gas Tragedy Relief and Rehabilitation Department: specific health problems caused by gas tragedy; relief/rehabilitation of affected persons; and matters relating to resulting losses/damage. Full document extent and current delivery/processes remain pending.",
+    "A 24 Dec 2026 partial reconciliation maps 47 of the 56 e-Service selector labels directly to 47 No.369 Schedule candidates; the No.369 matrix's 48th heading is the canonical PHME department, to which two legacy selector labels already crosswalk.",
+    "Four further selector labels have separate, partial Schedule heading observations in Nos.279, 280, 317 and 157. Forest and Panchayat/Rural Development remain unmatched in the amendment subset reviewed; this is not evidence of absence. GAD-Personnel remains a possible functional unit, not a separate department.",
+    "The official Government Press Gazette search page was observed and displays Last Updated 23 Dec 2026. This is a source-discovery interface observation only; no individual Gazette PDF, automated feed or unattended access permission is established."
   ],
   "next_required_authorities": [
+    "Use the official Government Press Gazette search interface (SRC-MP-GOVTPRESS-GAZETTE-SEARCH-PORTAL) to locate and retrieve original Gazette PDFs for No.369, No.30, No.154 and other priority Schedule amendments; verify page extent, signature/notification reference, commencement clause and file checksum. Portal existence does not itself grant unattended/bulk access permission.",
     "Retrieve original Government Press Gazette PDF F-1-49/2018/VII/6 and permitted current LGD/Revenue exports for the ten best-supported Indore tehsil candidates. The 2019 Demography and 2021 DEP five-count values are historical snapshots; current legal roster/effective date and code-to-boundary mapping remain pending.",
     "Treat the GAD 14 Feb 2025 DSC/eSign and non-Blank-Note mandate as a mandatory AI safety/control boundary; never collect Aadhaar/OTP/biometric/DSC private credentials or automate signing/approval/dispatch.",
     "Obtain official Indore Collectorate/Commissioner Office/NIC MP post-go-live report or current authorised eOffice admin aggregate confirming actual go-live, covered offices, active roles, versions and current system owner.",
@@ -153,5 +157,79 @@
     "For No.280, obtain full Gazette/official Government Press copy and verify the complete Energy Department Schedule, continuation and commencement; then obtain current delegation, service rules, branch ownership and approved aggregate workflows.",
     "For No.317, obtain full Gazette/official Government Press copy and verify the complete Bhopal Gas Tragedy Relief and Rehabilitation Schedule, continuation and commencement; separately validate current programs, branch ownership and systems without importing beneficiary personal data."
   ],
-  "merge_rule": "Promote a directory candidate to verified master entity only after exact name, legal/administrative status, parent department and effective date are supported by current primary official orders or authoritative department confirmation."
+  "merge_rule": "Promote a directory candidate to verified master entity only after exact name, legal/administrative status, parent department and effective date are supported by current primary official orders or authoritative department confirmation.",
+  "partial_schedule_identity_reconciliation": {
+    "as_of_date": "2026-12-24",
+    "source_directory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+    "source_claim_id": "CLM-ESERVICE-DEPTLIST-56-20261223",
+    "selector_label_count": 56,
+    "gazette_369": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "numbered_schedule_amendment_clauses": 48,
+      "distinct_schedule_headings_touched": 48,
+      "direct_selector_candidate_matches": 47,
+      "one_canonical_schedule_candidate_not_a_selector_label": "MP-DEPT-HEALTH_MEDICAL",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "full_archive_rendered_text_reviewed": true,
+      "original_government_press_pdf_verified": false,
+      "separate_commencement_clause_visible": false,
+      "legal_effective_from": null
+    },
+    "other_schedule_heading_evidence": [
+      {
+        "entity_id": "MP-DEPT-ENERGY",
+        "gazette_number": "280",
+        "gazette_date": "2024-09-26",
+        "source_id": "SRC-GAD-ALLOCATION-20240926-280",
+        "claim_id": "CLM-GAD-ALLOCATION-20240926-280-INDEX",
+        "document_extent": "first_page_only"
+      },
+      {
+        "entity_id": "MP-DEPT-BGTRR",
+        "gazette_number": "317",
+        "gazette_date": "2024-11-18",
+        "source_id": "SRC-GAD-ALLOCATION-20241118-317",
+        "claim_id": "CLM-GAD-ALLOCATION-20241118-317-INDEX",
+        "document_extent": "first_page_only"
+      },
+      {
+        "entity_id": "MP-DEPT-PARLIAMENTARY",
+        "gazette_number": "157",
+        "gazette_date": "2025-06-19",
+        "source_id": "SRC-GAD-ALLOCATION-20250619-157",
+        "claim_id": "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+        "document_extent": "page_313_only"
+      },
+      {
+        "entity_id": "MP-DEPT-ANIMAL_HUSBANDRY",
+        "gazette_number": "279",
+        "gazette_date": "2024-09-26",
+        "source_id": "SRC-GAD-ALLOCATION-20240926-279",
+        "claim_id": "CLM-GAD-ALLOCATION-20240926-279-INDEX",
+        "document_extent": "first_page_only",
+        "rename_2026_status": "cabinet_approval_reported_formal_notification_pending"
+      }
+    ],
+    "selector_crosswalk": {
+      "crosswalk_records": 56,
+      "no369_direct_label_matches": 47,
+      "phme_legacy_labels_to_one_canonical_entity": 2,
+      "additional_2024_2025_schedule_heading_candidates": 4,
+      "directory_labels_without_direct_match_in_reviewed_amendment_ledger": 2,
+      "possible_functional_unit_not_counted_as_department": 1,
+      "selector_labels_mapped_to_schedule_heading_candidates": 53,
+      "distinct_schedule_heading_candidates_observed_across_reviewed_instruments": 52,
+      "not_a_complete_current_department_master": true
+    },
+    "outstanding_labels_not_proven_absent": [
+      "MP-DEPT-FOREST",
+      "MP-DEPT-PANCHAYAT_RURAL"
+    ],
+    "functional_unit_candidate": "MP-DEPT-GAD_PERSONNEL",
+    "authoritative_master_department_count": null,
+    "complete_current_consolidated_schedule": false,
+    "interpretation": "This is a partial evidence crosswalk. No.369 amends allocation entries; its 48 clauses are not a count of current legal departments. The crosswalk does not prove a complete or currently effective consolidated department roster."
+  }
 }

@@ -15,11 +15,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 1). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 1,
+      "schedule_heading_raw": "I-GENERAL ADMINISTRATION DEPARTMENT",
+      "schedule_reference": "95(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-HOME",
@@ -37,11 +49,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 2). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 2,
+      "schedule_heading_raw": "II-HOME DEPARTMENT",
+      "schedule_reference": "32-B; 34(ii); B-POLICE 19(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-JAIL",
@@ -59,11 +83,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 3). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 3,
+      "schedule_heading_raw": "III-JAIL DEPARTMENT",
+      "schedule_reference": "8(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-FINANCE",
@@ -82,11 +118,23 @@
     "evidence_grade": "V1",
     "evidence_ids": [
       "CLM-ESERVICE-DEPTLIST-56-20261223",
-      "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE"
+      "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.154 (12 Jun 2026) begins replacing the Four-Finance Department Schedule heading and lists eight policy subjects on the first observed page. Complete Schedule extent and original PDF/hash remain pending; this does not complete the current department master."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.154 (12 Jun 2026) begins replacing the Four-Finance Department Schedule heading and lists eight policy subjects on the first observed page. Complete Schedule extent and original PDF/hash remain pending; this does not complete the current department master. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 4). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 4,
+      "schedule_heading_raw": "IV-FINANCE DEPARTMENT",
+      "schedule_reference": "37(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-COMMERCIAL_TAX",
@@ -104,11 +152,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 5). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 5,
+      "schedule_heading_raw": "V-COMMERCIAL TAXES DEPARTMENT",
+      "schedule_reference": "23(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-REVENUE",
@@ -127,11 +187,23 @@
     "evidence_grade": "V1",
     "evidence_ids": [
       "CLM-ESERVICE-DEPTLIST-56-20261223",
-      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
+      "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.239 (26 Aug 2025) explicitly carries the Seven-Revenue Department Schedule heading and changes its directorates/offices entries. This confirms a Schedule heading and specific Commissioner, Land Resource Management entry, but the e-Service record remains a directory candidate until full GAD reconciliation."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.239 (26 Aug 2025) explicitly carries the Seven-Revenue Department Schedule heading and changes its directorates/offices entries. This confirms a Schedule heading and specific Commissioner, Land Resource Management entry, but the e-Service record remains a directory candidate until full GAD reconciliation. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 6). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 6,
+      "schedule_heading_raw": "VII-REVENUE DEPARTMENT",
+      "schedule_reference": "50(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-TRANSPORT",
@@ -150,11 +222,23 @@
     "evidence_grade": "V1",
     "evidence_ids": [
       "CLM-ESERVICE-DEPTLIST-56-20261223",
-      "CLM-GAD-ALLOCATION-20240710-197-INDEX"
+      "CLM-GAD-ALLOCATION-20240710-197-INDEX",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
     "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.197 page 393 deletes Transport Schedule policy serial 6; the deleted entry's wording is not visible on the observed page. No specific function-transfer conclusion is drawn."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.197 page 393 deletes Transport Schedule policy serial 6; the deleted entry's wording is not visible on the observed page. No specific function-transfer conclusion is drawn. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 7). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 7,
+      "schedule_heading_raw": "VIII-TRANSPORT DEPARTMENT",
+      "schedule_reference": "12(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-SPORTS_YOUTH",
@@ -172,11 +256,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 8). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 8,
+      "schedule_heading_raw": "IX-SPORTS AND YOUTH WELFARE DEPARTMENT",
+      "schedule_reference": "21(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-FOREST",
@@ -216,11 +312,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 9). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 9,
+      "schedule_heading_raw": "XI-INDUSTRIAL POLICY AND INVESTMENT PROMOTION DEPARTMENT",
+      "schedule_reference": "24(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-MINERAL",
@@ -238,11 +346,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 10). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 10,
+      "schedule_heading_raw": "XII-MINERAL RESOURCES DEPARTMENT",
+      "schedule_reference": "10(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-ENERGY",
@@ -283,11 +403,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 11). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 11,
+      "schedule_heading_raw": "XIV-FARMER WELFARE AND AGRICULTURE DEVELOPMENT DEPARTMENT",
+      "schedule_reference": "18(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-COOPERATION",
@@ -305,11 +437,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 12). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 12,
+      "schedule_heading_raw": "XV-CO-OPERATION DEPARTMENT",
+      "schedule_reference": "9(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-LABOUR",
@@ -327,11 +471,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 13). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 13,
+      "schedule_heading_raw": "XVI-LABOUR DEPARTMENT",
+      "schedule_reference": "13(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-HEALTH_FAMILY",
@@ -373,11 +529,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 15). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 15,
+      "schedule_heading_raw": "XVIII-URBAN DEVELOPMENT AND HOUSING DEPARTMENT",
+      "schedule_reference": "31(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-PWD",
@@ -396,11 +564,23 @@
     "evidence_grade": "V1",
     "evidence_ids": [
       "CLM-ESERVICE-DEPTLIST-56-20261223",
-      "CLM-GAD-ALLOCATION-20240710-197-INDEX"
+      "CLM-GAD-ALLOCATION-20240710-197-INDEX",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
     "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.197 page 393 inserts Schedule serial 10 for new railway-line proposals/construction and Railway Department coordination. Current project workflow, implementing branch and sanctioned authority remain unverified."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.197 page 393 inserts Schedule serial 10 for new railway-line proposals/construction and Railway Department coordination. Current project workflow, implementing branch and sanctioned authority remain unverified. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 16). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 16,
+      "schedule_heading_raw": "XIX-PUBLIC WORKS DEPARTMENT",
+      "schedule_reference": "9(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-SCHOOL_ED",
@@ -418,11 +598,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 17). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 17,
+      "schedule_heading_raw": "XX-SCHOOL EDUCATION DEPARTMENT",
+      "schedule_reference": "25(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-LAW_LEGISLATIVE",
@@ -440,11 +632,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 18). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 18,
+      "schedule_heading_raw": "XXI-LAW AND LEGISLATIVE AFFAIRS DEPARTMENT",
+      "schedule_reference": "Part A Legal Advice Wing 3, 4(i), 21(ii); Part B 9, 29, 36",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-PANCHAYAT_RURAL",
@@ -484,11 +688,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 19). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 19,
+      "schedule_heading_raw": "XXIII-PLANNING, ECONOMICS AND STATISTICS DEPARTMENT",
+      "schedule_reference": "18(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-PUBLIC_RELATIONS",
@@ -506,11 +722,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 20). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 20,
+      "schedule_heading_raw": "XXIV-PUBLIC RELATIONS DEPARTMENT",
+      "schedule_reference": "13(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-TRIBAL_AFFAIRS",
@@ -528,11 +756,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 21). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 21,
+      "schedule_heading_raw": "XXV-TRIBAL AFFAIRS DEPARTMENT",
+      "schedule_reference": "9(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-SOCIAL_JUSTICE",
@@ -550,11 +790,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 22). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 22,
+      "schedule_heading_raw": "XXVI-SOCIAL JUSTICE AND EMPOWERMENT OF PERSONS WITH DISABILITIES DEPARTMENT",
+      "schedule_reference": "15(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-NARMADA_VALLEY",
@@ -572,11 +824,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 23). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 23,
+      "schedule_heading_raw": "XXVII-NARMADA VALLEY DEVELOPMENT DEPARTMENT",
+      "schedule_reference": "8(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-FOOD_CIVIL",
@@ -594,11 +858,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 24). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 24,
+      "schedule_heading_raw": "XXIX-FOOD, CIVIL SUPPLIES AND CONSUMER PROTECTION DEPARTMENT",
+      "schedule_reference": "14(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-WATER_RESOURCES",
@@ -616,11 +892,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 26). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 26,
+      "schedule_heading_raw": "XXXI-WATER RESOURCES DEPARTMENT",
+      "schedule_reference": "14(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-TOURISM",
@@ -638,11 +926,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 27). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 27,
+      "schedule_heading_raw": "XXXIII-TOURISM DEPARTMENT",
+      "schedule_reference": "3(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-PUBLIC_HEALTH_ENG",
@@ -660,11 +960,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 28). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 28,
+      "schedule_heading_raw": "XXXIV-PUBLIC HEALTH ENGINEERING DEPARTMENT",
+      "schedule_reference": "7(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-ANIMAL_HUSBANDRY",
@@ -706,11 +1018,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 29). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 29,
+      "schedule_heading_raw": "XXXVI-FISHERMAN WELFARE AND FISHERIES DEVELOPMENT DEPARTMENT",
+      "schedule_reference": "11(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-HIGHER_ED",
@@ -728,11 +1052,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 30). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 30,
+      "schedule_heading_raw": "XXXVIII-HIGHER EDUCATION DEPARTMENT",
+      "schedule_reference": "18(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-SCI_TECH",
@@ -750,11 +1086,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 31). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 31,
+      "schedule_heading_raw": "XLI-SCIENCE AND TECHNOLOGY DEPARTMENT",
+      "schedule_reference": "13(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-TECH_ED_SKILL",
@@ -772,11 +1120,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 32). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 32,
+      "schedule_heading_raw": "XLII-TECHNICAL EDUCATION, SKILL DEVELOPMENT AND EMPLOYMENT DEPARTMENT",
+      "schedule_reference": "9(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-AVIATION",
@@ -794,11 +1154,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 33). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 33,
+      "schedule_heading_raw": "XLV-AVIATION DEPARTMENT",
+      "schedule_reference": "8(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-BGTRR",
@@ -869,11 +1241,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 34). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 34,
+      "schedule_heading_raw": "L-WOMEN AND CHILD DEVELOPMENT DEPARTMENT",
+      "schedule_reference": "15(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-COTTAGE_GRAMODYOG",
@@ -891,11 +1275,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 35). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 35,
+      "schedule_heading_raw": "LII-COTTAGE AND RURAL INDUSTRY DEPARTMENT",
+      "schedule_reference": "13(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-BC_MINORITIES",
@@ -913,11 +1309,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 36). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 36,
+      "schedule_heading_raw": "LIV-BACKWARD CLASSES AND MINORITIES WELFARE DEPARTMENT",
+      "schedule_reference": "Part (1) Backward Classes Welfare 9(ii); Part (2) Minorities Welfare 8(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-MEDICAL_ED",
@@ -959,11 +1367,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 37). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 37,
+      "schedule_heading_raw": "LVIII-HORTICULTURE AND FOOD PROCESSING DEPARTMENT",
+      "schedule_reference": "17(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-AYUSH",
@@ -981,11 +1401,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 38). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 38,
+      "schedule_heading_raw": "LIX-AYUSH DEPARTMENT",
+      "schedule_reference": "7(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-NEW_RENEWABLE",
@@ -1003,11 +1435,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 39). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 39,
+      "schedule_heading_raw": "LX-NEW AND RENEWABLE ENERGY DEPARTMENT",
+      "schedule_reference": "6(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-PUBLIC_SERVICE_MGMT",
@@ -1025,11 +1469,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 40). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 40,
+      "schedule_heading_raw": "LXI-PUBLIC SERVICE MANAGEMENT DEPARTMENT",
+      "schedule_reference": "6(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-DENOTIFIED_NOMADIC",
@@ -1047,11 +1503,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 41). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 41,
+      "schedule_heading_raw": "LXII-DENOTIFIED, NOMADIC AND SEMI-NOMADIC WELFARE DEPARTMENT",
+      "schedule_reference": "6(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-SC_WELFARE",
@@ -1069,11 +1537,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 42). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 42,
+      "schedule_heading_raw": "LXIII-SCHEDULED CASTE WELFARE DEPARTMENT",
+      "schedule_reference": "5(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-OVERSEAS_INDIAN",
@@ -1091,11 +1571,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 43). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 43,
+      "schedule_heading_raw": "LXIV-OVERSEAS INDIAN DEPARTMENT",
+      "schedule_reference": "16(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-MSME",
@@ -1114,11 +1606,23 @@
     "evidence_grade": "V1",
     "evidence_ids": [
       "CLM-ESERVICE-DEPTLIST-56-20261223",
-      "CLM-GAD-ALLOCATION-20240322-110-INDEX"
+      "CLM-GAD-ALLOCATION-20240322-110-INDEX",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
     "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.110 page 219 adds Schedule policy subject serial 14 for state assistance to startup/incubation centres, their promotion and related infrastructure development/management. This confirms the legal Schedule function, not any current scheme, eligibility, delivery process or branch/system capability."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.110 page 219 adds Schedule policy subject serial 14 for state assistance to startup/incubation centres, their promotion and related infrastructure development/management. This confirms the legal Schedule function, not any current scheme, eligibility, delivery process or branch/system capability. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 44). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 44,
+      "schedule_heading_raw": "LXV-MICRO, SMALL AND MEDIUM ENTERPRISES DEPARTMENT",
+      "schedule_reference": "13(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-ENVIRONMENT",
@@ -1136,11 +1640,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 45). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 45,
+      "schedule_heading_raw": "LXVI-ENVIRONMENT DEPARTMENT",
+      "schedule_reference": "7(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-ANAND",
@@ -1158,11 +1674,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 48). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 48,
+      "schedule_heading_raw": "LXX-HAPPINESS DEPARTMENT",
+      "schedule_reference": "9(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-CULTURE",
@@ -1180,11 +1708,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 25). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 25,
+      "schedule_heading_raw": "XXX-CULTURE DEPARTMENT",
+      "schedule_reference": "29(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-RELIGIOUS_TRUSTS",
@@ -1202,11 +1742,23 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 46). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 46,
+      "schedule_heading_raw": "LXVIII-RELIGIOUS TRUSTS AND ENDOWMENTS DEPARTMENT",
+      "schedule_reference": "35(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   },
   {
     "entity_id": "MP-DEPT-GAD_PERSONNEL",
@@ -1246,10 +1798,22 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Gazette No.369 (30 Dec 2025) has a Schedule allocation amendment clause for this candidate (clause 47). This is Schedule-heading/allocation evidence, not proof of current consolidated department roster, department creation/abolition, commencement date or current HOD hierarchy; original Government Press PDF/hash remains pending.",
+    "gazette_369_schedule_observation": {
+      "gazette_number": "369",
+      "gazette_date": "2025-12-30",
+      "schedule_clause_number": 47,
+      "schedule_heading_raw": "LXIX-PUBLIC ASSETS MANAGEMENT DEPARTMENT",
+      "schedule_reference": "10(ii)",
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "claim_id": "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
+      "legal_effective_from": null,
+      "current_consolidated_schedule_verified": false
+    }
   }
 ]
