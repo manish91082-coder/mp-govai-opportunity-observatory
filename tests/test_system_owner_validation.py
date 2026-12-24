@@ -36,17 +36,19 @@ class SystemOwnerValidationPacketTests(unittest.TestCase):
         for row in records:
             self.assertIn(row["process_observation_id"], checklist)
 
-    def test_all_three_anti_duplication_relationships_are_explicit(self):
+    def test_all_six_anti_duplication_relationships_are_explicit(self):
         packet = read_doc("SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md")
         checklist = read_doc("PROCESS_OWNER_EVIDENCE_CHECKLIST.md")
+        hr_packet = read_doc("MP_GOVT_HR_SYSTEMS_OWNER_VALIDATION_TEMPLATE.md")
         relationships = read_json("system_relationship_observations.json")
-        self.assertEqual(len(relationships), 3)
-        combined = packet + checklist
+        self.assertEqual(len(relationships), 6)
+        combined = packet + checklist + hr_packet
         for row in relationships:
             self.assertIn(row["relationship_id"], combined)
         self.assertIn("will not propose a parallel MLA question/notice", packet)
         self.assertIn("will not propose a duplicate Cabinet", packet)
         self.assertIn("will not propose a new monitoring", packet)
+        self.assertIn("No duplicate service-book, leave or appraisal application", hr_packet)
 
     def test_request_is_explicitly_not_sent(self):
         packet = read_doc("SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md")
