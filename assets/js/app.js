@@ -199,7 +199,7 @@
       metric("e-VidhanSabha", "Implemented · July 2025 profile", "54 departments onboarded reported; current 2026 status unverified"),
       metric("No.157 crosswalk", paSystemCrosswalk.length+" / 11 functions", "Existing-system overlap classified; 0 confirmed gaps")
     ].join("");
-    $("#parliamentary-system-crosswalk-table").innerHTML = paSystemCrosswalk.map(x => "<tr><td><strong>"+esc(x.schedule_serial+". "+x.hypothesis_id)+"</strong><br>"+esc(x.existing_system_overlap)+"</td><td>"+esc(x.existing_system_evidence)+"</td><td>"+esc(x.uncovered_or_unverified)+"</td><td>"+esc(x.duplicate_automation_gate)+"</td></tr>").join("") || "<tr><td colspan=\\"4\\" class=\\"empty\\">"+t("noRecords")+"</td></tr>";
+    $("#parliamentary-system-crosswalk-table").innerHTML = paSystemCrosswalk.map(x => "<tr><td><strong>"+esc(x.schedule_serial+". "+x.hypothesis_id)+"</strong><br>"+esc(x.existing_system_overlap)+"</td><td>"+esc(x.existing_system_evidence)+"</td><td>"+esc(x.uncovered_or_unverified)+"</td><td>"+esc(x.duplicate_automation_gate)+"</td></tr>").join("") || "<tr><td>No records</td></tr>";
     const msmeWorkflowHypotheses = arr("msme_workflow_hypotheses");
     $("#msme-workflow-summary").innerHTML = [
       metric("Gazette No.110 · Schedule serial 14", "1 policy function", "Startup/incubation state assistance and infrastructure support"),
