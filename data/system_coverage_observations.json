@@ -390,5 +390,42 @@
     "current_dec_2026_status": "not_verified",
     "indore_office_specific_active_users": null,
     "notes": "The letter repeats directions to onboard all department officials/employees, update leave records, apply for 2026 leave online, and submit FY 2025-26 annual property declaration and ACR through eHRMS. It does not give total sanctioned/working strength, denominator by district, active users, leave transaction counts, ACR submission count or reasons for low declaration upload. The 640 figure is not an active-user measure; one property declaration must not be mislabelled as one ACR."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-DE-PORTAL-NODAL-ROSTER-2026-12-24",
+    "system_name": "Madhya Pradesh Department Enquiry System - public Nodal Officer roster",
+    "system_category": "departmental_enquiry_portal_department_role_onboarding",
+    "scope": "Public Nodal Officer roster page under the Department Enquiry System; 52 displayed department rows. A complete legal department universe or Rule 30A covered-class list is not established.",
+    "snapshot_date": "2026-12-24",
+    "snapshot_date_precision": "retrieval_date_only; portal gives no page-specific last-updated timestamp",
+    "metric_values": [
+      {
+        "metric": "Department rows displayed",
+        "value": 52,
+        "unit": "rows on the public Nodal Officer roster; not a legal department count"
+      },
+      {
+        "metric": "Rows with non-placeholder officer/role entry",
+        "value": 11,
+        "unit": "rows; personal names/designations/emails not retained"
+      },
+      {
+        "metric": "Test placeholder rows",
+        "value": 1,
+        "unit": "row; literal placeholder 'Test', not counted as an actual appointment"
+      },
+      {
+        "metric": "Rows marked appointment awaited",
+        "value": 40,
+        "unit": "rows as rendered on the public page; appointment status not independently confirmed"
+      }
+    ],
+    "statement_status": "official_state_department_portal_nodal_roster_retrieved_2026-12-24",
+    "source_id": "SRC-MP-DE-NODAL-ROSTER-2026-12-24",
+    "claim_id": "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24",
+    "verification_grade": "V1_official_portal_page_row_count_not_current_deployment_audit",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "The page has no page-specific updated date; footer says © 2024. 52 displayed rows are a directory snapshot, not the total legal department universe or proof of live case-processing. Eleven non-placeholder populated entries plus one 'Test' row; 40 say appointment awaited. No personal data copied. This is a readiness signal for Rule 30A owner validation, not a verified non-compliance finding."
   }
 ]

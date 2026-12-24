@@ -396,40 +396,45 @@
     "system_name": "Madhya Pradesh Department Enquiry System",
     "roles": {
       "policy_owner": {
-        "status": "department_scope_published_policy_owner_unmapped",
+        "status": "statutory_framework_issuer_identified_departmental_competent_authority_remains_entity_specific",
         "named_as_published": [
-          "Public portal says GAD and other departments."
+          "General Administration Department issued Gazette No.62 dated 09 Mar 2026 amending the MP Civil Services (CCA) Rules, 1966 under Article 309; Rule 30A creates the departmental-portal electronic-process mandate for a particular department/class."
         ],
-        "note": "Applicable conduct/disciplinary rules and policy issuer not identified."
+        "note": "GAD is the rule-making/notification issuer. Each department's competent Disciplinary Authority and Rule 30A covered employee class/portal designation remain to be confirmed; the public rule text does not name this specific portal."
       },
       "administrative_owner": {
-        "status": "department_admin_role_design_published_assignments_unverified",
+        "status": "ministry_level_role_architecture_published_current_assignments_partially_listed",
         "named_as_published": [
-          "One Ministry-level Department Admin per department; may create Nodal Officers."
+          "One Ministry-level Department Admin per department; the 2024 manual says one Ministry-level Nodal Officer per department."
         ],
-        "note": "Role design is not proof of current appointment or legal delegation."
+        "note": "Public roster currently shows a number of appointment-awaited rows, but its page has no last-updated date. Actual current appointments and legal delegation remain unverified."
       },
       "process_owner": {
-        "status": "published_role_families_delegation_unverified",
+        "status": "role_topology_and_delegation_mechanics_published_not_authority_verified",
         "named_as_published": [
+          "Department Admin",
           "Nodal Officer",
-          "Disciplinary Officer",
-          "Delinquent Officer",
-          "Inquiry Officer"
+          "one or more Disciplinary Authorities at department-authorised office levels",
+          "Charged Official",
+          "Investigating Officer",
+          "Presenting Officer"
         ],
-        "note": "Competent authority and delegation require applicable service/disciplinary rules."
+        "note": "Manual describes onboarding hierarchy only; applicable service/disciplinary rules determine competent authority and rights. Rule 14(7) VC permission remains discretionary with Inquiring Authority."
       },
       "application_developer": {
-        "status": "named_in_public_portal_footer",
+        "status": "current_portal_and_manual_cover_credit_MPSeDC_legacy_screenshot_MAPIT",
         "named_as_published": [
-          "CoE, MPSEDC"
+          "CoE, MPSeDC (current About page footer and 2024 manual cover)",
+          "CoE, MAP_IT (legacy embedded login screenshot within the 2024 manual)"
         ],
-        "note": "Current maintainer/contract not specified."
+        "note": "The official MP High Court-hosted copy of the 2021 S&T order transfers MAP_IT activities/contracts to MPSeDC. Current product maintenance and release owner still require owner confirmation."
       },
       "implementation_agency": {
-        "status": "not_published_in_reviewed_sources",
-        "named_as_published": [],
-        "note": "MPSeDC onboarding assistance does not establish implementation contract."
+        "status": "developer_and_onboarding_support_published_formal_implementation_scope_not_contract_verified",
+        "named_as_published": [
+          "CoE, MPSeDC (manual cover); portal says MPSeDC team supports Department Admin account onboarding."
+        ],
+        "note": "A current implementation contract or department-wise rollout responsibility is not published."
       },
       "hosting_and_operations": {
         "status": "public_path_observed_host_operator_unpublished",
@@ -453,19 +458,30 @@
     },
     "source_ids": [
       "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024",
-      "SRC-MP-DEPARTMENT-ENQUIRY-DEPT-ADMIN-ROLES-2026-12-24"
+      "SRC-MP-DEPARTMENT-ENQUIRY-DEPT-ADMIN-ROLES-2026-12-24",
+      "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
+      "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
+      "SRC-MP-DE-NODAL-ROSTER-2026-12-24",
+      "SRC-MPHC-MAPIT-DISSOLUTION-ORDER-2021-12-04"
     ],
     "claim_ids": [
       "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
-      "CLM-MP-DEPARTMENT-ENQUIRY-ADMIN-ROLE-DESIGN-2026-12-24"
+      "CLM-MP-DEPARTMENT-ENQUIRY-ADMIN-ROLE-DESIGN-2026-12-24",
+      "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09",
+      "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
+      "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24",
+      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08"
     ],
     "owner_identity_verified": false,
     "current_dec_2026_assignment_verified": false,
-    "notes": "Publicly described internal disciplinary-enquiry tool. No case IDs, charges, witness/evidence, personnel or orders collected. Same hrms.mp.gov.in domain is not proof of shared eHRMS application.",
+    "notes": "Publicly described internal disciplinary-enquiry tool. No case IDs, charges, witness/evidence, personnel or orders collected. Same hrms.mp.gov.in domain is not proof of shared eHRMS application. Gazette No.62 dated 09 Mar 2026 adds Rule 30A, creating an electronic departmental-portal mandate for the covered department/class. The public DE portal is a plausible existing implementation, but no evidence yet maps all covered groups or proves all stages occur electronically. Its 2024 onboarding manual describes one Admin/Nodal per department and one or more DAs; roster is 52 rows with 40 awaiting, 11 non-placeholder entries and one Test placeholder, with no last-updated date. No legal non-compliance finding is made.",
     "next_validation_actions": [
       "Confirm product ID and whether companion app or separate application from eHRMS.",
       "Retrieve applicable GAD/service disciplinary orders and competent authorities.",
-      "Verify deployment, controller, operator, audit, retention and legal-hold requirements using role/aggregate evidence."
+      "Verify deployment, controller, operator, audit, retention and legal-hold requirements using role/aggregate evidence.",
+      "Validate Rule 30A covered department/class and portal designation; prove end-to-end electronic stages, Rule 30 service modes and Rule 14(7) VC permission controls.",
+      "Obtain dated department-role onboarding status and current, non-test Nodal/Disciplinary Authority assignment counts; no names/emails.",
+      "Obtain current portal operator/host, data controller, official case-file record custodian, retention/legal-hold and audit controls."
     ]
   },
   {

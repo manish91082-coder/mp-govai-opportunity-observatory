@@ -65,7 +65,9 @@
       "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
       "CLM-MP-DEPARTMENT-ENQUIRY-ADMIN-ROLE-DESIGN-2026-12-24",
       "CLM-MP-SOCIAL-JUSTICE-EHRMS-ADOPTION-2026-02-03",
-      "CLM-SARTHAK-LEGACY-MAPIT-USER-MANUAL-2026-12-24"
+      "CLM-SARTHAK-LEGACY-MAPIT-USER-MANUAL-2026-12-24",
+      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08",
+      "CLM-MP-GAD-EHRMS-ORDER-2080-METADATA-2024-11-21"
     ],
     "required_confirmation_topics": [
       "current policy, administrative, application, operating, hosting and data-controller roles for each system",
@@ -90,7 +92,8 @@
       "confirm whether the separately named Department Enquiry System under hrms.mp.gov.in is an eHRMS module, companion application or separate platform; identify shared identity, data store, audit and retention boundaries",
       "confirm GAD policy/instruction ownership versus each department's disciplinary/process owner, Department Admin, Nodal Officer and competent Disciplinary Authority roles for Department Enquiry System",
       "validate the Social Justice Directorate's 03 Feb 2026 eHRMS adoption snapshot using workforce denominator, active-use and transaction-completion aggregates; do not extrapolate 640 registered records or one property return to other departments",
-      "confirm who is the data controller/record custodian for employee service-book/leave/ACR/property declarations and disciplinary case files, including legal hold and retention requirements"
+      "confirm who is the data controller/record custodian for employee service-book/leave/ACR/property declarations and disciplinary case files, including legal hold and retention requirements",
+      "obtain and read the original GAD Order No.2080 dated 21 Nov 2024; the accessible index provides metadata only, and the Google Drive attachment could not be read"
     ],
     "privacy_and_security_boundaries": [
       "No employee names, IDs, mobile numbers, email addresses, Aadhaar, PAN, family/nominee details, dates of birth, home addresses or bank/payroll values.",
@@ -105,5 +108,50 @@
     "acceptance_gate": "No shared or replacement HRMS, service-book, leave, attendance, appraisal, payroll or attendance-tracking system; no biometric/location analytics; no AI copilot; no integration; no cost/savings estimate; and no verified opportunity is approved until authorised owners confirm system boundaries, workforce populations, system-of-record, current SOPs, approved APIs, data/security controls and a measurable internal-workforce gap.",
     "approved_to_send": false,
     "notes": "Internal research queue only. No communication sent and no Government contact made. Objective is to prevent duplicate HRMS/service-book/leave/APAR/payroll/attendance proposals and establish system-of-record boundaries."
+  },
+  {
+    "validation_id": "SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12",
+    "system_candidate_id": "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024",
+    "system_name": "Departmental Enquiry System / CCA Rules 1966 electronic-process compliance",
+    "priority": "P1_statutory_electronic_process_compliance",
+    "nominated_owner_hypothesis": "GAD is the statutory rule-issuer for the CCA Rules amendment; each covered department's administrative authority, Department Admin, Nodal Officer, competent Disciplinary Authority and MPSeDC system roles must be confirmed separately.",
+    "nominated_owner_verified": false,
+    "owner_identity_status": "rule_issuer_identified; department_class_and_portal_designation_unresolved",
+    "validation_status": "draft_not_sent",
+    "external_contact_status": "not_contacted",
+    "request_template_path": "docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md",
+    "linked_evidence_claim_ids": [
+      "CLM-MP-CCA-RULE14-7-VC-2026-03-09",
+      "CLM-MP-CCA-RULE30-SERVICE-2026-03-09",
+      "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09",
+      "CLM-MP-DE-GAD-CCA-CIRCULAR-METADATA-2026-03-16",
+      "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
+      "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24",
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
+      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08"
+    ],
+    "required_confirmation_topics": [
+      "Which department or employee classes are covered by Rule 30A and which order/designation establishes that scope?",
+      "Is the public Department Enquiry System the formally designated departmental portal for each covered department/class, or are separate departmental portals required?",
+      "Does the existing system support every procedural stage electronically: initiation, charge-sheet, service, written reply, appointment of inquiry/presenting officers, hearings, documents/evidence, inquiry report, disciplinary decision/order, service, appeal/review and records retention?",
+      "Which steps are still completed offline or in other systems, and how is their authorised record captured in the departmental portal?",
+      "How does the system implement substituted Rule 30 service alternatives: personal delivery, registered/speed post and email to official email ID; what is proof of service, audit event, timestamps and exceptions?",
+      "How does the system implement discretionary Rule 14(7) video-conference appearance: who records the Inquiring Authority's permission and the hearing record?",
+      "What is current department-wise Admin, Nodal and Disciplinary Authority onboarding status? Reconcile the public 52-row roster (40 awaited, 11 non-placeholder entries, one Test placeholder) against an owner-authorised aggregate.",
+      "Are the 2024 manual's role cardinalities and office-level authority mappings still current and valid? Which authority approves each DA assignment?",
+      "What is the system-of-record and official case file custodian for charges, replies, evidence, inquiry report, decision/order, service proof and appeal?",
+      "What are the system product ID, application/database/SSO identity, host/operator, service provider, data controller/processor and MPSeDC's current support scope?",
+      "What access-control, legal-hold, retention, encryption, audit log, backup/DR and security controls apply to restricted disciplinary enquiry data?",
+      "What aggregate metrics may be provided without employee/case identifiers: department onboarding, active monthly cases, stage ageing bands, service-mode counts, closure/appeal counts and electronic-stage completeness?"
+    ],
+    "privacy_and_security_boundaries": [
+      "No employee names, IDs, mobile numbers, personal/official email addresses, case IDs, charge details, allegations, evidence, witness identity, hearing minutes, findings or final orders.",
+      "No credentials, passwords, OTPs, SSO sessions, production endpoint secrets or access to restricted case records.",
+      "Only authorised aggregate counts, role topology, approved SOP/version metadata and non-sensitive system boundary information.",
+      "No public AI uploads or extraction of disciplinary case records. No legal/disciplinary decisions, notices, approvals or service actions are automated."
+    ],
+    "acceptance_gate": "Do not procure, build, replace or integrate a disciplinary enquiry portal and do not claim Rule 30A compliance until the covered department/class and designated portal are legally confirmed; all required procedural stages are mapped; Rule 30 service methods and Rule 14(7) VC permission are supported with human authority and audit; current department-role coverage is validated; and data controller, record custodian, access, retention, legal hold and security controls are confirmed.",
+    "approved_to_send": false,
+    "notes": "Internal research gate only. Gazette No.62 text is sourced through a Gazette archive mirror; direct GovtPress PDF remains a retrieval gap. GAD 16 Mar 2026 circular has only metadata available; attachment was not readable. No Government communication sent."
   }
 ]

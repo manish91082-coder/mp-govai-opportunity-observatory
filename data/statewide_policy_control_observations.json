@@ -163,5 +163,77 @@
     "evidence_grade": "S",
     "reviewed_at": "2026-12-23",
     "notes": "Third-party index metadata only. No circular body/annexure, roles, dates, coverage or compliance evidence retrieved. Do not infer current statewide or district rollout completion."
+  },
+  {
+    "observation_id": "POL-MP-CCA-RULE14-7-VIDEO-CONFERENCE-2026-03-09",
+    "observation_type": "statutory_departmental_enquiry_rule_amendment",
+    "issuer": "Government of Madhya Pradesh, General Administration Department",
+    "document_number": "F 6-2-0002-2026-GAD-3-I · Gazette No.62",
+    "issued_on": "2026-03-09",
+    "scope": "Madhya Pradesh Civil Services (Classification, Control and Appeal) Rules, 1966, Rule 14(7)",
+    "directive_summary": "Adds a proviso: the Inquiring Authority may permit the Government servant to appear through video conference. This is discretionary, not a mandatory virtual-hearing rule.",
+    "source_id": "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
+    "claim_ids": [
+      "CLM-MP-CCA-RULE14-7-VC-2026-03-09"
+    ],
+    "implementation_status": "rule_amendment_published; operational_permissions_not_verified",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "V1_gazette_archive_mirror_official_text; GovtPress_original_pdf_not_retrieved",
+    "reviewed_at": "2026-12-24",
+    "human_approval_required": true,
+    "control_requirements": [
+      "Inquiring Authority records whether VC appearance is permitted for the proceeding; no AI system may grant or deny the permission.",
+      "Preserve the underlying order/record and identity-verification controls for remote appearance."
+    ],
+    "notes": "Gazette mirror reproduces official notification text. No statewide portal configuration or current VC use is verified."
+  },
+  {
+    "observation_id": "POL-MP-CCA-RULE30-SERVICE-MODES-2026-03-09",
+    "observation_type": "statutory_departmental_enquiry_rule_amendment",
+    "issuer": "Government of Madhya Pradesh, General Administration Department",
+    "document_number": "F 6-2-0002-2026-GAD-3-I · Gazette No.62",
+    "issued_on": "2026-03-09",
+    "scope": "Madhya Pradesh Civil Services (Classification, Control and Appeal) Rules, 1966, substituted Rule 30",
+    "directive_summary": "Each order, notice and other process under the Rules may be served by any one of: personal delivery; registered or speed post; or email sent to the Government servant's official email ID. These are alternative statutory service modes in the reproduced text.",
+    "source_id": "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
+    "claim_ids": [
+      "CLM-MP-CCA-RULE30-SERVICE-2026-03-09"
+    ],
+    "implementation_status": "rule_amendment_published; service_evidence_controls_not_verified",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "V1_gazette_archive_mirror_official_text; GovtPress_original_pdf_not_retrieved",
+    "reviewed_at": "2026-12-24",
+    "human_approval_required": true,
+    "control_requirements": [
+      "Record the chosen lawful mode and service evidence in the departmental portal or approved record channel.",
+      "Official-email service must target the official email ID; system should preserve timestamps and delivery/dispatch evidence under authorised rules.",
+      "Do not assume email is the exclusive mode; personal service and registered/speed post remain alternatives."
+    ],
+    "notes": "The reviewed notification does not define detailed proof-of-service/deemed-service mechanics or retention; those require applicable rules/orders and owner confirmation."
+  },
+  {
+    "observation_id": "POL-MP-CCA-RULE30A-DEPARTMENT-PORTAL-2026-03-09",
+    "observation_type": "statutory_departmental_enquiry_electronic_process_mandate",
+    "issuer": "Government of Madhya Pradesh, General Administration Department",
+    "document_number": "F 6-2-0002-2026-GAD-3-I · Gazette No.62",
+    "issued_on": "2026-03-09",
+    "scope": "Madhya Pradesh Civil Services (Classification, Control and Appeal) Rules, 1966, inserted Rule 30A; Government employees of a particular department or class",
+    "directive_summary": "Inserts Rule 30A: all procedures relating to departmental inquiry or disciplinary proceedings for Government employees of a particular department or class shall be conducted electronically through a departmental portal. The Gazette text reviewed does not itself enumerate the covered departments/classes or name a specific portal.",
+    "source_id": "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
+    "claim_ids": [
+      "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09"
+    ],
+    "implementation_status": "rule_published; covered_class_and_portal_designation_not_obtained",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "V1_gazette_archive_mirror_official_text; GovtPress_original_pdf_not_retrieved",
+    "reviewed_at": "2026-12-24",
+    "human_approval_required": true,
+    "control_requirements": [
+      "Identify each department/class to which Rule 30A is applied by competent orders or legal interpretation.",
+      "Identify the departmental portal designated for each covered group; do not presume a single portal covers all classes.",
+      "Confirm end-to-end electronic processing from initiation/charge/notice and written reply through inquiry, evidence, hearing, report, decision/order, service, appeal/review, record retention and audit.",
+      "Do not build a duplicate platform while the existing Department Enquiry System's approved scope and completeness are unverified."
+    ],
+    "notes": "The public Department Enquiry System is an existing implementation candidate. Its presence and published onboarding roles do not prove every covered class is onboarded or every procedural stage is electronic."
   }
 ]
