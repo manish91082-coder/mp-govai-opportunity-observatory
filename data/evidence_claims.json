@@ -2651,5 +2651,28 @@
         ]
       }
     ]
+  },
+  {
+    "claim_id": "CLM-IGOD-MP-UNMATCHED-DEPT-HEADINGS-20261224",
+    "claim_text": "The IGOD Madhya Pradesh Departments listing displays two additional headings outside the 56-row e-Service selector crosswalk: Bio Diversity and Bio Technology Department (organization ID 799) and Housing and Environment Department (organization ID 4556). Their linked category pages show one and six child directory entries respectively. The organization IDs are extracted from category-link paths under the corresponding headings; root profile pages were not directly retrieved. The Housing and Environment label has two possible selector research hypotheses (Urban Development and Housing; Environment), but no canonical mapping is assigned. No legal department or successor status is inferred.",
+    "publisher": "Integrated Government Online Directory (IGOD), National Informatics Centre",
+    "source_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "related_source_urls": [
+      "https://igod.gov.in/organization/799/OTHR/list_all",
+      "https://igod.gov.in/organization/4556/E004/list_all",
+      "https://igod.gov.in/organization/4556/E011/list_all",
+      "https://igod.gov.in/organization/4556/E051/list_all",
+      "https://igod.gov.in/organization/4556/OTHR/list_all"
+    ],
+    "published_date": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_visible_heading_and_category_link_child_names_only",
+    "scope_limit": "No one-to-one selector mapping or current legal department status is established. Root pages not retrieved. Possible Housing/Environment mappings are hypotheses only.",
+    "review_required": true,
+    "root_profiles_directly_retrieved": false,
+    "unmatched_heading_count": 2,
+    "listed_child_count": 7
   }
 ]
