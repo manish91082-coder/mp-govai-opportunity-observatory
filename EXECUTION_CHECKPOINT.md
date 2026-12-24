@@ -825,3 +825,10 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Dataset includes 15 profile observations (1 direct, 14 link-resolved), 75 directory-only relationships and two separately tracked unmatched IGOD department headings.
 - Profile discovery queue: 1 direct, 14 link-resolved, 41 not yet located.
 - No legal parentage or current GAD department total inferred.
+
+
+## IGOD child membership audit — 24 Dec 2026
+
+- 75 relationship edges reconciled against raw membership snapshot.
+- 67 existing links, 1 trailing-state-suffix candidate pending review, 7 unmatched detail-only records.
+- No auto-merge or legal identity inference. Seven unmatched remain outside raw membership totals.
