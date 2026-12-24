@@ -268,7 +268,7 @@ class StructureTests(unittest.TestCase):
         self.assertIn("File movement, dispatch, follow-up and send-back",topics)
     def test_public_system_observations_do_not_infer_employee_usage(self):
         rows=load("digital_system_observations.json")
-        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha","eUttar — Vidhan Sabha Questions Reply Management System","Chief Secretary Office MIS","Madhya Pradesh eCabinet","Chief Minister Office CM Dashboard","Integrated eMANDI and eANUGYA"})
+        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha","eUttar — Vidhan Sabha Questions Reply Management System","Chief Secretary Office MIS","Madhya Pradesh eCabinet","Chief Minister Office CM Dashboard","Integrated eMANDI and eANUGYA","Madhya Pradesh eHRMS","SPARROW / APAR and Immovable Property Returns"})
         self.assertTrue(all(x["employee_workflow_usage"]=="not_verified" for x in rows))
         self.assertTrue(all(x["department_integrations"]=="not_verified" for x in rows))
         eoffice=next(x for x in rows if x["system_name"]=="eOffice (district resource catalogue)")
@@ -278,6 +278,19 @@ class StructureTests(unittest.TestCase):
         evidhan=next(x for x in rows if x["system_name"]=="e-VidhanSabha")
         self.assertEqual(evidhan["operational_status"],"implemented_as_reported_in_NIC_State_Profile_July_2025")
         self.assertEqual(evidhan["reported_department_onboarding_count"],54)
+    def test_ehrms_and_sparrow_snapshots_keep_dates_and_unknown_current_status(self):
+        rows = {x['system_observation_id']: x for x in load('digital_system_observations')}
+        ehrms = rows['SYSOBS-MP-EHRMS-2022']
+        sparrow = rows['SYSOBS-MP-SPARROW-2025']
+        self.assertEqual(ehrms['public_description_last_updated'], '2022-07-25')
+        self.assertIn('more than one lakh', ehrms['observed_scope'])
+        self.assertEqual(ehrms['employee_workflow_usage'], 'not_verified')
+        self.assertEqual(sparrow['public_description_last_updated'], '2025-02-05')
+        self.assertEqual([x['reported_department_count'] for x in sparrow['reported_coverage_snapshots']], [10, 26])
+        self.assertIn('uncorrected', sparrow['reported_coverage_snapshots'][1]['status'])
+        self.assertEqual(sparrow['employee_workflow_usage'], 'not_verified')
+        self.assertEqual(sparrow['department_integrations'], 'not_verified')
+
     def test_indore_sensitive_manual_examples_not_ingested(self):
         flags=load("administrative_unit_data_quality_flags.json")
         flag=next(x for x in flags if x["flag_id"]=="DQ-INDORE-EOFFICE-SENSITIVE-EXAMPLES")
