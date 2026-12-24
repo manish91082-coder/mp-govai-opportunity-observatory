@@ -10,7 +10,8 @@ This directory contains the canonical product specification for the MP GovAI Opp
 4. [AI Workbench and Interactive Dashboard](AI_WORKBENCH_AND_DASHBOARD.md) — dashboard experience, AI-assisted workflow, agents, evidence-grounded chat and technical integration boundaries.
 5. [Mini-DPR Studio](MINI_DPR_STUDIO.md) — concept-note and Mini-DPR generation requirements and quality gates.
 6. [Zero-cost Research and Ingestion Stack](ZERO_COST_RESEARCH_AND_INGESTION_STACK.md) — approved no-TinyFish, no-paid-browser-agent operating model and source-permission gates.
-8. [IGOD Entity Crosswalk — first strict pass](IGOD_ENTITY_CROSSWALK_2026-12-24.md) — 136 raw memberships mapped against the existing entity registry without fuzzy or automatic merges.\n7. [Continuity Audit — 24 December 2026](CONTINUITY_AUDIT_2026-12-24.md) — recovered intent, actual implementation status, limitations and exact handoff point.
+7. [IGOD Entity Crosswalk — first strict pass](IGOD_ENTITY_CROSSWALK_2026-12-24.md) — 136 raw memberships mapped against the existing entity registry without fuzzy or automatic merges.
+8. [Continuity Audit — 24 December 2026](CONTINUITY_AUDIT_2026-12-24.md) — recovered intent, actual implementation status, limitations and exact handoff point.
 
 ## Canonical project files
 
@@ -37,5 +38,7 @@ These documents express the recovered product intent and approved research-proto
 
 - [Statewide System-Owner Validation Request](SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md) — draft request for current, non-sensitive owner confirmation of four statewide systems; not sent.
 - [Process-Owner Evidence Checklist](PROCESS_OWNER_EVIDENCE_CHECKLIST.md) — repeatable six-process validation worksheet and acceptance gates.
-\n- [Statewide Process Validation Worksheets](STATEWIDE_PROCESS_VALIDATION_WORKSHEETS.md) — six pre-filled, source-linked worksheets that preserve current unknowns and owner-validation gates.\n
+
+- [Statewide Process Validation Worksheets](STATEWIDE_PROCESS_VALIDATION_WORKSHEETS.md) — six pre-filled, source-linked worksheets that preserve current unknowns and owner-validation gates.
+
 - [Master Department Registry Reconciliation — 24 Dec 2026](MASTER_DEPARTMENT_REGISTRY_RECONCILIATION_2026-12-24.md) — 56-label evidence crosswalk, 48 No.369 Schedule clauses and unresolved legal-master gates.
