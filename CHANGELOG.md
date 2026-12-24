@@ -595,3 +595,10 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Added combined IGOD label (organization ID 4556), six child edges and one profile observation.
 - Kept selector parent unresolved between Urban Development and Housing and Environment; no canonical assignment.
 - Added validator and schema support for source-backed null-parent observations and regression tests.
+
+
+## IGOD relationship snapshot and CI acceptance — 24 December 2026
+- Added the Bio Diversity and Bio Technology department label (IGOD org 799) and one unmapped-parent child edge; existing Others membership reused.
+- Updated relationship/membership reconciliation to 82 rows.
+- Consolidated counts: 17 observations, 82 edges, 75 selector-parent mapped, 7 unresolved.
+- GitHub Actions run #309 passed: 114 sources, 189 tests and both JS syntax checks.
