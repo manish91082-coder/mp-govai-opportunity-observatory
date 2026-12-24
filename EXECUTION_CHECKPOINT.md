@@ -760,3 +760,13 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Strict deterministic normalized alias matching only: 0 exact entity-name matches, 1 exact registered-alias candidate, 135 no-safe-name-match rows.
 - The one candidate links the IGOD Principal Revenue Commissioner label to a historical office alias, requiring manual review against the 2025 CLRM reorganisation.
 - No automatic merge, legal-form inference or parent inference is permitted. Added crosswalk schema, validator checks and tests.
+
+
+## CI acceptance — 24 Dec 2026
+
+- Commit: `72104c87366403880146a527eac86b369b4b9443`.
+- GitHub Actions run #172: **SUCCESS**.
+- Dataset validation: PASS; registered sources: 109.
+- Automated tests: **160 PASS**.
+- JavaScript syntax: `assets/js/app.js` PASS; `assets/js/data.js` PASS.
+- Older baseline assertions were updated after the IGOD directory refresh; this run is the accepted green checkpoint.
