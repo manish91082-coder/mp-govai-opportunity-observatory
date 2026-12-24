@@ -1277,3 +1277,20 @@ The Operational Automation Engine now has a dated NIC September 2026 system base
 
 Four new system observations, four system-coverage rows, six process observations and three explicit system relationship/overlap records are added. Anti-duplication decisions: resolve eUttar/e-VidhanSabha identity; CS Office MIS/eCabinet boundary; CM Dashboard CM-Monit/Meeting Timeline versus CS Office MIS CS-Monit/Meeting Management. The September profile's 56-department onboarding and reported metrics are not a live December 2026 audit. All new process records remain observation-only, current volume unknown, verified_gap=false and no personal data.
 Canonical detail: `docs/STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md`.
+
+
+## Accepted statewide system/process increment — 24 December 2026
+
+**Latest accepted main HEAD:** `9091b51ec4335fac8b2120e43d9f34306d7e8f12`  
+**CI:** [Run #134 — SUCCESS](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions/runs/51567367975).
+
+- Dataset validator passed: 108 registered source records; no fabricated entity/tender/opportunity totals.
+- 130 automated tests passed.
+- `node --check assets/js/app.js` and `node --check assets/js/data.js` passed.
+- Added four statewide existing system observations and six published-system process observations from the September 2026 NIC baseline.
+- Added three explicit unresolved system overlaps and no-duplicate-build rules.
+- Dashboard loads/renders the new statewide process and system-relationship datasets.
+- The new system owner entities remain unresolved; all new current usage/integration fields remain not verified; process current volume is unknown and verified_gap=false.
+
+### Exact next execution point
+Obtain authorised, current process/SOP/module and integration maps from NIC/system owners. Resolve (1) eUttar vs e-VidhanSabha identity, (2) CS Office MIS Cabinet Decisions Archival vs eCabinet boundary, and (3) CM Dashboard CM-Monit/Meeting Timeline vs CS Office MIS CS-Monit/Meeting Management. Then select a genuinely non-duplicative workflow for evidence-based owner validation. Continue MP legal entity registry reconciliation and tender-source permission work in parallel.

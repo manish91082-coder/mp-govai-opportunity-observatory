@@ -456,3 +456,8 @@ Latest accepted CI checkpoint is Run #130 SUCCESS on the tender-source access-re
 The Operational Automation Engine now adds evidence from the NIC MP State Profile (September 2026): eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard. Six published workflow observations and three unresolved system-relationship records are registered. Do not build duplicate applications for legislative replies, Cabinet papers/meeting support, executive monitoring or meeting management until current application/module maps and system-of-record boundaries are confirmed.
 
 Next priority: obtain authorised current SOP/module maps and role/approval/integration boundaries; then select one genuinely non-duplicative, low-risk process for validation using non-sensitive aggregate data. Do not infer savings or current metrics from unspecified-period profile figures.
+
+
+## Acceptance record — statewide system/process increment
+
+The September 2026 NIC system/process baseline was accepted at main HEAD `9091b51ec4335fac8b2120e43d9f34306d7e8f12`, GitHub Actions Run #134 SUCCESS. Validation: 108 sources, 130 tests and JavaScript syntax checks. The next work is owner-authorised current SOP/module/integration validation and full legal-entity/process coverage, not duplicate app development.

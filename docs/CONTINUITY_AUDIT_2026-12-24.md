@@ -139,3 +139,14 @@ No real tender record has been imported; the canonical tender dataset remains em
 The repository now includes four source-linked statewide system observations: eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard. Six published-system process observations and three system relationship/overlap records are added. They preserve unknown roles, current SOPs, integrations, live volumes and December 2026 status. No workflow is a confirmed gap, and no personal or confidential Cabinet/CM/CS records were added.
 
 Anti-duplication gates: resolve eUttar vs e-VidhanSabha identity; CS Office MIS Cabinet Decisions Archival vs eCabinet boundary; CM Dashboard CM-Monit/Meeting Timeline vs CS Office MIS CS-Monit/Meeting Management boundary. Reported NIC figures such as 1,40,210+ questions and estimated ₹50 lakh annual savings retain published-period/estimate caveats and are not independently verified baselines.
+
+
+## 13. Accepted verification of statewide system/process baseline
+
+- Latest accepted HEAD: `9091b51ec4335fac8b2120e43d9f34306d7e8f12`.
+- GitHub Actions Run #134 SUCCESS.
+- Validator passed for 108 registered sources.
+- 130 automated tests passed.
+- JavaScript syntax checks passed for app.js and data.js.
+- The four new statewide systems, six process observations and three unresolved overlap records are linked, schema-checked, validator-checked and displayed by the dashboard.
+- This is a research prototype increment, not proof of complete statewide coverage or current live workflow validation.
