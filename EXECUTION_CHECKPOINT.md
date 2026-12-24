@@ -669,3 +669,15 @@ Next: get current NIC/system-owner catalogues, SOPs, process role matrices, inte
 - No hard-coded statewide live KPI is asserted; old Assembly statement, NIC July 2025 and NIC September 2026 profile remain separately dated.
 
 Next step: prepare official owner-validation packet and a reusable process-owner evidence checklist; seek current SOP/module/role/integration maps and authorised aggregate metrics. Keep the request as a draft until an authorised sender reviews it.
+
+
+## System-owner validation packet delivered — 24 Dec 2026
+
+- Added `docs/SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md` for eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard.
+- Added `docs/PROCESS_OWNER_EVIDENCE_CHECKLIST.md` covering all six statewide process observations, source grades/statuses, workflow evidence fields, role/approval mapping, metric definitions, privacy and decision gates.
+- Added `tests/test_system_owner_validation.py` with regression checks for four systems, six process IDs, three unresolved anti-duplication relationships, unsent status and restricted-data exclusions.
+- Updated documentation index and continuity/project-plan/changelog records.
+- The request remains a draft and is **not sent**. No owner response, current SOP, access grant, integration map or new process validation is implied.
+- All six processes remain observations; `verified_gap=false`; no opportunity or savings claim is created.
+
+Next: authorised human review and routing of the request through verified official channels. In parallel, maintain the six-process evidence checklist and continue legal entity registry and procurement-source permission research. Do not design a duplicate workflow until each relevant system boundary is resolved.

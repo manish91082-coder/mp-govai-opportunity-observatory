@@ -466,3 +466,21 @@ The September 2026 NIC system/process baseline was accepted at main HEAD `9091b5
 ## Measurement / evidence layer acceptance — 24 December 2026
 
 Run #136 accepted the coverage presentation increment. All eight system-coverage observations now render with their publication date/precision, source link, reported metrics/units, evidence provenance and caveat. This prevents mixed-period metrics from being interpreted as a common Dec 2026 baseline. Next: build a reusable owner-validation packet and evidence checklist, then validate one non-duplicative workflow using authorised non-personal aggregate information.
+
+
+## System-owner validation instruments — 24 December 2026
+
+Delivered the next dependency from the accepted statewide coverage checkpoint:
+- A four-system owner-validation request covering eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard.
+- A six-process owner-evidence checklist with process-specific questions and a common verification gate.
+- Explicit mapping of the three unresolved system overlaps and no-duplicate-build conditions.
+- Regression tests for coverage, evidence state, privacy exclusions and unsent request status.
+
+This is a documentation and governance deliverable only. The draft has not been sent, no owner has responded, and no current process/SOP or integration detail has been independently validated.
+
+Next sequence:
+1. Authorised sender reviews and routes the request through verified official channels.
+2. Maintain separate response tracking for each system and overlap; no assumed product identity.
+3. Validate each process with current owner-confirmed SOP and non-sensitive aggregate measures.
+4. Keep the entity registry and tender-source access work moving in parallel.
+5. Only then shortlist one non-duplicative workflow for a measured, low-risk validation study.

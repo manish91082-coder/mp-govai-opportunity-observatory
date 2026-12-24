@@ -476,3 +476,11 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Dashboard now shows Gazette schedule totals, dated Revenue snapshot, and 8/10 link coverage caveat.
 - Expanded QA suite to 65 tests and added validator rules for the 83 PH / 161 village schedule totals and matching DOM targets.
 - Deployment audit: source-watch + validation workflows exist; no Cloudflare Pages deployment workflow or verified hosted dashboard URL yet.
+
+
+## System-owner validation instruments — 24 December 2026
+- Added a draft-only owner-validation request for four statewide systems: eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard.
+- Added a process-owner evidence checklist for all six public-source process observations.
+- Explicitly retained all three unresolved system identity/integration boundaries and no-duplicate-build gates.
+- Added regression tests covering system/process crosswalks, anti-duplication links, privacy exclusions, unverified status and the unsent request state.
+- No external request was sent; no owner response, current SOP, access grant, verified gap or savings claim is asserted.

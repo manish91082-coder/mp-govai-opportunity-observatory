@@ -1310,3 +1310,30 @@ Obtain authorised, current process/SOP/module and integration maps from NIC/syst
 
 ### Next execution
 Prepare a reusable, non-sensitive system-owner validation request and process-owner evidence checklist for eUttar, CS Office MIS, eCabinet and CM Dashboard. Seek current module/SOP/role/integration documentation and aggregate metric definitions through authorised channels. Do not request personal, Cabinet-confidential or restricted case data. No external request is sent automatically.
+
+
+## System-owner validation packet and process-owner checklist — 24 December 2026
+
+**Execution increment:** owner-validation documentation prepared from the four statewide system observations, six process observations and three system-relationship records already stored in the canonical data registry.
+
+Added:
+- `docs/SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md` — a non-sensitive, system-specific request for current module identity, owner/role boundaries, SOP references, system-of-record/interface maps and authorised aggregate definitions. Explicitly draft-only and not sent.
+- `docs/PROCESS_OWNER_EVIDENCE_CHECKLIST.md` — a six-process validation instrument with evidence statuses, required workflow fields, process-specific questions, privacy controls and validated-gap acceptance gates.
+- `tests/test_system_owner_validation.py` — regression checks that the packet covers all four statewide systems, all six process IDs and all three unresolved overlaps, while preserving privacy and unverified-state rules.
+- Documentation index updated to link both artefacts.
+
+No source-owner/process-owner contact was made. No request, approval, system access, new data ingestion or verified opportunity is claimed. No sensitive operational details are requested; designation-level roles and authorised non-personal aggregate measures are sufficient.
+
+The three unresolved boundaries remain separate:
+1. eUttar vs e-VidhanSabha/NeVA identity.
+2. CS Office MIS Cabinet Decisions Archival vs eCabinet component boundary.
+3. CM Dashboard CM-Monit / Meeting Timeline vs CS Office MIS CS-Monit / Meeting Management.
+
+The six process observations remain published-source observations only. `verified_gap=false` is unchanged.
+
+### Next execution point
+
+1. Have an authorised sender review the draft owner-validation request and select the proper official channels/recipients. Do not dispatch automatically.
+2. In parallel, use the process checklist to prepare a validation record for each of the six processes; accept no current SOP/role/metric claim without attributable dated evidence.
+3. Continue entity registry reconciliation and procurement source-permission work without enabling restricted/unapproved collection.
+4. After an owner response is received through an authorised channel, update the relevant system/process observations, evidence claims and tests; resolve the three overlap records before selecting a non-duplicative workflow for deeper validation.

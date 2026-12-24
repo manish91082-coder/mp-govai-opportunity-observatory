@@ -33,3 +33,6 @@ These documents express the recovered product intent and approved research-proto
 - [Procurement Data Access Request Template](PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md) — prepared source-owner request for documented read-only API/export permission; not sent.
 
 - [Statewide System and Process Baseline — 24 Dec 2026](STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md) — NIC-backed system inventory, six workflow observations and anti-duplication gates.
+
+- [Statewide System-Owner Validation Request](SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md) — draft request for current, non-sensitive owner confirmation of four statewide systems; not sent.
+- [Process-Owner Evidence Checklist](PROCESS_OWNER_EVIDENCE_CHECKLIST.md) — repeatable six-process validation worksheet and acceptance gates.
