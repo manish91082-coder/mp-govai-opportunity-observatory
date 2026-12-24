@@ -57,7 +57,7 @@ No shared HRMS, service-book, leave, appraisal, payroll or attendance system; no
 - security/data-retention and approved integration routes are documented;
 - a measurable, owner-confirmed internal-workforce gap is evidenced.
 
-If existing native systems already meet the need, or if populations/modules are distinct, the candidate must be closed as no-build.
+No duplicate service-book, leave or appraisal application will be proposed before existing module and system-of-record boundaries are confirmed. If existing native systems already meet the need, or if populations/modules are distinct, the candidate must be closed as no-build.
 
 **External contact status:** not contacted.  
 **Approved to send:** no.  
