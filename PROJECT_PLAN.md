@@ -579,3 +579,10 @@ e-Uparjan remains a public procurement dependency and Safari remains a citizen b
 ## IGOD combined Housing and Environment label — 24 December 2026
 
 Captured the combined IGOD label, its six child entries and the category-link paths resolving to organization ID 4556. Because the selector inventory lists separate Urban Development and Housing and Environment candidates, no one-to-one identity mapping was made. Keep parent null and both candidates visible until GAD allocation/organisation documents resolve it.
+
+
+## Current IGOD directory relationship baseline — 24 December 2026
+
+Accepted baseline: 17 department/profile-label observations, 82 child edges and 82 membership reconciliation rows. Seventy-five edges map to one selector candidate; six remain under the unresolved combined Housing and Environment label; one remains under the unmatched Bio Diversity and Bio Technology label. Keep canonical parent IDs null for the seven unresolved edges. The department selector discovery queue remains at 1 direct, 14 link-resolved and 41 not yet located. Next research should locate additional profiles through official category links and reconcile the two combined/unmatched labels against GAD and current allocation instruments.
+
+Latest CI run #309 passed with 114 registered sources and 189 tests.
