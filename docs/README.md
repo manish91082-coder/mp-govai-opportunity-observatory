@@ -9,7 +9,8 @@ This directory contains the canonical product specification for the MP GovAI Opp
 3. [Technology Tender Intelligence](TECHNOLOGY_TENDER_INTELLIGENCE.md) — daily, department/entity-wise discovery and verification of IT, AI, automation and technology procurement.
 4. [AI Workbench and Interactive Dashboard](AI_WORKBENCH_AND_DASHBOARD.md) — dashboard experience, AI-assisted workflow, agents, evidence-grounded chat and technical integration boundaries.
 5. [Mini-DPR Studio](MINI_DPR_STUDIO.md) — concept-note and Mini-DPR generation requirements and quality gates.
-6. [Continuity Audit — 24 December 2026](CONTINUITY_AUDIT_2026-12-24.md) — recovered intent, actual implementation status, limitations and exact handoff point.
+6. [Zero-cost Research and Ingestion Stack](ZERO_COST_RESEARCH_AND_INGESTION_STACK.md) — approved no-TinyFish, no-paid-browser-agent operating model and source-permission gates.
+7. [Continuity Audit — 24 December 2026](CONTINUITY_AUDIT_2026-12-24.md) — recovered intent, actual implementation status, limitations and exact handoff point.
 
 ## Canonical project files
 
