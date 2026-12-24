@@ -752,3 +752,11 @@ Next: retrieve and checksum original Government Press Gazette PDFs starting with
 - Added regression tests for current Commission count, evidence linkage, audit consistency and partial-coverage flags.
 
 Next: complete approved/manual IGOD pagination, then entity-to-directory crosswalk and parentage verification. Keep Gazette and procurement automated fetching disabled until the source-permission gate passes.
+
+
+## IGOD strict entity crosswalk — 24 Dec 2026
+
+- Added `data/igod_entity_crosswalk.json`, one row for each of 136 IGOD raw memberships, compared against 67 existing entity candidates.
+- Strict deterministic normalized alias matching only: 0 exact entity-name matches, 1 exact registered-alias candidate, 135 no-safe-name-match rows.
+- The one candidate links the IGOD Principal Revenue Commissioner label to a historical office alias, requiring manual review against the 2025 CLRM reorganisation.
+- No automatic merge, legal-form inference or parent inference is permitted. Added crosswalk schema, validator checks and tests.
