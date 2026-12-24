@@ -199,7 +199,14 @@ def main():
                 if item.get("department_candidate_id") not in known_departments: ERRORS.append(f"igod_digital_service_candidates[{i}]: department candidate missing")
                 if any(x not in known_sources for x in item.get("evidence_source_ids",[])): ERRORS.append(f"igod_digital_service_candidates[{i}]: source missing")
                 if any(x not in known_claims for x in item.get("evidence_claim_ids",[])): ERRORS.append(f"igod_digital_service_candidates[{i}]: evidence claim missing")
-                if item.get("internal_workforce_use_status")!="not_verified" or item.get("deployment_status")!="not_verified" or item.get("opportunity_status")!="not_a_verified_automation_opportunity" or item.get("automatic_opportunity_generation") is not False: ERRORS.append(f"igod_digital_service_candidates[{i}]: discovery lead cannot be promoted to verified system/opportunity")
+                if item.get("opportunity_status")!="not_a_verified_automation_opportunity" or item.get("automatic_opportunity_generation") is not False: ERRORS.append(f"igod_digital_service_candidates[{i}]: discovery lead cannot be promoted to verified opportunity")
+            leads_by_label={x.get("igod_directory_label"):x for x in value}
+            emandi=leads_by_label.get("e-Mandi Portal, Madhya Pradesh")
+            if not emandi or emandi.get("internal_workforce_use_status")!="current_official_employee_role_links_and_historical_employee_manual_observed; active_current_use_not_verified" or not {"CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224","CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"}.issubset(set(emandi.get("evidence_claim_ids",[]))): ERRORS.append("e-Mandi must preserve current role-link evidence plus historical manual caveat and active-use unknown")
+            euparjan=leads_by_label.get("e-Uparjan, Online Procurement Monitoring System, Madhya Pradesh")
+            if not euparjan or "CLM-EUPARJAN-MP-CURRENT-PUBLIC-PROCESS-20261224" not in euparjan.get("evidence_claim_ids",[]) or "Aadhaar-linked or bank data" not in euparjan.get("notes",""): ERRORS.append("e-Uparjan public-process and personal-data exclusion caveats missing")
+            safari=leads_by_label.get("Safari Reservation Portal, Madhya Pradesh")
+            if not safari or safari.get("project_scope_treatment")!="citizen_facing_dependency_only_no_new_internal_workforce_opportunity" or "CLM-MP-FOREST-SAFARI-CITIZEN-BOOKING-20261224" not in safari.get("evidence_claim_ids",[]): ERRORS.append("Safari booking must remain citizen-facing dependency, not internal opportunity")
             if len(value)!=14: ERRORS.append("expected fourteen IGOD digital service/platform discovery leads")
         elif name=="igod_entity_crosswalk":
             memberships=load("igod_directory_memberships") or []
