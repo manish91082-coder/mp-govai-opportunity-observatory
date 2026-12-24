@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates","department_schedule_registry_crosswalk"]
+ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","igod_entity_crosswalk","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates","department_schedule_registry_crosswalk"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -89,6 +89,24 @@ def main():
                 if item.get("record_status")!="raw_directory_membership_candidate": ERRORS.append(f"igod_directory_memberships[{i}]: keep raw membership as candidate until entity dedup/legal review")
                 if item.get("legal_form_status")!="not_determined_from_directory_category": ERRORS.append(f"igod_directory_memberships[{i}]: do not infer legal form from IGOD category")
                 if item.get("parent_entity_id") is not None: ERRORS.append(f"igod_directory_memberships[{i}]: parent must remain null until verified")
+        elif name=="igod_entity_crosswalk":
+            memberships=load("igod_directory_memberships") or []
+            known_memberships={x.get("membership_id") for x in memberships}
+            known_entities={x.get("entity_id") for x in (load("entities") or [])}
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["crosswalk_id","membership_id","source_display_name","directory_category_code","candidate_entity_ids","candidate_match_details","match_basis","resolution_status","automatic_merge","legal_form_inferred","parent_relationship_inferred"],f"igod_entity_crosswalk[{i}]")
+                if item.get("membership_id") in seen: ERRORS.append(f"igod_entity_crosswalk[{i}]: duplicate membership_id")
+                seen.add(item.get("membership_id"))
+                if item.get("membership_id") not in known_memberships: ERRORS.append(f"igod_entity_crosswalk[{i}]: unknown directory membership")
+                ids=item.get("candidate_entity_ids",[])
+                details=item.get("candidate_match_details",[])
+                if any(x not in known_entities for x in ids): ERRORS.append(f"igod_entity_crosswalk[{i}]: candidate entity missing")
+                if [x.get("entity_id") for x in details] != ids: ERRORS.append(f"igod_entity_crosswalk[{i}]: match details must align to candidate IDs")
+                if item.get("automatic_merge") is not False or item.get("legal_form_inferred") is not False or item.get("parent_relationship_inferred") is not False: ERRORS.append(f"igod_entity_crosswalk[{i}]: a name match cannot infer merge, legal form or parentage")
+                if ids and (item.get("match_basis")!="normalized_registered_alias_exact" or item.get("resolution_status")!="candidate_historical_alias_requires_manual_review"): ERRORS.append(f"igod_entity_crosswalk[{i}]: alias candidate must remain manual-review-only")
+                if not ids and (item.get("match_basis")!="none" or item.get("resolution_status")!="no_safe_candidate_name_match"): ERRORS.append(f"igod_entity_crosswalk[{i}]: unmatched names must remain explicitly unresolved")
+            if seen != known_memberships: ERRORS.append("igod_entity_crosswalk must contain exactly one row for every raw IGOD membership")
         elif name=="district_directory_candidates":
             seen=set()
             positions=set()
