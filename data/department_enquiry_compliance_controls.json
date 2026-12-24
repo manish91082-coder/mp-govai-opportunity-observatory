@@ -1,0 +1,582 @@
+[
+  {
+    "control_id": "DE-CCA-01",
+    "control_name": "Rule 30A scope and applicability",
+    "legal_basis": "CCA Rules 1966 Rule 30A",
+    "statutory_requirement": "Identify which department or employee class is covered by the departmental-portal electronic-process requirement.",
+    "existing_portal_evidence": "Gazette inserts the rule but does not enumerate covered departments/classes.",
+    "evidence_status": "statutory_rule_published_scope_not_enumerated",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09"
+    ],
+    "source_ids": [
+      "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09"
+    ],
+    "accountable_role_hypothesis": [
+      "GAD / competent rule authority"
+    ],
+    "acceptance_criteria": [
+      "Covered departments/classes and commencement/applicability instrument are identified and source-linked."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-02",
+    "control_name": "Designated portal per covered class",
+    "legal_basis": "CCA Rules 1966 Rule 30A",
+    "statutory_requirement": "Identify the departmental portal designated for each covered department/class.",
+    "existing_portal_evidence": "Public Department Enquiry System exists for GAD and other departments, but Gazette text does not name a specific portal.",
+    "evidence_status": "existing_portal_candidate_not_formally_mapped_to_each_class",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09",
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "GAD and each covered department"
+    ],
+    "acceptance_criteria": [
+      "A formal order/owner confirmation links every covered department/class to a designated portal."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-03",
+    "control_name": "Department Admin and Nodal Officer onboarding",
+    "legal_basis": "CCA Rules Rule 30A; DE Office/User Manual",
+    "statutory_requirement": "Establish Ministry-level administration and one Nodal Officer per department per published manual topology.",
+    "existing_portal_evidence": "2024 manual sets one Department Admin and one Nodal Officer per department; public roster has 52 rows, 40 awaited, 11 non-placeholder entries, one Test placeholder; page has no last-updated date.",
+    "evidence_status": "manual_and_roster_evidence_only_current_appointment_unverified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
+      "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
+      "SRC-MP-DE-NODAL-ROSTER-2026-12-24"
+    ],
+    "accountable_role_hypothesis": [
+      "GAD Department Admin / departmental administration"
+    ],
+    "acceptance_criteria": [
+      "Owner-authorised dated role coverage count is reconciled without names or emails; test placeholder excluded."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-04",
+    "control_name": "Disciplinary Authority role and delegation",
+    "legal_basis": "CCA Rules; DE Onboarding Manual",
+    "statutory_requirement": "Only authorised disciplinary authorities may be mapped at office level.",
+    "existing_portal_evidence": "Manual says one or more DAs per department may be created at any department-authorised office level; legal delegation orders not reviewed.",
+    "evidence_status": "manual_role_design_delegation_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17"
+    ],
+    "source_ids": [
+      "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17"
+    ],
+    "accountable_role_hypothesis": [
+      "Each covered department's competent authority"
+    ],
+    "acceptance_criteria": [
+      "Current delegation order and DA assignment controls are validated; no AI assigns or changes authority."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-05",
+    "control_name": "Case initiation and charge memo",
+    "legal_basis": "CCA Rules 1966 Rules 14/16 and Rule 30A",
+    "statutory_requirement": "Initiate a departmental inquiry and capture charge memo / charge-sheet through the designated departmental portal.",
+    "existing_portal_evidence": "Portal public About page describes entry of new/old cases, employee details, charges and status.",
+    "evidence_status": "portal_function_published_current_workflow_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "Authorised Disciplinary Authority"
+    ],
+    "acceptance_criteria": [
+      "Owner confirms applicable case types, authorised initiator, immutable versioning and digital record."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-06",
+    "control_name": "Notice service and proof",
+    "legal_basis": "CCA Rules 1966 substituted Rule 30",
+    "statutory_requirement": "Serve each order/notice/process by personal service, registered/speed post or email to official email ID; preserve proof.",
+    "existing_portal_evidence": "Rule modes are published in Gazette; portal's actual dispatch/proof-of-service capabilities are not described in reviewed sources.",
+    "evidence_status": "statutory_service_modes_published_portal_implementation_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-CCA-RULE30-SERVICE-2026-03-09"
+    ],
+    "source_ids": [
+      "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09"
+    ],
+    "accountable_role_hypothesis": [
+      "Authorised Disciplinary Authority / departmental service office"
+    ],
+    "acceptance_criteria": [
+      "Mode, authorised recipient, dispatch/service event, proof, timestamp and exception path are verified. Email is not treated as the exclusive mode."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-07",
+    "control_name": "Written defence / reply and response capture",
+    "legal_basis": "CCA Rules 1966 Rule 14; Rule 30A",
+    "statutory_requirement": "Capture written defence/reply and permitted extensions/filings within the authorised inquiry workflow.",
+    "existing_portal_evidence": "No current public manual evidence reviewed for complete defence-reply workflow or timelines.",
+    "evidence_status": "no_public_evidence_retrieved",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [],
+    "source_ids": [],
+    "accountable_role_hypothesis": [
+      "Authorised Disciplinary Authority / Inquiry Authority"
+    ],
+    "acceptance_criteria": [
+      "Applicable Rules and current SOP define reply period, submission channel, receipt acknowledgment, extension/late filing and case record."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-08",
+    "control_name": "Appointment of Inquiry / Presenting Officer",
+    "legal_basis": "CCA Rules 1966 Rule 14; department delegation",
+    "statutory_requirement": "Record authorised appointments and role boundaries for inquiry and presenting officers.",
+    "existing_portal_evidence": "2024 manual lists Investigating/Presenting Officer user roles; public pages mention appointment of Inquiry/Presenting Officers only in partial description.",
+    "evidence_status": "role_families_published_appointment_workflow_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "Competent Disciplinary Authority"
+    ],
+    "acceptance_criteria": [
+      "Appointment orders, role separation, conflicts and replacement history are validated."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-09",
+    "control_name": "Hearing schedule and proceedings record",
+    "legal_basis": "CCA Rules 1966 Rule 14; Rule 30A",
+    "statutory_requirement": "Record hearing dates, proceedings and permitted attendance through the departmental portal.",
+    "existing_portal_evidence": "Portal public About page says Inquiry Officer stores hearing dates and related enquiry documents/orders.",
+    "evidence_status": "portal_function_published_details_and_completeness_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "Inquiry Authority"
+    ],
+    "acceptance_criteria": [
+      "Hearing notice, attendance, adjournment, minutes, submissions and authorised review steps are evidenced and retained."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-10",
+    "control_name": "Video-conference appearance permission",
+    "legal_basis": "CCA Rules 1966 Rule 14(7) proviso",
+    "statutory_requirement": "Inquiring Authority may permit the Government servant to appear by video conference.",
+    "existing_portal_evidence": "Gazette adds discretionary permission; portal's technical and decision-record support is not published.",
+    "evidence_status": "statutory_permission_published_portal_support_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-CCA-RULE14-7-VC-2026-03-09"
+    ],
+    "source_ids": [
+      "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09"
+    ],
+    "accountable_role_hypothesis": [
+      "Inquiring Authority"
+    ],
+    "acceptance_criteria": [
+      "Permission/denial is a human authority decision with reason, session record and procedural safeguards as required by applicable rules."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-11",
+    "control_name": "Witness and evidence record",
+    "legal_basis": "CCA Rules 1966 Rule 14; Rule 30A",
+    "statutory_requirement": "Record witness, document and evidence submissions within the lawful inquiry record.",
+    "existing_portal_evidence": "Portal public About page describes storage of hearing dates, witnesses and submitted evidence.",
+    "evidence_status": "portal_function_published_sensitive_content_access_and_retention_unverified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "Inquiry Authority / authorised record custodian"
+    ],
+    "acceptance_criteria": [
+      "Access, chain-of-custody, admissibility decision, versioning, retention, confidentiality and legal holds are owner-confirmed."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-12",
+    "control_name": "Inquiry report and findings",
+    "legal_basis": "CCA Rules 1966 Rule 14",
+    "statutory_requirement": "Capture inquiry report and findings in a controlled official record.",
+    "existing_portal_evidence": "Public About page describes inquiry-related orders but does not fully describe report authoring, submission or acceptance workflow.",
+    "evidence_status": "partial_public_description_report_workflow_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "Inquiry Authority"
+    ],
+    "acceptance_criteria": [
+      "Report creation, submission, correction, receipt, acceptance and immutable record custody are documented."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-13",
+    "control_name": "Disciplinary decision and final order",
+    "legal_basis": "CCA Rules 1966 Rules 14-16; Rule 30A",
+    "statutory_requirement": "Record the competent authority's decision and final order; keep decision strictly human.",
+    "existing_portal_evidence": "Portal says Disciplinary Authority uploads official departmental inquiry orders and decisions.",
+    "evidence_status": "portal_function_published_authority_and_complete_stage_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "Competent Disciplinary Authority"
+    ],
+    "acceptance_criteria": [
+      "Only authorised officer makes decision/signs order; system records human identity, approval and version. AI may not recommend or issue penalty decisions."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-14",
+    "control_name": "Service of final order",
+    "legal_basis": "CCA Rules 1966 substituted Rule 30",
+    "statutory_requirement": "Serve final order using one of the prescribed service modes and preserve proof.",
+    "existing_portal_evidence": "Legal alternatives are published; final-order dispatch/proof capabilities not verified.",
+    "evidence_status": "statutory_service_modes_published_workflow_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-CCA-RULE30-SERVICE-2026-03-09"
+    ],
+    "source_ids": [
+      "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09"
+    ],
+    "accountable_role_hypothesis": [
+      "Competent Disciplinary Authority / departmental service office"
+    ],
+    "acceptance_criteria": [
+      "Mode, dispatch, service evidence, official email identity and record linkage are verified."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-15",
+    "control_name": "Appeal, review and representation",
+    "legal_basis": "CCA Rules 1966 applicable appeal/review provisions",
+    "statutory_requirement": "Capture appeal/review/representation and link it to the original order as required by applicable rules.",
+    "existing_portal_evidence": "No public portal evidence reviewed for complete appeal/review workflow.",
+    "evidence_status": "no_public_evidence_retrieved",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [],
+    "source_ids": [],
+    "accountable_role_hypothesis": [
+      "Competent appellate/review authority"
+    ],
+    "acceptance_criteria": [
+      "Applicable rule timelines, authority, stay, records and review outcomes are mapped; no automated legal outcome."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-16",
+    "control_name": "Case status and stage ageing",
+    "legal_basis": "Rule 30A procedural portal; Department Enquiry System About page",
+    "statutory_requirement": "Monitor case status and pending cases with stage-based ageing.",
+    "existing_portal_evidence": "Portal About page describes pending-case and updated-status monitoring; no current dashboard metrics or verified usage available.",
+    "evidence_status": "portal_function_published_live_data_and_metrics_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "Department Admin / authorised Nodal Officer"
+    ],
+    "acceptance_criteria": [
+      "Owner-authorised aggregate volumes and stage age bands have numerator, denominator, period and definition; no case-level data published."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-17",
+    "control_name": "Audit trail and record retention / legal hold",
+    "legal_basis": "Rule 30A and applicable records/disciplinary rules",
+    "statutory_requirement": "Maintain official electronic record, service events, access trail and retention/hold controls.",
+    "existing_portal_evidence": "No public evidence reviewed for retention, legal holds, immutable audit logs or archive design.",
+    "evidence_status": "no_public_evidence_retrieved",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [],
+    "source_ids": [],
+    "accountable_role_hypothesis": [
+      "Department record custodian / IT system owner"
+    ],
+    "acceptance_criteria": [
+      "Approved retention schedule, legal-hold, immutable audit and archival controls are validated."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-18",
+    "control_name": "Role-based access and data governance",
+    "legal_basis": "Rule 30A; applicable service, evidence and confidentiality rules",
+    "statutory_requirement": "Restrict disciplinary case content to authorised role and purpose; prevent unauthorised disclosure.",
+    "existing_portal_evidence": "Portal documents role labels and restricted workflow but public technical security controls are not disclosed.",
+    "evidence_status": "role_design_published_security_controls_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "Department Admin, system operator and data controller"
+    ],
+    "acceptance_criteria": [
+      "Least privilege, separation of duties, access review, encryption, incident response, retention and audit are owner-confirmed; no sensitive case data copied into Observatory."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-19",
+    "control_name": "Department / office role onboarding coverage",
+    "legal_basis": "CCA Rule 30A; Department Enquiry onboarding manual",
+    "statutory_requirement": "Establish designated Admin/Nodal/Disciplinary roles for each covered department/office.",
+    "existing_portal_evidence": "Manual gives one Admin and one Nodal per department; public roster has 52 rows, 40 awaited, 11 non-placeholder populated and one Test placeholder.",
+    "evidence_status": "manual_and_roster_evidence_only_current_authorisation_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
+      "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
+      "SRC-MP-DE-NODAL-ROSTER-2026-12-24"
+    ],
+    "accountable_role_hypothesis": [
+      "GAD Department Admin / departmental administrative owner"
+    ],
+    "acceptance_criteria": [
+      "Reconcile current covered department/class list and appointed roles as a dated, owner-authorised aggregate; exclude test placeholder."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-20",
+    "control_name": "End-to-end electronic procedural completeness",
+    "legal_basis": "CCA Rules 1966 Rule 30A",
+    "statutory_requirement": "Confirm all procedures for the covered department/class are conducted electronically through the designated departmental portal.",
+    "existing_portal_evidence": "Current portal publicly describes several steps, but end-to-end completeness, off-system steps and covered classes are not demonstrated.",
+    "evidence_status": "statutory_rule_published_partial_portal_scope_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09",
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
+    ],
+    "accountable_role_hypothesis": [
+      "GAD, covered departments, competent authorities and system owner"
+    ],
+    "acceptance_criteria": [
+      "Owner validates each required stage, lawful exceptions, portal designation, audit and official record; do not claim compliance from portal presence alone."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "All decisions on charges, evidence, findings, penalties, notices, appointments, hearing permission and final orders remain with the competent human authorities. AI may not issue, approve, sign, serve, recommend penalty or adjudicate.",
+    "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  }
+]

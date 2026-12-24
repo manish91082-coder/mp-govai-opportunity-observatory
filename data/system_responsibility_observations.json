@@ -407,7 +407,7 @@
         "named_as_published": [
           "One Ministry-level Department Admin per department; the 2024 manual says one Ministry-level Nodal Officer per department."
         ],
-        "note": "Public roster currently shows a number of appointment-awaited rows, but its page has no last-updated date. Actual current appointments and legal delegation remain unverified."
+        "note": "Public roster currently shows appointment-awaited rows, but no last-updated date. Actual current appointments and legal delegation remain unverified."
       },
       "process_owner": {
         "status": "role_topology_and_delegation_mechanics_published_not_authority_verified",
@@ -434,7 +434,7 @@
         "named_as_published": [
           "CoE, MPSeDC (manual cover); portal says MPSeDC team supports Department Admin account onboarding."
         ],
-        "note": "A current implementation contract or department-wise rollout responsibility is not published."
+        "note": "Current implementation contract or department-wise rollout responsibility is not published."
       },
       "hosting_and_operations": {
         "status": "public_path_observed_host_operator_unpublished",
@@ -474,13 +474,16 @@
     ],
     "owner_identity_verified": false,
     "current_dec_2026_assignment_verified": false,
-    "notes": "Publicly described internal disciplinary-enquiry tool. No case IDs, charges, witness/evidence, personnel or orders collected. Same hrms.mp.gov.in domain is not proof of shared eHRMS application. Gazette No.62 dated 09 Mar 2026 adds Rule 30A, creating an electronic departmental-portal mandate for the covered department/class. The public DE portal is a plausible existing implementation, but no evidence yet maps all covered groups or proves all stages occur electronically. Its 2024 onboarding manual describes one Admin/Nodal per department and one or more DAs; roster is 52 rows with 40 awaiting, 11 non-placeholder entries and one Test placeholder, with no last-updated date. No legal non-compliance finding is made.",
+    "notes": "Publicly described internal disciplinary-enquiry tool. No case IDs, charges, witness/evidence, personnel or orders collected. Same hrms.mp.gov.in domain is not proof of shared eHRMS application. Gazette No.62 dated 09 Mar 2026 adds Rule 30A, creating an electronic departmental-portal mandate for the covered department/class. The public DE portal is a plausible existing implementation, but no evidence yet maps all covered groups or proves all stages occur electronically. Its 2024 onboarding manual describes one Admin/Nodal per department and one or more DAs; roster is 52 rows with 40 awaiting, 11 non-placeholder entries and one Test placeholder, with no last-updated date. No legal non-compliance finding is made. Gazette No.62 dated 09 Mar 2026 adds Rule 30A for the covered department/class. The public portal is a candidate implementation, but no evidence yet maps all covered groups or proves all stages occur electronically. Its 2024 onboarding manual describes one Admin/Nodal per department and one or more DAs; roster is 52 rows with 40 awaited, 11 non-placeholder entries and one Test placeholder, with no last-updated date. No legal non-compliance finding is made.",
     "next_validation_actions": [
       "Confirm product ID and whether companion app or separate application from eHRMS.",
       "Retrieve applicable GAD/service disciplinary orders and competent authorities.",
       "Verify deployment, controller, operator, audit, retention and legal-hold requirements using role/aggregate evidence.",
       "Validate Rule 30A covered department/class and portal designation; prove end-to-end electronic stages, Rule 30 service modes and Rule 14(7) VC permission controls.",
       "Obtain dated department-role onboarding status and current, non-test Nodal/Disciplinary Authority assignment counts; no names/emails.",
+      "Obtain current portal operator/host, data controller, official case-file record custodian, retention/legal-hold and audit controls.",
+      "Validate Rule 30A covered department/class and portal designation; prove end-to-end electronic stages, Rule 30 service modes and Rule 14(7) VC permission controls.",
+      "Obtain dated department-role onboarding status and current non-test Nodal/Disciplinary Authority assignment counts; no names/emails.",
       "Obtain current portal operator/host, data controller, official case-file record custodian, retention/legal-hold and audit controls."
     ]
   },

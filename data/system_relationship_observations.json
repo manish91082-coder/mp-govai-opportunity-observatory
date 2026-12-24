@@ -280,39 +280,5 @@
     ],
     "evidence_grade": "V1",
     "reviewed_at": "2026-12-24"
-  },
-  {
-    "relationship_id": "SYSREL-CCA-RULE30A-DEPARTMENT-ENQUIRY-PORTAL-COMPLIANCE-2026-12",
-    "system_a_id": "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024",
-    "system_b_id": "SYSOBS-MP-EHRMS-2022",
-    "relationship_type": "statutory_rule_30A_requires_departmental_portal_for_covered_department_or_class; existing_department_enquiry_portal_is_candidate_implementation",
-    "relationship_status": "integration_and_boundary_not_published",
-    "evidence_basis": "Gazette No.62 dated 09 Mar 2026 inserts Rule 30A requiring all departmental inquiry/disciplinary procedures for Government employees of a particular department/class to be conducted electronically through a departmental portal. The publicly described Department Enquiry System already documents case entry, hearing records, evidence, orders and department-admin/nodal/disciplinary-authority roles. The rule does not name this portal or enumerate covered departments/classes, and no source establishes end-to-end electronic process coverage or current portal deployment per class. eHRMS shares the hrms.mp.gov.in domain but its product/data relationship to the DE Portal remains unresolved.",
-    "overlap_scope": "Legal scope, departmental portal designation, application identity, employee identity, role onboarding, initiation/charge, replies, inquiry, hearing, evidence, reports, decisions/orders, service, record retention and audit.",
-    "no_duplicate_build_rule": "Do not procure or build a replacement disciplinary-enquiry portal or parallel case-management system. First establish the Rule 30A covered department/classes, formally designated portal, completeness of current Department Enquiry System, and any eHRMS identity/interface boundary. Only owner-confirmed material shortfalls may proceed to a no-duplicate redesign assessment.",
-    "unresolved_items": [
-      "Which departments/classes are covered by Rule 30A and under what designation/order",
-      "Whether the existing Department Enquiry System is the portal designated for each covered department/class",
-      "Which stages are electronically completed today versus merely documented/uploaded",
-      "Whether eHRMS and DE Portal share SSO, employee master, case reference, data store, audit or interfaces",
-      "Current department/office onboarding and valid Nodal/Disciplinary Authority assignments",
-      "Rule 30 service modes, proof-of-service and official-email controls",
-      "Rule 14(7) video-conference permission, identity, hearing, recording/minutes and exception controls",
-      "Data controller, official records custodian, retention, legal hold, appeal/review and audit controls"
-    ],
-    "source_ids": [
-      "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
-      "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
-      "SRC-MP-DE-NODAL-ROSTER-2026-12-24",
-      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024"
-    ],
-    "claim_ids": [
-      "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09",
-      "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
-      "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24",
-      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
-    ],
-    "evidence_grade": "V1",
-    "reviewed_at": "2026-12-24"
   }
 ]
