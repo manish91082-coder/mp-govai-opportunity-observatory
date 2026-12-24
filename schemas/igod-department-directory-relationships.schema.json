@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD department directory relationship",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "relationship_id",
+      "parent_entity_candidate_id",
+      "parent_igod_organization_id",
+      "parent_display_name",
+      "child_membership_id",
+      "child_display_name",
+      "child_category_code",
+      "child_category_label",
+      "child_igod_category_url",
+      "relationship_type",
+      "evidence_source_ids",
+      "evidence_claim_ids",
+      "verification_status",
+      "relationship_scope",
+      "administrative_parentage_verified",
+      "legal_parentage_verified",
+      "ownership_verified",
+      "legal_personhood_verified",
+      "effective_from",
+      "relationship_status",
+      "notes"
+    ],
+    "properties": {
+      "relationship_id": {
+        "type": "string"
+      },
+      "parent_entity_candidate_id": {
+        "type": "string"
+      },
+      "parent_igod_organization_id": {
+        "type": "string"
+      },
+      "parent_display_name": {
+        "type": "string"
+      },
+      "child_membership_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "child_display_name": {
+        "type": "string"
+      },
+      "child_category_code": {
+        "enum": [
+          "boards",
+          "schemes",
+          "others",
+          "directorates",
+          "attached",
+          "commissions",
+          "statutory",
+          "psus",
+          "academies"
+        ]
+      },
+      "child_category_label": {
+        "type": "string"
+      },
+      "child_igod_category_url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "relationship_type": {
+        "const": "directory_listed_under_department"
+      },
+      "evidence_source_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_claim_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "source_detail_page_url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "verification_status": {
+        "type": "string"
+      },
+      "relationship_scope": {
+        "const": "igod_directory_taxonomy_only"
+      },
+      "administrative_parentage_verified": {
+        "const": false
+      },
+      "legal_parentage_verified": {
+        "const": false
+      },
+      "ownership_verified": {
+        "const": false
+      },
+      "legal_personhood_verified": {
+        "const": false
+      },
+      "effective_from": {
+        "type": "null"
+      },
+      "relationship_status": {
+        "type": "string"
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
