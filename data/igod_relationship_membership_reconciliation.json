@@ -970,5 +970,17 @@
     "legal_entity_identity_inferred": false,
     "automatic_merge": false,
     "notes": "Existing raw membership ID reused from the relationship record. This does not certify legal identity or parentage."
+  },
+  {
+    "reconciliation_id": "IGOD-MATCH-IGOD-REL-799-OTHERS-001",
+    "relationship_id": "IGOD-REL-799-OTHERS-001",
+    "child_display_name": "M.P. Biotechnology Council, Bhopal, Madhya Pradesh",
+    "linked_membership_id": "IGOD-MP-OTHERS-018",
+    "candidate_membership_id": null,
+    "match_basis": "existing_relationship_membership_id",
+    "resolution_status": "exact_membership_link_reused",
+    "legal_entity_identity_inferred": false,
+    "automatic_merge": false,
+    "notes": "Existing raw Others membership ID reused. The child membership is matched by exact display name; this does not establish legal identity or parentage."
   }
 ]
