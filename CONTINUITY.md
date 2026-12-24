@@ -1570,3 +1570,12 @@ Expand the profile/child-list method to the remaining departments where stable I
 - e-Uparjan's official page documents a six-stage farmer/MSP procurement chain, including Aadhaar-linked bank payment. Treat as a public-service dependency; no personal/Aadhaar/bank data collection.
 - Forest Safari booking portal exposes citizen booking and 2026-27 rulebook information. Keep outside internal workforce automation scope; Department Login link alone is not employee workflow evidence.
 - Four official sources/claims added. None creates a verified opportunity.
+
+
+## e-Mandi process discovery and owner-validation preparation — 24 December 2026
+
+- Added four historical process hypotheses from the official Secretary User Manual: employee account lifecycle, RO/challan entry and verification/cancellation, trader account/licence administration, and daily operational/payment-sheet records.
+- All four are marked historical-process-only. Current production state, active employee usage, current SOP, volume, integration, and workflow gaps remain unknown. No automation is approved.
+- Added a P1 e-Mandi owner-validation queue item and a detailed draft template at `docs/EMANDI_SYSTEM_OWNER_VALIDATION_TEMPLATE.md`.
+- The request remains `draft_not_sent`, external contact `not_contacted`, `approved_to_send=false`. No government communication has been sent.
+- The manual contains sample personal fields in screenshots; the Observatory stores task/role summaries only and excludes employee/trader/farmer identifiers, mobile numbers, addresses, device IDs, credentials and transaction values.
