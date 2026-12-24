@@ -129,3 +129,12 @@ The 75 department-directory relationship rows were compared against the 136 raw 
 - Seven child labels have no exact or controlled trailing-state-suffix match and remain detail-only.
 
 The separate `data/igod_relationship_membership_reconciliation.json` file covers every relationship exactly once. It explicitly prohibits automatic merge and legal-identity inference. No new global membership rows are created from this pass.
+
+
+## Digital service and platform discovery leads — 24 December 2026
+
+Fourteen named directory entries contain portal, registry, online-service, digital repository, payment, monitoring or platform language. They are recorded in `data/igod_digital_service_candidates.json` for anti-duplication research:
+
+State Scholarship Portal; Panchayat Darpan 2.0; e-Mandi Portal; Madhya Pradesh Farmer Registry; e-Uparjan; Safari Reservation Portal; Digital Repository of Acts and Rules; PARAKH; Citizen Engagement and Resolution Platform; Jal Samagra; Samagra Portal; e-Challan Payment; MP Public Prosecution Portal; and Chayan Portal.
+
+These are name-based leads only. Audience, internal workforce use, owner, current deployment and capabilities are not verified. Exact-name comparison against the current seven digital-system observations and eight coverage observations found no matches. This does not prove functional non-overlap. The candidates remain a dependency/anti-duplication inventory only and are not verified automation opportunities.
