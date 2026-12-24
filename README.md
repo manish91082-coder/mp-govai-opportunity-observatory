@@ -10,6 +10,22 @@ https://github.com/manish91082-coder/mp-govai-opportunity-observatory
 
 Update tracked files in place. Do not create recurring ZIP exports or duplicate ChatGPT Library project files. ChatGPT Memory is not project-file storage.
 
+
+## Recovered product goal — two intelligence engines
+
+The Observatory has two primary engines: (1) operational automation opportunity discovery across all eligible MP Government departments, offices and state-controlled/public institutions; and (2) daily public IT/AI/automation/technology tender intelligence by issuing department and organisation. An interactive, evidence-grounded AI workbench connects both engines to a source-linked Concept Note / Mini-DPR Studio.
+
+Canonical detailed specifications:
+- [Product and delivery documentation](docs/README.md)
+- [Product Charter](docs/PRODUCT_CHARTER.md)
+- [Operational Automation Intelligence](docs/OPERATIONAL_AUTOMATION_INTELLIGENCE.md)
+- [Technology Tender Intelligence](docs/TECHNOLOGY_TENDER_INTELLIGENCE.md)
+- [AI Workbench and Dashboard](docs/AI_WORKBENCH_AND_DASHBOARD.md)
+- [Mini-DPR Studio](docs/MINI_DPR_STUDIO.md)
+- [Continuity Audit, 24 Dec 2026](docs/CONTINUITY_AUDIT_2026-12-24.md)
+
+Current reality: static dashboard and research datasets exist; the tender data base and confirmed opportunity data base are empty; source monitoring is not enabled; no AI provider, RAG copilot, functioning DPR generator or verified live deployment is connected. See the continuity audit before making implementation or deployment claims.
+
 ## Public MVP scope
 Research internal government operations and employee-support opportunities using public or expressly approved non-sensitive evidence. No employee PII, confidential government data, credentials, private contracts, production government integrations, official approvals, signatures, payments or tender submissions. Citizen-facing services are excluded from this phase.
 
@@ -41,7 +57,7 @@ Static HTML/CSS/JavaScript and versioned JSON. Cloudflare Pages is the static-ho
 This repository is Public. Commit only code and public, non-sensitive research. Never commit secrets, credentials, personal employee data, restricted documents or unpublished government contracts.
 
 ## Current status
-Phase 1 directory reconciliation is underway. The authoritative statewide master department count remains null until current GAD Rules/Schedule and all relevant reorganization orders are reconciled.
+Phase 1 Master Government Entity Registry reconciliation is underway. Latest verified main commit at 24 Dec 2026 is 7b783ab7236ad4fd045871795077ada2becdc5be; GitHub Actions Run #105 passed 105 structural tests. The authoritative statewide master department count remains null until current GAD Rules/Schedule and relevant reorganisation orders are reconciled. Tender monitoring and AI runtime are specified but not yet live.
 
 
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026

@@ -3,7 +3,7 @@
 Canonical repository: https://github.com/manish91082-coder/mp-govai-opportunity-observatory  
 Branch: main · Visibility: Public  
 Stage: Phase 1 — Master Government Entity Registry reconciliation  
-Last updated: 23 December 2026
+Last updated: 24 December 2026
 
 ## Mission
 Build an evidence-led, continuously updated research observatory for Madhya Pradesh government internal administrative operations. Map departments/public institutions; verify existing systems and role-family processes; discover feasible process/workflow/automation/analytics/AI opportunities; monitor public procurement; generate source-linked concept notes and Mini-DPR drafts.
@@ -1103,3 +1103,31 @@ Additional NIC timeline distinction:
 - July 2025 NIC profile, printed p.41, describes e-VidhanSabha as implemented and reports 54 departments onboarded.
 
 These dated labels and statuses are stored separately in SYSOBS-EVIDHAN-SABHA-2025 history. Do not equate 56 intended department officials with 54 onboarded departments or assume March NeVA and July e-VidhanSabha are the same exact product/module without technical mapping. Current Dec 2026 usage, module identity and PA Department adoption remain unverified.
+
+
+
+## Recovered product goal and dual-engine scope — 24 December 2026
+
+The complete target is recorded in docs/PRODUCT_CHARTER.md. The Observatory has two primary intelligence engines and one decision layer:
+1. Operational Automation Opportunity Intelligence across all eligible MP Government departments, HODs, offices, field formations and state-controlled/public institutions, at process/task level.
+2. Technology Tender Intelligence for public IT, AI, automation, software, digital and technology-bearing procurement, daily and entity-wise.
+3. Interactive AI Workbench and Mini-DPR Studio connecting entities, processes, systems, tenders, evidence and proposal drafts.
+
+The project must not drift into only Gazette research, only a static tender list, only a generic AI chatbot, or a government production employee assistant. Detailed requirements live in docs/OPERATIONAL_AUTOMATION_INTELLIGENCE.md, docs/TECHNOLOGY_TENDER_INTELLIGENCE.md, docs/AI_WORKBENCH_AND_DASHBOARD.md and docs/MINI_DPR_STUDIO.md.
+
+## Verified implementation checkpoint — 24 December 2026
+
+- Verified HEAD: 7b783ab7236ad4fd045871795077ada2becdc5be.
+- GitHub Actions Run #105: SUCCESS; data validation passed, 105 structural tests passed and both JavaScript syntax checks passed.
+- Source registry: 103 records, 0 enabled.
+- Canonical tender dataset: empty (0 records).
+- Confirmed opportunity dataset: empty (0 records); discovery hypotheses remain separate.
+- Current dashboard: static HTML/JS/JSON with Executive Overview, Entities, Tenders, Opportunities, Evidence and gated Mini-DPR/Concept Note Studio.
+- No AI provider, RAG copilot, tender lifecycle crawler, working AI DPR generator, Cloudflare Pages deployment or government integration is verified.
+- Main branch is not protected at this audit.
+
+The user asked for both original chat threads to be read from start to finish. Their complete raw transcript/export files were not present in the Library search results available for this audit. Available v0.1/v0.2–v0.5 continuity documents, recent context, screenshots and live repository were reconciled; do not claim a verbatim full-transcript audit.
+
+## Canonical product specification
+
+See docs/README.md for the document index. GitHub remains the only canonical working location. Keep all future updates in this repository and preserve dated history.

@@ -1,3 +1,10 @@
+## 4.4 — 24 December 2026
+- Recovered and formalised the complete product intent as two intelligence engines: operational automation opportunity discovery and daily MP technology tender intelligence, connected by an AI workbench and Mini-DPR Studio.
+- Added canonical product and delivery specifications under docs/.
+- Added a continuity audit distinguishing available Library continuity artifacts from unavailable raw full-thread transcripts.
+- Recorded current implementation limitations: 103 sources registered / 0 enabled, tender base dataset empty, confirmed opportunity base dataset empty, no AI provider/RAG copilot, no working AI DPR generator and no verified hosted deployment.
+- Added a dependency-aware next execution sequence while preserving Phase 1 entity registry reconciliation.
+
 ## 4.3 — 24 December 2026
 - Added CAG Parliamentary Affairs four-row audit-unit dataset, schema/validator and dashboard; all four rows are candidates only, with legal parentage and internal reporting lines unverified.
 - Added regression tests preserving the exact DDO identifiers and prohibiting promotion of audit-unit grouping to a legal organogram.

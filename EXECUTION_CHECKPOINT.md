@@ -1,4 +1,4 @@
-# Execution Checkpoint — 23 December 2026
+# Execution Checkpoint — 24 December 2026 (continuity-aligned)
 
 ## Canonical repository
 - https://github.com/manish91082-coder/mp-govai-opportunity-observatory
@@ -426,3 +426,30 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - NIC March 2025 profile p.9: eVidhan app audience stated as all Legislative Members and all 56 Department Officials; not active users or 56 departments onboarded.
 - NIC July 2025 profile p.41: e-VidhanSabha implemented; 54 departments onboarded reported.
 - March/July project names/status/audience retained separately; no 56-vs-54 reconciliation. Current Dec 2026 operation and module identity remain unverified.
+
+
+
+## Product-goal continuity and latest verified head — 24 Dec 2026
+
+- Canonical product goal: two intelligence engines (operational automation opportunity discovery + daily technology tender intelligence) with an interactive AI workbench and source-linked Mini-DPR Studio. See docs/PRODUCT_CHARTER.md.
+- Raw full transcript/export files for “MP Govt Automation 1” and “MP Govt Automation 2” were not located in the available Library search. Available continuity documents and screenshots were reconciled with live GitHub. Do not claim verbatim transcript review.
+- Current main HEAD: 7b783ab7236ad4fd045871795077ada2becdc5be.
+- Current accepted CI: Run #105 SUCCESS; 105 tests, data validator and JavaScript syntax checks passed.
+- 103 source records registered; zero enabled.
+- Tender base dataset has zero records; confirmed opportunities base dataset has zero records. Hypotheses are separate and remain discovery-only.
+- Static dashboard views exist; AI copilot/RAG, tender lifecycle crawler and functioning AI Mini-DPR generator are not yet implemented.
+- No live Pages deployment, AI provider connection or government integration is verified.
+- Main branch is unprotected; deployment and branch-protection work require their own verified setup and governance review.
+
+### Exact next execution sequence
+
+1. Keep Phase 1 master government entity reconciliation active.
+2. Align tender, process, system, entity and evidence schemas and foreign-key/reference checks.
+3. Establish the public technology tender source allowlist and source-specific terms/robots review; keep every unreviewed source disabled.
+4. Build tender discovery/extraction as candidate records with source spans, version history and official status rechecks.
+5. Expand operational process discovery and existing-system crosswalks by department/entity.
+6. Implement the evidence-grounded AI analyst and human review queue using a server-side/provider-neutral integration; public data only.
+7. Connect validated records to the dashboard and implement the Mini-DPR Studio with explicit unknowns and Draft for review status.
+8. Validate each delivery through automated tests and update the repository checkpoint with the exact commit/run.
+
+No source monitoring or external integration is enabled by this documentation update.

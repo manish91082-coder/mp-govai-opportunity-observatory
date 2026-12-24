@@ -1,0 +1,27 @@
+# Product and Delivery Documentation
+
+This directory contains the canonical product specification for the MP GovAI Opportunity Observatory. The GitHub repository remains the single source of truth.
+
+## Read in this order
+
+1. [Product Charter](PRODUCT_CHARTER.md) — mission, scope, users, two intelligence engines and non-negotiable boundaries.
+2. [Operational Automation Intelligence](OPERATIONAL_AUTOMATION_INTELLIGENCE.md) — how the Observatory discovers, validates and prioritises back-office automation opportunities across the MP Government institutional universe.
+3. [Technology Tender Intelligence](TECHNOLOGY_TENDER_INTELLIGENCE.md) — daily, department/entity-wise discovery and verification of IT, AI, automation and technology procurement.
+4. [AI Workbench and Interactive Dashboard](AI_WORKBENCH_AND_DASHBOARD.md) — dashboard experience, AI-assisted workflow, agents, evidence-grounded chat and technical integration boundaries.
+5. [Mini-DPR Studio](MINI_DPR_STUDIO.md) — concept-note and Mini-DPR generation requirements and quality gates.
+6. [Continuity Audit — 24 December 2026](CONTINUITY_AUDIT_2026-12-24.md) — recovered intent, actual implementation status, limitations and exact handoff point.
+
+## Canonical project files
+
+- [README](../README.md)
+- [CONTINUITY](../CONTINUITY.md)
+- [EXECUTION_CHECKPOINT](../EXECUTION_CHECKPOINT.md)
+- [PROJECT_PLAN](../PROJECT_PLAN.md)
+- [CHANGELOG](../CHANGELOG.md)
+- [Architecture decision record](../ARCHITECTURE.md)
+- [Source policy](../SOURCE_POLICY.md)
+- [Security policy](../SECURITY.md)
+
+## Authority and change control
+
+These documents express the recovered product intent and approved research-prototype scope. They do not certify that every described feature has already been implemented. Implementation state must always be read from the latest Git commit, data records, tests, workflow runs and verified deployment state. When a requirement changes, update the relevant specification and CHANGELOG in the same logical change. Do not silently alter project scope.

@@ -367,3 +367,36 @@ The first-page Schedule subjects have now been transcribed from page images:
 - No.317 (18 Nov 2024): Bhopal Gas Tragedy Relief and Rehabilitation Department, three policy subjects.
 
 The Schedule rows are provisional page-level evidence only. Retrieve full original Government Press files, continuation pages, complete Schedule sections and commencement clauses before legal consolidation. Current workflows, branch owners, schemes, eOffice systems and performance must be researched separately. The 2024 Animal Husbandry and Dairy heading is not replaced in the master by the reported 2026 cabinet name until the signed 2026 notification is found.
+
+
+
+## Product-goal clarification and parallel intelligence engines — 24 December 2026
+
+The complete product charter and functional specifications are in docs/README.md.
+
+The project is not only a department registry. It has two parallel intelligence engines sharing the same entity/evidence backbone:
+- Operational Automation Intelligence: map day-to-day and periodic internal processes across eligible departments, HODs, offices, corporations, nigams, boards, PSUs, authorities, commissions, missions and societies; record current systems; validate gaps; compare process and technology options.
+- Technology Tender Intelligence: daily best-effort public discovery of IT, AI, automation, software and technology-bearing procurement; issuer resolution; official status/corrigenda verification; entity-wise digest and cross-links.
+
+The interactive AI workbench and Mini-DPR Studio are decision/output layers, not independent sources of truth. AI must be evidence-grounded, schema-constrained and human-reviewed.
+
+### Parallel sequencing
+
+A. Continue Phase 1 entity registry reconciliation as the institutional backbone.
+
+B. In parallel, finalise tender source permissions, source registry, technology taxonomy, tender lifecycle and issuer/entity links. Source activation remains blocked until source-specific terms/robots review.
+
+C. Expand operational process discovery from entity-level hypotheses into task-level process records and existing-system crosswalks. Do not promote candidate use cases to validated gaps without process-owner evidence.
+
+D. Design and implement the AI analyst, review queue and DPR composer only behind a safe server-side/provider-neutral boundary. No browser-embedded secrets or confidential government data in the public research service.
+
+E. Connect the dashboard to real validated records. Do not use fabricated records to make the UI appear populated.
+
+### Additional acceptance gates
+
+- Tender lifecycle and status must be rechecked against the official detail page and latest corrigendum.
+- Every tender/opportunity links to canonical entity IDs and evidence.
+- AI extraction preserves source spans and cannot publish facts directly.
+- A generated Mini-DPR marks every unknown and labels the output Draft for review.
+- Daily digests report checked, skipped, failed and stale sources, not only discoveries.
+- No AI model integration is called complete until grounding, schema, security, privacy, accessibility and failure-mode tests pass.
