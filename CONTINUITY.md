@@ -1473,3 +1473,17 @@ Manually review the historical Revenue Commissioner / CLRM 2025 identity timelin
 - GitHub Actions run #172: **SUCCESS** — dataset validator passed with 109 registered sources; **160 unit/structure tests passed**; `assets/js/app.js` and `assets/js/data.js` passed Node syntax checks.
 - The preceding run #171 had surfaced stale hard-coded baseline assertions (135 memberships / 6 commissions). Updated validator and test expectations to the 136-row / 7-result observed snapshot; run #172 passed.
 - Current working focus remains Phase 1 entity registry reconciliation. No legal master department count is asserted and no procurement/Gazette source has been enabled.
+
+
+## IGOD department-detail relationship pilot — 24 December 2026
+
+- Discovered and manually inspected the department detail page for Panchayat and Rural Development Department, IGOD organization ID 10113.
+- The profile displays three child categories: Boards / Undertakings (1), Schemes / Programmes / Missions / Applications (2), and Others (1).
+- Linked child pages name four directory entries: Madhya Pradesh Rural Road Development Authority; Madhya Pradesh Rajya Aajeevika Forum; Panchayat Darpan 2.0; and Swachh Bharat Mission (Gramin).
+- Added `data/igod_department_detail_observations.json` and four edges in `data/igod_department_directory_relationships.json`. Reused three known raw-membership IDs; kept the not-yet-captured Swachh Bharat Mission row as a detail-page child with null global membership ID.
+- All edges are `directory_listed_under_department`, with legal parentage, administrative control, ownership and legal personhood unverified. No entity promotion or merge.
+- Added source/claim, JSON Schemas, validator controls, tests and methodology note `docs/IGOD_DEPARTMENT_PARENTAGE_RESEARCH_2026-12-24.md`.
+- The profile page and its child lists show Last Updated: 24 Dec 2026. Access stays manual-review-only; no unattended collection permission inferred.
+
+### Next execution point
+Expand the profile/child-list method to the remaining departments where stable IGOD detail URLs are found. Build a department profile coverage ledger and keep unresolved rows explicit. For each child edge, preserve the source category and child page; verify legal parentage through primary GAD/statutory/annual-report records separately.
