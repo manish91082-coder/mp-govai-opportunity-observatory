@@ -287,7 +287,7 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(ehrms['employee_workflow_usage'], 'not_verified')
         self.assertEqual(sparrow['public_description_last_updated'], '2026-12-04')
         self.assertEqual([x['reported_department_count'] for x in sparrow['reported_coverage_snapshots']], [10, 26])
-        self.assertIn('uncorrected', sparrow['reported_coverage_snapshots'][1]['status'])
+        self.assertIn('Uncorrected', sparrow['reported_coverage_snapshots'][1]['status'])
         self.assertEqual(sparrow['reported_coverage_snapshots'][0]['metric_cutoff'], 'not_stated')
         self.assertEqual(sparrow['employee_workflow_usage'], 'not_verified')
         self.assertEqual(sparrow['department_integrations'], 'not_verified')
@@ -297,7 +297,7 @@ class StructureTests(unittest.TestCase):
         sarthak = rows['SYSOBS-MP-SARTHAK-ATTENDANCE-2026']
         mandi = rows['SYSOBS-MP-MANDIBOARD-UPASTHITI-2024']
         ehrms = rows['SYSOBS-MP-EHRMS-2022']
-        self.assertIn('API capability', sarthak['notes'])
+        self.assertIn('API compatibility', sarthak['notes'])
         self.assertEqual(sarthak['employee_workflow_usage'], 'not_verified')
         self.assertEqual(sarthak['department_integrations'], 'not_verified')
         self.assertTrue(any('Attendance Configuration' in x for x in ehrms['publicly_described_capabilities']))
