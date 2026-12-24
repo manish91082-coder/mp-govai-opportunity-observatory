@@ -719,3 +719,16 @@ Next: authorised human review/routing of the request, while continuing Phase 1 l
 - `registry_reconciliation.status=OPEN_NOT_RECONCILED`; `authoritative_master_department_count=null`; full current consolidated Schedule remains pending.
 
 Next: retrieve/checksum original Government Press PDFs, verify commencement, obtain the complete current consolidated GAD Schedule, and resolve the two unmatched labels plus Personnel unit through primary orders. In parallel continue public entity parentage and procurement-source permission research.
+
+
+## Accepted Phase 1 department registry crosswalk — 24 Dec 2026
+
+- Data commit: `f974cca564f70b5127ee366b600574ceaea809a3`; documentation clarification commit: `0a8ceeeb35da402c319cb89cfdbaf4893687c0ac`.
+- GitHub Actions Run #144: **SUCCESS** — 109 registered sources, **152 automated tests passed**, both JavaScript syntax checks passed.
+- Added the 56-row e-Service selector evidence crosswalk and 42 new Schedule candidate entities; all 48 No.369 Schedule identities are represented as candidates.
+- Direct matches: 47; PHME legacy aliases: 2 to one canonical entity; additional partial headings: Energy (No.280), BGTRR (No.317), Parliamentary Affairs (No.157); historical Animal Husbandry heading: No.279; unresolved labels: Forest and Panchayat; GAD-Personnel remains a functional-unit candidate.
+- Official Government Press Gazette search page recorded as a source-discovery interface. It remains disabled/manual-review-only; no individual original PDF, API, export or unattended-access permission is yet established by that observation.
+- Registry remains `OPEN_NOT_RECONCILED`; authoritative master department count remains null. The current consolidated Schedule, original Government Press PDF checksums and commencement clauses remain pending.
+- No external request was sent, no procurement source enabled, no verified master entities added from directory evidence alone.
+
+Next: retrieve and checksum original Government Press Gazette PDFs starting with Nos.369 and 30; obtain the complete current consolidated Schedule; resolve Forest/Panchayat and GAD-Personnel using primary GAD records; continue subordinate institution crosswalk and procurement source-permission tracks in parallel.
