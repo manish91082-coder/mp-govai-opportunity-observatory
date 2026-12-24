@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "e-Mandi historical system process hypotheses",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "hypothesis_id",
+      "system_candidate_id",
+      "system_name",
+      "process_name",
+      "process_domain",
+      "documented_actor_roles",
+      "workflow_steps",
+      "source_urls",
+      "evidence_claim_ids",
+      "evidence_status",
+      "current_production_status",
+      "current_employee_usage",
+      "process_volume",
+      "current_sop_status",
+      "integration_status",
+      "process_gap_status",
+      "candidate_status",
+      "automation_opportunity_status",
+      "approved_for_automation",
+      "personal_data_values_collected",
+      "notes"
+    ],
+    "properties": {
+      "hypothesis_id": {
+        "type": "string"
+      },
+      "system_candidate_id": {
+        "type": "string"
+      },
+      "system_name": {
+        "type": "string"
+      },
+      "process_name": {
+        "type": "string"
+      },
+      "process_domain": {
+        "type": "string"
+      },
+      "documented_actor_roles": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "workflow_steps": {
+        "type": "array",
+        "minItems": 3,
+        "items": {
+          "type": "string"
+        }
+      },
+      "source_sections": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "source_urls": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "evidence_claim_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "evidence_status": {
+        "const": "historical_manual_describes_workflow_and_current_homepage_exposes_roles"
+      },
+      "current_production_status": {
+        "const": "not_verified"
+      },
+      "current_employee_usage": {
+        "const": "not_verified"
+      },
+      "process_volume": {
+        "const": "unknown"
+      },
+      "current_sop_status": {
+        "const": "not_verified"
+      },
+      "integration_status": {
+        "const": "not_verified"
+      },
+      "process_gap_status": {
+        "const": "not_assessed"
+      },
+      "candidate_status": {
+        "const": "historical_process_candidate_only"
+      },
+      "automation_opportunity_status": {
+        "const": "not_assessed_no_verified_gap"
+      },
+      "approved_for_automation": {
+        "const": false
+      },
+      "personal_data_values_collected": {
+        "const": false
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  }
+}
