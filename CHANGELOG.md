@@ -528,3 +528,11 @@ This changes the research baseline: state-level eOffice implementation is no lon
 ## CI acceptance — 24 December 2026
 - Updated stale IGOD validator/test assertions from 135 to 136 memberships and from 6 to 7 Commissions results.
 - GitHub Actions run #172 passed dataset validation (109 registered sources), all 160 tests and both JavaScript syntax checks.
+
+
+## IGOD department-detail hierarchy pilot — 24 December 2026
+- Inspected the IGOD PRD organization profile (ID 10113) and its Boards, Schemes and Others child pages.
+- Added one department profile observation and four directory-only child relationship candidates, including one child not present in the first 30 statewide Others records.
+- Reused existing child membership IDs when available; kept unknown global membership ID null.
+- Preserved legal parentage, ownership, administrative control and legal personhood as unverified.
+- Added source/evidence claim, JSON Schemas, validator checks, regression tests and a methodology note.
