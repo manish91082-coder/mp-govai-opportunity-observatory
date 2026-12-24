@@ -1083,3 +1083,23 @@ The Madhya Pradesh Vidhan Sabha Secretariat is a separate legislative institutio
 The official Assembly Rules of Procedure, 17th revised edition (Feb 2023), assign question admissibility to Speaker (Rule 38), written answer/question splitting and combining controls (Rules 39–40), withdrawal/postponement (Rule 41), publication and Question-Answer lists (Rules 45–46), and establish the Speaker-nominated Government Assurances Committee of up to 11 members (Rule 224).
 
 All 11 PA workflow hypotheses remain discovery-only; no workflow gap, AI opportunity, cost, benefit or procurement is approved. Before any new system, obtain current e-Vidhan module/configuration and department integration map, PA Department branch SOP/delegation, and authorised aggregate data.
+
+
+## CAG Parliamentary Affairs audit-unit snapshot and March NeVA/eVidhan evidence — 24 Dec 2026
+
+The official CAG Madhya Pradesh AMG-V page (last updated 05 Jul 2023) describes Parliamentary Affairs as independently established in MP in 1986 to coordinate Legislature and Government parliamentary business and ensure proper answers within stipulated time. This is CAG's audit-domain description, not the original establishment notification.
+
+The linked one-page CAG PDF, "List of Units under Parliamentary Affairs", lists four rows:
+1. Principal Secretary — DDO_Code PS — Apex / PS.
+2. Under Secretary Parliamentary Affairs, Bhopal — DDO 514801002 — Auditable.
+3. Under Secretary (Accounts) Madhya Pradesh Vidhan Sabha, Bhopal — DDO 514802001 — Auditable / Directorate.
+4. Pandit Kunjilal Dubey Rashtriya Sansadiya Vidyapeeth, Bhopal — DDO Non_Treasury — Auditable.
+
+These four entries are captured in data/department_auditable_unit_candidates.json as CAG audit-unit candidates only. CAG host page update date is 05 Jul 2023; the PDF itself has no issue date. Do not treat the list as a current sanctioned organogram, complete unit roster, legal parentage or verified reporting chain. In particular preserve the Under Secretary (Accounts) MP Vidhan Sabha and Vidyapeeth rows as audit-listed units until current GAD/department orders resolve their relationship.
+
+Additional NIC timeline distinction:
+- March 2025 NIC State Profile, printed p.7, describes NeVA (National eVidhan Project) support for Vidhan Sabha Questions, Assurances and Calling Attention, 1000-node LAN, Wi-Fi, MLA email IDs and says implementation initiated.
+- March 2025 NIC profile, printed p.9, lists an eVidhan Android mobile app for all MP Legislative Members and all 56 Department Officials to view question/answer status. This is stated audience, not active-user count or 56 departments onboarded.
+- July 2025 NIC profile, printed p.41, describes e-VidhanSabha as implemented and reports 54 departments onboarded.
+
+These dated labels and statuses are stored separately in SYSOBS-EVIDHAN-SABHA-2025 history. Do not equate 56 intended department officials with 54 onboarded departments or assume March NeVA and July e-VidhanSabha are the same exact product/module without technical mapping. Current Dec 2026 usage, module identity and PA Department adoption remain unverified.

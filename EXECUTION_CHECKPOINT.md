@@ -416,3 +416,13 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Added 11-row No.157 existing-system crosswalk. Zero confirmed gaps; duplicate checks mandatory.
 - Do not build duplicate MLA notice/reply/Q&A automation before current e-Vidhan capability is checked.
 - CI on this update is the acceptance gate.
+
+
+## PA institutional-unit and NeVA chronology checkpoint — 24 Dec 2026
+
+- CAG AMG-V page, last updated 05 Jul 2023, states Parliamentary Affairs was independently established in MP in 1986 for Legislature–Government coordination and timely replies; original establishment notification not retrieved.
+- CAG-linked one-page PDF records four audit-unit rows: Principal Secretary (Apex/PS); Under Secretary Parliamentary Affairs Bhopal (DDO 514801002); Under Secretary (Accounts) MP Vidhan Sabha Bhopal (DDO 514802001, Directorate); Pandit Kunjilal Dubey Rashtriya Sansadiya Vidyapeeth Bhopal (Non_Treasury). Registered as audit-unit candidates only; legal reporting hierarchy/current status not verified.
+- NIC March 2025 profile p.7: NeVA implementation initiated; Vidhan Sabha questions, assurances and calling-attention plus IT support described.
+- NIC March 2025 profile p.9: eVidhan app audience stated as all Legislative Members and all 56 Department Officials; not active users or 56 departments onboarded.
+- NIC July 2025 profile p.41: e-VidhanSabha implemented; 54 departments onboarded reported.
+- March/July project names/status/audience retained separately; no 56-vs-54 reconciliation. Current Dec 2026 operation and module identity remain unverified.

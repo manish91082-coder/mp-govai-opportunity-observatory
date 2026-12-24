@@ -237,6 +237,46 @@
     "security_and_access_controls": "not stated in public profile; current review not verified",
     "evidence_grade": "V1",
     "last_reviewed_at": "2026-12-24",
-    "notes": "Strong anti-duplication signal for MLA notice intake, routing to departments and Q&A compilation. 54 departments onboarded is July 2025 reported figure, not current Dec 2026 active use or proof PA Department uses every module. Do not build duplicate workflow without current configuration review."
+    "notes": "Strong anti-duplication signal for MLA notice intake, routing to departments and Q&A compilation. 54 departments onboarded is July 2025 reported figure, not current Dec 2026 active use or proof PA Department uses every module. Do not build duplicate workflow without current configuration review. March 2025 NIC profile describes NeVA implementation initiated on p.7 and an eVidhan mobile app audience of all Legislative Members and all 56 Department Officials on p.9; July 2025 profile reports e-VidhanSabha implemented with 54 departments onboarded. Do not equate the 56 app audience with 56 departments onboarded or silently reconcile the differently dated project labels/statuses.",
+    "historical_status_snapshots": [
+      {
+        "snapshot": "March 2025 NIC State Profile, printed page 7",
+        "project_label": "NeVA (National eVidhan Project)",
+        "status_as_reported": "implementation initiated",
+        "capabilities": [
+          "Vidhan Sabha Questions",
+          "Vidhan Sabha Assurances",
+          "Calling Attention motions",
+          "1000-node LAN",
+          "Wi-Fi in Vidhan Sabha",
+          "email IDs for all MLAs"
+        ],
+        "caveat": "Implementation initiated; not proof of full go-live or completion.",
+        "source_id": "SRC-NIC-MP-STATE-PROFILE-MARCH-2025-NEVA",
+        "claim_id": "CLM-NIC-MP-NEVA-IMPLEMENTATION-STATUS-AND-EVIDHAN-MOBILE-AUDIENCE-2025-03"
+      },
+      {
+        "snapshot": "March 2025 NIC State Profile, printed page 9",
+        "project_label": "eVidhan mobile app",
+        "status_as_reported": "app listed; Android 4.0+",
+        "stated_audience": [
+          "All Madhya Pradesh Legislative Members",
+          "All 56 Department Officials"
+        ],
+        "caveat": "Stated audience only; not active-user count or 56 departments onboarded.",
+        "source_id": "SRC-NIC-MP-STATE-PROFILE-MARCH-2025-NEVA",
+        "claim_id": "CLM-NIC-MP-NEVA-IMPLEMENTATION-STATUS-AND-EVIDHAN-MOBILE-AUDIENCE-2025-03"
+      },
+      {
+        "snapshot": "July 2025 NIC State Profile, printed page 41",
+        "project_label": "e-VidhanSabha",
+        "status_as_reported": "Implemented",
+        "reported_department_onboarding_count": 54,
+        "caveat": "Dated project profile, not current Dec 2026 status; exact product/module relationship to March NeVA/eVidhan labels not mapped.",
+        "source_id": "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+        "claim_id": "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07"
+      }
+    ],
+    "project_identity_mapping_status": "march_2025_NeVA_and_eVidhan_labels_and_july_2025_eVidhanSabha_profile_related_in_context_but_exact_product_module_transition_not_fully_verified"
   }
 ]

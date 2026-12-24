@@ -1834,5 +1834,61 @@
     "confidence": "high_for_branch_labels_as_displayed_on_retrieval_date; page_freshness_not_assured",
     "scope_limit": "These are Vidhan Sabha Secretariat branches, not Executive Parliamentary Affairs Department branches. Do not infer PA role ownership, reporting lines or current officer assignments.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-CAG-MP-PARLIAMENTARY-AFFAIRS-ESTABLISHED-1986-MANDATE",
+    "claim_text": "The official CAG Madhya Pradesh Audit-I page for Audit Management Group-V, General Administration Cluster, states that the Parliamentary Affairs Department was established independently in Madhya Pradesh in 1986. It explains that the Department arose from the need to coordinate the Legislature and Government for parliamentary business and ensure proper answers within the stipulated time. The page was last updated 05 July 2023 and links a separate List of Units under Parliamentary Affairs. This is an audit-domain description, not the original establishment notification or a complete legal organogram.",
+    "publisher": "Accountant General (Audit-I), Madhya Pradesh, CAG of India",
+    "source_url": "https://cag.gov.in/ag1/madhya-pradesh/en/page-ag1-madhya-pradesh-page-gssa-madhya-pradesh-auditee-units-of-audit-management-group-v",
+    "published_date": "2023-07-05",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_cag_page_describes_independent_department_establishment_year_and_coordination_purpose",
+    "confidence": "high_for_CAG_page_text; original_establishment_order_not_retrieved",
+    "scope_limit": "Does not establish the legal notification/order creating the Department, full current mandate, current reporting chain, sanctioned strength, branch SOP or current performance. Do not treat CAG audit description as the establishment instrument.",
+    "review_required": true,
+    "page_last_updated": "2023-07-05",
+    "establishment_year_as_reported": 1986
+  },
+  {
+    "claim_id": "CLM-CAG-MP-PA-FOUR-AUDITABLE-UNITS-2023",
+    "claim_text": "The CAG-linked one-page 'List of Units under Parliamentary Affairs' lists four rows: (1) Parliamentary Affairs — DDO_Code 'PS' — Principal Secretary — Apex / PS; (2) Parliamentary Affairs — DDO_Code 514801002 — Under Secretary Parliamentary Affairs, Bhopal — Auditable; (3) Parliamentary Affairs — DDO_Code 514802001 — Under Secretary (Accounts) Madhya Pradesh Vidhan Sabha, Bhopal — Auditable / Directorate; (4) Parliamentary Affairs — DDO_Code 'Non_Treasury' — Pandit Kunjilal Dubey Rashtriya Sansadiya Vidyapeeth, Bhopal — Auditable. The linked CAG host page was last updated 05 Jul 2023; the PDF itself shows no issue date. These entries are CAG audit-unit labels, not a complete current organisation chart or proof of legal/administrative reporting relationships.",
+    "publisher": "Accountant General (Audit-I), Madhya Pradesh, CAG of India",
+    "source_url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/List-of-Units-under-Parliamentary-Affairs-064a54d035305e9-64723545.pdf",
+    "published_date": "2023-07-05",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_cag_one_page_audit_unit_list_four_rows_extracted",
+    "confidence": "high_for_four_table_rows_and_DDO_codes_on_PDF_page_1; PDF_issue_date_not_printed",
+    "scope_limit": "Audit-unit inventory only; not a complete sanctioned organogram, current active office list, branch work-allocation, establishment order or legal parentage. Keep the Under Secretary (Accounts) MP Vidhan Sabha unit and the Vidyapeeth as audit-listed candidates only until GAD/department orders establish the relationship.",
+    "review_required": true,
+    "pdf_page": 1,
+    "host_page_last_updated": "2023-07-05",
+    "pdf_issue_date": null,
+    "listed_row_count": 4
+  },
+  {
+    "claim_id": "CLM-NIC-MP-NEVA-IMPLEMENTATION-STATUS-AND-EVIDHAN-MOBILE-AUDIENCE-2025-03",
+    "claim_text": "The NIC Madhya Pradesh State Profile at a Glance (March 2025) contains two distinct entries. Printed page 7 describes 'NeVA (National eVidhan Project)' for MP Vidhan Sabha and lists Vidhan Sabha Questions, Assurances and Calling Attention motions, a 1000-node LAN, Wi-Fi access and email IDs for all MLAs; its status says implementation initiated and training given for website management. Printed page 9 lists an 'eVidhan' Android 4.0+ mobile app, with target users stated as all Madhya Pradesh Legislative Members and all 56 Department Officials; it facilitates viewing status of questions and answers by MLAs, Departments and other stakeholders and is described as launched by the Speaker. The '56 Department Officials' figure is stated audience, not an active-user count or number of departments onboarded. These March 2025 statements are kept separate from the July 2025 NIC State Profile's e-VidhanSabha 'Implemented' status and reported 54 departments onboarded; their exact product/module transition is not established.",
+    "publisher": "National Informatics Centre, Madhya Pradesh State Centre, Government of India",
+    "source_url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2025/04/2025041545.pdf",
+    "published_date": "2025-03",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_nic_march2025_profile_neva_initiated_and_evidhan_mobile_app_audience_reported",
+    "confidence": "high_for_visible_March_2025_profile_text_on_printed_pages_7_and_9; active_user_counts_not_reported",
+    "scope_limit": "Does not prove NeVA project completion by March 2025, app active installations/logins, 56 departments onboarded, PA Department-specific adoption, current Dec 2026 status, vendor or security configuration. Keep the March status/audience separate from July 2025 implementation/onboarding fields.",
+    "review_required": true,
+    "printed_pages": [
+      7,
+      9
+    ],
+    "reported_neva_status": "implementation_initiated",
+    "evidhan_mobile_audience": [
+      "All Madhya Pradesh Legislative Members",
+      "All 56 Department Officials"
+    ],
+    "mobile_platform": "Android 4.0 and above",
+    "active_user_count": null
   }
 ]

@@ -1770,5 +1770,50 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-24",
     "notes": "Secretariat branch labels only, not an Executive Parliamentary Affairs Department organogram. No individual staff names/contact details are stored."
+  },
+  {
+    "source_id": "SRC-CAG-MP-PARLIAMENTARY-AFFAIRS-FUNCTIONS-AND-AUDIT-UNITS-2023-07",
+    "publisher": "Accountant General (Audit-I), Madhya Pradesh, Indian Audit and Accounts Department, CAG of India",
+    "title": "Auditee Units of Audit Management Group-V — General Administration Cluster",
+    "url": "https://cag.gov.in/ag1/madhya-pradesh/en/page-ag1-madhya-pradesh-page-gssa-madhya-pradesh-auditee-units-of-audit-management-group-v",
+    "host": "cag.gov.in",
+    "source_type": "official_cag_audit_jurisdiction_page",
+    "scope": "The official CAG page says the Parliamentary Affairs Department was independently established in Madhya Pradesh in 1986. It explains the purpose as coordination between Legislature and Government for parliamentary business and ensuring proper answers within stipulated time. The same page links a one-page List of Units under Parliamentary Affairs. Page last updated 05 Jul 2023.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Audit-domain description, not the original establishment notification or a complete current organisation chart. The reported 1986 year and purpose are transcribed as CAG's description only; legal instrument, present branch structure, sanctioned strength and operational reporting lines remain unverified."
+  },
+  {
+    "source_id": "SRC-CAG-MP-PARLIAMENTARY-AFFAIRS-AUDITABLE-UNITS-LIST",
+    "publisher": "Accountant General (Audit-I), Madhya Pradesh, CAG of India; PDF linked by the CAG auditee-units page",
+    "title": "List of Units under Parliamentary Affairs",
+    "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/List-of-Units-under-Parliamentary-Affairs-064a54d035305e9-64723545.pdf",
+    "host": "d1jmc0u14z2tmp.cloudfront.net",
+    "source_type": "official_cag_auditable_unit_list_pdf",
+    "scope": "One-page PDF lists four rows grouped under Parliamentary Affairs: Principal Secretary (DDO_Code PS, Apex/PS); Under Secretary Parliamentary Affairs, Bhopal (DDO 514801002, Auditable); Under Secretary (Accounts) Madhya Pradesh Vidhan Sabha, Bhopal (DDO 514802001, Auditable/Directorate); and Pandit Kunjilal Dubey Rashtriya Sansadiya Vidyapeeth, Bhopal (DDO Non_Treasury, Auditable). The CAG host page was last updated 05 Jul 2023; the PDF itself shows no issue date.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "CAG audit-unit classification, not a legal organisation chart or sanctioned reporting structure. The phrase 'under Parliamentary Affairs' is preserved as the audit list's grouping only. Do not infer that the Vidhan Sabha Accounts unit or Vidyapeeth is administratively subordinate to the Department without GAD/department orders."
+  },
+  {
+    "source_id": "SRC-NIC-MP-STATE-PROFILE-MARCH-2025-NEVA",
+    "publisher": "National Informatics Centre, Madhya Pradesh State Centre, Government of India",
+    "title": "Madhya Pradesh State Profile at a Glance — March 2025, NeVA and eVidhan mobile app",
+    "url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2025/04/2025041545.pdf",
+    "host": "cdnbbs.s3waas.gov.in",
+    "source_type": "official_nic_state_profile",
+    "scope": "Printed page 7 describes NeVA (National eVidhan Project) for MP Vidhan Sabha, with questions, assurances and calling-attention motions, a 1000-node LAN, Wi-Fi, MLA email IDs, status 'Implementation initiated' and training for website management. Printed page 9 describes an eVidhan Android 4.0+ mobile app for all MP Legislative Members and all 56 Department Officials to view status of questions/answers; the page says it was launched by the Speaker.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "March 2025 dated profile. 'All 56 Department Officials' is the app's stated audience, not active-user count or 56 departments onboarded. March NeVA implementation-initiated status and July 2025 e-VidhanSabha implementation/54-onboarded status are retained separately; exact product/module transition is not yet mapped."
   }
 ]
