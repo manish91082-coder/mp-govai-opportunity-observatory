@@ -1,0 +1,39 @@
+[
+  {
+    "validation_id": "SYS-OWNER-VALIDATION-EMANDI-2026-12",
+    "system_candidate_id": "IGOD-DIGITAL-LEAD-003",
+    "system_name": "e-Mandi / e-Anugya",
+    "priority": "P1",
+    "nominated_owner_hypothesis": "Madhya Pradesh State Agricultural Marketing Board / relevant Government of Madhya Pradesh department",
+    "nominated_owner_verified": false,
+    "owner_identity_status": "not_confirmed",
+    "validation_status": "draft_not_sent",
+    "external_contact_status": "not_contacted",
+    "request_template_path": "docs/EMANDI_SYSTEM_OWNER_VALIDATION_TEMPLATE.md",
+    "linked_evidence_claim_ids": [
+      "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
+    ],
+    "required_confirmation_topics": [
+      "current system owner and operating agency",
+      "current production deployment and version",
+      "current role families and access entitlements (role-level only)",
+      "current SOP and active modules",
+      "employee workflow steps and exception handling",
+      "authorised aggregate volumes and turnaround times",
+      "data classes, retention, audit logs and security controls",
+      "official API/export and integration terms",
+      "system capability overlap with proposed GovAI work",
+      "documented owner-confirmed workflow gaps"
+    ],
+    "privacy_and_security_boundaries": [
+      "No employee names, mobile numbers, emails, IDs or device identifiers.",
+      "No trader/farmer identities, Aadhaar numbers, bank details or transaction-level records.",
+      "No credentials, secrets, internal network information or unauthorised screenshots.",
+      "Request aggregate/role-level information only, subject to owner approval."
+    ],
+    "acceptance_gate": "No process is treated as current, no gap or AI opportunity is approved, and no integration is designed until an authorised owner confirms current facts and access scope.",
+    "approved_to_send": false,
+    "notes": "Research template only. No external request has been sent and no government contact has been made."
+  }
+]
