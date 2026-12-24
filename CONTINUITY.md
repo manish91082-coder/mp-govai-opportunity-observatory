@@ -1579,3 +1579,11 @@ Expand the profile/child-list method to the remaining departments where stable I
 - Added a P1 e-Mandi owner-validation queue item and a detailed draft template at `docs/EMANDI_SYSTEM_OWNER_VALIDATION_TEMPLATE.md`.
 - The request remains `draft_not_sent`, external contact `not_contacted`, `approved_to_send=false`. No government communication has been sent.
 - The manual contains sample personal fields in screenshots; the Observatory stores task/role summaries only and excludes employee/trader/farmer identifiers, mobile numbers, addresses, device IDs, credentials and transaction values.
+
+
+## Unresolved IGOD Housing and Environment label — 24 December 2026
+
+- IGOD listing exposes combined label Housing and Environment Department, Madhya Pradesh, organization ID 4556, with four child categories and six children.
+- The selector registry separates `MP-DEPT-URBAN_HOUSING` and `MP-DEPT-ENVIRONMENT`; neither is selected as parent.
+- Added one unresolved observation and six edges with parent null and both candidate IDs retained. All six child references reuse existing global IGOD membership IDs.
+- Legal parentage and ownership remain unknown; no forced selector crosswalk was created.
