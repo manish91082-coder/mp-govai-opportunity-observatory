@@ -105,9 +105,11 @@ def main():
                 if item.get("nonexistence_inferred") is not False: ERRORS.append(f"igod_department_profile_research_queue[{i}]: a missing profile URL cannot imply non-existence")
                 if item.get("legal_master_status")!="not_established_by_igod_profile_discovery": ERRORS.append(f"igod_department_profile_research_queue[{i}]: profile discovery cannot certify legal master status")
                 if item.get("profile_discovery_status")=="profile_found_and_reviewed":
-                    if not item.get("igod_profile_url") or not item.get("igod_profile_organization_id") or item.get("observation_id") not in known_observations or item.get("evidence_claim_id") not in known_claims: ERRORS.append(f"igod_department_profile_research_queue[{i}]: reviewed profile requires URL, observation and claim")
+                    if not item.get("igod_profile_url") or not item.get("igod_profile_organization_id") or item.get("observation_id") not in known_observations or item.get("evidence_claim_id") not in known_claims or item.get("profile_page_directly_retrieved") is not True: ERRORS.append(f"igod_department_profile_research_queue[{i}]: directly reviewed profile requires URL, ID, observation, claim and direct-retrieval=true")
+                elif item.get("profile_discovery_status")=="profile_id_resolved_from_category_links":
+                    if not item.get("igod_profile_url") or not item.get("igod_profile_organization_id") or item.get("observation_id") not in known_observations or item.get("evidence_claim_id") not in known_claims or item.get("profile_page_directly_retrieved") is not False: ERRORS.append(f"igod_department_profile_research_queue[{i}]: link-resolved profile requires URL, ID, observation, claim and direct-retrieval=false")
                 elif item.get("profile_discovery_status")=="not_yet_located":
-                    if any(item.get(k) is not None for k in ("igod_profile_url","igod_profile_organization_id","observation_id","evidence_claim_id")): ERRORS.append(f"igod_department_profile_research_queue[{i}]: unresolved profile fields must remain null")
+                    if any(item.get(k) is not None for k in ("igod_profile_url","igod_profile_organization_id","observation_id","evidence_claim_id")) or item.get("profile_page_directly_retrieved") is not False: ERRORS.append(f"igod_department_profile_research_queue[{i}]: unresolved profile fields must remain null/false")
                 else: ERRORS.append(f"igod_department_profile_research_queue[{i}]: invalid discovery status")
             if seen != known_candidates: ERRORS.append("IGOD profile research queue must cover all 56 department selector candidates exactly once")
         elif name=="igod_department_detail_observations":
