@@ -268,7 +268,7 @@ class StructureTests(unittest.TestCase):
         self.assertIn("File movement, dispatch, follow-up and send-back",topics)
     def test_public_system_observations_do_not_infer_employee_usage(self):
         rows=load("digital_system_observations.json")
-        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha"})
+        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha","eUttar — Vidhan Sabha Questions Reply Management System","Chief Secretary Office MIS","Madhya Pradesh eCabinet","Chief Minister Office CM Dashboard"})
         self.assertTrue(all(x["employee_workflow_usage"]=="not_verified" for x in rows))
         self.assertTrue(all(x["department_integrations"]=="not_verified" for x in rows))
         eoffice=next(x for x in rows if x["system_name"]=="eOffice (district resource catalogue)")
