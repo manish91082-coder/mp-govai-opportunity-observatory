@@ -191,3 +191,14 @@ All 20 individual controls remain not_verified and require owner confirmation. P
 - Verify Rule 14(7) permission as a human Inquiring Authority decision.
 - Confirm role delegation, operator/host, data controller, official record custodian, retention/legal hold, access controls, audit and security.
 - Do not infer non-compliance from the public roster snapshot; do not collect identities or case records.
+
+
+## 2023–2024 Department Enquiry portal antecedents and product-identity gate — 24 December 2026
+
+A reproduced GAD technical-assistance circular F 11-05/2021/1-10 dated 30 Apr 2024 cites circular 425/1840713/2022/3/1 dated 26 Apr 2024 and states that all departments were to bring pending departmental-enquiry cases online by 30 Apr 2024 on the portal created for that purpose, and all DE proceedings were to be conducted only on that portal. The 30 Apr page body is visible on a third-party archive; the attachment itself is sign-in gated. Its accessible excerpt does not name the portal or its product/application ID. No actual department onboarding or current compliance is proven.
+
+The underlying 26 Apr 2024 circular is confirmed by title/reference/date, but its attachment is unread. No specific disposal deadline or case-ageing rule is inferred. A separate SRS Govt index row 872 lists GAD circular एफ-6-1-2022-3-एक dated 14 Jul 2023 as concerning MP CCA Rule 10 amendment and show-cause notice through an online portal. The 2023 circular body is unread; exact amendment, portal identity and actual deployment are unknown.
+
+These historical instructions predate and remain distinct from statutory Rule 30A inserted on 09 Mar 2026. They create a mandatory product identity investigation: identify the portal referred to in 2024, then determine whether it is the current hrms.mp.gov.in Department Enquiry System or a predecessor/different product. The 30 Apr circular's MAP_IT technical-assistance label is historical. The 2021 S&T order transfers MAP_IT activities/contracts to MPSeDC; do not infer a current support owner from the 2024 label.
+
+Control DE-CCA-21 captures this historical portal instruction. It remains not_verified. No non-compliance finding or replacement portal proposal is approved.

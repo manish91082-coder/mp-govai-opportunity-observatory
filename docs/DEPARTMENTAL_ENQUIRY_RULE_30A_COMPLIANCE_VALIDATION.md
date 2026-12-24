@@ -99,3 +99,14 @@ No new portal, integration, AI adjudication, cost/savings estimate or compliance
 **External contact status:** not contacted.
 **Approved to send:** no.
 **No Government communication has been sent.**
+
+
+## 9. Historical GAD portal rollout instructions before Rule 30A
+
+A third-party archive page reproduces GAD circular F 11-05/2021/1-10 dated 30 Apr 2024. It cites GAD circular 425/1840713/2022/3/1 dated 26 Apr 2024 and states that all departments were to bring pending departmental-enquiry cases online on the portal created for that purpose by 30 Apr 2024, and all DE proceedings were to be conducted only on that portal. The underlying Google Drive attachment is sign-in gated. The portal is not named in the accessible excerpt; it is not yet established as the present hrms.mp.gov.in Department Enquiry System.
+
+The 26 Apr 2024 circular is metadata-only; its attachment is unread. A separate SRS Govt index row 872 lists GAD circular एफ-6-1-2022-3-एक dated 14 Jul 2023 as concerning a Rule 10 amendment and show-cause notice through an online portal. Its body is unread, so no exact Rule 10 wording or current platform identity is asserted.
+
+These records are historical administrative/metadata leads, distinct from the 2026 statutory Rule 30A. The new twenty-first control, DE-CCA-21, asks for the identity of the 2024 portal, actual onboarding evidence, and its relationship to the 2023 online-SCN reference and current Department Enquiry System. The 2024 circular's MAP_IT technical-support label is not treated as current ownership; reconcile it with the 2021 transfer to MPSeDC. No personal contact details are retained.
+
+Status: DE-CCA-21 is not_verified, owner confirmation required, and existing portal retained pending assessment.
