@@ -114,6 +114,13 @@
       },
       "notes": {
         "type": "string"
+      },
+      "parent_profile_url_derived": {
+        "type": "string",
+        "format": "uri"
+      },
+      "parent_profile_page_directly_retrieved": {
+        "type": "boolean"
       }
     }
   },
