@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","igod_entity_crosswalk","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates","department_schedule_registry_crosswalk"]
+ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","igod_department_detail_observations","igod_department_directory_relationships","igod_entity_crosswalk","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates","department_schedule_registry_crosswalk"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -89,6 +89,37 @@ def main():
                 if item.get("record_status")!="raw_directory_membership_candidate": ERRORS.append(f"igod_directory_memberships[{i}]: keep raw membership as candidate until entity dedup/legal review")
                 if item.get("legal_form_status")!="not_determined_from_directory_category": ERRORS.append(f"igod_directory_memberships[{i}]: do not infer legal form from IGOD category")
                 if item.get("parent_entity_id") is not None: ERRORS.append(f"igod_directory_memberships[{i}]: parent must remain null until verified")
+        elif name=="igod_department_detail_observations":
+            known_entities={x.get("entity_id") for x in (load("entities") or [])}
+            known_sources={x.get("source_id") for x in (load("sources") or [])}
+            known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["observation_id","parent_entity_candidate_id","parent_igod_organization_id","parent_display_name","detail_page_url","last_updated_displayed","retrieved_at","source_id","evidence_claim_id","category_counts","child_record_count","record_status","legal_parentage_verified"],f"igod_department_detail_observations[{i}]")
+                if item.get("observation_id") in seen: ERRORS.append(f"igod_department_detail_observations[{i}]: duplicate observation id")
+                seen.add(item.get("observation_id"))
+                if item.get("parent_entity_candidate_id") not in known_entities: ERRORS.append(f"igod_department_detail_observations[{i}]: parent candidate missing")
+                if item.get("source_id") not in known_sources: ERRORS.append(f"igod_department_detail_observations[{i}]: source missing")
+                if item.get("evidence_claim_id") not in known_claims: ERRORS.append(f"igod_department_detail_observations[{i}]: claim missing")
+                if item.get("legal_parentage_verified") is not False: ERRORS.append(f"igod_department_detail_observations[{i}]: IGOD detail cannot verify legal parentage")
+                if item.get("child_record_count") != sum(item.get("category_counts",{}).values()): ERRORS.append(f"igod_department_detail_observations[{i}]: category total mismatch")
+        elif name=="igod_department_directory_relationships":
+            known_entities={x.get("entity_id") for x in (load("entities") or [])}
+            known_memberships={x.get("membership_id") for x in (load("igod_directory_memberships") or [])}
+            known_sources={x.get("source_id") for x in (load("sources") or [])}
+            known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["relationship_id","parent_entity_candidate_id","parent_igod_organization_id","child_display_name","child_category_code","child_category_label","child_igod_category_url","relationship_type","evidence_source_ids","evidence_claim_ids","verification_status","relationship_scope","administrative_parentage_verified","legal_parentage_verified","ownership_verified","legal_personhood_verified","relationship_status"],f"igod_department_directory_relationships[{i}]")
+                if item.get("relationship_id") in seen: ERRORS.append(f"igod_department_directory_relationships[{i}]: duplicate relationship id")
+                seen.add(item.get("relationship_id"))
+                if item.get("parent_entity_candidate_id") not in known_entities: ERRORS.append(f"igod_department_directory_relationships[{i}]: parent candidate missing")
+                if item.get("child_membership_id") is not None and item.get("child_membership_id") not in known_memberships: ERRORS.append(f"igod_department_directory_relationships[{i}]: child membership reference missing")
+                if any(x not in known_sources for x in item.get("evidence_source_ids",[])): ERRORS.append(f"igod_department_directory_relationships[{i}]: evidence source missing")
+                if any(x not in known_claims for x in item.get("evidence_claim_ids",[])): ERRORS.append(f"igod_department_directory_relationships[{i}]: evidence claim missing")
+                for flag in ("administrative_parentage_verified","legal_parentage_verified","ownership_verified","legal_personhood_verified"):
+                    if item.get(flag) is not False: ERRORS.append(f"igod_department_directory_relationships[{i}]: IGOD directory placement cannot set {flag}")
+                if item.get("relationship_type")!="directory_listed_under_department" or item.get("relationship_scope")!="igod_directory_taxonomy_only": ERRORS.append(f"igod_department_directory_relationships[{i}]: invalid relationship scope")
         elif name=="igod_entity_crosswalk":
             memberships=load("igod_directory_memberships") or []
             known_memberships={x.get("membership_id") for x in memberships}
