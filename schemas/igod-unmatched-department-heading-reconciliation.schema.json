@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unmatched IGOD department listing headings reconciliation",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "heading_record_id",
+      "igod_organization_id",
+      "directory_heading",
+      "selector_candidate_ids",
+      "canonical_selector_candidate_id",
+      "resolution_status",
+      "profile_url_derived",
+      "profile_root_directly_retrieved",
+      "listed_categories",
+      "child_directory_entry_count",
+      "evidence_claim_id",
+      "source_ids",
+      "automatic_merge",
+      "legal_parentage_verified",
+      "notes"
+    ],
+    "properties": {
+      "heading_record_id": {
+        "type": "string"
+      },
+      "igod_organization_id": {
+        "type": "string"
+      },
+      "directory_heading": {
+        "type": "string"
+      },
+      "selector_candidate_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "canonical_selector_candidate_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "resolution_status": {
+        "enum": [
+          "unmatched_heading_no_single_selector_candidate",
+          "ambiguous_composite_heading_multiple_candidate_hypotheses"
+        ]
+      },
+      "profile_url_derived": {
+        "type": "string",
+        "format": "uri"
+      },
+      "profile_root_directly_retrieved": {
+        "const": false
+      },
+      "profile_id_resolution_method": {
+        "type": "string"
+      },
+      "parent_listing_page_url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "listed_categories": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "category_code",
+            "category_label",
+            "result_count",
+            "category_page_url",
+            "listed_child_names"
+          ],
+          "properties": {
+            "category_code": {
+              "type": "string"
+            },
+            "category_label": {
+              "type": "string"
+            },
+            "result_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "category_page_url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "listed_child_names": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "child_directory_entry_count": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "evidence_claim_id": {
+        "type": "string"
+      },
+      "source_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "candidate_mapping_hypotheses": {
+        "type": "array"
+      },
+      "automatic_merge": {
+        "const": false
+      },
+      "legal_parentage_verified": {
+        "const": false
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  }
+}
