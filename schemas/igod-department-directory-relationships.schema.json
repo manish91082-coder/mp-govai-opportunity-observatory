@@ -75,7 +75,8 @@
       "relationship_type": {
         "enum": [
           "directory_listed_under_department",
-          "directory_listed_under_unresolved_department_label"
+          "directory_listed_under_unresolved_department_label",
+          "directory_listed_under_unmapped_department_label"
         ]
       },
       "evidence_source_ids": {
@@ -136,7 +137,10 @@
         "uniqueItems": true
       },
       "parent_resolution_status": {
-        "type": "string"
+        "enum": [
+          "unresolved_multiple_candidates",
+          "no_selector_candidate_match"
+        ]
       }
     }
   },
