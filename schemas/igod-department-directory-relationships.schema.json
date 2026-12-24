@@ -32,7 +32,10 @@
         "type": "string"
       },
       "parent_entity_candidate_id": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "parent_igod_organization_id": {
         "type": "string"
@@ -70,7 +73,10 @@
         "format": "uri"
       },
       "relationship_type": {
-        "const": "directory_listed_under_department"
+        "enum": [
+          "directory_listed_under_department",
+          "directory_listed_under_unresolved_department_label"
+        ]
       },
       "evidence_source_ids": {
         "type": "array",
@@ -121,6 +127,16 @@
       },
       "parent_profile_page_directly_retrieved": {
         "type": "boolean"
+      },
+      "candidate_parent_entity_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "parent_resolution_status": {
+        "type": "string"
       }
     }
   },
