@@ -613,7 +613,7 @@
     ],
     "owner_confirmation_required": true,
     "verification_status": "not_verified",
-    "human_authority_boundary": "The portal may route and preserve records only. No AI issues, approves, signs or serves notices; appoints an inquiry officer; decides evidence; recommends or determines penalties; or performs any disciplinary act. Every legal action remains with the competent human authority.",
+    "human_authority_boundary": "AI may not issue, approve, sign or serve notices; appoint inquiry officers; assess evidence; recommend or determine penalties; or perform any disciplinary act. The portal may route and preserve records only. Every legal action remains with the competent human authority.",
     "privacy_security_boundary": "No employee names, phone/email addresses, case IDs, charges, allegations, witness identities, evidence, inquiry reports, orders or credentials in the Observatory. Use only public circulars and authorised aggregate/role-level confirmation.",
     "duplicate_build_decision": "retain_existing_portal_pending_assessment",
     "next_validation_action": "Retrieve the original 26/30 Apr 2024 GAD circulars and validate the referred portal identity and dated department onboarding aggregates."

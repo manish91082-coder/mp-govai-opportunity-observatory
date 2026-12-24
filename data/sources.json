@@ -2282,7 +2282,7 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-24",
-    "notes": "Page body text is visible, but source is a third-party archive and the original attached PDF (Drive file ID 1kcpSAdUr7OERIxoI2X2vE1N8ViEYGy63) shows a sign-in/loading page. Treat the reproduced text as a historical implementation instruction, not proof that departments actually complied or that the referenced portal is the current hrms.mp.gov.in Department Enquiry System. It refers to a MAP_IT technical-assistance contact in 2024; no name or phone number is stored. Because MAP_IT activities/contracts transferred to MPSeDC in 2021, validate any present-day support mapping rather than infer it from the legacy label."
+    "notes": "Page body text is visible, but source is a third-party archive and the original attached PDF (Drive file ID 1kcpSAdUr7OERIxoI2X2vE1N8ViEYGy63) is sign-in gated and shows a loading page. Treat the reproduced text as a historical implementation instruction, not proof that departments actually complied or that the referenced portal is the current hrms.mp.gov.in Department Enquiry System. It refers to a MAP_IT technical-assistance contact in 2024; no name or phone number is stored. Because MAP_IT activities/contracts transferred to MPSeDC in 2021, validate any present-day support mapping rather than infer it from the legacy label."
   },
   {
     "source_id": "SRC-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-2024-04-26",
