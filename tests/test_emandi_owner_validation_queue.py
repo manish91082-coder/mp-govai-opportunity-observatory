@@ -7,14 +7,18 @@ def load(name):
 class EMandiOwnerValidationQueueTests(unittest.TestCase):
     def test_emandi_is_p1_but_not_approved_to_send(self):
         rows=load("system_owner_validation_queue")
-        self.assertEqual(len(rows),1)
-        row=rows[0]
+        self.assertEqual(len(rows),2)
+        row=next(x for x in rows if x["validation_id"]=="SYS-OWNER-VALIDATION-EMANDI-2026-12")
         self.assertEqual(row["system_candidate_id"],"IGOD-DIGITAL-LEAD-003")
         self.assertEqual(row["priority"],"P1")
         self.assertEqual(row["validation_status"],"draft_not_sent")
         self.assertEqual(row["external_contact_status"],"not_contacted")
         self.assertFalse(row["approved_to_send"])
         self.assertFalse(row["nominated_owner_verified"])
+        hr=next(x for x in rows if x["validation_id"]=="SYS-OWNER-VALIDATION-HR-STACK-2026-12")
+        self.assertEqual(hr["validation_status"],"draft_not_sent")
+        self.assertEqual(hr["external_contact_status"],"not_contacted")
+        self.assertFalse(hr["approved_to_send"])
     def test_validation_boundaries_exclude_personal_and_confidential_data(self):
         row=load("system_owner_validation_queue")[0]
         text=" ".join(row["privacy_and_security_boundaries"]).lower()
