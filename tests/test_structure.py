@@ -267,14 +267,16 @@ class StructureTests(unittest.TestCase):
         self.assertIn("File movement, dispatch, follow-up and send-back",topics)
     def test_public_system_observations_do_not_infer_employee_usage(self):
         rows=load("digital_system_observations.json")
-        self.assertEqual(len(rows),2)
-        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)"})
+        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha"})
+        self.assertTrue(all(x["employee_workflow_usage"]=="not_verified" for x in rows))
+        self.assertTrue(all(x["department_integrations"]=="not_verified" for x in rows))
         eoffice=next(x for x in rows if x["system_name"]=="eOffice (district resource catalogue)")
         self.assertEqual(eoffice["manual_review_status"],"historical_published_manual_content_reviewed")
         self.assertTrue(eoffice["sensitive_examples_excluded"])
         self.assertEqual(len(eoffice["manuals_analysed"]),4)
-        self.assertTrue(all(x["employee_workflow_usage"]=="not_verified" for x in rows))
-        self.assertTrue(all(x["department_integrations"]=="not_verified" for x in rows))
+        evidhan=next(x for x in rows if x["system_name"]=="e-VidhanSabha")
+        self.assertEqual(evidhan["operational_status"],"implemented_as_reported_in_NIC_State_Profile_July_2025")
+        self.assertEqual(evidhan["reported_department_onboarding_count"],54)
     def test_indore_sensitive_manual_examples_not_ingested(self):
         flags=load("administrative_unit_data_quality_flags.json")
         flag=next(x for x in flags if x["flag_id"]=="DQ-INDORE-EOFFICE-SENSITIVE-EXAMPLES")
@@ -361,10 +363,15 @@ class StructureTests(unittest.TestCase):
         self.assertNotEqual(kms["system_category"],sparrow["system_category"])
     def test_assembly_coverage_snapshot_retains_uncorrected_transcript_and_indore_null(self):
         rows=load("system_coverage_observations.json")
-        self.assertTrue(all(x["statement_status"]=="uncorrected_assembly_proceedings_not_for_publication" for x in rows))
+        assembly_rows=[x for x in rows if x["statement_status"]=="uncorrected_assembly_proceedings_not_for_publication"]
+        self.assertEqual(len(assembly_rows),3)
         self.assertTrue(all(x["current_dec_2026_status"]=="not_verified" for x in rows))
-        eoffice=next(x for x in rows if x["system_name"]=="NIC eOffice / eFile")
+        eoffice=next(x for x in assembly_rows if x["system_name"]=="NIC eOffice / eFile")
         self.assertIsNone(eoffice["indore_office_specific_active_users"])
+        evidhan=next(x for x in rows if x["system_name"]=="e-VidhanSabha")
+        self.assertEqual(evidhan["statement_status"],"official_nic_state_profile_july_2025")
+        self.assertEqual(evidhan["current_dec_2026_status"],"not_verified")
+        self.assertEqual(evidhan["source_id"],"SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07")
     def test_indore_hypotheses_check_statewide_native_eoffice_before_new_solution(self):
         rows=load("opportunity_hypotheses.json")
         self.assertTrue(all("56 Mantralaya departments" in x["current_system_capability"] for x in rows))
