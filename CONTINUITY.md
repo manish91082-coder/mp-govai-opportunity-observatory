@@ -1516,3 +1516,12 @@ Expand the profile/child-list method to the remaining departments where stable I
 - Queue: 1 directly reviewed profile, 14 link-resolved IDs (root pages not directly read), 41 not yet located.
 - Bio Diversity/Bio Technology (ID 799) and Housing/Environment (ID 4556) remain unmapped to a single selector candidate. No forced mapping.
 - Legal parentage, ownership, legal form and operating control remain unverified.
+
+
+## Unmatched IGOD department headings — 24 December 2026
+
+- Added `data/igod_unmatched_department_heading_reconciliation.json` for two additional headings in the IGOD Departments listing outside the 56-label selector crosswalk.
+- Bio Diversity and Bio Technology (organization ID 799): one Others child; no single selector match established.
+- Housing and Environment (organization ID 4556): six children across directorates, boards, statutory and others; possible selector hypotheses Urban Development and Housing / Environment remain unassigned.
+- Root profile pages were not directly retrieved; organization IDs derive from category-list URLs beneath the directory headings.
+- Added evidence claim, validator controls, schema and tests. No legal master count or entity relationship is inferred.
