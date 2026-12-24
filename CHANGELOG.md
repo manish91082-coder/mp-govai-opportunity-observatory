@@ -536,3 +536,9 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Reused existing child membership IDs when available; kept unknown global membership ID null.
 - Preserved legal parentage, ownership, administrative control and legal personhood as unverified.
 - Added source/evidence claim, JSON Schemas, validator checks, regression tests and a methodology note.
+
+
+## IGOD department profile discovery queue — 24 December 2026
+- Added a 56-row profile discovery queue covering the department-selector candidates.
+- Marked only the PRD IGOD profile as found/reviewed; retained 55 as not yet located, not absent.
+- Added JSON Schema, validator controls and regression tests.
