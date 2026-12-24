@@ -1545,3 +1545,11 @@ Expand the profile/child-list method to the remaining departments where stable I
 - One suffix-only name variant (Madhya Pradesh Electricity Inspectorate) has a unique candidate membership ID `IGOD-MP-OTHERS-022`, but remains unlinked pending manual review.
 - Seven child labels remain detail-only with no safe name match.
 - No global membership row created; no legal identity or merge inferred.
+
+
+## IGOD digital service/platform discovery leads — 24 December 2026
+
+- Added 14 name-based portal/registry/platform candidates from the 75 department-directory edges.
+- Compared against 7 digital-system observations and 8 system-coverage observations; no exact-name matches.
+- Every lead keeps audience, internal employee use, owner, capabilities and deployment unverified. None is a verified opportunity.
+- These are dependency and anti-duplication leads only until official technical documentation and owner confirmation establish the role.
