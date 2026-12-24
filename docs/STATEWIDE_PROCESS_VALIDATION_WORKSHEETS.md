@@ -314,3 +314,13 @@ The following three records were added to the system relationship register. They
 - SYSREL-EHRMS-SPARROW-APAR-BOUNDARY-2026-12: verify the policy and data relationship between eHRMS ACR records and SPARROW APAR/PAR/IPR functions.
 
 No duplicate HRMS, service-book, leave, appraisal, payroll or attendance application is proposed before owner/system-of-record confirmation. The new HR owner-validation request remains draft-only and unsent.
+
+## Additional attendance and HR boundary gates - 24 December 2026
+
+The following three relationship records extend the system-overlap map. These are research gates, not evidence that integrations or duplicate attendance records exist.
+
+- SYSREL-EHRMS-SARTHAK-ATTENDANCE-OVERLAP-2026-12: eHRMS's historical video-manual index lists an Attendance module; NeGD describes SARTHAK as API-integrable with HRMS. Verify actual deployed eHRMS integrations and authoritative attendance record before any build.
+- SYSREL-EMANDI-MANDIBOARD-UPASTHITI-IDENTITY-2026-12: confirm whether the 2024 eAnugya-hosted MandiBoard Upasthiti manual is the same product/version as the app named by NIC in the September 2026 eMANDI profile.
+- SYSREL-SARTHAK-MANDIBOARD-UPASTHITI-ATTENDANCE-2026-12: determine whether MPSAMB/Mandi Board offices or employees fall inside SARTHAK's reported 55-district / 1,090+ office footprint and whether any employee cohort uses both systems.
+
+Do not create a separate attendance app, biometric tracker or attendance consolidation product before owner-confirmed cohort, system-of-record and lawful data-governance mapping. SARTHAK directory metrics are publisher-reported with no stated measurement cut-off; MandiBoard manual examples are not ingested. Employee/location/face data remains excluded.
