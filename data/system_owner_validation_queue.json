@@ -60,7 +60,12 @@
       "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
       "CLM-MP-EHRMS-ATTENDANCE-MODULE-2022-07-25",
       "CLM-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
-      "CLM-MPSEDC-DOST-NODAL-AGENCY-2025"
+      "CLM-MPSEDC-DOST-NODAL-AGENCY-2025",
+      "CLM-MPSEDC-MAPIT-ASSETS-PROJECTS-TRANSFER-2021-02-08",
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
+      "CLM-MP-DEPARTMENT-ENQUIRY-ADMIN-ROLE-DESIGN-2026-12-24",
+      "CLM-MP-SOCIAL-JUSTICE-EHRMS-ADOPTION-2026-02-03",
+      "CLM-SARTHAK-LEGACY-MAPIT-USER-MANUAL-2026-12-24"
     ],
     "required_confirmation_topics": [
       "current policy, administrative, application, operating, hosting and data-controller roles for each system",
@@ -80,7 +85,12 @@
       "whether eHRMS Attendance module is used in any entity also covered by SARTHAK; identify the system of record for attendance event, correction, leave/absence and employee master",
       "whether the MandiBoard Upasthiti app in the 2024 manual is the exact Mandi Board Upasthiti App referenced in NIC's Sep 2026 eMANDI profile",
       "whether MPSAMB/Mandi Board/APMC/Sub-APMC workforce is included in SARTHAK's 55-district / 1,090+ office footprint, and whether any staff cohort uses both systems",
-      "which system owns the attendance source of record for MandiBoard users and whether attendance flows into eMANDI HR or MPSAMB Payroll"
+      "which system owns the attendance source of record for MandiBoard users and whether attendance flows into eMANDI HR or MPSAMB Payroll",
+      "obtain the original DoST order 10-1/2019/41-2 dated 08 Feb 2021 and verify how MAP_IT projects/mandates transferred to MPSEDC; distinguish inherited developer, implementing agency and current application operator",
+      "confirm whether the separately named Department Enquiry System under hrms.mp.gov.in is an eHRMS module, companion application or separate platform; identify shared identity, data store, audit and retention boundaries",
+      "confirm GAD policy/instruction ownership versus each department's disciplinary/process owner, Department Admin, Nodal Officer and competent Disciplinary Authority roles for Department Enquiry System",
+      "validate the Social Justice Directorate's 03 Feb 2026 eHRMS adoption snapshot using workforce denominator, active-use and transaction-completion aggregates; do not extrapolate 640 registered records or one property return to other departments",
+      "confirm who is the data controller/record custodian for employee service-book/leave/ACR/property declarations and disciplinary case files, including legal hold and retention requirements"
     ],
     "privacy_and_security_boundaries": [
       "No employee names, IDs, mobile numbers, email addresses, Aadhaar, PAN, family/nominee details, dates of birth, home addresses or bank/payroll values.",
@@ -88,7 +98,9 @@
       "No passwords, OTPs, cookies, DSC keys, Aadhaar eSign data, secrets, authenticated access or private API endpoints.",
       "Only public documentation and owner-authorised aggregate/role-level descriptions; no production integration or employee-record extraction.",
       "No SARTHAK GPS trails, location history, selfies, face/eye-blink templates or biometric identifiers.",
-      "No MandiBoard Upasthiti attendance rows, employee images, precise coordinates, attendance times or personal device identifiers."
+      "No MandiBoard Upasthiti attendance rows, employee images, precise coordinates, attendance times or personal device identifiers.",
+      "No departmental enquiry charges, witness identities, evidence, hearing minutes, disciplinary findings, final orders, case IDs or confidential case records.",
+      "No employee-level onboarding/leave/ACR/property-declaration records; use only authorised aggregates and denominators."
     ],
     "acceptance_gate": "No shared or replacement HRMS, service-book, leave, attendance, appraisal, payroll or attendance-tracking system; no biometric/location analytics; no AI copilot; no integration; no cost/savings estimate; and no verified opportunity is approved until authorised owners confirm system boundaries, workforce populations, system-of-record, current SOPs, approved APIs, data/security controls and a measurable internal-workforce gap.",
     "approved_to_send": false,

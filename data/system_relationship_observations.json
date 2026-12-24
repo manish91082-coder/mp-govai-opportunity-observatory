@@ -246,5 +246,35 @@
     ],
     "evidence_grade": "V1",
     "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-EHRMS-DEPARTMENT-ENQUIRY-IDENTITY-2026-12",
+    "system_a_id": "SYSOBS-MP-EHRMS-2022",
+    "system_b_id": "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024",
+    "relationship_type": "possible_shared_portal_platform_employee_identity_or_related_application",
+    "relationship_status": "identity_mapping_unresolved",
+    "evidence_basis": "Both public products are hosted under hrms.mp.gov.in. eHRMS describes service-book, leave, transfer and employee records; the separately named Department Enquiry System describes disciplinary case records, hearing/witness/evidence documentation and final orders, with CoE MPSEDC design/development credit. No source reviewed identifies whether the Enquiry System is a module, companion application, shared identity service, or separate app/database.",
+    "overlap_scope": "Employee identity and establishment references, departmental administrative roles, disciplinary status/orders and potential links to service-book or ACR records.",
+    "no_duplicate_build_rule": "Do not procure or build a separate employee disciplinary-enquiry/case-management application or integrate case records into eHRMS until the current product identity, data boundary, legal records authority, retention/hold requirements and authorised interfaces are documented.",
+    "unresolved_items": [
+      "Product/application ID and relationship between eHRMS and Department Enquiry System",
+      "Whether they share identity/SSO, employee master, databases, APIs or audit logs",
+      "Policy authority vs departmental disciplinary authority and record custodian",
+      "Current deployed department list and active role/office coverage",
+      "Authoritative location of charge-sheets, hearings, evidence, final orders and retention/legal-hold data",
+      "Data controller/processor split, access control, security and audit"
+    ],
+    "source_ids": [
+      "SRC-MP-EHRMS-PORTAL-2022-07-25",
+      "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024",
+      "SRC-MP-DEPARTMENT-ENQUIRY-DEPT-ADMIN-ROLES-2026-12-24"
+    ],
+    "claim_ids": [
+      "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25",
+      "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
+      "CLM-MP-DEPARTMENT-ENQUIRY-ADMIN-ROLE-DESIGN-2026-12-24"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
   }
 ]

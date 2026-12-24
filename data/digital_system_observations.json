@@ -481,7 +481,7 @@
     "system_observation_id": "SYSOBS-MP-EHRMS-2022",
     "system_name": "Madhya Pradesh eHRMS",
     "owner_entity_candidate_id": null,
-    "owner_named_as_published": "eHRMS portal credits CoE, MAP_IT as designed/developed by; NeGD India Stack Local lists MPSEDC as implementing agency and SeMT as publisher. The MP Semiconductor Policy 2025 identifies MPSEDC as under the Department of Science and Technology, but that policy-specific institutional fact does not identify eHRMS business-policy owner, current operator, host or data controller.",
+    "owner_named_as_published": "The eHRMS home page (content last updated 25 Jul 2022) retains a CoE, MAP_IT designed/developed footer; the Video Manual page credits CoE, MPSeDC. A Science & Technology Department order reproduced on the official CPCT portal states that MAP_IT was dissolved and its assets, projects, agreements, contracts, MOUs and mandates transferred to MPSEDC on 08 Feb 2021. NeGD India Stack Local names MPSEDC as implementing agency. These statements support institutional continuity/implementation attribution, but the current eHRMS policy owner, application authority, operator, host and data controller remain unverified.",
     "owner_entity_mapping_status": "not_resolved_to_canonical_owner",
     "system_category": "government_employee_human_resource_and_service_book_management",
     "public_portal_url": "https://hrms.mp.gov.in/",
@@ -502,9 +502,10 @@
       "Historical eHRMS Video Manual index lists Leave module configuration, employee request, recommendation and approval topics",
       "Historical eHRMS Video Manual index lists Attendance Configuration, Applying Attendance, Attendance Configuration Updation and Employee Data Update",
       "Historical eHRMS Video Manual index lists Orderbook configuration, approval and verification",
-      "Historical eHRMS Video Manual index lists office mapping and unmapping"
+      "Historical eHRMS Video Manual index lists office mapping and unmapping",
+      "Social Justice Directorate's signed letter dated 03 Feb 2026 directs online employee onboarding, leave, annual property declaration and ACR workflows through eHRMS; its department-specific registration and property-return snapshot is recorded separately in system coverage."
     ],
-    "observed_scope": "The 2022-07-25 portal content reports deployment in PRD, Civil Supplies Corporation, NHM, Health Directorate, Revenue etc. and more than one lakh employees onboarded. NeGD repeats the statement and lists MPSeDC as implementing agency. Named scope is incomplete and historical.",
+    "observed_scope": "The 2022-07-25 portal content reports deployment in PRD, Civil Supplies Corporation, NHM, Health Directorate, Revenue etc. and more than one lakh employees onboarded. NeGD repeats the statement and lists MPSeDC as implementing agency. Named scope is incomplete and historical. A Social Justice Directorate letter dated 03 Feb 2026 reports 640 officer/employee records registered across 52 districts and one FY 2025-26 annual property-declaration upload (Panna district) by that date. This is a department-specific dated implementation snapshot, not statewide coverage or an active-user measure.",
     "operational_status": "historically_reported_deployed_in_named_entities_as_of_portal_content_last_updated_2022_07_25",
     "status_currency": "Portal content last updated 25 Jul 2022; current December 2026 deployment, employee counts and active usage are not verified.",
     "employee_workflow_usage": "not_verified",
@@ -514,8 +515,8 @@
     "security_and_access_controls": "Public homepage displays SSO, OTP, username and DE login routes; current identity architecture, data classification, retention, audit logs and security controls are not described in reviewed public pages.",
     "evidence_grade": "V1",
     "last_reviewed_at": "2026-12-24",
-    "next_verification": "Obtain owner-confirmed entity coverage, active module catalogue, service-book/leave/transfer/ACR and attendance workflow boundaries, current data controller/operator, authorised aggregate usage, security controls, retention and official integration terms. Specifically verify whether eHRMS attendance is used in any entity also covered by SARTHAK or MandiBoard Upasthiti; no integration may be inferred from API capability alone.",
-    "notes": "The public portal content footer is dated 25 Jul 2022; a 2026 copyright footer does not refresh that content date. The more-than-one-lakh statement is historical and lacks a current measurement cut-off. eHRMS handles sensitive employee/family/service information. The Observatory stores no employee records, names, numbers, addresses, family, nominee, payroll or APAR values. The public video-manual index also lists eHRMS Attendance, Leave and Orderbook topics, with its own Last Updated date of 25 Jul 2022. These are historical module references, not current proof of deployment or usage. SARTHAK is separately described as HRMS-integrable via API, but no specific eHRMS↔SARTHAK connection is confirmed.",
+    "next_verification": "Obtain owner-confirmed entity coverage, active module catalogue, service-book/leave/transfer/ACR and attendance workflow boundaries, current data controller/operator, authorised aggregate usage, security controls, retention and official integration terms. Specifically verify whether eHRMS attendance is used in any entity also covered by SARTHAK or MandiBoard Upasthiti; no integration may be inferred from API capability alone. Obtain the original S&T order and 21 Nov 2024 GAD eHRMS direction; map policy owner vs implementing agency vs department process owner; verify whether Department Enquiry System under the same hrms.mp.gov.in domain is a separate app, linked module or shared identity/data service; validate current Social Justice workforce denominator and HRMS completion measures.",
+    "notes": "The public portal content footer is dated 25 Jul 2022; a 2026 copyright footer does not refresh that content date. The more-than-one-lakh statement is historical and lacks a current measurement cut-off. eHRMS handles sensitive employee/family/service information. The Observatory stores no employee records, names, numbers, addresses, family, nominee, payroll or APAR values. The public video-manual index also lists eHRMS Attendance, Leave and Orderbook topics, with its own Last Updated date of 25 Jul 2022. These are historical module references, not current proof of deployment or usage. SARTHAK is separately described as HRMS-integrable via API, but no specific eHRMS↔SARTHAK connection is confirmed. Current eHRMS Video Manual footer credits CoE, MPSeDC while the older home-page footer still says CoE, MAP_IT. The 08 Feb 2021 S&T transfer order reproduced on official CPCT portal describes transfer of MAP_IT assets/projects/mandates to MPSEDC; original signed order is not independently retrieved. The Social Justice Directorate letter is only a dated department implementation snapshot; it does not establish statewide HRMS adoption.",
     "historical_module_documentation": {
       "source_id": "SRC-MP-EHRMS-VIDEO-MANUAL-2022-07-25",
       "claim_id": "CLM-MP-EHRMS-ATTENDANCE-MODULE-2022-07-25",
@@ -669,5 +670,37 @@
     "last_reviewed_at": "2026-12-24",
     "next_verification": "Confirm whether this is exactly the Mandi Board Upasthiti App referenced in NIC's eMANDI September 2026 profile; confirm deployment in Divisional/Technical Wings and other Mandi offices, current version, Mandi employee population, process owner, app/backend operator, data controller, integration with eMANDI HR/Payroll or SARTHAK, and biometric/location governance. Obtain role-level and aggregate-only evidence.",
     "notes": "PDF screenshots show illustrative employee IDs, photos, attendance records and precise Bhopal locations; none are copied into Observatory data. No face/eye template, selfie, GPS coordinates, home/office location, employee identity or attendance record is ingested."
+  },
+  {
+    "system_observation_id": "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024",
+    "system_name": "Madhya Pradesh Department Enquiry System",
+    "owner_entity_candidate_id": null,
+    "owner_named_as_published": "Public About page says the system serves regular employees of GAD and other departments and is designed/developed by CoE, MPSEDC. The role page describes one Ministry-level Department Admin per department, with Department Admins able to create Nodal Officers and view district/case-ID reports. Actual policy owner, competent disciplinary authority, current application operator, host and data controller are not formally identified in the public pages reviewed.",
+    "owner_entity_mapping_status": "not_resolved_to_canonical_owner",
+    "system_category": "government_internal_employee_disciplinary_enquiry_and_case_management",
+    "public_portal_url": "https://hrms.mp.gov.in/s_a_p/DE/Home/AboutUs",
+    "official_description_url": "https://hrms.mp.gov.in/s_a_p/DE/Home/AboutUs",
+    "source_claim_id": "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
+    "publicly_described_capabilities": [
+      "Departmental enquiry documentation for regular employees of GAD and other departments",
+      "User roles listed as Nodal Officer, Disciplinary Officer, Delinquent Officer and Inquiry Officer",
+      "Disciplinary Officer records new/old enquiry cases, employee particulars, charges and enquiry status",
+      "Inquiry Officer stores hearing dates, witnesses, submitted evidence and enquiry-related orders",
+      "Disciplinary Authority uploads final decisions and orders",
+      "Pending case/status monitoring",
+      "Department Admin role described at Ministry level, one per department",
+      "Department Admin may create Ministry-level Nodal Officers and view district-wise and case-ID-wise enquiry reports"
+    ],
+    "observed_scope": "Public portal identifies GAD and other departments; departmental admin role page describes one Ministry-level Department Admin per department. Actual department coverage, current user activity and case counts are not stated in the reviewed pages.",
+    "operational_status": "public_portal_and_workflow_description_observed_current_production_use_not_verified",
+    "employee_workflow_usage": "not_verified",
+    "department_integrations": "not_verified",
+    "live_data_refresh": "Not stated",
+    "vendor_and_contract": "Portal footer credits CoE, MPSEDC as designer/developer. Current contract, maintenance, hosting and operating arrangements are not described.",
+    "security_and_access_controls": "Public pages describe restricted disciplinary enquiry roles and sensitive case material. Security architecture, retention, role permissions, legal holds, audit logs and privacy controls are not disclosed in the pages reviewed. No login or case data accessed.",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "next_verification": "Confirm current app identity/product boundary relative to eHRMS, application/system owner, GAD vs department disciplinary policy authority, designated process owner, department coverage, actual role assignments, approved SOP, record authority, retention, legal hold, data classification and audit controls. Do not collect employee identities, charges, witness/evidence records, confidential case files or decisions.",
+    "notes": "This is a separately named public application path under hrms.mp.gov.in. The common domain does not prove it is an eHRMS module, shares a database or has a unified identity layer. It is an existing capability signal; do not propose another disciplinary case-management system until current owner and coverage are validated. No personnel or case-level records are stored."
   }
 ]

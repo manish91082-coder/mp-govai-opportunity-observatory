@@ -358,5 +358,37 @@
     "current_dec_2026_status": "not_verified",
     "indore_office_specific_active_users": null,
     "notes": "NIC reports eMANDI in 259 APMCs; HR module in 259 Mandi offices, seven divisional offices and 13 technical division offices; HR dashboards/reports; Mandi Board Upasthiti App in Division/Technical Wings; and Payroll Module developed/implemented for MPSAMB. Payment Gateway Integration and Finance Management System are under development; rollout to all 301 Sub-APMCs and AGRMARKET 2.0 / CRISP integrations are work items. The 301 Sub-APMC figure is not completed rollout. No active-user count, individual employee coverage, current Dec 2026 usage, detailed HR SOP or Indore-specific count is published."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-EHRMS-SOCIAL-JUSTICE-2026-02",
+    "system_name": "Madhya Pradesh eHRMS — Social Justice Directorate implementation snapshot",
+    "system_category": "departmental_employee_hrms_onboarding_leave_and_annual_declaration",
+    "scope": "Directorate of Social Justice and Disabled Persons Welfare; 52 districts referenced in the Directorate's 03 Feb 2026 letter. Not a statewide MP Government coverage total.",
+    "snapshot_date": "2026-02-03",
+    "snapshot_date_precision": "exact_official_directorate_letter_date; underlying employee-registration cutoff and monthly activity window not separately defined",
+    "metric_values": [
+      {
+        "metric": "Officer/employee information registered in eHRMS",
+        "value": 640,
+        "unit": "records/persons as reported by the Directorate across 52 districts; workforce denominator not provided"
+      },
+      {
+        "metric": "Districts with registration reported",
+        "value": 52,
+        "unit": "districts; only the districts in this department-specific letter, not full MP coverage"
+      },
+      {
+        "metric": "FY 2025-26 annual property declarations uploaded",
+        "value": 1,
+        "unit": "one employee submission reported from Panna district by 03 Feb 2026"
+      }
+    ],
+    "statement_status": "official_department_directorate_letter_2026-02-03",
+    "source_id": "SRC-MP-SOCIAL-JUSTICE-EHRMS-LETTER-2026-02-03",
+    "claim_id": "CLM-MP-SOCIAL-JUSTICE-EHRMS-ADOPTION-2026-02-03",
+    "verification_grade": "V1_official_directorate_signed_letter_not_independent_audit",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "The letter repeats directions to onboard all department officials/employees, update leave records, apply for 2026 leave online, and submit FY 2025-26 annual property declaration and ACR through eHRMS. It does not give total sanctioned/working strength, denominator by district, active users, leave transaction counts, ACR submission count or reasons for low declaration upload. The 640 figure is not an active-user measure; one property declaration must not be mislabelled as one ACR."
   }
 ]
