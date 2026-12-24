@@ -245,13 +245,14 @@ def main():
             if len(value)!=4: ERRORS.append("expected four historical eMandi process hypotheses")
         elif name=="system_owner_validation_queue":
             known_candidates={x.get("candidate_id") for x in (load("igod_digital_service_candidates") or [])}
+            known_systems={x.get("system_observation_id") for x in (load("digital_system_observations") or [])}
             known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
             for i,item in enumerate(value):
                 require(item,["validation_id","system_candidate_id","system_name","priority","nominated_owner_verified","owner_identity_status","validation_status","external_contact_status","request_template_path","linked_evidence_claim_ids","required_confirmation_topics","privacy_and_security_boundaries","acceptance_gate","approved_to_send"],f"system_owner_validation_queue[{i}]")
-                if item.get("system_candidate_id") not in known_candidates: ERRORS.append(f"system_owner_validation_queue[{i}]: system candidate missing")
+                if item.get("system_candidate_id") not in known_candidates and item.get("system_candidate_id") not in known_systems: ERRORS.append(f"system_owner_validation_queue[{i}]: candidate/system reference missing")
                 if any(x not in known_claims for x in item.get("linked_evidence_claim_ids",[])): ERRORS.append(f"system_owner_validation_queue[{i}]: evidence claim missing")
                 if item.get("validation_status")!="draft_not_sent" or item.get("external_contact_status")!="not_contacted" or item.get("approved_to_send") is not False or item.get("nominated_owner_verified") is not False: ERRORS.append(f"system_owner_validation_queue[{i}]: owner validation must remain draft-only and unsent")
-            if len(value)!=1: ERRORS.append("expected one initial P1 eMandi owner-validation queue record")
+            if len(value)!=2: ERRORS.append("expected eMandi and cross-system HR P1 owner-validation queue records")
         elif name=="igod_entity_crosswalk":
             memberships=load("igod_directory_memberships") or []
             known_memberships={x.get("membership_id") for x in memberships}
