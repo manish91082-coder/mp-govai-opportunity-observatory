@@ -24,7 +24,10 @@
         "type": "string"
       },
       "parent_entity_candidate_id": {
-        "type": "string"
+        "type": [
+          "string",
+          "null"
+        ]
       },
       "parent_igod_organization_id": {
         "type": "string"
@@ -125,6 +128,16 @@
             }
           }
         }
+      },
+      "candidate_selector_entity_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "uniqueItems": true
+      },
+      "parent_resolution_status": {
+        "type": "string"
       }
     }
   },
