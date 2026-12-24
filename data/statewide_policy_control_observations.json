@@ -235,5 +235,48 @@
       "Do not build a duplicate platform while the existing Department Enquiry System's approved scope and completeness are unverified."
     ],
     "notes": "The public Department Enquiry System is an existing implementation candidate. Its presence and published onboarding roles do not prove every covered class is onboarded or every procedural stage is electronic."
+  },
+  {
+    "observation_id": "POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30",
+    "observation_type": "historical_GAD_operational_departmental_enquiry_portal_instruction",
+    "issuer": "General Administration Department, Government of Madhya Pradesh",
+    "document_number": "F 11-05/2021/1-10 (30 Apr 2024), citing 425/1840713/2022/3/1 (26 Apr 2024)",
+    "issued_on": "2024-04-30",
+    "scope": "All departments; pending departmental enquiry cases and subsequent departmental enquiry proceedings, according to the 30 Apr 2024 circular text reproduced on the archive page.",
+    "directive_summary": "The reproduced 30 Apr 2024 GAD technical-assistance circular states that all departments were to come online by 30 Apr 2024 for pending departmental enquiry cases on the portal created for those cases and that all departmental enquiry proceedings were to be conducted only on that portal. It refers to a MAP_IT technical-assistance channel. The original PDF is sign-in gated; actual compliance and current portal identity remain unverified.",
+    "source_id": "SRC-MP-GAD-DE-PORTAL-TECH-ASSISTANCE-2024-04-30",
+    "claim_ids": [
+      "CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30",
+      "CLM-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-METADATA-2024-04-26"
+    ],
+    "implementation_status": "historical_portal_onboarding_instruction_published_actual_department_onboarding_not_verified",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "S_third_party_circular_page_body_reproduction_original_attachment_not_read",
+    "reviewed_at": "2026-12-24",
+    "control_requirements": [
+      "Identify the portal referred to by the 26 Apr 2024 GAD circular and establish whether it is the current hrms.mp.gov.in Department Enquiry System or a predecessor/different portal.",
+      "Reconcile the 2024 instruction's all-department onboarding expectation against the current legally covered department/class list and the public 52-row Nodal Officer roster.",
+      "Obtain dated owner-authorised aggregate evidence of departments and pending cases migrated online by the 30 Apr 2024 target; no employee or case data.",
+      "Clarify the historical MAP_IT support reference against the 2021 institutional transfer to MPSeDC and establish the current system support/operator owner."
+    ],
+    "notes": "The page body is visible on a third-party circular archive; linked Google Drive attachment is sign-in gated. This is a historic operational instruction, separate from the 2026 Rule 30A statutory amendment. Do not infer actual compliance or current portal identity."
+  },
+  {
+    "observation_id": "POL-MP-DE-RULE10-ONLINE-SCN-INDEX-2023-07-14",
+    "observation_type": "metadata_only_GAD_departmental_enquiry_online_SCN_circular",
+    "issuer": "General Administration Department, Government of Madhya Pradesh (as indexed)",
+    "document_number": "एफ-6-1-2022-3-एक",
+    "issued_on": "2023-07-14",
+    "scope": "Index metadata associates the circular with MP CCA Rules 1966, Rule 10 amendment and show-cause notices through an online portal.",
+    "directive_summary": "A third-party index lists a 14 Jul 2023 GAD circular under a title connecting the CCA Rules 1966, Rule 10 amendment and show-cause notice through an online portal. The circular itself was not retrieved; no Rule 10 amendment wording, portal name, service-mode or actual use is asserted.",
+    "source_id": "SRC-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-2023-07-14",
+    "claim_ids": [
+      "CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14"
+    ],
+    "implementation_status": "metadata_only_original_circular_content_not_retrieved",
+    "current_compliance_status": "not_verified",
+    "evidence_grade": "S_third_party_index_metadata_only",
+    "reviewed_at": "2026-12-24",
+    "notes": "Historical lead only. Do not treat it as proof that the 2023 Rule 10 SCN online workflow is the current Department Enquiry System or that it satisfies Rule 30A."
   }
 ]

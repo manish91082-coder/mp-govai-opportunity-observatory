@@ -130,7 +130,10 @@
       "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24",
       "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
       "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08",
-      "CLM-SRSGOVT-MP-GAD-CCA-INDEX-METADATA-2026-03-16"
+      "CLM-SRSGOVT-MP-GAD-CCA-INDEX-METADATA-2026-03-16",
+      "CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30",
+      "CLM-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-METADATA-2024-04-26",
+      "CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14"
     ],
     "required_confirmation_topics": [
       "Which department or employee classes are covered by Rule 30A and which order/designation establishes that scope?",
@@ -144,7 +147,11 @@
       "What is the system-of-record and official case file custodian for charges, replies, evidence, inquiry report, decision/order, service proof and appeal?",
       "What are the system product ID, application/database/SSO identity, host/operator, service provider, data controller/processor and MPSeDC's current support scope?",
       "What access-control, legal-hold, retention, encryption, audit log, backup/DR and security controls apply to restricted disciplinary enquiry data?",
-      "What aggregate metrics may be provided without employee/case identifiers: department onboarding, active monthly cases, stage ageing bands, service-mode counts, closure/appeal counts and electronic-stage completeness?"
+      "What aggregate metrics may be provided without employee/case identifiers: department onboarding, active monthly cases, stage ageing bands, service-mode counts, closure/appeal counts and electronic-stage completeness?",
+      "Identify the portal referenced in GAD circular F 11-05/2021/1-10 dated 30 Apr 2024 and underlying GAD circular 425/1840713/2022/3/1 dated 26 Apr 2024; confirm whether it is the current hrms.mp.gov.in Department Enquiry System or a predecessor.",
+      "Validate the 30 Apr 2024 instruction that departments bring pending departmental enquiry cases online and conduct all enquiry proceedings on the portal, using dated owner-authorised aggregate counts only.",
+      "Retrieve GAD circular एफ-6-1-2022-3-एक dated 14 Jul 2023 on Rule 10 online show-cause notices and map its application/process scope without assuming it is the current portal.",
+      "Clarify the historical MAP_IT technical-assistance reference in the 30 Apr 2024 circular against the 2021 MAP_IT-to-MPSeDC transfer; identify the current support, maintenance and operating authority."
     ],
     "privacy_and_security_boundaries": [
       "No employee names, IDs, mobile numbers, personal/official email addresses, case IDs, charge details, allegations, evidence, witness identity, hearing minutes, findings or final orders.",

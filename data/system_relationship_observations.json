@@ -253,7 +253,7 @@
     "system_b_id": "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024",
     "relationship_type": "possible_shared_portal_platform_employee_identity_or_related_application",
     "relationship_status": "identity_mapping_unresolved",
-    "evidence_basis": "Both public products are hosted under hrms.mp.gov.in. eHRMS describes service-book, leave, transfer and employee records; the separately named Department Enquiry System describes disciplinary case records, hearing/witness/evidence documentation and final orders, with CoE MPSEDC design/development credit. No source reviewed identifies whether the Enquiry System is a module, companion application, shared identity service, or separate app/database.",
+    "evidence_basis": "Both public products are hosted under hrms.mp.gov.in. eHRMS describes service-book, leave, transfer and employee records; the separately named Department Enquiry System describes disciplinary case records, hearing/witness/evidence documentation and final orders, with CoE MPSEDC design/development credit. No source reviewed identifies whether the Enquiry System is a module, companion application, shared identity service, or separate app/database. The 30 Apr 2024 GAD technical-assistance circular also refers to a portal created for pending departmental enquiries and directs all DE action on that portal; it does not name the product in the accessible excerpt. A 14 Jul 2023 index separately mentions Rule 10 show-cause notice through an online portal, but its circular text is unread. These historical references must be reconciled with the current hrms.mp.gov.in Department Enquiry System before product identity or continuity is inferred.",
     "overlap_scope": "Employee identity and establishment references, departmental administrative roles, disciplinary status/orders and potential links to service-book or ACR records.",
     "no_duplicate_build_rule": "Do not procure or build a separate employee disciplinary-enquiry/case-management application or integrate case records into eHRMS until the current product identity, data boundary, legal records authority, retention/hold requirements and authorised interfaces are documented.",
     "unresolved_items": [
@@ -262,21 +262,29 @@
       "Policy authority vs departmental disciplinary authority and record custodian",
       "Current deployed department list and active role/office coverage",
       "Authoritative location of charge-sheets, hearings, evidence, final orders and retention/legal-hold data",
-      "Data controller/processor split, access control, security and audit"
+      "Data controller/processor split, access control, security and audit",
+      "Identity of the departmental-enquiry portal referenced in GAD circulars dated 26/30 Apr 2024 and whether it is the current hrms.mp.gov.in DE application or a predecessor/different portal",
+      "Relationship of the indexed 14 Jul 2023 Rule 10 online-SCN circular to the 2024 enquiry portal and 2026 Rule 30A framework"
     ],
     "source_ids": [
       "SRC-MP-EHRMS-PORTAL-2022-07-25",
       "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024",
       "SRC-MP-DEPARTMENT-ENQUIRY-DEPT-ADMIN-ROLES-2026-12-24",
       "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
-      "SRC-MPHC-MAPIT-DISSOLUTION-ORDER-2021-12-04"
+      "SRC-MPHC-MAPIT-DISSOLUTION-ORDER-2021-12-04",
+      "SRC-MP-GAD-DE-PORTAL-TECH-ASSISTANCE-2024-04-30",
+      "SRC-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-2024-04-26",
+      "SRC-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-2023-07-14"
     ],
     "claim_ids": [
       "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25",
       "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
       "CLM-MP-DEPARTMENT-ENQUIRY-ADMIN-ROLE-DESIGN-2026-12-24",
       "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
-      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08"
+      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08",
+      "CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30",
+      "CLM-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-METADATA-2024-04-26",
+      "CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14"
     ],
     "evidence_grade": "V1",
     "reviewed_at": "2026-12-24"

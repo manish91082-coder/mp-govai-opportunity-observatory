@@ -427,14 +427,14 @@
           "CoE, MPSeDC (current About page footer and 2024 manual cover)",
           "CoE, MAP_IT (legacy embedded login screenshot within the 2024 manual)"
         ],
-        "note": "The official MP High Court-hosted copy of the 2021 S&T order transfers MAP_IT activities/contracts to MPSeDC. Current product maintenance and release owner still require owner confirmation."
+        "note": "The official MP High Court-hosted copy of the 2021 S&T order transfers MAP_IT activities/contracts to MPSeDC. Current product maintenance and release owner still require owner confirmation. A 30 Apr 2024 GAD technical-assistance circular refers to MAP_IT technical support; the attachment is unread and the 2021 transfer order moved MAP_IT activities/contracts to MPSeDC. Treat the 2024 label as historic; validate the current maintainer."
       },
       "implementation_agency": {
         "status": "developer_and_onboarding_support_published_formal_implementation_scope_not_contract_verified",
         "named_as_published": [
           "CoE, MPSeDC (manual cover); portal says MPSeDC team supports Department Admin account onboarding."
         ],
-        "note": "Current implementation contract or department-wise rollout responsibility is not published."
+        "note": "Current implementation contract or department-wise rollout responsibility is not published. The 30 Apr 2024 circular refers to a MAP_IT technical-assistance channel for the historical portal rollout. It does not establish the current implementation/support contract."
       },
       "hosting_and_operations": {
         "status": "public_path_observed_host_operator_unpublished",
@@ -462,7 +462,10 @@
       "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
       "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
       "SRC-MP-DE-NODAL-ROSTER-2026-12-24",
-      "SRC-MPHC-MAPIT-DISSOLUTION-ORDER-2021-12-04"
+      "SRC-MPHC-MAPIT-DISSOLUTION-ORDER-2021-12-04",
+      "SRC-MP-GAD-DE-PORTAL-TECH-ASSISTANCE-2024-04-30",
+      "SRC-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-2024-04-26",
+      "SRC-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-2023-07-14"
     ],
     "claim_ids": [
       "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
@@ -470,7 +473,10 @@
       "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09",
       "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
       "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24",
-      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08"
+      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08",
+      "CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30",
+      "CLM-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-METADATA-2024-04-26",
+      "CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14"
     ],
     "owner_identity_verified": false,
     "current_dec_2026_assignment_verified": false,
@@ -484,7 +490,8 @@
       "Obtain current portal operator/host, data controller, official case-file record custodian, retention/legal-hold and audit controls.",
       "Validate Rule 30A covered department/class and portal designation; prove end-to-end electronic stages, Rule 30 service modes and Rule 14(7) VC permission controls.",
       "Obtain dated department-role onboarding status and current non-test Nodal/Disciplinary Authority assignment counts; no names/emails.",
-      "Obtain current portal operator/host, data controller, official case-file record custodian, retention/legal-hold and audit controls."
+      "Obtain current portal operator/host, data controller, official case-file record custodian, retention/legal-hold and audit controls.",
+      "Identify the portal named/referred to in GAD's 26/30 Apr 2024 instructions, reconcile the 2024 MAP_IT technical-support label with MPSeDC successor status, and verify whether this is the current Department Enquiry System."
     ]
   },
   {

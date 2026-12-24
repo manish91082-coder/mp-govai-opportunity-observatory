@@ -578,5 +578,44 @@
     "privacy_security_boundary": "No employee identity, case ID, charges, witness, evidence, hearing minutes, findings or final orders may enter public Observatory data. Use authorised aggregate/role-level evidence only; access and retention require owner validation.",
     "duplicate_build_decision": "retain_existing_portal_pending_assessment",
     "next_validation_action": "Obtain an approved current SOP and owner-authorised, dated role/system-of-record evidence for this control."
+  },
+  {
+    "control_id": "DE-CCA-21",
+    "control_name": "Pre-Rule 30A statewide departmental-enquiry portal instruction",
+    "legal_basis": "GAD Circular F 11-05/2021/1-10 dated 30 Apr 2024, citing GAD Circular 425/1840713/2022/3/1 dated 26 Apr 2024; distinct from statutory Rule 30A (09 Mar 2026)",
+    "statutory_requirement": "The reproduced 30 Apr 2024 GAD instruction says all departments were to bring pending departmental enquiry cases online on the portal created for that purpose by 30 Apr 2024, and all departmental enquiry proceedings were to be conducted only on that portal. This is a historic administrative instruction, not a substitute for Rule 30A's current legal scope.",
+    "existing_portal_evidence": "The 30 Apr 2024 circular page reproduces the portal-onboarding instruction and mentions a MAP_IT technical-assistance channel. The portal referred to is not named in the reproduced excerpt; it is not yet proven to be the current hrms.mp.gov.in Department Enquiry System.",
+    "evidence_status": "historical_GAD_instruction_reproduced_original_attachment_sign_in_gated_portal_identity_and_compliance_not_verified",
+    "linked_system_ids": [
+      "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+    ],
+    "claim_ids": [
+      "CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30",
+      "CLM-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-METADATA-2024-04-26",
+      "CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14"
+    ],
+    "source_ids": [
+      "SRC-MP-GAD-DE-PORTAL-TECH-ASSISTANCE-2024-04-30",
+      "SRC-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-2024-04-26",
+      "SRC-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-2023-07-14"
+    ],
+    "accountable_role_hypothesis": [
+      "GAD policy/administrative authority",
+      "Department Admin and departmental administrative owners",
+      "Current system operator and record custodian; identity unresolved"
+    ],
+    "acceptance_criteria": [
+      "Read original 26 Apr and 30 Apr 2024 GAD circular PDFs and establish exact portal/product identifiers.",
+      "Determine whether the 2024 portal is the existing public Department Enquiry System or a predecessor/other platform.",
+      "Obtain dated owner-authorised aggregate evidence for departments and pending cases brought online by the 30 Apr 2024 target; public roster alone is not enough.",
+      "Explain the 2023 Rule 10 online-SCN circular's relationship to the 2024 portal and 2026 Rule 30A, after original circular text is obtained.",
+      "Reconcile the 2024 MAP_IT technical-support label with the 2021 MAP_IT-to-MPSeDC transfer without assuming current operator or application ownership."
+    ],
+    "owner_confirmation_required": true,
+    "verification_status": "not_verified",
+    "human_authority_boundary": "The portal may route and preserve records only. No AI issues, approves, signs or serves notices; appoints an inquiry officer; decides evidence; recommends or determines penalties; or performs any disciplinary act. Every legal action remains with the competent human authority.",
+    "privacy_security_boundary": "No employee names, phone/email addresses, case IDs, charges, allegations, witness identities, evidence, inquiry reports, orders or credentials in the Observatory. Use only public circulars and authorised aggregate/role-level confirmation.",
+    "duplicate_build_decision": "retain_existing_portal_pending_assessment",
+    "next_validation_action": "Retrieve the original 26/30 Apr 2024 GAD circulars and validate the referred portal identity and dated department onboarding aggregates."
   }
 ]
