@@ -1086,6 +1086,50 @@ class StructureTests(unittest.TestCase):
         self.assertIn("sandbox", claim["scope_limit"].lower())
         self.assertFalse(load("indore_admin_pilot_summary.json")["lgd_bulk_dataset_access_route"]["dataset_bytes_retrieved"])
 
+    def test_evidhansabha_is_recorded_as_existing_system_and_not_currently_reverified(self):
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07")
+        system = next(x for x in load("digital_system_observations.json") if x["system_observation_id"] == "SYSOBS-EVIDHAN-SABHA-2025")
+        coverage = next(x for x in load("system_coverage_observations.json") if x["observation_id"] == "SYS-COVERAGE-EVIDHAN-SABHA-NIC-2025-07")
+        self.assertFalse(source["enabled"])
+        self.assertEqual(claim["verification_status"], "official_nic_state_profile_reports_implemented_evidhansabha_workflow_and_54_department_onboarding_july2025")
+        self.assertEqual(system["operational_status"], "implemented_as_reported_in_NIC_State_Profile_July_2025")
+        self.assertEqual(system["reported_department_onboarding_count"], 54)
+        self.assertEqual(system["employee_workflow_usage"], "not_verified")
+        self.assertEqual(system["department_integrations"], "not_verified")
+        self.assertEqual(coverage["statement_status"], "official_nic_state_profile_july_2025")
+        self.assertEqual(coverage["current_dec_2026_status"], "not_verified")
+        metrics = {x["metric"]: x["value"] for x in coverage["metric_values"]}
+        self.assertEqual(metrics["Departments onboarded"], 54)
+        self.assertEqual(metrics["Assurances"], 10220)
+        self.assertEqual(metrics["MLA online questions"], 26209)
+        self.assertEqual(metrics["MLA online non-official resolutions"], 88)
+
+    def test_vidhan_sabha_secretariat_is_separate_from_parliamentary_affairs_department(self):
+        entities = load("entities.json")
+        secretariat = next(x for x in entities if x["entity_id"] == "MP-VIDHAN-SABHA-SECRETARIAT")
+        department = next(x for x in entities if x["entity_id"] == "MP-DEPT-PARLIAMENTARY")
+        self.assertEqual(secretariat["entity_type"], "legislature_secretariat")
+        self.assertIsNone(secretariat["parent_entity_id"])
+        self.assertEqual(department["entity_type"], "department")
+        self.assertNotEqual(secretariat["entity_id"], department["entity_id"])
+        self.assertIn("not an executive department", secretariat["classification_status"])
+
+    def test_parliamentary_system_crosswalk_covers_all_11_no157_functions_without_confirming_gaps(self):
+        rows = load("department_system_crosswalk.json")
+        hypotheses = [x for x in load("department_workflow_hypotheses.json") if x["department_entity_id"] == "MP-DEPT-PARLIAMENTARY"]
+        self.assertEqual(len(rows), 11)
+        self.assertEqual({x["schedule_serial"] for x in rows}, {str(n) for n in range(1,12)})
+        self.assertEqual({x["hypothesis_id"] for x in rows}, {x["hypothesis_id"] for x in hypotheses})
+        self.assertTrue(all(x["workflow_gap_confirmed"] is False for x in rows))
+        self.assertTrue(all(x["duplicate_check_required"] is True for x in rows))
+        assurance = next(x for x in rows if x["schedule_serial"] == "8")
+        self.assertIn("10,220 assurance", assurance["existing_system_evidence"])
+        interdepartmental = next(x for x in rows if x["schedule_serial"] == "11")
+        self.assertEqual(interdepartmental["existing_system_overlap"], "partial_interdepartmental_reply_workflow")
+        liaison = next(x for x in rows if x["schedule_serial"] == "4")
+        self.assertEqual(liaison["existing_system_overlap"], "no_specific_capability_documented")
+
     def test_historical_indore_role_structure_contains_no_people_or_current_workforce_claims(self):
         rows=load("historical_role_structure_observations.json")
         self.assertEqual(len(rows),5)

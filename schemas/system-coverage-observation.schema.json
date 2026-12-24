@@ -64,7 +64,10 @@
       "type": "boolean"
     },
     "statement_status": {
-      "const": "uncorrected_assembly_proceedings_not_for_publication"
+      "enum": [
+        "uncorrected_assembly_proceedings_not_for_publication",
+        "official_nic_state_profile_july_2025"
+      ]
     },
     "source_id": {
       "type": "string"
@@ -85,6 +88,9 @@
       ]
     },
     "notes": {
+      "type": "string"
+    },
+    "snapshot_date_precision": {
       "type": "string"
     }
   },

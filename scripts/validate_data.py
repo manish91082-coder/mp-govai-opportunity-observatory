@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -389,8 +389,28 @@ def main():
                 require(item,["observation_id","system_name","system_category","scope","snapshot_date","metric_values","statement_status","source_id","claim_id","verification_grade","current_dec_2026_status"],f"system_coverage_observations[{i}]")
                 if item.get("observation_id") in seen: ERRORS.append(f"system_coverage_observations[{i}]: duplicate observation id")
                 seen.add(item.get("observation_id"))
-                if item.get("statement_status")!="uncorrected_assembly_proceedings_not_for_publication": ERRORS.append(f"system_coverage_observations[{i}]: Assembly transcript publication caveat missing")
+                if item.get("statement_status") not in {"uncorrected_assembly_proceedings_not_for_publication","official_nic_state_profile_july_2025"}: ERRORS.append(f"system_coverage_observations[{i}]: statement provenance/status must be explicit")
+                if item.get("statement_status")=="uncorrected_assembly_proceedings_not_for_publication" and item.get("source_id")!="SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23": ERRORS.append(f"system_coverage_observations[{i}]: Assembly transcript rows must retain source-specific caveat")
+                if item.get("statement_status")=="official_nic_state_profile_july_2025":
+                    if item.get("source_id")!="SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07": ERRORS.append(f"system_coverage_observations[{i}]: NIC profile row source mismatch")
+                    if item.get("snapshot_date_precision")!="publication_month_only; source does not specify metric-period basis": ERRORS.append(f"system_coverage_observations[{i}]: preserve month-only snapshot and metric-period caveat")
                 if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"system_coverage_observations[{i}]: do not present Feb 2026 snapshot as Dec 2026 live status")
+        elif name=="department_system_crosswalk":
+            seen=set()
+            source_ids={x.get("source_id") for x in load("sources") or []}
+            claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
+            hypothesis_ids={x.get("hypothesis_id") for x in load("department_workflow_hypotheses") or []}
+            system_ids={x.get("system_observation_id") for x in load("digital_system_observations") or []}
+            for i,item in enumerate(value):
+                require(item,["crosswalk_id","department_entity_id","hypothesis_id","schedule_serial","system_observation_id","existing_system_overlap","existing_system_evidence","scope_limit","uncovered_or_unverified","duplicate_automation_gate","overlap_status","workflow_gap_confirmed","baseline_status","duplicate_check_required","source_ids","claim_ids"],f"department_system_crosswalk[{i}]")
+                if item.get("crosswalk_id") in seen: ERRORS.append(f"department_system_crosswalk[{i}]: duplicate crosswalk_id")
+                seen.add(item.get("crosswalk_id"))
+                if item.get("department_entity_id")!="MP-DEPT-PARLIAMENTARY": ERRORS.append(f"department_system_crosswalk[{i}]: only the PA Department is expected")
+                if item.get("hypothesis_id") not in hypothesis_ids: ERRORS.append(f"department_system_crosswalk[{i}]: missing No.157 workflow hypothesis")
+                if item.get("system_observation_id") not in system_ids: ERRORS.append(f"department_system_crosswalk[{i}]: missing existing-system observation")
+                if not set(item.get("source_ids",[])).issubset(source_ids) or not set(item.get("claim_ids",[])).issubset(claim_ids): ERRORS.append(f"department_system_crosswalk[{i}]: unresolved source/claim references")
+                if item.get("workflow_gap_confirmed") is not False or item.get("baseline_status")!="not_obtained" or item.get("duplicate_check_required") is not True: ERRORS.append(f"department_system_crosswalk[{i}]: do not confirm gap or skip duplicate check")
+            if len(value)!=11 or {x.get("schedule_serial") for x in value}!={str(n) for n in range(1,12)}: ERRORS.append("department_system_crosswalk: require one row for each of 11 No.157 Schedule subjects")
         elif name=="opportunity_hypotheses":
             seen=set()
             for i,item in enumerate(value):
