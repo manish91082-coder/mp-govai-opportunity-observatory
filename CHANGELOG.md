@@ -1,3 +1,9 @@
+## 3.6 — 24 December 2026
+- Added 11 Parliamentary Affairs Schedule-to-workflow discovery hypotheses from Gazette No.157 page 313.
+- Added schema, validator, regression tests and dashboard table; preserved zero verified workflows / zero confirmed gaps.
+- Strengthened Ministerial Assurance human-only guard: AI cannot approve fulfilment, change Government response, or issue/submit official Assembly response.
+- Run #80 passed 95 structure tests before the new workflow dataset commit; follow-up CI is the pending acceptance gate.
+
 ## 3.5 — 24 December 2026
 - Recorded 11 Parliamentary Affairs Department workflow discovery hypotheses mapped one-to-one to Gazette No.157 page-313 policy subjects.
 - Kept current workflows, branch owners, competent authorities, SOPs/forms, system coverage, eOffice routing, metrics and gaps unverified.

@@ -357,3 +357,12 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - No.157 continuation/full Schedule and original Government Press PDF/hash remain pending.
 - Sensitive political/constitutional/committee/Cabinet decisions are explicitly prohibited from AI decision-making; public dataset contains only non-personal function metadata.
 - Next: obtain current organisation chart, branch-wise SOPs, Assembly procedure manuals, delegation orders, eOffice/system routing maps and authorised aggregate baseline metrics. Reject any proposal already covered by current native systems or without measured need.
+
+
+## Current checkpoint — 24 Dec 2026, after Parliamentary Affairs workflow map
+
+- Run #80: SUCCESS, 95/95 structure tests, dataset validation and JS syntax.
+- New commit after Run #80: 1a7c5a2 added 11 No.157 Parliamentary Affairs workflow hypotheses, schema, validator, tests and dashboard.
+- Follow-up safety correction commit: 9630160 adds explicit human-only approval/issuance guard for Ministerial Assurance workflow.
+- A CI run on the follow-up commit is the current acceptance point; do not describe the new workflow-hypothesis change as CI-passed until that run completes.
+- Existing evidence boundaries remain: page 313 only for No.157; No.154 first page only; No.239 complete visible page but original PDF/hash pending; No.369 complete archive text but original Government Press copy/hash pending.

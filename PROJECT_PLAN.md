@@ -331,3 +331,12 @@ Annexure 1 shows 22 categories and 210 regular-post positions (110 + 100); Annex
 The 11 policy subjects visible on Gazette No.157 page 313 are mapped to candidate workflow families in `data/department_workflow_hypotheses.json`. This is a research bridge from legal mandate to process discovery, not a claim about current departmental operations. The next acceptance evidence is: current organisation chart and branch ownership, approved SOPs and forms, current Assembly procedural rules/delegations, eOffice/system routing, record classification/retention, and authorised non-personal aggregate throughput/pendency/rework data.
 
 All 11 hypotheses remain unverified and no workflow gap or benefits are claimed. AI support, if later validated, must be confined to approved secure retrieval, completeness, metadata, reminders, draft comparison and read-only reporting. Constitutional, legislative, political, committee appointment, ministerial assurance, Government-position and Cabinet decisions stay human-controlled.
+
+
+## Next execution sequence after Parliamentary Affairs discovery
+
+1. Validate the 11 No.157 Parliamentary Affairs workflow hypotheses in CI; keep them discovery-only until SOPs, branch ownership, actual eOffice/system routing and authorised aggregates are obtained.
+2. Continue legal version-chain research with the six 2024 amendments: No.30, No.110, No.197, Nos.279/280 and No.317. Retrieve page images/primary text, transcribe only complete visible operative provisions, and preserve unknown continuation/effective-date states.
+3. Retrieve the full remaining pages of No.154 Finance Gazette, then verify No.239/No.154/No.157/No.369 and original Government Press files/checksums.
+4. Reconcile all schedule changes and related orders into the legal department/office timeline before setting an authoritative department count.
+5. Only after mandate/structure reconciliation, continue current organisation chart, office/branch/process/system/tender inventory and evidence-backed automation opportunity validation.

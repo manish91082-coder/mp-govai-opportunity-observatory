@@ -1029,3 +1029,13 @@ These are not asserted as the current operating process. The Schedule establishe
 Potential AI support is limited to secure metadata extraction, retrieval, completeness checks, reminders, document indexing, draft comparison and read-only aggregate analytics after authorisation. AI is prohibited from deciding session/House business, allocating political priority/time, selecting/appointing members, deciding Government position, determining assurance fulfilment, making Cabinet decisions, giving final legal/procedural advice, or signing/approving/issuing/dispatching official decisions. Cabinet papers, political correspondence and member personal data are not stored in the public Observatory.
 
 Dashboard now has a No.157 Schedule-to-workflow discovery table with 11 rows, and a schema/validator/regression-test contract. Full Gazette continuation, original Government Press PDF/hash, branch-wise SOPs, current organisation chart, delegation, systems and approved non-personal baseline metrics remain pending.
+
+
+## Run #80 and Parliamentary Affairs workflow discovery — 24 Dec 2026
+
+- Run #80 passed: dataset validation, 95 structure tests and JavaScript syntax.
+- Added 11 workflow hypotheses mapped one-to-one to the 11 visible Gazette No.157 Parliamentary Affairs Schedule subjects.
+- These are candidate workflow families only. Current operating processes, responsible branches, competent authorities, SOPs/forms, current systems/eOffice routing, baseline volumes, delay and gaps remain unverified.
+- Schedule-to-workflow layer preserves human-only constitutional, legislative, political, appointment, committee, Ministerial assurance, Government-position and Cabinet decisions.
+- The No.157 source still represents page 313 only; continuation, full Gazette extent, commencement and original Government Press PDF/checksum remain pending.
+- The latest successful CI is Run #80 on commit 9630160d75eebe2a75a7201268f88641b35aeb75. The workflow-hypothesis dataset and dashboard were added in the following commit; the subsequent CI run is the acceptance check for that commit.
