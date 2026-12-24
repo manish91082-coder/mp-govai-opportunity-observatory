@@ -539,7 +539,7 @@
     const isMini = format === "mini_dpr";
     const lines = [];
     const section = (heading, value) => { lines.push("## " + heading, value || "Not obtained / Data required.", ""); };
-    const bullets = values => (values && values.length) ? values.map(x => "- " + x).join("\\n") : "- Not recorded; validation required.";
+    const bullets = values => (values && values.length) ? values.map(x => "- " + x).join("\n") : "- Not recorded; validation required.";
     lines.push("# " + (isMini ? "Preliminary Mini-DPR (Research Draft)" : "Concept Note (Research Draft)"), "");
     lines.push("**Document status:** DRAFT FOR REVIEW · NOT AN OFFICIAL DPR · NOT GOVERNMENT-APPROVED  ");
     lines.push("**Generated on:** " + today + "  ");
@@ -549,15 +549,15 @@
     section("1. Executive summary and decision requested",
       "This draft records a research hypothesis for " + record.scope + ". The immediate decision requested is to nominate an authorised process owner for validation, provide the current approved SOP/system configuration and confirm whether a measurable operational problem exists. This document does not recommend procurement or production deployment.");
     section("2. Department / institutional scope", record.scope);
-    section("3. Function / problem context", (record.functionText || "Function details not separately recorded.") + "\\n\\n" + (record.evidenceBasis || "Evidence basis not recorded."));
+    section("3. Function / problem context", (record.functionText || "Function details not separately recorded.") + "\n\n" + (record.evidenceBasis || "Evidence basis not recorded."));
     section("4. Evidence-backed status and limitation",
       "Status: " + record.status + ". Evidence grade: " + record.evidenceGrade + ". A Schedule function, public directory entry or historical manual is not proof of a current operational process, a live system configuration or a workflow gap. Every source and claim must be rechecked before formal submission.");
     section("5. Current process and existing systems", record.currentSystem);
     section("6. Candidate solution options (not approved)", bullets(record.options));
     section("7. First validation action", record.firstTest || record.nextAction);
     section("8. Data required before design", bullets(record.dataNeeds));
-    section("9. Human control and prohibited actions", (record.human || "Competent human authority and role matrix must be established.") + "\\n\\nProhibited actions:\\n" + bullets(record.prohibited));
-    section("10. Candidate KPIs (baseline not obtained)", bullets(record.metrics) + "\\n\\nNo baseline values or performance targets are asserted.");
+    section("9. Human control and prohibited actions", (record.human || "Competent human authority and role matrix must be established.") + "\n\nProhibited actions:\n" + bullets(record.prohibited));
+    section("10. Candidate KPIs (baseline not obtained)", bullets(record.metrics) + "\n\nNo baseline values or performance targets are asserted.");
     section("11. Costs, benefits and financial assumptions",
       "Not calculated. Transaction volumes, staffing allocation, current costs, integration needs, hosting, licensing, support and security costs have not been established. No savings, ROI or payback period is claimed.");
     section("12. Procurement and legal position",
@@ -567,7 +567,7 @@
       section("14. Proposed architecture and integration questions",
         "Architecture is not selected. First verify the system of record, available approved APIs, identity/role model, hosting classification, data sensitivity, audit/retention needs and existing NIC/MPSeDC/department/vendor capability. Prefer process redesign or existing-system configuration where sufficient.");
       section("15. Implementation stages (planning template only)",
-        "Stage A: process-owner validation and current SOP collection.\\nStage B: existing-system and duplication assessment.\\nStage C: baseline/time-and-motion measurement.\\nStage D: data/security/legal/procurement review.\\nStage E: approved sandbox/POC request, if justified.\\nStage F: pilot evaluation and independent acceptance. No stage is authorised by this draft.");
+        "Stage A: process-owner validation and current SOP collection.\nStage B: existing-system and duplication assessment.\nStage C: baseline/time-and-motion measurement.\nStage D: data/security/legal/procurement review.\nStage E: approved sandbox/POC request, if justified.\nStage F: pilot evaluation and independent acceptance. No stage is authorised by this draft.");
       section("16. Total cost of ownership headings",
         "Estimate only after scope and baseline are validated: discovery/design, software, compute/hosting, integration, data preparation/digitisation, cybersecurity and audit, training/change management, O&M/support, backup/DR, tax and exit/portability.");
       section("17. Acceptance and outcome measurement",
@@ -577,14 +577,14 @@
       const claim = claims.get(id);
       return claim ? "- " + id + ": " + claim.claim_text + " (grade " + (claim.evidence_grade || "not stated") + ")" : "- " + id + ": claim record not found in current evidence registry.";
     });
-    section("Evidence claim references", claimLines.join("\\n"));
+    section("Evidence claim references", claimLines.join("\n"));
     const sourceLines = record.sourceIds.map(id => {
       const source = sources.get(id);
       return source ? "- " + id + ": " + source.title + " — " + source.url + " (last verified " + (source.last_verified_at || "not recorded") + ")" : "- " + id + ": source record not found in current registry.";
     });
-    section("Source register", sourceLines.join("\\n"));
+    section("Source register", sourceLines.join("\n"));
     lines.push("---", "This is an independent research draft generated from repository records. Unknown values remain unknown. It is not an official Government of Madhya Pradesh document or endorsement.");
-    return lines.join("\\n");
+    return lines.join("\n");
   }
 
   function generateDprDraft() {
