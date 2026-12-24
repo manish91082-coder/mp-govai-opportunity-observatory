@@ -888,5 +888,81 @@
     "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
     "legal_parentage_verified": false,
     "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-4556-AMBIGUOUS-PARENT-20261224",
+    "parent_entity_candidate_id": null,
+    "candidate_selector_entity_ids": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "parent_resolution_status": "unresolved_multiple_candidates",
+    "parent_igod_organization_id": "4556",
+    "parent_display_name": "Housing and Environment Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/4556",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "Organization ID extracted from category-list URLs linked under combined Housing and Environment department heading",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224",
+    "category_counts": {
+      "directorates": 1,
+      "boards": 3,
+      "statutory": 1,
+      "others": 1
+    },
+    "category_names": {
+      "directorates": "Directorates / Commissionerates",
+      "boards": "Boards / Undertakings",
+      "statutory": "Statutory / Autonomous Bodies",
+      "others": "Others"
+    },
+    "listed_categories": [
+      {
+        "category_code": "directorates",
+        "category_label": "Directorates / Commissionerates",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4556/E004/list_all",
+        "listed_child_names": [
+          "Directorate of Town and Country Planning, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "boards",
+        "category_label": "Boards / Undertakings",
+        "result_count": 3,
+        "category_page_url": "https://igod.gov.in/organization/4556/E011/list_all",
+        "listed_child_names": [
+          "Capital Project Administration, Bhopal, Madhya Pradesh",
+          "M.P. Housing and Infrastructure Development Board, Madhya Pradesh",
+          "Madhya Pradesh Pollution Control Board, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "statutory",
+        "category_label": "Statutory / Autonomous Bodies",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4556/E051/list_all",
+        "listed_child_names": [
+          "Environmental Planning & Coordination Organisation (EPCO), Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4556/OTHR/list_all",
+        "listed_child_names": [
+          "Environment Surveillance Centre (M.P Pollution Control Board), Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 6,
+    "interpretation": "The combined IGOD label cannot safely be mapped to one of two separate selector candidates. Keep canonical parent null and retain both candidates for later primary-source reconciliation.",
+    "record_status": "department_label_identity_unresolved_multiple_selector_candidates",
+    "legal_parentage_verified": false,
+    "review_required": true
   }
 ]
