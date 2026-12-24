@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD department profile discovery queue",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "queue_id",
+      "selector_candidate_entity_id",
+      "selector_candidate_name",
+      "source_inventory_id",
+      "igod_directory_source_id",
+      "profile_discovery_status",
+      "igod_name_match_status",
+      "next_action",
+      "nonexistence_inferred",
+      "legal_master_status"
+    ],
+    "properties": {
+      "queue_id": {
+        "type": "string"
+      },
+      "selector_candidate_entity_id": {
+        "type": "string"
+      },
+      "selector_candidate_name": {
+        "type": "string"
+      },
+      "selector_candidate_name_hi": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "source_inventory_id": {
+        "type": "string"
+      },
+      "igod_directory_source_id": {
+        "type": "string"
+      },
+      "igod_profile_organization_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "igod_profile_url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "uri"
+      },
+      "profile_discovery_status": {
+        "enum": [
+          "profile_found_and_reviewed",
+          "not_yet_located"
+        ]
+      },
+      "igod_name_match_status": {
+        "enum": [
+          "exact_display_name_match",
+          "not_assessed"
+        ]
+      },
+      "observation_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "evidence_claim_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "last_reviewed_at": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "next_action": {
+        "type": "string"
+      },
+      "nonexistence_inferred": {
+        "const": false
+      },
+      "legal_master_status": {
+        "const": "not_established_by_igod_profile_discovery"
+      }
+    }
+  }
+}
