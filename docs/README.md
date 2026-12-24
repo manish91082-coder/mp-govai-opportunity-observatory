@@ -13,6 +13,7 @@ This directory contains the canonical product specification for the MP GovAI Opp
 7. [IGOD Entity Crosswalk — first strict pass](IGOD_ENTITY_CROSSWALK_2026-12-24.md) — 136 raw memberships mapped against the existing entity registry without fuzzy or automatic merges.
 8. [Unmatched IGOD department headings](../data/igod_unmatched_department_heading_reconciliation.json) — two extra directory headings retained outside the selector crosswalk.
 8. [IGOD Child-to-Membership Reconciliation](../data/igod_relationship_membership_reconciliation.json) — 75 edges audited against raw directory memberships without fuzzy auto-merges.
+8. [IGOD Digital Service and Platform Discovery Leads](../data/igod_digital_service_candidates.json) — 14 portal/system discovery leads retained for anti-duplication, without assuming internal use or deployment.
 8. [IGOD Department Detail Parentage Research — 24 December 2026](IGOD_DEPARTMENT_PARENTAGE_RESEARCH_2026-12-24.md) — one source-verified department profile and four child-directory edges, explicitly not legal parentage.
 9. [Continuity Audit — 24 December 2026](CONTINUITY_AUDIT_2026-12-24.md) — recovered intent, actual implementation status, limitations and exact handoff point.
 
