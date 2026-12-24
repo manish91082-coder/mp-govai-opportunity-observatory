@@ -1176,3 +1176,25 @@ A manual GitHub Actions workflow is now being added for a committed CSV/JSON fil
 2. Run CI and manually inspect the workflow YAML and artifact behavior.
 3. Only after explicit source-owner/API/export permission exists, design per-source daily discovery and official lifecycle/corrigendum rechecks.
 4. Keep both automation-opportunity research and tender intelligence in parallel; continue entity registry reconciliation.
+
+
+## Cloud tender-intake workflow accepted — 24 December 2026
+
+**Latest main HEAD:** `36ee489d28f670d3c0fb207b2d2c974ecd998109`  
+**Latest CI:** GitHub Actions Run #126 — SUCCESS.
+
+- Run #123 validated the safe CSV/JSON candidate importer; Run #126 validated the manual cloud workflow contract.
+- Run #126 completed data validation, **124 automated tests**, and JavaScript syntax checks.
+- Active workflow: `.github/workflows/manual-tender-intake.yml` — **Manual Tender Candidate Intake**.
+- The workflow accepts a file already committed under `intake/inbox/`, validates the path, runs the deterministic intake CLI, and uploads candidate/review/summary artifacts for seven days.
+- It has repository `contents: read` only; no repository write permission, no automatic commit, no publication, no tender submission.
+- Workflow contract tests validate real GitHub expression interpolation, read-only permissions, path confinement and pinned artifact upload action.
+- Manual dispatch against an actual notice file has not yet been executed; no real tender rows have been imported.
+- Tender dataset remains empty; MP Tenders, GeM and CPPP remain disabled for automatic monitoring.
+
+**User intake path:** copy `templates/tender-intake-template.csv`, fill from a publicly viewed official notice, commit under `intake/inbox/`, then use Actions → Manual Tender Candidate Intake. See `docs/TENDER_CANDIDATE_INTAKE.md`.
+
+### Next execution
+1. Run the manual workflow on a genuine, publicly viewable notice only after an authorised human has reviewed its details, then inspect downloaded candidate/review artifacts.
+2. Complete the source-specific terms/robots/API/export permission gate; do not enable automated fetching before it passes.
+3. Continue both operational process discovery and tender intelligence alongside Phase 1 entity registry reconciliation.

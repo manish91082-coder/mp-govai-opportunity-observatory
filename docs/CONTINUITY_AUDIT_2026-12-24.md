@@ -110,3 +110,15 @@ GitHub Actions Run #105 on commit 7b783ab7236ad4fd045871795077ada2becdc5be compl
 - JavaScript syntax checks passed.
 
 This validates the repository's current test suite, not product completion or statewide coverage.
+
+
+## 10. Later same-day execution addendum — manual tender intake workflow
+
+After the preceding addendum, the repo added:
+- CSV/JSON manual candidate intake and regression tests.
+- Per-source procurement access assessments and source-access audit.
+- An active, read-only GitHub Actions manual intake workflow that reads committed files under `intake/inbox/`, path-checks them, and uploads candidate/review/summary artifacts for seven days.
+
+Latest main HEAD: `36ee489d28f670d3c0fb207b2d2c974ecd998109`. GitHub Actions Run #126 passed dataset validation, 124 automated tests and JavaScript syntax checks.
+
+No real tender record has been imported; the canonical tender dataset remains empty. The workflow has not yet been manually dispatched against an actual tender. MP Tenders, GeM and CPPP remain disabled for unattended monitoring. This is not yet a daily automated tender intelligence service.

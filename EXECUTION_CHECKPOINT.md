@@ -571,3 +571,19 @@ This increment is not complete until the GitHub Actions validation run on the re
 
 ### Next execution point
 Add the manual cloud workflow: commit the public-notice CSV/JSON under `intake/inbox/`, select Actions → Manual Tender Candidate Intake, and download candidate/review artifacts. It must be read-only, path-confined and never publish automatically. Then validate the workflow in CI before using it.
+
+
+## Manual cloud intake workflow accepted — 24 Dec 2026
+
+- Latest HEAD: `36ee489d28f670d3c0fb207b2d2c974ecd998109`.
+- GitHub Actions Run #126: SUCCESS — validator passed, 124 automated tests passed, JavaScript syntax checks passed.
+- Active workflow: `.github/workflows/manual-tender-intake.yml` (Actions → Manual Tender Candidate Intake).
+- Input must be a CSV/JSON file under `intake/inbox/`; path traversal and non-CSV/JSON paths are rejected.
+- Workflow uses repository read-only permission, pinned checkout/upload actions, and uploads candidate/review/summary artifacts for 7 days.
+- No repository output commit, no modification to `data/tenders.json`, no automatic dashboard publication.
+- Workflow contract tests validate expression interpolation, path confinement and absence of write permission.
+- Actual manual dispatch with a real tender notice has not been run; no live tender record is claimed.
+- MP Tenders, GeM and CPPP remain disabled for automatic monitoring because source-specific terms/robots/API/export permission has not been established.
+
+### Next step
+Run the workflow using a human-reviewed, publicly viewed official notice placed under `intake/inbox/`. Review the artifact; only a separately approved human-reviewed commit may populate the canonical tender dataset. In parallel, continue source permission/API research and entity registry reconciliation.

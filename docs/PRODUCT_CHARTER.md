@@ -140,3 +140,8 @@ This charter defines the recovered target, not a claim that all features are alr
 - No AI model/provider backend, RAG copilot, government system integration, authorised pilot or verified live hosted dashboard deployment is connected.
 
 These distinctions are mandatory in all future status reporting.
+
+
+## 9. Manual tender intake implementation update — 24 December 2026
+
+A read-only GitHub Actions workflow now accepts manually obtained public tender metadata from `intake/inbox/` and produces candidate/review artifacts for seven days. It does not publish to the dashboard, modify the canonical tender dataset, or fetch any procurement portal. The three procurement sources remain disabled for automated monitoring. This does not satisfy the daily automated tender update objective; it is a safe interim intake mechanism while source permissions and official data feeds are established.

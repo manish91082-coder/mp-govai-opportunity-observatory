@@ -1,3 +1,9 @@
+## 4.12 — 24 December 2026
+- Fixed GitHub Actions input interpolation in Manual Tender Candidate Intake.
+- Added workflow contract tests for expression interpolation, read-only repository permission, input path confinement, seven-day artifact retention and pinned upload action.
+- Latest Run #126 passed the validator, 124 automated tests and JavaScript syntax checks.
+- Marked the manual intake workflow active; no real tender record was imported and automated daily source monitoring remains disabled.
+
 ## 4.11 — 24 December 2026
 - Added a path-confined, manual GitHub Actions intake workflow for CSV/JSON notices committed under `intake/inbox/`.
 - The workflow runs candidate classification in read-only mode and uploads candidate/review JSON artifacts for seven days; it does not commit tender records or publish to the dashboard.

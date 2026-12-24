@@ -407,3 +407,10 @@ E. Connect the dashboard to real validated records. Do not use fabricated record
 The safe public-source intake path is now implemented as a CSV/JSON CLI and source review register. Next, expose it through a manual GitHub Actions workflow that reads only files under `intake/inbox/`, validates the path, runs the CLI, and stores output as short-retention workflow artifacts. Do not commit candidate output to the main tender dataset; no source activation or official lifecycle promotion is allowed. This bridges manually viewed public notices while source-owner automated access permission remains unresolved.
 
 After this, evaluate documented official APIs/exports/feed options by source. Build daily scans only for endpoints explicitly permitted and technically validated. Do not use CAPTCHA/session bypass or undocumented endpoints.
+
+
+## Cloud candidate-intake workflow delivered — 24 December 2026
+
+The manual cloud bridge is implemented and CI-tested. A user can commit a CSV/JSON notice under `intake/inbox/`, invoke Actions → Manual Tender Candidate Intake, and download candidate/review/summary artifacts retained for seven days. The action validates the input path, has read-only repository permission and never commits/publishes records. This is a manual research bridge, not a daily crawler or AI extraction service.
+
+Acceptance recorded at Run #126: validator pass, 124 automated tests pass, JavaScript syntax pass. Next practical test is a human-reviewed real public tender notice. Automated source discovery remains blocked until source-specific permission/API/export and robots rules are established.
