@@ -1536,3 +1536,12 @@ Expand the profile/child-list method to the remaining departments where stable I
 - Directory relationship dataset: 75 rows; 67 link to raw membership IDs, 8 remain detail-only. All edges remain directory-only, not legal parentage.
 - Two additional unmatched listing headings are held separately (IDs 799 and 4556); neither was forced into the 56-selector crosswalk.
 - Legal department master count remains null; Gazette and procurement source access gates remain unchanged.
+
+
+## IGOD child-to-membership reconciliation — 24 December 2026
+
+- Added a 75-row child-membership reconciliation file covering every department-directory relationship edge.
+- 67 existing raw IGOD membership IDs are reused from relationship rows.
+- One suffix-only name variant (Madhya Pradesh Electricity Inspectorate) has a unique candidate membership ID `IGOD-MP-OTHERS-022`, but remains unlinked pending manual review.
+- Seven child labels remain detail-only with no safe name match.
+- No global membership row created; no legal identity or merge inferred.
