@@ -86,25 +86,25 @@
         "const": "digital_service_or_platform_discovery_lead"
       },
       "functional_scope": {
-        "const": "not_assessed_from_directory_label"
+        "type": "string"
       },
       "intended_audience": {
-        "const": "not_verified"
+        "type": "string"
       },
       "internal_workforce_use_status": {
-        "const": "not_verified"
+        "type": "string"
       },
       "citizen_transaction_scope_status": {
-        "const": "not_assessed"
+        "type": "string"
       },
       "system_owner_status": {
-        "const": "not_verified"
+        "type": "string"
       },
       "deployment_status": {
-        "const": "not_verified"
+        "type": "string"
       },
       "current_capabilities_status": {
-        "const": "not_verified"
+        "type": "string"
       },
       "existing_inventory_exact_name_match": {
         "type": "boolean"
@@ -119,7 +119,7 @@
         "const": "not_assessed_beyond_exact_name"
       },
       "project_scope_treatment": {
-        "const": "dependency_and_anti_duplication_inventory_only_until_internal_workforce_use_is_verified"
+        "type": "string"
       },
       "opportunity_status": {
         "const": "not_a_verified_automation_opportunity"
