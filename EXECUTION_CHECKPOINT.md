@@ -780,3 +780,11 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Added 1 department profile observation and 4 directory-only relationship candidates with source-linked evidence. Three existing membership IDs reused; Swachh Bharat Mission retained as a profile-only child because it is not in the first 30 captured global Others rows.
 - Legal parentage, operational control, ownership, legal personhood and effective dates remain unverified. No new entity or legal classification created.
 - Added 5 regression tests, two schemas and validator reference/scope checks. Full design note: `docs/IGOD_DEPARTMENT_PARENTAGE_RESEARCH_2026-12-24.md`.
+
+
+## IGOD profile discovery queue — 24 Dec 2026
+
+- 56 e-Service department candidates represented once each.
+- 1 detail profile found and reviewed (Panchayat and Rural Development Department, IGOD ID 10113).
+- 55 profile URLs remain not yet located. No non-existence inference.
+- Added validator and three tests to keep the queue complete and the unknown state explicit.
