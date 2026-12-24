@@ -871,3 +871,13 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Parent remains unresolved between Urban Development and Housing and Environment selector candidates.
 - Six child relationships are recorded with canonical parent null; all six existing membership IDs reused.
 - Validator/schema now explicitly support unresolved parent alternatives without forcing a canonical department identity.
+
+
+## Accepted IGOD parentage checkpoint — 24 Dec 2026
+
+- Department/label observations: 17 (1 root page directly retrieved; 14 selector profiles resolved from category-list links; 2 non-matching combined labels).
+- Directory edges: 82. 75 map to one selector candidate; 7 retain null parent (6 multi-candidate Housing and Environment; 1 no-selector-match Bio Diversity and Bio Technology).
+- Membership reconciliation: 82 rows. Existing global membership IDs are reused where exact matches exist; unmatched detail-only cases remain explicit.
+- Selector profile queue: 56 rows; 1 direct, 14 category-link-resolved, 41 not yet located.
+- Run #309: SUCCESS. 114 sources validated, 189 tests passed, both JS syntax checks passed.
+- No legal master department total asserted; no legal parentage/ownership/control promoted from IGOD taxonomy alone.
