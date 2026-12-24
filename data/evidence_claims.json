@@ -2759,5 +2759,58 @@
     "scope_limit": "No booking, login, payment or availability transaction was attempted. Internal department workflows and staff use remain unverified.",
     "review_required": true,
     "project_scope_treatment": "citizen_facing_dependency_only_no_new_internal_workforce_opportunity"
+  },
+  {
+    "claim_id": "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224",
+    "claim_text": "The IGOD Madhya Pradesh department listing displays Housing and Environment Department, Madhya Pradesh with linked categories Directorates / Commissionerates (1), Boards / Undertakings (3), Statutory / Autonomous Bodies (1), and Others (1). Category-link paths resolve to organization ID 4556 and the linked pages list six named children. The 56-row e-Service selector inventory contains separate Urban Development and Housing and Environment Department candidates. Neither is selected because the combined IGOD label does not establish a one-to-one identity.",
+    "publisher": "Integrated Government Online Directory (IGOD), National Informatics Centre",
+    "source_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "related_source_urls": [
+      "https://igod.gov.in/organization/4556/E004/list_all",
+      "https://igod.gov.in/organization/4556/E011/list_all",
+      "https://igod.gov.in/organization/4556/E051/list_all",
+      "https://igod.gov.in/organization/4556/OTHR/list_all"
+    ],
+    "published_date": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_visible_department_label_category_link_paths_and_child_names_only",
+    "scope_limit": "The root profile page was not directly retrieved. Category paths resolve to ID 4556. The selector candidates MP-DEPT-URBAN_HOUSING and MP-DEPT-ENVIRONMENT remain alternatives only. No legal parentage, administrative control, ownership, budget authority, legal personhood or effective date is inferred.",
+    "review_required": true,
+    "profile_root_directly_retrieved": false,
+    "profile_organization_id": "4556",
+    "observed_parent_label": "Housing and Environment Department, Madhya Pradesh",
+    "selector_candidate_options": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "selector_candidate_mapping_status": "unresolved_multiple_candidates",
+    "listed_children": [
+      {
+        "name": "Directorate of Town and Country Planning, Madhya Pradesh",
+        "category_code": "directorates"
+      },
+      {
+        "name": "Capital Project Administration, Bhopal, Madhya Pradesh",
+        "category_code": "boards"
+      },
+      {
+        "name": "M.P. Housing and Infrastructure Development Board, Madhya Pradesh",
+        "category_code": "boards"
+      },
+      {
+        "name": "Madhya Pradesh Pollution Control Board, Madhya Pradesh",
+        "category_code": "boards"
+      },
+      {
+        "name": "Environmental Planning & Coordination Organisation (EPCO), Madhya Pradesh",
+        "category_code": "statutory"
+      },
+      {
+        "name": "Environment Surveillance Centre (M.P Pollution Control Board), Madhya Pradesh",
+        "category_code": "others"
+      }
+    ]
   }
 ]
