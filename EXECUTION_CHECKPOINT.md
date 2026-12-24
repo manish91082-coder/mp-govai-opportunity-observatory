@@ -557,3 +557,17 @@ Important boundary: deterministic structured generation only. No AI model/provid
 
 ### Acceptance gate
 This increment is not complete until the GitHub Actions validation run on the resulting commit passes. No live source monitoring or tender ingestion is claimed.
+
+
+## Tender intake CLI acceptance and cloud handoff — 24 Dec 2026
+
+- Commit: `ef9b6c76677302669c6c44b1bda1154cdaa2b8dc`.
+- GitHub Actions Run #123: SUCCESS.
+- Manual CSV/JSON importer `scripts/ingest_tender_candidates.py` added.
+- Regression tests added in `tests/test_tender_intake.py`: registered-source and host validation, direct/embedded tech classification, unresolved/candidate issuer handling, duplicate queue, raw status/date preservation, and CSV/JSON loaders.
+- Source access assessments and schema added for the three procurement portals; all remain disabled/manual-only.
+- Tender schema now allows null `last_verified_at` for pending records.
+- Canonical `data/tenders.json` remains unchanged/empty; importer produces candidates and review queue only.
+
+### Next execution point
+Add the manual cloud workflow: commit the public-notice CSV/JSON under `intake/inbox/`, select Actions → Manual Tender Candidate Intake, and download candidate/review artifacts. It must be read-only, path-confined and never publish automatically. Then validate the workflow in CI before using it.

@@ -1156,3 +1156,23 @@ The source register contains 105 records, including MP Tenders, GeM and CPPP as 
 ## Mini-DPR Studio delivery — 24 December 2026
 
 The public dashboard now has a deterministic, source-linked Concept Note / preliminary Mini-DPR composer over the 18 research hypotheses. It supports record selection, two draft formats, evidence/source references, existing-system overlap, first validation steps, required data, human controls, prohibited actions, candidate KPIs, cost/procurement caveats, Markdown download and browser print/save-to-PDF. A line-break correction was committed after the initial implementation. No AI provider/backend is connected; do not label this as AI-generated. The current GitHub Actions run on the final line-break correction must be checked before declaring this increment CI-passed.
+
+
+## Tender intake implementation and CI acceptance — 24 December 2026
+
+- Latest accepted manual intake CLI commit: `ef9b6c76677302669c6c44b1bda1154cdaa2b8dc`.
+- GitHub Actions Run #123 completed SUCCESS. Dataset validation, structure tests and JavaScript checks passed.
+- `scripts/ingest_tender_candidates.py` accepts CSV/JSON public notice metadata, validates source ID and HTTPS host, preserves raw status/dates, runs the offline technology classifier, resolves only explicit registry IDs, and routes duplicates/non-matches to review.
+- Candidate semantics remain lifecycle unknown, verification pending, last_verified_at null, evidence IDs empty and unpublished. The importer never modifies `data/tenders.json`.
+- `data/procurement_source_assessments.json` and its schema record MP Tenders, GeM and CPPP as manual-review-only. None has established automated access permission; all remain disabled.
+- `docs/PROCUREMENT_SOURCE_ACCESS_AUDIT_2026-12-24.md` and `docs/TENDER_CANDIDATE_INTAKE.md` are canonical access/intake instructions.
+
+### Cloud intake workflow increment
+
+A manual GitHub Actions workflow is now being added for a committed CSV/JSON file inside `intake/inbox/`. It validates the path, runs the intake CLI read-only, and uploads candidate/review JSON artifacts for seven days. It does not commit the output or publish tender records. CI for this workflow/documentation addition is the next acceptance gate.
+
+### Next
+1. Complete the path-confined manual GitHub Actions intake workflow.
+2. Run CI and manually inspect the workflow YAML and artifact behavior.
+3. Only after explicit source-owner/API/export permission exists, design per-source daily discovery and official lifecycle/corrigendum rechecks.
+4. Keep both automation-opportunity research and tender intelligence in parallel; continue entity registry reconciliation.

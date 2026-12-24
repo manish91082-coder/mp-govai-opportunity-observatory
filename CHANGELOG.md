@@ -1,3 +1,9 @@
+## 4.11 — 24 December 2026
+- Added a path-confined, manual GitHub Actions intake workflow for CSV/JSON notices committed under `intake/inbox/`.
+- The workflow runs candidate classification in read-only mode and uploads candidate/review JSON artifacts for seven days; it does not commit tender records or publish to the dashboard.
+- Added a blank CSV intake template and user-facing run instructions.
+- Updated continuity, checkpoint, product plan and README to record Run #123 as the accepted CLI/importer CI gate and the cloud workflow as the next validation increment.
+
 ## 4.10 — 24 December 2026
 - Added a structured source-access audit for MP Tenders, GeM and CPPP; all three remain disabled/manual-review-only because robots/terms/automated-access permission is not established.
 - Added manual CSV/JSON tender candidate intake with registered-source/host validation, issuer resolution boundaries, offline technology classification, duplicate/no-match review queue and raw source-value preservation.

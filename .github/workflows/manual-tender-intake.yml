@@ -1,0 +1,113 @@
+name: Manual Tender Candidate Intake
+
+on:
+  workflow_dispatch:
+    inputs:
+      input_path:
+        description: "CSV or JSON file already committed under intake/inbox/"
+        required: true
+        default: "intake/inbox/tenders.csv"
+        type: string
+      default_source_id:
+        description: "Used only where a row has no source_id"
+        required: false
+        default: "SRC-MP-TENDERS"
+        type: choice
+        options:
+          - SRC-MP-TENDERS
+          - SRC-GEM-PORTAL
+          - SRC-CPPP-PORTAL
+
+permissions:
+  contents: read
+
+concurrency:
+  group: manual-tender-intake
+  cancel-in-progress: false
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Validate input path
+        env:
+          INPUT_PATH: \${{ inputs.input_path }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          root = Path.cwd().resolve()
+          inbox = (root / "intake" / "inbox").resolve()
+          target = (root / os.environ["INPUT_PATH"]).resolve()
+          if not target.is_relative_to(inbox):
+              raise SystemExit("Input must be inside intake/inbox/")
+          if target.suffix.casefold() not in {".csv", ".json"}:
+              raise SystemExit("Input must be .csv or .json")
+          if not target.is_file():
+              raise SystemExit(f"Input file not found: {target.relative_to(root)}")
+          print(f"Validated intake file: {target.relative_to(root)}")
+          PY
+
+      - name: Build candidate and review artifacts
+        env:
+          INPUT_PATH: \${{ inputs.input_path }}
+          DEFAULT_SOURCE_ID: \${{ inputs.default_source_id }}
+        run: |
+          mkdir -p artifacts/intake
+          python scripts/ingest_tender_candidates.py \
+            --input "$INPUT_PATH" \
+            --source-id "$DEFAULT_SOURCE_ID" \
+            --output-candidates artifacts/intake/candidate_tenders.json \
+            --output-review artifacts/intake/review_queue.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          review = json.loads(Path("artifacts/intake/review_queue.json").read_text(encoding="utf-8"))
+          summary = {
+              "generated_at": review["generated_at"],
+              **review["summary"],
+              "published_to_dashboard": False,
+              "canonical_tender_dataset_modified": False,
+              "note": "Candidates and review items only. Human review is required before publication."
+          }
+          Path("artifacts/intake/intake_summary.json").write_text(
+              json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8"
+          )
+          PY
+
+      - name: Add run summary
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          summary = json.loads(Path("artifacts/intake/intake_summary.json").read_text(encoding="utf-8"))
+          lines = [
+              "## Manual tender candidate intake",
+              "",
+              f"- Input records: **{summary['input_count']}**",
+              f"- Technology candidates: **{summary['candidate_count']}**",
+              f"- Human review queue: **{summary['review_queue_count']}**",
+              f"- Rejected input rows: **{summary['rejected_count']}**",
+              "- Published to dashboard: **No**",
+              "- Canonical tender dataset modified: **No**",
+              "",
+              "Download the workflow artifacts to review candidate and exception JSON. Official lifecycle and all facts remain pending human verification."
+          ]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
+              handle.write("\n".join(lines) + "\n")
+          PY
+
+      - name: Upload candidate and review artifacts
+        if: success()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: mp-govai-tender-intake-\${{ github.run_number }}
+          path: artifacts/intake/
+          if-no-files-found: error
+          retention-days: 7

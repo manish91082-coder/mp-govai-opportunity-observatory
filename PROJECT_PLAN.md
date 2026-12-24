@@ -400,3 +400,10 @@ E. Connect the dashboard to real validated records. Do not use fabricated record
 - A generated Mini-DPR marks every unknown and labels the output Draft for review.
 - Daily digests report checked, skipped, failed and stale sources, not only discoveries.
 - No AI model integration is called complete until grounding, schema, security, privacy, accessibility and failure-mode tests pass.
+
+
+## Manual tender intake: cloud execution bridge
+
+The safe public-source intake path is now implemented as a CSV/JSON CLI and source review register. Next, expose it through a manual GitHub Actions workflow that reads only files under `intake/inbox/`, validates the path, runs the CLI, and stores output as short-retention workflow artifacts. Do not commit candidate output to the main tender dataset; no source activation or official lifecycle promotion is allowed. This bridges manually viewed public notices while source-owner automated access permission remains unresolved.
+
+After this, evaluate documented official APIs/exports/feed options by source. Build daily scans only for endpoints explicitly permitted and technically validated. Do not use CAPTCHA/session bypass or undocumented endpoints.
