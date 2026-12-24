@@ -1435,3 +1435,20 @@ A regression test verifies all six process IDs and their source/claim references
 ## Official Gazette portal access-policy review — 24 December 2026
 
 The Government Press Terms of Use and Hyperlink Policy pages were inspected. Both displayed only “information will be shared soon” and a last-updated date of 15 Nov 2018. No operative API, bulk-download or unattended-access conditions were available in those reviewed pages. This is not proof of permission or prohibition; access conditions remain unknown. The Gazette portal stays disabled/manual-review-only.
+
+
+## Zero-cost execution architecture and refreshed IGOD snapshot — 24 December 2026
+
+- TinyFish is excluded. Approved defaults are native web search/open for discovery and human review; Python standard-library processing; GitHub as the canonical repository; GitHub Actions for bounded deterministic tests/builds; GitHub Pages for static delivery.
+- The complete operating gates and cost controls are in `docs/ZERO_COST_RESEARCH_AND_INGESTION_STACK.md`. No paid browser agent, paid LLM/API, commercial scraping endpoint or always-on local service is a project dependency.
+- IGOD Commissions / Committees was directly rechecked on 24 Dec 2026. The page showed 7 named entries and footer Last Updated: 23 Dec 2026. The older 6-entry observation is superseded.
+- Raw IGOD memberships: 136 records; 114 listed website URLs across 114 normalized domains; 22 records have no listed URL. No exact normalized display-name duplicate found in this first-pass audit. This is not a unique legal-entity count.
+- IGOD Others remains 30/40 named entries; Districts remains 25/55 in the IGOD page extraction. Both are explicitly partial. The separate MP District Portal geography dataset has 55 district candidates; it is not represented as a completed IGOD 55-row crosswalk.
+- IGOD legal forms, ownership, parentage, reporting lines and operating status remain unresolved unless separately supported by primary instruments.
+- Government Press Gazette portal remains disabled/manual-review-only. No unattended access permission is inferred from a public interface.
+
+### Exact next execution point
+1. Finish the IGOD Others and Districts named-record pagination only through stable, human-reviewed public page results; do not fabricate the missing ten or thirty records.
+2. Reconcile the 136 raw IGOD memberships with existing candidate entities using separate edge types for parent, unit, jurisdiction, ownership, audit grouping and portal/system relationships; do not merge on name similarity alone.
+3. Continue primary-source legal Schedule acquisition. Gazette portal access stays manual until terms/permission and individual original PDFs are established.
+4. Complete source-access reviews for IGOD, MP Tenders, CPPP and GeM before any scheduled retrieval or procurement monitoring is enabled.
