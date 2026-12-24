@@ -223,13 +223,14 @@
     ].join("");
     $("#msme-workflow-table").innerHTML = msmeWorkflowHypotheses.map(x => "<tr><td><strong>"+esc(x.official_function_hi)+"</strong><br>"+esc(x.official_function_en)+"</td><td>"+esc(x.candidate_workflow_title)+"<br><span class=\"muted\">"+esc(x.existing_process_workflow_state)+"</span></td><td>"+esc((x.candidate_ai_support || []).join(" · "))+"</td><td>"+esc(x.human_decision_requirements)+"<br><strong>"+esc(x.sensitivity_tier)+"</strong></td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const statewideCoverage = arr("system_coverage_observations");
-    $("#statewide-system-coverage-summary").innerHTML = [
-      metric("eOffice / eFile", "56 departments · 276 HODs", "10 divisions · 55 districts reported"),
-      metric("KMS", "41 departments", "More than 2.61 lakh files reported digitised/uploaded"),
-      metric("SPARROW", "26 departments", "About 34,000 employees submitting APARs online"),
-      metric("e-VidhanSabha", "54 departments onboarded", "NIC July 2025 profile; current Dec 2026 status unverified")
-    ].join("");
-    $("#statewide-system-coverage-table").innerHTML = statewideCoverage.map(x => "<tr><td><strong>"+esc(x.system_name)+"</strong></td><td>"+esc(x.scope)+"</td><td>"+esc((x.metric_values || []).map(y=>y.metric+": "+y.value+" "+y.unit).join(" | "))+"</td><td>"+esc(x.statement_status)+"<br>Current Dec 2026: "+esc(x.current_dec_2026_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    const coverageHeadline = x => (x.metric_values || []).slice(0,2).map(y => y.metric+": "+y.value+" "+y.unit).join(" · ") || "No published metric values";
+    $("#statewide-system-coverage-summary").innerHTML = statewideCoverage.map(x => metric(x.system_name, coverageHeadline(x), (x.snapshot_date_precision || x.snapshot_date)+" · "+x.statement_status)).join("");
+    const coverageSourceById = new Map(arr("sources").map(x => [x.source_id, x]));
+    $("#statewide-system-coverage-table").innerHTML = statewideCoverage.map(x => {
+      const source = coverageSourceById.get(x.source_id);
+      const metrics = (x.metric_values || []).map(y => "<li>"+esc(y.metric+": "+y.value+" "+y.unit)+"</li>").join("");
+      return "<tr><td><strong>"+esc(x.system_name)+"</strong><div class='muted'>"+esc(x.snapshot_date)+" · "+esc(x.snapshot_date_precision || "date precision not stated")+"</div><div class='muted'>"+(source ? "<a href='"+esc(source.url)+"' target='_blank' rel='noopener'>"+esc(x.source_id)+"</a>" : esc(x.source_id))+"</div></td><td>"+esc(x.scope)+"</td><td><ul>"+metrics+"</ul></td><td><strong>"+esc(x.statement_status)+"</strong><div class='muted'>"+esc(x.verification_grade)+" · Dec 2026: "+esc(x.current_dec_2026_status)+"</div></td><td>"+esc(x.notes || "No additional caveat recorded.")+"</td></tr>";
+    }).join("") || "<tr><td colspan='5' class='empty'>"+t("noRecords")+"</td></tr>";
     const hypotheses = arr("opportunity_hypotheses");
     const hypothesisSummary = data().indore_admin_pilot_summary || {};
     $("#opportunity-hypothesis-summary").innerHTML = [

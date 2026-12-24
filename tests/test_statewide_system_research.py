@@ -83,5 +83,15 @@ class StatewideSystemResearchTests(unittest.TestCase):
         self.assertIn('id="system-relationship-observation-table"', html)
 
 
+
+    def test_dashboard_coverage_rows_display_source_dates_precision_and_caveats(self):
+        app = (ROOT / "assets" / "js" / "app.js").read_text(encoding="utf-8")
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("snapshot_date_precision", app)
+        self.assertIn("x.notes ||", app)
+        self.assertIn("coverageSourceById", app)
+        self.assertIn("Multiple dated snapshots", html)
+        self.assertIn("Interpretation and measurement caveat", html)
+
 if __name__ == "__main__":
     unittest.main()
