@@ -85,7 +85,8 @@
     "evidence_claim_ids": [
       "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
       "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
-      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224",
+      "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09"
     ],
     "evidence_source_ids": [
       "SRC-IGOD-MP-DEPARTMENTS",
@@ -95,21 +96,21 @@
     ],
     "discovery_basis": "directory_label_contains_portal_registry_application_online_system_language_or_is_a_named_platform_candidate",
     "candidate_type": "digital_service_or_platform_discovery_lead",
-    "functional_scope": "Current homepage role-login surfaces observed; historical NIC manual documents employee/secretary workflows including employee registration, challan and verification/cancellation. Current detailed workflow and active use remain unverified.",
+    "functional_scope": "Current homepage role-login surface and NIC September 2026 profile show integrated eMANDI/eANUGYA: APMC sale from gate entry through final ANUGYA permit, plus reported HR, payroll and attendance components. Current SOPs, permissions, active use and owner boundaries remain unverified.",
     "intended_audience": "Current page lists office, board, programmer, divisional, trader/exporter and market-operation roles; exact current user eligibility/permissions not verified.",
-    "internal_workforce_use_status": "current_official_employee_role_links_and_historical_employee_manual_observed; active_current_use_not_verified",
+    "internal_workforce_use_status": "NIC_September_2026_profile_reports_HR_module_in_259_Mandi_offices_7_divisional_offices_and_13_technical_division_offices_plus_MPSAMB_payroll_and_division_technical_attendance_app; historical_employee_manual_observed; active_employee_counts_and_December_2026_usage_not_independently_verified",
     "citizen_transaction_scope_status": "mixed_surface_includes_trader/farmer_and_office_role_logins; current transaction use not tested",
-    "system_owner_status": "IGOD directory category places portal under Farmer Welfare and Agriculture Development; Secretary manual identifies M.P. State Agriculture Marketing Board and NIC. Legal/administrative ownership and current operating responsibility unresolved.",
-    "deployment_status": "official portal homepage and role links observed 24 Dec 2026; active user counts, current production module status and uptime not independently verified",
-    "current_capabilities_status": "historical secretary manual documents role workflows; 2026 current capabilities require owner confirmation",
+    "system_owner_status": "IGOD places portal under Farmer Welfare and Agriculture Development; NIC profile labels project under Krishi MANDI Samiti; older Secretary manual identifies MPSAMB and NIC. Formal current administrative owner, application operator and module responsibilities unresolved.",
+    "deployment_status": "NIC September 2026 reports eMANDI in 259 APMCs; HR in 259 Mandi offices, seven divisional offices and 13 technical division offices; MPSAMB Payroll implemented; Upasthiti App rolled out in Division and Technical Wings. Active users, uptime and Dec 2026 status not independently verified.",
+    "current_capabilities_status": "NIC reports existing HR dashboards/reports and Payroll/attendance components. Payment Gateway and Finance Management System are under development; rollout to 301 Sub-APMCs and AGRMARKET 2.0/CRISP integrations are work items, not verified completed coverage. Exact module boundaries and operating SOPs need owner confirmation.",
     "existing_inventory_exact_name_match": false,
     "existing_inventory_match_names": [],
-    "potential_overlap_status": "no exact-name match in current digital-system observations or system-coverage register; functional overlap still needs review",
+    "potential_overlap_status": "High anti-duplication risk for a new HRIS, payroll, attendance, mandi transaction, finance or reporting product: NIC already reports corresponding platform components. Require module capability map and owner-confirmed gaps before proposing GovAI.",
     "project_scope_treatment": "priority_internal_workforce_system_candidate_for_owner_validation_not_approved_opportunity",
     "opportunity_status": "not_a_verified_automation_opportunity",
     "automatic_opportunity_generation": false,
     "legal_entity_or_system_status_inferred": false,
-    "notes": "Strongest current lead among the 14 candidates: official homepage visibly lists internal office/employee role-login routes, while an official NIC/Board manual documents historic employee and Secretary workflows. The user manual includes 03-01-2019 date example, so treat the process detail as historical and obtain current owner/SOP confirmation before proposing any GovAI integration or automation.",
+    "notes": "Current portal role-login surface, historical NIC/Board Secretary manual and NIC September 2026 implementation profile provide three distinct evidence layers. Published coverage is not a live audit. Do not infer detailed HR/payroll/attendance processes, current data flows, employee counts or legal ownership. 301 Sub-APMC rollout is a development work item, not completed rollout. Never collect employee/trader/farmer PII, Aadhaar, bank/payment or credential data.",
     "priority": "P1_owner_validation"
   },
   {

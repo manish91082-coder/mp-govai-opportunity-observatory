@@ -1596,3 +1596,18 @@ Expand the profile/child-list method to the remaining departments where stable I
 - Current totals: 17 profile/label observations; 82 directory child edges; 75 mapped to a single selector candidate; 7 unresolved parent edges (6 multi-candidate, 1 no exact selector match); 82 membership-reconciliation rows.
 - 56-department queue remains 1 directly reviewed, 14 profile IDs resolved from category links, and 41 not yet located. Two unmatched IGOD labels are separately tracked and are not forced into the selector queue.
 - GitHub Actions run #309: **SUCCESS** — 114 registered sources; 189 tests passed; JS syntax checks passed.
+
+
+## eMANDI/eANUGYA HR, Payroll and Attendance coverage increment — 24 December 2026
+
+Accepted research increment prepared from the NIC Madhya Pradesh State Profile, September 2026, printed pages 32–33 of 53. NIC reports integrated eMANDI/eANUGYA for APMC commodity sale from gate entry through final ANUGYA permit; implementation in 259 APMCs; HR module implementation in 259 Mandi offices, seven divisional offices and 13 technical division offices; HR dashboards/reports; Mandi Board Upasthiti App rollout in Division/Technical Wings; and Payroll Module developed/implemented for MPSAMB.
+
+Under-development/work items remain separate: Payment Gateway Integration, Finance Management System, rollout work across 301 Sub-APMCs, AGRMARKET 2.0 integration and CRISP integration. The 301 Sub-APMC count is not completed coverage.
+
+Canonical records: `CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09`, `SYS-COVERAGE-EMANDI-NIC-2026-09`, `SYSOBS-MP-EMANDI-EANUGYA-2026-09`. The existing e-Mandi discovery lead now links the NIC evidence. The P1 owner-validation queue was expanded to test module boundaries, current coverage, owner/operator, SOPs, security, integrations and ongoing projects. No owner contact was made and request remains `approved_to_send=false`.
+
+Four legacy Secretary-manual process hypotheses remain historical-only; this NIC profile does not establish current HR/payroll/attendance SOP, active employee usage, roles/permissions, volumes, security configuration, integrations or December 2026 operating status. No verified opportunity was created. No HRIS/payroll/attendance replacement is approved; current module capability must be mapped first.
+
+IGOD/legal department registry is unchanged: 17 department/profile-label observations, 82 child edges, 75 single-candidate parent matches, seven unresolved edges; profile queue 1 directly reviewed / 14 link-resolved / 41 not yet located. Authoritative GAD master department count remains null.
+
+Next execution point: owner/module boundary verification of eMANDI/eANUGYA, HR, Payroll, Upasthiti, payment/finance and AGRMARKET/CRISP; compare current SOP, aggregate coverage and planned upgrades before any GovAI opportunity. In parallel, continue GAD consolidated Schedule acquisition and profile discovery only through permitted official sources.

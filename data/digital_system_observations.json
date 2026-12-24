@@ -434,5 +434,47 @@
       "1,306 CM meetings, 343 presentations and 1,147 letters to Government of India reported; measurement period unspecified"
     ],
     "notes": "The listed totals are NIC profile figures with no stated measurement period; do not use as current case volume, performance baseline or savings evidence. This system overlaps by name/function with CS Office monitoring and meeting workflows; product/module boundaries must be confirmed."
+  },
+  {
+    "system_observation_id": "SYSOBS-MP-EMANDI-EANUGYA-2026-09",
+    "system_name": "Integrated eMANDI and eANUGYA",
+    "owner_entity_candidate_id": null,
+    "owner_named_as_published": "NIC profile lists the project under Krishi MANDI Samiti; older Secretary manual identifies M.P. State Agriculture Marketing Board (MPSAMB) and NIC. Formal legal/administrative ownership, operating agency and module accountability remain unresolved.",
+    "owner_entity_mapping_status": "ownership_hierarchy_not_resolved_to_canonical_entity",
+    "system_category": "statewide_agricultural_market_transaction_and_internal_workforce_management",
+    "public_portal_url": "https://eanugya.mp.gov.in/",
+    "portal_link_status": "official homepage role/login links observed on 2026-12-24; authenticated functions not accessed",
+    "official_description_url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf#page=32",
+    "source_claim_id": "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09",
+    "public_description_last_updated": "2026-09-01",
+    "public_description_date_precision": "NIC State Profile publication month only",
+    "publicly_described_capabilities": [
+      "Integrated eMANDI/eANUGYA process automation for APMC commodity sale from gate entry through generation of final ANUGYA permit",
+      "NIC reports eMANDI implemented in 259 APMCs",
+      "HR module reported implemented in 259 Mandi offices, seven divisional offices and 13 technical division offices",
+      "HR application fixes, division/technical-division HR dashboards, Mandi-login HR functionality and additional HR reports",
+      "Mandi Board Upasthiti App reported rolled out in Division and Technical Wings",
+      "Payroll Module reported developed and implemented for MPSAMB",
+      "Pre-arrival slip registration for other-state traders listed as a project feature/work item"
+    ],
+    "observed_scope": "NIC September 2026 profile reports statewide eMANDI in 259 APMCs, HR in 259 Mandi offices plus seven divisional and 13 technical division offices, and Payroll for MPSAMB. Rollout to 301 Sub-APMCs is listed as work in progress, not completed coverage.",
+    "operational_status": "implemented_in_259_APMCs_and_HR_payroll_attendance_deployment_as_reported_in_NIC_state_profile_2026-09",
+    "status_currency": "September 2026 publisher-reported snapshot; December 2026 live status not independently reverified",
+    "employee_workflow_usage": "HR module, HR dashboards/reports, attendance application and MPSAMB Payroll are reported as implemented/rolled out at the stated institutional scope; active employee counts, actual current usage, detailed workflows and role permissions are not published or independently verified.",
+    "department_integrations": "NIC describes AGRMARKET 2.0 and CRISP integration as work items; current live integration status is not verified. Payment Gateway Integration and Finance Management System are listed as under development.",
+    "live_data_refresh": "not stated in NIC public profile",
+    "vendor_and_contract": "not stated in NIC public profile",
+    "security_and_access_controls": "Role-linked login surface is public; NIC profile does not describe current identity architecture, role permissions, audit logging, retention, security controls or data classification.",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "next_verification": "Obtain owner-confirmed module/integration map; distinguish eMANDI, eANUGYA, MP Farm Gate, HR, Payroll, Upasthiti, payment and finance components; confirm current APMC/Sub-APMC and office coverage, current SOP, role permissions, aggregate usage, security/data controls and official API/export permissions. Compare existing HR/payroll/attendance before identifying GovAI improvements.",
+    "reported_workflow_metrics": [
+      "259 APMCs with eMANDI implementation reported by NIC",
+      "259 Mandi offices with HR module implementation reported by NIC",
+      "7 divisional offices with HR module implementation reported by NIC",
+      "13 technical division offices with HR module implementation reported by NIC",
+      "Payroll Module developed and implemented for MPSAMB as reported by NIC"
+    ],
+    "notes": "NIC September 2026 profile is a publisher-reported snapshot, not independent live audit. Do not interpret 301 Sub-APMCs as already rolled out: report lists work on rollout to all 301 as a development item. Payment Gateway, Finance Management System, AGRMARKET 2.0 and CRISP items are not promoted to completed integrations. Older Secretary manual is historical, not current HR/payroll SOP. No employee, trader, farmer, payment or identity records are collected."
   }
 ]

@@ -2857,5 +2857,20 @@
     "rendered_full_result_set": false,
     "can_be_used_as_master_department_count": false,
     "retrieval_note": "The native web rendering showed the result count and dated footer but returned only a portion of the listed department entries. Fourteen previously link-resolved IGOD root URLs were attempted separately; the retrieval channel returned an inaccessible response for those root URLs. No profile was promoted to directly retrieved on this basis."
+  },
+  {
+    "claim_id": "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09",
+    "claim_text": "The NIC Madhya Pradesh State Profile for September 2026 describes an Integrated eMANDI and eANUGYA project for Krishi MANDI Samiti, automating APMC commodity sale from gate entry through generation of the final ANUGYA permit. The profile reports eMANDI implemented in all 259 APMCs. It reports the HR module implemented in 259 Mandi offices, seven divisional offices and 13 technical division offices; describes HR application issue fixes, new dashboards in division and technical-division HR modules, Mandi-login HR functionality and new reports; reports the Mandi Board Upasthiti App rolled out in Division and Technical Wings; and states that the Payroll Module was developed and implemented for MPSAMB. The same project section lists Payment Gateway Integration and Finance Management System as under development, work on eMANDI rollout to all 301 Sub-APMCs, and integrations with AGRMARKET 2.0 and CRISP as development work items. Those items are not evidence of completed rollout. This is a dated NIC publisher-reported snapshot, not an independently audited December 2026 operational review.",
+    "publisher": "National Informatics Centre, Madhya Pradesh State Centre",
+    "source_url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf#page=32",
+    "published_date": null,
+    "published_date_precision": "September 2026; exact publication day not stated",
+    "retrieved_at": "2026-12-24",
+    "page_reference": "Printed pages 32–33 of 53",
+    "evidence_grade": "V1",
+    "verification_status": "official_NIC_profile_reports_implemented_259_APMCs_and_HR_payroll_attendance_deployment_snapshot",
+    "confidence": "high_for_exactly_reported_NIC_snapshot; current_active_usage_and_technical_details_not_independently_verified",
+    "scope_limit": "This claim records the NIC September 2026 profile, not independent December 2026 verification. It does not establish active users, current usage, HR/payroll process steps, sanctioned employee counts, role permissions, data fields, security controls, vendor/contract, current integrations or current legal system ownership. The 301 Sub-APMC item, Payment Gateway, Finance Management System, AGRMARKET 2.0 and CRISP items are listed as work in progress/development and must not be presented as completed.",
+    "review_required": true
   }
 ]

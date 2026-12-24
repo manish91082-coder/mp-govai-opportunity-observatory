@@ -321,5 +321,42 @@
     "current_dec_2026_status": "not_verified",
     "indore_office_specific_active_users": null,
     "notes": "The source gives no underlying metric period. Values are source-reported registration totals and not current workload, active backlog, outcome or savings baselines."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-EMANDI-NIC-2026-09",
+    "system_name": "Integrated eMANDI and eANUGYA / MPSAMB HR and Payroll",
+    "system_category": "statewide_agricultural_market_transaction_and_internal_workforce_modules",
+    "scope": "Madhya Pradesh statewide; NIC State Profile September 2026; integrated platform across APMCs and MPSAMB offices, divisions and technical wings",
+    "snapshot_date": "2026-09-01",
+    "snapshot_date_precision": "publication_month_only; exact publication day and metric-period basis not stated",
+    "metric_values": [
+      {
+        "metric": "eMANDI implementation coverage",
+        "value": 259,
+        "unit": "APMCs; NIC-reported"
+      },
+      {
+        "metric": "HR module implementation coverage",
+        "value": 259,
+        "unit": "Mandi offices; NIC-reported"
+      },
+      {
+        "metric": "HR module implementation coverage",
+        "value": 7,
+        "unit": "divisional offices; NIC-reported"
+      },
+      {
+        "metric": "HR module implementation coverage",
+        "value": 13,
+        "unit": "technical division offices; NIC-reported"
+      }
+    ],
+    "statement_status": "official_nic_state_profile_september_2026",
+    "source_id": "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+    "claim_id": "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09",
+    "verification_grade": "V1_official_NIC_state_profile_not_live_audit",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "NIC reports eMANDI in 259 APMCs; HR module in 259 Mandi offices, seven divisional offices and 13 technical division offices; HR dashboards/reports; Mandi Board Upasthiti App in Division/Technical Wings; and Payroll Module developed/implemented for MPSAMB. Payment Gateway Integration and Finance Management System are under development; rollout to all 301 Sub-APMCs and AGRMARKET 2.0 / CRISP integrations are work items. The 301 Sub-APMC figure is not completed rollout. No active-user count, individual employee coverage, current Dec 2026 usage, detailed HR SOP or Indore-specific count is published."
   }
 ]

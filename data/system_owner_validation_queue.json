@@ -12,19 +12,22 @@
     "request_template_path": "docs/EMANDI_SYSTEM_OWNER_VALIDATION_TEMPLATE.md",
     "linked_evidence_claim_ids": [
       "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
-      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224",
+      "CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09"
     ],
     "required_confirmation_topics": [
-      "current system owner and operating agency",
-      "current production deployment and version",
-      "current role families and access entitlements (role-level only)",
-      "current SOP and active modules",
-      "employee workflow steps and exception handling",
-      "authorised aggregate volumes and turnaround times",
-      "data classes, retention, audit logs and security controls",
-      "official API/export and integration terms",
-      "system capability overlap with proposed GovAI work",
-      "documented owner-confirmed workflow gaps"
+      "current administrative owner, system owner, application operator, hosting provider, support agency and module accountability; distinguish policy ownership from technical operation",
+      "relationship and boundaries between eMANDI, eANUGYA, MP Farm Gate, HR module, Payroll Module, Mandi Board Upasthiti App, payment gateway and Finance Management System",
+      "current production status, version/release dates and active module inventory",
+      "confirm NIC September 2026 reported scope: 259 APMCs; HR in 259 Mandi offices, seven divisional offices and 13 technical division offices; MPSAMB Payroll; attendance app in Division/Technical Wings",
+      "current status of the 301 Sub-APMC rollout work item; distinguish completed, piloted, pending and planned coverage",
+      "current status and owner of Payment Gateway Integration, Finance Management System, AGRMARKET 2.0 and CRISP integrations",
+      "current HR process/SOP and role catalogue, including employee lifecycle, attendance, corrections, approvals and exception handling, at role-family level only",
+      "Payroll scope, pay-cycle controls, maker-checker, reconciliation, audit and exception processes at aggregate level only",
+      "authorised aggregate usage/volume bands, coverage, turnaround and availability measures; no personal or transaction-level records",
+      "data classes, retention, access permissions, audit logs, security controls and data-protection restrictions",
+      "official API/export/sandbox options and written access/integration terms",
+      "existing system capability overlap, planned upgrades/contracts and owner-confirmed workflow gaps"
     ],
     "privacy_and_security_boundaries": [
       "No employee names, mobile numbers, emails, IDs or device identifiers.",
@@ -34,6 +37,6 @@
     ],
     "acceptance_gate": "No process is treated as current, no gap or AI opportunity is approved, and no integration is designed until an authorised owner confirms current facts and access scope.",
     "approved_to_send": false,
-    "notes": "Research template only. No external request has been sent and no government contact has been made."
+    "notes": "Research template only. New NIC September 2026 evidence records existing HR, Payroll and attendance components; this strengthens the anti-duplication gate and narrows validation to boundaries/current SOP/coverage. No external request sent, no government contact made; approval remains false."
   }
 ]

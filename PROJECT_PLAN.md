@@ -600,3 +600,14 @@ Interpretation controls:
 - The official IGOD About page describes a government-website directory and says its content is a collaborative effort. IGOD remains discovery evidence, not a substitute for GAD/Gazette instruments.
 
 Next execution: retrieve a complete result-name set through additional stable official page results or permitted page navigation; then resolve profile IDs and primary-source legal/administrative links without guessing. Keep the authoritative department count null until the consolidated GAD Schedule and commencement instruments are verified.
+
+
+## eMANDI/eANUGYA HR, Payroll and Attendance coverage — 24 December 2026
+
+NIC Madhya Pradesh State Profile (September 2026, printed pages 32–33) reports integrated eMANDI/eANUGYA for APMC sale from gate entry through final ANUGYA permit; eMANDI in 259 APMCs; HR module in 259 Mandi offices, seven divisional offices and 13 technical division offices; HR dashboards/reports; Mandi Board Upasthiti App in Division/Technical Wings; and Payroll Module developed/implemented for MPSAMB.
+
+Payment Gateway Integration and Finance Management System are under development. Rollout to all 301 Sub-APMCs and AGRMARKET 2.0 / CRISP integrations are work items, not completed deployment.
+
+Canonical records added: `CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09`, `SYS-COVERAGE-EMANDI-NIC-2026-09`, `SYSOBS-MP-EMANDI-EANUGYA-2026-09`. The existing e-Mandi lead and P1 owner-validation queue were updated; no new opportunity was created. The owner-validation request remains unsent. Four Secretary-manual process hypotheses remain historical-only; current SOP, active employees, role permissions, process volumes, current integration and December 2026 status are unverified.
+
+Next execution: owner/module boundary verification using public documentation first; then compare current SOP, aggregate coverage and planned upgrades before considering any GovAI improvement. Do not design parallel HRIS, payroll, attendance or mandi transaction tooling until this anti-duplication gate is passed.
