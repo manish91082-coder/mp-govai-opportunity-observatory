@@ -25,7 +25,7 @@ Initial source candidates already identified in the project include:
 - https://gem.gov.in
 - https://eprocure.gov.in/eprocure/app
 
-Each source must have its own terms/robots/access review, retrieval method, rate limit, last checked date and enablement decision. The existing 103-source registry currently has zero enabled sources. Do not activate a source merely because it is listed.
+Each source must have its own terms/robots/access review, retrieval method, rate limit, last checked date and enablement decision. The current source register contains 105 records, including three official procurement portal candidates: MP Tenders (primary MP source), GeM (conditional/supplementary) and CPPP (supplementary for identified MP issuers). All three are disabled with source-specific terms/access review pending. Do not activate a source merely because it is listed.
 
 ## 3. Technology taxonomy
 
