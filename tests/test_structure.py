@@ -72,6 +72,12 @@ class StructureTests(unittest.TestCase):
                 self.assertEqual(claim["verification_status"], "gazette_page_59_image_read_phme_schedule_replacement_correlated_to_official_report_reference_original_pdf_pending")
                 self.assertFalse(source["pdf_bytes_retrieved"])
                 self.assertIn("strongly correlated", claim["scope_limit"])
+            elif number == "110":
+                self.assertTrue(source["page_image_retrieved"])
+                self.assertEqual(source["gazette_page_number"], 219)
+                self.assertEqual(claim["verification_status"], "gazette_page_219_image_read_complete_operative_text_and_signature_visible_original_pdf_hash_pending")
+                self.assertFalse(source["pdf_bytes_retrieved"])
+                self.assertIn("does not establish", claim["claim_text"])
             else:
                 self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
                 self.assertFalse(claim["pdf_bytes_retrieved"])
