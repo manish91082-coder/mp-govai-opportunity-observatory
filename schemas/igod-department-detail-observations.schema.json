@@ -137,7 +137,10 @@
         "uniqueItems": true
       },
       "parent_resolution_status": {
-        "type": "string"
+        "enum": [
+          "unresolved_multiple_candidates",
+          "no_selector_candidate_match"
+        ]
       }
     }
   },
