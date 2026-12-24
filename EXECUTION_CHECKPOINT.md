@@ -832,3 +832,10 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - 75 relationship edges reconciled against raw membership snapshot.
 - 67 existing links, 1 trailing-state-suffix candidate pending review, 7 unmatched detail-only records.
 - No auto-merge or legal identity inference. Seven unmatched remain outside raw membership totals.
+
+
+## IGOD digital service discovery leads — 24 Dec 2026
+
+- 14 directory-named portal/platform/registry leads captured separately.
+- Exact-name comparison against 7 digital-system observations and 8 coverage observations found no matches.
+- Internal workforce use, intended audience, owner, deployment and capabilities remain unverified. No opportunity promotion.
