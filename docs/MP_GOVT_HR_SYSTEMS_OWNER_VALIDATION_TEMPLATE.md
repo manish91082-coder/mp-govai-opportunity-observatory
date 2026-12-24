@@ -20,6 +20,7 @@ SPARROW's NIC MP page footer displays 04.12.2026 and its body reports 10 departm
 - SYSREL-EHRMS-SARTHAK-ATTENDANCE-OVERLAP-2026-12
 - SYSREL-EMANDI-MANDIBOARD-UPASTHITI-IDENTITY-2026-12
 - SYSREL-SARTHAK-MANDIBOARD-UPASTHITI-ATTENDANCE-2026-12
+- SYSREL-EHRMS-DEPARTMENT-ENQUIRY-IDENTITY-2026-12
 
 These are possible functional or product-scope overlaps only. They do not prove duplicate data, exact application identity, shared employee cohorts, production use or live integration.
 
@@ -69,3 +70,12 @@ No duplicate service-book, leave or appraisal application will be proposed befor
 **External contact status:** not contacted.  
 **Approved to send:** no.  
 **No Government communication has been sent.**
+
+
+## Additional eHRMS and Department Enquiry validation
+
+The Social Justice Directorate signed letter dated 03 Feb 2026 reports 640 eHRMS registrations across 52 districts and one FY 2025-26 annual property declaration upload from Panna by that date. Please validate the workforce denominator, date window and current usage. Do not use this one property-return upload as an ACR count.
+
+The separately named Department Enquiry System is publicly documented under hrms.mp.gov.in/s_a_p/DE/ and its footer credits CoE MPSEDC. It describes disciplinary case files, hearings, witnesses/evidence, final decisions/orders and pending-case tracking. Please confirm whether it is a module, companion app or separate application from eHRMS; establish the current legal record custodian, data-controller, retention/legal-hold authority and access boundary. The shared domain does not prove a shared database.
+
+The official CPCT portal reproduces a DoST order stating that MAP_IT projects and mandates were transferred to MPSEDC on 08 Feb 2021; the original signed order is still required. Please distinguish legacy branding from current developer, implementer and operator responsibilities.
