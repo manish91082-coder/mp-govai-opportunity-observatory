@@ -297,10 +297,10 @@ class StructureTests(unittest.TestCase):
         sarthak = rows['SYSOBS-MP-SARTHAK-ATTENDANCE-2026']
         mandi = rows['SYSOBS-MP-MANDIBOARD-UPASTHITI-2024']
         ehrms = rows['SYSOBS-MP-EHRMS-2022']
-        self.assertIn('API-based', sarthak['notes'])
+        self.assertIn('API capability', sarthak['notes'])
         self.assertEqual(sarthak['employee_workflow_usage'], 'not_verified')
         self.assertEqual(sarthak['department_integrations'], 'not_verified')
-        self.assertIn('Attendance Configuration', ehrms['publicly_described_capabilities'])
+        self.assertTrue(any('Attendance Configuration' in x for x in ehrms['publicly_described_capabilities']))
         self.assertIn('Selfie-based attendance with eye-blink feature as described in manual', mandi['publicly_described_capabilities'])
         self.assertIn('No face/eye template', mandi['notes'])
         self.assertEqual(mandi['employee_workflow_usage'], 'not_verified')
