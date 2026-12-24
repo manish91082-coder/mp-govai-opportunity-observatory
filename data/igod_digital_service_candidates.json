@@ -83,29 +83,34 @@
     "official_website_url": "https://eanugya.mp.gov.in/",
     "source_relationship_id": "IGOD-REL-4511-SCHEMES-001",
     "evidence_claim_ids": [
-      "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224"
+      "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+      "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
     ],
     "evidence_source_ids": [
       "SRC-IGOD-MP-DEPARTMENTS",
-      "SRC-IGOD-MP-SCHEMES"
+      "SRC-IGOD-MP-SCHEMES",
+      "SRC-EMANDI-MP-PORTAL-2026-12-24",
+      "SRC-EMANDI-MP-SECRETARY-USER-MANUAL"
     ],
     "discovery_basis": "directory_label_contains_portal_registry_application_online_system_language_or_is_a_named_platform_candidate",
     "candidate_type": "digital_service_or_platform_discovery_lead",
-    "functional_scope": "not_assessed_from_directory_label",
-    "intended_audience": "not_verified",
-    "internal_workforce_use_status": "not_verified",
-    "citizen_transaction_scope_status": "not_assessed",
-    "system_owner_status": "not_verified",
-    "deployment_status": "not_verified",
-    "current_capabilities_status": "not_verified",
+    "functional_scope": "Current homepage role-login surfaces observed; historical NIC manual documents employee/secretary workflows including employee registration, challan and verification/cancellation. Current detailed workflow and active use remain unverified.",
+    "intended_audience": "Current page lists office, board, programmer, divisional, trader/exporter and market-operation roles; exact current user eligibility/permissions not verified.",
+    "internal_workforce_use_status": "current_official_employee_role_links_and_historical_employee_manual_observed; active_current_use_not_verified",
+    "citizen_transaction_scope_status": "mixed_surface_includes_trader/farmer_and_office_role_logins; current transaction use not tested",
+    "system_owner_status": "IGOD directory category places portal under Farmer Welfare and Agriculture Development; Secretary manual identifies M.P. State Agriculture Marketing Board and NIC. Legal/administrative ownership and current operating responsibility unresolved.",
+    "deployment_status": "official portal homepage and role links observed 24 Dec 2026; active user counts, current production module status and uptime not independently verified",
+    "current_capabilities_status": "historical secretary manual documents role workflows; 2026 current capabilities require owner confirmation",
     "existing_inventory_exact_name_match": false,
     "existing_inventory_match_names": [],
-    "potential_overlap_status": "not_assessed_beyond_exact_name",
-    "project_scope_treatment": "dependency_and_anti_duplication_inventory_only_until_internal_workforce_use_is_verified",
+    "potential_overlap_status": "no exact-name match in current digital-system observations or system-coverage register; functional overlap still needs review",
+    "project_scope_treatment": "priority_internal_workforce_system_candidate_for_owner_validation_not_approved_opportunity",
     "opportunity_status": "not_a_verified_automation_opportunity",
     "automatic_opportunity_generation": false,
     "legal_entity_or_system_status_inferred": false,
-    "notes": "Name/category-based directory discovery lead only. Not proof of a deployed system, intended audience, employee use, data flow, owner, current operation or legal entity. Verify official technical documentation and authorised system-owner evidence before drawing conclusions."
+    "notes": "Strongest current lead among the 14 candidates: official homepage visibly lists internal office/employee role-login routes, while an official NIC/Board manual documents historic employee and Secretary workflows. The user manual includes 03-01-2019 date example, so treat the process detail as historical and obtain current owner/SOP confirmation before proposing any GovAI integration or automation.",
+    "priority": "P1_owner_validation"
   },
   {
     "candidate_id": "IGOD-DIGITAL-LEAD-004",
@@ -155,29 +160,31 @@
     "official_website_url": "https://www.mpeuparjan.nic.in/",
     "source_relationship_id": "IGOD-REL-10048-OTHERS-001",
     "evidence_claim_ids": [
-      "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224"
+      "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+      "CLM-EUPARJAN-MP-CURRENT-PUBLIC-PROCESS-20261224"
     ],
     "evidence_source_ids": [
       "SRC-IGOD-MP-DEPARTMENTS",
-      "SRC-IGOD-MP-OTHERS"
+      "SRC-IGOD-MP-OTHERS",
+      "SRC-MP-EUPARJAN-PORTAL-2026-12-24"
     ],
     "discovery_basis": "directory_label_contains_portal_registry_application_online_system_language_or_is_a_named_platform_candidate",
     "candidate_type": "digital_service_or_platform_discovery_lead",
-    "functional_scope": "not_assessed_from_directory_label",
-    "intended_audience": "not_verified",
+    "functional_scope": "Official public page documents a six-stage farmer/MSP procurement chain; internal employee role matrix not verified.",
+    "intended_audience": "Public page describes farmers and procurement/storage/payment stages; staff user groups not confirmed.",
     "internal_workforce_use_status": "not_verified",
-    "citizen_transaction_scope_status": "not_assessed",
+    "citizen_transaction_scope_status": "public farmer registration, slot booking, procurement and bank-payment process described",
     "system_owner_status": "not_verified",
     "deployment_status": "not_verified",
     "current_capabilities_status": "not_verified",
     "existing_inventory_exact_name_match": false,
     "existing_inventory_match_names": [],
     "potential_overlap_status": "not_assessed_beyond_exact_name",
-    "project_scope_treatment": "dependency_and_anti_duplication_inventory_only_until_internal_workforce_use_is_verified",
+    "project_scope_treatment": "public-service_dependency_and_anti_duplication_inventory_only_until_internal_roles_are_verified",
     "opportunity_status": "not_a_verified_automation_opportunity",
     "automatic_opportunity_generation": false,
     "legal_entity_or_system_status_inferred": false,
-    "notes": "Name/category-based directory discovery lead only. Not proof of a deployed system, intended audience, employee use, data flow, owner, current operation or legal entity. Verify official technical documentation and authorised system-owner evidence before drawing conclusions."
+    "notes": "Official portal describes six stages from farmer registration through direct payment. This public process description is useful to avoid duplicating the existing procurement platform; it is not evidence of an internal workforce workflow gap. No personal, Aadhaar-linked or bank data may be collected."
   },
   {
     "candidate_id": "IGOD-DIGITAL-LEAD-006",
@@ -191,29 +198,31 @@
     "official_website_url": "https://forest.mponline.gov.in/",
     "source_relationship_id": "IGOD-REL-10114-SCHEMES-001",
     "evidence_claim_ids": [
-      "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224"
+      "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+      "CLM-MP-FOREST-SAFARI-CITIZEN-BOOKING-20261224"
     ],
     "evidence_source_ids": [
       "SRC-IGOD-MP-DEPARTMENTS",
-      "SRC-IGOD-MP-SCHEMES"
+      "SRC-IGOD-MP-SCHEMES",
+      "SRC-MP-FOREST-SAFARI-BOOKING-2026-12-24"
     ],
     "discovery_basis": "directory_label_contains_portal_registry_application_online_system_language_or_is_a_named_platform_candidate",
     "candidate_type": "digital_service_or_platform_discovery_lead",
-    "functional_scope": "not_assessed_from_directory_label",
-    "intended_audience": "not_verified",
+    "functional_scope": "Official portal visibly presents citizen safari booking, permits/re-ticket and rulebook information; internal department login use not verified.",
+    "intended_audience": "Citizen/visitor booking surface observed; other role use not verified.",
     "internal_workforce_use_status": "not_verified",
-    "citizen_transaction_scope_status": "not_assessed",
+    "citizen_transaction_scope_status": "citizen_booking_and_permit_transaction_surface_observed",
     "system_owner_status": "not_verified",
     "deployment_status": "not_verified",
     "current_capabilities_status": "not_verified",
     "existing_inventory_exact_name_match": false,
     "existing_inventory_match_names": [],
     "potential_overlap_status": "not_assessed_beyond_exact_name",
-    "project_scope_treatment": "dependency_and_anti_duplication_inventory_only_until_internal_workforce_use_is_verified",
+    "project_scope_treatment": "citizen_facing_dependency_only_no_new_internal_workforce_opportunity",
     "opportunity_status": "not_a_verified_automation_opportunity",
     "automatic_opportunity_generation": false,
     "legal_entity_or_system_status_inferred": false,
-    "notes": "Name/category-based directory discovery lead only. Not proof of a deployed system, intended audience, employee use, data flow, owner, current operation or legal entity. Verify official technical documentation and authorised system-owner evidence before drawing conclusions."
+    "notes": "Current portal page shows citizen booking and 2026-27 rulebook reference, plus a Department Login link. No authenticated access or internal workflow was tested. Keep outside internal workforce automation scope unless an approved internal process is separately evidenced."
   },
   {
     "candidate_id": "IGOD-DIGITAL-LEAD-007",
