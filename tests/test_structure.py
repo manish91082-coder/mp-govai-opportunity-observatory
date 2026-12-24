@@ -501,7 +501,7 @@ class StructureTests(unittest.TestCase):
         energy = next(x for x in amendments if x["gazette_number"] == "280")
         self.assertTrue(any("25 मेगावाट" in p["subject_hi"] for p in energy["section_changes"][0]["policy_subjects_observed"]))
         gas = next(x for x in amendments if x["gazette_number"] == "317")
-        self.assertTrue(any("त्रासदी" in p["subject_hi"] for p in gas["section_changes"][0]["policy_subjects_observed"])
+        self.assertTrue(any("त्रासदी" in p["subject_hi"] for p in gas["section_changes"][0]["policy_subjects_observed"]))
 
     def test_no197_railway_schedule_addition_and_transport_deletion_are_distinct_and_not_overinterpreted(self):
         rows = load("rules_schedule_amendments.json")
