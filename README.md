@@ -24,6 +24,7 @@ Canonical detailed specifications:
 - [Mini-DPR Studio](docs/MINI_DPR_STUDIO.md)
 - [Continuity Audit, 24 Dec 2026](docs/CONTINUITY_AUDIT_2026-12-24.md)
 - [Procurement Source Access Audit](docs/PROCUREMENT_SOURCE_ACCESS_AUDIT_2026-12-24.md)
+- [Procurement Data Access Request Template](docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md)
 - [Manual Tender Candidate Intake](docs/TENDER_CANDIDATE_INTAKE.md)
 
 Current reality: static dashboard and research datasets exist; the tender data base and confirmed opportunity data base are empty; source monitoring is not enabled; no AI provider, RAG copilot, functioning DPR generator or verified live deployment is connected. See the continuity audit before making implementation or deployment claims.

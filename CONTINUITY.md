@@ -1228,3 +1228,10 @@ Latest accepted code/workflow checkpoint before this documentation addendum: mai
 - No AI provider/backend, daily tender crawler, government integration or verified live deployment.
 
 **Next execution:** run the manual workflow with a human-reviewed official public tender notice, inspect artifacts, then establish an authorised publication/review process. Continue source-owner/API/terms research before enabling any daily crawler. Keep Phase 1 entity registry reconciliation and the operational-process engine moving in parallel.
+
+
+## Read-only procurement data access request preparation — 24 December 2026
+
+A source-owner request template is now stored at `docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md`. It asks MP Tenders/NIC, CPPP/GePNIC and GeM source owners for a documented public read-only API/feed/export or written, limited metadata access permission. It explicitly excludes bidder accounts, restricted bid material, CAPTCHA/session bypass, bid submission and write capabilities.
+
+The request template is **not sent** and no permission has been obtained. The user/authorised sender must review and route it through the relevant official portal/helpdesk channel. Automated source monitoring remains disabled until an official response or documented published permission is received.

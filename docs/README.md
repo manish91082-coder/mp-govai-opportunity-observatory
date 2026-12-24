@@ -29,3 +29,5 @@ These documents express the recovered product intent and approved research-proto
 - [Procurement Source Access Audit — 24 December 2026](PROCUREMENT_SOURCE_ACCESS_AUDIT_2026-12-24.md) — per-portal access status and safe operating boundary.
 
 - [Manual Tender Candidate Intake](TENDER_CANDIDATE_INTAKE.md) — CSV/JSON intake and the cloud workflow.
+
+- [Procurement Data Access Request Template](PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md) — prepared source-owner request for documented read-only API/export permission; not sent.

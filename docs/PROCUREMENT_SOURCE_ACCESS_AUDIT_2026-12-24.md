@@ -85,3 +85,10 @@ Official references:
 - GeM: manual review only; GeM bids are reported as cross-listed on CPPP (June 2025); standalone API/automation permission and issuer applicability remain unverified.
 
 **No source is enabled by this research.** The manual CSV/JSON intake workflow remains the only implemented tender-data intake mechanism; it does not fetch or publish records.
+
+
+## Formal permission path
+
+A request template is available at [Procurement Data Access Request Template](PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md). It asks each source owner to identify an official public read-only API/feed/export or to provide written permission for narrowly scoped metadata-only access. It also asks for rate limits, permitted fields, attribution, retention and update frequency.
+
+The template has **not** been sent. No access approval is implied. Until an authorised reply or official published documentation confirms the method and conditions, each source remains disabled for automation.

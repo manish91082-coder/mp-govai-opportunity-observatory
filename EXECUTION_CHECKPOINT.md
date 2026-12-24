@@ -610,3 +610,13 @@ Run the workflow using a human-reviewed, publicly viewed official notice placed 
 
 ### Next step
 Run the manual intake workflow with a genuinely public official tender notice after human inspection. Review candidate/review artifacts. Only a separate human-reviewed publication change may populate the canonical dataset. Continue source access permission research and full MP Government entity/process coverage.
+
+
+## Source-owner permission request template prepared — 24 Dec 2026
+
+- Added `docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md`.
+- It requests only a documented read-only API/feed/export or written permission for limited public metadata access, with source-specific questions for MP Tenders, CPPP and GeM.
+- It requests rate limits, permitted fields, attribution, retention, permitted update frequency and support contact.
+- It excludes private/bidder credentials, non-public bid material, CAPTCHA/session bypass and all write/approval/bid-submission actions.
+- **Not sent:** the template is a project artifact only; it is not a request, approval or access grant.
+- The next external dependency is an authorised source-owner response. Keep all procurement sources disabled until then.

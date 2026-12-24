@@ -434,3 +434,8 @@ Run #128 passed after the procurement-source research update. The project must n
 3. CPPP XML facility: authenticated publisher-side metadata upload, not a public read API.
 
 The CPPP June 2025 newsletter reports GeM bids are also surfaced on CPPP, which can support cross-source duplicate checking but is only a dated integration signal. Automated monitoring remains disabled for all three sources. Next execution is to run manual intake on a genuine notice and pursue documented source-owner read access/feed permission.
+
+
+## Source-owner permission request
+
+Use `docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md` to request a supported public read-only API/feed/export or written permission from MP Tenders/NIC, CPPP/GePNIC and GeM. The template is not sent and does not imply permission. A human-authorised project representative must review/send it through the official channel and record the response and conditions in the source assessment registry. Do not activate a crawler until permission and robots/terms gates are satisfied.

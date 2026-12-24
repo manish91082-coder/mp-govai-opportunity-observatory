@@ -1,3 +1,8 @@
+## 4.15 — 24 December 2026
+- Added a source-owner permission request template for MP Tenders, CPPP/GePNIC and GeM, requesting only read-only public metadata access/feed/export and documenting strict no-bypass/no-write boundaries.
+- Added the template to the documentation index and continuity/project handoff.
+- Clarified that the request is prepared but not sent; no source permission has been obtained and automated monitoring remains disabled.
+
 ## 4.14 — 24 December 2026
 - Refreshed the canonical README, continuity and execution checkpoint to latest main HEAD and Run #128 SUCCESS.
 - Recorded that the read-only manual cloud intake workflow is active but has not yet been run against a real tender notice.
