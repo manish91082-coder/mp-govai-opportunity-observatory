@@ -155,3 +155,17 @@ Anti-duplication gates: resolve eUttar vs e-VidhanSabha identity; CS Office MIS 
 ## 14. Accepted system coverage UI update — Run #136
 
 Latest accepted HEAD `30478417b991a9a396535b6039ba93031463daf6`. GitHub Actions Run #136 passed source/data validation, 131 automated tests and both JavaScript syntax checks. The system coverage table now displays all eight dated observations, source links, publication precision, metrics, evidence provenance, current status and interpretation caveats. Historical Assembly transcript data, NIC July 2025 and NIC September 2026 profiles are not collapsed into a single live metric.
+
+
+## 10. Execution continuity addendum — 24 December 2026
+
+The earlier audit snapshot above is superseded for current execution by the live repository state:
+- Canonical repository: `manish91082-coder/mp-govai-opportunity-observatory`, branch `main`.
+- Latest verified pre-refresh commit: `28feba515b53a1e6c769731b85f53a415d3f7ab7`.
+- Latest verified pre-refresh Actions run: #314, SUCCESS; dataset validator, 189 tests and JavaScript syntax checks passed.
+- Accepted IGOD relationship checkpoint: 17 profile-label observations, 82 directory-only child edges and 82 membership reconciliation rows; 75 single selector-candidate mappings and 7 unresolved parent mappings.
+- Profile discovery queue: 1 reviewed, 14 organization IDs resolved through category links, 41 not yet located.
+
+A 24 Dec re-open of the official IGOD Department listing observed 54 results and a footer update date of 24 Dec 2026. A dated observation and claim have been added. The rendered page did not expose a full 54-name inventory; attempts to open the 14 resolved root URLs through the current retrieval channel returned inaccessible responses. Therefore none of the 14 profiles was promoted to directly retrieved and no legal parent/ownership mapping was changed.
+
+The next accepted task is continued official profile discovery and GAD/Gazette reconciliation. Do not restart Phase 0, recreate the repository, or infer a legal department total from IGOD/e-Service counts. The live Actions page supersedes the pre-refresh Run #314 number for validation of the new commit.
