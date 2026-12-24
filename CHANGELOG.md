@@ -566,3 +566,9 @@ This changes the research baseline: state-level eOffice implementation is no lon
 ## CI acceptance after unmatched IGOD heading register — 24 December 2026
 - GitHub Actions run #236 passed: dataset validator, 170 tests and both JavaScript syntax checks.
 - The explicit-null canonical mapping validation for unresolved headings is now accepted.
+
+
+## IGOD relationship membership audit — 24 December 2026
+- Reconciled 75 department-directory edges to 136 raw membership rows.
+- Kept 67 existing membership links, one suffix-variant candidate unlinked, and seven detail-only children unmatched.
+- Added full-coverage reconciliation dataset, schema, validator checks and tests.
