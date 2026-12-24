@@ -13,9 +13,9 @@ class IGODChildMembershipReconciliationTests(unittest.TestCase):
     def test_reconciliation_covers_all_directory_edges_once(self):
         rows = load("igod_relationship_membership_reconciliation")
         edges = load("igod_department_directory_relationships")
-        self.assertEqual(len(rows), 81)
+        self.assertEqual(len(rows), 82)
         self.assertEqual({x["relationship_id"] for x in rows}, {x["relationship_id"] for x in edges})
-        self.assertEqual(len({x["relationship_id"] for x in rows}), 81)
+        self.assertEqual(len({x["relationship_id"] for x in rows}), 82)
 
     def test_new_housing_environment_edges_reuse_existing_membership_ids(self):
         rows = load("igod_relationship_membership_reconciliation")
