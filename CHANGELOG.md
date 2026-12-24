@@ -578,3 +578,7 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Added 14 named portal/platform/registry leads from department directory relationships.
 - Exact-name comparison against current system observations and coverage found no matches; functional overlap remains unassessed.
 - Kept internal workforce use and deployment unverified; no opportunity promotion.
+
+
+## CI acceptance — digital service leads — 24 December 2026
+- GitHub Actions run #259 passed 110-source dataset validation, all 176 tests and both JavaScript syntax checks.
