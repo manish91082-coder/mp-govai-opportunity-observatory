@@ -1,6 +1,6 @@
 # Mini-DPR Studio — Functional Specification
 
-**Status:** Canonical generation requirements  
+**Status:** Canonical generation requirements; deterministic structured draft composer is implemented in the public MVP; no AI provider/backend is connected  
 **Version:** 1.0 · 24 December 2026
 
 ## 1. Purpose
@@ -88,3 +88,21 @@ Never prompt for employee PII, credentials, internal files or confidential/restr
 ## 7. Export and persistence
 
 MVP exports should include print-ready HTML/PDF and Markdown/JSON. DOCX may follow after template and rendering tests. Browser-local drafts require export/import and data-loss warnings; do not promise cross-device or secure server persistence until implemented.
+
+
+## 8. Current public-MVP implementation
+
+The Concept Note / Mini-DPR Studio now provides a deterministic, client-side, source-linked draft composer over the repository's 18 discovery hypotheses. A user can select a hypothesis and generate either a Concept Note or preliminary Mini-DPR. The draft includes:
+- Selected record ID, entity/scope and discovery status.
+- Problem/function context and evidence limitations.
+- Existing-system capability and overlap notes.
+- Candidate solution options and first validation action.
+- Data required, human controls and prohibited actions.
+- Candidate KPIs, explicitly without baseline values or savings claims.
+- Cost/benefit and procurement caveats.
+- Claim/source register references and original public source URLs.
+- For Mini-DPR: architecture questions, planning-only stages, TCO headings and acceptance/measurement plan.
+
+The generated draft can be printed/saved as PDF through the browser or downloaded as Markdown. It is always marked “Draft for review”. Records remain unverified hypotheses where the source data says so.
+
+This is **not AI composition**. There is no connected model provider, server-side retrieval service or AI backend. It uses structured repository records and a deterministic template so that the public MVP can produce a traceable first draft without fabricating missing data. AI-assisted summarisation and drafting remain a future, provider-neutral, server-side integration subject to public-data-only, provenance, security, evaluation and human-review gates.
