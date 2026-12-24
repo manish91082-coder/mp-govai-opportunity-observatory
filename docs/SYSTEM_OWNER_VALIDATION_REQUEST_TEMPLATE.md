@@ -162,3 +162,14 @@ Complete these fields only when an authorised sender has decided to route the re
 - Approved scope of request: [Systems / questions approved for transmission]
 
 **Dispatch status: NOT SENT.** This repository document is a draft template, not evidence of contact, permission, approval or a government response. A human-authorised sender must review, adapt and send it through a verified official channel. No external request is sent automatically.
+
+
+## 9. Canonical relationship traceability keys
+
+The following keys refer to the Observatory's current `data/system_relationship_observations.json`. They are not a conclusion about system identity; they identify the questions requiring owner clarification.
+
+- `SYSREL-EUTTAR-EVIDHAN-IDENTITY-2026-12` — eUttar ↔ e-VidhanSabha / NeVA identity and product/module transition.
+- `SYSREL-CS-OFFICE-MIS-ECABINET-2026-12` — CS Office MIS Cabinet Decisions Archival ↔ eCabinet component, record-of-authority and interface boundary.
+- `SYSREL-CM-DASHBOARD-CS-MONIT-MEETINGS-2026-12` — CM Dashboard CM-Monit / Meeting Timeline ↔ CS Office MIS CS-Monit / Meeting Management identity and reporting lineage.
+
+Keep all three records unresolved until an authorised, dated source supports a specific relationship status.

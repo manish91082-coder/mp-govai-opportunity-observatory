@@ -235,3 +235,16 @@ The public repository should retain only the minimum permitted non-sensitive evi
 Do not store meeting recordings, Cabinet content, employee rows, credentials, confidential documents or unrestricted production exports in this repository. Any restricted formal exchange must remain in the official channel designated by the data owner; the public Observatory should record only a permitted reference and status.
 
 **Current status:** six process observations remain research-only. This checklist is ready for authorised use but has not been completed or submitted to any process owner.
+
+
+## 10. Canonical system-relationship IDs for crosswalk review
+
+Use these exact registry keys when recording the outcome of the overlap questions. Do not close or merge a relationship on name similarity alone.
+
+| Relationship ID | Systems | Required proof before resolution |
+|---|---|---|
+| `SYSREL-EUTTAR-EVIDHAN-IDENTITY-2026-12` | eUttar ↔ e-VidhanSabha / NeVA | Current product/module identity, naming/version history and owner confirmation |
+| `SYSREL-CS-OFFICE-MIS-ECABINET-2026-12` | CS Office MIS ↔ eCabinet | Cabinet archive authority, component boundary, record identifiers and interface/retention ownership |
+| `SYSREL-CM-DASHBOARD-CS-MONIT-MEETINGS-2026-12` | CM Dashboard ↔ CS Office MIS | CM-Monit/CS-Monit and CM Timeline/Meeting Management mapping, source-of-record and report lineage |
+
+Until the required proof is recorded, retain the relationship's unresolved status and the corresponding no-duplicate-build rule.
