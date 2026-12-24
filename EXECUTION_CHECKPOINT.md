@@ -807,3 +807,11 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - 67 edges reuse existing raw membership IDs; 8 profile-detail-only children remain outside the global membership count.
 - Profile queue: 1 direct, 14 link-resolved, 41 not yet located.
 - Two unmatched headings (Bio Diversity/Bio Technology and Housing/Environment) remain unmapped rather than forced.
+
+
+## Unmatched IGOD heading register — 24 Dec 2026
+
+- Two additional IGOD department headings are outside the 56-selector crosswalk: Bio Diversity and Bio Technology (ID 799), Housing and Environment (ID 4556).
+- Linked child counts: 1 and 6 respectively. Root profile pages were not directly retrieved.
+- Housing and Environment has two selector hypotheses but no canonical mapping. Both records remain unassigned.
+- Separate data file, evidence claim, JSON Schema, validator guard and regression tests added.
