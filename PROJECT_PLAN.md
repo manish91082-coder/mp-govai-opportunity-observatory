@@ -545,3 +545,10 @@ Next: find and review additional department profile URLs, create a coverage ledg
 ## IGOD departmental profile discovery queue — 24 December 2026
 
 Created a 56-candidate discovery work queue derived from the existing e-Service selector list. One PRD profile is found/reviewed; 55 profile URLs are not yet located. The queue does not infer absence or legal master status. Continue profile discovery only through stable source-backed IGOD URLs.
+
+
+## IGOD parent category-link discovery expansion — 24 December 2026
+
+Delivered: 14 additional organization IDs and 71 child entries across department-linked IGOD category pages; 71 new directory-only relationship records; queue now 1 direct profile, 14 link-resolved IDs, 41 not yet located. Bio Diversity/Bio Technology and Housing/Environment headings remain unassigned to one selector candidate.
+
+Next: directly retrieve the 14 root pages where possible, resolve two unassigned headings, and continue the remaining 41 profile discoveries. Preserve legal parentage and ownership as unknown.
