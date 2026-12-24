@@ -1553,3 +1553,12 @@ Expand the profile/child-list method to the remaining departments where stable I
 - Compared against 7 digital-system observations and 8 system-coverage observations; no exact-name matches.
 - Every lead keeps audience, internal employee use, owner, capabilities and deployment unverified. None is a verified opportunity.
 - These are dependency and anti-duplication leads only until official technical documentation and owner confirmation establish the role.
+
+
+## CI acceptance — digital service discovery leads — 24 December 2026
+
+- Accepted CI checkpoint: GitHub Actions run #259, commit `1f009eebf6cfcbba31b5e354d32c90e11cbb91c4`.
+- Dataset validator passed; 110 registered sources.
+- **176 automated tests passed**; both JavaScript syntax checks passed.
+- Added 14 IGOD name-based digital service/platform discovery leads for anti-duplication research. Exact-name comparison against seven digital-system observations and eight system-coverage observations found no matches; functional overlap remains unassessed.
+- No lead is treated as an internal workforce system, verified deployment or automation opportunity. Owner, audience, capabilities and actual employee use remain unknown.
