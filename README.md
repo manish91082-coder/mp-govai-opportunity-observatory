@@ -325,3 +325,5 @@ See [Project Continuity](CONTINUITY.md) and [Statewide System / Process Baseline
 
 
 Validation note: the latest data increment preserves the repository's strict interpretation contract: all public-source system entries leave employee workflow usage and integrations as `not_verified`, while dated NIC implementation coverage remains separately recorded. The e-Mandi discovery lead retains its exact current role-link / historical-manual caveat, and the September 2026 coverage precision remains month-only.
+
+Validation coverage now includes the eMANDI NIC snapshot in both the statewide September-profile coverage inventory and the public digital-system observation inventory; strict employee-usage/integration unknowns remain unchanged.
