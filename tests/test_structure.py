@@ -78,6 +78,12 @@ class StructureTests(unittest.TestCase):
                 self.assertEqual(claim["verification_status"], "gazette_page_219_image_read_complete_operative_text_and_signature_visible_original_pdf_hash_pending")
                 self.assertFalse(source["pdf_bytes_retrieved"])
                 self.assertIn("does not establish", claim["claim_text"])
+            elif number == "197":
+                self.assertTrue(source["page_image_retrieved"])
+                self.assertEqual(source["gazette_page_number"], 393)
+                self.assertEqual(claim["verification_status"], "gazette_page_393_image_read_transport_serial6_deleted_pwd_serial10_railway_function_added_original_pdf_hash_pending")
+                self.assertFalse(source["pdf_bytes_retrieved"])
+                self.assertIn("deleted Transport serial 6 wording is not legible", claim["scope_limit"])
             else:
                 self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
                 self.assertFalse(claim["pdf_bytes_retrieved"])
@@ -508,7 +514,7 @@ class StructureTests(unittest.TestCase):
         self.assertIn("strongly_correlated", reconciliation["assessment"])
         self.assertFalse(circular["pdf_bytes_retrieved"])
         self.assertFalse(reconciliation["original_signed_circular_pdf_retrieved"])
-        self.assertIn("two-day date discrepancy", claim["scope_limit"])
+        self.assertIn("10 Jul vs circular index 12 Jul", claim["scope_limit"])
 
     def test_no239_revenue_schedule_delta_is_exact_and_does_not_infer_abolition(self):
         rows = load("rules_schedule_amendments.json")
@@ -812,20 +818,21 @@ class StructureTests(unittest.TestCase):
         self.assertIn("Gazette No.369", item["note"])
         self.assertNotIn("GAD/2/0012/2024", [str(x.get("number")) for x in rules["identified_amendments"]])
 
-    def test_railway_project_work_allocation_circular_is_separate_metadata_only_instrument(self):
+    def test_railway_project_work_allocation_circular_is_linked_to_gazette_no197_not_double_counted(self):
         sources = load("sources.json")
         claims = load("evidence_claims.json")
         rules = load("rules_version_register.json")
         source = next(x for x in sources if x["source_id"] == "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12")
         claim = next(x for x in claims if x["claim_id"] == "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META")
-        order = next(x for x in rules["related_but_distinct_orders"] if x["document_reference"] == "GAD/2/0008/2024")
         no197 = next(x for x in rules["identified_amendments"] if x["date"] == "2024-07-10" and str(x["number"]) == "197")
+        reconciliation = next(x for x in rules["document_identity_reconciliations"] if x["reconciliation_id"] == "DOC-ID-GAD-NO197-RAILWAY-WORK-ALLOCATION-2024-07-10_12")
         self.assertFalse(source["enabled"])
-        self.assertEqual(claim["verification_status"], "third_party_circular_title_date_reference_metadata_only_pdf_signin_blocked")
+        self.assertEqual(claim["verification_status"], "linked_to_gazette_no197_by_shared_gad_reference_and_railway_schedule_subject_original_circular_pending")
         self.assertFalse(claim["pdf_bytes_retrieved"])
-        self.assertEqual(order["date"], "2024-07-12")
         self.assertEqual(no197["date"], "2024-07-10")
-        self.assertNotEqual(order["document_reference"], str(no197["number"]))
+        self.assertEqual(reconciliation["related_circular_index_date"], "2024-07-12")
+        self.assertTrue(reconciliation["do_not_count_as_two_schedule_amendments"])
+        self.assertFalse(reconciliation["original_signed_circular_pdf_retrieved"])
         self.assertIsNone(rules["authoritative_department_count"])
 
     def test_no157_parliamentary_affairs_schedule_first_page_has_eleven_policy_subjects(self):
