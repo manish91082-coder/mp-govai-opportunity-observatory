@@ -188,6 +188,12 @@
     $("#no369-legal-function-table").innerHTML = legalFunctionMatrix.map(x => "<tr><td>"+esc(x.clause_number)+"</td><td><strong>"+esc(x.department_schedule_heading)+"</strong><br>"+esc(x.department_candidate_id)+"</td><td>"+esc(x.schedule_entry_reference)+"</td><td>"+esc(x.replacement_subject_en)+"</td><td>"+esc((x.special_functions || []).map(y => y.subject_en || y.operation).join(" · ") || x.language_scope)+"</td></tr>").join("") || "<tr><td colspan=\"5\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     $("#statewide-legal-workflow-summary").innerHTML = statewideLegalHypotheses.map(x => metric(x.title, "Discovery hypothesis only", "Workflow and competent authority not yet verified; AI cannot grant sanction, sign or approve.")).join("") || metric("No statewide legal workflow hypotheses", "No records", "Research pending");
     $("#statewide-legal-workflow-table").innerHTML = statewideLegalHypotheses.map(x => "<tr><td>"+esc(x.legal_trigger)+"</td><td>"+esc(x.current_process_workflow_state)+"</td><td>"+esc(x.human_decision_requirements)+"</td><td>"+esc((x.candidate_ai_support || []).join(" · "))+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    const parliamentaryWorkflowHypotheses = arr("department_workflow_hypotheses");
+    $("#parliamentary-workflow-summary").innerHTML = [
+      metric("Gazette No.157", parliamentaryWorkflowHypotheses.length+" schedule functions", "11 visible policy subjects · 19 Jun 2025 · page 313 only"),
+      metric("Verification state", "0 workflows verified", "Owners, SOPs, eOffice routes and gaps remain unknown")
+    ].join("");
+    $("#parliamentary-workflow-table").innerHTML = parliamentaryWorkflowHypotheses.map(x => "<tr><td><strong>"+esc(x.schedule_serial)+". "+esc(x.official_function_hi)+"</strong><br>"+esc(x.official_function_en)+"</td><td>"+esc(x.candidate_workflow_title)+"<br><span class=\"muted\">"+esc(x.existing_process_workflow_state)+"</span></td><td>"+esc((x.candidate_ai_support || []).join(" · "))+"</td><td>"+esc(x.sensitivity_tier)+"<br>"+esc(x.human_decision_requirements)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const statewideCoverage = arr("system_coverage_observations");
     $("#statewide-system-coverage-summary").innerHTML = [
       metric("eOffice / eFile", "56 departments · 276 HODs", "10 divisions · 55 districts reported"),

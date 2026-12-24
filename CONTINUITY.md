@@ -1007,3 +1007,25 @@ The Revenue Department order dated 27 Oct 2025, reference F-3-3/2022/सात/4
 The two observed Annexure 1 pages show 22 regular-post categories. The two pre-integration office columns sum to 110 posts (Commissioner Land Records) and 100 posts (Principal Revenue Commissioner), totalling 210 sanctioned positions in the integrated office structure. Row 21 Assistant Grade III shows 31 + 38 = 69. This 69 is not equated to the Assembly answer's 343 sanctioned Assistant Grade III posts; the scopes are not reconciled, so do not add or substitute. Annexures 2 (posts to be surrendered) and 3 (post redesignations) are referenced but their scans were not obtained.
 
 The order and Annexure scans are reproduced by a secondary site. Original Government-hosted signed PDF/checksum remains pending. Exact auxiliary-HQ location and field-office mapping remain pending.
+
+
+## Parliamentary Affairs Schedule-to-workflow discovery — 24 Dec 2026
+
+Gazette No.157 dated 19 Jun 2025, page 313, visibly lists 11 policy subjects under the Forty-Eight—Parliamentary Affairs Department Schedule heading. These are now mapped one-to-one into `data/department_workflow_hypotheses.json` as discovery-only candidate workflow families:
+1. Assembly session / prorogation / adjournment / dissolution and Governor's address date.
+2. Legislative and general Government business coordination.
+3. Government time allocation for notices and resolutions.
+4. Liaison with party leaders and whips.
+5. Select Committee member selection for Bills.
+6. Appointments of Assembly members to Government committees/bodies.
+7. Departmental consultative committee conduct.
+8. Review of Ministerial assurances implementation.
+9. Government position on Private Members' Bills and resolutions.
+10. Cabinet Secretariat assistance in parliamentary matters.
+11. Departmental consultation on procedure and parliamentary matters.
+
+These are not asserted as the current operating process. The Schedule establishes allocated subject matter only; no branch/section owner, competent authority, SOP, form, case/register workflow, digital system, eOffice route, backlog, delay or gap is verified. All 11 are `discovery_hypothesis_only`, with workflow_gap_confirmed=false and baseline/cost/benefit/procurement unassessed.
+
+Potential AI support is limited to secure metadata extraction, retrieval, completeness checks, reminders, document indexing, draft comparison and read-only aggregate analytics after authorisation. AI is prohibited from deciding session/House business, allocating political priority/time, selecting/appointing members, deciding Government position, determining assurance fulfilment, making Cabinet decisions, giving final legal/procedural advice, or signing/approving/issuing/dispatching official decisions. Cabinet papers, political correspondence and member personal data are not stored in the public Observatory.
+
+Dashboard now has a No.157 Schedule-to-workflow discovery table with 11 rows, and a schema/validator/regression-test contract. Full Gazette continuation, original Government Press PDF/hash, branch-wise SOPs, current organisation chart, delegation, systems and approved non-personal baseline metrics remain pending.

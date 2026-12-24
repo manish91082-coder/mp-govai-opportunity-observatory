@@ -324,3 +324,10 @@ The normalized clause matrix is data/legal_function_allocation_matrix.json. A st
 The 27 Oct 2025 Revenue Department order F-3-3/2022/सात/4 formally integrates the Commissioner Land Records and Principal Revenue Commissioner departmental-head offices into the single CLRM office, effective immediately. The two prior departmental-head office components are retained as historical records and linked to the current office from 27 Oct 2025. The 04 Sep No.300 cancellation and separate 08 Sep No.299 correspondence/seal order are distinct from each other and from the formal integration order.
 
 Annexure 1 shows 22 categories and 210 regular-post positions (110 + 100); Annexures 2/3 remain unobtained. Assembly Q&A separately reports 343 sanctioned Assistant Grade III posts (257 direct, 86 promotion), while Annexure 1 row21 shows 69. Do not conflate until scope definitions are reconciled. Later Gazette headings and operative authority wording remain separate fields.
+
+
+## Parliamentary Affairs Schedule-to-workflow validation track
+
+The 11 policy subjects visible on Gazette No.157 page 313 are mapped to candidate workflow families in `data/department_workflow_hypotheses.json`. This is a research bridge from legal mandate to process discovery, not a claim about current departmental operations. The next acceptance evidence is: current organisation chart and branch ownership, approved SOPs and forms, current Assembly procedural rules/delegations, eOffice/system routing, record classification/retention, and authorised non-personal aggregate throughput/pendency/rework data.
+
+All 11 hypotheses remain unverified and no workflow gap or benefits are claimed. AI support, if later validated, must be confined to approved secure retrieval, completeness, metadata, reminders, draft comparison and read-only reporting. Constitutional, legislative, political, committee appointment, ministerial assurance, Government-position and Cabinet decisions stay human-controlled.

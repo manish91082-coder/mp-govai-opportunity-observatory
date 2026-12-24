@@ -347,3 +347,13 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Prior office records retained as historical component entities, linked to CLRM effective 27 Oct 2025.
 - Later Gazette designation wording tracked separately by heading, operative authority and signatory.
 - Original Government-hosted signed order/checksum and complete organogram/field office chart remain pending.
+
+
+## Parliamentary Affairs workflow discovery checkpoint — 24 Dec 2026
+
+- Gazette No.157 page 313: 11 visible policy subjects under the Parliamentary Affairs Department Schedule heading.
+- 11 one-to-one workflow hypotheses created in `data/department_workflow_hypotheses.json`.
+- Current workflow, branch ownership, competent authority, SOP/forms, eOffice routing and gap all explicitly not verified.
+- No.157 continuation/full Schedule and original Government Press PDF/hash remain pending.
+- Sensitive political/constitutional/committee/Cabinet decisions are explicitly prohibited from AI decision-making; public dataset contains only non-personal function metadata.
+- Next: obtain current organisation chart, branch-wise SOPs, Assembly procedure manuals, delegation orders, eOffice/system routing maps and authorised aggregate baseline metrics. Reject any proposal already covered by current native systems or without measured need.

@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Department workflow discovery hypothesis derived from Business (Allocation) Schedule",
+  "type": "object",
+  "required": [
+    "hypothesis_id",
+    "scope_level",
+    "department_entity_id",
+    "schedule_matrix_id",
+    "gazette_number",
+    "gazette_date",
+    "schedule_serial",
+    "official_function_hi",
+    "official_function_en",
+    "candidate_workflow_title",
+    "candidate_workflow_stages_to_validate",
+    "existing_process_workflow_state",
+    "current_system_and_eoffice_capability",
+    "responsible_section_or_role_verified",
+    "competent_human_authority_verified",
+    "applicable_rules_sop_and_forms_verified",
+    "eoffice_routing_configuration_verified",
+    "workflow_gap_confirmed",
+    "status",
+    "evidence_grade",
+    "source_ids",
+    "claim_ids",
+    "evidence_scope",
+    "candidate_ai_support",
+    "human_decision_requirements",
+    "prohibited_ai_actions",
+    "sensitivity_tier",
+    "security_and_privacy_requirements",
+    "data_requirements_for_validation",
+    "candidate_metrics",
+    "baseline_status",
+    "benefit_and_cost_status",
+    "procurement_route",
+    "duplicate_check_required",
+    "rejection_conditions",
+    "verification_status",
+    "next_research_action"
+  ],
+  "properties": {
+    "hypothesis_id": {
+      "type": "string"
+    },
+    "scope_level": {
+      "const": "department"
+    },
+    "department_entity_id": {
+      "const": "MP-DEPT-PARLIAMENTARY"
+    },
+    "schedule_matrix_id": {
+      "const": "MP-GAD-BA-RULES-NO157-2025-06-19"
+    },
+    "gazette_number": {
+      "const": "157"
+    },
+    "gazette_date": {
+      "const": "2025-06-19",
+      "format": "date"
+    },
+    "schedule_serial": {
+      "type": "string",
+      "pattern": "^(?:[1-9]|1[01])$"
+    },
+    "official_function_hi": {
+      "type": "string"
+    },
+    "official_function_en": {
+      "type": "string"
+    },
+    "candidate_workflow_title": {
+      "type": "string"
+    },
+    "candidate_workflow_stages_to_validate": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "existing_process_workflow_state": {
+      "const": "not_obtained"
+    },
+    "current_system_and_eoffice_capability": {
+      "const": "not_obtained"
+    },
+    "responsible_section_or_role_verified": {
+      "const": false
+    },
+    "competent_human_authority_verified": {
+      "const": false
+    },
+    "applicable_rules_sop_and_forms_verified": {
+      "const": false
+    },
+    "eoffice_routing_configuration_verified": {
+      "const": false
+    },
+    "workflow_gap_confirmed": {
+      "const": false
+    },
+    "status": {
+      "const": "discovery_hypothesis_only"
+    },
+    "evidence_grade": {
+      "const": "S"
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "claim_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_scope": {
+      "type": "string"
+    },
+    "candidate_ai_support": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_decision_requirements": {
+      "type": "string"
+    },
+    "prohibited_ai_actions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "sensitivity_tier": {
+      "type": "string"
+    },
+    "security_and_privacy_requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "data_requirements_for_validation": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "candidate_metrics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "baseline_status": {
+      "const": "not_obtained"
+    },
+    "benefit_and_cost_status": {
+      "const": "not_calculated"
+    },
+    "procurement_route": {
+      "const": "not_assessed"
+    },
+    "duplicate_check_required": {
+      "const": true
+    },
+    "rejection_conditions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "verification_status": {
+      "const": "not_verified"
+    },
+    "next_research_action": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,3 +1,10 @@
+## 3.5 — 24 December 2026
+- Recorded 11 Parliamentary Affairs Department workflow discovery hypotheses mapped one-to-one to Gazette No.157 page-313 policy subjects.
+- Kept current workflows, branch owners, competent authorities, SOPs/forms, system coverage, eOffice routing, metrics and gaps unverified.
+- Added explicit human-only boundaries for constitutional, legislative, political, committee selection/appointments, Ministerial assurance closure, Government position and Cabinet decisions.
+- Added data schema, validator, tests and dashboard section. No savings, cost, procurement or automation approval is claimed.
+- Updated No.157 amendment version-register status from title-only metadata to first-page image reviewed, with continuation and original Government Press PDF/hash still pending.
+
 ## 3.7 — 24 December 2026
 - Added `office_identity_timeline.json` to record the 03 Jun Cabinet approval, 26 Aug Gazette schedule delta, distinct 03/04/08 Sep office-name instruments, 27 Oct formal integration, later Gazette wording snapshots, and Assembly cadre references.
 - Added `office_reorganisation_orders.json` for Revenue Department order F-3-3/2022/सात/4 dated 27 Oct 2025, including Annexure 1 22 categories, 110 + 100 = 210 positions and row21 Assistant Grade III = 69.

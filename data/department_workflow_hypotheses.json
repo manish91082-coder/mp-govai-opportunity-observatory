@@ -1,0 +1,892 @@
+[
+  {
+    "hypothesis_id": "HYP-PA-S1-SESSION-CALENDAR",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "1",
+    "official_function_hi": "विधान सभा का सत्रावसान उसका सत्रस्थगन तथा उसे भंग करना एवं विधान सभा में राज्यपाल के अभिभाषण के लिये दिन निर्धारित करना",
+    "official_function_en": "Prorogation, adjournment and dissolution of the Legislative Assembly and fixing the date for the Governor's address",
+    "candidate_workflow_title": "Session calendar and Governor's address preparation",
+    "candidate_workflow_stages_to_validate": [
+      "Capture proposed session calendar and statutory/procedural references",
+      "Compile department inputs and prior-session obligations",
+      "Route the proposal for authorised legal and constitutional review",
+      "Record the authorised decision and publish only after human approval"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Calendar metadata extraction from approved notices",
+      "Completeness checklist for department inputs",
+      "Versioned chronology and deadline reminders"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Deciding whether to summon, prorogue, adjourn or dissolve the Assembly",
+      "Choosing the date of the Governor's address",
+      "Issuing or authenticating any constitutional or official notification"
+    ],
+    "sensitivity_tier": "constitutional_and_high_political_sensitivity",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S2-LEGISLATIVE-BUSINESS",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "2",
+    "official_function_hi": "विधान सभा में विधायी तथा अन्य सामान्य सरकारी कार्य का आयोजन तथा समन्वय",
+    "official_function_en": "Organisation and coordination of legislative and other general government business in the Assembly",
+    "candidate_workflow_title": "Legislative business planning and coordination",
+    "candidate_workflow_stages_to_validate": [
+      "Receive proposed government legislative business from departments",
+      "Record bill, motion and business metadata",
+      "Consolidate proposed sequence and interdepartmental dependencies",
+      "Route the draft business programme for authorised review"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Metadata extraction from approved proposals",
+      "Duplicate/reference checks",
+      "Deadline and dependency tracking",
+      "Draft agenda pack assembly for human review"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Determining legislative priority or Government policy",
+      "Changing the approved order of business",
+      "Issuing final instructions to the House or departments"
+    ],
+    "sensitivity_tier": "high_political_and_legislative_sensitivity",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S3-GOVT-TIME-ALLOCATION",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "3",
+    "official_function_hi": "सदस्यों ने जिन प्रस्तावों पर सूचना दी है उन पर विचार करने के लिये सभा में शासकीय समय का आवंटन",
+    "official_function_en": "Allocation of government time in the Assembly to consider members' notices and resolutions",
+    "candidate_workflow_title": "Government time allocation for notices and resolutions",
+    "candidate_workflow_stages_to_validate": [
+      "Register notices and proposed resolutions using authorised rules",
+      "Record deadlines, admissibility status and required routing",
+      "Prepare a neutral queue/availability view for the authorised officer",
+      "Record the human decision and its communicated basis"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Completeness checks against an approved checklist",
+      "Deadline reminders",
+      "Read-only workload and queue analytics"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Ranking members or notices on political grounds",
+      "Allocating or withholding House time",
+      "Determining admissibility or precedence"
+    ],
+    "sensitivity_tier": "high_political_sensitivity",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S4-PARTY-WHIP-LIAISON",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "4",
+    "official_function_hi": "दलों के नेताओं और सचेतकों के साथ सम्पर्क",
+    "official_function_en": "Liaison with party leaders and whips",
+    "candidate_workflow_title": "Liaison with party leaders and whips",
+    "candidate_workflow_stages_to_validate": [
+      "Record authorised meeting/request metadata",
+      "Maintain a controlled schedule of authorised interactions",
+      "Route correspondence to the designated human officer",
+      "Record only approved follow-up actions"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Diary and appointment coordination",
+      "Search of approved prior correspondence",
+      "Reminder and action-item tracking"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Negotiating, recommending or communicating political positions",
+      "Profiling members, parties or whips",
+      "Sending political communications without human approval"
+    ],
+    "sensitivity_tier": "politically_sensitive_restricted",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S5-SELECT-COMMITTEE-SELECTION",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "5",
+    "official_function_hi": "विधेयकों पर प्रवर समितियों के लिये सदस्यों का चयन",
+    "official_function_en": "Selection of members for Select Committees on Bills",
+    "candidate_workflow_title": "Select Committee member selection for Bills",
+    "candidate_workflow_stages_to_validate": [
+      "Register the Bill and committee-constitution requirement",
+      "Collect the authorised nomination/eligibility inputs",
+      "Prepare a documentary completeness checklist",
+      "Route to the legally/administratively competent human authority",
+      "Record the approved committee constitution order"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Document presence checks",
+      "Versioned membership-list formatting after approval",
+      "Deadline tracking and audit-log preparation"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Selecting, ranking or recommending committee members",
+      "Determining eligibility or political balance",
+      "Approving or issuing committee constitution orders"
+    ],
+    "sensitivity_tier": "high_political_and_personal_data_sensitivity",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S6-COMMITTEE-APPOINTMENTS",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "6",
+    "official_function_hi": "शासन द्वारा स्थापित समितियों और अन्य निकायों में विधान सभा सदस्यों की नियुक्ति",
+    "official_function_en": "Appointment of Assembly members to committees and other bodies established by Government",
+    "candidate_workflow_title": "Appointment of Assembly members to Government committees and bodies",
+    "candidate_workflow_stages_to_validate": [
+      "Register committee/body and appointment requirement",
+      "Collect approved nomination and vacancy information",
+      "Check that required documents and approvals are present",
+      "Route the proposed appointment for human decision",
+      "Record the signed appointment order and term dates"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Appointment-term reminders",
+      "Document completeness checks",
+      "Read-only vacancy/term register using approved non-sensitive fields"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Selecting, ranking or recommending members",
+      "Determining suitability, conflict or eligibility",
+      "Approving, signing or issuing appointments"
+    ],
+    "sensitivity_tier": "high_political_and_personal_data_sensitivity",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S7-CONSULTATIVE-COMMITTEES",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "7",
+    "official_function_hi": "विभिन्न विभागों के लिये विधान सभा सदस्यों की परामर्श समितियों का संचालन",
+    "official_function_en": "Conduct of consultative committees of Assembly members for different departments",
+    "candidate_workflow_title": "Departmental consultative committee operations",
+    "candidate_workflow_stages_to_validate": [
+      "Confirm committee mandate and department mapping",
+      "Prepare proposed meeting calendar and agenda inputs",
+      "Collect approved department papers",
+      "Prepare minutes/action-item draft for chair/secretariat review",
+      "Track authorised follow-up responses"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Calendar coordination",
+      "Agenda-pack completeness checks",
+      "Minutes summarisation from approved records",
+      "Action-item and due-date tracking"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Taking committee decisions",
+      "Attributing statements or commitments without validation",
+      "Approving minutes or closing action items"
+    ],
+    "sensitivity_tier": "restricted_internal_records",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S8-MINISTERIAL-ASSURANCES",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "8",
+    "official_function_hi": "मंत्रियों द्वारा विधान सभा में दिये गये आश्वासनों के क्रियान्वयन की समीक्षा",
+    "official_function_en": "Review of implementation of assurances made by Ministers in the Assembly",
+    "candidate_workflow_title": "Review of implementation of Ministerial assurances",
+    "candidate_workflow_stages_to_validate": [
+      "Register assurance reference, House/session/date and responsible department",
+      "Record the department's authorised response and due date",
+      "Track evidence and status updates from the responsible department",
+      "Flag overdue or incomplete submissions for human review",
+      "Prepare a draft status compilation for authorised verification"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Assurance metadata extraction",
+      "Due-date reminders and escalation queues",
+      "Evidence-link and attachment completeness checks",
+      "Read-only pendency analytics"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Declaring an assurance fulfilled or closed",
+      "Changing the Government's answer/status",
+      "Signing or submitting a response to the Assembly"
+    ],
+    "sensitivity_tier": "restricted_government_records",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S9-PRIVATE-MEMBER-BILLS",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "9",
+    "official_function_hi": "गैर-सरकारी सदस्यों के विधेयकों तथा संकल्पों पर शासन की स्थिति",
+    "official_function_en": "Government's position on private members' Bills and resolutions",
+    "candidate_workflow_title": "Government position on Private Members' Bills and Resolutions",
+    "candidate_workflow_stages_to_validate": [
+      "Register the Bill/resolution and relevant House deadlines",
+      "Seek comments from concerned departments and Law/Legal officers",
+      "Track interdepartmental comments and unresolved differences",
+      "Prepare a neutral comparison/issue brief",
+      "Route the proposed Government position for human decision"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Reference retrieval from approved statutes and prior decisions",
+      "Comment consolidation and missing-response tracking",
+      "Draft issue matrix for human legal/policy review"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Determining the Government's position",
+      "Recommending acceptance/rejection on political or legal merits",
+      "Issuing or communicating the final position without approval"
+    ],
+    "sensitivity_tier": "high_political_and_legal_sensitivity",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S10-CABINET-PARLIAMENTARY-SUPPORT",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "10",
+    "official_function_hi": "संसदीय मामलों में मंत्रिमण्डल को सचिवालयीन सहायता",
+    "official_function_en": "Secretariat assistance to the Cabinet in parliamentary matters",
+    "candidate_workflow_title": "Secretariat assistance to Cabinet in parliamentary matters",
+    "candidate_workflow_stages_to_validate": [
+      "Register the parliamentary matter requiring Cabinet Secretariat support",
+      "Collect approved briefing inputs and required references",
+      "Prepare a controlled briefing/agenda pack",
+      "Record authorised Cabinet directions and follow-up tasks",
+      "Track implementation through approved channels"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Document indexing and retrieval within an approved secure repository",
+      "Briefing-pack completeness checklist",
+      "Deadline and action-item tracking"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Making or inferring Cabinet decisions",
+      "Exposing confidential Cabinet papers or deliberations",
+      "Drafting final Cabinet conclusions without authorised review"
+    ],
+    "sensitivity_tier": "cabinet_confidential_restricted",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  },
+  {
+    "hypothesis_id": "HYP-PA-S11-INTERDEPARTMENTAL-PROCEDURE",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
+    "gazette_number": "157",
+    "gazette_date": "2025-06-19",
+    "schedule_serial": "11",
+    "official_function_hi": "प्रक्रिया संबंधी तथा अन्य संसदीय मामलों में विभागों का परामर्श",
+    "official_function_en": "Consultation with departments on procedural and other parliamentary matters",
+    "candidate_workflow_title": "Consultation with departments on procedural and other parliamentary matters",
+    "candidate_workflow_stages_to_validate": [
+      "Register the procedural query and deadline",
+      "Identify departments and authorised consultation recipients",
+      "Track responses and supporting rules/circulars",
+      "Compile the issue and divergent views for human legal review",
+      "Record the authorised procedural guidance/communication"
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20250619-157"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+    ],
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "candidate_ai_support": [
+      "Routing checklist and response tracking",
+      "Search of approved procedural references",
+      "Draft comparison table and chronology"
+    ],
+    "human_decision_requirements": "All constitutional, legislative, political, committee-selection/appointment, Government-position, Cabinet, legal/procedural and official communication decisions remain with the competent human authorities. AI may provide read-only retrieval, metadata extraction, completeness checks, reminders and draft comparison support only after lawful access and security approval; every output must be reviewed by the authorised officer.",
+    "prohibited_ai_actions": [
+      "Giving final legal/procedural advice",
+      "Overriding Law/Legislative Affairs or competent authority",
+      "Issuing binding instructions without authorised approval"
+    ],
+    "sensitivity_tier": "restricted_legal_and_interdepartmental",
+    "security_and_privacy_requirements": [
+      "Use only an explicitly authorised government secure environment for any internal records; no real government or political records may be uploaded to public AI tools.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "The public Observatory stores only Schedule-derived function labels, public source references and non-personal aggregate measures.",
+      "Do not collect member/whip profiles, confidential correspondence, Cabinet papers, personal contact data or unpublished legislative strategy in the public dataset."
+    ],
+    "data_requirements_for_validation": [
+      "Current section/branch-wise SOP and responsibility matrix approved by the department.",
+      "Applicable Assembly Rules, procedural manuals, statutes, circulars and current delegated-authority orders.",
+      "Approved blank forms, registers, standard templates and file movement stages.",
+      "Current eOffice/eFile routing and role configuration, including any separate legislative or Cabinet Secretariat systems.",
+      "Authorised aggregate monthly volumes, stage-wise pendency, age bands, return/rework rates and interdepartmental response times.",
+      "Current records-retention, classification, access-control and disclosure rules."
+    ],
+    "candidate_metrics": [
+      "receipt-to-registration time",
+      "time in each authorised workflow stage",
+      "department response turnaround",
+      "overdue item count by stage",
+      "document-completeness exception rate",
+      "return/rework rate"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "Current approved system already provides the same tracking and completeness controls with acceptable performance.",
+      "No measurable delay, incomplete documentation or avoidable rework is evidenced by approved aggregate data.",
+      "No lawful basis, secure access route or authorised data minimisation design exists.",
+      "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+  }
+]

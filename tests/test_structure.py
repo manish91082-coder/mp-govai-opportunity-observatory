@@ -632,6 +632,44 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(any("granting or refusing prosecution sanction" in x.lower() for x in item["forbidden_ai_actions"]))
         self.assertTrue(any("signing" in x.lower() for x in item["forbidden_ai_actions"]))
 
+    def test_no157_parliamentary_affairs_maps_all_11_schedule_subjects_to_discovery_only_workflows(self):
+        rows = load("department_workflow_hypotheses.json")
+        amendment = next(x for x in load("rules_schedule_amendments.json") if x["gazette_number"] == "157")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-20250619-157")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-20250619-157-INDEX")
+        self.assertEqual(len(rows), 11)
+        self.assertEqual({x["schedule_serial"] for x in rows}, {str(i) for i in range(1, 12)})
+        self.assertEqual(amendment["department_entity_id"], "MP-DEPT-PARLIAMENTARY")
+        self.assertEqual(amendment["gazette_page_numbers_observed"], [313])
+        self.assertFalse(amendment["complete_document_extent_verified"])
+        self.assertTrue(source["page_image_retrieved"])
+        self.assertFalse(source["original_government_press_pdf_verified"])
+        self.assertEqual(claim["policy_subjects_observed_count"], 11)
+        for item in rows:
+            self.assertEqual(item["department_entity_id"], "MP-DEPT-PARLIAMENTARY")
+            self.assertEqual(item["status"], "discovery_hypothesis_only")
+            self.assertEqual(item["existing_process_workflow_state"], "not_obtained")
+            self.assertFalse(item["workflow_gap_confirmed"])
+            self.assertFalse(item["competent_human_authority_verified"])
+            self.assertFalse(item["applicable_rules_sop_and_forms_verified"])
+            self.assertFalse(item["eoffice_routing_configuration_verified"])
+            self.assertEqual(item["baseline_status"], "not_obtained")
+            self.assertEqual(item["benefit_and_cost_status"], "not_calculated")
+            self.assertTrue(item["prohibited_ai_actions"])
+            self.assertTrue(item["security_and_privacy_requirements"])
+            self.assertTrue(item["data_requirements_for_validation"])
+
+    def test_parliamentary_workflow_hypotheses_preserve_sensitive_decision_boundaries(self):
+        rows = load("department_workflow_hypotheses.json")
+        by_serial = {x["schedule_serial"]: x for x in rows}
+        self.assertTrue(any("dissolve" in x.lower() or "prorogue" in x.lower() for x in by_serial["1"]["prohibited_ai_actions"]))
+        self.assertTrue(any("time" in x.lower() and ("allocat" in x.lower() or "precedence" in x.lower()) for x in by_serial["3"]["prohibited_ai_actions"]))
+        self.assertTrue(any("selecting" in x.lower() or "ranking" in x.lower() for x in by_serial["5"]["prohibited_ai_actions"]))
+        self.assertTrue(any("selecting" in x.lower() or "ranking" in x.lower() for x in by_serial["6"]["prohibited_ai_actions"]))
+        self.assertTrue(any("fulfilled" in x.lower() or "closing" in x.lower() for x in by_serial["8"]["prohibited_ai_actions"]))
+        self.assertTrue(any("government's position" in x.lower() or "position" in x.lower() for x in by_serial["9"]["prohibited_ai_actions"]))
+        self.assertTrue(any("cabinet" in x.lower() for x in by_serial["10"]["prohibited_ai_actions"]))
+
     def test_gazette_372_rule4_portfolio_assignments_are_separate_from_department_master(self):
         rows = load("ministerial_portfolio_assignments.json")
         source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372")
