@@ -1,3 +1,9 @@
+## 4.9 — 24 December 2026
+- Implemented the source-linked Concept Note / preliminary Mini-DPR composer over 18 discovery hypotheses.
+- Added Concept Note and Mini-DPR draft formats, record selection, evidence/source register references, current-system overlap, validation requirements, human controls, risk/rejection conditions and KPI/cost caveats.
+- Added Markdown download and browser print/save-to-PDF controls.
+- Clarified the generator is deterministic and template-based; no AI provider/backend is connected and the drafts remain unapproved research outputs.
+
 ## 4.7 — 24 December 2026
 - Connected the Automation Opportunities view to all 18 existing discovery hypotheses across Indore, Parliamentary Affairs, MSME and statewide legal-workflow research.
 - Added entity/scope and research-state filters, evidence/source counts, existing-system overlap, candidate support, first validation actions, data needs, human controls and candidate KPIs.
