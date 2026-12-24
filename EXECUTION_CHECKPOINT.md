@@ -377,3 +377,12 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Treat as one strongly correlated GAD instrument; not two legal changes. Exact reference normalization and one-day index date discrepancy pending original signed PDF.
 - Low-confidence first deleted old entry is retained literally, not normalized.
 - Only page 59 observed. Full notification, continuation, original GovtPress PDF/hash and commencement clause remain pending; effective_from stays null.
+
+
+## MSME startup/incubation policy function checkpoint — 24 Dec 2026
+
+- Gazette No.110 page 219, notification GAD-2-0001-2024-GAD-1-01-(GAD), read from image.
+- Adds Schedule serial 14 under MSME Department: State assistance to startup/incubation centres, promotion and related infrastructure development/management.
+- Complete operative text and Under Secretary signature visible on the observed page; original Government Press PDF bytes/hash and commencement clause pending.
+- MSME department candidate linked to legal Schedule evidence.
+- One separate discovery-only workflow hypothesis added; current schemes, eligibility, process, branch owner, delegation, budget, systems and metrics remain unverified. No gap or benefits asserted.

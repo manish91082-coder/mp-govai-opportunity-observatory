@@ -1,6 +1,13 @@
 ## 3.8 — 24 December 2026
 - Read Gazette No.110 page 219 and transcribed Schedule serial 14 under MSME Department: State assistance to startup/incubation centres, promotion and related infrastructure development/management.
 - Added the MSME department entity candidate and linked the department/source/claim records.
+- Added one MSME startup/incubation discovery-only workflow hypothesis, schema, validator, tests and dashboard panel.
+- Kept current scheme, eligibility, branch ownership, approval/delegation, budget, portal, actual workflow, baseline and gap unverified; no benefits or procurement claim.
+- Original Government Press PDF/hash and exact legal effective date remain pending.
+
+## 3.8 — 24 December 2026
+- Read Gazette No.110 page 219 and transcribed Schedule serial 14 under MSME Department: State assistance to startup/incubation centres, promotion and related infrastructure development/management.
+- Added the MSME department entity candidate and linked the department/source/claim records.
 - Kept current scheme, eligibility, branch ownership, approval/delegation, budget, portal, actual workflow, baseline and gap unverified. No benefits or procurement claim is made.
 - Original Government Press PDF/hash and exact legal effective date remain pending.
 

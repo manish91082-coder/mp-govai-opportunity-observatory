@@ -194,6 +194,12 @@
       metric("Verification state", "0 workflows verified", "Owners, SOPs, eOffice routes and gaps remain unknown")
     ].join("");
     $("#parliamentary-workflow-table").innerHTML = parliamentaryWorkflowHypotheses.map(x => "<tr><td><strong>"+esc(x.schedule_serial)+". "+esc(x.official_function_hi)+"</strong><br>"+esc(x.official_function_en)+"</td><td>"+esc(x.candidate_workflow_title)+"<br><span class=\"muted\">"+esc(x.existing_process_workflow_state)+"</span></td><td>"+esc((x.candidate_ai_support || []).join(" · "))+"</td><td>"+esc(x.sensitivity_tier)+"<br>"+esc(x.human_decision_requirements)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    const msmeWorkflowHypotheses = arr("msme_workflow_hypotheses");
+    $("#msme-workflow-summary").innerHTML = [
+      metric("Gazette No.110 · Schedule serial 14", "1 policy function", "Startup/incubation state assistance and infrastructure support"),
+      metric("Verification state", "0 workflows verified", "Scheme, branch, systems, eligibility and baseline not obtained")
+    ].join("");
+    $("#msme-workflow-table").innerHTML = msmeWorkflowHypotheses.map(x => "<tr><td><strong>"+esc(x.official_function_hi)+"</strong><br>"+esc(x.official_function_en)+"</td><td>"+esc(x.candidate_workflow_title)+"<br><span class=\"muted\">"+esc(x.existing_process_workflow_state)+"</span></td><td>"+esc((x.candidate_ai_support || []).join(" · "))+"</td><td>"+esc(x.human_decision_requirements)+"<br><strong>"+esc(x.sensitivity_tier)+"</strong></td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const statewideCoverage = arr("system_coverage_observations");
     $("#statewide-system-coverage-summary").innerHTML = [
       metric("eOffice / eFile", "56 departments · 276 HODs", "10 divisions · 55 districts reported"),

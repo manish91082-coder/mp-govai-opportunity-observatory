@@ -586,6 +586,43 @@ class StructureTests(unittest.TestCase):
         self.assertIn("not a further Schedule amendment", order["note"])
         self.assertNotIn("GAD-101-(GAD)", [str(x.get("number")) for x in rules["identified_amendments"]])
 
+    def test_gazette_no110_adds_msmE_schedule_serial14_startup_incubation_policy_function(self):
+        item = next(x for x in load("rules_schedule_amendments.json") if x["gazette_number"] == "110")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-20240322-110")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-20240322-110-INDEX")
+        department = next(x for x in load("departments.json") if x["entity_id"] == "MP-DEPT-MSME")
+        self.assertEqual(item["notification_number"], "GAD-2-0001-2024-GAD-1-01-(GAD)")
+        self.assertEqual(item["department_entity_id"], "MP-DEPT-MSME")
+        self.assertEqual(item["gazette_page_numbers_observed"], [219])
+        self.assertTrue(item["complete_operative_text_visible_on_observed_page"])
+        self.assertFalse(item["complete_document_extent_verified"])
+        self.assertIsNone(item["legal_effective_from"])
+        added = item["section_changes"][0]["insertions"]
+        self.assertEqual(added[0]["serial"], "14")
+        self.assertIn("स्टार्टअप एवं इन्क्यूबेशन सेंटर", added[0]["entry_hi"])
+        self.assertTrue(source["page_image_retrieved"])
+        self.assertFalse(source["original_government_press_pdf_verified"])
+        self.assertEqual(claim["verification_status"], "gazette_page_219_image_read_complete_operative_text_and_signature_visible_original_pdf_hash_pending")
+        self.assertIn("CLM-GAD-ALLOCATION-20240322-110-INDEX", department["evidence_ids"])
+
+    def test_msme_startup_incubation_workflow_is_discovery_only_and_human_controlled(self):
+        rows = load("msme_workflow_hypotheses.json")
+        self.assertEqual(len(rows), 1)
+        item = rows[0]
+        self.assertEqual(item["department_entity_id"], "MP-DEPT-MSME")
+        self.assertEqual(item["schedule_matrix_id"], "MP-GAD-BA-RULES-NO110-2024-03-22")
+        self.assertEqual(item["schedule_serial"], "14")
+        self.assertEqual(item["status"], "discovery_hypothesis_only")
+        self.assertFalse(item["workflow_gap_confirmed"])
+        self.assertFalse(item["competent_human_authority_verified"])
+        self.assertFalse(item["applicable_rules_sop_and_forms_verified"])
+        self.assertFalse(item["eoffice_routing_configuration_verified"])
+        self.assertEqual(item["baseline_status"], "not_obtained")
+        self.assertEqual(item["benefit_and_cost_status"], "not_calculated")
+        self.assertEqual(item["procurement_route"], "not_assessed")
+        self.assertTrue(any("approving" in x.lower() or "sanction" in x.lower() for x in item["prohibited_ai_actions"]))
+        self.assertTrue(any("funding" in x.lower() or "financial" in x.lower() for x in item["security_and_privacy_requirements"]))
+
     def test_no154_finance_schedule_first_page_is_partial_and_has_eight_policy_subjects(self):
         item = next(x for x in load("rules_schedule_amendments.json") if x["gazette_number"] == "154")
         source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-20260612-154")

@@ -345,3 +345,10 @@ All 11 hypotheses remain unverified and no workflow gap or benefits are claimed.
 ## Corrected PHME merger evidence chain
 
 No.30 is no longer treated as separate from the PHME merger/name-change reference. Gazette page 59 shows the Rule 2/Schedule replacement; the official department report cites the closely matching GAD file reference dated 12 Feb 2024, and the third-party circular index describes the same merger with a 13 Feb 2024 index date. Treat as the same underlying GAD instrument unless the original signed PDF demonstrates otherwise. Do not infer a second merge event or add a separate department count.
+
+
+## MSME startup and incubation support workflow validation
+
+Gazette No.110 dated 22 Mar 2024 adds Schedule serial 14 for State assistance to startup/incubation centres, promotion and related infrastructure development/management. This is a legal allocation of policy subject matter. It does not establish a current assistance scheme, eligibility, active application route, implementing branch, approval hierarchy or measured workflow gap.
+
+Validation must obtain the current Startup Policy and amendments, formal scheme guidelines, MSME department organisation chart, branch-wise SOPs and delegation/financial powers, official forms/registers, current portals/eOffice routing, and authorised aggregate throughput/decision/monitoring metrics. AI support, if validated, is limited to secure metadata, completeness, reminders and aggregate tracking. Eligibility, beneficiary selection, funding, sanction, payment, procurement and infrastructure decisions stay with competent humans.

@@ -1,0 +1,91 @@
+[
+  {
+    "hypothesis_id": "HYP-MSME-S14-STARTUP-INCUBATION-SUPPORT",
+    "scope_level": "department",
+    "department_entity_id": "MP-DEPT-MSME",
+    "schedule_matrix_id": "MP-GAD-BA-RULES-NO110-2024-03-22",
+    "gazette_number": "110",
+    "gazette_date": "2024-03-22",
+    "schedule_serial": "14",
+    "official_function_hi": "स्टार्टअप एवं इन्क्यूबेशन सेंटर को राज्य सहायता, उनका संवर्धन और उससे संबंधित अधोसंरचना विकास एवं प्रबंधन",
+    "official_function_en": "State assistance to startup and incubation centres, their promotion, and related infrastructure development and management",
+    "candidate_workflow_title": "Startup and incubation-centre state assistance, promotion and infrastructure-support lifecycle",
+    "candidate_workflow_stages_to_validate": [
+      "Establish whether a current notified State scheme or assistance instrument exists and identify its lawful scope and funding source.",
+      "Map the authorised intake route for requests or proposals from startups and incubation centres, if such an intake process exists.",
+      "Identify the documents, eligibility rules and completeness checks prescribed by a current signed scheme or circular; do not invent them from the Schedule.",
+      "Identify the responsible branch, scrutiny body, delegated authority and human approval path for any assistance decision.",
+      "Map any approved sanction, release, infrastructure development, milestone verification and monitoring stages.",
+      "Identify current digital systems, public portals, registers and reporting routes; test whether duplicate data entry or status gaps are evidenced.",
+      "Prepare an aggregate monitoring design only after authorised, non-personal baseline measures are available."
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-GAD-ALLOCATION-20240322-110"
+    ],
+    "claim_ids": [
+      "CLM-GAD-ALLOCATION-20240322-110-INDEX"
+    ],
+    "evidence_scope": "Derived only from Gazette No.110 page 219, which inserts Schedule policy serial 14 under the MSME Department. The Schedule establishes a policy responsibility for state assistance, promotion and related infrastructure development/management for startup and incubation centres; it does not itself establish any current scheme, eligibility criteria, portal, application process, responsible branch, sanctioned budget, approval hierarchy or measured gap.",
+    "candidate_ai_support": [
+      "Metadata extraction and registration of requests in an authorised system, if an official intake process exists.",
+      "Document-presence and format checks against officially published scheme requirements, if such requirements are confirmed.",
+      "Read-only case status tracking and due-date reminders after branch and delegation mapping.",
+      "Approved aggregate dashboard for intake, assistance-stage status and infrastructure milestones.",
+      "Versioned evidence references and audit-log preparation for human review."
+    ],
+    "human_decision_requirements": "All decisions on scheme design, eligibility interpretation, selection of startups/incubators, amount or form of assistance, budget availability, sanction, release of funds, procurement, land/building/infrastructure approval, recognition/accreditation, exceptions and closure remain with competent human authorities. AI may not decide, rank beneficiaries, recommend grants on merit, approve, sign or release funds.",
+    "prohibited_ai_actions": [
+      "Creating an eligibility rule or scheme that is not present in a current signed Government order or guideline.",
+      "Selecting, ranking, approving or rejecting startups or incubation centres.",
+      "Determining funding amount, budget eligibility, grant sanction or release of money.",
+      "Approving procurement, land allotment, infrastructure works or recognition/accreditation.",
+      "Changing official beneficiary status, signing, issuing or dispatching government orders."
+    ],
+    "sensitivity_tier": "government_assistance_and_financial_decision_restricted",
+    "security_and_privacy_requirements": [
+      "Use only an authorised secure government environment for internal applications, beneficiary records and financial documents.",
+      "Apply role-based least-privilege access, encryption, tamper-evident audit logs and approved retention controls.",
+      "Keep personal applicant data, bank details, confidential financial information and unpublished scrutiny notes out of the public Observatory.",
+      "Public Observatory stores only the public Schedule function, source references and non-personal aggregate observations."
+    ],
+    "data_requirements_for_validation": [
+      "Current MP Startup Policy, amendments, notifications and current State assistance scheme guidelines.",
+      "MSME Department organisation chart, branch-wise allocation, committee constitution and delegation/financial-powers orders.",
+      "Approved blank application forms, checklists, scrutiny sheets, sanction formats and infrastructure proposal templates.",
+      "Authorised current register of recognised/incubation centres and the public/non-personal basis for their status.",
+      "Current assistance budget heads, approved schemes, releases and procurement/infrastructure rules, from official records.",
+      "Current portals, application systems, eOffice routing and integration/duplicate-entry maps.",
+      "Approved aggregate monthly volumes, decision turnaround, pendency, return/rejection reasons, assistance releases and infrastructure milestones."
+    ],
+    "candidate_metrics": [
+      "request-to-registration time",
+      "document-completeness exception rate",
+      "time in each authorised scrutiny/approval stage",
+      "pending request count and age bands",
+      "assistance sanction-to-release interval",
+      "infrastructure milestone completion and evidence exceptions"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "No current State assistance scheme or intake process exists under this allocated function.",
+      "A current authorised portal already provides adequate intake, status and reporting without material duplicate entry.",
+      "No measurable delay, pendency, rework or reporting deficiency is evidenced by approved aggregate data.",
+      "No lawful secure access path or approved data-minimisation design exists.",
+      "The automation would make eligibility, beneficiary-selection, funding, procurement or sanction decisions instead of supporting authorised humans."
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain the latest Startup Policy and current scheme guidelines, MSME Department organisation chart, branch-wise SOPs and delegation/financial-powers orders, official blank forms/registers, present portals and eOffice routing, current incubator-centre roster, budget and authorised aggregate process metrics. Validate with the responsible MSME branch before claiming an operational workflow or gap."
+  }
+]
