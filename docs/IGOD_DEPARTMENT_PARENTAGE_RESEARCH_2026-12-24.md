@@ -118,3 +118,14 @@ The Bio Diversity and Bio Technology profile's Others list names M.P. Biotechnol
 Both root profile pages were not directly retrieved in this pass. The IDs were resolved from linked category-list URLs under the headings on the statewide IGOD Departments page. No canonical selector mapping, legal successor relationship or automatic merge was created.
 
 Canonical record: `data/igod_unmatched_department_heading_reconciliation.json`. Regression tests require both unresolved rows and prohibit a canonical mapping until primary evidence is added.
+
+
+## Relationship-to-membership name reconciliation — 24 December 2026
+
+The 75 department-directory relationship rows were compared against the 136 raw IGOD statewide category memberships.
+
+- 67 relationship rows already reuse an existing membership ID.
+- One row, **Madhya Pradesh Electricity Inspectorate**, differs from the raw membership display name only by the appended state suffix “Madhya Pradesh”. Its candidate is `IGOD-MP-OTHERS-022`; it remains unlinked until manually reviewed.
+- Seven child labels have no exact or controlled trailing-state-suffix match and remain detail-only.
+
+The separate `data/igod_relationship_membership_reconciliation.json` file covers every relationship exactly once. It explicitly prohibits automatic merge and legal-identity inference. No new global membership rows are created from this pass.
