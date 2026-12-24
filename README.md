@@ -70,9 +70,9 @@ Current research snapshot:
 - 67 entity candidates and 56 selector-to-Schedule crosswalk rows are maintained; legal master department count remains null.
 - IGOD has 136 raw directory memberships and 82 department-profile child edges; 75 edges have a single selector-candidate mapping and 7 remain unresolved. These are directory-only relationships, not confirmed legal parentage.
 - IGOD department profile queue: 1 profile reviewed, 14 organization IDs resolved from category links, 41 not yet located. A new 24 Dec observation records 54 IGOD department-list results and that page's update footer; it is not a department master count and the complete result names are not extracted.
-- Operational research includes 6 statewide process observations, 9 dated system-coverage observations and 8 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
+- Operational research includes 6 statewide process observations, 9 dated system-coverage observations and 10 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
 - Tender taxonomy/classifier has 18 categories; manual CSV/JSON candidate intake is implemented. No verified tender records have been ingested.
-- 114 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
+- 117 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
 - The public dashboard and deterministic draft composer exist. No AI provider/backend, live daily crawler, government production integration or verified hosted deployment is connected.
 
 Do not present IGOD/e-Service counts as the official department count, directory links as legal parentage, published process observations as validated gaps, or tender candidates as verified procurement lifecycle records. The 24 Dec IGOD refresh and its limitations are documented in `PROJECT_PLAN.md` and the evidence registry.
@@ -329,3 +329,11 @@ Validation note: the latest data increment preserves the repository's strict int
 Validation coverage now includes the eMANDI NIC snapshot in both the statewide September-profile coverage inventory and the public digital-system observation inventory; strict employee-usage/integration unknowns remain unchanged.
 
 Source register, statewide-system baseline and the e-Mandi owner-validation draft have now been aligned with the NIC September 2026 evidence pages 32–33; external validation remains a draft and has not been sent.
+
+## MP HR system overlap checkpoint - 24 December 2026
+
+The public system inventory now records eHRMS and SPARROW separately. eHRMS portal content is last updated 25 July 2022; NeGD India Stack Local lists MPSeDC as implementing agency. NIC MP's SPARROW implementation note is last updated 5 February 2025 and reports 10 departments; the later Feb 2026 Assembly statement reports 26 departments and about 34,000 APAR submitters in an uncorrected transcript. These dated claims are retained separately.
+
+The system-overlap review now has six relationships, including eHRMS with eMANDI HR, eHRMS with eOffice eServiceBook/eLeave references, and eHRMS with SPARROW ACR/APAR. They are possible functional overlaps, not proof of identity, duplicate records or integration. No new HR platform or AI opportunity is approved. A cross-system owner-validation packet is drafted but not sent; it requests aggregate and role-level evidence only.
+
+See the [HR system owner-validation draft](docs/MP_GOVT_HR_SYSTEMS_OWNER_VALIDATION_TEMPLATE.md) and [Statewide system baseline](docs/STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md).

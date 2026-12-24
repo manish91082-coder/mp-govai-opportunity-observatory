@@ -1611,3 +1611,13 @@ Four legacy Secretary-manual process hypotheses remain historical-only; this NIC
 IGOD/legal department registry is unchanged: 17 department/profile-label observations, 82 child edges, 75 single-candidate parent matches, seven unresolved edges; profile queue 1 directly reviewed / 14 link-resolved / 41 not yet located. Authoritative GAD master department count remains null.
 
 Next execution point: owner/module boundary verification of eMANDI/eANUGYA, HR, Payroll, Upasthiti, payment/finance and AGRMARKET/CRISP; compare current SOP, aggregate coverage and planned upgrades before any GovAI opportunity. In parallel, continue GAD consolidated Schedule acquisition and profile discovery only through permitted official sources.
+
+## eHRMS / SPARROW and MP HR-system overlap increment - 24 December 2026
+
+Two additional systems added to the canonical public-system inventory: MP eHRMS and SPARROW/APAR/IPR. eHRMS portal content last updated 25 Jul 2022 states historical deployment in PRD, Civil Supplies Corporation, NHM, Health Directorate, Revenue etc. and more than one lakh employees onboarded; NeGD India Stack Local lists MPSeDC as implementing agency. NIC MP's SPARROW page last updated 05 Feb 2025 reports rollout across 10 departments; a separate Feb 2026 Assembly transcript reports 26 departments and about 34,000 APAR submitters but is uncorrected/not for publication. The snapshots are not averaged and neither is represented as current active use.
+
+System inventory now has 10 digital-system observations, 117 sources and 139 evidence claims. Six overlap relationships are registered; three are new: eHRMS with eMANDI HR/Payroll/attendance; eHRMS with generic eOffice eServiceBook/PIMS/eLeave references; eHRMS with SPARROW ACR/APAR/IPR.
+
+These relations are possible functional overlaps only. Shared employee populations, application identity, system-of-record, interface and current owner remain unverified. Employee workflow use/integrations remain not_verified.
+
+A P1 cross-system owner-validation queue item and draft template at docs/MP_GOVT_HR_SYSTEMS_OWNER_VALIDATION_TEMPLATE.md have been prepared. It is not sent and no Government contact has been made. No HR system, AI copilot or integration has been approved. Next step: verify current HR system population and module boundaries, then assess whether any owner-confirmed process gap survives native capability/anti-duplication review.

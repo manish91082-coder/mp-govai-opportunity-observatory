@@ -65,3 +65,37 @@ NIC's September 2026 profile is a publisher-reported snapshot, not a December 20
 
 Source: NIC Madhya Pradesh State Profile at a Glance, September 2026, printed pages 32–33:
 https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf#page=32
+
+## eHRMS, SPARROW and HR-system overlap map - 24 December 2026
+
+### eHRMS
+
+The Madhya Pradesh eHRMS portal states that eHRMS was deployed in PRD, Civil Supplies Corporation, NHM, Health Directorate, Revenue and other entities with more than one lakh employees onboarded. The portal footer states Last Updated: 25 July 2022. It describes eServiceBook, employee personal/family/nominee data, education/qualification, transfer history, ACR and leave records. NeGD India Stack Local classifies it as Government Internal Functioning / HRMS, says it was published by SeMT and names MPSeDC as implementing agency. These are historical/public directory statements; current 2026 deployment, users, contracts, owners and integrations are not verified.
+
+### SPARROW
+
+The NIC Madhya Pradesh page (footer last updated 5 February 2025) says SPARROW was deployed at the State Data Centre in 2017 and replicated across 10 departments in that dated page. It describes online APAR/PAR and IPR workflows. A separate MP Legislative Assembly transcript dated 23 February 2026 reports SPARROW in 26 departments and about 34,000 employees submitting APARs online, but that transcript is marked uncorrected/not for publication. Preserve both dated snapshots; do not average them or present either as a verified December 2026 active count.
+
+### Anti-duplication relationships
+
+| Systems | Possible overlap domain | What is not established | Decision |
+|---|---|---|---|
+| eHRMS and eMANDI HR / Payroll / Upasthiti | employee service records, establishment, leave/transfer, payroll/attendance | Whether the same employee populations or data are shared | No new HRMS/payroll/attendance build until owner map |
+| eHRMS and eOffice eServiceBook/PIMS and eLeave | service-book and leave modules | Whether generic eOffice suite modules are currently deployed or integrated | No duplicate service-book/leave application |
+| eHRMS and SPARROW APAR/IPR | performance/appraisal records and employee references | ACR/APAR equivalence, application relationship and data lineage | No duplicate appraisal platform |
+
+The eOffice suite references are drawn from historical Indore pre-implementation material and do not prove statewide or Indore deployment of eServiceBook/PIMS or eLeave. ACR and APAR are kept as related terms pending policy/owner confirmation, not silently treated as identical.
+
+### First opportunity-validation candidate (not an approved opportunity)
+
+The next research candidate is HR system-of-record and module-boundary validation across eHRMS, eMANDI HR/Payroll/attendance, SPARROW APAR/IPR and eOffice eServiceBook/eLeave. First test whether any owner-confirmed duplicate entry, inconsistent master data, repeated approval or missing authorised interface exists. Obtain aggregate/process evidence only. If native systems already handle the need or populations are separate, reject the opportunity. No AI or new software is recommended on present evidence.
+
+### Data and security boundary
+
+No employee names/IDs, family/nominee information, Aadhaar/PAN, bank/payroll values, property-return contents, APAR ratings/narratives, credentials, DSC/eSign secrets or private documents are ingested. Current system owners, active use, security controls, retention and current interfaces remain unverified.
+
+Sources:
+- eHRMS portal: https://hrms.mp.gov.in/
+- NeGD India Stack Local eHRMS entry: https://negd.gov.in/isl/Directory/statedata/64
+- NIC MP SPARROW implementation note: https://mpstate.nic.in/news/successful-implementations-of-sparrow-in-madhya-pradesh/
+- NIC MP eMANDI/HR/Payroll snapshot: https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf#page=32

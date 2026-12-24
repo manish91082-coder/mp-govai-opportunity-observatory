@@ -611,3 +611,11 @@ Payment Gateway Integration and Finance Management System are under development.
 Canonical records added: `CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09`, `SYS-COVERAGE-EMANDI-NIC-2026-09`, `SYSOBS-MP-EMANDI-EANUGYA-2026-09`. The existing e-Mandi lead and P1 owner-validation queue were updated; no new opportunity was created. The owner-validation request remains unsent. Four Secretary-manual process hypotheses remain historical-only; current SOP, active employees, role permissions, process volumes, current integration and December 2026 status are unverified.
 
 Next execution: owner/module boundary verification using public documentation first; then compare current SOP, aggregate coverage and planned upgrades before considering any GovAI improvement. Do not design parallel HRIS, payroll, attendance or mandi transaction tooling until this anti-duplication gate is passed.
+
+## MP HR system inventory and cross-system boundary research - 24 December 2026
+
+Added two public-system records: Madhya Pradesh eHRMS and SPARROW/APAR/IPR. eHRMS portal content is last updated 25 Jul 2022; it historically reports deployment in PRD, Civil Supplies Corporation, NHM, Health Directorate and Revenue etc. with more than one lakh employees onboarded. NeGD India Stack Local lists MPSeDC as implementing agency. NIC MP's SPARROW page, last updated 05 Feb 2025, reports rollout to 10 departments; the Feb 23 2026 Assembly transcript separately reports 26 departments and about 34,000 APAR submitters but is uncorrected/not for publication. Preserve dates and denominators; current Dec 2026 status remains not verified.
+
+Added three cross-system relationships: eHRMS and eMANDI HR/Payroll/attendance; eHRMS and generic eOffice eServiceBook/PIMS/eLeave references; eHRMS and SPARROW ACR/APAR/IPR. These are possible functional overlaps, not identity or proof of duplicate records. All six relationships are visible in the dashboard review table; each requires owner/system-of-record confirmation.
+
+A P1 cross-system owner-validation queue item and unsent draft are prepared. No contact was made. The next research candidate is validation of HR system-of-record and module boundaries; only a measurable owner-confirmed gap can become an opportunity. No HR platform replacement, AI copilot, integration or savings claim is approved.
