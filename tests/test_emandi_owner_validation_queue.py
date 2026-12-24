@@ -19,6 +19,10 @@ class EMandiOwnerValidationQueueTests(unittest.TestCase):
         self.assertEqual(hr["validation_status"],"draft_not_sent")
         self.assertEqual(hr["external_contact_status"],"not_contacted")
         self.assertFalse(hr["approved_to_send"])
+        hr=next(x for x in rows if x["validation_id"]=="SYS-OWNER-VALIDATION-HR-STACK-2026-12")
+        self.assertEqual(hr["validation_status"],"draft_not_sent")
+        self.assertEqual(hr["external_contact_status"],"not_contacted")
+        self.assertFalse(hr["approved_to_send"])
     def test_validation_boundaries_exclude_personal_and_confidential_data(self):
         row=load("system_owner_validation_queue")[0]
         text=" ".join(row["privacy_and_security_boundaries"]).lower()
