@@ -71,3 +71,32 @@ The initial profile discovery queue is built from the 56 e-Service department se
 - Discovery status does not establish legal master status.
 
 Canonical data: `data/igod_department_profile_research_queue.json`.
+
+
+## Expanded profile-link discovery — 24 December 2026
+
+The statewide IGOD Departments page was inspected again. Fourteen additional department organization IDs were resolved from category-link URLs shown beneath their named department headings. The linked child category pages were opened and their visible names captured.
+
+**New link-resolved profiles (root profile pages not directly retrieved in this pass):**
+- Animal Husbandry — `4553`
+- Backward Classes and Minorities Welfare — `10112`
+- Commercial Taxes — `10110`
+- Energy — `10046`
+- Farmer Welfare and Agriculture Development — `4511`
+- Finance — `4512`
+- Food, Civil Supplies and Consumer Protection — `10048`
+- Forest — `10114`
+- General Administration — `10109`
+- Higher Education — `4555`
+- Home — `10049`
+- Industrial Policy and Investment Promotion — `10045`
+- Labour — `10052`
+- Law and Legislative — `4558`
+
+The 14 category-link groups expose **71 child directory entries**. They produce 71 new relationship records; with the four PRD pilot edges, the relationship dataset now has 75 rows. 67 rows reference an existing raw IGOD membership ID; 8 remain detail-page-only because they were not part of the statewide raw membership capture.
+
+The root profile pages for these 14 IDs were not directly retrieved in this pass. The organization IDs are extracted from category-link URL paths associated with the department heading on the IGOD statewide listing. The 14 queue records therefore use `profile_id_resolved_from_category_links`, not `profile_found_and_reviewed`.
+
+Two additional directory headings were deliberately not mapped into the 56-selector queue: Bio Diversity and Bio Technology Department (ID 799) and Housing and Environment Department (ID 4556). The current selector registry does not contain a single clear matching candidate for these composite/unmapped labels. They require a separate reconciliation record rather than a forced match.
+
+Statewide profile discovery status after this increment: **1 directly reviewed + 14 link-resolved = 15 profiles with IDs; 41 of 56 selector candidates remain not yet located.** No legal master status, ownership or parentage is inferred by profile discovery.
