@@ -1,0 +1,114 @@
+[
+  {
+    "heading_record_id": "IGOD-UNMATCHED-DEPT-HEADING-0799",
+    "igod_organization_id": "799",
+    "directory_heading": "Bio Diversity and Bio Technology Department, Madhya Pradesh",
+    "selector_candidate_ids": [],
+    "canonical_selector_candidate_id": null,
+    "resolution_status": "unmatched_heading_no_single_selector_candidate",
+    "profile_url_derived": "https://igod.gov.in/organization/799",
+    "profile_root_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from Others category-list URL linked beneath this directory heading",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "listed_categories": [
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/799/OTHR/list_all",
+        "listed_child_names": [
+          "M.P. Biotechnology Council Bhopal, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_directory_entry_count": 1,
+    "evidence_claim_id": "CLM-IGOD-MP-UNMATCHED-DEPT-HEADINGS-20261224",
+    "source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-OTHERS"
+    ],
+    "candidate_mapping_hypotheses": [],
+    "automatic_merge": false,
+    "legal_parentage_verified": false,
+    "notes": "The directory heading and its linked Others child list are observed. No one-to-one candidate in the 56-row e-Service selector crosswalk has been verified. Do not infer that the heading is a current standalone department or map it to Science and Technology by name resemblance."
+  },
+  {
+    "heading_record_id": "IGOD-UNMATCHED-DEPT-HEADING-4556",
+    "igod_organization_id": "4556",
+    "directory_heading": "Housing and Environment Department, Madhya Pradesh",
+    "selector_candidate_ids": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "canonical_selector_candidate_id": null,
+    "resolution_status": "ambiguous_composite_heading_multiple_candidate_hypotheses",
+    "profile_url_derived": "https://igod.gov.in/organization/4556",
+    "profile_root_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from multiple category-list URLs linked beneath this directory heading",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "listed_categories": [
+      {
+        "category_code": "directorates",
+        "category_label": "Directorates / Commissionerates",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4556/E004/list_all",
+        "listed_child_names": [
+          "Directorate of Town and Country Planning, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "boards",
+        "category_label": "Boards / Undertakings",
+        "result_count": 3,
+        "category_page_url": "https://igod.gov.in/organization/4556/E011/list_all",
+        "listed_child_names": [
+          "Capital Project Administration, Bhopal, Madhya Pradesh",
+          "M.P. Housing and Infrastructure Development Board, Madhya Pradesh",
+          "Madhya Pradesh Pollution Control Board, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "statutory",
+        "category_label": "Statutory / Autonomous Bodies",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4556/E051/list_all",
+        "listed_child_names": [
+          "Environmental Planning & Coordination Organisation (EPCO), Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4556/OTHR/list_all",
+        "listed_child_names": [
+          "Environment Surveillance Centre (M.P Pollution Control Board), Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_directory_entry_count": 6,
+    "evidence_claim_id": "CLM-IGOD-MP-UNMATCHED-DEPT-HEADINGS-20261224",
+    "source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-DIRECTORATES",
+      "SRC-IGOD-MP-BOARDS",
+      "SRC-IGOD-MP-STATUTORY",
+      "SRC-IGOD-MP-OTHERS"
+    ],
+    "candidate_mapping_hypotheses": [
+      {
+        "selector_candidate_id": "MP-DEPT-URBAN_HOUSING",
+        "hypothesis": "possible successor or related selector label for the Housing portion of the historic/composite heading",
+        "verified": false
+      },
+      {
+        "selector_candidate_id": "MP-DEPT-ENVIRONMENT",
+        "hypothesis": "possible successor or related selector label for the Environment portion of the historic/composite heading",
+        "verified": false
+      }
+    ],
+    "automatic_merge": false,
+    "legal_parentage_verified": false,
+    "notes": "Two selector candidates are listed only as research hypotheses because the heading contains both Housing and Environment. No alias, merger, successor or split mapping is established. Do not create parent relationships from category children until GAD/establishment/renaming evidence resolves the composite heading."
+  }
+]
