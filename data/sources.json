@@ -2267,5 +2267,52 @@
     "evidence_grade": "S",
     "last_verified_at": "2026-12-24",
     "notes": "Search index retrieved 24 Dec 2026. A second third-party index independently lists the 16 Mar 2026 GAD circular and supplies the fuller file reference suffix GAD-03-01. The attachment itself was not readable in this review. Do not infer covered classes, portal designation, implementation deadline or instructions from the index title. Original GAD/official-hosted circular PDF remains pending."
+  },
+  {
+    "source_id": "SRC-MP-GAD-DE-PORTAL-TECH-ASSISTANCE-2024-04-30",
+    "publisher": "General Administration Department, Government of Madhya Pradesh; text reproduced on IndianEmployees circular archive",
+    "title": "GAD Circular F 11-05/2021/1-10 dated 30 Apr 2024 — technical assistance for time-bound disposal of departmental enquiries",
+    "url": "https://www.indianemployees.com/circular/details/regarding-timely-resolution-of-departmental-investigation-cases-instructions-for-technical-assistance-30-04-2024",
+    "attachment_url": "https://drive.google.com/file/d/1kcpSAdUr7OERIxoI2X2vE1N8ViEYGy63/preview",
+    "host": "indianemployees.com; attached Google Drive preview",
+    "source_type": "third_party_index_reproducing_circular_text_with_unread_attachment",
+    "scope": "The accessible circular page displays number F 11-05/2021/1-10 and date 30 Apr 2024. It cites GAD circular 425/1840713/2022/3/1 dated 26 Apr 2024 and reproduces text stating all departments were to come online on the portal created for pending departmental enquiry cases by 30 Apr 2024, with all departmental enquiry proceedings to be conducted only on that portal. It also refers to a MAP_IT technical-assistance channel; personal contact details are deliberately excluded. The underlying Google Drive PDF preview is sign-in gated and was not read.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-24",
+    "notes": "Page body text is visible, but source is a third-party archive and the original attached PDF (Drive file ID 1kcpSAdUr7OERIxoI2X2vE1N8ViEYGy63) shows a sign-in/loading page. Treat the reproduced text as a historical implementation instruction, not proof that departments actually complied or that the referenced portal is the current hrms.mp.gov.in Department Enquiry System. It refers to a MAP_IT technical-assistance contact in 2024; no name or phone number is stored. Because MAP_IT activities/contracts transferred to MPSeDC in 2021, validate any present-day support mapping rather than infer it from the legacy label."
+  },
+  {
+    "source_id": "SRC-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-2024-04-26",
+    "publisher": "General Administration Department, Government of Madhya Pradesh; circular indexed on IndianEmployees",
+    "title": "GAD Circular 425/1840713/2022/3/1 dated 26 Apr 2024 — time-bound disposal of departmental enquiry cases",
+    "url": "https://www.indianemployees.com/circular/details/vibhaageey-jaanch-prakaranon-ka-samayaavadhi-mein-niraakaran-ke-sambandh-mein-26-04-2024",
+    "attachment_url": "https://drive.google.com/file/d/1QU5Xsc5agTTaoMPkX8EDuu60eFl_fjAP/preview",
+    "host": "indianemployees.com; attached Google Drive preview",
+    "source_type": "third_party_circular_index_metadata_and_attachment_preview",
+    "scope": "The index confirms title, issuing department attribution, circular number 425/1840713/2022/3/1 and date 26 Apr 2024. The page exposes a Google Drive PDF attachment (ID 1QU5Xsc5agTTaoMPkX8EDuu60eFl_fjAP), but its viewer requires sign-in. The 30 Apr technical-assistance circular cites this instrument. No specific deadline, case-age threshold or substantive instruction from the 26 Apr circular is inferred here.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-24",
+    "notes": "Metadata-only until the actual circular is readable. Its subject and citation in the 30 Apr circular are not sufficient to claim a one-year rule, a particular case-stage timeline or actual portal compliance. The original GAD/official copy remains a retrieval gate."
+  },
+  {
+    "source_id": "SRC-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-2023-07-14",
+    "publisher": "SRS Govt document index (third-party archive), row 872",
+    "title": "GAD Circular एफ-6-1-2022-3-एक dated 14 Jul 2023 — CCA Rule 10 amendment and show-cause notice through online portal",
+    "url": "https://srsgovt.com/pdf",
+    "host": "srsgovt.com",
+    "source_type": "third_party_index_metadata_only",
+    "scope": "Index row 872 lists reference एफ-6-1-2022-3-एक, date 14 Jul 2023, and title/category text connecting MP CCA Rules 1966, Rule 10 amendment and show-cause notice (SCN) through an online portal. Underlying circular contents and any portal name were not retrieved. This is a historical lead only.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-24",
+    "notes": "Metadata-only. Do not claim the 2023 circular implemented the current Department Enquiry System, or infer exact Rule 10 amendments, service methods, covered staff, live usage or workflow completion until original GAD document is read."
   }
 ]

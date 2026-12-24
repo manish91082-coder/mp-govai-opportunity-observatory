@@ -3171,5 +3171,47 @@
     "confidence": "moderate_for_document_reference_and_date; no_content_claim",
     "scope_limit": "Second index corroborates metadata for a GAD forwarding circular, not the content of the attached circular. Original Government-hosted PDF and full instructions remain pending.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30",
+    "claim_text": "The third-party circular page reproduces GAD Circular F 11-05/2021/1-10 dated 30 Apr 2024, which cites GAD circular 425/1840713/2022/3/1 dated 26 Apr 2024 and states that all departments were required to come online by 30 Apr 2024 for pending departmental enquiry cases on the portal created for those cases, and that all departmental enquiry proceedings were to be conducted only on that portal. The page also refers to a MAP_IT technical-assistance channel. The underlying Drive PDF is sign-in gated; no personal contact details are retained. This proves a published historic instruction as reproduced on the page, not actual compliance, current portal identity or current support owner.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh; text reproduced on IndianEmployees",
+    "source_url": "https://www.indianemployees.com/circular/details/regarding-timely-resolution-of-departmental-investigation-cases-instructions-for-technical-assistance-30-04-2024",
+    "published_date": "2024-04-30",
+    "retrieved_at": "2026-12-24",
+    "page_reference": "Circular page title/body, paragraphs citing 26 Apr 2024 GAD circular and portal onboarding; attached Drive PDF preview not readable",
+    "evidence_grade": "S_third_party_page_body_reproduction_original_attachment_not_read",
+    "verification_status": "third_party_page_body_text_visible_attachment_not_read",
+    "confidence": "moderate_for_reproduced_instruction_text; low_for_actual_onboarding_compliance_and_portal_identity",
+    "scope_limit": "Historical GAD technical-assistance circular text refers to an existing portal for pending departmental enquiry cases and requires departments to conduct enquiry actions on it by 30 Apr 2024. Does not identify the portal's application ID, establish current deployment, or prove any department complied.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-METADATA-2024-04-26",
+    "claim_text": "An IndianEmployees circular index identifies GAD Circular 425/1840713/2022/3/1 dated 26 Apr 2024 as concerning time-bound disposal of departmental enquiry cases. The 30 Apr 2024 technical-assistance circular expressly cites it. The 26 Apr attachment preview was sign-in gated and its contents were not read. Only bibliographic metadata and the cross-reference are established; no particular deadline, case ageing threshold or procedural rule is asserted.",
+    "publisher": "General Administration Department, Government of Madhya Pradesh; indexed by IndianEmployees",
+    "source_url": "https://www.indianemployees.com/circular/details/vibhaageey-jaanch-prakaranon-ka-samayaavadhi-mein-niraakaran-ke-sambandh-mein-26-04-2024",
+    "published_date": "2024-04-26",
+    "retrieved_at": "2026-12-24",
+    "page_reference": "Circular index page title, number, date and linked Drive preview; PDF content unreadable",
+    "evidence_grade": "S_third_party_index_metadata_only_attachment_not_read",
+    "verification_status": "third_party_index_metadata_only_attachment_not_read",
+    "confidence": "moderate_for_reference_and_date; no_content_claim",
+    "scope_limit": "Metadata only. Do not infer the detailed case disposal time limit, procedural instructions, portal designation or compliance until the circular text is retrieved.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14",
+    "claim_text": "SRS Govt index row 872 lists an MP GAD circular reference एफ-6-1-2022-3-एक dated 14 Jul 2023 under a title describing amendment to MP CCA Rules 1966, Rule 10 and show-cause notice through an online portal. The attachment/text was not retrieved. This is a historical research lead that online SCN activity may predate the 2024/2026 portal instructions; it does not prove the same portal, the exact amendment or current deployment.",
+    "publisher": "SRS Govt document index (third-party archive)",
+    "source_url": "https://srsgovt.com/pdf",
+    "published_date": "2023-07-14",
+    "retrieved_at": "2026-12-24",
+    "page_reference": "Index row 872; reference/title/date only",
+    "evidence_grade": "S_third_party_index_metadata_only",
+    "verification_status": "third_party_index_metadata_only_attachment_not_read",
+    "confidence": "moderate_for_index_metadata; no_content_claim",
+    "scope_limit": "No original 14 Jul 2023 circular text reviewed. No portal identity, Rule 10 amendment content, scope or live functionality inferred.",
+    "review_required": true
   }
 ]
