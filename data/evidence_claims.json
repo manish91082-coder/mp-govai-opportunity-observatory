@@ -3157,5 +3157,19 @@
     "confidence": "moderate_for_index_metadata; no_content_claim",
     "scope_limit": "The original GAD order must be retrieved and read before mapping detailed HRMS compliance obligations. Social Justice Directorate's 03 Feb 2026 letter separately cites a GAD instruction but does not replace the original text.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-SRSGOVT-MP-GAD-CCA-INDEX-METADATA-2026-03-16",
+    "claim_text": "A second third-party circular index (SRS Govt, row 913) independently lists the GAD circular dated 16 March 2026 on amendments to Rules 14(7) and 30 of the MP Civil Services (CCA) Rules, 1966. It displays reference F-6-2/0002/2026-GAD-03-01 and categorises it as Departmental Enquiry (DE) / CCA Rules amendment. This corroborates bibliographic metadata only; the underlying circular attachment was not opened or read, so no implementation instructions or covered-class/portal details are asserted.",
+    "publisher": "SRS Govt document index (third-party archive)",
+    "source_url": "https://srsgovt.com/pdf",
+    "published_date": "2026-03-16",
+    "retrieved_at": "2026-12-24",
+    "page_reference": "Index row 913; title, reference number and date only",
+    "evidence_grade": "S",
+    "verification_status": "third_party_index_metadata_only_attachment_not_read",
+    "confidence": "moderate_for_document_reference_and_date; no_content_claim",
+    "scope_limit": "Second index corroborates metadata for a GAD forwarding circular, not the content of the attached circular. Original Government-hosted PDF and full instructions remain pending.",
+    "review_required": true
   }
 ]

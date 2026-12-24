@@ -129,7 +129,8 @@
       "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17",
       "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24",
       "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",
-      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08"
+      "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08",
+      "CLM-SRSGOVT-MP-GAD-CCA-INDEX-METADATA-2026-03-16"
     ],
     "required_confirmation_topics": [
       "Which department or employee classes are covered by Rule 30A and which order/designation establishes that scope?",

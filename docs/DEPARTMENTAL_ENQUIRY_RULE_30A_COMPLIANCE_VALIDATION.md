@@ -94,7 +94,7 @@ No new portal, integration, AI adjudication, cost/savings estimate or compliance
 - Department Enquiry System 2024 Office/User Onboarding Manual — SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17 / CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17.
 - Public Nodal Officer roster retrieved 24 Dec 2026 — SRC-MP-DE-NODAL-ROSTER-2026-12-24 / CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24.
 - MP High Court-hosted copy containing the S&T order transferring MAP_IT activities/contracts to MPSeDC — SRC-MPHC-MAPIT-DISSOLUTION-ORDER-2021-12-04 / CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08.
-- GAD circular dated 16 Mar 2026 — metadata only, SRC-MP-GAD-CCA-RULES-FORWARDING-CIRCULAR-2026-03-16 / CLM-MP-GAD-CCA-CIRCULAR-METADATA-2026-03-16; attachment not read.
+- GAD circular dated 16 Mar 2026 — metadata only, IndianEmployees index SRC-MP-GAD-CCA-RULES-FORWARDING-CIRCULAR-2026-03-16 / CLM-MP-GAD-CCA-CIRCULAR-METADATA-2026-03-16 and SRS Govt index SRC-SRSGOVT-MP-GAD-CCA-INDEX-2026-03-16 / CLM-SRSGOVT-MP-GAD-CCA-INDEX-METADATA-2026-03-16. The second index gives reference F-6-2/0002/2026-GAD-03-01; both attachments remain unread.
 
 **External contact status:** not contacted.
 **Approved to send:** no.

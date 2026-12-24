@@ -1670,3 +1670,6 @@ Department Enquiry System is the first existing portal to assess. Its 2024 manua
 The 20-point statutory/workflow control matrix lives in data/department_enquiry_compliance_controls.json. All 20 controls are owner_confirmation_required=true and verification_status=not_verified. No replacement portal is proposed. Dedicated owner queue: SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12; draft_not_sent, not_contacted, approved_to_send=false. Draft: docs/DEPARTMENTAL_ENQUIRY_RULE_30A_COMPLIANCE_VALIDATION.md.
 
 Next execution point: secure the original GovtPress Gazette PDF and readable 16 Mar GAD circular; obtain competent GAD order identifying covered departments/classes and portal designation; test the existing portal's end-to-end digital stages, Rule 30 service proof, Rule 14(7) VC permission, role onboarding, official record custody, retention/legal-hold, operator and data controller with authorised role-level/aggregate evidence. No employee/case data, no contact, no legal action, no new software procurement.
+
+
+Additional source cross-check: SRS Govt index row 913 also lists the GAD CCA amendment circular dated 16 Mar 2026 with reference F-6-2/0002/2026-GAD-03-01. This independently corroborates metadata already found via IndianEmployees; its attachment remains unread. Treat as metadata-only, not as a source of compliance instructions.

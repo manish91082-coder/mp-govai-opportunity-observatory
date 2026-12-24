@@ -2252,5 +2252,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-24",
     "notes": "The document itself has not yet been read. Need a GovernmentPress/GAD original or accessible PDF text before treating the attachment as primary content. Not a current statewide rollout proof."
+  },
+  {
+    "source_id": "SRC-SRSGOVT-MP-GAD-CCA-INDEX-2026-03-16",
+    "publisher": "SRS Govt document index (third-party archive)",
+    "title": "Index row 913 — GAD CCA Rules amendment circular F-6-2/0002/2026-GAD-03-01 dated 16 March 2026",
+    "url": "https://srsgovt.com/pdf",
+    "host": "srsgovt.com",
+    "source_type": "third_party_circular_index_listing",
+    "scope": "The index's row 913 labels the document Departmental Enquiry (DE) and CCA Rules 1966 Amendments; displays exact reference F-6-2/0002/2026-GAD-03-01 and date 16 Mar 2026; and describes amendment to Rules 14(7) and 30. This corroborates bibliographic metadata for the separately indexed GAD forwarding circular, but the index page is not the original issuing record and does not expose the attachment content.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-24",
+    "notes": "Search index retrieved 24 Dec 2026. A second third-party index independently lists the 16 Mar 2026 GAD circular and supplies the fuller file reference suffix GAD-03-01. The attachment itself was not readable in this review. Do not infer covered classes, portal designation, implementation deadline or instructions from the index title. Original GAD/official-hosted circular PDF remains pending."
   }
 ]
