@@ -1815,5 +1815,35 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-24",
     "notes": "March 2025 dated profile. 'All 56 Department Officials' is the app's stated audience, not active-user count or 56 departments onboarded. March NeVA implementation-initiated status and July 2025 e-VidhanSabha implementation/54-onboarded status are retained separately; exact product/module transition is not yet mapped."
+  },
+  {
+    "source_id": "SRC-GEM-PORTAL",
+    "publisher": "Government e Marketplace (GeM)",
+    "title": "GeM public procurement portal",
+    "url": "https://gem.gov.in",
+    "host": "gem.gov.in",
+    "source_type": "official_procurement_portal",
+    "scope": "Supplementary procurement discovery only where MP Government entity eligibility/onboarding and applicable procurement instructions are established. Do not assume GeM is used by every MP issuer.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Discovery candidate only. Review portal terms, robots/access rules, public search/detail pages and issuer attribution before automated monitoring. No login, CAPTCHA bypass or private access."
+  },
+  {
+    "source_id": "SRC-CPPP-PORTAL",
+    "publisher": "Central Public Procurement Portal",
+    "title": "CPPP / eProcurement public portal",
+    "url": "https://eprocure.gov.in/eprocure/app",
+    "host": "eprocure.gov.in",
+    "source_type": "official_procurement_portal",
+    "scope": "Supplementary discovery for MP Government issuers that demonstrably publish on CPPP. Verify issuing authority and MP entity attribution; do not treat all records on the portal as MP tenders.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Discovery candidate only. Review portal terms, robots/access rules, public listing structure and issuer identification before monitoring. No login, CAPTCHA bypass or private access."
   }
 ]

@@ -1250,4 +1250,20 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x.get("candidate_status") == "research_candidate_only" for x in process_rows))
         self.assertTrue(all(x.get("volume") == "unknown" for x in process_rows))
 
+
+    def test_mp_technology_procurement_sources_are_registered_but_not_activated(self):
+        rows = load("sources.json")
+        by_id = {x["source_id"]: x for x in rows}
+        expected = {
+            "SRC-MP-TENDERS": "https://mptenders.gov.in/nicgep/app",
+            "SRC-GEM-PORTAL": "https://gem.gov.in",
+            "SRC-CPPP-PORTAL": "https://eprocure.gov.in/eprocure/app"
+        }
+        for source_id, url in expected.items():
+            self.assertIn(source_id, by_id)
+            self.assertEqual(by_id[source_id]["url"], url)
+            self.assertFalse(by_id[source_id]["enabled"])
+            self.assertEqual(by_id[source_id]["terms_review_status"], "pending_manual_review")
+            self.assertEqual(by_id[source_id]["monitoring_mode"], "manual_review_only")
+
 if __name__=="__main__": unittest.main()
