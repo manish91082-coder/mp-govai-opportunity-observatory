@@ -322,3 +322,6 @@ NIC Madhya Pradesh State Profile (September 2026, printed pages 32–33) reports
 The canonical data includes evidence claim `CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09`, coverage observation `SYS-COVERAGE-EMANDI-NIC-2026-09`, and system record `SYSOBS-MP-EMANDI-EANUGYA-2026-09`. The existing discovery lead and owner-validation queue were updated. Existing HR/payroll/attendance/transaction functionality creates a strict anti-duplication gate; no new opportunity was promoted. The four older Secretary-manual workflow hypotheses remain historical-only. Current owner, SOP, role permissions, active usage, security, integrations and December 2026 status remain unverified.
 
 See [Project Continuity](CONTINUITY.md) and [Statewide System / Process Baseline](docs/STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md).
+
+
+Validation note: the latest data increment preserves the repository's strict interpretation contract: all public-source system entries leave employee workflow usage and integrations as `not_verified`, while dated NIC implementation coverage remains separately recorded. The e-Mandi discovery lead retains its exact current role-link / historical-manual caveat, and the September 2026 coverage precision remains month-only.
