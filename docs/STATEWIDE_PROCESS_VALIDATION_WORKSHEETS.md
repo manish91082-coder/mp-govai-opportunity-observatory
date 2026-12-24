@@ -304,3 +304,13 @@ A process may move beyond `published_observation_only` only when current process
 Until that gate is met, keep `verified_gap=false`, current volume unknown where not evidenced, and do not claim cost/savings or create a confirmed opportunity record.
 
 **Current status:** six worksheets prepared from public observations; zero process-owner confirmations, zero current SOPs verified through this exercise, zero confirmed gaps.
+
+## Additional MP HR system overlap gates - 24 December 2026
+
+The following three records were added to the system relationship register. They are possible functional overlaps only; they do not prove shared employee populations, duplicate data, product identity, or an existing integration.
+
+- SYSREL-EHRMS-EMANDI-HR-OVERLAP-2026-12: verify whether the Mandi workforce and state-department eHRMS population overlap, and identify HR/payroll/attendance system-of-record boundaries.
+- SYSREL-EHRMS-EOFFICE-PIMS-OVERLAP-2026-12: verify whether generic eOffice eServiceBook/PIMS and eLeave references are deployed anywhere, and whether they are related to eHRMS.
+- SYSREL-EHRMS-SPARROW-APAR-BOUNDARY-2026-12: verify the policy and data relationship between eHRMS ACR records and SPARROW APAR/PAR/IPR functions.
+
+No duplicate HRMS, service-book, leave, appraisal, payroll or attendance application is proposed before owner/system-of-record confirmation. The new HR owner-validation request remains draft-only and unsent.
