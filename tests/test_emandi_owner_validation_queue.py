@@ -7,7 +7,7 @@ def load(name):
 class EMandiOwnerValidationQueueTests(unittest.TestCase):
     def test_emandi_is_p1_but_not_approved_to_send(self):
         rows=load("system_owner_validation_queue")
-        self.assertEqual(len(rows),2)
+        self.assertEqual(len(rows),3)
         row=next(x for x in rows if x["validation_id"]=="SYS-OWNER-VALIDATION-EMANDI-2026-12")
         self.assertEqual(row["system_candidate_id"],"IGOD-DIGITAL-LEAD-003")
         self.assertEqual(row["priority"],"P1")
@@ -28,6 +28,14 @@ class EMandiOwnerValidationQueueTests(unittest.TestCase):
         self.assertEqual(hr["validation_status"],"draft_not_sent")
         self.assertEqual(hr["external_contact_status"],"not_contacted")
         self.assertFalse(hr["approved_to_send"])
+    def test_department_enquiry_rule30a_owner_request_is_draft_only(self):
+        rows=load("system_owner_validation_queue")
+        item=next(x for x in rows if x["validation_id"]=="SYS-OWNER-VALIDATION-DE-CCA-RULE30A-2026-12")
+        self.assertEqual(item["validation_status"],"draft_not_sent")
+        self.assertEqual(item["external_contact_status"],"not_contacted")
+        self.assertFalse(item["approved_to_send"])
+        self.assertIn("CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09",item["linked_evidence_claim_ids"])
+
     def test_validation_boundaries_exclude_personal_and_confidential_data(self):
         row=load("system_owner_validation_queue")[0]
         text=" ".join(row["privacy_and_security_boundaries"]).lower()

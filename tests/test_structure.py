@@ -322,6 +322,31 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(set(x['roles']) == required for x in rows))
         self.assertTrue(all(x['owner_identity_verified'] is False for x in rows))
         self.assertTrue(all(x['current_dec_2026_assignment_verified'] is False for x in rows))
+    def test_cca_rule30a_compliance_controls_preserve_human_authority_and_no_duplicate_build(self):
+        controls = load('department_enquiry_compliance_controls.json')
+        self.assertEqual(len(controls), 20)
+        by_id = {x['control_id']:x for x in controls}
+        self.assertIn('DE-CCA-01', by_id)
+        self.assertIn('DE-CCA-20', by_id)
+        rule30a = next(x for x in load('statewide_policy_control_observations.json') if x['observation_id']=='POL-MP-CCA-RULE30A-DEPARTMENT-PORTAL-2026-03-09')
+        self.assertIn('particular department or class', rule30a['directive_summary'])
+        self.assertEqual(rule30a['current_compliance_status'], 'not_verified')
+        self.assertTrue(all(x['owner_confirmation_required'] for x in controls))
+        self.assertTrue(all(x['verification_status']=='not_verified' for x in controls))
+        self.assertTrue(all(x['duplicate_build_decision']=='retain_existing_portal_pending_assessment' for x in controls))
+        self.assertTrue(all('AI may not' in x['human_authority_boundary'] for x in controls))
+
+    def test_department_enquiry_nodal_roster_uses_aggregate_only_counts(self):
+        rows=load('system_coverage_observations.json')
+        item=next(x for x in rows if x['observation_id']=='SYS-COVERAGE-DE-PORTAL-NODAL-ROSTER-2026-12-24')
+        metrics={x['metric']:x['value'] for x in item['metric_values']}
+        self.assertEqual(metrics['Department rows displayed'],52)
+        self.assertEqual(metrics['Rows with non-placeholder officer/role entry'],11)
+        self.assertEqual(metrics['Test placeholder rows'],1)
+        self.assertEqual(metrics['Rows marked appointment awaited'],40)
+        self.assertEqual(item['current_dec_2026_status'],'not_verified')
+        self.assertIn('no page-specific last-updated timestamp',item['notes'])
+
     def test_indore_sensitive_manual_examples_not_ingested(self):
         flags=load("administrative_unit_data_quality_flags.json")
         flag=next(x for x in flags if x["flag_id"]=="DQ-INDORE-EOFFICE-SENSITIVE-EXAMPLES")

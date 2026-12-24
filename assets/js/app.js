@@ -168,6 +168,22 @@
       metric("AI official-action boundary", "Prohibited", "No signing, approval, dispatch or Blank Note")
     ].join("");
     $("#statewide-policy-control-table").innerHTML = policyControls.map(x => "<tr><td><strong>"+esc(x.document_number || x.observation_id)+"</strong><br>"+esc(x.issued_on)+"</td><td>"+esc(x.directive_summary)+"</td><td>"+esc(x.evidence_grade)+" · "+esc(x.observation_type)+"</td><td>"+esc(x.current_compliance_status || x.implementation_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    const deCompliance = arr("department_enquiry_compliance_controls");
+    const deVerified = deCompliance.filter(x => x.verification_status === "verified").length;
+    const deUnknown = deCompliance.length - deVerified;
+    $("#department-enquiry-compliance-summary").innerHTML = [
+      metric("Rule 30A / CCA controls", deCompliance.length, "Explicit statutory and workflow gates"),
+      metric("Owner-verified controls", deVerified, "No control is currently certified"),
+      metric("Awaiting owner / legal validation", deUnknown, "Do not infer compliance from portal presence")
+    ].join("");
+    $("#department-enquiry-compliance-table").innerHTML = deCompliance.map(x => {
+      const criteria = (x.acceptance_criteria || []).map(v => "<li>"+esc(v)+"</li>").join("");
+      return "<tr><td><strong>"+esc(x.control_name)+"</strong><div class=\"muted\">"+esc(x.control_id)+"</div></td>" +
+        "<td><strong>"+esc(x.legal_basis)+"</strong><p>"+esc(x.statutory_requirement)+"</p></td>" +
+        "<td>"+esc(x.existing_portal_evidence)+"</td>" +
+        "<td>"+esc(x.evidence_status)+"<div class=\"muted\">"+esc(x.verification_status)+"</div></td>" +
+        "<td><details><summary>Acceptance criteria</summary><ul>"+criteria+"</ul><p>"+esc(x.accountable_role_hypothesis)+"</p></details></td></tr>";
+    }).join("") || "<tr><td colspan=\"5\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const ministerialAssignments = arr("ministerial_portfolio_assignments");
     $("#ministerial-portfolio-summary").innerHTML = [
       metric("Gazette reference", "No.372 · 04 Dec 2026", "Rule 4 · ministerial charge allocation"),
