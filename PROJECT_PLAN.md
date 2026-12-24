@@ -552,3 +552,8 @@ Created a 56-candidate discovery work queue derived from the existing e-Service 
 Delivered: 14 additional organization IDs and 71 child entries across department-linked IGOD category pages; 71 new directory-only relationship records; queue now 1 direct profile, 14 link-resolved IDs, 41 not yet located. Bio Diversity/Bio Technology and Housing/Environment headings remain unassigned to one selector candidate.
 
 Next: directly retrieve the 14 root pages where possible, resolve two unassigned headings, and continue the remaining 41 profile discoveries. Preserve legal parentage and ownership as unknown.
+
+
+## Unmatched IGOD directory headings — 24 December 2026
+
+Two additional IGOD department headings are now separately tracked outside the 56-selector mapping. Bio Diversity and Bio Technology remains unmatched; Housing and Environment remains ambiguous between Urban Development and Housing and Environment selector candidates. Next: search original GAD establishment/reorganisation records and directly retrieve the profile root pages before creating any crosswalk edge.
