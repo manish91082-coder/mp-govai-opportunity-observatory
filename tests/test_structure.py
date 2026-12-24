@@ -43,7 +43,7 @@ class StructureTests(unittest.TestCase):
         self.assertFalse(source["complete_document_extent_verified"])
         self.assertEqual(claim["notification_reference_as_printed"], "F-1-05-2020-एक (1)")
         self.assertEqual(claim["reference_variant_in_official_department_report"], "F-1-5/2020/एक (1)")
-        self.assertIn("same underlying", claim["document_identity_reconciliation_status"])
+        self.assertIn("same_underlying", claim["document_identity_reconciliation_status"])
         self.assertTrue(reconciliation["do_not_count_as_two_legal_changes"])
         self.assertEqual(row["department_entity_id"], "MP-DEPT-HEALTH_MEDICAL")
         self.assertEqual(row["gazette_page_numbers_observed"], [59])
@@ -71,7 +71,7 @@ class StructureTests(unittest.TestCase):
                 self.assertTrue(source["page_image_retrieved"])
                 self.assertEqual(claim["verification_status"], "gazette_page_59_image_read_phme_schedule_replacement_correlated_to_official_report_reference_original_pdf_pending")
                 self.assertFalse(source["pdf_bytes_retrieved"])
-                self.assertIn("same underlying", claim["scope_limit"])
+                self.assertIn("strongly correlated", claim["scope_limit"])
             else:
                 self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
                 self.assertFalse(claim["pdf_bytes_retrieved"])
