@@ -2839,5 +2839,23 @@
         "membership_id": "IGOD-MP-OTHERS-018"
       }
     ]
+  },
+  {
+    "claim_id": "CLM-IGOD-MP-DEPARTMENTS-54-20261224",
+    "claim_text": "The official IGOD Madhya Pradesh Departments listing displayed 54 results and the page footer showed Last Updated: Dec 24, 2026 when manually opened on 24 December 2026. This is a dated directory-result observation only. The inspected page rendering exposed only a portion of the result set, not a complete 54-name inventory. It does not establish the legal department roster, current GAD allocation, or any department's legal status. The 56-row MP e-Service selector inventory remains a separate taxonomy.",
+    "publisher": "Integrated Government Online Directory (IGOD), National Informatics Centre",
+    "source_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "published_date": null,
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_directory_result_count_observed",
+    "confidence": "high_for_displayed_result_count_and_footer_date_only",
+    "scope_limit": "No complete 54-name extraction, legal roster, GAD parentage or current legal status is established. Directory count must not be used as the authoritative MP department count.",
+    "review_required": true,
+    "source_page_last_update": "2026-12-24",
+    "displayed_result_count": 54,
+    "rendered_full_result_set": false,
+    "can_be_used_as_master_department_count": false,
+    "retrieval_note": "The native web rendering showed the result count and dated footer but returned only a portion of the listed department entries. Fourteen previously link-resolved IGOD root URLs were attempted separately; the retrieval channel returned an inaccessible response for those root URLs. No profile was promoted to directly retrieved on this basis."
   }
 ]
