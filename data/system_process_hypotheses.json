@@ -1,0 +1,166 @@
+[
+  {
+    "hypothesis_id": "EMANDI-PROC-EMPLOYEE-ACCOUNT-LIFECYCLE-001",
+    "system_candidate_id": "IGOD-DIGITAL-LEAD-003",
+    "system_name": "e-Mandi / e-Anugya",
+    "process_name": "Mandi employee account registration and lifecycle administration",
+    "process_domain": "employee_access_administration",
+    "documented_actor_roles": [
+      "Mandi Secretary",
+      "Mandi employee"
+    ],
+    "workflow_steps": [
+      "Mandi Secretary opens the employee-registration area.",
+      "Employee details, post and duty/assignment fields are entered in the manual-described form.",
+      "The employee's mobile receives an OTP for verification.",
+      "After verification, the manual describes sending the username and password to the employee.",
+      "The Secretary can edit employee details, activate/deactivate employee status and resend credentials."
+    ],
+    "source_sections": [
+      "Secretary manual page 7-8; current homepage Mandi Secretary and employee role links"
+    ],
+    "source_urls": [
+      "https://eanugya.mp.gov.in/HR/Doc/User_ManualForMandiSecretary.pdf",
+      "https://eanugya.mp.gov.in/"
+    ],
+    "evidence_claim_ids": [
+      "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
+    ],
+    "evidence_status": "historical_manual_describes_workflow_and_current_homepage_exposes_roles",
+    "current_production_status": "not_verified",
+    "current_employee_usage": "not_verified",
+    "process_volume": "unknown",
+    "current_sop_status": "not_verified",
+    "integration_status": "not_verified",
+    "process_gap_status": "not_assessed",
+    "candidate_status": "historical_process_candidate_only",
+    "automation_opportunity_status": "not_assessed_no_verified_gap",
+    "approved_for_automation": false,
+    "personal_data_values_collected": false,
+    "notes": "The manual form contains employee personal fields in its screenshots; this research stores only task descriptions and role labels. Do not copy employee names, phone numbers, email addresses, IMEI/device identifiers, credentials or sample rows."
+  },
+  {
+    "hypothesis_id": "EMANDI-PROC-RO-CHALLAN-VERIFICATION-002",
+    "system_candidate_id": "IGOD-DIGITAL-LEAD-003",
+    "system_name": "e-Mandi / e-Anugya",
+    "process_name": "Release order / challan entry, verification and cancellation",
+    "process_domain": "market_transaction_authorisation",
+    "documented_actor_roles": [
+      "Mandi Secretary",
+      "Mandi Board / divisional office roles shown on homepage"
+    ],
+    "workflow_steps": [
+      "Mandi Secretary selects the RO/challan entry screen.",
+      "The manual lists entry of state-issued and out-of-state release orders/challans.",
+      "The manual lists verification and cancellation of state-issued and out-of-state records.",
+      "A further manual-described screen handles Form 10 entry for state-issued RO/challan.",
+      "The current portal homepage exposes Mandi and Divisional login links, but their present permissions are not tested."
+    ],
+    "source_sections": [
+      "Secretary manual page 6; current homepage role links"
+    ],
+    "source_urls": [
+      "https://eanugya.mp.gov.in/HR/Doc/User_ManualForMandiSecretary.pdf",
+      "https://eanugya.mp.gov.in/"
+    ],
+    "evidence_claim_ids": [
+      "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
+    ],
+    "evidence_status": "historical_manual_describes_workflow_and_current_homepage_exposes_roles",
+    "current_production_status": "not_verified",
+    "current_employee_usage": "not_verified",
+    "process_volume": "unknown",
+    "current_sop_status": "not_verified",
+    "integration_status": "not_verified",
+    "process_gap_status": "not_assessed",
+    "candidate_status": "historical_process_candidate_only",
+    "automation_opportunity_status": "not_assessed_no_verified_gap",
+    "approved_for_automation": false,
+    "personal_data_values_collected": false,
+    "notes": "This is a process description from a historical manual, not a current production SOP. No transaction records, traders' identifiers, challan data or credentials are collected."
+  },
+  {
+    "hypothesis_id": "EMANDI-PROC-TRADER-ACCOUNT-LICENCE-003",
+    "system_candidate_id": "IGOD-DIGITAL-LEAD-003",
+    "system_name": "e-Mandi / e-Anugya",
+    "process_name": "Trader registration, licence data maintenance and account status",
+    "process_domain": "trader_account_administration",
+    "documented_actor_roles": [
+      "Mandi Secretary",
+      "Trader"
+    ],
+    "workflow_steps": [
+      "The manual describes entering trader registration and licence-related information.",
+      "The manual describes OTP verification for trader registration.",
+      "The Secretary can update trader records, check licence validity, activate/deactivate accounts and resend credentials.",
+      "The manual lists vehicle type/number changes and related permit actions among Secretary screens.",
+      "The current homepage exposes trader and office-role login links; current production permissions are not verified."
+    ],
+    "source_sections": [
+      "Secretary manual pages 9-12; current homepage role links"
+    ],
+    "source_urls": [
+      "https://eanugya.mp.gov.in/HR/Doc/User_ManualForMandiSecretary.pdf",
+      "https://eanugya.mp.gov.in/"
+    ],
+    "evidence_claim_ids": [
+      "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
+    ],
+    "evidence_status": "historical_manual_describes_workflow_and_current_homepage_exposes_roles",
+    "current_production_status": "not_verified",
+    "current_employee_usage": "not_verified",
+    "process_volume": "unknown",
+    "current_sop_status": "not_verified",
+    "integration_status": "not_verified",
+    "process_gap_status": "not_assessed",
+    "candidate_status": "historical_process_candidate_only",
+    "automation_opportunity_status": "not_assessed_no_verified_gap",
+    "approved_for_automation": false,
+    "personal_data_values_collected": false,
+    "notes": "Manual screenshots contain trader names, addresses, mobile numbers, GST/licence fields and account numbers; none of those values are copied into the Observatory. Confirm lawful data categories and retention with the current owner before any design."
+  },
+  {
+    "hypothesis_id": "EMANDI-PROC-DAILY-RECORDS-AND-PAYMENT-SHEETS-004",
+    "system_candidate_id": "IGOD-DIGITAL-LEAD-003",
+    "system_name": "e-Mandi / e-Anugya",
+    "process_name": "Daily mandi activity entries, payment sheets and verification",
+    "process_domain": "daily_market_operations_and_reporting",
+    "documented_actor_roles": [
+      "Mandi employee",
+      "Mandi Secretary"
+    ],
+    "workflow_steps": [
+      "The manual describes employee-login availability for daily operational statement entries and payment-sheet entries.",
+      "It also describes entries for purchases from outside the state and small-quantity agricultural produce records.",
+      "The Secretary screens include verification of trader or purchase-related payment and permit records.",
+      "The manual describes some penalty and verification functionality as under development in the historical document.",
+      "No current volumes, exceptions, delays or present module status are established."
+    ],
+    "source_sections": [
+      "Secretary manual pages 7 and 14-17; current homepage role links"
+    ],
+    "source_urls": [
+      "https://eanugya.mp.gov.in/HR/Doc/User_ManualForMandiSecretary.pdf",
+      "https://eanugya.mp.gov.in/"
+    ],
+    "evidence_claim_ids": [
+      "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224",
+      "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
+    ],
+    "evidence_status": "historical_manual_describes_workflow_and_current_homepage_exposes_roles",
+    "current_production_status": "not_verified",
+    "current_employee_usage": "not_verified",
+    "process_volume": "unknown",
+    "current_sop_status": "not_verified",
+    "integration_status": "not_verified",
+    "process_gap_status": "not_assessed",
+    "candidate_status": "historical_process_candidate_only",
+    "automation_opportunity_status": "not_assessed_no_verified_gap",
+    "approved_for_automation": false,
+    "personal_data_values_collected": false,
+    "notes": "Manual records are treated as historical process references. No market transactions, farmer/trader personal records, payment values, bank details or employee identities are collected."
+  }
+]
