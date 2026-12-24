@@ -567,3 +567,10 @@ Completed a strict 75-edge to raw-membership comparison: 67 existing membership 
 ## Digital service anti-duplication inventory — 24 December 2026
 
 Created 14 name-based IGOD digital service/platform discovery leads. Exact-name comparison against current digital-system observations and coverage found no duplicates. Do not infer deployment, ownership, employee workflow use or opportunity status. Next: obtain official descriptions and authorised owner validation before adding capabilities or use cases.
+
+
+## Priority system candidate owner validation — e-Mandi — 24 December 2026
+
+e-Mandi is now the highest-priority system for owner validation because the current official homepage exposes office/employee-role login routes and the historical NIC/Board manual documents employee/Secretary workflows. Next, obtain current owner confirmation of operating department/board, module list, current SOP/version, active role families (not employee identities), authorised aggregate volumes, data classification, and official access/API terms. Do not propose new AI until native workflow capability and verified gaps are known.
+
+e-Uparjan remains a public procurement dependency and Safari remains a citizen booking dependency. Neither is promoted as an internal-workforce opportunity on current evidence.
