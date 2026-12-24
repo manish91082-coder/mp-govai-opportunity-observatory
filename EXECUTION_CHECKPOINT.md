@@ -863,3 +863,11 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - eMandi owner-validation queue: one P1 draft, not sent, no contact made.
 - Draft template: `docs/EMANDI_SYSTEM_OWNER_VALIDATION_TEMPLATE.md`.
 - Added data schemas, validator controls and tests for no PII storage and no opportunity promotion.
+
+
+## Combined Housing and Environment label — 24 Dec 2026
+
+- Added IGOD organization ID 4556 and six children across four categories.
+- Parent remains unresolved between Urban Development and Housing and Environment selector candidates.
+- Six child relationships are recorded with canonical parent null; all six existing membership IDs reused.
+- Validator/schema now explicitly support unresolved parent alternatives without forcing a canonical department identity.
