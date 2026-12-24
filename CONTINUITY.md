@@ -1487,3 +1487,10 @@ Manually review the historical Revenue Commissioner / CLRM 2025 identity timelin
 
 ### Next execution point
 Expand the profile/child-list method to the remaining departments where stable IGOD detail URLs are found. Build a department profile coverage ledger and keep unresolved rows explicit. For each child edge, preserve the source category and child page; verify legal parentage through primary GAD/statutory/annual-report records separately.
+
+
+## IGOD department profile discovery queue — 24 December 2026
+
+- Added `data/igod_department_profile_research_queue.json` with one row for each of 56 department-selector candidates.
+- One reviewed profile: PRD / IGOD organization 10113. Fifty-five remain `not_yet_located`; this does not imply that a profile does not exist.
+- Added schema, validator coverage/consistency checks and regression tests. Legal master status remains unestablished by this discovery queue.
