@@ -49,7 +49,7 @@ class StatewideSystemResearchTests(unittest.TestCase):
 
     def test_statewide_processes_remain_observations_not_gaps(self):
         rows = load("statewide_process_observations.json")
-        self.assertEqual(len(rows), 6)
+        self.assertEqual(len(rows), 9)
         sources = {x["source_id"] for x in load("sources.json")}
         claims = {x["claim_id"] for x in load("evidence_claims.json")}
         systems = {x["system_observation_id"] for x in load("digital_system_observations.json")}
@@ -80,6 +80,19 @@ class StatewideSystemResearchTests(unittest.TestCase):
         self.assertTrue(expected.issubset(rows))
         for key in expected:
             self.assertEqual(rows[key]['relationship_status'], 'integration_and_boundary_not_published')
+            self.assertTrue(rows[key]['no_duplicate_build_rule'])
+            self.assertTrue(rows[key]['unresolved_items'])
+
+    def test_attendance_stack_relations_remain_unresolved_and_block_duplicate_build(self):
+        rows = {x['relationship_id']: x for x in load('system_relationship_observations.json')}
+        expected = {
+            'SYSREL-EHRMS-SARTHAK-ATTENDANCE-OVERLAP-2026-12',
+            'SYSREL-EMANDI-MANDIBOARD-UPASTHITI-IDENTITY-2026-12',
+            'SYSREL-SARTHAK-MANDIBOARD-UPASTHITI-ATTENDANCE-2026-12'
+        }
+        self.assertTrue(expected.issubset(rows))
+        for key in expected:
+            self.assertIn(rows[key]['relationship_status'], {'identity_mapping_unresolved','integration_and_boundary_not_published'})
             self.assertTrue(rows[key]['no_duplicate_build_rule'])
             self.assertTrue(rows[key]['unresolved_items'])
 
