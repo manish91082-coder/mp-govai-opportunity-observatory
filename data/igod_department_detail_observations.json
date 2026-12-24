@@ -30,6 +30,863 @@
     "interpretation": "IGOD detail page and category child lists record directory classification under this department. This is not proof of legal ownership, statutory control, administrative reporting, budget control or current operational parentage.",
     "record_status": "official_directory_detail_observation",
     "legal_parentage_verified": false,
+    "review_required": true,
+    "profile_page_directly_retrieved": true,
+    "profile_id_resolution_method": "directly opened IGOD organization detail page",
+    "listed_categories": [
+      {
+        "category_code": "boards",
+        "category_label": "Boards / Undertakings",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10113/E011/list",
+        "listed_child_names": [
+          "Madhya Pradesh Rural Road Development Authority, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "schemes",
+        "category_label": "Schemes / Programmes / Missions / Applications",
+        "result_count": 2,
+        "category_page_url": "https://igod.gov.in/organization/10113/SPMA/list",
+        "listed_child_names": [
+          "Madhya Pradesh Rajya Aajeevika Forum",
+          "Panchayat Darpan 2.0, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10113/OTHR/list",
+        "listed_child_names": [
+          "Swachh Bharat Mission (Gramin), Madhya Pradesh"
+        ]
+      }
+    ]
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-4553-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-ANIMAL_HUSBANDRY",
+    "parent_igod_organization_id": "4553",
+    "parent_display_name": "Animal Husbandry Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/4553",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "statutory": 1
+    },
+    "category_names": {
+      "statutory": "Statutory / Autonomous Bodies"
+    },
+    "listed_categories": [
+      {
+        "category_code": "statutory",
+        "category_label": "Statutory / Autonomous Bodies",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4553/E051/list_all",
+        "listed_child_names": [
+          "Madhya Pradesh State Cooperative Dairy Federation Limited (MPCDF), Bhopal, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 1,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10112-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-BC_MINORITIES",
+    "parent_igod_organization_id": "10112",
+    "parent_display_name": "Backward Classes and Minorities Welfare Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10112",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "academies": 1,
+      "commissions": 1
+    },
+    "category_names": {
+      "academies": "Academies / Institutions",
+      "commissions": "Commissions / Committees"
+    },
+    "listed_categories": [
+      {
+        "category_code": "academies",
+        "category_label": "Academies / Institutions",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10112/E009/list_all",
+        "listed_child_names": [
+          "State Scholarship Portal, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "commissions",
+        "category_label": "Commissions / Committees",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10112/E013/list_all",
+        "listed_child_names": [
+          "State Commission for Backward Classes, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 2,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10110-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-COMMERCIAL_TAX",
+    "parent_igod_organization_id": "10110",
+    "parent_display_name": "Commercial Taxes Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10110",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "directorates": 1,
+      "statutory": 1
+    },
+    "category_names": {
+      "directorates": "Directorates / Commissionerates",
+      "statutory": "Statutory / Autonomous Bodies"
+    },
+    "listed_categories": [
+      {
+        "category_code": "directorates",
+        "category_label": "Directorates / Commissionerates",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10110/E004/list_all",
+        "listed_child_names": [
+          "Inspector General of Registration and Superintendent of Stamps, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "statutory",
+        "category_label": "Statutory / Autonomous Bodies",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10110/E051/list_all",
+        "listed_child_names": [
+          "Madhya Pradesh Commercial Tax Appellate Board, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 2,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10046-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-ENERGY",
+    "parent_igod_organization_id": "10046",
+    "parent_display_name": "Energy Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10046",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "attached": 1,
+      "boards": 3,
+      "commissions": 1,
+      "psus": 3,
+      "others": 3
+    },
+    "category_names": {
+      "attached": "Attached / Subordinated Offices",
+      "boards": "Boards / Undertakings",
+      "commissions": "Commissions / Committees",
+      "psus": "PSUs / JVs / Companies / Societies",
+      "others": "Others"
+    },
+    "listed_categories": [
+      {
+        "category_code": "attached",
+        "category_label": "Attached / Subordinated Offices",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10046/E005/list_all",
+        "listed_child_names": [
+          "Chief Engineer (E/S) and Chief Electrical Inspector, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "boards",
+        "category_label": "Boards / Undertakings",
+        "result_count": 3,
+        "category_page_url": "https://igod.gov.in/organization/10046/E011/list_all",
+        "listed_child_names": [
+          "M.P. Power Management Company Limited, Jabalpur, Madhya Pradesh",
+          "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Co. Ltd., Bhopal, Madhya Pradesh",
+          "Madhya Pradesh Urja Vikas Nigam Limited (MPUVN), Bhopal, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "commissions",
+        "category_label": "Commissions / Committees",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10046/E013/list_all",
+        "listed_child_names": [
+          "Madhya Pradesh Electricity Regulatory Commission (MPERC), Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "psus",
+        "category_label": "PSUs / JVs / Companies / Societies",
+        "result_count": 3,
+        "category_page_url": "https://igod.gov.in/organization/10046/E059/list_all",
+        "listed_child_names": [
+          "M.P Power Generating Company Limited (MPPGCL), Madhya Pradesh",
+          "Madhya Pradesh Poorv Kshetra Vidyut Vitran Company Limited (MPPKVVCL), Madhya Pradesh",
+          "Madhya Pradesh Power Transmission Company Ltd. (MPPTCL), Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 3,
+        "category_page_url": "https://igod.gov.in/organization/10046/OTHR/list_all",
+        "listed_child_names": [
+          "M.P. Paschim Kshetra Vidyut Vitran Co. Ltd., Madhya Pradesh",
+          "Madhya Pradesh Electricity Inspectorate",
+          "State Load Despatch Centre, Jabalpur, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 11,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-4511-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-AGRICULTURE",
+    "parent_igod_organization_id": "4511",
+    "parent_display_name": "Farmer Welfare and Agriculture Development Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/4511",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "boards": 1,
+      "others": 1,
+      "schemes": 2
+    },
+    "category_names": {
+      "boards": "Boards / Undertakings",
+      "others": "Others",
+      "schemes": "Schemes / Programmes / Missions / Applications"
+    },
+    "listed_categories": [
+      {
+        "category_code": "boards",
+        "category_label": "Boards / Undertakings",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4511/E011/list_all",
+        "listed_child_names": [
+          "Madhya Pradesh State Seed Certification Agency, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4511/OTHR/list_all",
+        "listed_child_names": [
+          "Madhya Pradesh State Agricultural Marketing (Mandi) Board, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "schemes",
+        "category_label": "Schemes / Programmes / Missions / Applications",
+        "result_count": 2,
+        "category_page_url": "https://igod.gov.in/organization/4511/SPMA/list_all",
+        "listed_child_names": [
+          "e-Mandi Portal, Madhya Pradesh",
+          "Madhya Pradesh Farmer Registry"
+        ]
+      }
+    ],
+    "child_record_count": 4,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-4512-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-FINANCE",
+    "parent_igod_organization_id": "4512",
+    "parent_display_name": "Finance Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/4512",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "directorates": 3,
+      "attached": 1,
+      "boards": 2
+    },
+    "category_names": {
+      "directorates": "Directorates / Commissionerates",
+      "attached": "Attached / Subordinated Offices",
+      "boards": "Boards / Undertakings"
+    },
+    "listed_categories": [
+      {
+        "category_code": "directorates",
+        "category_label": "Directorates / Commissionerates",
+        "result_count": 3,
+        "category_page_url": "https://igod.gov.in/organization/4512/E004/list_all",
+        "listed_child_names": [
+          "Directorate of Institutional Finance, Madhya Pradesh",
+          "Directorate of Pension Provident Fund and Insurance (DoPPFI), Madhya Pradesh",
+          "Directorate of Small Savings and State Lotteries, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "attached",
+        "category_label": "Attached / Subordinated Offices",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4512/E005/list_all",
+        "listed_child_names": [
+          "Registrar, Firms and Societies, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "boards",
+        "category_label": "Boards / Undertakings",
+        "result_count": 2,
+        "category_page_url": "https://igod.gov.in/organization/4512/E011/list_all",
+        "listed_child_names": [
+          "Directorate of Treasuries & Accounts, Madhya Pradesh",
+          "Madhya Pradesh Stock Exchange Limited (MPSE), Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 6,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10048-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-FOOD_CIVIL",
+    "parent_igod_organization_id": "10048",
+    "parent_display_name": "Food, Civil Supplies and Consumer Protection Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10048",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "commissions": 1,
+      "psus": 1,
+      "others": 1
+    },
+    "category_names": {
+      "commissions": "Commissions / Committees",
+      "psus": "PSUs / JVs / Companies / Societies",
+      "others": "Others"
+    },
+    "listed_categories": [
+      {
+        "category_code": "commissions",
+        "category_label": "Commissions / Committees",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10048/E013/list_all",
+        "listed_child_names": [
+          "MP State Consumer Disputes Redressal Commission, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "psus",
+        "category_label": "PSUs / JVs / Companies / Societies",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10048/E059/list_all",
+        "listed_child_names": [
+          "MP State Civil Supplies Corporation Ltd., Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10048/OTHR/list_all",
+        "listed_child_names": [
+          "e-Uparjan, Online Procurement Monitoring System, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 3,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10114-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-FOREST",
+    "parent_igod_organization_id": "10114",
+    "parent_display_name": "Forest Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10114",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "boards": 4,
+      "schemes": 1
+    },
+    "category_names": {
+      "boards": "Boards / Undertakings",
+      "schemes": "Schemes / Programmes / Missions / Applications"
+    },
+    "listed_categories": [
+      {
+        "category_code": "boards",
+        "category_label": "Boards / Undertakings",
+        "result_count": 4,
+        "category_page_url": "https://igod.gov.in/organization/10114/E011/list_all",
+        "listed_child_names": [
+          "Ecotourism Development Board, Madhya Pradesh",
+          "Madhya Pradesh Rajya Van Vikas Nigam Ltd., Madhya Pradesh",
+          "Madhya Pradesh State Biodiversity Board, Madhya Pradesh",
+          "Madhya Pradesh State Minor Forest Produce, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "schemes",
+        "category_label": "Schemes / Programmes / Missions / Applications",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10114/SPMA/list_all",
+        "listed_child_names": [
+          "Safari Reservation Portal, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 5,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10109-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-GAD",
+    "parent_igod_organization_id": "10109",
+    "parent_display_name": "General Administration Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10109",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "directorates": 1,
+      "academies": 1,
+      "commissions": 1,
+      "psus": 1,
+      "others": 7,
+      "schemes": 3
+    },
+    "category_names": {
+      "directorates": "Directorates / Commissionerates",
+      "academies": "Academies / Institutions",
+      "commissions": "Commissions / Committees",
+      "psus": "PSUs / JVs / Companies / Societies",
+      "others": "Others",
+      "schemes": "Schemes / Programmes / Missions / Applications"
+    },
+    "listed_categories": [
+      {
+        "category_code": "directorates",
+        "category_label": "Directorates / Commissionerates",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10109/E004/list_all",
+        "listed_child_names": [
+          "Lokayukt Organisation, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "academies",
+        "category_label": "Academies / Institutions",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10109/E009/list_all",
+        "listed_child_names": [
+          "RCVP Noronha Academy of Administration, Bhopal, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "commissions",
+        "category_label": "Commissions / Committees",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10109/E013/list_all",
+        "listed_child_names": [
+          "Staff Selection Commission (SSC), Madhya Pradesh Region"
+        ]
+      },
+      {
+        "category_code": "psus",
+        "category_label": "PSUs / JVs / Companies / Societies",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10109/E059/list_all",
+        "listed_child_names": [
+          "IForms MPOnline Limited Portal"
+        ]
+      },
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 7,
+        "category_page_url": "https://igod.gov.in/organization/10109/OTHR/list_all",
+        "listed_child_names": [
+          "Bhopal Division, Madhya Pradesh",
+          "Commissioner, Sagar Division, Madhya Pradesh",
+          "Digital Repository of Acts and Rules, Madhya Pradesh",
+          "Economic Offences Wing, Madhya Pradesh",
+          "Madhya Pradesh Bhawan - New Delhi, Madhya Pradesh",
+          "PARAKH - Basic Services and Amenities Management System, Madhya Pradesh",
+          "Urban Water Supply & Environmental Improvement, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "schemes",
+        "category_label": "Schemes / Programmes / Missions / Applications",
+        "result_count": 3,
+        "category_page_url": "https://igod.gov.in/organization/10109/SPMA/list_all",
+        "listed_child_names": [
+          "Citizen Engagement and Resolution Platform, Madhya Pradesh",
+          "Jal Samagra, Madhya Pradesh Jal Nigam Limited",
+          "Samagra Portal - Samagra Social Security Mission, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 14,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-4555-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-HIGHER_ED",
+    "parent_igod_organization_id": "4555",
+    "parent_display_name": "Higher Education Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/4555",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "academies": 7,
+      "statutory": 2
+    },
+    "category_names": {
+      "academies": "Academies / Institutions",
+      "statutory": "Statutory / Autonomous Bodies"
+    },
+    "listed_categories": [
+      {
+        "category_code": "academies",
+        "category_label": "Academies / Institutions",
+        "result_count": 7,
+        "category_page_url": "https://igod.gov.in/organization/4555/E009/list_all",
+        "listed_child_names": [
+          "Barkatullah Vishwavidyalaya, Bhopal, Madhya Pradesh",
+          "Devi Ahilya Vishwavidyalaya, Indore, Madhya Pradesh",
+          "Government Holkar (Model, Autonomous) Science College, Indore, Madhya Pradesh",
+          "Government M.H. College of Home Science and Science for Women, Jabalpur, Madhya Pradesh",
+          "Rajmata Vijayaraje Scindia Krishi Vishwavidyalaya (RVSKVV), Gwalior, Madhya Pradesh",
+          "Rani Durgavati Vishwavidyalaya, Jabalpur, Madhya Pradesh",
+          "State Institute of Agricultrue Extension and Training (SIAET), Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "statutory",
+        "category_label": "Statutory / Autonomous Bodies",
+        "result_count": 2,
+        "category_page_url": "https://igod.gov.in/organization/4555/E051/list_all",
+        "listed_child_names": [
+          "Jiwaji University, Gwalior, Madhya Pradesh",
+          "Pt. Khushilal Sharma Government (Autonomous) Ayurveda College & Institute Bhopal, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 9,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10049-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-HOME",
+    "parent_igod_organization_id": "10049",
+    "parent_display_name": "Home Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10049",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "directorates": 4,
+      "attached": 1,
+      "academies": 1,
+      "statutory": 1,
+      "others": 2,
+      "schemes": 1
+    },
+    "category_names": {
+      "directorates": "Directorates / Commissionerates",
+      "attached": "Attached / Subordinated Offices",
+      "academies": "Academies / Institutions",
+      "statutory": "Statutory / Autonomous Bodies",
+      "others": "Others",
+      "schemes": "Schemes / Programmes / Missions / Applications"
+    },
+    "listed_categories": [
+      {
+        "category_code": "directorates",
+        "category_label": "Directorates / Commissionerates",
+        "result_count": 4,
+        "category_page_url": "https://igod.gov.in/organization/10049/E004/list_all",
+        "listed_child_names": [
+          "Directorate of Medico Legal Institute, Bhopal, Madhya Pradesh",
+          "Directorate of Sainik Welfare, Madhya Pradesh",
+          "Madhya Pradesh State Garage, Bhopal, Madhya Pradesh",
+          "MP Public Prosecution Portal, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "attached",
+        "category_label": "Attached / Subordinated Offices",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10049/E005/list_all",
+        "listed_child_names": [
+          "Directorate of Estates, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "academies",
+        "category_label": "Academies / Institutions",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10049/E009/list_all",
+        "listed_child_names": [
+          "Disaster Management Institute (DMI), Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "statutory",
+        "category_label": "Statutory / Autonomous Bodies",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10049/E051/list_all",
+        "listed_child_names": [
+          "Madhya Pradesh Police Academy, Bhopal, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 2,
+        "category_page_url": "https://igod.gov.in/organization/10049/OTHR/list_all",
+        "listed_child_names": [
+          "Madhya Pradesh Police",
+          "Police Radio Training School, Indore, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "schemes",
+        "category_label": "Schemes / Programmes / Missions / Applications",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10049/SPMA/list_all",
+        "listed_child_names": [
+          "e-Challan Payment, Madhya Pradesh Police"
+        ]
+      }
+    ],
+    "child_record_count": 10,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10045-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-IPIP",
+    "parent_igod_organization_id": "10045",
+    "parent_display_name": "Industrial Policy and Investment Promotion Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10045",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "boards": 1
+    },
+    "category_names": {
+      "boards": "Boards / Undertakings"
+    },
+    "listed_categories": [
+      {
+        "category_code": "boards",
+        "category_label": "Boards / Undertakings",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10045/E011/list_all",
+        "listed_child_names": [
+          "MP Industrial Development Corporation Limited (MPIDC), Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 1,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-10052-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-LABOUR",
+    "parent_igod_organization_id": "10052",
+    "parent_display_name": "Labour Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/10052",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "others": 1,
+      "schemes": 1
+    },
+    "category_names": {
+      "others": "Others",
+      "schemes": "Schemes / Programmes / Missions / Applications"
+    },
+    "listed_categories": [
+      {
+        "category_code": "others",
+        "category_label": "Others",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10052/OTHR/list_all",
+        "listed_child_names": [
+          "Mukhya Mantri Seekho Kamao Yojna, Madhya Pradesh"
+        ]
+      },
+      {
+        "category_code": "schemes",
+        "category_label": "Schemes / Programmes / Missions / Applications",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/10052/SPMA/list_all",
+        "listed_child_names": [
+          "Chayan Portal, Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 2,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
+    "review_required": true
+  },
+  {
+    "observation_id": "OBS-IGOD-DEPT-4558-CATEGORY-LINKS-20261224",
+    "parent_entity_candidate_id": "MP-DEPT-LAW_LEGISLATIVE",
+    "parent_igod_organization_id": "4558",
+    "parent_display_name": "Law and Legislative Department, Madhya Pradesh",
+    "detail_page_url": "https://igod.gov.in/organization/4558",
+    "official_department_website_url": null,
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath the named department on IGOD departments listing",
+    "parent_listing_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "last_updated_displayed": "2026-12-24",
+    "retrieved_at": "2026-12-24",
+    "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "category_counts": {
+      "academies": 1
+    },
+    "category_names": {
+      "academies": "Academies / Institutions"
+    },
+    "listed_categories": [
+      {
+        "category_code": "academies",
+        "category_label": "Academies / Institutions",
+        "result_count": 1,
+        "category_page_url": "https://igod.gov.in/organization/4558/E009/list_all",
+        "listed_child_names": [
+          "The National Law Institute University, Bhopal (NLIU), Madhya Pradesh"
+        ]
+      }
+    ],
+    "child_record_count": 1,
+    "interpretation": "Category link paths shown beneath this department heading resolve to organization-specific child lists. Root profile page was not directly retrieved. Directory placement only, not legal parentage or control.",
+    "record_status": "profile_id_and_child_categories_resolved_from_department_listing_links",
+    "legal_parentage_verified": false,
     "review_required": true
   }
 ]
