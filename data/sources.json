@@ -240,8 +240,8 @@
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
-    "last_verified_at": "2026-12-23",
-    "notes": "Stale category page. An earlier search snippet surfaced 7; use direct page's 6-result snapshot only with discrepancy note."
+    "last_verified_at": "2026-12-24",
+    "notes": "IGOD page inspected 24 Dec 2026: seven named results; page footer Last Updated: 23 Dec 2026. Directory category is discovery evidence only; no legal form or administrative parent inferred."
   },
   {
     "source_id": "SRC-IGOD-MP-STATUTORY",
