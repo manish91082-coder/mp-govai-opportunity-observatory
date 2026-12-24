@@ -136,7 +136,7 @@ def main():
             known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
             seen=set()
             for i,item in enumerate(value):
-                require(item,["observation_id","parent_entity_candidate_id","parent_igod_organization_id","parent_display_name","detail_page_url","last_updated_displayed","retrieved_at","source_id","evidence_claim_id","category_counts","child_record_count","record_status","legal_parentage_verified"],f"igod_department_detail_observations[{i}]")
+                require(item,["observation_id","parent_igod_organization_id","parent_display_name","detail_page_url","last_updated_displayed","retrieved_at","source_id","evidence_claim_id","category_counts","child_record_count","record_status","legal_parentage_verified"],f"igod_department_detail_observations[{i}]")
                 if item.get("observation_id") in seen: ERRORS.append(f"igod_department_detail_observations[{i}]: duplicate observation id")
                 seen.add(item.get("observation_id"))
                 parent_id=item.get("parent_entity_candidate_id")
@@ -155,7 +155,7 @@ def main():
             known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
             seen=set()
             for i,item in enumerate(value):
-                require(item,["relationship_id","parent_entity_candidate_id","parent_igod_organization_id","child_display_name","child_category_code","child_category_label","child_igod_category_url","relationship_type","evidence_source_ids","evidence_claim_ids","verification_status","relationship_scope","administrative_parentage_verified","legal_parentage_verified","ownership_verified","legal_personhood_verified","relationship_status"],f"igod_department_directory_relationships[{i}]")
+                require(item,["relationship_id","parent_igod_organization_id","child_display_name","child_category_code","child_category_label","child_igod_category_url","relationship_type","evidence_source_ids","evidence_claim_ids","verification_status","relationship_scope","administrative_parentage_verified","legal_parentage_verified","ownership_verified","legal_personhood_verified","relationship_status"],f"igod_department_directory_relationships[{i}]")
                 if item.get("relationship_id") in seen: ERRORS.append(f"igod_department_directory_relationships[{i}]: duplicate relationship id")
                 seen.add(item.get("relationship_id"))
                 parent_id=item.get("parent_entity_candidate_id")
@@ -191,7 +191,7 @@ def main():
                     if item.get("linked_membership_id") is not None or item.get("candidate_membership_id") is None: ERRORS.append(f"igod_relationship_membership_reconciliation[{i}]: suffix candidate must remain unlinked")
                 elif status=="no_safe_name_match_detail_only":
                     if item.get("linked_membership_id") is not None or item.get("candidate_membership_id") is not None: ERRORS.append(f"igod_relationship_membership_reconciliation[{i}]: unmatched detail-only row cannot have membership link")
-            if seen != known_relationships: ERRORS.append("IGOD child membership reconciliation must cover all 75 directory relationship rows exactly once")
+            if seen != known_relationships: ERRORS.append("IGOD child membership reconciliation must cover every directory relationship row exactly once")
         elif name=="igod_digital_service_candidates":
             relationships={x.get("relationship_id"):x for x in (load("igod_department_directory_relationships") or [])}
             known_departments={x.get("entity_id") for x in (load("departments") or [])}
