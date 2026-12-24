@@ -769,7 +769,7 @@ def main():
                 if item.get("relationship_status") not in {"identity_mapping_unresolved","integration_and_boundary_not_published","product_and_data_lineage_unresolved"}: ERRORS.append(f"system_relationship_observations[{i}]: unresolved relationship state missing")
                 if not set(item.get("source_ids",[])).issubset(sources) or not set(item.get("claim_ids",[])).issubset(claims): ERRORS.append(f"system_relationship_observations[{i}]: source/claim reference unresolved")
                 if not item.get("no_duplicate_build_rule") or not item.get("unresolved_items"): ERRORS.append(f"system_relationship_observations[{i}]: duplicate prevention rule missing")
-            if len(value)!=6: ERRORS.append("system_relationship_observations: expected six explicit unresolved identity/integration/functional-overlap records")
+            if len(value)!=9: ERRORS.append("system_relationship_observations: expected nine explicit unresolved identity/integration/functional-overlap records")
         elif name=="procurement_policy_changes":
             for i,item in enumerate(value):
                 require(item,["policy_change_id","policy_name","change_type","cabinet_decision_date","previous_allocated_department","cabinet_approved_allocated_department","status","source_claim_ids","scope_limit","required_verification"],f"procurement_policy_changes[{i}]")
