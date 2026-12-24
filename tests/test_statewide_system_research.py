@@ -127,10 +127,12 @@ class StatewideSystemResearchTests(unittest.TestCase):
         self.assertIn('arr("system_responsibility_observations")', app_js)
         self.assertIn('arr("department_enquiry_compliance_controls")', app_js)
         self.assertIn('$("#department-enquiry-compliance-table")', app_js)
+        self.assertIn('$("#department-enquiry-compliance-table")', app_js)
         self.assertIn('$("#system-responsibility-observation-table")', app_js)
         self.assertIn('id="statewide-process-evidence-table"', html)
         self.assertIn('id="system-relationship-observation-table"', html)
         self.assertIn('id="system-responsibility-observation-table"', html)
+        self.assertIn('id="department-enquiry-compliance-table"', html)
         self.assertIn('id="department-enquiry-compliance-table"', html)
 
 

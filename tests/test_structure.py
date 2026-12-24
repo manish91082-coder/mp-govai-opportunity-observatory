@@ -324,10 +324,15 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x['current_dec_2026_assignment_verified'] is False for x in rows))
     def test_cca_rule30a_compliance_controls_preserve_human_authority_and_no_duplicate_build(self):
         controls = load('department_enquiry_compliance_controls.json')
-        self.assertEqual(len(controls), 20)
+        self.assertEqual(len(controls), 21)
         by_id = {x['control_id']:x for x in controls}
         self.assertIn('DE-CCA-01', by_id)
         self.assertIn('DE-CCA-20', by_id)
+        self.assertIn('DE-CCA-21', by_id)
+        historic = by_id['DE-CCA-21']
+        self.assertIn('30 Apr 2024', historic['legal_basis'])
+        self.assertEqual(historic['verification_status'], 'not_verified')
+        self.assertIn('CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30', historic['claim_ids'])
         rule30a = next(x for x in load('statewide_policy_control_observations.json') if x['observation_id']=='POL-MP-CCA-RULE30A-DEPARTMENT-PORTAL-2026-03-09')
         self.assertIn('particular department or class', rule30a['directive_summary'])
         self.assertEqual(rule30a['current_compliance_status'], 'not_verified')
@@ -346,6 +351,19 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(metrics['Rows marked appointment awaited'],40)
         self.assertEqual(item['current_dec_2026_status'],'not_verified')
         self.assertIn('no page-specific last-updated timestamp',item['notes'])
+
+    def test_2024_gad_departmental_enquiry_portal_instruction_is_historical_not_current_compliance(self):
+        policies=load('statewide_policy_control_observations.json')
+        item=next(x for x in policies if x['observation_id']=='POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30')
+        self.assertEqual(item['current_compliance_status'],'not_verified')
+        self.assertIn('30 Apr 2024',item['directive_summary'])
+        self.assertIn('CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30',item['claim_ids'])
+        sources=load('sources.json')
+        source=next(x for x in sources if x['source_id']=='SRC-MP-GAD-DE-PORTAL-TECH-ASSISTANCE-2024-04-30')
+        self.assertFalse(source['enabled'])
+        self.assertIn('sign-in gated',source['notes'])
+        rule30a=next(x for x in policies if x['observation_id']=='POL-MP-CCA-RULE30A-DEPARTMENT-PORTAL-2026-03-09')
+        self.assertNotEqual(item['observation_id'],rule30a['observation_id'])
 
     def test_indore_sensitive_manual_examples_not_ingested(self):
         flags=load("administrative_unit_data_quality_flags.json")

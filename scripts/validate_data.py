@@ -632,7 +632,9 @@ def main():
                 if item.get("owner_confirmation_required") is not True or item.get("verification_status")!="not_verified": ERRORS.append(f"department_enquiry_compliance_controls[{i}]: owner confirmation and not_verified gate must remain")
                 if item.get("duplicate_build_decision")!="retain_existing_portal_pending_assessment": ERRORS.append(f"department_enquiry_compliance_controls[{i}]: no duplicate portal build before assessment")
                 if not item.get("human_authority_boundary") or not item.get("privacy_security_boundary") or not item.get("acceptance_criteria"): ERRORS.append(f"department_enquiry_compliance_controls[{i}]: governance safeguards missing")
-            if len(value)!=20: ERRORS.append("department_enquiry_compliance_controls: expected 20 Rule 30A/CCA lifecycle controls")
+            if len(value)!=21: ERRORS.append("department_enquiry_compliance_controls: expected 21 statutory, historical-policy and Rule 30A/CCA lifecycle controls")
+            de21=next((x for x in value if x.get("control_id")=="DE-CCA-21"),None)
+            if not de21 or "CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30" not in de21.get("claim_ids",[]) or de21.get("verification_status")!="not_verified": ERRORS.append("DE-CCA-21 must preserve historic GAD portal instruction as unverified and source-linked")
         elif name=="department_auditable_unit_candidates":
             seen=set()
             source_ids={x.get("source_id") for x in load("sources") or []}
@@ -986,9 +988,11 @@ def main():
         "POL-MP-GAD-EOFFICE-DISTRICT-DIVISION-2025-07-02",
         "POL-MP-CCA-RULE14-7-VIDEO-CONFERENCE-2026-03-09",
         "POL-MP-CCA-RULE30-SERVICE-MODES-2026-03-09",
-        "POL-MP-CCA-RULE30A-DEPARTMENT-PORTAL-2026-03-09"
+        "POL-MP-CCA-RULE30A-DEPARTMENT-PORTAL-2026-03-09",
+        "POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30",
+        "POL-MP-DE-RULE10-ONLINE-SCN-INDEX-2023-07-14"
     }
-    if {x.get("observation_id") for x in policy_controls} != expected_policy_ids: ERRORS.append("statewide policy control observations must match the ten source-linked eOffice and CCA rules controls")
+    if {x.get("observation_id") for x in policy_controls} != expected_policy_ids: ERRORS.append("statewide policy control observations must match the twelve source-linked eOffice, CCA and departmental-enquiry portal records")
     known_sources={x.get("source_id") for x in (load("sources") or [])}
     known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
     for i,item in enumerate(policy_controls):
