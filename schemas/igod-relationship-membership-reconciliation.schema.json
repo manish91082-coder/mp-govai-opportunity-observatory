@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD department detail child membership reconciliation",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "reconciliation_id",
+      "relationship_id",
+      "child_display_name",
+      "linked_membership_id",
+      "candidate_membership_id",
+      "match_basis",
+      "resolution_status",
+      "legal_entity_identity_inferred",
+      "automatic_merge",
+      "notes"
+    ],
+    "properties": {
+      "reconciliation_id": {
+        "type": "string"
+      },
+      "relationship_id": {
+        "type": "string"
+      },
+      "child_display_name": {
+        "type": "string"
+      },
+      "linked_membership_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "candidate_membership_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "match_basis": {
+        "enum": [
+          "existing_relationship_membership_id",
+          "normalized_exact_display_name",
+          "exact_name_after_trailing_state_suffix_normalization",
+          "no_exact_or_single_suffix_variant_match"
+        ]
+      },
+      "resolution_status": {
+        "enum": [
+          "exact_membership_link_reused",
+          "exact_name_match_candidate_not_backfilled",
+          "single_suffix_variant_candidate_pending_manual_review",
+          "no_safe_name_match_detail_only"
+        ]
+      },
+      "legal_entity_identity_inferred": {
+        "const": false
+      },
+      "automatic_merge": {
+        "const": false
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  }
+}
