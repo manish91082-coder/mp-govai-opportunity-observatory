@@ -12,15 +12,15 @@ def load(name):
 class IGODDepartmentDetailRelationshipTests(unittest.TestCase):
     def test_profile_observations_retain_direct_and_link_resolved_states(self):
         rows = load("igod_department_detail_observations")
-        self.assertEqual(len(rows), 16)
+        self.assertEqual(len(rows), 17)
         self.assertEqual(sum(bool(x["profile_page_directly_retrieved"]) for x in rows), 1)
         self.assertTrue(all(x["legal_parentage_verified"] is False for x in rows))
 
     def test_directory_edges_preserve_only_directory_scope_and_current_counts(self):
         rows = load("igod_department_directory_relationships")
-        self.assertEqual(len(rows), 81)
+        self.assertEqual(len(rows), 82)
         self.assertEqual(sum(x["parent_entity_candidate_id"] is not None for x in rows), 75)
-        self.assertEqual(sum(x["parent_entity_candidate_id"] is None for x in rows), 6)
+        self.assertEqual(sum(x["parent_entity_candidate_id"] is None for x in rows), 7)
         self.assertTrue(all(x["relationship_scope"] == "igod_directory_taxonomy_only" for x in rows))
         self.assertTrue(all(x["administrative_parentage_verified"] is False for x in rows))
         self.assertTrue(all(x["legal_parentage_verified"] is False for x in rows))
@@ -49,6 +49,21 @@ class IGODDepartmentDetailRelationshipTests(unittest.TestCase):
         self.assertTrue(all(x["child_membership_id"] for x in rows))
         ids = {x["membership_id"] for x in load("igod_directory_memberships")}
         self.assertTrue(all(x["child_membership_id"] in ids for x in rows))
+
+
+    def test_biodiversity_biotechnology_label_remains_unmapped(self):
+        row = next(x for x in load("igod_department_detail_observations") if x["parent_igod_organization_id"] == "799")
+        self.assertIsNone(row["parent_entity_candidate_id"])
+        self.assertEqual(row["candidate_selector_entity_ids"], [])
+        self.assertEqual(row["parent_resolution_status"], "no_selector_candidate_match")
+        self.assertEqual(row["child_record_count"], 1)
+
+    def test_unmapped_label_edge_reuses_existing_membership_without_assigning_parent(self):
+        row = next(x for x in load("igod_department_directory_relationships") if x["parent_igod_organization_id"] == "799")
+        self.assertIsNone(row["parent_entity_candidate_id"])
+        self.assertEqual(row["candidate_parent_entity_ids"], [])
+        self.assertEqual(row["relationship_type"], "directory_listed_under_unmapped_department_label")
+        self.assertEqual(row["child_membership_id"], "IGOD-MP-OTHERS-018")
 
     def test_resolved_relationships_have_valid_candidate_parents_and_evidence(self):
         rows = [x for x in load("igod_department_directory_relationships") if x["parent_entity_candidate_id"] is not None]
