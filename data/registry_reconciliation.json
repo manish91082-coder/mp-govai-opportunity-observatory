@@ -46,6 +46,14 @@
       "source_id": "SRC-MPHC-WA-628-2025-47-DEPARTMENTS",
       "as_of_date": "2025-05-20",
       "interpretation": "Dated judicial reference only; not a current consolidated Schedule or Dec 2026 master count."
+    },
+    {
+      "observation_id": "OBS-IGOD-COMMISSIONS-7",
+      "value": 7,
+      "unit": "directory page results",
+      "source_id": "SRC-IGOD-MP-COMMISSIONS",
+      "as_of_date": "2026-12-24",
+      "interpretation": "current IGOD category snapshot; not a legal count or classification"
     }
   ],
   "key_classification_issues": [
@@ -58,7 +66,7 @@
     "The 2023-24 Public Health and Medical Education Department report lists its directorates/offices/institutions, but this is a historical organisational snapshot. Current 2026 parentage/legal status and staffing need revalidation.",
     "The third-party GAD rules index identifies a 06 Oct 2023 compiled Business (Allocation) Rules copy and amendments through Gazette No.369 dated 30 Dec 2025. This establishes a document acquisition/version-control trail, but not a fully consolidated Rules Schedule as at 23 Dec 2026.",
     "The MP Government portal navigation page displays 47 visible links in nine sector headings. A label-level crosswalk maps all 47 to 47 distinct e-Service selector candidates; nine e-Service labels are not visible in this navigation snapshot. Non-appearance in this menu does not prove non-existence or absence from other government records.",
-    "IGOD has separate result sets for directorates (15), attached/subordinate offices (4; page last updated 30 Mar 2026), commissions/committees (6 on directly opened stale page last updated 11 May 2025; older search snippet showed 7), statutory/autonomous bodies (9), boards/undertakings (25), PSUs/JVs/companies/societies (7), academies/institutions (24), schemes/programmes/missions/applications (15; supersedes an earlier partial extraction of 5), Others (40; only 25 visible named entries captured) and districts (55; first 25 visible names captured). These categories overlap and are not additive; several include portals, regional commissioners, entities or programme labels rather than distinct legal organisations.",
+    "IGOD has separate result sets for directorates (15), attached/subordinate offices (4; page last updated 30 Mar 2026), commissions/committees (7 visible results on the 24 Dec 2026 inspection; page footer last updated 23 Dec 2026; the 6-result older snapshot is superseded), statutory/autonomous bodies (9), boards/undertakings (25), PSUs/JVs/companies/societies (7), academies/institutions (24), schemes/programmes/missions/applications (15; supersedes an earlier partial extraction of 5), Others (40; only 25 visible named entries captured) and districts (55; first 25 visible names captured). These categories overlap and are not additive; several include portals, regional commissioners, entities or programme labels rather than distinct legal organisations.",
     "A 17 Mar 2026 Cabinet decision was reported approving the rename of Animal Husbandry and Dairy Development Department to Cow Husbandry and Animal Husbandry Department and moving Store Purchase/Service Procurement Rules allocation from MSME to Finance. These are stored as cabinet-approved, original notification/commencement pending; do not treat as legally operative until GAD Gazette/order is located.",
     "Correction on 23 Dec 2026: the IGOD Schemes / Programmes / Missions / Applications page directly opened and displayed 15 named results, not 5. The earlier capture was partial and has been superseded; all 15 entries are now in the raw membership dataset.",
     "IGOD Others capture improved on 23 Dec 2026: the first page yielded 25 named records and the continuation URL organizations_more/25/5 yielded five more, bringing captured names to 30/40; ten names remain outstanding.",
