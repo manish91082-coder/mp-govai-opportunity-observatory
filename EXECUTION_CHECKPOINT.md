@@ -510,3 +510,19 @@ The procurement source register now contains 105 total public source records, in
 - CPPP — supplementary source; confirm MP issuer publication.
 
 All three remain `enabled=false`, `terms_review_status=pending_manual_review`, `monitoring_mode=manual_review_only`. No automated daily tender fetch is running. The Automation Explorer summary layout is aligned to the existing metrics CSS and the statewide legal hypothesis now reports its underlying Schedule department-reference count, not the count of entities matched in the partial directory.
+
+
+## Mini-DPR Studio implementation — 24 Dec 2026
+
+**Code commit:** d48a78027d73c85d45b8ba47a342e7378c347c5b  
+**Markdown line-break correction:** cebc68cd373b2ef554e93569398377355375aadf  
+**CI at first implementation:** Run #112 SUCCESS; corrected-line-break commit #113 validation pending at checkpoint write.
+
+Delivered:
+- Selectable source-linked input from 18 existing discovery hypotheses.
+- Concept Note and preliminary Mini-DPR modes.
+- Output sections for scope, problem/function, evidence limitations, current systems, options, first validation, data requirements, human controls, prohibited AI actions, candidate KPIs, costs/benefits, procurement, rejection conditions and source register.
+- Mini-DPR extends with architecture/integration questions, planning-only stages, TCO headings and outcome measurement.
+- Markdown download and browser print/save-to-PDF.
+
+Important boundary: deterministic structured generation only. No AI model/provider/backend is connected. Drafts are marked Draft for review, preserve the underlying discovery status, and do not claim that gaps are confirmed or that costs/savings have been measured.
