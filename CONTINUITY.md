@@ -1151,3 +1151,8 @@ The Automation Opportunities view now aggregates the 18 existing discovery hypot
 ## Source registry expansion and dashboard polish — 24 December 2026
 
 The source register contains 105 records, including MP Tenders, GeM and CPPP as the three procurement portal candidates. All three are disabled pending source-specific access/terms review. No daily tender monitoring is active. The Automation Explorer's statewide legal hypothesis label reports the Schedule's department-reference count rather than partial registry join matches.
+
+
+## Mini-DPR Studio delivery — 24 December 2026
+
+The public dashboard now has a deterministic, source-linked Concept Note / preliminary Mini-DPR composer over the 18 research hypotheses. It supports record selection, two draft formats, evidence/source references, existing-system overlap, first validation steps, required data, human controls, prohibited actions, candidate KPIs, cost/procurement caveats, Markdown download and browser print/save-to-PDF. A line-break correction was committed after the initial implementation. No AI provider/backend is connected; do not label this as AI-generated. The current GitHub Actions run on the final line-break correction must be checked before declaring this increment CI-passed.
