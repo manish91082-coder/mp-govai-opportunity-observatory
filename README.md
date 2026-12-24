@@ -70,9 +70,9 @@ Current research snapshot:
 - 67 entity candidates and 56 selector-to-Schedule crosswalk rows are maintained; legal master department count remains null.
 - IGOD has 136 raw directory memberships and 82 department-profile child edges; 75 edges have a single selector-candidate mapping and 7 remain unresolved. These are directory-only relationships, not confirmed legal parentage.
 - IGOD department profile queue: 1 profile reviewed, 14 organization IDs resolved from category links, 41 not yet located. A new 24 Dec observation records 54 IGOD department-list results and that page's update footer; it is not a department master count and the complete result names are not extracted.
-- Operational research includes 6 statewide process observations, 9 dated system-coverage observations and 12 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
+- Operational research includes 6 statewide process observations, 10 dated system-coverage observations and 13 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
 - Tender taxonomy/classifier has 18 categories; manual CSV/JSON candidate intake is implemented. No verified tender records have been ingested.
-- 121 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
+- 126 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
 - The public dashboard and deterministic draft composer exist. No AI provider/backend, live daily crawler, government production integration or verified hosted deployment is connected.
 
 Do not present IGOD/e-Service counts as the official department count, directory links as legal parentage, published process observations as validated gaps, or tender candidates as verified procurement lifecycle records. The 24 Dec IGOD refresh and its limitations are documented in `PROJECT_PLAN.md` and the evidence registry.
@@ -352,3 +352,14 @@ MPSEDC's institutional affiliation under the Department of Science and Technolog
 
 No new attendance solution or verified opportunity is approved. The next gate is a role-level system-of-record / attendance event / correction / leave / tour / payroll hand-off map across eHRMS, SARTHAK, eMANDI HR and MandiBoard Upasthiti.
 See the HR system owner-validation draft and Statewide system baseline.
+
+
+## System responsibility crosswalk and Department Enquiry boundary - 24 December 2026
+
+The canonical inventory now has 13 digital-system observations, 10 system-coverage observations, 10 unresolved identity/integration/functional-overlap relationships, 126 disabled/manual-review-only sources and 148 evidence claims. A seven-system first-pass responsibility crosswalk separates policy owner, administrative owner, process owner, application developer, implementation agency, host/operator, data controller and record authority. Current legal owner/assignment remains unverified where public sources do not establish it.
+
+The official CPCT portal reproduces a Science and Technology Department order dated 08 Feb 2021 stating that MAP_IT was dissolved and its assets, projects, agreements, contracts, MOUs and mandates transferred to MPSEDC. The original signed order has not been retrieved. The eHRMS Video Manual credits CoE MPSEDC while an older home-page footer still displays MAP_IT. This is an institutional-transfer clue, not proof that MPSEDC owns every application's policy or data.
+
+A signed Social Justice Directorate letter dated 03 Feb 2026 reports 640 officer/employee records registered in eHRMS across 52 districts and one FY 2025-26 annual property-return upload from Panna by that date. It gives no workforce denominator or active-user measure. This is not statewide adoption rate and not an ACR submission count.
+
+The separately named Department Enquiry System is recorded as an existing internal disciplinary-enquiry tool. Its product identity and shared data boundary with eHRMS remain unresolved. Do not propose a new disciplinary case system.
