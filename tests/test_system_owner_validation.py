@@ -36,12 +36,12 @@ class SystemOwnerValidationPacketTests(unittest.TestCase):
         for row in records:
             self.assertIn(row["process_observation_id"], checklist)
 
-    def test_all_nine_anti_duplication_relationships_are_explicit(self):
+    def test_all_ten_anti_duplication_relationships_are_explicit(self):
         packet = read_doc("SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md")
         checklist = read_doc("PROCESS_OWNER_EVIDENCE_CHECKLIST.md")
         hr_packet = read_doc("MP_GOVT_HR_SYSTEMS_OWNER_VALIDATION_TEMPLATE.md")
         relationships = read_json("system_relationship_observations.json")
-        self.assertEqual(len(relationships), 9)
+        self.assertEqual(len(relationships), 10)
         combined = packet + checklist + hr_packet
         for row in relationships:
             self.assertIn(row["relationship_id"], combined)
@@ -52,6 +52,7 @@ class SystemOwnerValidationPacketTests(unittest.TestCase):
         self.assertIn("SYSREL-EHRMS-SARTHAK-ATTENDANCE-OVERLAP-2026-12", hr_packet)
         self.assertIn("SYSREL-EMANDI-MANDIBOARD-UPASTHITI-IDENTITY-2026-12", hr_packet)
         self.assertIn("SYSREL-SARTHAK-MANDIBOARD-UPASTHITI-ATTENDANCE-2026-12", hr_packet)
+        self.assertIn("SYSREL-EHRMS-DEPARTMENT-ENQUIRY-IDENTITY-2026-12", hr_packet)
 
     def test_request_is_explicitly_not_sent(self):
         packet = read_doc("SYSTEM_OWNER_VALIDATION_REQUEST_TEMPLATE.md")

@@ -268,7 +268,7 @@ class StructureTests(unittest.TestCase):
         self.assertIn("File movement, dispatch, follow-up and send-back",topics)
     def test_public_system_observations_do_not_infer_employee_usage(self):
         rows=load("digital_system_observations.json")
-        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha","eUttar — Vidhan Sabha Questions Reply Management System","Chief Secretary Office MIS","Madhya Pradesh eCabinet","Chief Minister Office CM Dashboard","Integrated eMANDI and eANUGYA","Madhya Pradesh eHRMS","SPARROW / APAR and Immovable Property Returns","SARTHAK — GIS Attendance Management System","MandiBoard Upasthiti App"})
+        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha","eUttar — Vidhan Sabha Questions Reply Management System","Chief Secretary Office MIS","Madhya Pradesh eCabinet","Chief Minister Office CM Dashboard","Integrated eMANDI and eANUGYA","Madhya Pradesh eHRMS","SPARROW / APAR and Immovable Property Returns","SARTHAK — GIS Attendance Management System","MandiBoard Upasthiti App","Madhya Pradesh Department Enquiry System"})
         self.assertTrue(all(x["employee_workflow_usage"]=="not_verified" for x in rows))
         self.assertTrue(all(x["department_integrations"]=="not_verified" for x in rows))
         eoffice=next(x for x in rows if x["system_name"]=="eOffice (district resource catalogue)")
@@ -306,6 +306,22 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(mandi['employee_workflow_usage'], 'not_verified')
         self.assertEqual(mandi['department_integrations'], 'not_verified')
 
+    def test_department_enquiry_system_is_internal_and_sensitive(self):
+        rows = {x['system_observation_id']: x for x in load('digital_system_observations.json')}
+        item = rows['SYSOBS-MP-DEPARTMENT-ENQUIRY-2024']
+        self.assertIn('witness', ' '.join(item['publicly_described_capabilities']).lower())
+        self.assertIn('CoE, MPSEDC', item['owner_named_as_published'])
+        self.assertEqual(item['employee_workflow_usage'], 'not_verified')
+        self.assertEqual(item['department_integrations'], 'not_verified')
+        self.assertIn('No case IDs', item['notes'])
+
+    def test_system_responsibility_crosswalk_keeps_owner_roles_separate(self):
+        rows = load('system_responsibility_observations.json')
+        self.assertEqual(len(rows), 7)
+        required = {'policy_owner','administrative_owner','process_owner','application_developer','implementation_agency','hosting_and_operations','data_controller','record_authority'}
+        self.assertTrue(all(set(x['roles']) == required for x in rows))
+        self.assertTrue(all(x['owner_identity_verified'] is False for x in rows))
+        self.assertTrue(all(x['current_dec_2026_assignment_verified'] is False for x in rows))
     def test_indore_sensitive_manual_examples_not_ingested(self):
         flags=load("administrative_unit_data_quality_flags.json")
         flag=next(x for x in flags if x["flag_id"]=="DQ-INDORE-EOFFICE-SENSITIVE-EXAMPLES")

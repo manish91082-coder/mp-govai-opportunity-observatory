@@ -22,6 +22,8 @@ class EMandiOwnerValidationQueueTests(unittest.TestCase):
         self.assertIn("SARTHAK",hr["system_name"])
         self.assertIn("CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",hr["linked_evidence_claim_ids"])
         self.assertIn("CLM-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",hr["linked_evidence_claim_ids"])
+        self.assertIn("CLM-MP-SOCIAL-JUSTICE-EHRMS-ADOPTION-2026-02-03",hr["linked_evidence_claim_ids"])
+        self.assertIn("CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24",hr["linked_evidence_claim_ids"])
         hr=next(x for x in rows if x["validation_id"]=="SYS-OWNER-VALIDATION-HR-STACK-2026-12")
         self.assertEqual(hr["validation_status"],"draft_not_sent")
         self.assertEqual(hr["external_contact_status"],"not_contacted")

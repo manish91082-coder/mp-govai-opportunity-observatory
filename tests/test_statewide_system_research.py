@@ -65,7 +65,7 @@ class StatewideSystemResearchTests(unittest.TestCase):
 
     def test_system_overlaps_are_unresolved_and_block_duplicate_build(self):
         rows = load("system_relationship_observations.json")
-        self.assertEqual(len(rows), 9)
+        self.assertEqual(len(rows), 10)
         allowed = {"identity_mapping_unresolved","integration_and_boundary_not_published","product_and_data_lineage_unresolved"}
         self.assertTrue(all(x["relationship_status"] in allowed for x in rows))
         self.assertTrue(all(x["no_duplicate_build_rule"] and x["unresolved_items"] for x in rows))
@@ -96,6 +96,23 @@ class StatewideSystemResearchTests(unittest.TestCase):
             self.assertTrue(rows[key]['no_duplicate_build_rule'])
             self.assertTrue(rows[key]['unresolved_items'])
 
+    def test_ehrms_department_enquiry_identity_remains_unresolved(self):
+        rows = {x['relationship_id']: x for x in load('system_relationship_observations.json')}
+        item = rows['SYSREL-EHRMS-DEPARTMENT-ENQUIRY-IDENTITY-2026-12']
+        self.assertEqual(item['relationship_status'], 'identity_mapping_unresolved')
+        self.assertIn('same hrms.mp.gov.in host', item['evidence_basis'])
+        self.assertTrue(item['no_duplicate_build_rule'])
+        self.assertTrue(item['unresolved_items'])
+
+    def test_social_justice_ehrms_adoption_snapshot_is_not_a_statewide_rate(self):
+        rows = load('system_coverage_observations.json')
+        item = next(x for x in rows if x['observation_id']=='SYS-COVERAGE-EHRMS-SOCIAL-JUSTICE-2026-02')
+        metrics = {x['metric']:x for x in item['metric_values']}
+        self.assertEqual(metrics['Officer/employee information registered in eHRMS']['value'], 640)
+        self.assertEqual(metrics['Districts with registration reported']['value'], 52)
+        self.assertEqual(metrics['FY 2025-26 annual property declarations uploaded']['value'], 1)
+        self.assertIn('denominator not provided', metrics['Officer/employee information registered in eHRMS']['unit'])
+        self.assertEqual(item['current_dec_2026_status'], 'not_verified')
     def test_dashboard_loads_and_renders_new_datasets(self):
         data_js = (ROOT / "assets" / "js" / "data.js").read_text(encoding="utf-8")
         app_js = (ROOT / "assets" / "js" / "app.js").read_text(encoding="utf-8")
