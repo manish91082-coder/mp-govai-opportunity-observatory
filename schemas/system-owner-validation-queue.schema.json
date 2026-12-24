@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "e-Mandi system owner validation queue",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "validation_id",
+      "system_candidate_id",
+      "system_name",
+      "priority",
+      "nominated_owner_verified",
+      "owner_identity_status",
+      "validation_status",
+      "external_contact_status",
+      "request_template_path",
+      "linked_evidence_claim_ids",
+      "required_confirmation_topics",
+      "privacy_and_security_boundaries",
+      "acceptance_gate",
+      "approved_to_send",
+      "notes"
+    ],
+    "properties": {
+      "validation_id": {
+        "type": "string"
+      },
+      "system_candidate_id": {
+        "type": "string"
+      },
+      "system_name": {
+        "type": "string"
+      },
+      "priority": {
+        "enum": [
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      "nominated_owner_hypothesis": {
+        "type": "string"
+      },
+      "nominated_owner_verified": {
+        "const": false
+      },
+      "owner_identity_status": {
+        "const": "not_confirmed"
+      },
+      "validation_status": {
+        "const": "draft_not_sent"
+      },
+      "external_contact_status": {
+        "const": "not_contacted"
+      },
+      "request_template_path": {
+        "type": "string"
+      },
+      "linked_evidence_claim_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "required_confirmation_topics": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "privacy_and_security_boundaries": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "acceptance_gate": {
+        "type": "string"
+      },
+      "approved_to_send": {
+        "const": false
+      },
+      "notes": {
+        "type": "string"
+      }
+    }
+  }
+}
