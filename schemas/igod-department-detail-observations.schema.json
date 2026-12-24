@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IGOD department profile observation",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "observation_id",
+      "parent_entity_candidate_id",
+      "parent_igod_organization_id",
+      "parent_display_name",
+      "detail_page_url",
+      "last_updated_displayed",
+      "retrieved_at",
+      "source_id",
+      "evidence_claim_id",
+      "category_counts",
+      "child_record_count",
+      "record_status",
+      "legal_parentage_verified"
+    ],
+    "properties": {
+      "observation_id": {
+        "type": "string"
+      },
+      "parent_entity_candidate_id": {
+        "type": "string"
+      },
+      "parent_igod_organization_id": {
+        "type": "string"
+      },
+      "parent_display_name": {
+        "type": "string"
+      },
+      "detail_page_url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "official_department_website_url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "last_updated_displayed": {
+        "type": "string"
+      },
+      "retrieved_at": {
+        "type": "string"
+      },
+      "source_id": {
+        "type": "string"
+      },
+      "evidence_claim_id": {
+        "type": "string"
+      },
+      "category_counts": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "category_names": {
+        "type": "object"
+      },
+      "child_record_count": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "contacts_displayed": {
+        "type": "object"
+      },
+      "interpretation": {
+        "type": "string"
+      },
+      "record_status": {
+        "type": "string"
+      },
+      "legal_parentage_verified": {
+        "const": false
+      },
+      "review_required": {
+        "type": "boolean"
+      }
+    }
+  },
+  "additionalProperties": false
+}
