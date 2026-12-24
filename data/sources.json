@@ -1907,5 +1907,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-24",
     "notes": "Official Government Press Gazette search interface. Keep manual-review-only. A visible search form is not a read API or unattended extraction permission. Individual original Gazette PDFs and checksums still require document-level retrieval and verification. Official Terms of Use and Hyperlink Policy pages were inspected on 24 Dec 2026. Both pages display only 'information will be shared soon' and a last-updated date of 15 Nov 2018; no operative unattended-download/API permission terms were found in those pages. Keep manual-review-only pending written/published conditions."
+  },
+  {
+    "source_id": "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
+    "publisher": "Integrated Government Online Directory (IGOD), National Informatics Centre",
+    "title": "Panchayat and Rural Development Department organization detail and linked category lists",
+    "url": "https://igod.gov.in/organization/10113",
+    "host": "igod.gov.in",
+    "source_type": "official_directory_entity_profile",
+    "scope": "One manually reviewed departmental profile and its Boards, Schemes and Others child listings; directory placement only, not legal parentage or master entity classification.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Manually inspected via native web search/open on 24 Dec 2026. Profile Last Updated: Dec 24, 2026. No API, bulk download or unattended access permission inferred."
   }
 ]
