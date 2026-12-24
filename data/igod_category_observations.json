@@ -38,14 +38,14 @@
   {
     "category_code": "commissions",
     "category_label": "Commissions / Committees",
-    "result_count": 6,
+    "result_count": 7,
     "source_page_url": "https://igod.gov.in/sg/MP/E013/organizations",
-    "page_last_updated": "2025-05-11",
-    "retrieved_at": "2026-12-23",
-    "captured_named_entries": 6,
-    "capture_status": "complete_named_listing_from_stale_page",
-    "evidence_id": "CLM-IGOD-COMMISSIONS-6-20261223",
-    "note": "Directly opened page displays 6 and last updated 11 May 2025; earlier search snippet surfaced 7. Treat as stale/conflicting and recheck."
+    "page_last_updated": "2026-12-23",
+    "retrieved_at": "2026-12-24",
+    "captured_named_entries": 7,
+    "capture_status": "complete_named_listing_current_snapshot",
+    "evidence_id": "CLM-IGOD-MP-COMMISSIONS-7-20261224",
+    "note": "Directly opened 24 Dec 2026; page displays 7 named entries and footer Last Updated: 23 Dec 2026. The 6-result 11 May 2025 snapshot is superseded. Directory taxonomy only, not a legal classification."
   },
   {
     "category_code": "statutory",
@@ -112,23 +112,23 @@
     "category_label": "Others",
     "result_count": 40,
     "source_page_url": "https://igod.gov.in/sg/MP/OTHR/organizations",
-    "page_last_updated": "2026-12-23",
-    "retrieved_at": "2026-12-23",
+    "page_last_updated": "2026-12-24",
+    "retrieved_at": "2026-12-24",
     "captured_named_entries": 30,
     "capture_status": "partial_visible_records",
     "evidence_id": "CLM-IGOD-OTHERS-40-20261223",
-    "note": "IGOD Others category reports 40 results. The initial page text contained 25 names; continuation URL organizations_more/25/5 exposed five more, so 30 named records are now captured. Ten result records remain to be extracted."
+    "note": "IGOD page currently reports 40 results and footer Last Updated: 24 Dec 2026. The initial rendered page exposes 25 names; the prior continuation capture exposes positions 26–30. Ten result names remain unextracted; do not call this complete."
   },
   {
     "category_code": "districts",
     "category_label": "Districts",
     "result_count": 55,
     "source_page_url": "https://igod.gov.in/sg/MP/E042/organizations",
-    "page_last_updated": "2026-12-23",
-    "retrieved_at": "2026-12-23",
+    "page_last_updated": "2026-12-24",
+    "retrieved_at": "2026-12-24",
     "captured_named_entries": 25,
     "capture_status": "partial_first_visible_group",
     "evidence_id": "CLM-IGOD-DISTRICTS-55-20261223",
-    "note": "Page reports 55 districts; 25 visible district names captured so far. Remaining names and sub-district/blocks pagination need extraction."
+    "note": "IGOD page currently reports 55 results and footer Last Updated: 24 Dec 2026. The first rendered group exposes 25 district names. The separate official MP District Portal already carries 55 geography candidates, but this does not substitute for a complete IGOD membership extraction."
   }
 ]
