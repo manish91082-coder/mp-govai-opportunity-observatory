@@ -1,0 +1,280 @@
+[
+  {
+    "crosswalk_id": "PA-S1-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S1-SESSION-CALENDAR",
+    "schedule_serial": "1",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "no_specific_capability_documented",
+    "existing_system_evidence": "NIC profile documents MLA notices, workflow and Q&A; not summoning, proroguing, adjourning/dissolving Assembly or Governor address date.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "PA calendar file, Governor/Speaker path, eOffice route and responsible PA branch not verified.",
+    "duplicate_automation_gate": "Do not build a session-calendar tool from Schedule alone; inspect official session-notification/coordination process.",
+    "overlap_status": "no_specific_capability_documented",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S2-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S2-LEGISLATIVE-BUSINESS",
+    "schedule_serial": "2",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "partial_workflow_overlap",
+    "existing_system_evidence": "e-Vidhan processes MLA notices, routes to departments for replies and compiles Q&A booklets; this is part of the legislative notice/reply interface, not all Government business planning.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "PA Bill calendar, Government business planning, Cabinet coordination and department dependencies remain unverified.",
+    "duplicate_automation_gate": "Reuse/verify e-Vidhan for notices/replies; assess only non-overlapping coordination after current system mapping.",
+    "overlap_status": "partial_workflow_overlap",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S3-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S3-GOVT-TIME-ALLOCATION",
+    "schedule_serial": "3",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "input_notice_capture_only",
+    "existing_system_evidence": "NIC reports online MLA notice categories and workflow; it does not describe Government time allocation or admissibility decisions.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "PA role in agenda planning, Speaker/House controls and e-Vidhan scheduling capabilities remain unknown.",
+    "duplicate_automation_gate": "No time-allocation, political-priority or admissibility algorithm; notice tracking must be checked against e-Vidhan and human controls.",
+    "overlap_status": "input_notice_capture_only",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S4-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S4-PARTY-WHIP-LIAISON",
+    "schedule_serial": "4",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "no_specific_capability_documented",
+    "existing_system_evidence": "NIC profile does not describe party-leader/whip liaison or political communications.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "PA protocol, recordkeeping, authorised roles and secure communications system remain unverified.",
+    "duplicate_automation_gate": "No member/party profiling, political sentiment ranking, whip recommendation or automated political communication.",
+    "overlap_status": "no_specific_capability_documented",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S5-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S5-SELECT-COMMITTEE-SELECTION",
+    "schedule_serial": "5",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "no_specific_capability_documented",
+    "existing_system_evidence": "NIC profile does not describe committee-member selection or recommendation tooling.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "PA role, competent authority, nomination process and applicable committee rules remain unverified.",
+    "duplicate_automation_gate": "Do not automate selection/ranking of members or create candidate recommendations.",
+    "overlap_status": "no_specific_capability_documented",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S6-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S6-COMMITTEE-APPOINTMENTS",
+    "schedule_serial": "6",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "no_specific_capability_documented",
+    "existing_system_evidence": "NIC notice/reply workflow profile does not describe appointment of Assembly members to Government committees/bodies.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "Appointment instrument, consultation, approval authority, recordkeeping and current system remain unverified.",
+    "duplicate_automation_gate": "No automatic candidate selection, suitability scoring or appointment decision.",
+    "overlap_status": "no_specific_capability_documented",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S7-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S7-CONSULTATIVE-COMMITTEES",
+    "schedule_serial": "7",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "no_specific_capability_documented",
+    "existing_system_evidence": "NIC profile lists notices/replies and Q&A but not consultative committee scheduling, membership or minutes workflow.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "PA role, sponsoring departments, constitution orders, meetings, minutes and follow-up remain unknown.",
+    "duplicate_automation_gate": "No committee selection or deliberation scoring; assess authorised reminders/indexing after process confirmation.",
+    "overlap_status": "no_specific_capability_documented",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S8-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S8-MINISTERIAL-ASSURANCES",
+    "schedule_serial": "8",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "metric_and_committee_process_documented_functionality_not_proven",
+    "existing_system_evidence": "NIC profile reports 10,220 assurance records but not assurance-module functionality. Rule 224 establishes a Speaker-nominated Committee on Government Assurances (up to 11) to examine fulfilment/timeliness.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "Assurance capture, department assignment, due-date controls, reminders, committee review, closure, current module and PA role remain unverified.",
+    "duplicate_automation_gate": "Obtain current committee process and e-Vidhan assurance module specification before creating a parallel register.",
+    "overlap_status": "metric_and_committee_process_documented_functionality_not_proven",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S9-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S9-PRIVATE-MEMBER-BILLS",
+    "schedule_serial": "9",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "notice_capture_partial_position_workflow_not_documented",
+    "existing_system_evidence": "NIC reports 88 online non-official resolution notices, not how Government position is formed, approved or communicated.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "PA coordination, Minister/department input, Law consultation and final response route remain unverified.",
+    "duplicate_automation_gate": "Do not automate Government policy position, acceptance/rejection, amendment strategy or vote recommendation.",
+    "overlap_status": "notice_capture_partial_position_workflow_not_documented",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S10-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S10-CABINET-PARLIAMENTARY-SUPPORT",
+    "schedule_serial": "10",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "no_specific_capability_documented",
+    "existing_system_evidence": "NIC profile describes MLA notice workflows and Q&A booklets but no Cabinet paper, agenda or decision module.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "PA/Cabinet Secretariat interface, classified handling, approvals, record systems and retention remain unverified.",
+    "duplicate_automation_gate": "No public AI ingestion of Cabinet material; only authorised non-sensitive metadata controls after security approval.",
+    "overlap_status": "no_specific_capability_documented",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16"
+    ]
+  },
+  {
+    "crosswalk_id": "PA-S11-EVIDHAN-SYSTEM-CHECK",
+    "department_entity_id": "MP-DEPT-PARLIAMENTARY",
+    "hypothesis_id": "HYP-PA-S11-INTERDEPARTMENTAL-PROCEDURE",
+    "schedule_serial": "11",
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "existing_system_overlap": "partial_interdepartmental_reply_workflow",
+    "existing_system_evidence": "NIC profile says MLA notices route through workflow to concerned departments for reply; this is not all procedural consultation.",
+    "scope_limit": "Public NIC profile is a July 2025 project description; it does not establish current Dec 2026 use or PA Department-specific implementation. Constitutional, political, appointment, committee and Cabinet decisions remain human-only.",
+    "uncovered_or_unverified": "Broader PA consultations, branches, timelines, eOffice/eVidhan handoffs and legal review remain unverified.",
+    "duplicate_automation_gate": "Do not create a second MLA notice/reply workflow; assess only uncovered consultation after current routing maps.",
+    "overlap_status": "partial_interdepartmental_reply_workflow",
+    "workflow_gap_confirmed": false,
+    "baseline_status": "not_obtained",
+    "duplicate_check_required": true,
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02"
+    ],
+    "claim_ids": [
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023"
+    ]
+  }
+]

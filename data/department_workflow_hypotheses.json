@@ -26,12 +26,18 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Calendar metadata extraction from approved notices",
       "Completeness checklist for department inputs",
@@ -77,7 +83,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S2-LEGISLATIVE-BUSINESS",
@@ -106,12 +112,18 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Metadata extraction from approved proposals",
       "Duplicate/reference checks",
@@ -158,7 +170,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S3-GOVT-TIME-ALLOCATION",
@@ -187,12 +199,16 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Completeness checks against an approved checklist",
       "Deadline reminders",
@@ -238,7 +254,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S4-PARTY-WHIP-LIAISON",
@@ -267,12 +283,16 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Diary and appointment coordination",
       "Search of approved prior correspondence",
@@ -318,7 +338,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S5-SELECT-COMMITTEE-SELECTION",
@@ -348,12 +368,18 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Document presence checks",
       "Versioned membership-list formatting after approval",
@@ -399,7 +425,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S6-COMMITTEE-APPOINTMENTS",
@@ -429,12 +455,16 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Appointment-term reminders",
       "Document completeness checks",
@@ -480,7 +510,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S7-CONSULTATIVE-COMMITTEES",
@@ -510,12 +540,16 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Calendar coordination",
       "Agenda-pack completeness checks",
@@ -562,7 +596,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S8-MINISTERIAL-ASSURANCES",
@@ -592,12 +626,20 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Assurance metadata extraction",
       "Due-date reminders and escalation queues",
@@ -645,7 +687,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S9-PRIVATE-MEMBER-BILLS",
@@ -675,12 +717,18 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Reference retrieval from approved statutes and prior decisions",
       "Comment consolidation and missing-response tracking",
@@ -726,7 +774,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S10-CABINET-PARLIAMENTARY-SUPPORT",
@@ -756,12 +804,16 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Document indexing and retrieval within an approved secure repository",
       "Briefing-pack completeness checklist",
@@ -807,7 +859,7 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   },
   {
     "hypothesis_id": "HYP-PA-S11-INTERDEPARTMENTAL-PROCEDURE",
@@ -837,12 +889,18 @@
     "status": "discovery_hypothesis_only",
     "evidence_grade": "S",
     "source_ids": [
-      "SRC-GAD-ALLOCATION-20250619-157"
+      "SRC-GAD-ALLOCATION-20250619-157",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16",
+      "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02"
     ],
     "claim_ids": [
-      "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      "CLM-GAD-ALLOCATION-20250619-157-INDEX",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023"
     ],
-    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending.",
+    "evidence_scope": "Derived only from the visible Gazette No.157 page 313 Schedule heading and subsection (अ) policy subject. The page establishes an allocated subject area; it does not describe the current operating process, responsible section, forms, technology, frequency, turnaround time, service standard or gap. Continuation and full amendment extent remain pending. NIC July 2025 profile documents e-VidhanSabha as an implemented MLA-notice-to-department-reply workflow with 54 departments reported onboarded; specific overlap/exclusions are in data/department_system_crosswalk.json. This is an anti-duplication signal, not evidence of PA Department internal workflow or current Dec 2026 use. Secretariat RTI and Assembly Rules describe separate legislative controls, not the PA Department's own SOP.",
     "candidate_ai_support": [
       "Routing checklist and response tracking",
       "Search of approved procedural references",
@@ -888,6 +946,6 @@
       "The proposed automation would influence a constitutional, legislative, political, appointment, Cabinet or legal decision rather than administrative support."
     ],
     "verification_status": "not_verified",
-    "next_research_action": "Obtain the current Parliamentary Affairs Department organisation chart, branch-wise SOPs, current Assembly Rules/procedural manuals, relevant delegation orders, blank forms/registers, eOffice and system-routing maps, and approved non-personal aggregate performance data. Confirm current office-holder/section ownership only from authoritative dated orders; do not infer it from the Schedule."
+    "next_research_action": "Before proposing any new tool, inspect existing e-VidhanSabha/eOffice capabilities, current departmental integrations and module routing, and obtain PA Department-specific branch SOPs/delegation. Do not propose duplicate MLA-notice/reply or Q&A booklet automation without proof of an unmet requirement."
   }
 ]

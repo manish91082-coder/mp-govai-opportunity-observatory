@@ -324,11 +324,15 @@
     "classification_status": "schedule_heading_observed_full_current_GAD_reconciliation_pending",
     "evidence_ids": [
       "CLM-GAD-ALLOCATION-20250619-157-INDEX",
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "Schedule heading Forty-Eight—Parliamentary Affairs Department appears in Gazette No.157 dated 19 Jun 2025, page 313; the visible policy subsection lists 11 subjects. Official e-Service selector also lists it. This establishes a schedule heading and department candidate, but full current GAD Schedule and additional department entries remain pending."
+    "notes": "Schedule heading Forty-Eight—Parliamentary Affairs Department appears in Gazette No.157 dated 19 Jun 2025, page 313; the visible policy subsection lists 11 subjects. Official e-Service selector also lists it. This establishes a schedule heading and department candidate, but full current GAD Schedule and additional department entries remain pending. NIC July 2025 reports e-VidhanSabha implemented for MLA notices and departmental replies; this does not establish PA Department-specific use. Vidhan Sabha Secretariat is a separate legislative institution; its branch allocations are interface evidence, not PA Department organogram."
   },
   {
     "entity_id": "MP-HISTORICAL-OFFICE-COMMISSIONER-LAND-RECORDS",
@@ -525,5 +529,33 @@
     "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
     "notes": "Legal department Schedule heading observed in Gazette No.317 dated 2024-11-18; first-page image only, full current GAD Schedule and office hierarchy pending."
+  },
+  {
+    "entity_id": "MP-VIDHAN-SABHA-SECRETARIAT",
+    "name": "Madhya Pradesh Vidhan Sabha Secretariat",
+    "name_hi": "मध्यप्रदेश विधान सभा सचिवालय",
+    "name_en": "Madhya Pradesh Vidhan Sabha Secretariat",
+    "aliases": [
+      "MPVS Secretariat",
+      "Vidhan Sabha Secretariat"
+    ],
+    "entity_type": "legislature_secretariat",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Legislature Secretariat",
+    "headquarters": "Bhopal",
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "separate_institution_candidate",
+    "classification_status": "separate legislative secretariat; not an executive department; parentage not inferred",
+    "evidence_ids": [
+      "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16",
+      "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+      "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
+    ],
+    "last_reviewed_at": "2026-12-24",
+    "next_review_at": "2027-01-24",
+    "notes": "Separate legislative institution from the Executive Parliamentary Affairs Department. Public rules, RTI manual and branch directory describe Assembly procedure and Secretariat processes. No administrative parent relationship inferred; individual staff names/contact details excluded."
   }
 ]

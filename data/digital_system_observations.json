@@ -209,5 +209,34 @@
       "status": "historical_specification_not_currently_approved",
       "current_procurement_use": "prohibited_until_current_NIC_and_MP_IT_validation"
     }
+  },
+  {
+    "system_observation_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "system_name": "e-VidhanSabha",
+    "owner_entity_candidate_id": "MP-VIDHAN-SABHA-SECRETARIAT",
+    "system_category": "legislative_notice_and_department_reply_workflow",
+    "public_portal_url": "https://evidhan.mp.gov.in/eprashna",
+    "official_description_url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2025/08/2025080861.pdf#page=41",
+    "source_claim_id": "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+    "publicly_described_capabilities": [
+      "MLA online notice submission",
+      "workflow-based collection, compilation and submission of MLA notices",
+      "routing notices to concerned Government departments for replies",
+      "compilation of session Question-Answer booklets",
+      "mobile availability of Question-Answer booklet",
+      "MLA portal",
+      "SMS/email integration",
+      "notice types include questions, calling-attention, adjournment, non-official resolutions and Zero-Hour"
+    ],
+    "reported_department_onboarding_count": 54,
+    "operational_status": "implemented_as_reported_in_NIC_State_Profile_July_2025",
+    "employee_workflow_usage": "not_verified",
+    "department_integrations": "not_verified",
+    "live_data_refresh": "not stated; current refresh not verified",
+    "vendor_and_contract": "not stated; not verified",
+    "security_and_access_controls": "not stated in public profile; current review not verified",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "notes": "Strong anti-duplication signal for MLA notice intake, routing to departments and Q&A compilation. 54 departments onboarded is July 2025 reported figure, not current Dec 2026 active use or proof PA Department uses every module. Do not build duplicate workflow without current configuration review."
   }
 ]

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Department workflow existing-system overlap and duplicate-automation crosswalk",
+  "type": "object",
+  "required": [
+    "crosswalk_id",
+    "department_entity_id",
+    "hypothesis_id",
+    "schedule_serial",
+    "system_observation_id",
+    "existing_system_overlap",
+    "existing_system_evidence",
+    "scope_limit",
+    "uncovered_or_unverified",
+    "duplicate_automation_gate",
+    "overlap_status",
+    "workflow_gap_confirmed",
+    "baseline_status",
+    "duplicate_check_required",
+    "source_ids",
+    "claim_ids"
+  ],
+  "properties": {
+    "crosswalk_id": {
+      "type": "string"
+    },
+    "department_entity_id": {
+      "const": "MP-DEPT-PARLIAMENTARY"
+    },
+    "hypothesis_id": {
+      "type": "string"
+    },
+    "schedule_serial": {
+      "type": "string",
+      "pattern": "^(?:[1-9]|1[01])$"
+    },
+    "system_observation_id": {
+      "const": "SYSOBS-EVIDHAN-SABHA-2025"
+    },
+    "existing_system_overlap": {
+      "enum": [
+        "no_specific_capability_documented",
+        "partial_workflow_overlap",
+        "input_notice_capture_only",
+        "metric_and_committee_process_documented_functionality_not_proven",
+        "notice_capture_partial_position_workflow_not_documented",
+        "partial_interdepartmental_reply_workflow"
+      ]
+    },
+    "existing_system_evidence": {
+      "type": "string"
+    },
+    "scope_limit": {
+      "type": "string"
+    },
+    "uncovered_or_unverified": {
+      "type": "string"
+    },
+    "duplicate_automation_gate": {
+      "type": "string"
+    },
+    "overlap_status": {
+      "type": "string"
+    },
+    "workflow_gap_confirmed": {
+      "const": false
+    },
+    "baseline_status": {
+      "const": "not_obtained"
+    },
+    "duplicate_check_required": {
+      "const": true
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "claim_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

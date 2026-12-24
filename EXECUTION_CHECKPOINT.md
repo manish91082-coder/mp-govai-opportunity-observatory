@@ -405,3 +405,14 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Exact notification refs: GAD/2/0005/2024/GAD-1-01(GAD), GAD/2/0006/2024/GAD-1-01(GAD), GAD/2/0010/2024/GAD-1-01(GAD).
 - All are first-page image observations only; original Government Press PDF/hash, continuation and commencement pending.
 - No workflow gaps or current service/system statuses are inferred.
+
+
+## Parliamentary Affairs existing-system crosswalk — 24 Dec 2026
+
+- e-VidhanSabha is reported implemented in NIC's July 2025 State Profile, printed p.41: MLA notice workflow, routing to concerned departments for replies, session Q&A booklet compilation, MLA portal, SMS/email integration; 54 departments onboarded reported.
+- Metrics recorded with period-basis caveat; current Dec 2026 status remains not verified.
+- Official Vidhan Sabha Secretariat RTI Manual (2022), 17th revised Assembly Rules of Procedure (2023) and public branch-directory evidence added.
+- MP Vidhan Sabha Secretariat added as a separate legislature-secretariat entity, not the Executive Parliamentary Affairs Department.
+- Added 11-row No.157 existing-system crosswalk. Zero confirmed gaps; duplicate checks mandatory.
+- Do not build duplicate MLA notice/reply/Q&A automation before current e-Vidhan capability is checked.
+- CI on this update is the acceptance gate.

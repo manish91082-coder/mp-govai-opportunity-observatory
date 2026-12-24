@@ -101,5 +101,97 @@
     "current_dec_2026_status": "not_verified",
     "indore_office_specific_active_users": null,
     "notes": "This is a dated ministerial statement, not a verified unique active-user or current APAR-cycle count."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-EVIDHAN-SABHA-NIC-2025-07",
+    "system_name": "e-VidhanSabha",
+    "system_category": "Legislative notice, departmental reply and question-answer workflow",
+    "scope": "Madhya Pradesh Vidhan Sabha and Government departments; NIC State Profile July 2025",
+    "snapshot_date": "2025-07-01",
+    "snapshot_date_precision": "publication_month_only; source does not specify metric-period basis",
+    "metric_values": [
+      {
+        "metric": "Assembly sessions",
+        "value": 53,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "House sittings",
+        "value": 516,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "Questions",
+        "value": 156771,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "Index of proceedings",
+        "value": 98341,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "Assurances",
+        "value": 10220,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "Representations",
+        "value": 1760,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "Interim answers",
+        "value": 2791,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "Calling attention",
+        "value": 13781,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "Question Reference Committee",
+        "value": 292,
+        "unit": "reported count; period basis not stated"
+      },
+      {
+        "metric": "MLA online questions",
+        "value": 26209,
+        "unit": "online notice count; period basis not stated"
+      },
+      {
+        "metric": "MLA online calling-attention motions",
+        "value": 2350,
+        "unit": "online notice count; period basis not stated"
+      },
+      {
+        "metric": "MLA online adjournment motions",
+        "value": 65,
+        "unit": "online notice count; period basis not stated"
+      },
+      {
+        "metric": "MLA online non-official resolutions",
+        "value": 88,
+        "unit": "online notice count; period basis not stated"
+      },
+      {
+        "metric": "MLA online Zero-Hour motions",
+        "value": 742,
+        "unit": "online notice count; period basis not stated"
+      },
+      {
+        "metric": "Departments onboarded",
+        "value": 54,
+        "unit": "departments as reported in July 2025 profile"
+      }
+    ],
+    "statement_status": "official_nic_state_profile_july_2025",
+    "source_id": "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+    "claim_id": "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+    "verification_grade": "V1_official_NIC_project_profile_not_live_audit",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "NIC July 2025 State Profile p.41. Implemented e-Vidhan workflow reported; period of totals not stated. 54 departments onboarded in July 2025 is not current Dec 2026 active usage or proof of PA Department module usage."
   }
 ]

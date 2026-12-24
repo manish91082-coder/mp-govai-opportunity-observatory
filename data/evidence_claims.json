@@ -1751,5 +1751,88 @@
     "office_heading_text": "Office of the Commissioner, Land Resource Management, Madhya Pradesh",
     "operative_authority_text": "Commissioner, Land Records, Madhya Pradesh",
     "signatory_text": "Ajay Dev Sharma, Commissioner"
+  },
+  {
+    "claim_id": "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+    "claim_text": "The NIC Madhya Pradesh State Profile (July 2025), printed page 41, identifies e-VidhanSabha as an implemented G2G application. It says MLA notices are collected/compiled/submitted through a workflow application, routed to concerned Government departments for reply, and replies to questions are compiled into session Question-Answer booklets available through a mobile app. It lists an MLA portal, SMS/email integration, a workflow-based application and 54 departments onboarded. The same page reports 53 Assembly sessions; 516 sittings; 156,771 questions; 98,341 proceedings-index entries; 10,220 assurances; 1,760 representations; 2,791 interim answers; 13,781 calling-attention items; 292 Question Reference Committee records; and online MLA notices of 26,209 questions, 2,350 calling-attention motions, 65 adjournment motions, 88 non-official resolutions and 742 Zero-Hour motions. The source does not state whether these totals are lifetime, cumulative or period-specific.",
+    "publisher": "National Informatics Centre, Madhya Pradesh State Centre, Government of India",
+    "source_url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2025/08/2025080861.pdf#page=41",
+    "published_date": "2025-07",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_nic_state_profile_reports_implemented_evidhansabha_workflow_and_54_department_onboarding_july2025",
+    "confidence": "high_for_profile_capabilities_and_printed_metrics; current_Dec_2026_status_not_verified",
+    "scope_limit": "Dated project-profile statement, not live operational audit. Does not prove which of the 54 departments are currently active, PA Department-specific usage or every module, current configuration/security, or reporting periods. No automation gap is implied.",
+    "review_required": true,
+    "printed_page": 41,
+    "reported_department_onboarding_count": 54,
+    "period_basis": "not_explained_in_source_table",
+    "reported_metrics": {
+      "assembly_sessions": 53,
+      "house_sittings": 516,
+      "questions": 156771,
+      "proceedings_index": 98341,
+      "assurances": 10220,
+      "representations": 1760,
+      "interim_answers": 2791,
+      "calling_attention": 13781,
+      "question_reference_committee": 292,
+      "online_mla_notices": {
+        "questions": 26209,
+        "calling_attention_motions": 2350,
+        "adjournment_motions": 65,
+        "non_official_resolutions": 88,
+        "zero_hour_motions": 742
+      }
+    }
+  },
+  {
+    "claim_id": "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16",
+    "claim_text": "The Madhya Pradesh Vidhan Sabha Secretariat RTI Manual, status as of 16 Nov 2022, describes the Secretariat file process: a matter received in the relevant branch is presented by the concerned clerk and proceeds through Section Officer, Under Secretary, Deputy Secretary, Additional Secretary, Secretary and Principal Secretary; officers record views/comments/recommendations; approval is obtained from the Principal Secretary or Speaker as applicable. Committee processes are similar, with final committee orders vested in the relevant Committee Chairperson. Records for questions, calling-attention, adjournment motions, Zero-Hour notices, non-official resolutions, Bills, applications, representations and assurances are maintained in their respective branches under branch officer control.",
+    "publisher": "Madhya Pradesh Vidhan Sabha Secretariat",
+    "source_url": "https://mpvidhansabha.nic.in/rtimanual.pdf#page=9",
+    "published_date": "2022-11-16",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_rti_manual_describes_secretariat_branch_record_custody_and_written_file_escalation_chain",
+    "confidence": "high_for_manual_text_and_stated_2022_status",
+    "scope_limit": "Describes Vidhan Sabha Secretariat, not Executive Parliamentary Affairs Department internal SOP or organogram. Does not establish current 2026 eOffice routing, staff, processing times or workflow gaps.",
+    "review_required": true,
+    "manual_status_date": "2022-11-16"
+  },
+  {
+    "claim_id": "CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023",
+    "claim_text": "The Madhya Pradesh Vidhan Sabha Rules of Procedure and Conduct of Business, 17th revised edition (February 2023), provide that the Speaker decides question admissibility (Rule 38), may direct written rather than oral answer (Rule 39), may split or combine questions and require information (Rule 40), and deals with withdrawal/postponement (Rule 41). Rules 45–46 govern publication and Question-Answer lists; the list is normally available one day before the sitting and ordinarily includes no more than 25 starred questions subject to stated exceptions. Rule 224 creates a Speaker-nominated Committee on Government Assurances of up to eleven members to examine fulfilment and timeliness.",
+    "publisher": "Madhya Pradesh Vidhan Sabha Secretariat",
+    "source_url": "https://mpvidhansabha.nic.in/876-V%20S%20Karya%20Sanchalan-2023%20%28E%29.pdf",
+    "published_date": "2023-02",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_assembly_rules_2023_questions_and_assurances_controls_extracted",
+    "confidence": "high_for_17th_edition_rules_as_published",
+    "scope_limit": "Assembly procedural rules and powers of Speaker/Assembly committees, not PA Department internal SOP, branch ownership, eOffice route or current workflow gap.",
+    "review_required": true,
+    "edition": "17th revised edition",
+    "rule_references": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "45",
+      "46",
+      "224"
+    ]
+  },
+  {
+    "claim_id": "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24",
+    "claim_text": "The official Madhya Pradesh Vidhan Sabha Secretariat directory, retrieved 24 Dec 2026, lists interface branches including Question, Question & Reference Committee, Legislation (Bills, Rules and Delegated Legislation Committee work), Reporting, Adjournment/Call-Attention, Zero-Hour and Computer/Digitization. Personal staff details displayed by the live page are not copied. The page has no reliable last-updated date; these labels describe the publicly listed Secretariat interface only.",
+    "publisher": "Madhya Pradesh Vidhan Sabha Secretariat",
+    "source_url": "https://mpvidhansabha.nic.in/vss.htm",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "official_live_secretariat_directory_branch_labels_observed_names_and_contact_data_excluded",
+    "confidence": "high_for_branch_labels_as_displayed_on_retrieval_date; page_freshness_not_assured",
+    "scope_limit": "These are Vidhan Sabha Secretariat branches, not Executive Parliamentary Affairs Department branches. Do not infer PA role ownership, reporting lines or current officer assignments.",
+    "review_required": true
   }
 ]

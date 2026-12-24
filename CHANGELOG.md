@@ -1,3 +1,11 @@
+## 4.1 — 24 December 2026
+- Added NIC July 2025 State Profile evidence that e-VidhanSabha is implemented for MLA notice workflow, routing to concerned departments and session Q&A booklets; reports 54 departments onboarded.
+- Recorded published profile metrics with period-basis/current Dec 2026 caveats.
+- Added official Vidhan Sabha Secretariat RTI Manual (2022), 17th revised Assembly Rules of Procedure (2023) and public branch-directory evidence.
+- Added MP Vidhan Sabha Secretariat as a separate legislature-secretariat entity; excluded personal staff names/contact details and did not conflate it with Parliamentary Affairs Department.
+- Added 11-row No.157 department-system crosswalk to identify overlap and prevent duplicate automation.
+- Kept all 11 PA workflow hypotheses discovery-only, with no confirmed gap, baseline not obtained and duplicate checks mandatory.
+
 ## 4.0 — 24 December 2026
 - Added first-page Gazette schedule evidence for No.279 (Animal Husbandry and Dairy, 3 subjects), No.280 (Energy, 4 subjects) and No.317 (Bhopal Gas Tragedy Relief and Rehabilitation, 3 subjects).
 - Updated source/claim/version records and department candidate evidence.
