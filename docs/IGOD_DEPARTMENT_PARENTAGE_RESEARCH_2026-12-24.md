@@ -164,3 +164,25 @@ The e-Mandi, e-Uparjan and Safari source/claim references are registered in `dat
 The IGOD listing also exposes **Housing and Environment Department, Madhya Pradesh** with four child categories: Directorates (1), Boards (3), Statutory/Autonomous Bodies (1), and Others (1). The category-link paths resolve to organization ID `4556`.
 
 The 56-row e-Service candidate inventory contains separate **Urban Development and Housing Department** (`MP-DEPT-URBAN_HOUSING`) and **Environment Department** (`MP-DEPT-ENVIRONMENT`) candidates. The combined IGOD label cannot be safely mapped to either one from the evidence reviewed. One observation and six directory edges therefore retain a null canonical parent and both candidate IDs. The six children reuse existing raw membership IDs. Legal parentage, ownership and administrative control remain unverified.
+
+
+## Additional unmapped directory labels and accepted validation — 24 December 2026
+
+A second combined label was captured: **Bio Diversity and Bio Technology Department, Madhya Pradesh** (IGOD organization ID `799`). Its category link shows Others (1), and the child page lists **M.P. Biotechnology Council, Bhopal, Madhya Pradesh**. The label has no exact match in the 56 e-Service candidate registry. It is therefore represented with a null canonical parent, an empty candidate list and `no_selector_candidate_match`; no Environment or Science and Technology parent is inferred. Its child reuses the existing global Others membership `IGOD-MP-OTHERS-018`.
+
+### Consolidated directory relationship snapshot
+
+| Measure | Current value |
+|---|---:|
+| Department/profile observations | 17 |
+| Directly retrieved root profiles | 1 |
+| Profile IDs resolved through department category links | 16 |
+| Child directory relationship edges | 82 |
+| Edges mapped to one selector candidate | 75 |
+| Housing and Environment unresolved-parent edges | 6 |
+| Bio Diversity and Bio Technology unmapped-parent edges | 1 |
+| Membership reconciliation rows | 82 |
+
+The 16 non-direct root-profile IDs include 14 mapped selector candidates and two directory labels that remain unmapped/ambiguous. The 56-selector discovery queue remains 1 directly reviewed, 14 link-resolved and 41 not yet located; the two unresolved labels do not consume or falsely satisfy a selector queue row.
+
+**CI acceptance:** GitHub Actions run #309 passed. Dataset validation: 114 registered sources. Automated tests: 189 PASS. JavaScript syntax checks: `assets/js/app.js` and `assets/js/data.js` PASS.
