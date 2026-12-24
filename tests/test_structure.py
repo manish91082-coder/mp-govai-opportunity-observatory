@@ -1,5 +1,6 @@
 import json, unittest
 from pathlib import Path
+from scripts.classify_tenders import classify_tender, load_taxonomy
 ROOT=Path(__file__).resolve().parents[1]
 def load(name):
     return json.loads((ROOT/"data"/name).read_text(encoding="utf-8"))
@@ -1191,4 +1192,48 @@ class StructureTests(unittest.TestCase):
         rows=load("organizational_observations.json")
         item=next(x for x in rows if x["observation_id"]=="OBS-PHME-DIRECTOR-COUNT-INTERNAL-CONFLICT")
         self.assertIsNone(item["observed_value"])
+
+    def test_tender_taxonomy_contains_unique_controlled_technology_categories(self):
+        rows = load("tender_taxonomy.json")
+        ids = [x["category_id"] for x in rows]
+        self.assertGreaterEqual(len(rows), 15)
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertTrue(all(x["label_hi"] and x["label_en"] and len(x["inclusion_terms"]) >= 2 for x in rows))
+
+    def test_tender_classifier_detects_direct_ai_and_software_procurement_as_candidates(self):
+        result = classify_tender({
+            "title": "Design, development and implementation of AI-enabled grievance analytics software and web portal",
+            "description": "Includes natural language processing, dashboards and application support."
+        })
+        self.assertIn("AI_ML_GENAI", result["matched_category_ids"])
+        self.assertIn("SOFTWARE_APPLICATION_PORTALS", result["matched_category_ids"])
+        self.assertEqual(result["technology_relevance_candidate"], "direct_technology")
+        self.assertEqual(result["classification_status"], "candidate_rule_based_unreviewed")
+        self.assertTrue(result["human_review_required"])
+
+    def test_tender_classifier_detects_embedded_smart_infrastructure_signals(self):
+        result = classify_tender({
+            "title": "Supply and installation of smart meters with telemetry and remote monitoring for water distribution",
+            "description": "Includes IoT sensors and communication gateways."
+        })
+        self.assertIn("IOT_OT_SMART_SYSTEMS", result["matched_category_ids"])
+        self.assertEqual(result["technology_relevance_candidate"], "embedded_technology_candidate")
+        self.assertEqual(result["classification_status"], "candidate_rule_based_unreviewed")
+
+    def test_tender_classifier_does_not_promote_plain_non_technology_title(self):
+        result = classify_tender({
+            "title": "Supply of school furniture and sports equipment",
+            "description": "Wooden desks, chairs, racks and playground equipment."
+        })
+        self.assertEqual(result["matched_category_ids"], [])
+        self.assertEqual(result["classification_status"], "needs_manual_review")
+        self.assertEqual(result["technology_relevance_candidate"], "needs_manual_review")
+
+    def test_tender_classifier_preserves_review_boundary_and_does_not_set_procurement_status(self):
+        result = classify_tender({"title": "Comprehensive cyber security audit and VAPT services"})
+        self.assertTrue(result["human_review_required"])
+        self.assertNotIn("current_status", result)
+        self.assertNotIn("verification_status", result)
+        self.assertEqual(result["classification_version"], "keyword-taxonomy-1.0")
+
 if __name__=="__main__": unittest.main()

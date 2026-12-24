@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MP Government technology tender taxonomy",
+  "type": "array",
+  "minItems": 15,
+  "items": {
+    "type": "object",
+    "required": [
+      "category_id",
+      "label_en",
+      "label_hi",
+      "scope_type",
+      "description",
+      "inclusion_terms"
+    ],
+    "properties": {
+      "category_id": {
+        "type": "string",
+        "pattern": "^[A-Z0-9_]+$"
+      },
+      "label_en": {
+        "type": "string",
+        "minLength": 2
+      },
+      "label_hi": {
+        "type": "string",
+        "minLength": 2
+      },
+      "scope_type": {
+        "enum": [
+          "direct_or_embedded",
+          "embedded_signal"
+        ]
+      },
+      "description": {
+        "type": "string",
+        "minLength": 20
+      },
+      "inclusion_terms": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+          "type": "string",
+          "minLength": 2
+        }
+      }
+    },
+    "additionalProperties": false
+  }
+}

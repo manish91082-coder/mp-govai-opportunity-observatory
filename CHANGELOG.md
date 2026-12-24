@@ -1,3 +1,10 @@
+## 4.5 — 24 December 2026
+- Added a bilingual, controlled technology tender taxonomy with 18 categories for direct and embedded IT/AI/digital procurement.
+- Added an offline, deterministic candidate classifier preserving matched terms and source-text fields; it does not fetch, verify, or publish tenders.
+- Strengthened tender record schema for issuer resolution, classification state, dates, source lineage, evidence and review.
+- Added dataset validation and regression tests for taxonomy integrity, direct technology, embedded smart infrastructure, negative examples and human-review boundaries.
+- Kept the MP Tenders source disabled pending source-specific access/terms review; no live tender records were fabricated.
+
 ## 4.4 — 24 December 2026
 - Recovered and formalised the complete product intent as two intelligence engines: operational automation opportunity discovery and daily MP technology tender intelligence, connected by an AI workbench and Mini-DPR Studio.
 - Added canonical product and delivery specifications under docs/.

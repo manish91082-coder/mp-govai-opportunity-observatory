@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates"]
+ARRAY_FILES=["tender_taxonomy","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -16,7 +16,20 @@ def require(record,keys,where):
 def main():
     for name in ARRAY_FILES:
         value=load(name)
-        if name=="sources":
+        if name=="tender_taxonomy":
+            if not isinstance(value,list) or len(value)<15:
+                ERRORS.append("tender_taxonomy.json must contain at least 15 technology categories")
+            else:
+                seen=set()
+                for i,item in enumerate(value):
+                    require(item,["category_id","label_en","label_hi","scope_type","description","inclusion_terms"],f"tender_taxonomy[{i}]")
+                    category_id=item.get("category_id")
+                    if category_id in seen: ERRORS.append(f"tender_taxonomy[{i}]: duplicate category_id {category_id}")
+                    seen.add(category_id)
+                    if item.get("scope_type") not in ("direct_or_embedded","embedded_signal"): ERRORS.append(f"tender_taxonomy[{i}]: invalid scope_type")
+                    terms=item.get("inclusion_terms",[])
+                    if not isinstance(terms,list) or len(terms)<2 or len({str(x).casefold() for x in terms})!=len(terms): ERRORS.append(f"tender_taxonomy[{i}]: inclusion_terms must be a non-duplicate list with at least two terms")
+        elif name=="sources":
             if not isinstance(value,list): ERRORS.append("sources.json must be an array")
             else:
                 for i,item in enumerate(value):

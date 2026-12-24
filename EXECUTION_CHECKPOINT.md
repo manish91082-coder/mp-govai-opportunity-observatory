@@ -453,3 +453,20 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 8. Validate each delivery through automated tests and update the repository checkpoint with the exact commit/run.
 
 No source monitoring or external integration is enabled by this documentation update.
+
+
+## Tender taxonomy implementation increment — 24 Dec 2026
+
+**Starting HEAD:** e8bf6bdd36f64105bd22084478f130495b757753.  
+**Scope:** controlled technology tender taxonomy and offline candidate classification only.
+
+Delivered:
+- `data/tender_taxonomy.json`: bilingual controlled categories covering direct technology procurement and technology embedded in sector tenders.
+- `schemas/tender-taxonomy.schema.json`: taxonomy record contract.
+- `schemas/tender.schema.json`: stricter tender contract for issuer mapping, lifecycle, technology classification, source lineage, evidence and review.
+- `scripts/classify_tenders.py`: deterministic offline candidate classifier; no web access or procurement-status verification.
+- `scripts/validate_data.py`: taxonomy and tender relationship checks.
+- `tests/test_structure.py`: positive, embedded-signal, negative and governance-boundary classifier tests.
+- `docs/TENDER_TAXONOMY_RULES.md`: operating rules and limitations.
+
+No source was enabled. No tender record was fabricated. This increment is complete only after the commit's GitHub Actions validation run succeeds.
