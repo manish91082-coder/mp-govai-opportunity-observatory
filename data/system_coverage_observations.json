@@ -426,6 +426,6 @@
     "verification_grade": "V1_official_portal_page_row_count_not_current_deployment_audit",
     "current_dec_2026_status": "not_verified",
     "indore_office_specific_active_users": null,
-    "notes": "The page has no page-specific updated date; footer says © 2024. 52 displayed rows are a directory snapshot, not the total legal department universe or proof of live case-processing. Eleven non-placeholder populated entries plus one 'Test' row; 40 say appointment awaited. No personal data copied. This is a readiness signal for Rule 30A owner validation, not a verified non-compliance finding."
+    "notes": "The page has no page-specific last-updated timestamp or updated date; footer says © 2024. 52 displayed rows are a directory snapshot, not the total legal department universe or proof of live case-processing. Eleven non-placeholder populated entries plus one 'Test' row; 40 say appointment awaited. No personal data copied. This is a readiness signal for Rule 30A owner validation, not a verified non-compliance finding."
   }
 ]
