@@ -540,3 +540,8 @@ Next: review the Revenue Commissioner/CLRM historical alias and continue manual 
 Delivered a manually reviewed PRD department profile (IGOD organization ID 10113) with three category totals and four named children across linked pages. Created separate department profile observation and directory relationship records. Three known category membership IDs are reused; one child, Swachh Bharat Mission (Gramin), remains a detail-page-only row because the global Others capture is incomplete. All four edges are explicitly directory-only and do not establish legal parentage, ownership, supervisory control or legal personhood.
 
 Next: find and review additional department profile URLs, create a coverage ledger, and repeat the same source-evidence pattern without inferring missing relationships.
+
+
+## IGOD departmental profile discovery queue — 24 December 2026
+
+Created a 56-candidate discovery work queue derived from the existing e-Service selector list. One PRD profile is found/reviewed; 55 profile URLs are not yet located. The queue does not infer absence or legal master status. Continue profile discovery only through stable source-backed IGOD URLs.
