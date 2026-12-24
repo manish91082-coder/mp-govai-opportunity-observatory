@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk"]
+ARRAY_FILES=["departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -399,6 +399,27 @@ def main():
                     if item.get("source_id")!="SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07": ERRORS.append(f"system_coverage_observations[{i}]: NIC profile row source mismatch")
                     if item.get("snapshot_date_precision")!="publication_month_only; source does not specify metric-period basis": ERRORS.append(f"system_coverage_observations[{i}]: preserve month-only snapshot and metric-period caveat")
                 if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"system_coverage_observations[{i}]: do not present Feb 2026 snapshot as Dec 2026 live status")
+        elif name=="department_auditable_unit_candidates":
+            seen=set()
+            source_ids={x.get("source_id") for x in load("sources") or []}
+            claim_ids={x.get("claim_id") for x in load("evidence_claims") or []}
+            entity_ids={x.get("entity_id") for x in load("entities") or []}
+            expected={
+                "PA-CAG-AUDIT-UNIT-01":"PS",
+                "PA-CAG-AUDIT-UNIT-02":"514801002",
+                "PA-CAG-AUDIT-UNIT-03":"514802001",
+                "PA-CAG-AUDIT-UNIT-04":"Non_Treasury"
+            }
+            for i,item in enumerate(value):
+                require(item,["unit_candidate_id","department_entity_id","listed_department_name","ddo_code","unit_name","unit_type_candidate","audit_classification","source_id","claim_id","current_dec_2026_status","legal_parentage_verified","internal_reporting_line_verified","personal_data_stored"],f"department_auditable_unit_candidates[{i}]")
+                if item.get("unit_candidate_id") in seen: ERRORS.append(f"department_auditable_unit_candidates[{i}]: duplicate unit candidate id")
+                seen.add(item.get("unit_candidate_id"))
+                if item.get("department_entity_id")!="MP-DEPT-PARLIAMENTARY" or item.get("department_entity_id") not in entity_ids: ERRORS.append(f"department_auditable_unit_candidates[{i}]: PA department entity must exist")
+                if item.get("source_id") not in source_ids or item.get("claim_id") not in claim_ids: ERRORS.append(f"department_auditable_unit_candidates[{i}]: unresolved CAG source/claim link")
+                if item.get("current_dec_2026_status")!="not_verified" or item.get("legal_parentage_verified") is not False or item.get("internal_reporting_line_verified") is not False: ERRORS.append(f"department_auditable_unit_candidates[{i}]: do not promote CAG audit grouping to current legal hierarchy")
+                if item.get("personal_data_stored") is not False: ERRORS.append(f"department_auditable_unit_candidates[{i}]: personal data must not be stored")
+                if item.get("audit_classification") not in {"Apex","Auditable"}: ERRORS.append(f"department_auditable_unit_candidates[{i}]: invalid CAG audit classification")
+            if len(value)!=4 or {x.get("unit_candidate_id"):x.get("ddo_code") for x in value}!=expected: ERRORS.append("department_auditable_unit_candidates: preserve the four CAG rows and exact DDO identifiers")
         elif name=="department_system_crosswalk":
             seen=set()
             source_ids={x.get("source_id") for x in load("sources") or []}

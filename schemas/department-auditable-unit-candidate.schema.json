@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CAG Parliamentary Affairs auditable-unit candidate",
+  "type": "object",
+  "required": [
+    "unit_candidate_id",
+    "department_entity_id",
+    "listed_department_name",
+    "ddo_code",
+    "unit_name",
+    "unit_type_candidate",
+    "audit_classification",
+    "source_id",
+    "claim_id",
+    "current_dec_2026_status",
+    "legal_parentage_verified",
+    "internal_reporting_line_verified",
+    "personal_data_stored"
+  ],
+  "properties": {
+    "unit_candidate_id": {
+      "type": "string"
+    },
+    "department_entity_id": {
+      "const": "MP-DEPT-PARLIAMENTARY"
+    },
+    "listed_department_name": {
+      "const": "Parliamentary Affairs"
+    },
+    "ddo_code": {
+      "type": "string"
+    },
+    "unit_name": {
+      "type": "string"
+    },
+    "unit_type_candidate": {
+      "type": "string"
+    },
+    "audit_classification": {
+      "enum": [
+        "Apex",
+        "Auditable"
+      ]
+    },
+    "ps_directorate_label": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_id": {
+      "const": "SRC-CAG-MP-PARLIAMENTARY-AFFAIRS-AUDITABLE-UNITS-LIST"
+    },
+    "claim_id": {
+      "const": "CLM-CAG-MP-PA-FOUR-AUDITABLE-UNITS-2023"
+    },
+    "audit_source_page_last_updated": {
+      "const": "2023-07-05"
+    },
+    "pdf_issue_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "grouping_basis": {
+      "const": "listed_in_CAG_List_of_Units_under_Parliamentary_Affairs"
+    },
+    "legal_parentage_verified": {
+      "const": false
+    },
+    "internal_reporting_line_verified": {
+      "const": false
+    },
+    "current_dec_2026_status": {
+      "const": "not_verified"
+    },
+    "personal_data_stored": {
+      "const": false
+    },
+    "evidence_grade": {
+      "const": "V1"
+    },
+    "interpretation_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,3 +1,10 @@
+## 4.3 — 24 December 2026
+- Added CAG Parliamentary Affairs four-row audit-unit dataset, schema/validator and dashboard; all four rows are candidates only, with legal parentage and internal reporting lines unverified.
+- Added regression tests preserving the exact DDO identifiers and prohibiting promotion of audit-unit grouping to a legal organogram.
+- Added March 2025 NIC NeVA / eVidhan mobile app profile as a separate historical snapshot; its 56 Department Officials are a stated app audience, not onboarded departments or active users.
+- Kept March 2025 NeVA implementation-initiated/app-audience fields separate from July 2025 e-VidhanSabha implemented/54 departments onboarded fields; exact product/module transition remains unverified.
+- Added regression coverage for the dated status distinction.
+
 ## 4.2 — 24 December 2026
 - Added CAG Madhya Pradesh audit evidence that describes Parliamentary Affairs as an independent Department established in 1986 for Legislature–Government coordination and timely replies; preserved that this is not the original establishment order.
 - Added the CAG one-page List of Units under Parliamentary Affairs and structured its four entries with DDO codes and Apex/Auditable/Directorate labels as 2023 audit-unit candidates only.

@@ -1112,6 +1112,43 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(metrics["MLA online questions"], 26209)
         self.assertEqual(metrics["MLA online non-official resolutions"], 88)
 
+    def test_cag_parliamentary_affairs_audit_units_preserve_four_rows_without_inferred_legal_hierarchy(self):
+        rows = load("department_auditable_unit_candidates.json")
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        source = next(x for x in sources if x["source_id"] == "SRC-CAG-MP-PARLIAMENTARY-AFFAIRS-AUDITABLE-UNITS-LIST")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-CAG-MP-PA-FOUR-AUDITABLE-UNITS-2023")
+        self.assertEqual(len(rows), 4)
+        self.assertEqual({x["unit_candidate_id"]:x["ddo_code"] for x in rows}, {
+            "PA-CAG-AUDIT-UNIT-01":"PS",
+            "PA-CAG-AUDIT-UNIT-02":"514801002",
+            "PA-CAG-AUDIT-UNIT-03":"514802001",
+            "PA-CAG-AUDIT-UNIT-04":"Non_Treasury"
+        })
+        self.assertTrue(all(x["department_entity_id"] == "MP-DEPT-PARLIAMENTARY" for x in rows))
+        self.assertTrue(all(x["legal_parentage_verified"] is False for x in rows))
+        self.assertTrue(all(x["internal_reporting_line_verified"] is False for x in rows))
+        self.assertTrue(all(x["current_dec_2026_status"] == "not_verified" for x in rows))
+        self.assertTrue(all(x["personal_data_stored"] is False for x in rows))
+        self.assertFalse(source["enabled"])
+        self.assertEqual(claim["verification_status"], "official_cag_one_page_audit_unit_list_four_rows_extracted")
+        self.assertEqual(claim["pdf_issue_date_not_printed"], True)
+
+    def test_nic_march_and_july_2025_neva_evidhan_snapshots_are_not_conflated(self):
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-NIC-MP-NEVA-STATE-PROFILE-2025-03")
+        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-NIC-MP-NEVA-IMPLEMENTATION-STATUS-AND-EVIDHAN-MOBILE-AUDIENCE-2025-03")
+        system = next(x for x in load("digital_system_observations.json") if x["system_observation_id"] == "SYSOBS-EVIDHAN-SABHA-2025")
+        march = next(x for x in system["historical_status_snapshots"] if x["snapshot"].startswith("March 2025"))
+        july = next(x for x in system["historical_status_snapshots"] if x["snapshot"].startswith("July 2025"))
+        self.assertFalse(source["enabled"])
+        self.assertEqual(claim["reported_neva_status"], "implementation_initiated")
+        self.assertIn("All 56 Department Officials", claim["evidhan_mobile_audience"])
+        self.assertEqual(march["status_as_reported"], "implementation initiated")
+        self.assertEqual(july["status_as_reported"], "Implemented")
+        self.assertEqual(july["reported_department_onboarding_count"], 54)
+        self.assertIn("not_fully_verified",system["project_identity_mapping_status"])
+        self.assertEqual(system["employee_workflow_usage"], "not_verified")
+
     def test_vidhan_sabha_secretariat_is_separate_from_parliamentary_affairs_department(self):
         entities = load("entities.json")
         secretariat = next(x for x in entities if x["entity_id"] == "MP-VIDHAN-SABHA-SECRETARIAT")

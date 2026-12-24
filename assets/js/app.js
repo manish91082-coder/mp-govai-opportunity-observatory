@@ -200,6 +200,12 @@
       metric("No.157 crosswalk", paSystemCrosswalk.length+" / 11 functions", "Existing-system overlap classified; 0 confirmed gaps")
     ].join("");
     $("#parliamentary-system-crosswalk-table").innerHTML = paSystemCrosswalk.map(x => "<tr><td><strong>"+esc(x.schedule_serial+". "+x.hypothesis_id)+"</strong><br>"+esc(x.existing_system_overlap)+"</td><td>"+esc(x.existing_system_evidence)+"</td><td>"+esc(x.uncovered_or_unverified)+"</td><td>"+esc(x.duplicate_automation_gate)+"</td></tr>").join("") || "<tr><td>No records</td></tr>";
+    const paAuditUnits = arr("department_auditable_unit_candidates");
+    $("#pa-audit-unit-summary").innerHTML = [
+      metric("CAG audit-unit snapshot", paAuditUnits.length+" listed units", "CAG AMG-V page last updated 05 Jul 2023"),
+      metric("Legal hierarchy", "Not verified", "Audit grouping is not a sanctioned reporting chart")
+    ].join("");
+    $("#pa-audit-unit-table").innerHTML = paAuditUnits.map(x => "<tr><td><strong>"+esc(x.unit_name)+"</strong><br>"+esc(x.unit_type_candidate)+"</td><td>"+esc(x.ddo_code)+"</td><td>"+esc(x.audit_classification)+" / "+esc(x.ps_directorate_label || "—")+"</td><td>"+esc(x.current_dec_2026_status)+"<br>"+esc(x.interpretation_note)+"</td></tr>").join("") || "<tr><td>No records</td></tr>";
     const msmeWorkflowHypotheses = arr("msme_workflow_hypotheses");
     $("#msme-workflow-summary").innerHTML = [
       metric("Gazette No.110 · Schedule serial 14", "1 policy function", "Startup/incubation state assistance and infrastructure support"),
