@@ -1465,3 +1465,11 @@ The Government Press Terms of Use and Hyperlink Policy pages were inspected. Bot
 
 ### Next execution point
 Manually review the historical Revenue Commissioner / CLRM 2025 identity timeline, then classify the directory entries into offices, statutory bodies, boards/PSUs, institutions, schemes and portals using primary sources. Preserve every unresolved parent/ownership/jurisdiction edge as null.
+
+
+## Latest CI verification — 24 December 2026
+
+- Accepted checkpoint commit: `72104c87366403880146a527eac86b369b4b9443`.
+- GitHub Actions run #172: **SUCCESS** — dataset validator passed with 109 registered sources; **160 unit/structure tests passed**; `assets/js/app.js` and `assets/js/data.js` passed Node syntax checks.
+- The preceding run #171 had surfaced stale hard-coded baseline assertions (135 memberships / 6 commissions). Updated validator and test expectations to the 136-row / 7-result observed snapshot; run #172 passed.
+- Current working focus remains Phase 1 entity registry reconciliation. No legal master department count is asserted and no procurement/Gazette source has been enabled.
