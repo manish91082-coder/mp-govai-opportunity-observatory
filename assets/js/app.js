@@ -135,6 +135,21 @@
     $("#system-relationship-observation-table").innerHTML = systemRelationships.map(x =>
       "<tr><td><strong>"+esc(systemNameById.get(x.system_a_id) || x.system_a_id)+"</strong><div class='muted'>↔ "+esc(systemNameById.get(x.system_b_id) || x.system_b_id)+"</div></td><td>"+esc(x.relationship_type)+"<div class='muted'>"+esc(x.relationship_status)+"</div></td><td>"+esc(x.evidence_basis)+"</td><td>"+esc(x.no_duplicate_build_rule)+"</td><td>"+esc((x.unresolved_items || []).join(" · "))+"</td></tr>"
     ).join("") || "<tr><td colspan='5' class='empty'>"+t("noRecords")+"</td></tr>";
+    const systemResponsibilities = arr("system_responsibility_observations");
+    const responsibilityRole = x => {
+      const names = (x?.named_as_published || []).join(" · ") || "Not published in reviewed sources";
+      const basis = (x?.resolution_status || "unresolved") + ": " + (x?.note || "");
+      return "<strong>"+esc(names)+"</strong><div class='muted'>"+esc(x?.resolution_status || "unresolved")+"</div><details><summary>Evidence boundary</summary><p>"+esc(basis)+"</p></details>";
+    };
+    $("#system-responsibility-observation-table").innerHTML = systemResponsibilities.map(x => {
+      const r = x.roles || {};
+      return "<tr><td><strong>"+esc(x.system_name)+"</strong><div class='muted'>"+esc(x.responsibility_observation_id)+"</div><div class='muted'>Current owner verified: no</div></td>"+
+        "<td><strong>Policy</strong><br>"+responsibilityRole(r.policy_owner)+"<p><strong>Administrative</strong><br>"+responsibilityRole(r.administrative_owner)+"</p></td>"+
+        "<td>"+responsibilityRole(r.process_owner)+"</td>"+
+        "<td><strong>Developer</strong><br>"+responsibilityRole(r.application_developer)+"<p><strong>Implementer</strong><br>"+responsibilityRole(r.implementation_agency)+"</p></td>"+
+        "<td><strong>Host / operator</strong><br>"+responsibilityRole(r.hosting_and_operations)+"<p><strong>Data controller</strong><br>"+responsibilityRole(r.data_controller)+"</p></td>"+
+        "<td>"+responsibilityRole(r.record_authority)+"</td></tr>";
+    }).join("") || "<tr><td colspan='6' class='empty'>"+t("noRecords")+"</td></tr>";
     const roleFamilies = arr("role_family_observations");
     $("#role-family-observation-table").innerHTML = roleFamilies.map(x => "<tr><td>"+esc(x.department_or_function)+"</td><td>"+esc(x.role_family)+"</td><td>"+esc(x.directory_entry_count)+"</td><td>Directory entries only; not workforce strength</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const processSurfaces = arr("process_surface_observations");
