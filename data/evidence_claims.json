@@ -2009,5 +2009,29 @@
     "hyperlink_policy_content_status": "page states information will be shared soon; no operative hyperlink policy terms were displayed in the reviewed page",
     "automated_access_permission_established": false,
     "access_decision": "manual_review_only_pending_specific_permission_or_published_conditions"
+  },
+  {
+    "claim_id": "CLM-IGOD-MP-COMMISSIONS-7-20261224",
+    "claim_text": "The IGOD Madhya Pradesh Commissions / Committees page displayed seven named entries on 24 December 2026. The page footer displayed Last Updated: 23 Dec 2026. The seven entries are Commissioner, Gwalior Division; MPERC; Madhya Pradesh Rajya NITI Aayog; MP State Consumer Disputes Redressal Commission; Staff Selection Commission (SSC), Madhya Pradesh Region; State Commission for Backward Classes; and State Human Rights Commission. This is a directory snapshot, not a legal classification or count of distinct statutory entities.",
+    "publisher": "Integrated Government Online Directory (IGOD), National Informatics Centre",
+    "source_url": "https://igod.gov.in/sg/MP/E013/organizations",
+    "published_date": "2026-12-23",
+    "retrieved_at": "2026-12-24",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_visible_page_count_and_names_only",
+    "scope_limit": "Category taxonomy only; legal form, establishment statute, parent department, reporting relationship and operational status remain unresolved.",
+    "review_required": true,
+    "result_count": 7,
+    "last_updated_displayed": "2026-12-23",
+    "listed_names": [
+      "Commissioner, Gwalior Division, Madhya Pradesh",
+      "Madhya Pradesh Electricity Regulatory Commission (MPERC), Madhya Pradesh",
+      "Madhya Pradesh Rajya NITI Aayog, Madhya Pradesh",
+      "MP State Consumer Disputes Redressal Commission, Madhya Pradesh",
+      "Staff Selection Commission (SSC), Madhya Pradesh Region",
+      "State Commission for Backward Classes, Madhya Pradesh",
+      "State Human Rights Commission, Madhya Pradesh"
+    ]
   }
 ]
