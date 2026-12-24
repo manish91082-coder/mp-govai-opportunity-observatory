@@ -28,7 +28,7 @@ class IGODDepartmentDetailRelationshipTests(unittest.TestCase):
         self.assertTrue(all(x["legal_personhood_verified"] is False for x in rows))
 
     def test_housing_environment_children_keep_both_candidate_parents_unresolved(self):
-        rows = [x for x in load("igod_department_directory_relationships") if x["parent_entity_candidate_id"] is None]
+        rows = [x for x in load("igod_department_directory_relationships") if x["parent_igod_organization_id"] == "4556"]
         self.assertEqual(len(rows), 6)
         for row in rows:
             self.assertEqual(row["relationship_type"], "directory_listed_under_unresolved_department_label")
