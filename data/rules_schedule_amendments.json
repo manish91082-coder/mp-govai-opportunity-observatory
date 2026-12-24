@@ -212,6 +212,170 @@
     "notes": "Page 393 shows the two Schedule actions and concluding signature: delete Transport serial 6; insert PWD serial 10 for railway-line proposals/construction and Railway Department coordination. Deleted Transport serial 6 wording is not legible/available on the observed page; do not assert the same function transferred to PWD. The separate 12 Jul 2024 circular indexed under GAD/2/0008/2024 is strongly correlated by reference root and subject but its original text is unread; the 10/12 Jul date difference remains unresolved."
   },
   {
+    "amendment_id": "MP-GAD-BA-RULES-NO279-2024-09-26",
+    "gazette_number": "279",
+    "gazette_date": "2024-09-26",
+    "notification_number": "GAD/2/0005/2024/GAD-1-01(GAD)",
+    "article_basis": "Article 166(2) and (3)",
+    "department_entity_id": "MP-DEPT-ANIMAL_HUSBANDRY",
+    "schedule_heading_hi": "पैंतीस-पशुपालन एवं डेयरी विभाग",
+    "schedule_heading_en": "Thirty-Five—Animal Husbandry and Dairy Department",
+    "section_changes": [
+      {
+        "section_path": "Schedule / Thirty-Five—Animal Husbandry and Dairy Department / (अ) policy matters",
+        "operation": "replace_existing_heading_and_related_entries_with_observed_policy_subjects",
+        "deletions": [],
+        "insertions": [],
+        "policy_subjects_observed": [
+          {
+            "serial": "1",
+            "subject_hi": "पशु चिकित्सा सेवाएं, जिसमें पशुधन का परिरक्षण, संरक्षण तथा उसकी अभिवृद्धि शामिल है।",
+            "subject_en": "Veterinary services, including examination/inspection, protection and improvement of livestock."
+          },
+          {
+            "serial": "2",
+            "subject_hi": "पशु चिकित्सा सेवाएं जिसमें पशु रोगों की रोकथाम तथा उनका उपचार शामिल है।",
+            "subject_en": "Veterinary services including prevention and treatment of animal diseases."
+          },
+          {
+            "serial": "3",
+            "subject_hi": "पशु चिकित्सा औषधि एवं पशुपालन के क्षेत्र में शिक्षण, अनुसंधान एवं विस्तार कार्य।",
+            "subject_en": "Teaching, research and extension work in veterinary medicine and animal husbandry."
+          }
+        ]
+      }
+    ],
+    "effect_classification": "Animal Husbandry and Dairy policy-subject replacement/recapture",
+    "no_department_creation_or_abolition_inferred": true,
+    "commencement_clause_status": "not determined; first page only",
+    "legal_effective_from": null,
+    "source_id": "SRC-GAD-ALLOCATION-20240926-279",
+    "claim_id": "CLM-GAD-ALLOCATION-20240926-279-INDEX",
+    "page_image_retrieved": true,
+    "gazette_page_numbers_observed": [
+      557
+    ],
+    "complete_operative_text_visible_on_observed_page": true,
+    "complete_document_extent_verified": false,
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false,
+    "sha256": null,
+    "evidence_grade": "S",
+    "verification_status": "gazette_page_557_image_read_three_animal_husbandry_policy_subjects_document_extent_pending",
+    "notes": "This is the 2024 Schedule heading and policy list. It is not the 2026 cabinet-approved Cow Husbandry and Animal Husbandry rename. The original Gazette and any later formal rename notification remain separate matters."
+  },
+  {
+    "amendment_id": "MP-GAD-BA-RULES-NO280-2024-09-26",
+    "gazette_number": "280",
+    "gazette_date": "2024-09-26",
+    "notification_number": "GAD/2/0006/2024/GAD-1-01(GAD)",
+    "article_basis": "Article 166(2) and (3)",
+    "department_entity_id": "MP-DEPT-ENERGY",
+    "schedule_heading_hi": "तेरह-ऊर्जा विभाग",
+    "schedule_heading_en": "Thirteen—Energy Department",
+    "section_changes": [
+      {
+        "section_path": "Schedule / Thirteen—Energy Department / (अ) policy matters",
+        "operation": "replace_existing_heading_and_related_entries_with_observed_policy_subjects",
+        "deletions": [],
+        "insertions": [],
+        "policy_subjects_observed": [
+          {
+            "serial": "1",
+            "subject_hi": "ताप विद्युत।",
+            "subject_en": "Thermal power."
+          },
+          {
+            "serial": "2",
+            "subject_hi": "जल विद्युत योजनाएं (25 मेगावाट से अधिक)।",
+            "subject_en": "Hydroelectric schemes above 25 MW."
+          },
+          {
+            "serial": "3",
+            "subject_hi": "पारेषण तथा वितरण।",
+            "subject_en": "Transmission and distribution."
+          },
+          {
+            "serial": "4",
+            "subject_hi": "ऐसी सेवाओं से संबंधित सभी विषय जिनका विभाग से संबंध हो (वित्त विभाग और सामान्य प्रशासन विभाग को आवंटित किए गए विषयों को छोड़कर), उदाहरणार्थ नियुक्तियां, पदस्थापनाएं, स्थानांतरण, वेतन, छुट्टी, निर्धारित वेतन, पदोन्नतियां, भविष्य निधियां, प्रतिनियुक्तियां, दण्ड तथा अभ्यावेदन।",
+            "subject_en": "All matters relating to services connected with the department, except matters allotted to Finance and General Administration, such as appointments, postings, transfers, pay, leave, prescribed pay, promotions, provident funds, deputations, penalties and representations."
+          }
+        ]
+      }
+    ],
+    "effect_classification": "Energy Department policy-subject Schedule replacement",
+    "no_department_creation_or_abolition_inferred": true,
+    "commencement_clause_status": "not determined; first page only",
+    "legal_effective_from": null,
+    "source_id": "SRC-GAD-ALLOCATION-20240926-280",
+    "claim_id": "CLM-GAD-ALLOCATION-20240926-280-INDEX",
+    "page_image_retrieved": true,
+    "gazette_page_numbers_observed": [
+      559
+    ],
+    "complete_operative_text_visible_on_observed_page": true,
+    "complete_document_extent_verified": false,
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false,
+    "sha256": null,
+    "evidence_grade": "S",
+    "verification_status": "gazette_page_559_image_read_four_energy_policy_subjects_document_extent_pending",
+    "notes": "These are the policy matters visible on Gazette page 559. The scan does not establish current branch-level role ownership, staffing, service-rule administration, current systems or workflow performance."
+  },
+  {
+    "amendment_id": "MP-GAD-BA-RULES-NO317-2024-11-18",
+    "gazette_number": "317",
+    "gazette_date": "2024-11-18",
+    "notification_number": "GAD/2/0010/2024/GAD-1-01(GAD)",
+    "article_basis": "Article 166(2) and (3)",
+    "department_entity_id": "MP-DEPT-BGTRR",
+    "schedule_heading_hi": "सैंतालीस-भोपाल गैस त्रासदी राहत तथा पुनर्वास विभाग",
+    "schedule_heading_en": "Forty-Seven—Bhopal Gas Tragedy Relief and Rehabilitation Department",
+    "section_changes": [
+      {
+        "section_path": "Schedule / Forty-Seven—Bhopal Gas Tragedy Relief and Rehabilitation Department / (अ) policy matters",
+        "operation": "replace_existing_heading_and_related_entries_with_observed_policy_subjects",
+        "deletions": [],
+        "insertions": [],
+        "policy_subjects_observed": [
+          {
+            "serial": "1",
+            "subject_hi": "भोपाल में गैस त्रासदी के कारण उत्पन्न विशिष्ट स्वास्थ्य समस्याएं।",
+            "subject_en": "Specific health problems arising in Bhopal due to the gas tragedy."
+          },
+          {
+            "serial": "2",
+            "subject_hi": "भोपाल में गैस त्रासदी से पीड़ित व्यक्तियों को राहत तथा उनका पुनर्वास।",
+            "subject_en": "Relief and rehabilitation of persons affected by the gas tragedy in Bhopal."
+          },
+          {
+            "serial": "3",
+            "subject_hi": "भोपाल गैस त्रासदी से उद्भूत हुए नुकसान संबंधी मामले।",
+            "subject_en": "Matters relating to damage/loss arising from the Bhopal gas tragedy."
+          }
+        ]
+      }
+    ],
+    "effect_classification": "Bhopal Gas Tragedy Relief and Rehabilitation Department policy-subject Schedule replacement",
+    "no_department_creation_or_abolition_inferred": true,
+    "commencement_clause_status": "not determined; first page only",
+    "legal_effective_from": null,
+    "source_id": "SRC-GAD-ALLOCATION-20241118-317",
+    "claim_id": "CLM-GAD-ALLOCATION-20241118-317-INDEX",
+    "page_image_retrieved": true,
+    "gazette_page_numbers_observed": [
+      633
+    ],
+    "complete_operative_text_visible_on_observed_page": true,
+    "complete_document_extent_verified": false,
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false,
+    "sha256": null,
+    "evidence_grade": "S",
+    "verification_status": "gazette_page_633_image_read_three_bhopal_gas_tragedy_policy_subjects_document_extent_pending",
+    "notes": "This is a historical 2024 Schedule snapshot. The page alone does not establish current scheme delivery, medical-care processes, relief entitlement, branch ownership, beneficiary registers or digital system coverage."
+  },
+  {
     "amendment_id": "MP-GAD-BA-RULES-NO157-2025-06-19",
     "gazette_number": "157",
     "gazette_date": "2025-06-19",

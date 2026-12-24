@@ -473,6 +473,36 @@ class StructureTests(unittest.TestCase):
         self.assertNotIn("372", [str(x["number"]) for x in rules["identified_amendments"]])
         self.assertIn("Do not assume", item["note"])
 
+    def test_no279_280_317_gazette_first_page_schedule_subjects_are_transcribed_and_scoped(self):
+        amendments = load("rules_schedule_amendments.json")
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        expected = [
+            ("279", "2024-09-26", "GAD/2/0005/2024/GAD-1-01(GAD)", "MP-DEPT-ANIMAL_HUSBANDRY", 557, 3),
+            ("280", "2024-09-26", "GAD/2/0006/2024/GAD-1-01(GAD)", "MP-DEPT-ENERGY", 559, 4),
+            ("317", "2024-11-18", "GAD/2/0010/2024/GAD-1-01(GAD)", "MP-DEPT-BGTRR", 633, 3)
+        ]
+        for number, date, notification, department, page, subject_count in expected:
+            item = next(x for x in amendments if x["gazette_number"] == number)
+            source = next(x for x in sources if x["source_id"] == item["source_id"])
+            claim = next(x for x in claims if x["claim_id"] == item["claim_id"])
+            self.assertEqual(item["gazette_date"], date)
+            self.assertEqual(item["notification_number"], notification)
+            self.assertEqual(item["department_entity_id"], department)
+            self.assertEqual(item["gazette_page_numbers_observed"], [page])
+            self.assertEqual(len(item["section_changes"][0]["policy_subjects_observed"]), subject_count)
+            self.assertTrue(source["page_image_retrieved"])
+            self.assertFalse(source["original_government_press_pdf_verified"])
+            self.assertFalse(item["complete_document_extent_verified"])
+            self.assertIsNone(item["legal_effective_from"])
+            self.assertEqual(claim["verification_status"], source["verification_status"])
+        animal = next(x for x in amendments if x["gazette_number"] == "279")
+        self.assertIn("पशुपालन एवं डेयरी विभाग", animal["schedule_heading_hi"])
+        energy = next(x for x in amendments if x["gazette_number"] == "280")
+        self.assertTrue(any("25 मेगावाट" in p["subject_hi"] for p in energy["section_changes"][0]["policy_subjects_observed"]))
+        gas = next(x for x in amendments if x["gazette_number"] == "317")
+        self.assertTrue(any("त्रासदी" in p["subject_hi"] for p in gas["section_changes"][0]["policy_subjects_observed"])
+
     def test_no197_railway_schedule_addition_and_transport_deletion_are_distinct_and_not_overinterpreted(self):
         rows = load("rules_schedule_amendments.json")
         item = next(x for x in rows if x["gazette_number"] == "197")

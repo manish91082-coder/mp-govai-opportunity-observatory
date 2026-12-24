@@ -240,6 +240,27 @@ def main():
                     parts=str(item.get("section_changes"))
                     if "लोक स्वास्थ्य एवं परिवार कल्याण" not in parts or "लोक स्वास्थ्य एवं चिकित्सा शिक्षा" not in parts: ERRORS.append("No.30 PHFW-to-PHME Schedule replacement missing")
                     if "normalization_status" not in parts: ERRORS.append("No.30 low-confidence deleted Rule 2/Schedule literal must remain unnormalized")
+                if item.get("gazette_number")=="279":
+                    if item.get("notification_number")!="GAD/2/0005/2024/GAD-1-01(GAD)": ERRORS.append("No.279 notification reference mismatch")
+                    if item.get("department_entity_id")!="MP-DEPT-ANIMAL_HUSBANDRY": ERRORS.append("No.279 must map to the Animal Husbandry and Dairy Schedule candidate")
+                    if item.get("gazette_page_numbers_observed")!=[557]: ERRORS.append("No.279 must preserve Gazette page 557")
+                    if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.279 full document extent must remain pending")
+                    if len(item.get("section_changes",[])[0].get("policy_subjects_observed",[]))!=3: ERRORS.append("No.279 must retain three observed Animal Husbandry policy subjects")
+                    if item.get("legal_effective_from") is not None: ERRORS.append("No.279 effective date must remain null until commencement is verified")
+                if item.get("gazette_number")=="280":
+                    if item.get("notification_number")!="GAD/2/0006/2024/GAD-1-01(GAD)": ERRORS.append("No.280 notification reference mismatch")
+                    if item.get("department_entity_id")!="MP-DEPT-ENERGY": ERRORS.append("No.280 must map to Energy Department")
+                    if item.get("gazette_page_numbers_observed")!=[559]: ERRORS.append("No.280 must preserve Gazette page 559")
+                    if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.280 full document extent must remain pending")
+                    if len(item.get("section_changes",[])[0].get("policy_subjects_observed",[]))!=4: ERRORS.append("No.280 must retain four observed Energy policy subjects")
+                    if item.get("legal_effective_from") is not None: ERRORS.append("No.280 effective date must remain null until commencement is verified")
+                if item.get("gazette_number")=="317":
+                    if item.get("notification_number")!="GAD/2/0010/2024/GAD-1-01(GAD)": ERRORS.append("No.317 notification reference mismatch")
+                    if item.get("department_entity_id")!="MP-DEPT-BGTRR": ERRORS.append("No.317 must map to Bhopal Gas Tragedy Relief and Rehabilitation Department")
+                    if item.get("gazette_page_numbers_observed")!=[633]: ERRORS.append("No.317 must preserve Gazette page 633")
+                    if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.317 full document extent must remain pending")
+                    if len(item.get("section_changes",[])[0].get("policy_subjects_observed",[]))!=3: ERRORS.append("No.317 must retain three observed Bhopal Gas Tragedy policy subjects")
+                    if item.get("legal_effective_from") is not None: ERRORS.append("No.317 effective date must remain null until commencement is verified")
                 if item.get("gazette_number")=="197":
                     if item.get("notification_number")!="GAD-2-0008-2024-GAD-1-एक-(GAD)": ERRORS.append("No.197 notification reference mismatch")
                     if item.get("gazette_page_numbers_observed")!=[393]: ERRORS.append("No.197 image provenance must preserve Gazette page 393")

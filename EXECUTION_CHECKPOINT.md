@@ -395,3 +395,13 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - PWD Department policy serial 10 added for proposals/new railway-line construction and coordination with Railway Department for construction works.
 - GAD circular GAD/2/0008/2024 indexed 12 Jul 2024 is linked as a strongly correlated instrument family due shared reference root and same subject. Two-day date difference and circular role unresolved; do not count it as a separate Schedule amendment.
 - No function transfer from Transport to PWD is claimed; legal effective date null; original Government Press Gazette PDF/hash and signed circular PDF pending.
+
+
+## New legal Schedule evidence checkpoint — 24 Dec 2026
+
+- Gazette No.279 page 557: Animal Husbandry and Dairy Department, 3 visible policy subjects.
+- Gazette No.280 page 559: Energy Department, 4 visible policy subjects.
+- Gazette No.317 page 633: Bhopal Gas Tragedy Relief and Rehabilitation Department, 3 visible policy subjects.
+- Exact notification refs: GAD/2/0005/2024/GAD-1-01(GAD), GAD/2/0006/2024/GAD-1-01(GAD), GAD/2/0010/2024/GAD-1-01(GAD).
+- All are first-page image observations only; original Government Press PDF/hash, continuation and commencement pending.
+- No workflow gaps or current service/system statuses are inferred.

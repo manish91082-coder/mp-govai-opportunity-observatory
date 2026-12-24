@@ -357,3 +357,13 @@ Validation must obtain the current Startup Policy and amendments, formal scheme 
 ## Verified legal Schedule change — Gazette No.197 / Railway-project allocation
 
 Gazette No.197 (10 Jul 2024) has been transcribed from page 393 image: deletes Transport Department policy serial 6 (content unknown) and inserts PWD Department serial 10 for new railway-line proposals/construction and Railway Department coordination. The related 12 Jul GAD/2/0008/2024 circular is treated as the same strongly correlated instrument family, not an additional amendment; its role/date relation remains unresolved. Current railway-project process, nodal branch, approval authority, eOffice routing and performance data must be separately obtained before proposing automation.
+
+
+## Legal version-chain page-image research: Nos.279, 280 and 317
+
+The first-page Schedule subjects have now been transcribed from page images:
+- No.279 (26 Sep 2024): Animal Husbandry and Dairy Department, three policy subjects.
+- No.280 (26 Sep 2024): Energy Department, four policy subjects.
+- No.317 (18 Nov 2024): Bhopal Gas Tragedy Relief and Rehabilitation Department, three policy subjects.
+
+The Schedule rows are provisional page-level evidence only. Retrieve full original Government Press files, continuation pages, complete Schedule sections and commencement clauses before legal consolidation. Current workflows, branch owners, schemes, eOffice systems and performance must be researched separately. The 2024 Animal Husbandry and Dairy heading is not replaced in the master by the reported 2026 cabinet name until the signed 2026 notification is found.

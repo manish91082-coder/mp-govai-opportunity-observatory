@@ -1,3 +1,9 @@
+## 4.0 — 24 December 2026
+- Added first-page Gazette schedule evidence for No.279 (Animal Husbandry and Dairy, 3 subjects), No.280 (Energy, 4 subjects) and No.317 (Bhopal Gas Tragedy Relief and Rehabilitation, 3 subjects).
+- Updated source/claim/version records and department candidate evidence.
+- Added regression tests and dashboard count; full document extent, Government Press originals, checksums and commencement remain pending.
+- Preserved Animal Husbandry and Dairy 2024 Schedule identity separately from the reported 2026 cabinet-approved rename, whose formal notification is pending.
+
 ## 3.9 — 24 December 2026
 - Read Gazette No.197 page 393 image: Transport Department Schedule serial 6 deletion and PWD Department serial 10 addition for new railway-line proposals/construction and Railway Department coordination.
 - Added Gazette No.197 page-image Schedule delta to rules_schedule_amendments and linked Transport/PWD candidate entities.
