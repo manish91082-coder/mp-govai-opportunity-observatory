@@ -252,7 +252,7 @@ def main():
                 if item.get("system_candidate_id") not in known_candidates and item.get("system_candidate_id") not in known_systems: ERRORS.append(f"system_owner_validation_queue[{i}]: candidate/system reference missing")
                 if any(x not in known_claims for x in item.get("linked_evidence_claim_ids",[])): ERRORS.append(f"system_owner_validation_queue[{i}]: evidence claim missing")
                 if item.get("validation_status")!="draft_not_sent" or item.get("external_contact_status")!="not_contacted" or item.get("approved_to_send") is not False or item.get("nominated_owner_verified") is not False: ERRORS.append(f"system_owner_validation_queue[{i}]: owner validation must remain draft-only and unsent")
-            if len(value)!=2: ERRORS.append("expected eMandi and cross-system HR P1 owner-validation queue records")
+            if len(value)!=3: ERRORS.append("expected eMandi, cross-system HR and Rule 30A P1 owner-validation queue records")
         elif name=="igod_entity_crosswalk":
             memberships=load("igod_directory_memberships") or []
             known_memberships={x.get("membership_id") for x in memberships}
@@ -602,7 +602,7 @@ def main():
                     if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"system_coverage_observations[{i}]: roster rows cannot prove current appointments or use")
                     metrics={x.get("metric"):x.get("value") for x in item.get("metric_values",[])}
                     if metrics.get("Department rows displayed")!=52 or metrics.get("Rows with non-placeholder officer/role entry")!=11 or metrics.get("Test placeholder rows")!=1 or metrics.get("Rows marked appointment awaited")!=40: ERRORS.append(f"system_coverage_observations[{i}]: preserve 52 / 11 / 1 / 40 roster counts")
-                    if "no page-specific last-updated timestamp" not in item.get("notes",""): ERRORS.append(f"system_coverage_observations[{i}]: preserve roster update-date caveat")
+                    if "no page-specific last-updated timestamp" not in item.get("notes","").lower(): ERRORS.append(f"system_coverage_observations[{i}]: preserve roster update-date caveat")
                 if item.get("statement_status")=="official_department_directorate_letter_2026-02-03":
                     if item.get("source_id")!="SRC-MP-SOCIAL-JUSTICE-EHRMS-LETTER-2026-02-03" or item.get("snapshot_date")!="2026-02-03": ERRORS.append(f"system_coverage_observations[{i}]: Social Justice eHRMS row must retain the exact 03 Feb 2026 source/date")
                     if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"system_coverage_observations[{i}]: directorate snapshot cannot prove current Dec 2026 status")
@@ -983,9 +983,12 @@ def main():
         "POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16",
         "POL-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-2025-06-02",
         "POL-MP-GAD-EOFFICE-HOD-DISTRICT-DIVISION-2025-06-11",
-        "POL-MP-GAD-EOFFICE-DISTRICT-DIVISION-2025-07-02"
+        "POL-MP-GAD-EOFFICE-DISTRICT-DIVISION-2025-07-02",
+        "POL-MP-CCA-RULE14-7-VIDEO-CONFERENCE-2026-03-09",
+        "POL-MP-CCA-RULE30-SERVICE-MODES-2026-03-09",
+        "POL-MP-CCA-RULE30A-DEPARTMENT-PORTAL-2026-03-09"
     }
-    if {x.get("observation_id") for x in policy_controls} != expected_policy_ids: ERRORS.append("statewide policy control observations must match the seven source-linked GAD/Indore eOffice records")
+    if {x.get("observation_id") for x in policy_controls} != expected_policy_ids: ERRORS.append("statewide policy control observations must match the ten source-linked eOffice and CCA rules controls")
     known_sources={x.get("source_id") for x in (load("sources") or [])}
     known_claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
     for i,item in enumerate(policy_controls):
