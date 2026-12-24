@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates"]
+ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -406,12 +406,15 @@ def main():
                 require(item,["observation_id","system_name","system_category","scope","snapshot_date","metric_values","statement_status","source_id","claim_id","verification_grade","current_dec_2026_status"],f"system_coverage_observations[{i}]")
                 if item.get("observation_id") in seen: ERRORS.append(f"system_coverage_observations[{i}]: duplicate observation id")
                 seen.add(item.get("observation_id"))
-                if item.get("statement_status") not in {"uncorrected_assembly_proceedings_not_for_publication","official_nic_state_profile_july_2025"}: ERRORS.append(f"system_coverage_observations[{i}]: statement provenance/status must be explicit")
+                if item.get("statement_status") not in {"uncorrected_assembly_proceedings_not_for_publication","official_nic_state_profile_july_2025","official_nic_state_profile_september_2026"}: ERRORS.append(f"system_coverage_observations[{i}]: statement provenance/status must be explicit")
                 if item.get("statement_status")=="uncorrected_assembly_proceedings_not_for_publication" and item.get("source_id")!="SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23": ERRORS.append(f"system_coverage_observations[{i}]: Assembly transcript rows must retain source-specific caveat")
                 if item.get("statement_status")=="official_nic_state_profile_july_2025":
                     if item.get("source_id")!="SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07": ERRORS.append(f"system_coverage_observations[{i}]: NIC profile row source mismatch")
                     if item.get("snapshot_date_precision")!="publication_month_only; source does not specify metric-period basis": ERRORS.append(f"system_coverage_observations[{i}]: preserve month-only snapshot and metric-period caveat")
-                if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"system_coverage_observations[{i}]: do not present Feb 2026 snapshot as Dec 2026 live status")
+                if item.get("statement_status")=="official_nic_state_profile_september_2026":
+                    if item.get("source_id")!="SRC-NIC-MP-STATE-PROFILE-SEPT-2026": ERRORS.append(f"system_coverage_observations[{i}]: September NIC profile source mismatch")
+                    if item.get("snapshot_date")!="2026-09-01" or item.get("snapshot_date_precision")!="publication_month_only; source does not specify metric-period basis": ERRORS.append(f"system_coverage_observations[{i}]: preserve September 2026 publication-month precision")
+                if item.get("current_dec_2026_status")!="not_verified": ERRORS.append(f"system_coverage_observations[{i}]: do not present dated snapshot as Dec 2026 live status")
         elif name=="department_auditable_unit_candidates":
             seen=set()
             source_ids={x.get("source_id") for x in load("sources") or []}
@@ -540,9 +543,43 @@ def main():
                 seen.add(item.get("flag_id"))
         elif name=="digital_system_observations":
             for i,item in enumerate(value):
-                require(item,["system_observation_id","system_name","system_category","public_portal_url","official_description_url","source_claim_id","operational_status","employee_workflow_usage","department_integrations","evidence_grade"],f"digital_system_observations[{i}]")
+                require(item,["system_observation_id","system_name","system_category","official_description_url","source_claim_id","operational_status","employee_workflow_usage","department_integrations","evidence_grade"],f"digital_system_observations[{i}]")
+                if "public_portal_url" not in item or (item.get("public_portal_url") is not None and not str(item.get("public_portal_url")).startswith("https://") and not str(item.get("public_portal_url")).startswith("http://")): ERRORS.append(f"digital_system_observations[{i}]: portal URL must be a valid URL or explicitly null")
                 if item.get("employee_workflow_usage")!="not_verified": ERRORS.append(f"digital_system_observations[{i}]: public page alone cannot verify employee workflow use")
                 if item.get("department_integrations")!="not_verified": ERRORS.append(f"digital_system_observations[{i}]: public page alone cannot prove integrations")
+
+        elif name=="statewide_process_observations":
+            seen=set()
+            sources={x.get("source_id") for x in (load("sources") or [])}
+            claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
+            system_ids={x.get("system_observation_id") for x in (load("digital_system_observations") or [])}
+            expected={"PROC-STATE-EUTTAR-QUESTION-REPLY-2026-09","PROC-STATE-EUTTAR-ASSURANCE-MODULES-2026-09","PROC-STATE-CS-MONIT-REPLY-2026-09","PROC-STATE-CS-MEETING-REQUEST-APPROVAL-2026-09","PROC-STATE-ECABINET-AGENDA-MEETING-2026-09","PROC-STATE-CM-DASHBOARD-WORKFLOW-PORTFOLIO-2026-09"}
+            for i,item in enumerate(value):
+                require(item,["process_observation_id","process_name","scope_level","scope_description","system_observation_ids","source_ids","claim_ids","process_domain","workflow_summary","documented_steps","sequence_completeness","roles_as_published","roles_not_published","trigger_and_frequency","inputs_and_outputs","current_workflow_verification","candidate_status","verified_gap","automation_decision","human_control_boundary","data_and_security_boundary","unresolved_questions","next_validation_actions","current_volume","evidence_grade","last_reviewed_at","person_data_stored"],f"statewide_process_observations[{i}]")
+                if item.get("process_observation_id") in seen: ERRORS.append(f"statewide_process_observations[{i}]: duplicate process_observation_id")
+                seen.add(item.get("process_observation_id"))
+                if not set(item.get("system_observation_ids",[])).issubset(system_ids): ERRORS.append(f"statewide_process_observations[{i}]: unknown digital system reference")
+                if not set(item.get("source_ids",[])).issubset(sources): ERRORS.append(f"statewide_process_observations[{i}]: unresolved source reference")
+                if not set(item.get("claim_ids",[])).issubset(claims): ERRORS.append(f"statewide_process_observations[{i}]: unresolved claim reference")
+                if item.get("current_workflow_verification")!="not_verified_after_2026-09" or item.get("candidate_status")!="public_system_workflow_observation_only": ERRORS.append(f"statewide_process_observations[{i}]: observation must remain unverified")
+                if item.get("verified_gap") is not False or item.get("current_volume")!="unknown": ERRORS.append(f"statewide_process_observations[{i}]: no gap or current volume may be inferred")
+                if item.get("person_data_stored") is not False: ERRORS.append(f"statewide_process_observations[{i}]: personal data must not be stored")
+                if not item.get("automation_decision") or not item.get("human_control_boundary") or not item.get("data_and_security_boundary"): ERRORS.append(f"statewide_process_observations[{i}]: governance boundaries missing")
+            if {x.get("process_observation_id") for x in value}!=expected: ERRORS.append("statewide_process_observations: exact six NIC-backed observations required")
+        elif name=="system_relationship_observations":
+            seen=set()
+            sources={x.get("source_id") for x in (load("sources") or [])}
+            claims={x.get("claim_id") for x in (load("evidence_claims") or [])}
+            systems={x.get("system_observation_id") for x in (load("digital_system_observations") or [])}
+            for i,item in enumerate(value):
+                require(item,["relationship_id","system_a_id","system_b_id","relationship_type","relationship_status","evidence_basis","overlap_scope","no_duplicate_build_rule","unresolved_items","source_ids","claim_ids","evidence_grade","reviewed_at"],f"system_relationship_observations[{i}]")
+                if item.get("relationship_id") in seen: ERRORS.append(f"system_relationship_observations[{i}]: duplicate relationship_id")
+                seen.add(item.get("relationship_id"))
+                if item.get("system_a_id") not in systems or item.get("system_b_id") not in systems: ERRORS.append(f"system_relationship_observations[{i}]: system reference missing")
+                if item.get("relationship_status") not in {"identity_mapping_unresolved","integration_and_boundary_not_published","product_and_data_lineage_unresolved"}: ERRORS.append(f"system_relationship_observations[{i}]: unresolved relationship state missing")
+                if not set(item.get("source_ids",[])).issubset(sources) or not set(item.get("claim_ids",[])).issubset(claims): ERRORS.append(f"system_relationship_observations[{i}]: source/claim reference unresolved")
+                if not item.get("no_duplicate_build_rule") or not item.get("unresolved_items"): ERRORS.append(f"system_relationship_observations[{i}]: duplicate prevention rule missing")
+            if len(value)!=3: ERRORS.append("system_relationship_observations: expected three explicit unresolved overlaps")
         elif name=="procurement_policy_changes":
             for i,item in enumerate(value):
                 require(item,["policy_change_id","policy_name","change_type","cabinet_decision_date","previous_allocated_department","cabinet_approved_allocated_department","status","source_claim_ids","scope_limit","required_verification"],f"procurement_policy_changes[{i}]")
@@ -648,6 +685,10 @@ def main():
     eoffice_system=next((x for x in systems if x.get("system_name")=="eOffice (district resource catalogue)"),{})
     if eoffice_system.get("manual_review_status")!="historical_published_manual_content_reviewed" or eoffice_system.get("sensitive_examples_excluded") is not True: ERRORS.append("eOffice manuals must be marked historical and sensitive example values excluded")
     if any(x.get("employee_workflow_usage")!="not_verified" or x.get("department_integrations")!="not_verified" for x in systems): ERRORS.append("public descriptions cannot establish internal employee usage or integrations")
+    required_statewide_systems={"SYSOBS-MP-EUTTAR-2026-09","SYSOBS-MP-CS-OFFICE-MIS-2026-09","SYSOBS-MP-ECABINET-2026-09","SYSOBS-MP-CM-DASHBOARD-2026-09"}
+    if not required_statewide_systems.issubset({x.get("system_observation_id") for x in systems}): ERRORS.append("four NIC September 2026 statewide systems missing")
+    if any(x.get("owner_entity_candidate_id") is not None or x.get("owner_entity_mapping_status")!="not_resolved_to_canonical_owner" for x in systems if x.get("system_observation_id") in required_statewide_systems): ERRORS.append("do not invent canonical owner entity mapping for statewide NIC systems")
+    if any(x.get("current_dec_2026_status")!="not_verified" for x in (load("system_coverage_observations") or []) if x.get("statement_status")=="official_nic_state_profile_september_2026"): ERRORS.append("September NIC observations must remain unverified for Dec 2026")
     roles=load("role_family_observations") or []
     if len(roles)!=3: ERRORS.append("expected three Indore role-family aggregate observations")
     expected_roles={"Sub-Divisional Magistrate (SDM)":10,"Tehsildar":10,"Chief Executive Officer, Janpad Panchayat":4}

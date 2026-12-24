@@ -180,3 +180,28 @@ A published opportunity record is accepted only when:
 - Missing process-owner evidence, baseline, API, cost or approval data are explicit.
 - Human-only actions and prohibited decisions are recorded.
 - AI output is treated as a candidate until a human verifies it.
+
+
+## 11. Statewide system-backed process discovery — September 2026 NIC baseline
+
+The September 2026 NIC Madhya Pradesh State Profile describes four pre-existing statewide system surfaces now captured in the Observatory:
+- eUttar — Vidhan Sabha Questions Reply Management System.
+- Chief Secretary Office MIS.
+- eCabinet.
+- Chief Minister Office CM Dashboard.
+
+These are evidence-backed system observations, not proof of current December 2026 activity, authorised integrations or internal role-level SOPs. Six published-system process observations are stored in `data/statewide_process_observations.json`; three unresolved system-relationship observations are stored in `data/system_relationship_observations.json`.
+
+### Anti-duplication decisions
+
+1. Do not develop another MLA question/reply system until NIC confirms whether eUttar and e-VidhanSabha are the same product, module family or successor.
+2. Do not develop a Cabinet archive/meeting portal until the CS Office MIS Cabinet Decisions Archival System and eCabinet component boundary is documented.
+3. Do not develop a new monitoring/meeting dashboard until CM Dashboard CM-Monit/Meeting Timeline and CS Office MIS CS-Monit/Meeting Management boundaries and data lineage are established.
+
+The NIC profile reports all 56 departments onboarded to eUttar and CS Office MIS. It reports 100% online signed replies via eUttar since 2016, 1,40,210+ questions across 49 sessions and an estimated ₹50 lakh annual saving. These are publisher-reported figures; period denominators and independent audit are not supplied. CM Dashboard workflow registration totals also have no stated metric period. Do not use them as current backlog, efficiency or savings baselines.
+
+Every new statewide process record remains observation-only: current December 2026 usage is not independently verified; role matrix/current SOP and integration boundaries are not published in the reviewed profile; current case volume/backlog/turnaround is unknown; verified_gap=false.
+
+### Next validation packet
+
+Seek current system/module inventory, product identity map, owner/role matrix, SOP, approved data fields, system-of-record/integration map and non-identifying aggregate status measures from NIC and respective system owners. Do not request Cabinet papers, personal employee rows, confidential CM/CS monitoring records or credentials through the public Observatory.

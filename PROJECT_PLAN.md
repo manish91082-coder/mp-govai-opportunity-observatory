@@ -449,3 +449,10 @@ Latest accepted CI checkpoint is Run #130 SUCCESS on the tender-source access-re
 3. Keep candidate/review/published lifecycle separate; no unreviewed candidate enters the canonical dataset.
 4. Continue all-MP entity and process discovery in parallel.
 5. Implement the AI analyst only after an approved provider/hosting/privacy/evaluation choice.
+
+
+## Statewide system-backed process coverage — 24 December 2026
+
+The Operational Automation Engine now adds evidence from the NIC MP State Profile (September 2026): eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard. Six published workflow observations and three unresolved system-relationship records are registered. Do not build duplicate applications for legislative replies, Cabinet papers/meeting support, executive monitoring or meeting management until current application/module maps and system-of-record boundaries are confirmed.
+
+Next priority: obtain authorised current SOP/module maps and role/approval/integration boundaries; then select one genuinely non-duplicative, low-risk process for validation using non-sensitive aggregate data. Do not infer savings or current metrics from unspecified-period profile figures.

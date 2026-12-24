@@ -1845,5 +1845,52 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-24",
     "notes": "Discovery candidate only. Review portal terms, robots/access rules, public listing structure and issuer identification before monitoring. No login, CAPTCHA bypass or private access."
+  },
+  {
+    "source_id": "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+    "publisher": "National Informatics Centre, Madhya Pradesh State Centre, Ministry of Electronics and Information Technology, Government of India",
+    "title": "Madhya Pradesh State Profile at a Glance — September 2026",
+    "url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf",
+    "host": "cdnbbs.s3waas.gov.in",
+    "source_type": "official_nic_state_profile",
+    "scope": "NIC Madhya Pradesh published implementation descriptions for eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard. Printed pages 15–16 contain system implementation details; printed pages 15–16 contain the CM Dashboard and eUttar project entries.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "published_month": "2026-09",
+    "last_verified_at": "2026-12-24",
+    "notes": "Official NIC MP profile, September 2026. It is a dated publisher-reported implementation snapshot, not a live system audit. Exact publication day and period basis for reported totals are not stated. Current December 2026 usage, system identity/integration and security configuration remain unverified."
+  },
+  {
+    "source_id": "SRC-SIDHI-GOVT-WEBSITES-2026-05",
+    "publisher": "District Administration Sidhi, Government of Madhya Pradesh",
+    "title": "Government Websites directory — Sidhi District",
+    "url": "https://sidhi.nic.in/en/govt-websites/",
+    "host": "sidhi.nic.in",
+    "source_type": "official_district_government_website_directory",
+    "scope": "A district government website directory that lists an eUttar (Vidhan Sabha Questions Reply Management System) link at http://mid.mp.nic.in/euttar. The directory was last updated 20 May 2026; it is link evidence, not a system status audit.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "page_last_updated": "2026-05-20",
+    "last_verified_at": "2026-12-24",
+    "notes": "The official directory provides the eUttar URL. The direct portal could not be opened in the research browser on 24 Dec 2026; this is recorded as a browser access limitation, not proof that the service is offline."
+  },
+  {
+    "source_id": "SRC-MP-ECABINET-PUBLIC-PORTAL-2026",
+    "publisher": "Government of Madhya Pradesh — eCabinet",
+    "title": "Official Madhya Pradesh eCabinet portal",
+    "url": "https://www.ecabinet.mp.gov.in/",
+    "host": "www.ecabinet.mp.gov.in",
+    "source_type": "official_government_system_portal",
+    "scope": "Public eCabinet landing page. It self-describes AI, integrated video-conferencing and paperless features, and lists the Chief Secretary Office as the system contact. This is a public self-description, not a security, architecture or operational audit.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-24",
+    "notes": "Public landing page was accessible on 24 Dec 2026. The site does not publish the model architecture, security design, active-user counts, audit logs or departmental integration map."
   }
 ]

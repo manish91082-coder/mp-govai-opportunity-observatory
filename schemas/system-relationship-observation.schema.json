@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public system relationship and overlap observation",
+  "type": "object",
+  "required": [
+    "relationship_id",
+    "system_a_id",
+    "system_b_id",
+    "relationship_type",
+    "relationship_status",
+    "evidence_basis",
+    "overlap_scope",
+    "no_duplicate_build_rule",
+    "unresolved_items",
+    "source_ids",
+    "claim_ids",
+    "evidence_grade",
+    "reviewed_at"
+  ],
+  "properties": {
+    "relationship_id": {
+      "type": "string"
+    },
+    "system_a_id": {
+      "type": "string"
+    },
+    "system_b_id": {
+      "type": "string"
+    },
+    "relationship_type": {
+      "type": "string"
+    },
+    "relationship_status": {
+      "enum": [
+        "identity_mapping_unresolved",
+        "integration_and_boundary_not_published",
+        "product_and_data_lineage_unresolved",
+        "verified_same_system",
+        "verified_distinct_systems",
+        "verified_integration"
+      ]
+    },
+    "evidence_basis": {
+      "type": "string"
+    },
+    "overlap_scope": {
+      "type": "string"
+    },
+    "no_duplicate_build_rule": {
+      "type": "string"
+    },
+    "unresolved_items": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

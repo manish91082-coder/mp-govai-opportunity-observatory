@@ -132,3 +132,10 @@ No real tender record has been imported; the canonical tender dataset remains em
 - The tender dataset remains empty; there are no verified live tender entries.
 - All three procurement portals remain disabled for automated collection. Public search routes and publisher upload mechanisms are not equivalent to an approved automated read API.
 - No AI provider/backend, live daily tender crawler, verified hosted deployment or government integration is connected.
+
+
+## 12. Later same-day Operational Automation Engine expansion — NIC September 2026 baseline
+
+The repository now includes four source-linked statewide system observations: eUttar, Chief Secretary Office MIS, eCabinet and CM Dashboard. Six published-system process observations and three system relationship/overlap records are added. They preserve unknown roles, current SOPs, integrations, live volumes and December 2026 status. No workflow is a confirmed gap, and no personal or confidential Cabinet/CM/CS records were added.
+
+Anti-duplication gates: resolve eUttar vs e-VidhanSabha identity; CS Office MIS Cabinet Decisions Archival vs eCabinet boundary; CM Dashboard CM-Monit/Meeting Timeline vs CS Office MIS CS-Monit/Meeting Management boundary. Reported NIC figures such as 1,40,210+ questions and estimated ₹50 lakh annual savings retain published-period/estimate caveats and are not independently verified baselines.

@@ -1265,3 +1265,15 @@ The product remains the dual-engine MP Government Opportunity Observatory:
 3. Publish a candidate into `data/tenders.json` only through a separately reviewed evidence/entity/lifecycle validation change.
 4. Continue Phase 1 legal entity registry reconciliation and expand process-level operational coverage; do not replace that work with generic use-case lists.
 5. Add AI backend only after provider, hosting, cost/privacy controls and evaluation plan are approved; no browser-embedded secrets.
+
+
+## Statewide systems/process discovery increment — 24 December 2026
+
+The Operational Automation Engine now has a dated NIC September 2026 system baseline and six source-linked statewide process observations:
+- eUttar question/reply and named assurance/attention/Zero Hour modules;
+- CS Office MIS departmental CS-Monit replies and meeting request/approval;
+- eCabinet agenda/document sharing and meeting-day support;
+- CM Dashboard workflow portfolio inventory.
+
+Four new system observations, four system-coverage rows, six process observations and three explicit system relationship/overlap records are added. Anti-duplication decisions: resolve eUttar/e-VidhanSabha identity; CS Office MIS/eCabinet boundary; CM Dashboard CM-Monit/Meeting Timeline versus CS Office MIS CS-Monit/Meeting Management. The September profile's 56-department onboarding and reported metrics are not a live December 2026 audit. All new process records remain observation-only, current volume unknown, verified_gap=false and no personal data.
+Canonical detail: `docs/STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md`.

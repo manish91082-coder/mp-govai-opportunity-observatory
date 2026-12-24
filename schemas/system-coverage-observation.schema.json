@@ -66,7 +66,8 @@
     "statement_status": {
       "enum": [
         "uncorrected_assembly_proceedings_not_for_publication",
-        "official_nic_state_profile_july_2025"
+        "official_nic_state_profile_july_2025",
+        "official_nic_state_profile_september_2026"
       ]
     },
     "source_id": {

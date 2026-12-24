@@ -281,3 +281,8 @@ A deterministic, source-linked Concept Note / preliminary Mini-DPR composer is n
 ## Procurement-source access refinement — 24 December 2026
 
 MP Tenders organisation/classification search forms are CAPTCHA-gated. CPPP public human search is documented, but the CPPP XML upload guide is for authenticated publisher-side metadata publication, not a reader API. CPPP's June 2025 newsletter reports GeM bid cross-listing. These findings do not authorise automated collection; MP Tenders, GeM and CPPP remain disabled pending source-specific permission.
+
+
+## Statewide existing-system baseline — 24 December 2026
+
+The Operational Automation Engine now includes a dated NIC September 2026 baseline for eUttar, Chief Secretary Office MIS, eCabinet and the CM Dashboard. Six published-system process observations and three unresolved system-overlap records are wired into the research dashboard. These are not current December 2026 usage audits or confirmed gaps. The project will not build duplicate question/reply, Cabinet, meeting or monitoring systems until NIC/owners provide current module and integration maps. See `docs/STATEWIDE_SYSTEM_AND_PROCESS_BASELINE_2026-12.md`.

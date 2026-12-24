@@ -1,0 +1,82 @@
+[
+  {
+    "relationship_id": "SYSREL-EUTTAR-EVIDHAN-IDENTITY-2026-12",
+    "system_a_id": "SYSOBS-MP-EUTTAR-2026-09",
+    "system_b_id": "SYSOBS-EVIDHAN-SABHA-2025",
+    "relationship_type": "possible_related_product_or_module_identity",
+    "relationship_status": "identity_mapping_unresolved",
+    "evidence_basis": "Both sources describe Madhya Pradesh Vidhan Sabha question/reply workflows and department routing. The September 2026 NIC profile uses eUttar, while the July 2025 profile uses e-VidhanSabha. No source reviewed states whether these are the same product, renamed system, modules or successor versions.",
+    "overlap_scope": "MLA question/notice submission, departmental reply routing and Assembly response compilation appear functionally overlapping.",
+    "no_duplicate_build_rule": "Do not develop a parallel legislative question/reply system until NIC and the system owner provide a signed/current product and module identity map.",
+    "unresolved_items": [
+      "Application identifier and owner",
+      "Product/module naming/version history",
+      "Module-by-module capability boundary",
+      "Department/Secretariat hand-off and current integration"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+      "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "SRC-SIDHI-GOVT-WEBSITES-2026-05"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-EUTTAR-IMPLEMENTED-2026-09",
+      "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07",
+      "CLM-SIDHI-GOVT-DIRECTORY-EUTTAR-LINK-2026-05"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-CS-OFFICE-MIS-ECABINET-2026-12",
+    "system_a_id": "SYSOBS-MP-CS-OFFICE-MIS-2026-09",
+    "system_b_id": "SYSOBS-MP-ECABINET-2026-09",
+    "relationship_type": "possible_module_or_portal_overlap",
+    "relationship_status": "integration_and_boundary_not_published",
+    "evidence_basis": "NIC lists Cabinet Decisions Archival System as a CS Office MIS milestone and separately lists eCabinet with a CS Office Portal and meeting-day components. No API/interface or data ownership map is published.",
+    "overlap_scope": "Cabinet decision archive, CS Office Portal and Cabinet meeting-day administration may touch related records, but exact data flows and authoritative record ownership are unknown.",
+    "no_duplicate_build_rule": "Do not propose a duplicate Cabinet document/decision archive or meeting portal. Require the current NIC/CS Office/eCabinet interface map first.",
+    "unresolved_items": [
+      "System-of-record for Cabinet decisions",
+      "Cross-portal record identifiers",
+      "Archive and retention ownership",
+      "Access/security boundary between CS Office and eCabinet"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+      "SRC-MP-ECABINET-PUBLIC-PORTAL-2026"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-CS-OFFICE-MIS-IMPLEMENTED-2026-09",
+      "CLM-NIC-MP-ECABINET-IMPLEMENTED-2026-01",
+      "CLM-MP-ECABINET-PUBLIC-PORTAL-DESCRIPTION-2026-12"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
+  },
+  {
+    "relationship_id": "SYSREL-CM-DASHBOARD-CS-MONIT-MEETINGS-2026-12",
+    "system_a_id": "SYSOBS-MP-CM-DASHBOARD-2026-09",
+    "system_b_id": "SYSOBS-MP-CS-OFFICE-MIS-2026-09",
+    "relationship_type": "possible_workflow_overlap_or_reporting_integration",
+    "relationship_status": "product_and_data_lineage_unresolved",
+    "evidence_basis": "The CM Dashboard profile names CM-Monit and Meeting/CM Timeline workflows; CS Office MIS profile names CS-Monit, CS File and Meeting Management System. Similar names and functions suggest a crosswalk is needed, but do not prove shared application, data or integration.",
+    "overlap_scope": "Executive monitoring replies, meeting requests/approvals, file movement and reporting.",
+    "no_duplicate_build_rule": "Do not create a new monitoring or meeting dashboard before mapping report lineage, system-of-record and existing CS Office MIS capabilities.",
+    "unresolved_items": [
+      "CM-Monit versus CS-Monit identity",
+      "CM Timeline versus CS Meeting Management identity",
+      "Report source and refresh cadence",
+      "Department-to-CS/CM data hand-offs"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-CM-DASHBOARD-WORKFLOWS-2026-09",
+      "CLM-NIC-MP-CS-OFFICE-MIS-IMPLEMENTED-2026-09"
+    ],
+    "evidence_grade": "V1",
+    "reviewed_at": "2026-12-24"
+  }
+]

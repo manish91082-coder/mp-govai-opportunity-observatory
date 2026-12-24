@@ -25,7 +25,10 @@
       "type": "string"
     },
     "public_portal_url": {
-      "type": "string",
+      "type": [
+        "string",
+        "null"
+      ],
       "format": "uri"
     },
     "official_description_url": {

@@ -1,0 +1,201 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Statewide government system-backed process observation",
+  "type": "object",
+  "required": [
+    "process_observation_id",
+    "process_name",
+    "scope_level",
+    "scope_description",
+    "system_observation_ids",
+    "source_ids",
+    "claim_ids",
+    "process_domain",
+    "workflow_summary",
+    "documented_steps",
+    "sequence_completeness",
+    "roles_as_published",
+    "roles_not_published",
+    "trigger_and_frequency",
+    "inputs_and_outputs",
+    "current_workflow_verification",
+    "candidate_status",
+    "verified_gap",
+    "automation_decision",
+    "human_control_boundary",
+    "data_and_security_boundary",
+    "unresolved_questions",
+    "next_validation_actions",
+    "current_volume",
+    "evidence_grade",
+    "last_reviewed_at",
+    "person_data_stored"
+  ],
+  "properties": {
+    "process_observation_id": {
+      "type": "string"
+    },
+    "process_name": {
+      "type": "string"
+    },
+    "scope_level": {
+      "enum": [
+        "statewide",
+        "department",
+        "district",
+        "institution"
+      ]
+    },
+    "scope_description": {
+      "type": "string"
+    },
+    "system_observation_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "claim_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "process_domain": {
+      "type": "string"
+    },
+    "workflow_summary": {
+      "type": "string"
+    },
+    "documented_steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sequence_completeness": {
+      "type": "string"
+    },
+    "roles_as_published": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "roles_not_published": {
+      "type": "string"
+    },
+    "trigger_and_frequency": {
+      "type": "string"
+    },
+    "inputs_and_outputs": {
+      "type": "string"
+    },
+    "reported_metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "metric",
+          "value",
+          "unit",
+          "period_basis"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string"
+          },
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "period_basis": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "current_volume_status": {
+      "type": "string"
+    },
+    "current_workflow_verification": {
+      "const": "not_verified_after_2026-09"
+    },
+    "responsible_role_matrix_status": {
+      "type": "string"
+    },
+    "current_sop_status": {
+      "type": "string"
+    },
+    "system_configuration_status": {
+      "type": "string"
+    },
+    "candidate_status": {
+      "const": "public_system_workflow_observation_only"
+    },
+    "verified_gap": {
+      "const": false
+    },
+    "automation_decision": {
+      "type": "string"
+    },
+    "human_control_boundary": {
+      "type": "string"
+    },
+    "data_and_security_boundary": {
+      "type": "string"
+    },
+    "unresolved_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_validation_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_page_references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "current_volume": {
+      "const": "unknown"
+    },
+    "evidence_grade": {
+      "enum": [
+        "V1",
+        "V2",
+        "S",
+        "I",
+        "U"
+      ]
+    },
+    "last_reviewed_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "person_data_stored": {
+      "const": false
+    }
+  },
+  "additionalProperties": true
+}

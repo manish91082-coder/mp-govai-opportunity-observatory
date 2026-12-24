@@ -1,3 +1,10 @@
+## 4.17 — 24 December 2026
+- Added September 2026 NIC MP State Profile, Sidhi government directory and MP eCabinet portal as source records; added six related evidence claims.
+- Registered four statewide digital systems (eUttar, CS Office MIS, eCabinet, CM Dashboard), four dated system-coverage rows, six process observations and three unresolved system-relationship/anti-duplication gates.
+- Added schemas, validator rules, dashboard dataset loading/rendering and tests.
+- Preserved unknowns: current Dec 2026 usage, live volume, role/SOP, owner mapping and integration remain unverified; no workflow is a confirmed gap.
+- Prohibited duplicate system proposals until the three product/module boundaries are resolved.
+
 ## 4.16 — 24 December 2026
 - Synced README, CONTINUITY, PROJECT_PLAN and EXECUTION_CHECKPOINT to latest accepted Run #130 state.
 - Clarified that the formal source-owner access request is prepared but not sent, that no real tender record has yet been imported, and that no daily crawler/AI provider/deployment is active.

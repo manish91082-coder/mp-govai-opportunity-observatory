@@ -1,0 +1,460 @@
+[
+  {
+    "process_observation_id": "PROC-STATE-EUTTAR-QUESTION-REPLY-2026-09",
+    "process_name": "State Assembly question submission, departmental response and reply compilation",
+    "scope_level": "statewide",
+    "scope_description": "Madhya Pradesh State Assembly / Government Secretariat; NIC profile states all 56 administrative departments, directorates and field offices are stakeholders.",
+    "system_observation_ids": [
+      "SYSOBS-MP-EUTTAR-2026-09"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+      "SRC-SIDHI-GOVT-WEBSITES-2026-05"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-EUTTAR-IMPLEMENTED-2026-09",
+      "CLM-SIDHI-GOVT-DIRECTORY-EUTTAR-LINK-2026-05"
+    ],
+    "process_domain": "legislative_business_and_interdepartmental_reply",
+    "workflow_summary": "The published description supports a G2G route in which MLA questions are submitted online, the system collects/compiles notices, routes them to concerned Government departments, and replies are submitted online after digital signing and compiled for the Assembly. This is a partial published description, not a verified current SOP or detailed role-level routing map.",
+    "documented_steps": [
+      "MLAs can submit questions online from their constituencies, according to the NIC profile.",
+      "eUttar collects and compiles Assembly question/notice information through a G2G workflow.",
+      "Notices/questions are routed to the concerned Government departments for replies.",
+      "Department replies are sent online to the Assembly after digital signing, as reported by NIC.",
+      "The profile names Ashwasan, Dhyanakarshan and Zero Hour modules, but does not publish their detailed lifecycle steps."
+    ],
+    "sequence_completeness": "partial_published_sequence; exact departmental internal routing and approval stages not stated",
+    "roles_as_published": [
+      "MLAs / question submitters",
+      "Concerned Government departments",
+      "Directorates and field offices are named as stakeholders",
+      "Assembly/Secretariat workflow destination"
+    ],
+    "roles_not_published": "The profile does not specify exact section designations, current role/permission matrix, responsible officers, maker-checker roles or escalation authority.",
+    "trigger_and_frequency": "Assembly question/notice submission; session calendar and cut-off triggers are not detailed in the reviewed profile.",
+    "inputs_and_outputs": "Inputs: MLA question/notice. Output: department reply after digital signing and compiled Assembly response. Exact data schema, attachments and return/rejection states are not published.",
+    "reported_metrics": [
+      {
+        "metric": "departments_onboarded",
+        "value": 56,
+        "unit": "departments",
+        "period_basis": "September 2026 NIC profile"
+      },
+      {
+        "metric": "online_replies",
+        "value": 100,
+        "unit": "percent",
+        "period_basis": "NIC says since 2016; underlying denominator not published"
+      },
+      {
+        "metric": "questions_processed",
+        "value": 140210,
+        "unit": "more than; across 49 sessions",
+        "period_basis": "not stated"
+      },
+      {
+        "metric": "estimated_savings",
+        "value": 50,
+        "unit": "INR lakh per year",
+        "period_basis": "NIC estimate; not independently audited"
+      }
+    ],
+    "current_volume_status": "current_period_and_current_backlog_not_obtained",
+    "current_workflow_verification": "not_verified_after_2026-09",
+    "responsible_role_matrix_status": "not_published_in_source",
+    "current_sop_status": "not_retrieved",
+    "system_configuration_status": "module_and_eUttar_vs_eVidhanSabha_identity_mapping_pending",
+    "candidate_status": "public_system_workflow_observation_only",
+    "verified_gap": false,
+    "automation_decision": "Do not build a new question/reply workflow. First reconcile eUttar with e-VidhanSabha, inspect current module configuration and authorised department-level routing. Only non-duplicative read-only quality/pendency summaries may be assessed later.",
+    "human_control_boundary": "The concerned department officer remains responsible for the reply content and the officer's authorised digital signature. AI must not approve, sign, submit, dispatch or determine Government/legislative positions.",
+    "data_and_security_boundary": "Actual questions, draft replies, Cabinet/legislative records and employee data must not be copied to the public research prototype. Use only public descriptions or authorised non-personal aggregates.",
+    "unresolved_questions": [
+      "Is eUttar the same product, module family or successor of e-VidhanSabha?",
+      "What are current session deadlines, department routing, maker-checker roles and return/escalation rules?",
+      "How are signed replies audited and corrections/corrigenda handled?",
+      "What is current per-session volume, backlog, return rate and on-time reply rate?",
+      "Which department/Secretariat unit is the system owner and current support operator?"
+    ],
+    "next_validation_actions": [
+      "Obtain an authorised current NIC/eUttar module and system-identity map.",
+      "Obtain current rules/SOP and role matrix from the competent owner.",
+      "Request aggregate-only session statistics for receipt, assignment, first reply, return, signature and submission timestamps.",
+      "Map eUttar and e-VidhanSabha before proposing any new software."
+    ],
+    "source_page_references": [
+      "NIC MP State Profile September 2026, printed pages 15–16 of 53",
+      "Sidhi district Government Websites page, last updated 20 May 2026"
+    ],
+    "current_volume": "unknown",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "person_data_stored": false
+  },
+  {
+    "process_observation_id": "PROC-STATE-EUTTAR-ASSURANCE-MODULES-2026-09",
+    "process_name": "Assembly assurances, attention motions and Zero Hour modules",
+    "scope_level": "statewide",
+    "scope_description": "Madhya Pradesh State Assembly / Government Secretariat; the NIC profile lists these as named eUttar modules.",
+    "system_observation_ids": [
+      "SYSOBS-MP-EUTTAR-2026-09"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-EUTTAR-IMPLEMENTED-2026-09"
+    ],
+    "process_domain": "legislative_assurances_and_notice_modules",
+    "workflow_summary": "NIC names Ashwasan (assurances), Dhyanakarshan and Zero Hour as eUttar milestones/modules. The public profile does not describe the case lifecycle, role ownership, tracking rules or current module usage. The observation records system scope only and must not be treated as a mapped step-by-step process.",
+    "documented_steps": [
+      "The NIC profile identifies Ashwasan, Dhyanakarshan and Zero Hour as eUttar milestones/modules.",
+      "The profile does not publish the detailed steps, record lifecycle or ownership for these modules."
+    ],
+    "sequence_completeness": "module_names_only; workflow_sequence_not_published",
+    "roles_as_published": [
+      "Government of Madhya Pradesh departments are identified as platform stakeholders"
+    ],
+    "roles_not_published": "Committee, department, Secretariat branch and approving roles are not specified in this profile.",
+    "trigger_and_frequency": "Not stated in source.",
+    "inputs_and_outputs": "Not stated in source beyond the module names.",
+    "reported_metrics": [],
+    "current_volume_status": "not_obtained",
+    "current_workflow_verification": "not_verified_after_2026-09",
+    "responsible_role_matrix_status": "not_published_in_source",
+    "current_sop_status": "not_retrieved",
+    "system_configuration_status": "not_verified",
+    "candidate_status": "public_system_workflow_observation_only",
+    "verified_gap": false,
+    "automation_decision": "No automation design until current eUttar/e-Vidhan module specifications and House Rules mapping are obtained. Do not infer a missing assurance tracker from absence of public technical detail.",
+    "human_control_boundary": "Legislative admissibility, Government positions, assurance commitments and compliance certification remain with competent human authorities.",
+    "data_and_security_boundary": "Do not ingest non-public legislative/departmental replies or confidential committee records into the public prototype.",
+    "unresolved_questions": [
+      "Are these three modules currently active and used by all relevant departments?",
+      "How are assurances assigned, due-dated, answered, monitored and closed?",
+      "Which parts are in eUttar/e-Vidhan versus a separate Committee/Secretariat process?"
+    ],
+    "next_validation_actions": [
+      "Obtain current module user guides and process maps from NIC/Secretariat.",
+      "Crosswalk assurance records to applicable Assembly Rules and Committee workflow.",
+      "Request aggregate, non-identifying module counts and due/closed/backlog metrics."
+    ],
+    "source_page_references": [
+      "NIC MP State Profile September 2026, printed page 15 of 53"
+    ],
+    "current_volume": "unknown",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "person_data_stored": false
+  },
+  {
+    "process_observation_id": "PROC-STATE-CS-MONIT-REPLY-2026-09",
+    "process_name": "Departmental CS-Monit reply and Chief Secretary Office monitoring",
+    "scope_level": "statewide",
+    "scope_description": "All 56 Madhya Pradesh administrative departments are reported as stakeholders, onboarded and using the Chief Secretary Office MIS.",
+    "system_observation_ids": [
+      "SYSOBS-MP-CS-OFFICE-MIS-2026-09",
+      "SYSOBS-MP-CM-DASHBOARD-2026-09"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-CS-OFFICE-MIS-IMPLEMENTED-2026-09",
+      "CLM-NIC-MP-CM-DASHBOARD-WORKFLOWS-2026-09"
+    ],
+    "process_domain": "executive_monitoring_and_departmental_reply",
+    "workflow_summary": "The profile reports that CS-Monit replies are sent to the Chief Secretary Office and that the CS Office MIS supports collection, compilation, submission and monitoring of departmental replies. The precise trigger, case assignment, review, due-date and closure sequence is not published.",
+    "documented_steps": [
+      "All 56 administrative departments are reported as onboarded and using the CS Office MIS.",
+      "Departmental CS-Monit replies are sent to the Chief Secretary Office.",
+      "The system is described as supporting collection, compilation, submission and monitoring of replies."
+    ],
+    "sequence_completeness": "partial_published_workflow; task-level sequence not published",
+    "roles_as_published": [
+      "Administrative departments",
+      "Chief Secretary Office"
+    ],
+    "roles_not_published": "Specific nodal officers, branch/section roles, reviewer levels and escalation authority are not stated.",
+    "trigger_and_frequency": "CS-Monit monitoring item/reply; trigger and review cadence not stated.",
+    "inputs_and_outputs": "Input: departmental monitoring reply. Output: reply submitted to CS Office and monitored through MIS. Exact template, evidence attachments and closure state not published.",
+    "reported_metrics": [
+      {
+        "metric": "departments_onboarded_and_using",
+        "value": 56,
+        "unit": "departments",
+        "period_basis": "September 2026 NIC profile"
+      }
+    ],
+    "current_volume_status": "current_period_and_current_backlog_not_obtained",
+    "current_workflow_verification": "not_verified_after_2026-09",
+    "responsible_role_matrix_status": "not_published_in_source",
+    "current_sop_status": "not_retrieved",
+    "system_configuration_status": "CS-Monit_and_CM-Monit_product_relationship_not_verified",
+    "candidate_status": "public_system_workflow_observation_only",
+    "verified_gap": false,
+    "automation_decision": "Do not create a second monitoring/reply platform. First map CS Office MIS against CM Dashboard CM-Monit and confirm their product/module boundary. Later candidate work may be limited to authorised aggregate status quality, stale-item detection and source-linked reporting, only where the existing MIS does not already provide it.",
+    "human_control_boundary": "Department officers remain responsible for reply accuracy, approval and submission; CS Office retains its monitoring mandate. AI must not authorise, alter or submit official replies.",
+    "data_and_security_boundary": "No confidential monitoring notes, sensitive departmental submissions, employee identities or restricted CM/CS Office records in the public prototype.",
+    "unresolved_questions": [
+      "Is CS-Monit in CS Office MIS the same service as CM-Monit in the CM Dashboard?",
+      "What is the trigger/target SLA, escalation and closure state?",
+      "Which roles draft, verify and approve replies in each department?",
+      "Does the system expose aggregate status and ageing reports to authorised users?",
+      "Which records are confidential and what are retention rules?"
+    ],
+    "next_validation_actions": [
+      "Request current system catalogue and integration/identity map from NIC and CS Office.",
+      "Collect SOP, role matrix and approved templates for one department, without personal data.",
+      "Request non-personal aggregate counts of items received, assigned, replied, returned, overdue and closed.",
+      "Compare existing system reports before proposing any additional dashboard."
+    ],
+    "source_page_references": [
+      "NIC MP State Profile September 2026, printed page 16 of 53"
+    ],
+    "current_volume": "unknown",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "person_data_stored": false
+  },
+  {
+    "process_observation_id": "PROC-STATE-CS-MEETING-REQUEST-APPROVAL-2026-09",
+    "process_name": "Departmental meeting request and approval with Chief Secretary Office",
+    "scope_level": "statewide",
+    "scope_description": "Department-to-Chief Secretary Office meeting coordination, as described in the NIC profile.",
+    "system_observation_ids": [
+      "SYSOBS-MP-CS-OFFICE-MIS-2026-09",
+      "SYSOBS-MP-CM-DASHBOARD-2026-09"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-CS-OFFICE-MIS-IMPLEMENTED-2026-09",
+      "CLM-NIC-MP-CM-DASHBOARD-WORKFLOWS-2026-09"
+    ],
+    "process_domain": "executive_meeting_management",
+    "workflow_summary": "NIC reports that departmental meeting requests with the Chief Secretary and meeting approvals are online, and names a Meeting Management System. The source does not state who approves, the scheduling/availability rules, agenda/document handling, cancellations or post-meeting action tracking.",
+    "documented_steps": [
+      "Departments submit meeting requests online through the CS Office MIS.",
+      "Meeting approvals are reported as online.",
+      "The system includes a Meeting Management System milestone."
+    ],
+    "sequence_completeness": "partial_published_workflow; approver, scheduling and closure steps not published",
+    "roles_as_published": [
+      "Department requesting a meeting",
+      "Chief Secretary Office"
+    ],
+    "roles_not_published": "The exact approving designation, calendar operator, meeting convenor, note-taker and action owner roles are not stated.",
+    "trigger_and_frequency": "Departmental request for a meeting with the Chief Secretary; frequency and notice periods not stated.",
+    "inputs_and_outputs": "Input: online departmental meeting request. Output: online approval/meeting record. Agenda, schedule, attendance and action outputs not detailed in source.",
+    "reported_metrics": [
+      {
+        "metric": "CM meetings registered",
+        "value": 1306,
+        "unit": "registered total in CM Dashboard profile; not necessarily CS Office MIS meetings",
+        "period_basis": "not stated; do not merge with this system's usage"
+      }
+    ],
+    "current_volume_status": "not_obtained",
+    "current_workflow_verification": "not_verified_after_2026-09",
+    "responsible_role_matrix_status": "not_published_in_source",
+    "current_sop_status": "not_retrieved",
+    "system_configuration_status": "CS Office MIS versus CM Dashboard meeting module boundary unresolved",
+    "candidate_status": "public_system_workflow_observation_only",
+    "verified_gap": false,
+    "automation_decision": "Do not build a calendar/meeting request system. First establish overlap between CS Office Meeting Management System and CM Dashboard CM Timeline/Meeting workflow. Any future assistance should be limited to approved metadata, agenda completeness and action tracking where not already covered.",
+    "human_control_boundary": "Meeting approval, priority, attendance and official direction remain human decisions.",
+    "data_and_security_boundary": "Cabinet/CS meeting agendas, private minutes and restricted documents must not be copied into the public Observatory.",
+    "unresolved_questions": [
+      "Which system is the authoritative meeting calendar?",
+      "What is the approval authority and routing?",
+      "Are agenda papers, minutes and action items recorded in CS Office MIS, CM Dashboard or separate tools?",
+      "Can non-sensitive aggregate request-to-approval times be measured?"
+    ],
+    "next_validation_actions": [
+      "Obtain current Meeting Management System and CM Timeline module maps.",
+      "Request current meeting SOP/role and approval matrix.",
+      "Cross-check whether meeting action follow-up is already provided in either system.",
+      "Measure only authorised aggregate turnaround and cancellation/rework metrics."
+    ],
+    "source_page_references": [
+      "NIC MP State Profile September 2026, printed pages 15–16 of 53"
+    ],
+    "current_volume": "unknown",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "person_data_stored": false
+  },
+  {
+    "process_observation_id": "PROC-STATE-ECABINET-AGENDA-MEETING-2026-09",
+    "process_name": "Cabinet agenda/document sharing and meeting-day support",
+    "scope_level": "statewide",
+    "scope_description": "Madhya Pradesh State Secretariat / Mantralaya Cabinet process.",
+    "system_observation_ids": [
+      "SYSOBS-MP-ECABINET-2026-09",
+      "SYSOBS-MP-CS-OFFICE-MIS-2026-09"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+      "SRC-MP-ECABINET-PUBLIC-PORTAL-2026"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-ECABINET-IMPLEMENTED-2026-01",
+      "CLM-MP-ECABINET-PUBLIC-PORTAL-DESCRIPTION-2026-12"
+    ],
+    "process_domain": "cabinet_meeting_administration",
+    "workflow_summary": "NIC reports digital sharing of Cabinet agendas and related documents and tablet-based participation by Ministers, with e-Cabinet Portal, CS Office Portal, Meeting Day Management System and Waiting Lounge Information System. The published sources do not disclose the full note initiation, vetting, approval, agenda finalisation, decision recording, authentication, archival or retention chain.",
+    "documented_steps": [
+      "Cabinet agendas and related documents are shared digitally through the eCabinet system.",
+      "Council of Ministers attend Cabinet meetings at the State Secretariat using dedicated tablets, as reported by NIC.",
+      "The profile names four system components: e-Cabinet Portal, CS Office Portal, Meeting Day Management System and Waiting Lounge Information System.",
+      "The official public landing page self-describes AI, integrated video-conferencing and paperless features; actual model/functionality is not independently verified."
+    ],
+    "sequence_completeness": "component_and_capability_description_only; end_to_end decision workflow not published",
+    "roles_as_published": [
+      "Council of Ministers",
+      "Chief Secretary Office is the public support contact"
+    ],
+    "roles_not_published": "Cabinet Secretariat branch roles, note sponsors, interdepartmental vetting roles, record custodian and final authorisation roles are not detailed in public source.",
+    "trigger_and_frequency": "Cabinet meeting cycle; calendar frequency and cut-off rules not stated.",
+    "inputs_and_outputs": "Input: Cabinet agenda and related documents. Output: digital meeting support and Cabinet meeting process. Exact decision/record artefacts and archive lifecycle not published.",
+    "reported_metrics": [
+      {
+        "metric": "named_components",
+        "value": 4,
+        "unit": "components",
+        "period_basis": "September 2026 NIC profile"
+      }
+    ],
+    "current_volume_status": "not_obtained",
+    "current_workflow_verification": "not_verified_after_2026-09",
+    "responsible_role_matrix_status": "not_published_in_source",
+    "current_sop_status": "not_retrieved",
+    "system_configuration_status": "relationship_to_CS_Office_Cabinet_Decisions_Archival_module_not_verified",
+    "candidate_status": "public_system_workflow_observation_only",
+    "verified_gap": false,
+    "automation_decision": "No duplicate Cabinet agenda, note or decision system and no public AI analysis of Cabinet papers. First obtain authorised security classification, current module map, approved AI boundaries and CS Office/Cabinet Secretariat ownership. Only non-sensitive metadata and approved checklists may be considered after owner validation.",
+    "human_control_boundary": "Cabinet deliberation, policy choice, approval, decision recording and official authentication remain human/competent-authority responsibilities. AI must not decide, vote, approve, sign or dispatch Cabinet decisions.",
+    "data_and_security_boundary": "Cabinet agenda papers and deliberations may be restricted/confidential. No Cabinet document, credential or real meeting material is stored or processed in this public research prototype.",
+    "unresolved_questions": [
+      "How does eCabinet integrate with CS Office MIS Cabinet Decisions Archival System?",
+      "Which steps are human approval gates and who is competent authority?",
+      "What security classification, encryption, access logging, retention and disaster recovery are applied?",
+      "Does the AI-enabled public description correspond to a live feature, and what is the authorised data boundary?"
+    ],
+    "next_validation_actions": [
+      "Obtain written owner/NIC system map and current eCabinet user/process manual through an authorised channel.",
+      "Map Cabinet Secretariat, CS Office and other institutional responsibilities without inferring legal parentage.",
+      "Obtain security, audit, data-retention and AI feature documentation; no real Cabinet data.",
+      "Review current public portal privacy/policy and technical statements before any AI capability assessment."
+    ],
+    "source_page_references": [
+      "NIC MP State Profile September 2026, printed page 16 of 53",
+      "Official eCabinet public landing page, accessed 24 December 2026"
+    ],
+    "current_volume": "unknown",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "person_data_stored": false
+  },
+  {
+    "process_observation_id": "PROC-STATE-CM-DASHBOARD-WORKFLOW-PORTFOLIO-2026-09",
+    "process_name": "CM Office workflow portfolio: monitoring, cases, meetings and official correspondence",
+    "scope_level": "statewide",
+    "scope_description": "Office of the Chief Minister and related departmental workflow surfaces named in the NIC profile.",
+    "system_observation_ids": [
+      "SYSOBS-MP-CM-DASHBOARD-2026-09",
+      "SYSOBS-MP-CS-OFFICE-MIS-2026-09"
+    ],
+    "source_ids": [
+      "SRC-NIC-MP-STATE-PROFILE-SEPT-2026"
+    ],
+    "claim_ids": [
+      "CLM-NIC-MP-CM-DASHBOARD-WORKFLOWS-2026-09"
+    ],
+    "process_domain": "chief_minister_office_coordination_and_monitoring",
+    "workflow_summary": "The NIC profile lists multiple CM Office workflow domains but does not publish individual process steps. This observation is a portfolio inventory only; it is not six confirmed gaps or proof that separate applications are required.",
+    "documented_steps": [
+      "The profile names CM Relief Fund, CM Ghoshna, CM-Monit, Meeting/CM Timeline, CM file movement, Document Management, CM Visit and letters to Government of India/departments as workflow areas.",
+      "It reports interactive, at-a-glance and real-time reports and more than 44 Power BI reports.",
+      "Detailed triggers, input/output schemas, approval paths and system-to-system boundaries are not published in the profile."
+    ],
+    "sequence_completeness": "workflow_portfolio_names_only; individual process sequences not published",
+    "roles_as_published": [
+      "Office of the Chief Minister",
+      "Government departments are referenced as correspondence/meeting counterparties"
+    ],
+    "roles_not_published": "Individual case owners, approving authorities, departmental nodal roles, data custodians and escalation authorities are not mapped.",
+    "trigger_and_frequency": "Different triggers across listed workflows; not described in the reviewed profile.",
+    "inputs_and_outputs": "Named workflow areas include monitoring cases, relief fund, announcements, meetings, file movement, documents, visits and letters. Detailed data/record schemas not published.",
+    "reported_metrics": [
+      {
+        "metric": "power_bi_reports",
+        "value": 44,
+        "unit": "more than 44 reports",
+        "period_basis": "September 2026 NIC profile"
+      },
+      {
+        "metric": "cm_monit_cases_registered",
+        "value": 259526,
+        "unit": "registered cases",
+        "period_basis": "not stated"
+      },
+      {
+        "metric": "cm_relief_fund_cases_registered",
+        "value": 309216,
+        "unit": "registered cases",
+        "period_basis": "not stated"
+      },
+      {
+        "metric": "cm_meetings_registered",
+        "value": 1306,
+        "unit": "meetings",
+        "period_basis": "not stated"
+      },
+      {
+        "metric": "cm_presentations_registered",
+        "value": 343,
+        "unit": "presentations",
+        "period_basis": "not stated"
+      },
+      {
+        "metric": "cm_letters_to_goi",
+        "value": 1147,
+        "unit": "letters",
+        "period_basis": "not stated"
+      }
+    ],
+    "current_volume_status": "current_period_not_obtained; profile_metrics_have_unspecified_period",
+    "current_workflow_verification": "not_verified_after_2026-09",
+    "responsible_role_matrix_status": "not_published_in_source",
+    "current_sop_status": "not_retrieved",
+    "system_configuration_status": "CM_Dashboard_CM-Monit_and_CS_Office_CS-Monit_relationship_not_verified",
+    "candidate_status": "public_system_workflow_observation_only",
+    "verified_gap": false,
+    "automation_decision": "Do not treat the NIC workflow list as missing capabilities. First map existing reports, source datasets, refresh schedules and CS Office MIS overlap. Only after this baseline may a specific data-quality, stale-source or interoperability problem be evaluated.",
+    "human_control_boundary": "CM/CS monitoring priorities, relief-fund sanction, policy decisions, official directions and approvals remain with competent authorities. AI must not allocate benefits, sanction funds or determine official outcomes.",
+    "data_and_security_boundary": "No restricted CM Office case records, citizen/personal data, confidential correspondence or case-level data in the public Observatory; only published aggregate statements are represented.",
+    "unresolved_questions": [
+      "Which listed functions are separate application modules versus dashboard views?",
+      "What is the relationship between CS-Monit and CM-Monit?",
+      "What are the data owners, refresh cadence and quality definitions for each report?",
+      "Do current systems support ageing, source traceability, correction history and exception handling?"
+    ],
+    "next_validation_actions": [
+      "Obtain an authorised inventory of CM Dashboard reports/modules and current refresh/data lineage.",
+      "Obtain the CS Office MIS to CM Dashboard integration map and system-of-record boundaries.",
+      "Select one non-sensitive aggregate report for data-quality and freshness assessment only after owner approval.",
+      "Do not infer savings or backlog from unspecified-period registration totals."
+    ],
+    "source_page_references": [
+      "NIC MP State Profile September 2026, printed page 15 of 53"
+    ],
+    "current_volume": "unknown",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-24",
+    "person_data_stored": false
+  }
+]

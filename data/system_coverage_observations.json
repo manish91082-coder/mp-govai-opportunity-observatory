@@ -193,5 +193,133 @@
     "current_dec_2026_status": "not_verified",
     "indore_office_specific_active_users": null,
     "notes": "NIC July 2025 State Profile p.41. Implemented e-Vidhan workflow reported; period of totals not stated. 54 departments onboarded in July 2025 is not current Dec 2026 active usage or proof of PA Department module usage."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-MP-EUTTAR-NIC-2026-09",
+    "system_name": "eUttar — Vidhan Sabha Questions Reply Management System",
+    "system_category": "statewide_legislative_question_and_departmental_reply_workflow",
+    "scope": "Madhya Pradesh statewide; NIC September 2026 profile",
+    "snapshot_date": "2026-09-01",
+    "snapshot_date_precision": "publication_month_only; source does not specify metric-period basis",
+    "metric_values": [
+      {
+        "metric": "Administrative departments onboarded",
+        "value": 56,
+        "unit": "departments; NIC-reported"
+      },
+      {
+        "metric": "Online reply rate",
+        "value": 100,
+        "unit": "percent; since 2016 according to profile"
+      },
+      {
+        "metric": "Questions processed",
+        "value": 140210,
+        "unit": "more than this count across 49 Vidhan Sabha sessions; period basis not stated"
+      },
+      {
+        "metric": "Estimated annual savings",
+        "value": 50,
+        "unit": "INR lakh per year; NIC estimate, not independently audited"
+      }
+    ],
+    "statement_status": "official_nic_state_profile_september_2026",
+    "source_id": "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+    "claim_id": "CLM-NIC-MP-EUTTAR-IMPLEMENTED-2026-09",
+    "verification_grade": "V1_official_NIC_state_profile_not_live_audit",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "Preserve the publication-month date and unspecified metric periods. The 50 lakh figure is an estimated annual saving reported by NIC, not a measured Observatory baseline or independently audited result."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-MP-CS-OFFICE-MIS-NIC-2026-09",
+    "system_name": "Chief Secretary Office MIS",
+    "system_category": "chief_secretary_office_interdepartmental_monitoring_and_meeting_workflow",
+    "scope": "Madhya Pradesh statewide; NIC September 2026 profile",
+    "snapshot_date": "2026-09-01",
+    "snapshot_date_precision": "publication_month_only; source does not specify metric-period basis",
+    "metric_values": [
+      {
+        "metric": "Administrative departments onboarded",
+        "value": 56,
+        "unit": "departments; all departments reported onboarded and using portal"
+      }
+    ],
+    "statement_status": "official_nic_state_profile_september_2026",
+    "source_id": "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+    "claim_id": "CLM-NIC-MP-CS-OFFICE-MIS-IMPLEMENTED-2026-09",
+    "verification_grade": "V1_official_NIC_state_profile_not_live_audit",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "NIC-reported onboarding and usage; not independently audited and not proof of every individual officer's active usage or the December 2026 status."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-MP-ECABINET-NIC-2026-09",
+    "system_name": "Madhya Pradesh eCabinet",
+    "system_category": "cabinet_agenda_document_sharing_and_meeting_support",
+    "scope": "Mantralaya / State Secretariat, Bhopal; NIC September 2026 profile",
+    "snapshot_date": "2026-09-01",
+    "snapshot_date_precision": "publication_month_only; source does not specify metric-period basis",
+    "metric_values": [
+      {
+        "metric": "Named implementation components",
+        "value": 4,
+        "unit": "e-Cabinet Portal, CS Office Portal, Meeting Day Management System, Waiting Lounge Information System"
+      }
+    ],
+    "statement_status": "official_nic_state_profile_september_2026",
+    "source_id": "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+    "claim_id": "CLM-NIC-MP-ECABINET-IMPLEMENTED-2026-01",
+    "verification_grade": "V1_official_NIC_state_profile_not_live_audit",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "NIC reports implementation in January 2026. This observation is a dated project-status snapshot, not a current usage or security audit."
+  },
+  {
+    "observation_id": "SYS-COVERAGE-MP-CM-DASHBOARD-NIC-2026-09",
+    "system_name": "Chief Minister Office CM Dashboard",
+    "system_category": "chief_minister_office_project_scheme_monitoring_and_workflow_dashboard",
+    "scope": "Office of the Chief Minister and connected departmental workflow areas; NIC September 2026 profile",
+    "snapshot_date": "2026-09-01",
+    "snapshot_date_precision": "publication_month_only; source does not specify metric-period basis",
+    "metric_values": [
+      {
+        "metric": "Power BI reports",
+        "value": 44,
+        "unit": "more than 44 reports as reported by NIC"
+      },
+      {
+        "metric": "CM-Monit cases registered",
+        "value": 259526,
+        "unit": "reported registered total; period basis not stated"
+      },
+      {
+        "metric": "CM Relief Fund cases registered",
+        "value": 309216,
+        "unit": "reported registered total; period basis not stated"
+      },
+      {
+        "metric": "CM Meetings registered",
+        "value": 1306,
+        "unit": "reported registered total; period basis not stated"
+      },
+      {
+        "metric": "CM Presentations registered",
+        "value": 343,
+        "unit": "reported registered total; period basis not stated"
+      },
+      {
+        "metric": "Letters sent to Government of India",
+        "value": 1147,
+        "unit": "reported registered total; period basis not stated"
+      }
+    ],
+    "statement_status": "official_nic_state_profile_september_2026",
+    "source_id": "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+    "claim_id": "CLM-NIC-MP-CM-DASHBOARD-WORKFLOWS-2026-09",
+    "verification_grade": "V1_official_NIC_state_profile_not_live_audit",
+    "current_dec_2026_status": "not_verified",
+    "indore_office_specific_active_users": null,
+    "notes": "The source gives no underlying metric period. Values are source-reported registration totals and not current workload, active backlog, outcome or savings baselines."
   }
 ]
