@@ -2315,5 +2315,221 @@
     "effective_from": null,
     "relationship_status": "candidate_only_pending_primary_parentage_evidence",
     "notes": "Child is listed on a category page whose URL contains the organization ID. That category link appears under the named department heading on the IGOD statewide listing. The root profile was not directly retrieved; directory taxonomy only."
+  },
+  {
+    "relationship_id": "IGOD-REL-4556-DIRECTORATES-001",
+    "parent_entity_candidate_id": null,
+    "candidate_parent_entity_ids": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "parent_resolution_status": "unresolved_multiple_candidates",
+    "parent_igod_organization_id": "4556",
+    "parent_display_name": "Housing and Environment Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-DIRECTORATES-008",
+    "child_display_name": "Directorate of Town and Country Planning, Madhya Pradesh",
+    "child_category_code": "directorates",
+    "child_category_label": "Directorates / Commissionerates",
+    "child_igod_category_url": "https://igod.gov.in/organization/4556/E004/list_all",
+    "relationship_type": "directory_listed_under_unresolved_department_label",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-DIRECTORATES"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "parent_profile_url_derived": "https://igod.gov.in/organization/4556",
+    "parent_profile_page_directly_retrieved": false,
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "unresolved_parent_label_not_mapped_to_single_selector_candidate",
+    "notes": "The IGOD listing places this category under the combined Housing and Environment label. The selector inventory keeps Urban Development and Housing and Environment as separate candidates. No canonical parent is selected."
+  },
+  {
+    "relationship_id": "IGOD-REL-4556-BOARDS-001",
+    "parent_entity_candidate_id": null,
+    "candidate_parent_entity_ids": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "parent_resolution_status": "unresolved_multiple_candidates",
+    "parent_igod_organization_id": "4556",
+    "parent_display_name": "Housing and Environment Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-BOARDS-003",
+    "child_display_name": "Capital Project Administration, Bhopal, Madhya Pradesh",
+    "child_category_code": "boards",
+    "child_category_label": "Boards / Undertakings",
+    "child_igod_category_url": "https://igod.gov.in/organization/4556/E011/list_all",
+    "relationship_type": "directory_listed_under_unresolved_department_label",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-BOARDS"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "parent_profile_url_derived": "https://igod.gov.in/organization/4556",
+    "parent_profile_page_directly_retrieved": false,
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "unresolved_parent_label_not_mapped_to_single_selector_candidate",
+    "notes": "The IGOD listing places this category under the combined Housing and Environment label. The selector inventory keeps Urban Development and Housing and Environment as separate candidates. No canonical parent is selected."
+  },
+  {
+    "relationship_id": "IGOD-REL-4556-BOARDS-002",
+    "parent_entity_candidate_id": null,
+    "candidate_parent_entity_ids": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "parent_resolution_status": "unresolved_multiple_candidates",
+    "parent_igod_organization_id": "4556",
+    "parent_display_name": "Housing and Environment Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-BOARDS-008",
+    "child_display_name": "M.P. Housing and Infrastructure Development Board, Madhya Pradesh",
+    "child_category_code": "boards",
+    "child_category_label": "Boards / Undertakings",
+    "child_igod_category_url": "https://igod.gov.in/organization/4556/E011/list_all",
+    "relationship_type": "directory_listed_under_unresolved_department_label",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-BOARDS"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "parent_profile_url_derived": "https://igod.gov.in/organization/4556",
+    "parent_profile_page_directly_retrieved": false,
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "unresolved_parent_label_not_mapped_to_single_selector_candidate",
+    "notes": "The IGOD listing places this category under the combined Housing and Environment label. The selector inventory keeps Urban Development and Housing and Environment as separate candidates. No canonical parent is selected."
+  },
+  {
+    "relationship_id": "IGOD-REL-4556-BOARDS-003",
+    "parent_entity_candidate_id": null,
+    "candidate_parent_entity_ids": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "parent_resolution_status": "unresolved_multiple_candidates",
+    "parent_igod_organization_id": "4556",
+    "parent_display_name": "Housing and Environment Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-BOARDS-012",
+    "child_display_name": "Madhya Pradesh Pollution Control Board, Madhya Pradesh",
+    "child_category_code": "boards",
+    "child_category_label": "Boards / Undertakings",
+    "child_igod_category_url": "https://igod.gov.in/organization/4556/E011/list_all",
+    "relationship_type": "directory_listed_under_unresolved_department_label",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-BOARDS"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "parent_profile_url_derived": "https://igod.gov.in/organization/4556",
+    "parent_profile_page_directly_retrieved": false,
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "unresolved_parent_label_not_mapped_to_single_selector_candidate",
+    "notes": "The IGOD listing places this category under the combined Housing and Environment label. The selector inventory keeps Urban Development and Housing and Environment as separate candidates. No canonical parent is selected."
+  },
+  {
+    "relationship_id": "IGOD-REL-4556-STATUTORY-001",
+    "parent_entity_candidate_id": null,
+    "candidate_parent_entity_ids": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "parent_resolution_status": "unresolved_multiple_candidates",
+    "parent_igod_organization_id": "4556",
+    "parent_display_name": "Housing and Environment Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-STATUTORY-001",
+    "child_display_name": "Environmental Planning & Coordination Organisation (EPCO), Madhya Pradesh",
+    "child_category_code": "statutory",
+    "child_category_label": "Statutory / Autonomous Bodies",
+    "child_igod_category_url": "https://igod.gov.in/organization/4556/E051/list_all",
+    "relationship_type": "directory_listed_under_unresolved_department_label",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-STATUTORY"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "parent_profile_url_derived": "https://igod.gov.in/organization/4556",
+    "parent_profile_page_directly_retrieved": false,
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "unresolved_parent_label_not_mapped_to_single_selector_candidate",
+    "notes": "The IGOD listing places this category under the combined Housing and Environment label. The selector inventory keeps Urban Development and Housing and Environment as separate candidates. No canonical parent is selected."
+  },
+  {
+    "relationship_id": "IGOD-REL-4556-OTHERS-001",
+    "parent_entity_candidate_id": null,
+    "candidate_parent_entity_ids": [
+      "MP-DEPT-URBAN_HOUSING",
+      "MP-DEPT-ENVIRONMENT"
+    ],
+    "parent_resolution_status": "unresolved_multiple_candidates",
+    "parent_igod_organization_id": "4556",
+    "parent_display_name": "Housing and Environment Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-OTHERS-015",
+    "child_display_name": "Environment Surveillance Centre (M.P Pollution Control Board), Madhya Pradesh",
+    "child_category_code": "others",
+    "child_category_label": "Others",
+    "child_igod_category_url": "https://igod.gov.in/organization/4556/OTHR/list_all",
+    "relationship_type": "directory_listed_under_unresolved_department_label",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-IGOD-MP-OTHERS"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "parent_profile_url_derived": "https://igod.gov.in/organization/4556",
+    "parent_profile_page_directly_retrieved": false,
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "unresolved_parent_label_not_mapped_to_single_selector_candidate",
+    "notes": "The IGOD listing places this category under the combined Housing and Environment label. The selector inventory keeps Urban Development and Housing and Environment as separate candidates. No canonical parent is selected."
   }
 ]
