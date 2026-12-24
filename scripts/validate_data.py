@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","igod_department_profile_research_queue","igod_unmatched_department_heading_reconciliation","igod_department_detail_observations","igod_department_directory_relationships","igod_entity_crosswalk","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates","department_schedule_registry_crosswalk"]
+ARRAY_FILES=["tender_taxonomy","procurement_source_assessments","departments","entities","relationships","offices","workforce_aggregates","systems","vendors_public","processes","opportunities","solution_options","evidence_claims","tenders","tender_documents","scan_runs","changelog","sources","directory_observations","entity_crosswalk","organizational_observations","navigation_crosswalk","igod_directory_memberships","igod_department_profile_research_queue","igod_unmatched_department_heading_reconciliation","igod_department_detail_observations","igod_department_directory_relationships","igod_relationship_membership_reconciliation","igod_entity_crosswalk","district_directory_candidates","division_directory_candidates","geography_directory_observations","district_division_relationships","igod_category_observations","procurement_policy_changes","igod_duplicate_audit","administrative_unit_candidates","administrative_unit_data_quality_flags","digital_system_observations","statewide_process_observations","system_relationship_observations","administrative_unit_name_crosswalk","role_family_observations","process_surface_observations","process_role_responsibility_map","implementation_readiness_requirements","eoffice_product_suite_reference","opportunity_hypotheses","system_coverage_observations","statewide_policy_control_observations","administrative_structure_observations","historical_role_structure_observations","indore_current_revenue_tehsil_roster","indore_tehsil_gazette_jurisdiction_schedule","ministerial_portfolio_assignments","rules_schedule_amendments","office_schedule_history","office_identity_timeline","office_reorganisation_orders","statewide_legal_workflow_hypotheses","legal_function_allocation_matrix","department_workflow_hypotheses","msme_workflow_hypotheses","department_system_crosswalk","department_auditable_unit_candidates","department_schedule_registry_crosswalk"]
 ERRORS=[]
 def load(name):
     path=ROOT/"data"/f"{name}.json"
@@ -161,6 +161,28 @@ def main():
                 for flag in ("administrative_parentage_verified","legal_parentage_verified","ownership_verified","legal_personhood_verified"):
                     if item.get(flag) is not False: ERRORS.append(f"igod_department_directory_relationships[{i}]: IGOD directory placement cannot set {flag}")
                 if item.get("relationship_type")!="directory_listed_under_department" or item.get("relationship_scope")!="igod_directory_taxonomy_only": ERRORS.append(f"igod_department_directory_relationships[{i}]: invalid relationship scope")
+        elif name=="igod_relationship_membership_reconciliation":
+            relationships=load("igod_department_directory_relationships") or []
+            memberships=load("igod_directory_memberships") or []
+            known_relationships={x.get("relationship_id") for x in relationships}
+            known_memberships={x.get("membership_id") for x in memberships}
+            seen=set()
+            for i,item in enumerate(value):
+                require(item,["reconciliation_id","relationship_id","child_display_name","match_basis","resolution_status","legal_entity_identity_inferred","automatic_merge","notes"],f"igod_relationship_membership_reconciliation[{i}]")
+                rid=item.get("relationship_id")
+                if rid in seen: ERRORS.append(f"igod_relationship_membership_reconciliation[{i}]: duplicate relationship ID")
+                seen.add(rid)
+                if rid not in known_relationships: ERRORS.append(f"igod_relationship_membership_reconciliation[{i}]: relationship missing")
+                for key in ("linked_membership_id","candidate_membership_id"):
+                    ref=item.get(key)
+                    if ref is not None and ref not in known_memberships: ERRORS.append(f"igod_relationship_membership_reconciliation[{i}]: {key} does not exist")
+                if item.get("legal_entity_identity_inferred") is not False or item.get("automatic_merge") is not False: ERRORS.append(f"igod_relationship_membership_reconciliation[{i}]: name matching cannot infer legal identity or auto-merge")
+                status=item.get("resolution_status")
+                if status=="single_suffix_variant_candidate_pending_manual_review":
+                    if item.get("linked_membership_id") is not None or item.get("candidate_membership_id") is None: ERRORS.append(f"igod_relationship_membership_reconciliation[{i}]: suffix candidate must remain unlinked")
+                elif status=="no_safe_name_match_detail_only":
+                    if item.get("linked_membership_id") is not None or item.get("candidate_membership_id") is not None: ERRORS.append(f"igod_relationship_membership_reconciliation[{i}]: unmatched detail-only row cannot have membership link")
+            if seen != known_relationships: ERRORS.append("IGOD child membership reconciliation must cover all 75 directory relationship rows exactly once")
         elif name=="igod_entity_crosswalk":
             memberships=load("igod_directory_memberships") or []
             known_memberships={x.get("membership_id") for x in memberships}
