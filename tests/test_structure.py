@@ -84,6 +84,11 @@ class StructureTests(unittest.TestCase):
                 self.assertEqual(claim["verification_status"], "gazette_page_393_image_read_transport_serial6_deleted_pwd_serial10_railway_function_added_original_pdf_hash_pending")
                 self.assertFalse(source["pdf_bytes_retrieved"])
                 self.assertIn("Transport serial 6 content is not available", claim["scope_limit"])
+            elif number in {"279", "280", "317"}:
+                self.assertTrue(source["page_image_retrieved"])
+                self.assertEqual(claim["verification_status"], source["verification_status"])
+                self.assertFalse(source["pdf_bytes_retrieved"])
+                self.assertFalse(source["complete_document_extent_verified"])
             else:
                 self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
                 self.assertFalse(claim["pdf_bytes_retrieved"])
