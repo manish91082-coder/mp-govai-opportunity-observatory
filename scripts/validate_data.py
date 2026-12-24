@@ -139,7 +139,11 @@ def main():
                 require(item,["observation_id","parent_entity_candidate_id","parent_igod_organization_id","parent_display_name","detail_page_url","last_updated_displayed","retrieved_at","source_id","evidence_claim_id","category_counts","child_record_count","record_status","legal_parentage_verified"],f"igod_department_detail_observations[{i}]")
                 if item.get("observation_id") in seen: ERRORS.append(f"igod_department_detail_observations[{i}]: duplicate observation id")
                 seen.add(item.get("observation_id"))
-                if item.get("parent_entity_candidate_id") not in known_entities: ERRORS.append(f"igod_department_detail_observations[{i}]: parent candidate missing")
+                parent_id=item.get("parent_entity_candidate_id")
+                if parent_id is not None and parent_id not in known_entities: ERRORS.append(f"igod_department_detail_observations[{i}]: parent candidate missing")
+                if parent_id is None:
+                    options=item.get("candidate_selector_entity_ids",[])
+                    if item.get("parent_resolution_status")!="unresolved_multiple_candidates" or len(options)<2 or any(x not in known_entities for x in options): ERRORS.append(f"igod_department_detail_observations[{i}]: unresolved parent must retain at least two valid selector candidates")
                 if item.get("source_id") not in known_sources: ERRORS.append(f"igod_department_detail_observations[{i}]: source missing")
                 if item.get("evidence_claim_id") not in known_claims: ERRORS.append(f"igod_department_detail_observations[{i}]: claim missing")
                 if item.get("legal_parentage_verified") is not False: ERRORS.append(f"igod_department_detail_observations[{i}]: IGOD detail cannot verify legal parentage")
@@ -154,13 +158,18 @@ def main():
                 require(item,["relationship_id","parent_entity_candidate_id","parent_igod_organization_id","child_display_name","child_category_code","child_category_label","child_igod_category_url","relationship_type","evidence_source_ids","evidence_claim_ids","verification_status","relationship_scope","administrative_parentage_verified","legal_parentage_verified","ownership_verified","legal_personhood_verified","relationship_status"],f"igod_department_directory_relationships[{i}]")
                 if item.get("relationship_id") in seen: ERRORS.append(f"igod_department_directory_relationships[{i}]: duplicate relationship id")
                 seen.add(item.get("relationship_id"))
-                if item.get("parent_entity_candidate_id") not in known_entities: ERRORS.append(f"igod_department_directory_relationships[{i}]: parent candidate missing")
+                parent_id=item.get("parent_entity_candidate_id")
+                if parent_id is not None and parent_id not in known_entities: ERRORS.append(f"igod_department_directory_relationships[{i}]: parent candidate missing")
+                if parent_id is None:
+                    options=item.get("candidate_parent_entity_ids",[])
+                    if item.get("parent_resolution_status")!="unresolved_multiple_candidates" or len(options)<2 or any(x not in known_entities for x in options): ERRORS.append(f"igod_department_directory_relationships[{i}]: unresolved parent must retain at least two valid selector candidates")
                 if item.get("child_membership_id") is not None and item.get("child_membership_id") not in known_memberships: ERRORS.append(f"igod_department_directory_relationships[{i}]: child membership reference missing")
                 if any(x not in known_sources for x in item.get("evidence_source_ids",[])): ERRORS.append(f"igod_department_directory_relationships[{i}]: evidence source missing")
                 if any(x not in known_claims for x in item.get("evidence_claim_ids",[])): ERRORS.append(f"igod_department_directory_relationships[{i}]: evidence claim missing")
                 for flag in ("administrative_parentage_verified","legal_parentage_verified","ownership_verified","legal_personhood_verified"):
                     if item.get(flag) is not False: ERRORS.append(f"igod_department_directory_relationships[{i}]: IGOD directory placement cannot set {flag}")
-                if item.get("relationship_type")!="directory_listed_under_department" or item.get("relationship_scope")!="igod_directory_taxonomy_only": ERRORS.append(f"igod_department_directory_relationships[{i}]: invalid relationship scope")
+                if item.get("relationship_type") not in ("directory_listed_under_department","directory_listed_under_unresolved_department_label") or item.get("relationship_scope")!="igod_directory_taxonomy_only": ERRORS.append(f"igod_department_directory_relationships[{i}]: invalid relationship scope")
+                if parent_id is None and item.get("relationship_type")!="directory_listed_under_unresolved_department_label": ERRORS.append(f"igod_department_directory_relationships[{i}]: null parent must use unresolved-label relationship type")
         elif name=="igod_relationship_membership_reconciliation":
             relationships=load("igod_department_directory_relationships") or []
             memberships=load("igod_directory_memberships") or []
