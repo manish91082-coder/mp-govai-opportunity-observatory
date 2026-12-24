@@ -1906,6 +1906,6 @@
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-24",
-    "notes": "Official Government Press Gazette search interface. Keep manual-review-only. A visible search form is not a read API or unattended extraction permission. Individual original Gazette PDFs and checksums still require document-level retrieval and verification."
+    "notes": "Official Government Press Gazette search interface. Keep manual-review-only. A visible search form is not a read API or unattended extraction permission. Individual original Gazette PDFs and checksums still require document-level retrieval and verification. Official Terms of Use and Hyperlink Policy pages were inspected on 24 Dec 2026. Both pages display only 'information will be shared soon' and a last-updated date of 15 Nov 2018; no operative unattended-download/API permission terms were found in those pages. Keep manual-review-only pending written/published conditions."
   }
 ]

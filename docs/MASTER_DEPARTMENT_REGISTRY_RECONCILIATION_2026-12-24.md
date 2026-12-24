@@ -69,3 +69,10 @@ The 53 mapped selector labels point to 52 distinct Schedule-heading candidate id
 5. Only after the legal master is established, reconcile IGOD attached offices/directorates/boards/PSUs and other public institutions to legal parentage, ownership, reporting, audit grouping and geographic jurisdiction as separate edge types.
 
 **No procurement source was enabled, no Government request was sent, no current legal department total was asserted, and no directory label was promoted to a verified master solely from a search result.**
+
+
+### Official Gazette portal access-policy review — 24 December 2026
+
+The official Government Press [Terms of Use](https://govtpress.mp.gov.in/terms-of-use) and [Hyperlink Policy](https://govtpress.mp.gov.in/hyperlink-policy) pages were inspected. Both returned only the statement that information would be shared soon and displayed a last-updated date of 15 November 2018. No operative unattended-download, public API/export or bulk-access conditions were published on those reviewed pages.
+
+This does not establish that automated access is either permitted or prohibited. It means permission is **not established**. Keep the Gazette search portal registered but disabled/manual-review-only; use individual public document links with human review and seek written clarification before any unattended retrieval.

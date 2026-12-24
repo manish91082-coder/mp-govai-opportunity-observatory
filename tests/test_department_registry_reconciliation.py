@@ -71,6 +71,10 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         self.assertEqual(source["monitoring_mode"], "manual_review_only")
         self.assertFalse(claim["individual_gazette_pdf_retrieved"])
         self.assertFalse(claim["unattended_access_permission_established"])
+        self.assertEqual(claim["terms_page_url"], "https://govtpress.mp.gov.in/terms-of-use")
+        self.assertEqual(claim["hyperlink_policy_url"], "https://govtpress.mp.gov.in/hyperlink-policy")
+        self.assertFalse(claim["automated_access_permission_established"])
+        self.assertEqual(source["monitoring_mode"], "manual_review_only")
 
     def test_registry_master_count_remains_null(self):
         registry = load("registry_reconciliation")

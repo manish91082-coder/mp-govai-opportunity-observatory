@@ -732,3 +732,10 @@ Next: retrieve/checksum original Government Press PDFs, verify commencement, obt
 - No external request was sent, no procurement source enabled, no verified master entities added from directory evidence alone.
 
 Next: retrieve and checksum original Government Press Gazette PDFs starting with Nos.369 and 30; obtain the complete current consolidated Schedule; resolve Forest/Panchayat and GAD-Personnel using primary GAD records; continue subordinate institution crosswalk and procurement source-permission tracks in parallel.
+
+
+## Gazette portal terms review — 24 Dec 2026
+
+- Official Terms of Use and Hyperlink Policy pages inspected; both contain no substantive policy text and show last updated 15 Nov 2018.
+- No API/export or unattended-access permission is established by the pages.
+- Portal remains disabled/manual-review-only. This does not mean access is prohibited; permission status remains unknown.

@@ -507,3 +507,8 @@ Delivered:
 The legal master remains open because the complete consolidated Schedule, original Gazette PDFs/checksums and applicable commencement clauses are still pending. Keep the authoritative count null.
 
 Next dependency: use the official Gazette search portal to retrieve source documents; then reconcile the full current Schedule and GAD orders before any candidate is promoted. Continue IGOD subordinate institution reconciliation and tender-source permission research in parallel.
+
+
+## Official Gazette source-access gate — 24 December 2026
+
+The Government Press Terms of Use and Hyperlink Policy pages were reviewed; both are effectively placeholders last updated 15 Nov 2018. They provide no operative unattended-download/API permission conditions. Continue individual human-reviewed public-document retrieval only; seek written/source-owner clarification before automated access.

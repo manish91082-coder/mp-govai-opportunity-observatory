@@ -1999,6 +1999,15 @@
     ],
     "individual_gazette_pdf_retrieved": false,
     "api_or_feed_established": false,
-    "unattended_access_permission_established": false
+    "unattended_access_permission_established": false,
+    "terms_and_hyperlink_policy_reviewed_at": "2026-12-24",
+    "terms_page_url": "https://govtpress.mp.gov.in/terms-of-use",
+    "terms_page_last_updated": "2018-11-15",
+    "terms_page_content_status": "page states information will be shared soon; no operative access terms were displayed in the reviewed page",
+    "hyperlink_policy_url": "https://govtpress.mp.gov.in/hyperlink-policy",
+    "hyperlink_policy_last_updated": "2018-11-15",
+    "hyperlink_policy_content_status": "page states information will be shared soon; no operative hyperlink policy terms were displayed in the reviewed page",
+    "automated_access_permission_established": false,
+    "access_decision": "manual_review_only_pending_specific_permission_or_published_conditions"
   }
 ]

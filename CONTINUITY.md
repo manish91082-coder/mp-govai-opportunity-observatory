@@ -1430,3 +1430,8 @@ A regression test verifies all six process IDs and their source/claim references
 3. Resolve Forest/Panchayat identity and GAD-Personnel unit status using primary GAD records; obtain the formal 2026 Cow Husbandry rename notification before changing legal names.
 4. In parallel, continue IGOD attached-office/directorate/board/PSU entity reconciliation, with legal parentage, ownership, reporting, audit grouping and jurisdiction stored as separate relationship types.
 5. Continue procurement source-owner permission research; MP Tenders, CPPP and GeM monitoring remain disabled until each source's permission and access gates pass.
+
+
+## Official Gazette portal access-policy review — 24 December 2026
+
+The Government Press Terms of Use and Hyperlink Policy pages were inspected. Both displayed only “information will be shared soon” and a last-updated date of 15 Nov 2018. No operative API, bulk-download or unattended-access conditions were available in those reviewed pages. This is not proof of permission or prohibition; access conditions remain unknown. The Gazette portal stays disabled/manual-review-only.

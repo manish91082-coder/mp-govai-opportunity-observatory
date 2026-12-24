@@ -502,3 +502,9 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Preserved Forest and Panchayat as unresolved in the reviewed amendment subset and GAD-Personnel as a possible functional unit.
 - Registered the official Government Press Gazette search interface with a page-level last-updated observation; source remains disabled/manual-review-only.
 - Added crosswalk JSON Schema and regression/data-validator controls. No current legal master department count is asserted.
+
+
+## Official Gazette source-access policy review — 24 December 2026
+- Inspected the official Terms of Use and Hyperlink Policy pages; both display only an “information will be shared soon” placeholder and a 15 Nov 2018 last-updated date.
+- Recorded the pages as evidence of an unresolved access-policy gap, not as proof that automation is allowed or prohibited.
+- Added regression assertions that the Gazette portal remains disabled/manual-review-only and no automated-access permission is inferred.
