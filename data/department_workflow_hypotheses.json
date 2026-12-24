@@ -608,7 +608,8 @@
     "prohibited_ai_actions": [
       "Declaring an assurance fulfilled or closed",
       "Changing the Government's answer/status",
-      "Signing or submitting a response to the Assembly"
+      "Signing or submitting a response to the Assembly",
+      "Approving the official assurance-completion status, changing the Government's response, or issuing/submitting any official response to the Assembly."
     ],
     "sensitivity_tier": "restricted_government_records",
     "security_and_privacy_requirements": [
