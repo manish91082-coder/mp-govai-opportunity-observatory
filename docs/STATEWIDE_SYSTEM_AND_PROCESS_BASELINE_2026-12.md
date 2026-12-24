@@ -130,3 +130,30 @@ Before any attendance solution is proposed, owners must identify each covered em
 ### Privacy and governance boundary
 
 The reviewed descriptions include precise location, photos and eye-blink/selfie features. The Observatory stores no employee face images, biometric templates, GPS trails, precise locations, attendance timestamps, personal identifiers or payroll data. Any later design would require owner-confirmed lawful basis, necessity/proportionality review, role and retention rules, auditability and a documented exception process.
+
+
+## System responsibility and record-authority crosswalk - 24 December 2026
+
+The structured first-pass matrix is stored in data/system_responsibility_observations.json and contains seven system rows. Every row separately records policy owner, administrative owner, process owner, application developer, implementation agency, hosting/operations, data controller and record authority. A named developer, implementer, portal domain or project context is not accepted as proof of legal policy ownership, data-controller status, production operator or authoritative record custodian.
+
+### MAP_IT to MPSEDC institutional transfer
+
+The official CPCT portal reproduces a Science and Technology Department clarification quoting order No. 10-1/2019/41-2 dated 08 Feb 2021: MAP_IT was dissolved and all assets, liabilities, projects, agreements, contracts, MOUs and mandates transferred to MPSEDC for continuance and execution. The original signed S&T order has not been retrieved. The eHRMS homepage (content last updated July 2022) retains a CoE MAP_IT footer, while the eHRMS Video Manual page credits CoE MPSEDC. Use the transfer notice to understand legacy institutional attribution, not to infer current product policy owner, host/operator or data controller.
+
+### Department Enquiry System
+
+The separately named portal at https://hrms.mp.gov.in/s_a_p/DE/Home/AboutUs describes a system for regular employees of GAD and other departments. Published capabilities include departmental enquiry registration, charges/status, hearings, witnesses/evidence, final decisions/orders and pending-case monitoring. Published role families are Nodal Officer, Disciplinary Officer, Delinquent Officer and Inquiry Officer. Its Department Admin page says one Ministry-level Department Admin per department can create Nodal Officers and view district-wise/case-ID reports. The portal credits CoE MPSEDC as designed/developed.
+
+This application is now a separate digital-system observation. It resides under the same public hrms.mp.gov.in domain as eHRMS, but no reviewed source proves it is an eHRMS module, shares a database/SSO or uses the same system-of-record. Current department coverage, active use, delegation, data controller, operator, audit, retention and legal-hold responsibilities remain unverified. Do not propose a separate disciplinary enquiry case-management system before this boundary is validated.
+
+### Social Justice Directorate eHRMS implementation snapshot
+
+The signed Directorate letter dated 03 Feb 2026 states that 640 officer/employee records were registered in eHRMS across 52 districts, and only one employee from Panna had uploaded an FY 2025-26 annual property declaration by that date. It repeats directions for all staff onboarding, leave data updates, 2026 leave applications, annual property declarations and FY 2025-26 ACR through eHRMS. It does not report total workforce strength, registered share, active users, leave transactions, ACR submission count or reasons for the reported property-return uptake. It is therefore a department-specific dated implementation snapshot, not a statewide adoption rate or verified workflow gap. Keep the one property-return upload separate from ACR.
+
+### Next validation gates
+
+- Retrieve original S&T transfer order and the GAD eHRMS direction dated 21 Nov 2024.
+- Validate the product/system boundary of eHRMS and Department Enquiry System, including product IDs, SSO, database/interface boundaries and separate case-record authority.
+- Obtain current department-wise workforce denominators and role-level process owners for eHRMS adoption, leave, annual property returns and ACR.
+- Distinguish developer, implementer, operator/host, policy owner, process owner and data controller for SARTHAK, MandiBoard Upasthiti, eMANDI, SPARROW and eOffice.
+- No new HRMS, disciplinary case, attendance, leave, APAR or payroll platform is approved; the no-duplicate gate remains in force.
