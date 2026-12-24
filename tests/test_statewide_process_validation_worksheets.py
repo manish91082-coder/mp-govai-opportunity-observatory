@@ -36,10 +36,10 @@ class StatewideProcessValidationWorksheetTests(unittest.TestCase):
         self.assertIn("zero process-owner confirmations", document.lower())
         self.assertIn("current volume unknown", document.lower())
 
-    def test_worksheet_preserves_all_six_system_overlap_gates(self):
+    def test_worksheet_preserves_all_nine_system_overlap_gates(self):
         relationships = load_json("system_relationship_observations.json")
         document = (DOCS / "STATEWIDE_PROCESS_VALIDATION_WORKSHEETS.md").read_text(encoding="utf-8")
-        self.assertEqual(len(relationships), 6)
+        self.assertEqual(len(relationships), 9)
         for row in relationships:
             self.assertIn(row["relationship_id"], document)
 
