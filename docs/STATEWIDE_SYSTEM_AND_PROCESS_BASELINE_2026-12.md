@@ -176,11 +176,11 @@ The public portal identifies GAD and other departments as its scope and publishe
 
 The public Nodal Officer roster retrieved 24 Dec 2026 contained 52 displayed rows: 40 appointment-awaited, 11 non-placeholder populated entries and one Test placeholder. It has no page-specific last-updated timestamp. This roster is not a current verified appointment list, a full legal department count, a live active-use audit or a non-compliance finding.
 
-### Twenty-point Rule 30A control baseline
+### Twenty-one-point CCA and Department Enquiry portal control baseline
 
 The dedicated dataset is data/department_enquiry_compliance_controls.json. It separates Rule 30A scope/applicability and designated portal per covered class; Department Admin/Nodal/Disciplinary Authority onboarding/delegation; case initiation, charge memo, notice service and proof under Rule 30; written defence/reply and Inquiry/Presenting Officer appointment; hearings, Rule 14(7) discretionary VC permission, witnesses and evidence; inquiry report, human disciplinary decision, final order and service; appeal/review, stage status and ageing; audit trail, retention/legal hold, role access/data governance; and current department/office coverage/end-to-end electronic completeness.
 
-All 20 individual controls remain not_verified and require owner confirmation. Public portal capability descriptions do not certify that all stages are electronic for all covered classes. The first decision is retain existing portal pending assessment; no replacement platform or AI adjudication is approved.
+All 21 individual controls remain not_verified and require owner confirmation. DE-CCA-21 separately captures the 30 Apr 2024 historical GAD portal instruction and its unresolved identity against the current hrms.mp.gov.in system. Public portal capability descriptions do not certify that all stages are electronic for all covered classes. The first decision is retain existing portal pending assessment; no replacement platform or AI adjudication is approved.
 
 ### Next evidence gates
 

@@ -41,7 +41,7 @@ The public Nodal Officer roster retrieved on 24 December 2026 displayed 52 depar
 11. What security, least-privilege access, separation of duties, audit logging, encryption, backup/DR, retention and legal-hold controls apply to disciplinary case records?
 12. Which aggregate measures may be shared without case or employee identifiers, such as covered departments/classes, active role counts, monthly case intake, stage-ageing bands, service-mode distribution, closures, appeals and end-to-end electronic-stage completeness?
 
-## 4. Twenty-point compliance control matrix
+## 4. Twenty-one-point compliance control matrix
 
 The canonical structured matrix is data/department_enquiry_compliance_controls.json. It contains 20 explicit controls covering:
 
@@ -59,7 +59,7 @@ The canonical structured matrix is data/department_enquiry_compliance_controls.j
 - case status and ageing
 - audit trail, retention, legal hold, role-based access and end-to-end electronic completeness
 
-All 20 controls remain verification_status=not_verified, owner_confirmation_required=true and duplicate_build_decision=retain_existing_portal_pending_assessment. Portal descriptions are capability evidence only; they do not certify complete Rule 30A compliance.
+All 21 controls remain verification_status=not_verified, owner_confirmation_required=true and duplicate_build_decision=retain_existing_portal_pending_assessment. Portal descriptions are capability evidence only; they do not certify complete Rule 30A compliance.
 
 ## 5. Privacy, records and human-authority boundaries
 
