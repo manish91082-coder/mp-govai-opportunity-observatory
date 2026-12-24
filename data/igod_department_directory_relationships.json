@@ -1,0 +1,118 @@
+[
+  {
+    "relationship_id": "IGOD-REL-PRD-BOARDS-001",
+    "parent_entity_candidate_id": "MP-DEPT-PANCHAYAT_RURAL",
+    "parent_igod_organization_id": "10113",
+    "parent_display_name": "Panchayat and Rural Development Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-BOARDS-015",
+    "child_display_name": "Madhya Pradesh Rural Road Development Authority, Madhya Pradesh",
+    "child_category_code": "boards",
+    "child_category_label": "Boards / Undertakings",
+    "child_igod_category_url": "https://igod.gov.in/organization/10113/E011/list",
+    "relationship_type": "directory_listed_under_department",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
+      "SRC-IGOD-MP-BOARDS"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-MP-PRD-DETAIL-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/organization/10113",
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "candidate_only_pending_primary_parentage_evidence",
+    "notes": "The PRD IGOD profile displays Boards / Undertakings (1); its linked child list names this entity. Do not infer statutory control or legal parentage."
+  },
+  {
+    "relationship_id": "IGOD-REL-PRD-SCHEMES-001",
+    "parent_entity_candidate_id": "MP-DEPT-PANCHAYAT_RURAL",
+    "parent_igod_organization_id": "10113",
+    "parent_display_name": "Panchayat and Rural Development Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-SCHEMES-013",
+    "child_display_name": "Madhya Pradesh Rajya Aajeevika Forum",
+    "child_category_code": "schemes",
+    "child_category_label": "Schemes / Programmes / Missions / Applications",
+    "child_igod_category_url": "https://igod.gov.in/organization/10113/SPMA/list",
+    "relationship_type": "directory_listed_under_department",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
+      "SRC-IGOD-MP-SCHEMES"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-MP-PRD-DETAIL-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/organization/10113",
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "candidate_only_pending_primary_parentage_evidence",
+    "notes": "The PRD IGOD profile displays Schemes / Programmes / Missions / Applications (2); its linked child list names this programme/portal entry. Do not treat category as legal form."
+  },
+  {
+    "relationship_id": "IGOD-REL-PRD-SCHEMES-002",
+    "parent_entity_candidate_id": "MP-DEPT-PANCHAYAT_RURAL",
+    "parent_igod_organization_id": "10113",
+    "parent_display_name": "Panchayat and Rural Development Department, Madhya Pradesh",
+    "child_membership_id": "IGOD-MP-SCHEMES-003",
+    "child_display_name": "Panchayat Darpan 2.0, Madhya Pradesh",
+    "child_category_code": "schemes",
+    "child_category_label": "Schemes / Programmes / Missions / Applications",
+    "child_igod_category_url": "https://igod.gov.in/organization/10113/SPMA/list",
+    "relationship_type": "directory_listed_under_department",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
+      "SRC-IGOD-MP-SCHEMES"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-MP-PRD-DETAIL-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/organization/10113",
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "candidate_only_pending_primary_parentage_evidence",
+    "notes": "The PRD IGOD profile displays Schemes / Programmes / Missions / Applications (2); its linked child list names this programme/portal entry. Do not treat category as legal form."
+  },
+  {
+    "relationship_id": "IGOD-REL-PRD-OTHERS-001",
+    "parent_entity_candidate_id": "MP-DEPT-PANCHAYAT_RURAL",
+    "parent_igod_organization_id": "10113",
+    "parent_display_name": "Panchayat and Rural Development Department, Madhya Pradesh",
+    "child_membership_id": null,
+    "child_display_name": "Swachh Bharat Mission (Gramin), Madhya Pradesh",
+    "child_category_code": "others",
+    "child_category_label": "Others",
+    "child_igod_category_url": "https://igod.gov.in/organization/10113/OTHR/list",
+    "relationship_type": "directory_listed_under_department",
+    "evidence_source_ids": [
+      "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
+      "SRC-IGOD-MP-OTHERS"
+    ],
+    "evidence_claim_ids": [
+      "CLM-IGOD-MP-PRD-DETAIL-20261224"
+    ],
+    "source_detail_page_url": "https://igod.gov.in/organization/10113",
+    "verification_status": "officially_reported",
+    "relationship_scope": "igod_directory_taxonomy_only",
+    "administrative_parentage_verified": false,
+    "legal_parentage_verified": false,
+    "ownership_verified": false,
+    "legal_personhood_verified": false,
+    "effective_from": null,
+    "relationship_status": "candidate_only_pending_primary_parentage_evidence",
+    "notes": "The PRD IGOD profile displays Others (1); its linked child list names this entry. This label was not in the first 30 captured global Others rows, so it is preserved here as a detail-page child only, not added to the global raw-membership count."
+  }
+]
