@@ -533,3 +533,10 @@ Next: obtain the remaining IGOD names through reliable public page results, then
 Delivered a 136-row strict crosswalk from raw IGOD directory memberships to the current 67-record entity candidate registry. Matching uses only normalized exact registered aliases, not fuzzy matching. Initial result: zero exact entity-name matches, one alias candidate (historical Principal Revenue Commissioner office), and 135 no-safe-name-match rows. Every row explicitly prohibits automatic merging or legal-form/parent inference. Schema, data-validator checks and tests added.
 
 Next: review the Revenue Commissioner/CLRM historical alias and continue manual primary-source classification of boards, statutory bodies, institutions, portals, offices and missions.
+
+
+## IGOD parent-to-child directory mapping pilot — 24 December 2026
+
+Delivered a manually reviewed PRD department profile (IGOD organization ID 10113) with three category totals and four named children across linked pages. Created separate department profile observation and directory relationship records. Three known category membership IDs are reused; one child, Swachh Bharat Mission (Gramin), remains a detail-page-only row because the global Others capture is incomplete. All four edges are explicitly directory-only and do not establish legal parentage, ownership, supervisory control or legal personhood.
+
+Next: find and review additional department profile URLs, create a coverage ledger, and repeat the same source-evidence pattern without inferring missing relationships.
