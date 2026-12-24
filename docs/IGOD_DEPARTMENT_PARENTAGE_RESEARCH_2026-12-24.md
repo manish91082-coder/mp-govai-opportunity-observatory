@@ -100,3 +100,21 @@ The root profile pages for these 14 IDs were not directly retrieved in this pass
 Two additional directory headings were deliberately not mapped into the 56-selector queue: Bio Diversity and Bio Technology Department (ID 799) and Housing and Environment Department (ID 4556). The current selector registry does not contain a single clear matching candidate for these composite/unmapped labels. They require a separate reconciliation record rather than a forced match.
 
 Statewide profile discovery status after this increment: **1 directly reviewed + 14 link-resolved = 15 profiles with IDs; 41 of 56 selector candidates remain not yet located.** No legal master status, ownership or parentage is inferred by profile discovery.
+
+
+## Two unmatched IGOD department headings — 24 December 2026
+
+The statewide IGOD department listing includes two additional headings that could not be safely assigned to one of the 56 e-Service selector candidates:
+
+| Heading | IGOD ID | Linked child rows | Mapping status |
+|---|---:|---:|---|
+| Bio Diversity and Bio Technology Department | 799 | 1 (Others) | No single selector candidate established |
+| Housing and Environment Department | 4556 | 6 across four categories | Two hypotheses only: Urban Development and Housing; Environment |
+
+The Housing and Environment profile's category pages list Directorate of Town and Country Planning; Capital Project Administration; MP Housing and Infrastructure Development Board; MP Pollution Control Board; EPCO; and Environment Surveillance Centre. These names are observed directory entries, not evidence of statutory parentage.
+
+The Bio Diversity and Bio Technology profile's Others list names M.P. Biotechnology Council.
+
+Both root profile pages were not directly retrieved in this pass. The IDs were resolved from linked category-list URLs under the headings on the statewide IGOD Departments page. No canonical selector mapping, legal successor relationship or automatic merge was created.
+
+Canonical record: `data/igod_unmatched_department_heading_reconciliation.json`. Regression tests require both unresolved rows and prohibit a canonical mapping until primary evidence is added.
