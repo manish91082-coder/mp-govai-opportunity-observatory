@@ -855,3 +855,11 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - e-Uparjan: six-stage public procurement chain documented; Aadhaar-linked/bank data excluded.
 - Safari booking: current citizen booking and 2026-27 rulebook surface; out-of-scope internal-workforce dependency only.
 - Added four sources/claims, candidate metadata enrichment, schema/test updates. No verified opportunities created.
+
+
+## e-Mandi process discovery — 24 Dec 2026
+
+- Four manual-derived process candidates created; all retain current deployment/use/volume/SOP/gap as unknown and remain unapproved.
+- eMandi owner-validation queue: one P1 draft, not sent, no contact made.
+- Draft template: `docs/EMANDI_SYSTEM_OWNER_VALIDATION_TEMPLATE.md`.
+- Added data schemas, validator controls and tests for no PII storage and no opportunity promotion.
