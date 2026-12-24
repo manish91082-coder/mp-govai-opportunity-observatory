@@ -1132,10 +1132,10 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x["personal_data_stored"] is False for x in rows))
         self.assertFalse(source["enabled"])
         self.assertEqual(claim["verification_status"], "official_cag_one_page_audit_unit_list_four_rows_extracted")
-        self.assertEqual(claim["pdf_issue_date_not_printed"], True)
+        self.assertIsNone(claim["pdf_issue_date"])
 
     def test_nic_march_and_july_2025_neva_evidhan_snapshots_are_not_conflated(self):
-        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-NIC-MP-NEVA-STATE-PROFILE-2025-03")
+        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-NIC-MP-STATE-PROFILE-MARCH-2025-NEVA")
         claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-NIC-MP-NEVA-IMPLEMENTATION-STATUS-AND-EVIDHAN-MOBILE-AUDIENCE-2025-03")
         system = next(x for x in load("digital_system_observations.json") if x["system_observation_id"] == "SYSOBS-EVIDHAN-SABHA-2025")
         march = next(x for x in system["historical_status_snapshots"] if x["snapshot"].startswith("March 2025"))
