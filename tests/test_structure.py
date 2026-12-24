@@ -1236,4 +1236,18 @@ class StructureTests(unittest.TestCase):
         self.assertNotIn("verification_status", result)
         self.assertEqual(result["classification_version"], "keyword-taxonomy-1.0")
 
+
+    def test_dashboard_opportunity_inventory_keeps_hypotheses_separate_from_confirmed_opportunities(self):
+        indore = load("opportunity_hypotheses.json")
+        department = load("department_workflow_hypotheses.json")
+        msme = load("msme_workflow_hypotheses.json")
+        statewide = load("statewide_legal_workflow_hypotheses.json")
+        process_rows = load("process_surface_observations.json")
+        self.assertEqual(len(indore) + len(department) + len(msme) + len(statewide), 18)
+        self.assertTrue(all(x.get("status") == "discovery_hypothesis_only" for group in (indore, department, msme, statewide) for x in group))
+        self.assertTrue(all(x.get("workflow_gap_confirmed") is False for group in (indore, department, msme, statewide) for x in group))
+        self.assertEqual(len(process_rows), 9)
+        self.assertTrue(all(x.get("candidate_status") == "research_candidate_only" for x in process_rows))
+        self.assertTrue(all(x.get("volume") == "unknown" for x in process_rows))
+
 if __name__=="__main__": unittest.main()

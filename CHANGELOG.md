@@ -1,3 +1,9 @@
+## 4.7 — 24 December 2026
+- Connected the Automation Opportunities view to all 18 existing discovery hypotheses across Indore, Parliamentary Affairs, MSME and statewide legal-workflow research.
+- Added entity/scope and research-state filters, evidence/source counts, existing-system overlap, candidate support, first validation actions, data needs, human controls and candidate KPIs.
+- Added a source-derived process observations table for nine documented process surfaces, with source links and explicit unknown-volume / research-candidate status.
+- Added a regression test ensuring hypotheses remain unverified and are not counted as confirmed gaps.
+
 ## 4.6 — 24 December 2026
 - Connected the controlled tender taxonomy to the frontend dataset loader.
 - Rebuilt Tender Intelligence view with issuer, technology category, lifecycle and full-text filters; added reset control, source-monitoring health and issuer/category/deadline columns.

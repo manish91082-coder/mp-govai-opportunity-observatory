@@ -177,7 +177,20 @@
         <div class="table-panel table-wrap"><table><thead><tr><th>Tender / reference</th><th>Issuing department / organisation</th><th>Technology category</th><th>Latest deadline</th><th>Lifecycle</th><th>Last verified</th><th>Official source</th></tr></thead><tbody id="tender-table"></tbody></table></div>
         <div class="notice">खाली सूची का अर्थ यह नहीं कि कोई टेंडर जारी नहीं हुआ। पहले source-specific access review, discovery, official status verification और data ingestion होना आवश्यक है। किसी टेंडर का प्रकाशन unsolicited proposal के निमंत्रण का प्रमाण नहीं है।</div>
       </section>
-      <section id="view-opportunities" class="view"><div class="section-head"><div><div class="eyebrow">PROCESS & AUTOMATION DISCOVERY</div><h3>Operational opportunities</h3><p>Process redesign, workflow, rules, RPA, analytics, ML, GenAI and agentic AI compared side by side.</p></div></div><div class="opportunity-grid" id="opportunity-list"></div></section>
+      <section id="view-opportunities" class="view">
+        <div class="section-head"><div><div class="eyebrow">PROCESS & AUTOMATION DISCOVERY</div><h3>Operational Back-Office Automation Explorer</h3><p>Department and entity workflow hypotheses, existing-system overlap, validation needs and human-control boundaries. Hypotheses are not confirmed gaps.</p></div></div>
+        <div class="grid-three" id="opportunity-summary"></div>
+        <div class="toolbar" style="margin:14px 0;flex-wrap:wrap">
+          <input id="opportunity-search" class="input" placeholder="प्रक्रिया, विभाग या hypothesis खोजें / Search process or department">
+          <select id="opportunity-entity" class="select"><option value="all">All departments / scopes</option></select>
+          <select id="opportunity-status" class="select"><option value="all">All research states</option></select>
+        </div>
+        <div class="opportunity-grid" id="opportunity-list"></div>
+        <article class="panel" style="margin-top:18px">
+          <div class="section-head"><div><h3>Source-derived process observations</h3><p>Documented process surfaces from public/historical material. These do not prove current local deployment, transaction volume or an automation gap.</p></div><span class="badge badge-pending">Research candidates only</span></div>
+          <div class="table-panel table-wrap"><table><thead><tr><th>Process / record</th><th>Domain</th><th>Workflow evidence</th><th>Roles / volume</th><th>Candidate status</th><th>Source</th></tr></thead><tbody id="process-evidence-table"></tbody></table></div>
+        </article>
+      </section>
       <section id="view-evidence" class="view"><div class="section-head"><div><div class="eyebrow">SOURCE TRACEABILITY</div><h3>Evidence centre</h3><p>Every material claim must map to an attributable source and review date.</p></div></div><div class="table-panel table-wrap"><table><thead><tr><th>Claim ID</th><th>Claim</th><th>Grade</th><th>Retrieved</th><th>Source</th></tr></thead><tbody id="evidence-table"></tbody></table></div></section>
       <section id="view-studio" class="view"><div class="section-head"><div><div class="eyebrow">EXECUTIVE DEMO & DPR STUDIO</div><h3>Concept Note / Mini-DPR Studio</h3><p>Source-linked draft generation will unlock after entity, process and opportunity records are verified.</p></div></div><div class="studio-box"><article class="panel"><h3>Draft generation gates</h3><ol class="steps"><li>Verified department/entity and mandate.</li><li>Current-state process and system inventory.</li><li>Evidence-backed gap and alternative options.</li><li>Security, legal and procurement route review.</li><li>Cost, KPI baseline and human approval points.</li><li>Source-linked draft with unknowns clearly marked.</li></ol><p id="studio-note" class="panel-sub"></p></article><div class="demo-box"><h3>Illustrative workflow narration</h3><p class="panel-sub">यह synthetic demonstration है, live government system नहीं।</p><div class="toolbar"><button id="voice-play" class="btn primary">▶ Demo सुनें</button><button id="voice-stop" class="btn">Stop</button></div><p id="voice-status" class="panel-sub" aria-live="polite"></p><h4 id="transcript-heading">डेमो ट्रांसक्रिप्ट</h4><div class="transcript" id="demo-transcript">Demo शुरू करने पर हिंदी या अंग्रेज़ी transcript यहाँ दिखेगा।</div></div></div></section>
     </div>

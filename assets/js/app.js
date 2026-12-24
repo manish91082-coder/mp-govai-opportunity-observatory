@@ -1,6 +1,6 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
-  const state = { tab: "overview", lang: "hi", query: "", tenderQuery: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all" };
+  const state = { tab: "overview", lang: "hi", query: "", tenderQuery: "", opportunityQuery: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -324,8 +324,128 @@
   }
 
   function renderOpportunities() {
-    const rows = arr("opportunities");
-    $("#opportunity-list").innerHTML = rows.length ? rows.map(x => `<article class="opportunity-card"><div class="opportunity-top"><span class="eyebrow">${esc(x.solution_class || "Solution class pending")}</span>${badge(x.verification_status)}</div><h3>${esc(x.title)}</h3><p>${esc(x.problem_statement)}</p><div class="meta-row"><span>${t("department")}: ${esc(x.entity_id)}</span><span>${t("evidenceGrade")}: ${esc(x.evidence_grade || "U")}</span></div></article>`).join("") : `<div class="empty-panel">${t("noRecords")}<br><small>${state.lang === "hi" ? "किसी अनुमान को सत्यापित अवसर के रूप में नहीं दिखाया जाएगा।" : "No hypothesis will be shown as a verified opportunity."}</small></div>`;
+    const entityRows = [...arr("departments"), ...arr("entities")];
+    const entityById = new Map(entityRows.map(x => [x.entity_id, x]));
+    const districts = new Map(arr("district_directory_candidates").map(x => [x.district_candidate_id, x]));
+    const hypotheses = [];
+
+    arr("opportunity_hypotheses").forEach(x => {
+      const district = districts.get(x.district_candidate_id);
+      hypotheses.push({
+        id: x.hypothesis_id, scopeKey: x.district_candidate_id || "indore",
+        scopeLabel: x.entity_scope || (district && (district.name_en || district.display_name)) || "Indore district candidate",
+        title: x.title, problem: x.problem_hypothesis, existing: x.current_system_capability,
+        candidateSupport: (x.solution_options || []).map(v => `${v.class || "Option"}: ${v.approach || ""}`),
+        firstTest: x.preferred_first_test, nextAction: x.notes || "",
+        human: x.human_control, dataNeeds: x.data_requirements || [], metrics: x.candidate_metrics || [],
+        evidenceIds: x.evidence_ids || [], sourceIds: x.source_ids || [], evidenceGrade: x.evidence_grade || "Not graded",
+        status: x.status || "discovery_hypothesis_only", gapConfirmed: x.workflow_gap_confirmed === true,
+        kind: "District process hypothesis"
+      });
+    });
+
+    arr("department_workflow_hypotheses").forEach(x => {
+      const entity = entityById.get(x.department_entity_id);
+      hypotheses.push({
+        id: x.hypothesis_id, scopeKey: x.department_entity_id || "unresolved",
+        scopeLabel: entity ? (entity.name_hi || entity.name) : x.department_entity_id || "Department unresolved",
+        title: x.candidate_workflow_title || x.official_function_en || x.hypothesis_id,
+        problem: x.official_function_en || x.evidence_scope || "",
+        existing: x.current_system_and_eoffice_capability || x.existing_process_workflow_state || "Not obtained",
+        candidateSupport: x.candidate_ai_support || [], firstTest: x.next_research_action || "",
+        nextAction: x.next_research_action || "", human: x.human_decision_requirements || "",
+        dataNeeds: x.data_requirements_for_validation || [], metrics: x.candidate_metrics || [],
+        evidenceIds: x.claim_ids || [], sourceIds: x.source_ids || [], evidenceGrade: x.evidence_grade || "Not graded",
+        status: x.status || "discovery_hypothesis_only", gapConfirmed: x.workflow_gap_confirmed === true,
+        kind: "Department function hypothesis"
+      });
+    });
+
+    arr("msme_workflow_hypotheses").forEach(x => {
+      const entity = entityById.get(x.department_entity_id);
+      hypotheses.push({
+        id: x.hypothesis_id, scopeKey: x.department_entity_id || "unresolved",
+        scopeLabel: entity ? (entity.name_hi || entity.name) : x.department_entity_id || "MSME Department",
+        title: x.candidate_workflow_title || x.official_function_en || x.hypothesis_id,
+        problem: x.official_function_en || x.evidence_scope || "",
+        existing: x.current_system_and_eoffice_capability || x.existing_process_workflow_state || "Not obtained",
+        candidateSupport: x.candidate_ai_support || [], firstTest: x.next_research_action || "",
+        nextAction: x.next_research_action || "", human: x.human_decision_requirements || "",
+        dataNeeds: x.data_requirements_for_validation || [], metrics: x.candidate_metrics || [],
+        evidenceIds: x.claim_ids || [], sourceIds: x.source_ids || [], evidenceGrade: x.evidence_grade || "Not graded",
+        status: x.status || "discovery_hypothesis_only", gapConfirmed: x.workflow_gap_confirmed === true,
+        kind: "Department function hypothesis"
+      });
+    });
+
+    arr("statewide_legal_workflow_hypotheses").forEach(x => {
+      const affected = (x.affected_department_ids || []).map(id => entityById.get(id)).filter(Boolean);
+      hypotheses.push({
+        id: x.hypothesis_id, scopeKey: "statewide",
+        scopeLabel: state.lang === "hi" ? `राज्यव्यापी · ${affected.length} department references` : `Statewide · ${affected.length} department references`,
+        title: x.title, problem: x.legal_trigger || "",
+        existing: x.current_process_workflow_state || "Not obtained",
+        candidateSupport: x.candidate_ai_support || [], firstTest: x.next_research_action || "",
+        nextAction: x.next_research_action || "", human: x.human_decision_requirements || "",
+        dataNeeds: x.data_requirements_for_validation || [], metrics: x.candidate_metrics || [],
+        evidenceIds: x.legal_basis_claim_ids || [], sourceIds: x.legal_basis_source_ids || [],
+        evidenceGrade: "Not graded", status: x.status || "discovery_hypothesis_only",
+        gapConfirmed: x.workflow_gap_confirmed === true, kind: "Cross-department legal workflow hypothesis"
+      });
+    });
+
+    const uniqueScopes = [...new Map(hypotheses.map(x => [x.scopeKey, x.scopeLabel])).entries()]
+      .sort((a,b) => a[1].localeCompare(b[1]));
+    $("#opportunity-entity").innerHTML = `<option value="all">${state.lang === "hi" ? "सभी विभाग / क्षेत्र" : "All departments / scopes"}</option>` +
+      uniqueScopes.map(([key,label]) => `<option value="${esc(key)}">${esc(label)}</option>`).join("");
+    if (state.opportunityEntity !== "all" && !uniqueScopes.some(([key]) => key === state.opportunityEntity)) state.opportunityEntity = "all";
+    $("#opportunity-entity").value = state.opportunityEntity;
+
+    const statuses = [...new Set(hypotheses.map(x => x.status))].sort();
+    $("#opportunity-status").innerHTML = `<option value="all">${state.lang === "hi" ? "सभी शोध अवस्थाएँ" : "All research states"}</option>` +
+      statuses.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+    if (state.opportunityStatus !== "all" && !statuses.includes(state.opportunityStatus)) state.opportunityStatus = "all";
+    $("#opportunity-status").value = state.opportunityStatus;
+
+    const query = state.opportunityQuery.toLowerCase().trim();
+    const visible = hypotheses.filter(x => {
+      const searchable = `${x.id} ${x.title} ${x.problem} ${x.scopeLabel} ${x.candidateSupport.join(" ")} ${x.sourceIds.join(" ")}`.toLowerCase();
+      return searchable.includes(query)
+        && (state.opportunityEntity === "all" || state.opportunityEntity === x.scopeKey)
+        && (state.opportunityStatus === "all" || state.opportunityStatus === x.status);
+    });
+
+    $("#opportunity-summary").innerHTML = [
+      metric(state.lang === "hi" ? "शोध परिकल्पनाएँ" : "Discovery hypotheses", hypotheses.length, state.lang === "hi" ? "सत्यापित gaps नहीं" : "Not verified gaps"),
+      metric(state.lang === "hi" ? "प्रक्रिया अवलोकन" : "Process observations", arr("process_surface_observations").length, state.lang === "hi" ? "ऐतिहासिक / public-source candidates" : "Historical / public-source candidates"),
+      metric(state.lang === "hi" ? "पुष्ट workflow gaps" : "Confirmed workflow gaps", hypotheses.filter(x => x.gapConfirmed).length, state.lang === "hi" ? "अधिकृत validation लंबित" : "Process-owner validation pending")
+    ].join("");
+
+    $("#opportunity-list").innerHTML = visible.length ? visible.map(x => `
+      <article class="opportunity-card">
+        <div class="opportunity-top"><span class="eyebrow">${esc(x.kind)} · ${esc(x.id)}</span>${badge(x.status)}</div>
+        <h3>${esc(x.title)}</h3>
+        <div class="muted">${esc(x.scopeLabel)} · ${state.lang === "hi" ? "साक्ष्य" : "Evidence"}: ${esc(x.evidenceGrade)} · ${state.lang === "hi" ? "gap पुष्टि" : "Gap confirmed"}: ${x.gapConfirmed ? "Yes" : "No"}</div>
+        <p>${esc(x.problem)}</p>
+        <details><summary>${state.lang === "hi" ? "मौजूदा सिस्टम एवं overlap" : "Existing systems and overlap"}</summary><p>${esc(x.existing || "Not obtained")}</p></details>
+        <details><summary>${state.lang === "hi" ? "संभावित automation सहायता (अभी hypothesis)" : "Candidate automation support (hypothesis only)"}</summary><ul>${x.candidateSupport.map(v => `<li>${esc(v)}</li>`).join("") || "<li>Not yet mapped</li>"}</ul></details>
+        <details><summary>${state.lang === "hi" ? "पहला validation कदम एवं आवश्यक डेटा" : "First validation step and required data"}</summary><p>${esc(x.firstTest || x.nextAction || "Research action not recorded")}</p><ul>${x.dataNeeds.slice(0,5).map(v => `<li>${esc(v)}</li>`).join("")}</ul></details>
+        <details><summary>${state.lang === "hi" ? "मानव नियंत्रण एवं मापदंड" : "Human controls and candidate metrics"}</summary><p>${esc(x.human || "Human authority details pending")}</p><ul>${x.metrics.slice(0,5).map(v => `<li>${esc(v)}</li>`).join("")}</ul></details>
+        <div class="meta-row"><span>${state.lang === "hi" ? "स्रोत" : "Sources"}: ${x.sourceIds.length}</span><span>${state.lang === "hi" ? "साक्ष्य दावे" : "Evidence claims"}: ${x.evidenceIds.length}</span><span>${state.lang === "hi" ? "स्थिति" : "State"}: ${x.gapConfirmed ? "Gap candidate" : "Not verified"}</span></div>
+      </article>`).join("") : `<div class="empty-panel">${t("noRecords")}</div>`;
+
+    const processRows = arr("process_surface_observations");
+    const sourceById = new Map(arr("sources").map(x => [x.source_id, x]));
+    $("#process-evidence-table").innerHTML = processRows.length ? processRows.map(x => {
+      const sourceId = (x.manual_source_ids || [])[0] || x.source_id;
+      const source = sourceById.get(sourceId);
+      return `<tr><td><strong>${esc(x.observed_process_topic)}</strong><div class="muted">${esc(x.process_observation_id)}</div></td>
+        <td>${esc(x.process_domain)}</td>
+        <td><details><summary>${state.lang === "hi" ? "कदम देखें" : "View documented steps"}</summary><p>${esc(x.workflow_steps)}</p></details></td>
+        <td>${esc(x.roles)}<div class="muted">${state.lang === "hi" ? "मात्रा" : "Volume"}: ${esc(x.volume || "unknown")}</div></td>
+        <td>${badge(x.candidate_status || "research_candidate_only")}</td>
+        <td>${source ? `<a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(sourceId)}</a>` : esc(sourceId)}</td></tr>`;
+    }).join("") : `<tr><td colspan="6" class="empty">${t("noRecords")}</td></tr>`;
   }
 
   function renderEvidence() {
@@ -382,5 +502,8 @@
   $("#tender-issuer").addEventListener("change", e => { state.tenderIssuer = e.target.value; renderTenders(); });
   $("#tender-category").addEventListener("change", e => { state.tenderCategory = e.target.value; renderTenders(); });
   $("#tender-reset").addEventListener("click", () => { state.tenderQuery = ""; state.tenderStatus = "all"; state.tenderIssuer = "all"; state.tenderCategory = "all"; $("#tender-search").value = ""; $("#tender-status").value = "all"; renderTenders(); });
+  $("#opportunity-search").addEventListener("input", e => { state.opportunityQuery = e.target.value; renderOpportunities(); });
+  $("#opportunity-entity").addEventListener("change", e => { state.opportunityEntity = e.target.value; renderOpportunities(); });
+  $("#opportunity-status").addEventListener("change", e => { state.opportunityStatus = e.target.value; renderOpportunities(); });
   window.GOVAI.ready.then(render);
 })();

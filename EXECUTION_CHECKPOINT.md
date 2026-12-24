@@ -486,3 +486,17 @@ Delivered:
 - Empty state explicitly states that no ingested records is not proof that no tender exists.
 
 No tender sources were enabled and no active tender records were fabricated. AI tender summarisation and scheduled source crawling remain future increments.
+
+
+## Operational automation explorer integration — 24 Dec 2026
+
+**Starting HEAD:** ac8e5670678766ae80d9694994d590729b521712  
+**Scope:** Connect existing public research hypotheses and process-source observations to the interactive dashboard without promoting them to verified gaps.
+
+Delivered:
+- Automation explorer combines 5 Indore hypotheses, 11 Parliamentary Affairs hypotheses, 1 MSME hypothesis and 1 statewide legal-workflow hypothesis (18 total).
+- Adds scope/entity and research-state filters, evidence/source counts, current-system overlap, candidate AI support, first research/validation action, required data, human decision controls and candidate metrics.
+- Adds a process observation table displaying 9 historical/public-source process surfaces, workflow descriptions, role families, unknown volumes, research-only status and source links.
+- Adds regression tests to enforce 18 discovery-only hypotheses, zero confirmed workflow gaps and nine research-only process observations.
+
+This view is an evidence inventory, not a claim that these workflows are currently deployed or that an operational gap has been confirmed. The canonical process dataset remains empty pending process-owner validation and normalised process records.

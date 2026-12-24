@@ -1141,3 +1141,8 @@ The next execution after the dual-engine product specification is a controlled t
 ## Tender dashboard integration — 24 December 2026
 
 The Tender Intelligence UI is now wired to the controlled 18-category taxonomy and supports search, issuer/entity, technology category and lifecycle filters. It displays source-monitoring health and explicitly identifies the difference between an empty dataset and an absence of tenders. Tender records remain empty; source monitoring remains disabled; no AI tender extraction is connected. See latest execution checkpoint and GitHub Actions run after commit.
+
+
+## Operational automation explorer integration — 24 December 2026
+
+The Automation Opportunities view now aggregates the 18 existing discovery hypotheses and nine source-derived process observations. It exposes scope/entity and research-state filters, current-system overlap, candidate AI support, first validation action, data requirements, human controls, metrics and source links. All 18 remain discovery_hypothesis_only and workflow_gap_confirmed=false; all nine process observations remain research_candidate_only with unknown volumes. The canonical processes/opportunities datasets remain empty pending normalised and process-owner-validated records. This is not a verified statewide opportunities catalogue.
