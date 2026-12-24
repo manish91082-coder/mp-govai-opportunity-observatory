@@ -6,16 +6,18 @@
     "selector_candidate_name_hi": "सामान्य प्रशासन विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10109",
+    "igod_profile_url": "https://igod.gov.in/organization/10109",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10109-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-HOME",
@@ -24,16 +26,18 @@
     "selector_candidate_name_hi": "गृह विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10049",
+    "igod_profile_url": "https://igod.gov.in/organization/10049",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10049-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-JAIL",
@@ -51,7 +55,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-FINANCE",
@@ -60,16 +65,18 @@
     "selector_candidate_name_hi": "वित्त विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "4512",
+    "igod_profile_url": "https://igod.gov.in/organization/4512",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-4512-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-COMMERCIAL_TAX",
@@ -78,16 +85,18 @@
     "selector_candidate_name_hi": "वाणिज्यिक कर विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10110",
+    "igod_profile_url": "https://igod.gov.in/organization/10110",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10110-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-REVENUE",
@@ -105,7 +114,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-TRANSPORT",
@@ -123,7 +133,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-SPORTS_YOUTH",
@@ -141,7 +152,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-FOREST",
@@ -150,16 +162,18 @@
     "selector_candidate_name_hi": "वन विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10114",
+    "igod_profile_url": "https://igod.gov.in/organization/10114",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10114-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-IPIP",
@@ -168,16 +182,18 @@
     "selector_candidate_name_hi": "उद्योग नीति एवं निवेश प्रोत्साहन विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10045",
+    "igod_profile_url": "https://igod.gov.in/organization/10045",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10045-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-MINERAL",
@@ -195,7 +211,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-ENERGY",
@@ -204,16 +221,18 @@
     "selector_candidate_name_hi": "ऊर्जा विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10046",
+    "igod_profile_url": "https://igod.gov.in/organization/10046",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10046-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-AGRICULTURE",
@@ -222,16 +241,18 @@
     "selector_candidate_name_hi": "किसान कल्याण तथा कृषि विकास विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "4511",
+    "igod_profile_url": "https://igod.gov.in/organization/4511",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-4511-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-COOPERATION",
@@ -249,7 +270,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-LABOUR",
@@ -258,16 +280,18 @@
     "selector_candidate_name_hi": "श्रम विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10052",
+    "igod_profile_url": "https://igod.gov.in/organization/10052",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10052-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-HEALTH_FAMILY",
@@ -285,7 +309,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-URBAN_HOUSING",
@@ -303,7 +328,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-PWD",
@@ -321,7 +347,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-SCHOOL_ED",
@@ -339,7 +366,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-LAW_LEGISLATIVE",
@@ -348,16 +376,18 @@
     "selector_candidate_name_hi": "विधि और विधायी कार्य विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "4558",
+    "igod_profile_url": "https://igod.gov.in/organization/4558",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-4558-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-PANCHAYAT_RURAL",
@@ -375,7 +405,8 @@
     "last_reviewed_at": "2026-12-24",
     "next_action": "extract remaining children only after verifying every page",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": true
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-PLANNING_STATS",
@@ -393,7 +424,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-PUBLIC_RELATIONS",
@@ -411,7 +443,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-TRIBAL_AFFAIRS",
@@ -429,7 +462,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-SOCIAL_JUSTICE",
@@ -447,7 +481,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-NARMADA_VALLEY",
@@ -465,7 +500,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-FOOD_CIVIL",
@@ -474,16 +510,18 @@
     "selector_candidate_name_hi": "खाद्य, नागरिक आपूर्ति एवं उपभोक्ता संरक्षण विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10048",
+    "igod_profile_url": "https://igod.gov.in/organization/10048",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10048-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-WATER_RESOURCES",
@@ -501,7 +539,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-TOURISM",
@@ -519,7 +558,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-PUBLIC_HEALTH_ENG",
@@ -537,7 +577,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-ANIMAL_HUSBANDRY",
@@ -546,16 +587,18 @@
     "selector_candidate_name_hi": "पशुपालन विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "4553",
+    "igod_profile_url": "https://igod.gov.in/organization/4553",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-4553-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-FISHERIES",
@@ -573,7 +616,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-HIGHER_ED",
@@ -582,16 +626,18 @@
     "selector_candidate_name_hi": "उच्च शिक्षा विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "4555",
+    "igod_profile_url": "https://igod.gov.in/organization/4555",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-4555-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-SCI_TECH",
@@ -609,7 +655,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-TECH_ED_SKILL",
@@ -627,7 +674,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-AVIATION",
@@ -645,7 +693,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-BGTRR",
@@ -663,7 +712,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-PARLIAMENTARY",
@@ -681,7 +731,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-WCD",
@@ -699,7 +750,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-COTTAGE_GRAMODYOG",
@@ -717,7 +769,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-BC_MINORITIES",
@@ -726,16 +779,18 @@
     "selector_candidate_name_hi": "पिछड़ा वर्ग एवं अल्पसंख्यक कल्याण विभाग",
     "source_inventory_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
     "igod_directory_source_id": "SRC-IGOD-MP-DEPARTMENTS",
-    "igod_profile_organization_id": null,
-    "igod_profile_url": null,
-    "profile_discovery_status": "not_yet_located",
-    "igod_name_match_status": "not_assessed",
-    "observation_id": null,
-    "evidence_claim_id": null,
-    "last_reviewed_at": null,
-    "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
+    "igod_profile_organization_id": "10112",
+    "igod_profile_url": "https://igod.gov.in/organization/10112",
+    "profile_discovery_status": "profile_id_resolved_from_category_links",
+    "igod_name_match_status": "exact_display_name_match",
+    "observation_id": "OBS-IGOD-DEPT-10112-CATEGORY-LINKS-20261224",
+    "evidence_claim_id": "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+    "last_reviewed_at": "2026-12-24",
+    "next_action": "directly review root profile and verify legal parentage/ownership against primary records",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false,
+    "profile_id_resolution_method": "organization ID extracted from category-list URLs linked beneath named department"
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-MEDICAL_ED",
@@ -753,7 +808,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-HORTICULTURE_FP",
@@ -771,7 +827,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-AYUSH",
@@ -789,7 +846,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-NEW_RENEWABLE",
@@ -807,7 +865,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-PUBLIC_SERVICE_MGMT",
@@ -825,7 +884,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-DENOTIFIED_NOMADIC",
@@ -843,7 +903,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-SC_WELFARE",
@@ -861,7 +922,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-OVERSEAS_INDIAN",
@@ -879,7 +941,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-MSME",
@@ -897,7 +960,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-ENVIRONMENT",
@@ -915,7 +979,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-ANAND",
@@ -933,7 +998,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-CULTURE",
@@ -951,7 +1017,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-RELIGIOUS_TRUSTS",
@@ -969,7 +1036,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-GAD_PERSONNEL",
@@ -987,7 +1055,8 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   },
   {
     "queue_id": "IGOD-PROFILE-QUEUE-MP-DEPT-PUBLIC_ASSETS",
@@ -1005,6 +1074,7 @@
     "last_reviewed_at": null,
     "next_action": "locate stable IGOD profile URL; compare exact displayed name; review linked category children",
     "nonexistence_inferred": false,
-    "legal_master_status": "not_established_by_igod_profile_discovery"
+    "legal_master_status": "not_established_by_igod_profile_discovery",
+    "profile_page_directly_retrieved": false
   }
 ]
