@@ -349,7 +349,11 @@ def main():
                 if item.get("status")!="discovery_hypothesis_only" or item.get("verification_status")!="not_verified": ERRORS.append("Parliamentary Affairs entries must remain discovery-only")
                 if item.get("baseline_status")!="not_obtained" or item.get("benefit_and_cost_status")!="not_calculated" or item.get("procurement_route")!="not_assessed": ERRORS.append("Do not calculate benefits/costs or procurement before baseline/verification")
                 if item.get("duplicate_check_required") is not True: ERRORS.append("Parliamentary Affairs hypothesis duplicate check required")
-                if item.get("source_ids")!=["SRC-GAD-ALLOCATION-20250619-157"] or item.get("claim_ids")!=["CLM-GAD-ALLOCATION-20250619-157-INDEX"]: ERRORS.append("Parliamentary Affairs hypotheses must link only to No.157 page-313 source/claim")
+                pa_required_sources={"SRC-GAD-ALLOCATION-20250619-157"}
+                pa_allowed_sources=pa_required_sources | {"SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07","SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16","SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02","SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE"}
+                pa_required_claims={"CLM-GAD-ALLOCATION-20250619-157-INDEX"}
+                pa_allowed_claims=pa_required_claims | {"CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07","CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16","CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023","CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"}
+                if not pa_required_sources.issubset(set(item.get("source_ids",[]))) or not set(item.get("source_ids",[])).issubset(pa_allowed_sources) or not pa_required_claims.issubset(set(item.get("claim_ids",[]))) or not set(item.get("claim_ids",[])).issubset(pa_allowed_claims): ERRORS.append("Parliamentary Affairs hypotheses must retain No.157 as primary evidence and use only approved supporting source/claim IDs")
                 forbidden=" ".join(item.get("prohibited_ai_actions",[])).lower()
                 if not any(k in forbidden for k in ["selecting","deciding","approving","issuing","political","cabinet","constitutional"]): ERRORS.append(f"department_workflow_hypotheses[{i}]: human decision prohibitions missing")
             if len(value)!=11 or {x.get("schedule_serial") for x in value}!={str(i) for i in range(1,12)}: ERRORS.append("Parliamentary Affairs workflow hypotheses must map exactly to the 11 visible No.157 policy subjects")
@@ -581,7 +585,8 @@ def main():
     lgd_sources=[x for x in (load("sources") or []) if x.get("source_id")=="SRC-LGD-MAIN"]
     if len(lgd_sources)!=1 or lgd_sources[0].get("enabled") is not False: ERRORS.append("LGD source must be registered and remain manual/disabled pending access review")
     systems=load("digital_system_observations") or []
-    if len(systems)!=2 or {x.get("system_name") for x in systems}!={"Indore GIS","eOffice (district resource catalogue)"}: ERRORS.append("expected Indore GIS and eOffice public resource observations")
+    required_system_observations={"SYSOBS-INDORE-GIS-2026","SYSOBS-INDORE-EOFFICE-RESOURCES-2026","SYSOBS-EVIDHAN-SABHA-2025"}
+    if not required_system_observations.issubset({x.get("system_observation_id") for x in systems}): ERRORS.append("expected Indore GIS, eOffice and e-VidhanSabha public system observations")
     eoffice_system=next((x for x in systems if x.get("system_name")=="eOffice (district resource catalogue)"),{})
     if eoffice_system.get("manual_review_status")!="historical_published_manual_content_reviewed" or eoffice_system.get("sensitive_examples_excluded") is not True: ERRORS.append("eOffice manuals must be marked historical and sensitive example values excluded")
     if any(x.get("employee_workflow_usage")!="not_verified" or x.get("department_integrations")!="not_verified" for x in systems): ERRORS.append("public descriptions cannot establish internal employee usage or integrations")
@@ -654,7 +659,8 @@ def main():
     if not any(x.get("observation_id")=="POL-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16" and x.get("implementation_status")=="secondary_report_only_planned_go_live_not_verified" for x in policy_controls): ERRORS.append("Indore local rollout report must remain secondary and unverified")
     if not any(x.get("observation_id")=="POL-MP-EOFFICE-DISTRICT-DIVISION-ORDER-2025-01-16" and x.get("implementation_status")=="content_not_retrieved" for x in policy_controls): ERRORS.append("Jan 16 GAD order must remain content-unread until original is obtained")
     coverage=load("system_coverage_observations") or []
-    if len(coverage)!=3: ERRORS.append("expected three statewide system coverage observations: eOffice, KMS and SPARROW")
+    required_coverage_observations={"SYS-COVERAGE-MP-EOFFICE-2026-02-23","SYS-COVERAGE-MP-KMS-2026-02-23","SYS-COVERAGE-MP-SPARROW-2026-02-23","SYS-COVERAGE-EVIDHAN-SABHA-NIC-2025-07"}
+    if not required_coverage_observations.issubset({x.get("observation_id") for x in coverage}): ERRORS.append("expected eOffice, KMS, SPARROW and e-VidhanSabha dated coverage observations")
     known_source_ids={x.get("source_id") for x in (load("sources") or [])}
     known_claim_ids={x.get("claim_id") for x in (load("evidence_claims") or [])}
     for i,item in enumerate(coverage):
