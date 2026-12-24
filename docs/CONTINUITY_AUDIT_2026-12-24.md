@@ -122,3 +122,13 @@ After the preceding addendum, the repo added:
 Latest main HEAD: `36ee489d28f670d3c0fb207b2d2c974ecd998109`. GitHub Actions Run #126 passed dataset validation, 124 automated tests and JavaScript syntax checks.
 
 No real tender record has been imported; the canonical tender dataset remains empty. The workflow has not yet been manually dispatched against an actual tender. MP Tenders, GeM and CPPP remain disabled for unattended monitoring. This is not yet a daily automated tender intelligence service.
+
+
+## 11. Latest verification — 24 December 2026
+
+- Latest main HEAD: `32eacb819452f7b5c73da98d7ab656cc203ef431`.
+- GitHub Actions Run #128: SUCCESS; validator, 124 automated tests and JavaScript syntax checks passed.
+- Manual cloud intake workflow is active and contract-tested, but it has not yet been manually dispatched with a real tender notice.
+- The tender dataset remains empty; there are no verified live tender entries.
+- All three procurement portals remain disabled for automated collection. Public search routes and publisher upload mechanisms are not equivalent to an approved automated read API.
+- No AI provider/backend, live daily tender crawler, verified hosted deployment or government integration is connected.

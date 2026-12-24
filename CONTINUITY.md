@@ -1211,3 +1211,20 @@ Further official research refined, but did not lift, the source-access restricti
 - Source assessments are updated in `data/procurement_source_assessments.json`; full findings in `docs/PROCUREMENT_SOURCE_ACCESS_AUDIT_2026-12-24.md`.
 
 Latest accepted code/workflow checkpoint before this documentation addendum: main HEAD `b145cee785c93c9175df30af0047768c1ef903fa`; Run #127 SUCCESS. Run #126 completed 124 automated tests including manual workflow security contract tests.
+
+
+## Latest canonical checkpoint — 24 December 2026, Run #128
+
+**HEAD:** `32eacb819452f7b5c73da98d7ab656cc203ef431`  
+**CI:** [Run #128 — SUCCESS](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions/runs/51562678367). Dataset validation, 124 automated tests and JavaScript syntax checks passed.
+
+- Product scope remains two intelligence engines (operational automation opportunities + department/entity-wise technology tender intelligence) with interactive AI workbench and Mini-DPR decision layer.
+- Tender classifier, 18 categories, tender UI filters and automation explorer are implemented.
+- Deterministic Mini-DPR composer is implemented; not AI-generated and not an approved DPR.
+- Manual CSV/JSON tender intake CLI and active read-only GitHub Actions workflow are implemented. Workflow reads only files under `intake/inbox/`, path-checks, and uploads candidate/review/summary artifacts for 7 days.
+- Workflow has not yet been manually dispatched using a real tender notice. Tender dataset remains empty; no record is claimed as live/verified.
+- Procurement source assessments were refined: MP Tenders organisation/classification search is CAPTCHA-gated; CPPP human public search is documented; CPPP XML module is publisher-side metadata upload, not a read API; CPPP's June 2025 newsletter reports GeM bid cross-listing as a dated signal.
+- MP Tenders, GeM and CPPP remain disabled for automated monitoring. robots and unattended access permission remain unverified/not established.
+- No AI provider/backend, daily tender crawler, government integration or verified live deployment.
+
+**Next execution:** run the manual workflow with a human-reviewed official public tender notice, inspect artifacts, then establish an authorised publication/review process. Continue source-owner/API/terms research before enabling any daily crawler. Keep Phase 1 entity registry reconciliation and the operational-process engine moving in parallel.

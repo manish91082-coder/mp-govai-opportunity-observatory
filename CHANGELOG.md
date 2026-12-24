@@ -1,3 +1,9 @@
+## 4.14 — 24 December 2026
+- Refreshed the canonical README, continuity and execution checkpoint to latest main HEAD and Run #128 SUCCESS.
+- Recorded that the read-only manual cloud intake workflow is active but has not yet been run against a real tender notice.
+- Recorded latest portal access distinction: MP Tenders CAPTCHA-gated search, CPPP public human search, CPPP publisher-side XML upload (not a read API), and dated GeM bid cross-listing.
+- Reconfirmed all procurement sources remain disabled for automated monitoring; no daily tender crawler or real tender dataset is claimed.
+
 ## 4.13 — 24 December 2026
 - Refined procurement access assessment using official MP Tenders organisation/classification pages, CPPP FAQ, CPPP XML upload guide and CPPP June 2025 newsletter.
 - Distinguished CPPP public human search from its publisher-side XML metadata upload process; no public read API inferred.

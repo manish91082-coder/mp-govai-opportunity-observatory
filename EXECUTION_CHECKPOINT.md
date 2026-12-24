@@ -597,3 +597,16 @@ Run the workflow using a human-reviewed, publicly viewed official notice placed 
 - CPPP June 2025 newsletter says GeM bids also appear on CPPP, a dated cross-source signal useful for deduplication, not an issuer or automated-access authorisation.
 - All procurement portals remain manual-review-only; robots and unattended access permission are not established.
 - Source assessments and access-audit document updated. No tender records created or crawler enabled.
+
+
+## Latest audited state — 24 Dec 2026 (Run #128)
+
+- Main HEAD: `32eacb819452f7b5c73da98d7ab656cc203ef431`.
+- CI Run #128: SUCCESS — data validator, 124 automated tests and JavaScript syntax checks passed.
+- The Manual Tender Candidate Intake workflow is active, read-only and path-confined to `intake/inbox/`; it produces seven-day workflow artifacts only.
+- The workflow has not yet been manually dispatched against a real public tender notice; `data/tenders.json` remains empty.
+- The latest source audit distinguishes MP Tenders CAPTCHA-gated search, CPPP public human search, CPPP publisher-side XML upload and the dated GeM-to-CPPP cross-listing statement. No approved automated read feed/API or robots permission has been established; all three portals remain disabled.
+- AI model/provider/RAG and live daily tender crawler are not implemented. Mini-DPR remains deterministic, source-linked and draft-only.
+
+### Next step
+Run the manual intake workflow with a genuinely public official tender notice after human inspection. Review candidate/review artifacts. Only a separate human-reviewed publication change may populate the canonical dataset. Continue source access permission research and full MP Government entity/process coverage.

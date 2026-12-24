@@ -424,3 +424,13 @@ Official interface research has distinguished:
 - CPPP's reported GeM bid cross-listing (June 2025) as a dated duplicate-detection signal, not evidence of universal MP use or API permission.
 
 No crawler is enabled. Next investigate a documented read-only official export/feed/API or written source-owner permission, and verify source-specific robots/terms. Preserve manual intake until then.
+
+
+## Latest source-access audit gate — 24 Dec 2026
+
+Run #128 passed after the procurement-source research update. The project must now avoid conflating three different capabilities:
+1. MP Tenders organisation/classification search forms: CAPTCHA-gated human search.
+2. CPPP public FAQ search: human search route; no unattended permission inferred.
+3. CPPP XML facility: authenticated publisher-side metadata upload, not a public read API.
+
+The CPPP June 2025 newsletter reports GeM bids are also surfaced on CPPP, which can support cross-source duplicate checking but is only a dated integration signal. Automated monitoring remains disabled for all three sources. Next execution is to run manual intake on a genuine notice and pursue documented source-owner read access/feed permission.
