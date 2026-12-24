@@ -138,3 +138,22 @@ Fourteen named directory entries contain portal, registry, online-service, digit
 State Scholarship Portal; Panchayat Darpan 2.0; e-Mandi Portal; Madhya Pradesh Farmer Registry; e-Uparjan; Safari Reservation Portal; Digital Repository of Acts and Rules; PARAKH; Citizen Engagement and Resolution Platform; Jal Samagra; Samagra Portal; e-Challan Payment; MP Public Prosecution Portal; and Chayan Portal.
 
 These are name-based leads only. Audience, internal workforce use, owner, current deployment and capabilities are not verified. Exact-name comparison against the current seven digital-system observations and eight coverage observations found no matches. This does not prove functional non-overlap. The candidates remain a dependency/anti-duplication inventory only and are not verified automation opportunities.
+
+
+## Official workflow evidence review — e-Mandi, e-Uparjan and Safari — 24 December 2026
+
+### e-Mandi: first P1 owner-validation candidate
+
+The current e-Anugya homepage displays Mandi, Divisional, Mandi Board, Trader, Exporter, Board Programmer and other login routes, as well as e-Mandi roles including entry-gate, auctioneer, weighman, Mandi Secretary and farmer. The NIC/Board Secretary User Manual documents employee and Secretary login training, employee registration/activation, RO/challan entry, verification/cancellation and trader-account operations. The manual includes an example date of 03-01-2019, so detailed process evidence is historical. Current active use, exact user entitlements, production health, data flows and system ownership remain unverified.
+
+**Decision:** e-Mandi becomes priority P1 for owner validation of internal staff workflows. No automation opportunity is approved. First validate the current Secretary/employee task inventory, current system modules, current SOP, user groups, authorised aggregate volumes, data classification and system owner. Do not access authenticated pages or credentials.
+
+### e-Uparjan: public procurement dependency
+
+The current official page describes six stages: farmer registration, slot booking, procurement at centres, transport, storage and payment to the farmer's registered Aadhaar-linked bank account. This is a significant existing public procurement platform. Internal employee role/use is not evidenced by this page. Keep it in the anti-duplication/dependency inventory and exclude farmer PII, Aadhaar and bank data from research ingestion.
+
+### Safari Reservation Portal: citizen-facing dependency
+
+The official Forest Department / MPOnline page displays citizen booking, permits/re-ticket and 2026-27 rulebook information. A Department Login link is present, but no authenticated workflow was inspected. Keep it outside the internal-workforce opportunity scope unless separately authorised employee-process evidence is obtained.
+
+The e-Mandi, e-Uparjan and Safari source/claim references are registered in `data/sources.json` and `data/evidence_claims.json`. The 14 digital-service candidate rows have been enriched without promoting any to a verified opportunity.
