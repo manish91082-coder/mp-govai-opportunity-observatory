@@ -129,14 +129,14 @@ Do not manufacture a statewide “AI readiness score” or savings percentage. A
 
 ## 8. Current implementation reality
 
-This charter defines the recovered target, not a claim that all features are already live. As verified on 24 December 2026:
-- A static Hindi-first dashboard and multiple research-specific panels exist.
-- Entity, Gazette, legal allocation, system crosswalk, process/hypothesis and evidence datasets exist.
-- Tender schema and tender UI view exist, but the canonical tender dataset is empty.
-- The opportunity catalogue contains hypotheses; the confirmed opportunities dataset is empty.
-- The Concept Note / Mini-DPR screen is a gated placeholder and illustrative narration, not a functioning AI proposal generator.
-- Source registry contains 103 records, all disabled pending source-specific review.
-- The current watcher performs conservative metadata/hash checks only; no AI extraction, tender lifecycle crawler or automatic verification is running.
-- No AI model/provider integration, live hosted dashboard or government integration is verified.
+This charter defines the recovered target, not a claim that all features are already live. Latest implementation state verified on 24 December 2026:
+- A static Hindi-first dashboard exists with Executive Overview, Entity Registry, Tender Intelligence, Automation Explorer, Evidence Centre and Concept Note / Mini-DPR Studio.
+- Entity, Gazette, legal allocation, system crosswalk, process/hypothesis and evidence datasets exist; statewide legal/entity reconciliation remains incomplete.
+- Tender engine has an 18-category bilingual taxonomy, deterministic offline candidate classifier, stricter tender schema and issuer/category/lifecycle filters.
+- Three procurement portal candidates are registered (MP Tenders, GeM and CPPP), but all remain disabled pending source-specific terms/access and issuer-applicability review. Tender records remain empty; daily tender fetching is not live.
+- Automation Explorer aggregates 18 discovery hypotheses and 9 source-derived process observations. All remain unverified/research-only; no confirmed workflow gap is recorded. Canonical processes/opportunities tables remain empty pending normalisation and process-owner validation.
+- Mini-DPR Studio has a deterministic, source-linked Concept Note / preliminary Mini-DPR composer for the 18 hypotheses, with Markdown export and browser print/save-to-PDF. It is not AI-generated.
+- Source registry contains 105 records. The source watcher performs conservative metadata/hash checks only; it is not a tender lifecycle crawler or AI extraction service.
+- No AI model/provider backend, RAG copilot, government system integration, authorised pilot or verified live hosted dashboard deployment is connected.
 
 These distinctions are mandatory in all future status reporting.
