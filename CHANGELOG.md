@@ -516,3 +516,10 @@ This changes the research baseline: state-level eOffice implementation is no lon
 - Recomputed IGOD audit: 136 raw memberships, 114 listed URLs across 114 normalized domains, 22 rows without listed URLs.
 - Explicitly retained partial coverage for IGOD Others (30/40) and Districts (25/55); no legal-entity totals inferred.
 - Added regression tests for refreshed directory/evidence/audit integrity and the zero-cost research stack guide.
+
+
+## IGOD strict crosswalk increment — 24 December 2026
+- Added a 136-row strict directory-to-entity candidate crosswalk.
+- Used normalized exact registered-alias matching only; no fuzzy matching or domain-based merging.
+- Found one historical-alias review candidate and retained 135 unresolved names.
+- Added JSON Schema, validator integrity checks, regression tests and a crosswalk methodology note.
