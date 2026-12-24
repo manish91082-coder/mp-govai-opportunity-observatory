@@ -1,3 +1,10 @@
+## 3.7 — 24 December 2026
+- Read Gazette No.30 page 59 image: Rule 2 and Schedule PHFW-to-PHME replacement.
+- Corrected earlier classification that treated No.30 and PHME merger reference as separate legal changes. They are now linked as one strongly correlated underlying GAD instrument.
+- Reconciled Gazette printed reference F-1-05-2020-एक (1), official PHME report citation F-1-5/2020/एक (1) dated 12 Feb 2024, and third-party circular index F 1-5/2020 dated 13 Feb 2024; precise normalization remains pending original signed PDF.
+- Added No.30 Schedule-delta observation, linked legacy PHFW and Medical Education labels to existing PHME canonical candidate, and added reference-correlation regression tests.
+- First deleted old entry transcription is low-confidence and left unnormalized; only page 59 observed. Full PDF/continuation/commencement/hash remain pending.
+
 ## 3.6 — 24 December 2026
 - Added 11 Parliamentary Affairs Schedule-to-workflow discovery hypotheses from Gazette No.157 page 313.
 - Added schema, validator, regression tests and dashboard table; preserved zero verified workflows / zero confirmed gaps.

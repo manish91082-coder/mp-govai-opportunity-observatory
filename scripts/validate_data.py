@@ -229,6 +229,17 @@ def main():
                 if item.get("source_id") not in source_ids or item.get("claim_id") not in claim_ids: ERRORS.append(f"rules_schedule_amendments[{i}]: unresolved source/claim linkage")
                 if item.get("gazette_number") != "369" and item.get("department_entity_id") not in entity_ids: ERRORS.append(f"rules_schedule_amendments[{i}]: department entity must exist")
                 if item.get("gazette_number") == "369" and item.get("department_entity_id") is not None: ERRORS.append("No.369 must remain a cross-department Schedule amendment, not a single department")
+                if item.get("gazette_number")=="30":
+                    if item.get("notification_number")!="F-1-05-2020-एक (1) (as transcribed from Gazette page 59; exact normalization pending)": ERRORS.append("No.30 printed GAD reference / transcription status mismatch")
+                    if item.get("department_entity_id")!="MP-DEPT-HEALTH_MEDICAL": ERRORS.append("No.30 must map the PHFW/Medical Education merger to the canonical PHME entity")
+                    if item.get("gazette_page_numbers_observed")!=[59]: ERRORS.append("No.30 image provenance must preserve Gazette page 59")
+                    if item.get("complete_document_extent_verified") is not False: ERRORS.append("No.30 complete notification extent must remain unverified")
+                    if item.get("legal_effective_from") is not None: ERRORS.append("No.30 effective date must remain null until commencement clause is verified")
+                    if item.get("same_underlying_instrument_as_phme_merger_reference_likely") is not True: ERRORS.append("No.30/PHME cross-reference reconciliation must be explicit")
+                    if item.get("no_separate_phme_merger_event_to_be_counted") is not True: ERRORS.append("No.30 and PHME merger reference must not be counted as two legal changes")
+                    parts=str(item.get("section_changes"))
+                    if "लोक स्वास्थ्य एवं परिवार कल्याण" not in parts or "लोक स्वास्थ्य एवं चिकित्सा शिक्षा" not in parts: ERRORS.append("No.30 PHFW-to-PHME Schedule replacement missing")
+                    if "normalization_status" not in parts: ERRORS.append("No.30 low-confidence deleted Rule 2/Schedule literal must remain unnormalized")
                 if item.get("gazette_number")=="239":
                     if item.get("notification_number")!="GAD-2-0003-2025-GAD-I-01(GAD)": ERRORS.append("No.239 notification reference mismatch")
                     if not item.get("complete_operative_text_visible_on_observed_page"): ERRORS.append("No.239 observed operative page should be marked complete")

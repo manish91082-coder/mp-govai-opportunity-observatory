@@ -24,19 +24,37 @@ class StructureTests(unittest.TestCase):
         self.assertFalse(obs["can_be_used_as_master_department_count"])
         self.assertIsNone(registry["authoritative_master_department_count"])
 
-    def test_february_2024_allocation_rule_no30_is_separate_from_phme_merger_order(self):
+    def test_february_2024_gazette_no30_and_phme_merger_reference_are_same_underlying_event_likely(self):
         rules = load("rules_version_register.json")
-        source = next(x for x in load("sources.json") if x["source_id"] == "SRC-GAD-ALLOCATION-20240212-30")
-        claim = next(x for x in load("evidence_claims.json") if x["claim_id"] == "CLM-GAD-ALLOCATION-20240212-30-INDEX")
-        amendment = next(x for x in rules["identified_amendments"] if x["date"] == "2024-02-12")
-        phme = next(x for x in rules["related_but_distinct_orders"] if x["date"] == "2024-02-12")
+        schedule = load("rules_schedule_amendments.json")
+        sources = load("sources.json")
+        claims = load("evidence_claims.json")
+        crosswalk = load("entity_crosswalk.json")
+        amendment = next(x for x in rules["identified_amendments"] if x["date"] == "2024-02-12" and str(x["number"]) == "30")
+        source = next(x for x in sources if x["source_id"] == "SRC-GAD-ALLOCATION-20240212-30")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-GAD-ALLOCATION-20240212-30-INDEX")
+        reconciliation = next(x for x in rules["document_identity_reconciliations"] if x["reconciliation_id"] == "DOC-ID-GAD-NO30-PHME-MERGER-2024-02-12")
+        row = next(x for x in schedule if x["gazette_number"] == "30")
         self.assertEqual(amendment["number"], "30")
         self.assertEqual(amendment["source_id"], "SRC-GAD-ALLOCATION-20240212-30")
-        self.assertFalse(source["enabled"])
-        self.assertFalse(claim["pdf_bytes_retrieved"])
-        self.assertEqual(phme["document_reference"], "F-1-5/2020/एक (1)")
-        self.assertNotEqual(amendment["source_id"], phme["source_ids"][0])
+        self.assertTrue(source["page_image_retrieved"])
+        self.assertEqual(source["gazette_page_number"], 59)
+        self.assertFalse(source["pdf_bytes_retrieved"])
+        self.assertFalse(source["complete_document_extent_verified"])
+        self.assertEqual(claim["notification_reference_as_printed"], "F-1-05-2020-एक (1)")
+        self.assertEqual(claim["reference_variant_in_official_department_report"], "F-1-5/2020/एक (1)")
+        self.assertIn("same underlying", claim["document_identity_reconciliation_status"])
+        self.assertTrue(reconciliation["do_not_count_as_two_legal_changes"])
+        self.assertEqual(row["department_entity_id"], "MP-DEPT-HEALTH_MEDICAL")
+        self.assertEqual(row["gazette_page_numbers_observed"], [59])
+        self.assertIsNone(row["legal_effective_from"])
+        self.assertFalse(row["complete_document_extent_verified"])
+        self.assertTrue(row["same_underlying_instrument_as_phme_merger_reference_likely"])
+        for item in crosswalk:
+            if item["canonical_entity_id"] == "MP-DEPT-HEALTH_MEDICAL":
+                self.assertIn("CLM-GAD-ALLOCATION-20240212-30-INDEX", item["basis_claim_ids"])
         self.assertIsNone(rules["authoritative_department_count"])
+
 
     def test_business_allocation_2024_amendments_have_separate_source_claims_and_no_inferred_effects(self):
         rules = load("rules_version_register.json")
@@ -49,9 +67,15 @@ class StructureTests(unittest.TestCase):
             source = next(x for x in sources if x["source_id"] == row["source_id"])
             claim = next(x for x in claims if x["claim_id"] == row["claim_id"])
             self.assertFalse(source["enabled"])
-            self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
-            self.assertFalse(claim["pdf_bytes_retrieved"])
-            self.assertIn("original GAD/Government Press instrument", claim["scope_limit"])
+            if number == "30":
+                self.assertTrue(source["page_image_retrieved"])
+                self.assertEqual(claim["verification_status"], "gazette_page_59_image_read_phme_schedule_replacement_correlated_to_official_report_reference_original_pdf_pending")
+                self.assertFalse(source["pdf_bytes_retrieved"])
+                self.assertIn("same underlying", claim["scope_limit"])
+            else:
+                self.assertEqual(claim["verification_status"], "third_party_index_date_number_observed_content_not_retrieved")
+                self.assertFalse(claim["pdf_bytes_retrieved"])
+                self.assertIn("original GAD/Government Press instrument", claim["scope_limit"])
         self.assertIsNone(rules["authoritative_department_count"])
         self.assertFalse(rules["current_consolidated_schedule_as_of_2026_12_23"])
 

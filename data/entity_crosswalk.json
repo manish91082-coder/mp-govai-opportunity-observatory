@@ -8,13 +8,14 @@
     "basis_claim_ids": [
       "CLM-PHME-MERGER-GAD-2024",
       "CLM-PHME-ADMIN-REPORT-2023-24",
-      "CLM-PHME-GAD-SCHEDULE-2025"
+      "CLM-PHME-GAD-SCHEDULE-2025",
+      "CLM-GAD-ALLOCATION-20240212-30-INDEX"
     ],
-    "as_of_basis": "GAD letter reference 2024-02-12/13; Gazette amendment 2025-12-30",
+    "as_of_basis": "Gazette No.30 page 59 (12 Feb 2024), PHME Administrative Report GAD reference dated 12 Feb 2024, plus Gazette No.369 (30 Dec 2025); same underlying GAD amendment strongly correlated, original signed PDF/ref normalization pending",
     "effective_from": null,
-    "effective_date_status": "exact commencement clause pending retrieval of original GAD circular",
+    "effective_date_status": "Decision and Gazette are dated 12 Feb 2024, but no express commencement clause is visible on the observed Gazette page; formal effective_from remains null pending original full notification",
     "verification_status": "officially_reported",
-    "notes": "Legacy e-Service label; do not count as separate current department."
+    "notes": "Legacy e-Service label; do not count as separate current department. No.30 Gazette scan and PHME Administrative Report point to the same merger/name-change instrument; do not count the circular-index listing date 13 Feb as a second legal event. Exact file-reference formatting remains pending original PDF."
   },
   {
     "crosswalk_id": "XW-MP-DEPT-MEDICAL-ED-TO-PHME",
@@ -25,13 +26,14 @@
     "basis_claim_ids": [
       "CLM-PHME-MERGER-GAD-2024",
       "CLM-PHME-ADMIN-REPORT-2023-24",
-      "CLM-PHME-GAD-SCHEDULE-2025"
+      "CLM-PHME-GAD-SCHEDULE-2025",
+      "CLM-GAD-ALLOCATION-20240212-30-INDEX"
     ],
-    "as_of_basis": "GAD letter reference 2024-02-12/13; Gazette amendment 2025-12-30",
+    "as_of_basis": "Gazette No.30 page 59 (12 Feb 2024), PHME Administrative Report GAD reference dated 12 Feb 2024, plus Gazette No.369 (30 Dec 2025); same underlying GAD amendment strongly correlated, original signed PDF/ref normalization pending",
     "effective_from": null,
-    "effective_date_status": "exact commencement clause pending retrieval of original GAD circular",
+    "effective_date_status": "Decision and Gazette are dated 12 Feb 2024, but no express commencement clause is visible on the observed Gazette page; formal effective_from remains null pending original full notification",
     "verification_status": "officially_reported",
-    "notes": "Legacy e-Service label; do not count as separate current department."
+    "notes": "Legacy e-Service label; do not count as separate current department. No.30 Gazette scan and PHME Administrative Report point to the same merger/name-change instrument; do not count the circular-index listing date 13 Feb as a second legal event. Exact file-reference formatting remains pending original PDF."
   },
   {
     "crosswalk_id": "XW-MP-DEPT-ANIMAL-HUSBANDRY-TO-COW-HUSBANDRY",

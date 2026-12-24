@@ -347,11 +347,12 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20240212-30-INDEX"
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "e-Service legacy selector label. GAD merger record and official 2023-24 department administrative report, corroborated by the 30 Dec 2025 Gazette schedule, identify the combined successor 'लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग'. Do not count this alias as a separate current department.",
+    "notes": "e-Service legacy selector label. GAD merger record and official 2023-24 department administrative report, corroborated by the 30 Dec 2025 Gazette schedule, identify the combined successor 'लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग'. Do not count this alias as a separate current department. Gazette No.30 page 59 supplies the Rule 2/Schedule rename evidence linking this legacy label to the combined PHME department; original full notification and commencement clause pending.",
     "canonical_entity_id": "MP-DEPT-HEALTH_MEDICAL"
   },
   {
@@ -922,11 +923,12 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-GAD-ALLOCATION-20240212-30-INDEX"
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "e-Service legacy selector label. GAD merger record and official 2023-24 department administrative report, corroborated by the 30 Dec 2025 Gazette schedule, identify the combined successor 'लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग'. Do not count this alias as a separate current department.",
+    "notes": "e-Service legacy selector label. GAD merger record and official 2023-24 department administrative report, corroborated by the 30 Dec 2025 Gazette schedule, identify the combined successor 'लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग'. Do not count this alias as a separate current department. Gazette No.30 page 59 supplies the Rule 2/Schedule rename evidence linking this legacy label to the combined PHME department; original full notification and commencement clause pending.",
     "canonical_entity_id": "MP-DEPT-HEALTH_MEDICAL"
   },
   {

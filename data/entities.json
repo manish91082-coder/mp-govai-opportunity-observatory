@@ -22,11 +22,12 @@
     "evidence_ids": [
       "CLM-PHME-MERGER-GAD-2024",
       "CLM-PHME-ADMIN-REPORT-2023-24",
-      "CLM-PHME-GAD-SCHEDULE-2025"
+      "CLM-PHME-GAD-SCHEDULE-2025",
+      "CLM-GAD-ALLOCATION-20240212-30-INDEX"
     ],
     "last_reviewed_at": "2026-12-23",
     "next_review_at": "2027-01-23",
-    "notes": "Official 2023-24 department report uses this combined name and refers to GAD letter F-1-5/2020 dated 12 Feb 2024. Gazette No.369 dated 30 Dec 2025 also identifies 'Public Health and Medical Education Department' as Schedule heading 17. e-Service's two older labels are crosswalked here. Verify any 2026 changes before finalizing the current statewide roster."
+    "notes": "Official 2023-24 department report uses this combined name and refers to GAD letter F-1-5/2020 dated 12 Feb 2024. Gazette No.369 dated 30 Dec 2025 also identifies 'Public Health and Medical Education Department' as Schedule heading 17. e-Service's two older labels are crosswalked here. Verify any 2026 changes before finalizing the current statewide roster. Gazette No.30 page 59 shows Rule 2/Schedule replacement of Public Health and Family Welfare with Public Health and Medical Education. Its printed GAD file reference appears F-1-05-2020-एक (1); the official department report cites F-1-5/2020/एक (1) on 12 Feb 2024. Same underlying instrument is strongly correlated, original signed PDF pending."
   },
   {
     "entity_id": "MP-HOD-PHFW-DIRECTORATE",

@@ -340,3 +340,8 @@ All 11 hypotheses remain unverified and no workflow gap or benefits are claimed.
 3. Retrieve the full remaining pages of No.154 Finance Gazette, then verify No.239/No.154/No.157/No.369 and original Government Press files/checksums.
 4. Reconcile all schedule changes and related orders into the legal department/office timeline before setting an authoritative department count.
 5. Only after mandate/structure reconciliation, continue current organisation chart, office/branch/process/system/tender inventory and evidence-backed automation opportunity validation.
+
+
+## Corrected PHME merger evidence chain
+
+No.30 is no longer treated as separate from the PHME merger/name-change reference. Gazette page 59 shows the Rule 2/Schedule replacement; the official department report cites the closely matching GAD file reference dated 12 Feb 2024, and the third-party circular index describes the same merger with a 13 Feb 2024 index date. Treat as the same underlying GAD instrument unless the original signed PDF demonstrates otherwise. Do not infer a second merge event or add a separate department count.

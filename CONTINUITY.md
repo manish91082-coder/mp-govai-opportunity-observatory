@@ -394,7 +394,7 @@ This is now captured as a V1 dated judicial observation, not a current master de
 
 The third-party GAD Rules index lists a Business (Allocation) Rules amendment dated 12 Feb 2024 with indexed notification No.30. Its embedded PDF preview on Google Drive displays a sign-in page in the current retrieval; substantive text and Schedule effects remain unverified. This is recorded as metadata only, evidence grade S.
 
-A separate GAD reference F-1-5/2020 dated 12 Feb 2024 relates to the Public Health and Family Welfare / Medical Education merger/name-change, corroborated by the official department Administrative Report 2023-24. The two same-date documents are now separate records. Do not use the PHME merger reference as the identifier for Rules amendment No.30, or infer that No.30 implemented the merger. Both original notifications remain required.
+Gazette No.30 page 59 (12 Feb 2024) now visibly records the Rule 2/Schedule replacement of Public Health and Family Welfare with Public Health and Medical Education. Its printed GAD reference is transcribed as F-1-05-2020-एक (1). The official 2023-24 PHME Administrative Report cites F-1-5/2020/एक (1) dated 12.2.2024 and records the merger/name-change; a third-party circular index describes F 1-5/2020 dated 13 Feb 2024 with the same merger title. These source records strongly correlate to one underlying GAD instrument, not two separate legal changes. The exact reference formatting and one-day index-date difference remain unresolved pending the original signed PDF.
 
 
 ## Business (Allocation) Rules amendment index chain — 23 December 2026
@@ -829,7 +829,7 @@ This is now captured as a V1 dated judicial observation, not a current master de
 
 The third-party GAD Rules index lists a Business (Allocation) Rules amendment dated 12 Feb 2024 with indexed notification No.30. Its embedded PDF preview on Google Drive displays a sign-in page in the current retrieval; substantive text and Schedule effects remain unverified. This is recorded as metadata only, evidence grade S.
 
-A separate GAD reference F-1-5/2020 dated 12 Feb 2024 relates to the Public Health and Family Welfare / Medical Education merger/name-change, corroborated by the official department Administrative Report 2023-24. The two same-date documents are now separate records. Do not use the PHME merger reference as the identifier for Rules amendment No.30, or infer that No.30 implemented the merger. Both original notifications remain required.
+Gazette No.30 page 59 (12 Feb 2024) now visibly records the Rule 2/Schedule replacement of Public Health and Family Welfare with Public Health and Medical Education. Its printed GAD reference is transcribed as F-1-05-2020-एक (1). The official 2023-24 PHME Administrative Report cites F-1-5/2020/एक (1) dated 12.2.2024 and records the merger/name-change; a third-party circular index describes F 1-5/2020 dated 13 Feb 2024 with the same merger title. These source records strongly correlate to one underlying GAD instrument, not two separate legal changes. The exact reference formatting and one-day index-date difference remain unresolved pending the original signed PDF.
 
 
 ## Business (Allocation) Rules amendment index chain — 23 December 2026
@@ -1039,3 +1039,10 @@ Dashboard now has a No.157 Schedule-to-workflow discovery table with 11 rows, an
 - Schedule-to-workflow layer preserves human-only constitutional, legislative, political, appointment, committee, Ministerial assurance, Government-position and Cabinet decisions.
 - The No.157 source still represents page 313 only; continuation, full Gazette extent, commencement and original Government Press PDF/checksum remain pending.
 - The latest successful CI is Run #80 on commit 9630160d75eebe2a75a7201268f88641b35aeb75. The workflow-hypothesis dataset and dashboard were added in the following commit; the subsequent CI run is the acceptance check for that commit.
+
+
+## Gazette No.30 / PHME merger reconciliation — 24 Dec 2026
+
+The Gazette No.30 page 59 image is now reviewed. It visibly replaces the Public Health and Family Welfare Rule 2 entry and Schedule heading with Public Health and Medical Education. The Gazette image prints GAD reference F-1-05-2020-एक (1). The official PHME Administrative Report 2023-24 cites F-1-5/2020/एक (1) dated 12.2.2024 and separately records the merger/name-change decision. A third-party circular index carries the same merger title and lists F 1-5/2020 dated 13 Feb 2024. The combined evidence strongly indicates that No.30 and the PHME merger reference are representations of one underlying GAD instrument, not two separate legal changes.
+
+The Gazette image's first deleted old entry is low-confidence in the scan (transcribed literally as 'पशुपन-चिकित्सा शिक्षा' / 'पशुपन-चिकित्सा शिक्षा विभाग') and is deliberately not normalized. The visible PHFW-to-PHME replacement is clear. Only page 59 was observed; continuation/full notification, exact original GAD reference format, original Government Press PDF/checksum and commencement clause remain pending. effective_from stays null.

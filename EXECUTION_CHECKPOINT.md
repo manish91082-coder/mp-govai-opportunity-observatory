@@ -366,3 +366,14 @@ Next: retry from a permitted network/runtime or authorized API route; validate o
 - Follow-up safety correction commit: 9630160 adds explicit human-only approval/issuance guard for Ministerial Assurance workflow.
 - A CI run on the follow-up commit is the current acceptance point; do not describe the new workflow-hypothesis change as CI-passed until that run completes.
 - Existing evidence boundaries remain: page 313 only for No.157; No.154 first page only; No.239 complete visible page but original PDF/hash pending; No.369 complete archive text but original Government Press copy/hash pending.
+
+
+## No.30 / PHME cross-source reconciliation — 24 Dec 2026
+
+- Gazette No.30, 12 Feb 2024, page 59 image reviewed: Rule 2 and Schedule visible PHFW-to-PHME replacement.
+- Gazette image reference transcribed as F-1-05-2020-एक (1).
+- Official PHME Administrative Report 2023-24 cites F-1-5/2020/एक (1) dated 12 Feb 2024 and records the merger/name-change.
+- Third-party circular index describes the same merger under F 1-5/2020, indexed 13 Feb 2024.
+- Treat as one strongly correlated GAD instrument; not two legal changes. Exact reference normalization and one-day index date discrepancy pending original signed PDF.
+- Low-confidence first deleted old entry is retained literally, not normalized.
+- Only page 59 observed. Full notification, continuation, original GovtPress PDF/hash and commencement clause remain pending; effective_from stays null.

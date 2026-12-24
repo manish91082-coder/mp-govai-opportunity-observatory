@@ -11,12 +11,23 @@
     {
       "date": "2024-02-12",
       "number": "30",
-      "subject": "Business (Allocation) Rules amendment (notification number as indexed by third-party Gazette index)",
-      "text_status": "third_party_index_metadata_only; embedded Drive preview sign-in blocked; original Gazette text and Schedule effects pending",
+      "subject": "Business (Allocation) Rules amendment implementing PHFW / Medical Education merger and PHME name replacement (Gazette No.30)",
+      "text_status": "Gazette page 59 image reviewed; Rule 2 and Schedule PHFW-to-PHME replacement visible; deleted legacy label has one low-confidence word; reference strongly correlates with PHME Administrative Report GAD letter but original signed PDF/continuation/commencement pending",
       "source_id": "SRC-GAD-ALLOCATION-20240212-30",
       "claim_id": "CLM-GAD-ALLOCATION-20240212-30-INDEX",
       "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-12-02-2024",
-      "original_govtpress_pdf_retrieved": false
+      "original_govtpress_pdf_retrieved": false,
+      "notification_number": "F-1-05-2020-एक (1) (printed-reference transcription; official report cites F-1-5/2020/एक (1))",
+      "page_image_retrieved": true,
+      "page_image_preview_url": "https://drive.google.com/drive-viewer/AKGpihatWzKvzFWtjbtwBfYhQYI_6AfbiP2OnzvX_T8ybwGdqnmQ54n3EcEogFHF-byKlmZFCil9rmoY5y99k_V6G6zFfpjouA0WZB4k=s1600-rw-v1",
+      "gazette_page_numbers_observed": [
+        59
+      ],
+      "complete_document_extent_verified": false,
+      "related_claim_ids": [
+        "CLM-PHME-MERGER-GAD-2024",
+        "CLM-PHME-ADMIN-REPORT-2023-24"
+      ]
     },
     {
       "date": "2024-03-22",
@@ -135,7 +146,7 @@
   "latest_schedule_amendment_identified": "2026-06-12",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count. Related circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, is now transcribed as a one-page transmission/website-upload instruction for No.154; confirm the official website upload independently and obtain the original signed circular PDF/hash. Gazette No.157 (19 Jun 2025) page 313 has now been read: Schedule heading Forty-Eight—Parliamentary Affairs Department is replaced and 11 policy subjects are visible. The 08 Jul 2025 GAD forwarding circular has been read and its full reference is GAD/2/0012/2024-GAD-1-01(GAD); it requests website upload, but does not prove upload. Retrieve continuation pages and original Government Press PDF/hash for No.157.",
+  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count. Related circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, is now transcribed as a one-page transmission/website-upload instruction for No.154; confirm the official website upload independently and obtain the original signed circular PDF/hash. Gazette No.157 (19 Jun 2025) page 313 has now been read: Schedule heading Forty-Eight—Parliamentary Affairs Department is replaced and 11 policy subjects are visible. The 08 Jul 2025 GAD forwarding circular has been read and its full reference is GAD/2/0012/2024-GAD-1-01(GAD); it requests website upload, but does not prove upload. Retrieve continuation pages and original Government Press PDF/hash for No.157. No.30 page 59 is now read and linked to the PHME merger/name-change record as one strongly correlated GAD instrument. Obtain the original signed GAD/Government Press PDF to normalize F-1-05-2020-एक (1) vs F-1-5/2020/एक (1), resolve the secondary circular index date 13 Feb vs Gazette/report date 12 Feb, read the continuation and deleted legacy Rule 2 label, and verify commencement.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",
@@ -179,17 +190,6 @@
     }
   ],
   "related_but_distinct_orders": [
-    {
-      "date": "2024-02-12",
-      "document_reference": "F-1-5/2020/एक (1)",
-      "subject": "Public Health and Family Welfare / Medical Education merger and name-change reference",
-      "status": "corroborated_by_department_report; original GAD circular download pending",
-      "source_ids": [
-        "SRC-GAD-PHME-MERGER-ORDER-2024",
-        "SRC-PHME-ADMIN-REPORT-2023-24"
-      ],
-      "note": "Separate from the third-party-indexed Business (Allocation) Rules amendment No.30 dated the same day. Do not merge document identities or assume identical legal scope."
-    },
     {
       "date": "2025-07-08",
       "document_reference": "GAD/2/0012/2024-GAD-1-01(GAD)",
@@ -276,6 +276,34 @@
         "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE"
       ],
       "note": "A related transmission/publication instruction to GAD establishment branch; not a further Schedule amendment. The Gazette notification is No.154 / GAD/2/0021/2024/GAD-I-01(GAD). The circular adds the suffix GAD-101-(GAD) and must remain a separate document record."
+    }
+  ],
+  "document_identity_reconciliations": [
+    {
+      "reconciliation_id": "DOC-ID-GAD-NO30-PHME-MERGER-2024-02-12",
+      "legal_instrument_family": "GAD amendment to Rule 2 and the Schedule merging/renaming Public Health and Family Welfare with Medical Education under Public Health and Medical Education Department",
+      "canonical_event_date": "2024-02-12",
+      "gazette_reference": "Gazette No.30; page 59",
+      "gazette_document_reference_as_printed": "F-1-05-2020-एक (1)",
+      "official_department_report_reference": "F-1-5/2020/एक (1)",
+      "official_department_report_reference_date": "2024-02-12",
+      "third_party_circular_reference": "F 1-5/2020",
+      "third_party_circular_index_date": "2024-02-13",
+      "source_ids": [
+        "SRC-GAD-ALLOCATION-20240212-30",
+        "SRC-GAD-PHME-MERGER-ORDER-2024",
+        "SRC-PHME-ADMIN-REPORT-2023-24"
+      ],
+      "claim_ids": [
+        "CLM-GAD-ALLOCATION-20240212-30-INDEX",
+        "CLM-PHME-MERGER-GAD-2024",
+        "CLM-PHME-ADMIN-REPORT-2023-24"
+      ],
+      "assessment": "same_underlying_gad_instrument_strongly_correlated_reference_format_and_secondary_index_date_discrepancy_unresolved",
+      "do_not_count_as_two_legal_changes": true,
+      "original_signed_gad_pdf_retrieved": false,
+      "exact_reference_normalization_verified": false,
+      "notes": "Gazette No.30 page 59, official PHME Administrative Report page 7 and the third-party circular index share the same PHFW/Medical Education-to-PHME work-allocation amendment subject and strongly correlate to one GAD instrument. Exact file-number formatting differs in transcriptions and the circular page lists 13 Feb while Gazette/report say 12 Feb. Original signed GAD PDF is required to close identity normalization."
     }
   ]
 }
