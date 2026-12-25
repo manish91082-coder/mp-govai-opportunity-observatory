@@ -2147,3 +2147,17 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Counts after accepted increment: entities 86; digital system observations 22; Energy process baseline 6; sources 179; evidence claims 205; system relationships 10; system responsibility observations 7; tender records 11.
 - Energy ecosystem baseline: 7 entities, 6 system inventory rows, 4 documented process references, 7 cross-entity handoffs and 5 pending procurement candidates.
 - Next execution gate remains owner/contract/acceptance reconciliation for MPPGCL e-Genco, MPPTCL SAP migration, MPPTCL/MPPGCL SCADA procurements, MPPMCL application portfolio and SLDC AMR/ABT/SEA/DSM. Do not score automation opportunities until current process owners and interfaces are validated.
+
+
+## Tender lifecycle and MPPMCL application-owner reconciliation — 25 December 2026
+- MPPTCL SAP original tender `2026_MPPTC_496243_1` explicitly marked `retendered`: official status page lists Corrigendum-5 Retender. Separate snap-bid `2026_MPPTC_533652_1` retained as a distinct tender record; official detail page lists financial bid opening scheduled 7 Oct 2026 10:15 and Corrigendum-3 Date. No AOC, award, contract or go-live evidence found.
+- MPPTCL SCADA office support tender `2026_MPPTC_483722_1`: official details confirm ₹6.50 lakh displayed tender value, ₹13,000 EMD, ₹590 fee and financial bid opening date 25 Mar 2026; award/current contract remains unknown.
+- MPPGCL Sarni SCADA tender `2026_MPPGC_530872_1`: official portal records extensions, bid submission deadline 19 Oct 2026, bid opening scheduled 21 Oct 2026 and an additional corrigendum published 27 Oct 2026; award/commissioning remains unknown.
+- MPPGCL project monitoring local placeholder key replaced with official tender ID `2026_MPPGC_838981_1`, reference `07-01/ PRG-MPPGCL/ Projects/ Enq-1/ 411`; bid opening scheduled 11 Jun 2026, 180-day period. Portal's ₹0.00 display is not treated as project value. Outcome unknown.
+- MPPMCL official Downloads page verified to list nine links: ERP, E-Mail, E-Office, Helpdesk, LMS, DMS, E-Learning, MPEPM and Load Forecast. Added one public system observation per link and `data/mppmcl_application_owner_inventory.json`.
+- MPPMCL organisation chart labelled Oct 2024 shows CGM(IT) and System Analyst roles. This is not proof of individual application ownership. All nine app technical/business owners, data controllers, vendors, contracts, system-of-record roles and interfaces remain not_verified.
+- LMS login page identifies it as Legal Monitoring System / Power Sector Legal Cases Monitoring System and says Powered by MPSeDC. MPEPM destination displays MP Dashboard login. DMS remains a menu label; no functional interpretation inferred.
+- No login attempts, credentials, employee/legal case data or internal app data accessed.
+- Tender lifecycle records retain award_status not_verified; no tender awarded, deployed or commissioned claim is made.
+- Updated `data/energy_ecosystem_architecture_baseline.json` to 16 unique system inventory rows and `data/digital_system_observations.json` to 31 observations.
+- Exact next step: obtain current owner-authorised app register and tender AOC/contract/acceptance evidence. Prioritise MPPTCL SAP snap-bid AOC, MPPGCL SCADA tender award, MPPGCL project monitoring AOC and named role-owner confirmation for all nine MPPMCL applications.
