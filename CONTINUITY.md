@@ -2569,3 +2569,14 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 3. Add bounded pagination controls and cross-links from tender issuer to entity profile; then build the systems/process live explorers using the same evidence-first read-only pattern.
 4. Keep public JSON snapshot views available as transparent fallbacks; do not silently mix snapshot and live counts.
 5. Keep AI inference status distinct: no AI provider key was confirmed; no AI runtime success may be claimed.
+
+
+## Canonical product-goal consolidation — 25 December 2026
+
+- Created and committed [Product Goal Baseline v2](docs/PRODUCT_GOAL_BASELINE_V2_2026-12-25.md), commit `76da5cd503a45097d6e9be3526de8bc107716f14`.
+- It restores the original priority: statewide Government Operations, Existing-System and AI Automation Intelligence across ministries/departments and all eligible corporations, nigams, boards, mandals, PSUs, authorities, commissions and public bodies.
+- Tender intelligence is the connected procurement engine: all permitted tenders classified by category, with a technology-bearing lens, including technology components in non-IT tenders.
+- It consolidates self-explanatory Hindi-first UX, universal tooltips, global search, sorting/filtering, contextual AI, document-in-platform requirements, source families, bounded parallel ingestion, evidence maturity and product completion gates.
+- The baseline explicitly distinguishes dashboard dataset loading, CI validation, manual intake and actual unattended source collection.
+- Current truth remains: 0 enabled source monitors; AI provider not configured in production health; live entity/tender route deployment requires independent runtime verification; product is not feature-complete or data-complete.
+- Next work must be planned against the consolidated baseline, not by extending narrow research threads without a clear contribution to statewide intelligence or product acceptance.
