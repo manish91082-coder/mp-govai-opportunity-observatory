@@ -3,8 +3,13 @@
   "private": true,
   "version": "0.2.0",
   "description": "Evidence-led Madhya Pradesh government operations and technology intelligence workbench",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "postgres": "^3.4.7"
+  },
+  "scripts": {
+    "db:sync": "node scripts/sync_public_json_to_postgres.js"
   }
 }
