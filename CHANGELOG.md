@@ -1,3 +1,10 @@
+## 4.34 — 25 December 2026
+- Added five Energy-sector existing-system observations: MPMKVVCL Oracle ERP, internal application catalogue, SLDC scheduling/commercial portal, MPERC e-Filing and MPOnline consumer gateway.
+- Added three documented process candidates: utility ERP cross-functional scope, SLDC scheduling/DSM, MPERC petition filing.
+- Registered six sources and six evidence claims; all sources disabled/manual-review-only.
+- No process gap, volume, savings or automation opportunity claimed. Grid scheduling remains safety-critical; MPERC adjudication stays with authorised actors.
+- Counts: digital system observations 18; process hypotheses 7; sources 164; evidence claims 189; entities 86; relationships 16.
+
 ## 4.33 — 25 December 2026
 - Added 11 Energy/power-sector entity candidates: seven Government-company/PSU candidates, two Inspectorate/CEI candidates retained separately, MPERC as a separate statutory regulator, and SLDC as unresolved entity candidate.
 - Added seven evidence-backed relationships: Energy administrative control over MPPMCL plus three DISCOMs; MPPMCL holding-company relationship to all three DISCOMs.
