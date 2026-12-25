@@ -3,10 +3,10 @@
   "generated_at": "2026-12-25",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "source_count": 182,
+    "source_count": 238,
     "linked_to_entity_system_or_tender": 45,
     "evidence_claim_only": 125,
-    "no_explicit_relationship": 12,
+    "no_explicit_relationship": 68,
     "unique_entities_linked": 61,
     "system_observations_linked": 29,
     "tenders_linked": 12,
@@ -2667,6 +2667,510 @@
         "tender_issuer_entity_id"
       ],
       "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-001",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-002",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-004",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-005",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-007",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-008",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-009",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-010",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-011",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-012",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-013",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-015",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-016",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-017",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-018",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-019",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-020",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-021",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-022",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-023",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-027",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-028",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-029",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-030",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-031",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-032",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-033",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-034",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-035",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-036",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-037",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-038",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-039",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-041",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-042",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-043",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-044",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-045",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-046",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-048",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-049",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-052",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-053",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-055",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-057",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-058",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-059",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-060",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-061",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-062",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-063",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-064",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-065",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-066",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-P1-WEBSITE-067",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
     }
   ]
 }
