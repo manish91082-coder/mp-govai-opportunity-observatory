@@ -145,6 +145,10 @@ class StructureTests(unittest.TestCase):
     def test_igod_category_observations_keep_distinct_non_additive_counts(self):
         rows=load("igod_category_observations.json")
         by={x["category_code"]:x for x in rows}
+        self.assertEqual(by["departments"]["result_count"],54)
+        self.assertEqual(by["departments"]["captured_named_entries"],54)
+        self.assertEqual(by["departments"]["page_last_updated"],"2026-12-24")
+        self.assertEqual(by["departments"]["retrieved_at"],"2026-12-25")
         self.assertEqual(by["directorates"]["result_count"],15)
         self.assertEqual(by["boards"]["result_count"],25)
         self.assertEqual(by["psus"]["result_count"],7)
