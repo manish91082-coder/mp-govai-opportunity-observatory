@@ -1,3 +1,7 @@
+## 4.57 — 25 December 2026
+- Added MPERC-backed power-sector utility crosswalk: 5 IGOD P1 membership-to-entity mappings, 15 system observations and 9 technology tenders linked.
+- Added Paschim Kshetra DISCOM as an MPERC roster-only gap (3 tenders, no current P1 IGOD membership); no synthetic membership created.
+
 ## 4.56 — 25 December 2026
 - Added seven P1 institutional evidence sources/claims; source registry 245, evidence claims 215.
 - Added five alternate official website candidates linked from Government sources.
