@@ -569,7 +569,7 @@
       "review_status": "needs_more_evidence",
       "reviewed_at": "2026-12-25T09:30:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Official tender detail confirms snap-bid ID and financial bid opening date. No award/AOC/contract/implementation status verified. Retain as separate tender ID related to original 2026_MPPTC_496243_1."
+      "notes": "Official portal confirms tender details, financial bid opening date and corrigendum list. Portal status index lists evaluation and AOC stages but their result documents were not retrieved. Third-party mirror reports two technically qualified bidders and no published price-bid result at crawl time; this is a lead only, not accepted official evidence. AOC/award/contract/go-live remain not_verified."
     },
     "lifecycle_observations": [
       {
@@ -586,6 +586,15 @@
         "related_tender_id": "2026_MPPTC_496243_1",
         "source_checked": "official_public_tender_portal",
         "award_status": "not_verified"
+      },
+      {
+        "observed_at": "2026-12-25T10:45:00Z",
+        "event_type": "secondary_tender_evaluation_lead_not_officially_verified",
+        "summary": "A third-party tender-results mirror reports two bidders as technically qualified and displays a Technical Bid Evaluation stage; it says price bids had not been published and no award was recorded at its crawl. Treat as a lead only, not authoritative tender outcome. Official MP eProcurement portal's stage summary exposes Technical Bid Opening, Technical Evaluation, Financial Bid Opening, Financial Evaluation and AOC stages, but this research pass did not retrieve the official stage result documents.",
+        "source_checked": "secondary_tender_mirror_plus_official_portal_stage_index",
+        "source_url": "https://tenders.infralens.in/tender/selection-of-system-integrator-for-implementation-or-migration-of-2026-mpptc-533652-1",
+        "award_status": "not_verified",
+        "evidence_grade": "secondary_unverified"
       }
     ]
   },
