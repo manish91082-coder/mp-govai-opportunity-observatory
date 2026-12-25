@@ -714,7 +714,8 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(all(x in claims for x in office["claim_ids"]))
         self.assertTrue(office["location_reported"].endswith(claims["CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25"]["reported_correspondence_address"] + ", Madhya Pradesh"))
         self.assertIn("Wan Bhawan", claims["CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN"]["reported_address"])
-        self.assertIn("alternate", office["later_official_reference"].lower())
+        self.assertIn("separately", office["later_official_reference"].lower())
+        self.assertIn("unresolved", office["later_official_reference"].lower())
         self.assertNotIn("relocation confirmed", office["operational_verification"])
 
     def test_mpsbb_office_address_timeline_is_observation_not_establishment(self):
