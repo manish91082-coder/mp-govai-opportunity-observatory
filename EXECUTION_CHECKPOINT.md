@@ -1173,3 +1173,19 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Official indexed search results supplied metadata. Direct MPTenders detail-page opens during this review returned expired-session/unauthorised-access responses; no CAPTCHA/session bypass, login or undocumented endpoint was attempted. Tender documents, corrigenda and AOC are not retrieved.
 - CI Run #474 SUCCESS; 224 tests passed; dataset validation and JavaScript syntax passed.
 - `data/tenders.json` now has six pending candidates, not six verified/active tenders.
+
+
+## Statewide Energy ecosystem architecture baseline — 25 December 2026
+- Expanded from the three-DISCOM comparison to the end-to-end Energy value chain: MPPGCL (generation), MPPTCL (transmission/STU), MPPMCL (power-management/holding-company context), MP SLDC (system operation) and all three DISCOMs.
+- Official MPPGCL Oct 2024 tariff filing reports Project e-Genco: ERP contract with Accenture signed 11 Mar 2022; implementation began Apr 2022; go-live/module handholding was underway in Oct 2024; MPSDC colocation data centre installed/commissioned; email and VC functional; WAN by BSNL, LAN by Takyon, Deloitte as PMC; Generation Control Centre reported yet to be implemented. This is a historical snapshot, not current Dec 2026 confirmation.
+- MPPTCL official procurement trail identifies SAP ECC to SAP S/4HANA with RISE migration (original tender 2026_MPPTC_496243_1 and later tender/corrigendum record 2026_MPPTC_533652_1). Award, contract, migration and go-live remain unverified.
+- MPPTCL tender 2026_MPPTC_483722_1 concerns two outsourced computer operators for EE SCADA Bhopal; this is staffing support evidence, not SCADA architecture evidence.
+- MPPGCL tender 2026_MPPGC_530872_1 concerns 400kV SCADA upgrade/integration at Sarni; award, commissioning and OT architecture remain unverified.
+- MPPMCL official site lists ERP, E-Mail, E-Office, IT Helpdesk, LMS, DMS, E-Learning, MPEPM and Load Forecast links; application owners, current production state and interfaces are not verified.
+- SLDC Operating Procedure effective 1 Apr 2024 documents day-ahead requisitions, real-time revisions, implemented schedules, ABT 15-minute meter data, AMR transfer/email fallback, SLDC validation, SEA, DSM and reactive accounts. Current revision and application platforms are not reverified.
+- MPERC MPEGC Revision III, 2024 establishes statewide responsibilities and information exchange across SLDC, STU, generators, distribution licensees and users.
+- Added 8 sources, 8 claims, 4 system observations, 3 Energy process records and 5 tender candidates. Added `data/energy_ecosystem_architecture_baseline.json`: 7 entities, 6 system inventory rows, 4 process records, 7 cross-entity handoffs and 5 procurement candidates.
+- All new sources disabled/manual-review-only; all 5 tender candidates pending/unknown; no awards, current deployments, system interfaces, process gaps, savings or automation approvals inferred.
+- No live SCADA/EMS/OT/grid systems, telemetry, credentials, employee or consumer data accessed. No AI proposed in dispatch/protection controls.
+- Previous Energy process dataset test updated to allow expansion beyond the original 3 records; all process volumes remain unknown, gaps not assessed and automation approvals false.
+- Exact next step: obtain owner-authorised aggregate current-state inventories and award/contract/acceptance evidence for e-Genco, SAP migration, SCADA upgrades, MPPMCL apps and SLDC AMR/ABT/SEA/DSM. Build app-owner-contract-interface crosswalk before any opportunity scoring.
