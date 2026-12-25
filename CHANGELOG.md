@@ -1,3 +1,10 @@
+## 4.35 — 25 December 2026
+- CI dataset-boundary correction: retained exactly four historical e-Mandi process hypotheses in `system_process_hypotheses.json`; added three Energy process candidates to separate `energy_sector_process_baseline.json`.
+- Updated public system observation regression test for five Energy-sector systems.
+- Run #451 and #454 failures were diagnosed and corrected; Run #455 SUCCESS with 222 tests, dataset validation and JS syntax passed.
+- Final counts: digital systems 18; Energy process baseline 3; e-Mandi hypotheses 4; sources 164; claims 189; entities 86; relationships 16.
+
+
 ## 4.34 — 25 December 2026
 - Added five Energy-sector existing-system observations: MPMKVVCL Oracle ERP, internal application catalogue, SLDC scheduling/commercial portal, MPERC e-Filing and MPOnline consumer gateway.
 - Added three documented process candidates: utility ERP cross-functional scope, SLDC scheduling/DSM, MPERC petition filing.
