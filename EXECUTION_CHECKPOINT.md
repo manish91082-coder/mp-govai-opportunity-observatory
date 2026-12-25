@@ -943,3 +943,10 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Linked claim to the two selector candidates and both legal Schedule crosswalk rows. Neither row has been promoted to a current Schedule match.
 - Source count 143; claim count 167; original Gazette No.309 Government Press PDF/checksum not retrieved. Archive-mirror reproduced text only.
 - Next: trace the State Biodiversity Board's 11 Apr 2005 base notification and Forest administrative relationship separately; continue obtaining original Gazette No.378 and the complete 06 Oct 2023 Rules Schedule. No authoritative department count asserted.
+
+
+## CI acceptance — Gazette No.309/2025 reference increment — 25 December 2026
+- Data commit: `8cef323ee11a5db0c84937c0c624935a5f137676`; Run #421 SUCCESS.
+- Documentation/continuity commit: `f667912edcc8335394adfb5bc4d42a2335bbd4d2`; Run #422 SUCCESS.
+- Both runs passed dataset validation, all structure tests, and JavaScript syntax checks.
+- Current repository source count: 143; evidence claims: 167. Gazette No.309 claim is linked to Forest and Panchayat selector and Schedule crosswalk records, while both remain directory candidates / unresolved Schedule matches.

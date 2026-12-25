@@ -81,6 +81,7 @@ The goal remains two connected intelligence engines plus the evidence-grounded d
 
 **Execution control:** no mission-level drift. Department Enquiry remains bounded. Legal/institutional registry and statewide systems/process coverage remain the critical path. Never equate a Gazette reference to a department's name with its Schedule allocation or a directory label with legal identity.
 
+
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
 NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.
 The original GAD Schedule amendment/Gazette and commencement dates have not yet been retrieved. Both changes are recorded as cabinet_approved_notification_pending. The old e-Service animal husbandry label is preserved and provisionally crosswalked to a canonical candidate. The procurement change is limited to allocation/administration of the Rules; it does not prove that all tender issuers, procurement operations or MP eProcurement administration moved to Finance. Do not mark either change legally effective until the original instrument is obtained.

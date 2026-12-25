@@ -1,3 +1,7 @@
+## 4.26 — 25 December 2026
+- Recorded CI acceptance of Gazette No.309/2025 department-name reference increment: data commit 8cef323e / Run #421 SUCCESS; documentation commit f667912e / Run #422 SUCCESS.
+- Both runs passed dataset validation, structure tests and JavaScript syntax checks.
+
 ## 4.25 — 25 December 2026
 - Added Gazette No.309/2025 Forest Department notification as a dated gazetted name/reference source for Forest and Panchayat & Rural Development.
 - Linked the new claim to both department selector candidates and both Schedule crosswalk rows; retained directory-candidate/unmatched status and null legal effective dates.

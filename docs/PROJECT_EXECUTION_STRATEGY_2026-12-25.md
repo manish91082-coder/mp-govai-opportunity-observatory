@@ -396,3 +396,9 @@ Gazette (Extraordinary) No.309 dated 11 Nov 2025, Forest Department notification
 This is a dated, gazetted reference to both names. It is **not** a Business (Allocation) Rules amendment and does not establish the exact Schedule heading, department creation, commencement or legal master count. The claim is linked to the two existing e-Service selector candidates and their legal Schedule crosswalks, but neither crosswalk is promoted. Original Government Press PDF/checksum remains unverified; the current text comes from an archive mirror.
 
 Next, trace the 11 Apr 2005 State Biodiversity Board notification and the Forest administrative relationship separately; continue the No.378/2014 and complete 06 Oct 2023 Rules Schedule retrieval. Keep the two questions (gazetted department-name reference vs Schedule allocation) separate.
+
+
+### CI acceptance for Gazette No.309/2025 reference increment — 25 Dec 2026
+- Data commit `8cef323ee11a5db0c84937c0c624935a5f137676`: Run #421 SUCCESS.
+- Documentation commit `f667912edcc8335394adfb5bc4d42a2335bbd4d2`: Run #422 SUCCESS.
+- Dataset validation, structure tests and JavaScript syntax checks passed on both commits.

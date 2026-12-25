@@ -1839,3 +1839,10 @@ It names:
 
 ### Next step
 Trace the State Biodiversity Board's original 2005 notification and its administrative relationship to Forest separately from the Rules Schedule; retrieve original Gazette No.378/2014 and the complete 06 Oct 2023 Rules Schedule. Use Gazette No.309 only to validate gazetted nomenclature and office references, not to infer allocation-of-business.
+
+
+## CI acceptance — Gazette No.309/2025 reference increment — 25 December 2026
+- Data commit: `8cef323ee11a5db0c84937c0c624935a5f137676`; Run #421 SUCCESS.
+- Documentation/continuity commit: `f667912edcc8335394adfb5bc4d42a2335bbd4d2`; Run #422 SUCCESS.
+- Both runs passed dataset validation, all structure tests, and JavaScript syntax checks.
+- Current repository source count: 143; evidence claims: 167. Gazette No.309 claim is linked to Forest and Panchayat selector and Schedule crosswalk records, while both remain directory candidates / unresolved Schedule matches.
