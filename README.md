@@ -27,7 +27,7 @@ Canonical detailed specifications:
 - [Procurement Data Access Request Template](docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md)
 - [Manual Tender Candidate Intake](docs/TENDER_CANDIDATE_INTAKE.md)
 
-Current reality: static dashboard and research datasets exist; the tender data base and confirmed opportunity data base are empty; source monitoring is not enabled; no AI provider, RAG copilot, functioning DPR generator or verified live deployment is connected. See the continuity audit before making implementation or deployment claims.
+Current reality (25 Dec 2026): a public, read-only static dashboard MVP is deployed at https://mp-govai-opportunity-observatory.vercel.app/ with six main views. The repository contains 12 tender candidate/records (not all verified active/awarded), five opportunity hypotheses and zero validated opportunities. Source monitoring is disabled/manual-review-only; no AI backend/RAG is connected; Mini-DPR Studio is a draft/prototype, not a fully connected AI generator. This is an MVP, not completed statewide coverage.
 
 ## Public MVP scope
 Research internal government operations and employee-support opportunities using public or expressly approved non-sensitive evidence. No employee PII, confidential government data, credentials, private contracts, production government integrations, official approvals, signatures, payments or tender submissions. Citizen-facing services are excluded from this phase.
@@ -519,3 +519,10 @@ Added `data/p1_power_sector_crosswalk.json` using the Madhya Pradesh Electricity
 - Five P1 memberships connect to 9 technology tender records (Power Management 1, Transmission 4, Generation 2, East DISCOM 1, Central DISCOM 1).
 - The MPERC roster also lists Paschim Kshetra DISCOM and Urja Vikas Nigam. Paschim DISCOM has 3 existing tender records but no matching membership in the current 67-row IGOD P1 queue. It is retained as an external roster-only coverage gap, not inserted as a fabricated IGOD membership.
 - Current tender lifecycle and award statuses remain unchanged; this crosswalk does not claim a contract was awarded or that any system is operational merely because a procurement or observation record exists.
+
+
+## Current dashboard delivery status — 25 December 2026
+
+Current reality (25 Dec 2026): a public, read-only static dashboard MVP is deployed at https://mp-govai-opportunity-observatory.vercel.app/ with six main views. The repository contains 12 tender candidate/records (not all verified active/awarded), five opportunity hypotheses and zero validated opportunities. Source monitoring is disabled/manual-review-only; no AI backend/RAG is connected; Mini-DPR Studio is a draft/prototype, not a fully connected AI generator. This is an MVP, not completed statewide coverage.
+
+See `docs/CHAT_THREAD_HANDOFF_2026-12-25.md` for exact continuity, rules, resources and next execution point.
