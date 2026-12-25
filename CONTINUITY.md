@@ -2161,3 +2161,14 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Tender lifecycle records retain award_status not_verified; no tender awarded, deployed or commissioned claim is made.
 - Updated `data/energy_ecosystem_architecture_baseline.json` to 16 unique system inventory rows and `data/digital_system_observations.json` to 31 observations.
 - Exact next step: obtain current owner-authorised app register and tender AOC/contract/acceptance evidence. Prioritise MPPTCL SAP snap-bid AOC, MPPGCL SCADA tender award, MPPGCL project monitoring AOC and named role-owner confirmation for all nine MPPMCL applications.
+
+
+### CI acceptance — tender lifecycle and MPPMCL app inventory, 25 December 2026
+- GitHub Actions Run #509 SUCCESS: 228 tests passed; dataset validation and JavaScript syntax passed.
+- Added regression coverage for MPPMCL's nine official application links and role-owner unknowns, MPPTCL original SAP tender retender vs snap-bid separation, and official MPPGCL project-monitoring tender identity.
+- Original MPPTCL tender 2026_MPPTC_496243_1 is marked retendered based on official Corrigendum-5 Retender listing. Snap-bid 2026_MPPTC_533652_1 remains separate; financial bid opening date is published, but AOC/award is not verified.
+- MPPGCL project monitoring tender key corrected to official ID 2026_MPPGC_838981_1. ₹0.00 portal value is not interpreted as project value.
+- MPPMCL app inventory contains 9 menu-linked systems; CGM(IT)/System Analyst are observed roles from Oct 2024 chart, not app-specific owners.
+- Counts: sources 180; evidence claims 206; digital system observations 31; tenders 11; MPPMCL application links 9; Energy architecture unique system inventory 16.
+- No award, signed contract, application deployment, system integration or app owner is inferred. All new sources remain disabled/manual-review-only. No authentication or private data access.
+- Next execution: AOC/contract/acceptance retrieval for the four procurement candidates with passed bid-opening dates and owner-authorised application-owner/contract/interface crosswalk for MPPMCL.
