@@ -1201,3 +1201,10 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Legal registers: 18 rule-version register objects/entries as structured (including base and instrument records); 10 identified Business (Allocation) Schedule amendments; 21 CCA/Department Enquiry controls, all not_verified; procurement rules allocation from MSME to Finance is cabinet-approved but implementing notification/effective date pending. Full consolidated current Schedule not yet verified; authoritative current department count remains null.
 - Online resources: 246 records in `data/sources.json`; all resource access is governed by per-record status. No unattended source monitoring approved. See `docs/CHAT_THREAD_HANDOFF_2026-12-25.md` for complete resource/rules map.
 - Immediate next action: audit/fix the existing dashboard's view-to-dataset mapping and stale copy, then build out Finance, Urban Development, MSME/Industry and Agriculture coverage in parallel bounded batches. Do not restart P1 discovery or the Power sector research already completed.
+
+
+## Corrective status — full AI ecosystem gap (25 Dec 2026)
+
+Current site is static HTML/CSS/JS + 76 repository JSON files. No database, backend/API, LLM, RAG, chat assistant or agent runtime is connected. Mini-DPR is deterministic template output; voice demo is browser SpeechSynthesis. The user reports live data not visible; browser-level failure is not yet reproduced and must be fixed before new feature work. No matching dedicated Neon/Supabase MP GovAI database was found. Full audit: `docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md`.
+
+Next exact action: diagnose live browser JSON requests and make dataset loading failures visible; then settle the database/backend architecture before AI implementation. No cosmetic chatbot or claim of AI functionality.
