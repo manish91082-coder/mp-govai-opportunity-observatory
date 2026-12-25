@@ -2182,3 +2182,12 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Added `data/mpptcl_sap_migration_scope_baseline.json` with nine scope items, procurement outcome status, owner-validation queue and no-duplicate-system controls.
 - Updated `MPPTCL-PROC-SAP-ERP-MIGRATION-001` with documented tender scope; process volumes, SOPs, owners, gaps and implementation remain unverified.
 - Next gate: official stage result/AOC/final contract/acceptance evidence, then authorised role-based process walkthrough.
+
+
+### CI acceptance — MPPTCL SAP scope baseline, 25 December 2026
+- GitHub Actions Run #519 SUCCESS: 229 tests passed; dataset validation and JavaScript syntax passed.
+- Added official pre-bid scope evidence and a nine-item MPPTCL SAP ECC-to-S/4HANA/RISE procurement scope baseline.
+- The baseline records migration, new-module Blueprint/fit-gap, MPSWAN/IPsec connectivity, reporting/KPI, ML platform capability requirements, unresolved SAP Joule scope, Plant Maintenance master data, Icertis/Ariba contract management and OPGW portal marked not in use.
+- The tender's official portal stage index lists evaluation and AOC stages, but official stage-result documents and AOC were not retrieved. A third-party mirror's two-technically-qualified-bidders report remains an unverified lead only.
+- No implementation, signed contract, ML/GenAI deployment, go-live, process gap, savings or automation approval inferred.
+- Exact next gate: obtain official technical evaluation, financial evaluation, AOC, final contract and acceptance records; then request authorised process/RACI/KPI and app-owner artefacts.
