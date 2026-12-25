@@ -725,3 +725,27 @@ This section supersedes earlier checkpoint statements that no dedicated database
 5. Add a reproducible JSON-to-PostgreSQL sync script and reconciliation tests, then expand hybrid retrieval and agent workflows.
 
 Until deployment and key gates pass, describe the database as provisioned and seeded, API as implemented in GitHub, and AI inference as key-pending. Do not claim a live AI assistant or complete statewide Observatory.
+
+
+---
+
+# Canonical product-goal alignment — 25 December 2026
+
+**Controlling product specification:** [docs/PRODUCT_GOAL_BASELINE_V2_2026-12-25.md](docs/PRODUCT_GOAL_BASELINE_V2_2026-12-25.md)
+
+The phase sequence above is now interpreted as one integrated delivery programme, not disconnected research loops:
+
+1. **Primary mission:** statewide Government Operations, Existing-System and AI Automation Intelligence across all eligible MP ministries/departments, HODs/directorates/field offices, corporations, nigams, boards, mandals, PSUs, authorities, commissions and other public bodies.
+2. **Connected procurement mission:** capture the permitted public tender universe, classify all tenders by category/subcategory, and provide a technology-bearing lens for IT/software/ERP/AI/cloud/cybersecurity/network/GIS/IoT/hardware and technology components embedded in non-IT tenders.
+3. **Unified experience:** cross-linked institution, process, system, vendor, tender, evidence and opportunity records; global search; contextual AI; self-explanatory Hindi-first interface; universal tooltips; sorting/filtering/pagination; in-platform document and tender experience; source-linked Mini-DPR.
+4. **Collection architecture:** bounded parallel source workers, source-policy gates, incremental capture, deduplication, evidence extraction, run ledger, human review and versioned publication. Frontend parallel fetch and CI validation are not source collection.
+5. **AI architecture:** real server-side provider/retrieval integration, grounded citations, contextual explanations and tested domain workflows. Provider-not-configured means AI is not live.
+6. **Release discipline:** distinguish implemented, CI-tested, deployed, runtime-tested, data-verified and owner-validated. No feature is complete from code presence alone.
+
+### Priority correction
+
+Do not spend further cycles deepening one narrow legal/process thread unless it unblocks a specific registry or automation decision. Execute independent bounded workstreams in parallel: (A) institutional coverage, (B) existing systems/processes, (C) procurement universe, (D) source access and ingestion, (E) dashboard UX acceptance, (F) AI retrieval/evaluation. Reconcile outputs through canonical entity/source/system/process/tender IDs.
+
+### Product completion gates
+
+Use the Definition of Done in Product Goal Baseline v2. In particular, do not claim complete dashboard, automatic data collection, maximum-parallel ingestion, complete tender coverage, one-stop document access or full AI functionality until the relevant runtime, source-policy, coverage and user-experience acceptance tests pass.
