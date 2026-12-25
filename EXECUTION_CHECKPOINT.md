@@ -1107,3 +1107,13 @@ Digital system observations: 18; process hypotheses: 7; sources: 164; evidence c
 
 ### Exact next execution point
 Reconcile MPMKVVCL ERP and application catalogue with current tenders/contracts and current owner-issued inventory; identify authoritative systems and interfaces across all three DISCOMs. For SLDC, obtain current ABT/WBES software architecture, operator roles and current Grid Operating Procedure revision, without accessing live grid systems. For MPERC, retrieve post-launch directions clarifying whether physical petition filing continues. Then prepare a cross-system responsibility and handoff map. Only after this owner-validated baseline may process-gap assessment and opportunity scoring begin.
+
+
+### CI acceptance and dataset-boundary correction — 25 December 2026
+- First validation attempt Run #451 was blocked because the three Energy process records had been appended to `system_process_hypotheses.json`, a dataset intentionally reserved for exactly four historical e-Mandi hypotheses. This also revealed that its candidate IDs must resolve through the IGOD digital-service lead registry.
+- Corrected without changing the four e-Mandi records: moved the three Energy process candidates into the dedicated `data/energy_sector_process_baseline.json` dataset, linked to the five Energy system observations and six evidence claims.
+- Updated the public-system observation regression test to include the five new Energy-sector systems.
+- Run #454 exposed the expected-name allowlist in that regression test; corrected the allowlist.
+- Run #455: SUCCESS; 222 tests passed; dataset validation and JavaScript syntax passed.
+- Final counts: digital system observations 18; Energy process baseline 3; e-Mandi historical system process hypotheses remain exactly 4; sources 164; evidence claims 189; entities 86; relationships 16.
+- Final accepted test commit: `1aad42d617dd721052b39505970f563466b17590`.
