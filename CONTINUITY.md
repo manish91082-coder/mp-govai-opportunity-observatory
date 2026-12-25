@@ -2484,3 +2484,15 @@ Do not delete aliases, modify production Government records, enable source monit
 - Outstanding separate data-quality issue: 16 duplicate alias pairs (49 rows vs 33 distinct pairs). No rows were deleted. A reviewed deduplication migration remains pending.
 
 Next: prepare an auditable alias reconciliation report and controlled migration; then validate the one-shot GitHub Actions JSON-to-Neon sync. The sync workflow has not yet been run, and the live AI model key remains pending.
+
+
+## Alias audit completion — 25 December 2026
+
+- Added read-only report: `docs/ALIAS_RECONCILIATION_AUDIT_2026-12-25.md`.
+- Exact SQL inventory: 49 rows, 33 distinct (entity_id, alias) pairs, 16 duplicate groups, 16 surplus rows. All 49 rows have NULL language_code. Each duplicate group contains exactly two identical entity/alias/null-language rows.
+- Audit records all 16 groups and candidate keeper IDs. No alias row was changed or deleted. Lower alias_id is only a deterministic candidate, not proof of provenance or approval.
+- Remediation decision: preserve the report, validate source JSON alias uniqueness, then run a separately reviewed transactional backup + deduplication + NULL-to-'und' normalization. Acceptance target: 33 rows, 33 unique pairs, zero duplicate groups, then prove two consecutive syncs are count-stable.
+- The current GitHub connector toolset exposes no workflow-dispatch action or repository-secret presence check. Therefore the manual workflow `.github/workflows/sync-database.yml` has not been dispatched and the private Actions `DATABASE_URL` secret has not been verified. Do not infer success from the existing Vercel Neon connection. The DB is connected to production Vercel, which is a separate credential scope.
+- The source registry repair is reflected in the live DB: 251 sources, 216 claims, 216 source-linked claims, zero unlinked claims, and zero enabled monitors. This was reconciled by a targeted SQL transaction and direct count query; it is not yet proof that the complete GitHub-to-Neon workflow works end-to-end.
+
+Next execution: create a read-only JSON alias integrity check and unit test; then, if a safe migration/dispatch path is available, obtain owner approval for deletion of 16 exact duplicate rows. Keep the project moving on the dashboard and statewide research layers without misrepresenting unverified workflows or AI inference as live.
