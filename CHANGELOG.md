@@ -1,3 +1,11 @@
+## 4.37 — 25 December 2026
+- Added six official MPTenders-indexed DISCOM/Power Management technology procurement candidates to `data/tenders.json`.
+- All six are pending/unknown, last_verified_at=null, candidate_rule_based_unreviewed and needs_more_evidence; no tender award or lifecycle state inferred.
+- Direct MPTenders detail-page opens returned expired-session/unauthorised-access responses. No CAPTCHA/session bypass or undocumented endpoint access attempted; tender documents/corrigenda/AOC remain outstanding.
+- Run #474 SUCCESS; 224 tests passed, dataset validation and JavaScript syntax passed.
+- Tender records: 6 pending candidates; verified/awarded tenders from this increment: 0.
+
+
 ## 4.36 — 25 December 2026
 - Added three-DISCOM cross-system reconciliation for Central MPMKVVCL, East MPPoKVVCL and West MPPaKVVCL.
 - Captured six official procurement signals: East ERP modernization; West IT application licences/services, Oracle ATS and Data Centre/WAN support; Central Oracle ERP ATS; MPPMCL KfW system-strengthening consultant.
