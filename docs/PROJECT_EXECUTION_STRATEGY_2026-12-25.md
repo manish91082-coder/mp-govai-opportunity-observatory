@@ -588,3 +588,51 @@ Reconcile MPMKVVCL ERP and application catalogue with current tenders/contracts 
 - Run #455: SUCCESS; 222 tests passed; dataset validation and JavaScript syntax passed.
 - Final counts: digital system observations 18; Energy process baseline 3; e-Mandi historical system process hypotheses remain exactly 4; sources 164; evidence claims 189; entities 86; relationships 16.
 - Final accepted test commit: `1aad42d617dd721052b39505970f563466b17590`.
+
+
+## Three-DISCOM cross-system reconciliation — 25 December 2026
+
+### Scope executed
+Completed a public-evidence comparison of Central (Bhopal), East (Jabalpur) and West (Indore) distribution companies. The comparison separates (a) documented application/system surfaces, (b) official procurement signals, (c) consumer-facing service channels and (d) unverified backend interfaces. It does not treat tender metadata as proof of deployment.
+
+### Central DISCOM — MPMKVVCL
+- Existing Oracle ERP description covers HRMS, Project, Purchase, Inventory and Finance; official company page also describes ERP and internal applications.
+- 2018 ERP Utilization Circular assigns module accountability to business sections and states IT support/modification role; current applicability must be revalidated.
+- 2025 official tender `2025_MKVVC_412613_1` seeks five-year Oracle licence ATS for ERP.
+- Official internal application catalogue includes AMR Cell-MIS, BI-Dashboard, I-SHMS, Inspection Portal, MDAS, MIS, CRMS, PRAYAS, RAPDRP, RMTL, ERP, Grievance Monitoring, Inward-Dispatch, Legal Monitoring, Maintenance Dashboard and Web SCADA.
+- Consumer-facing surfaces include MPCZ portal and UPAY; integration to ERP/CRM/payment ledger is unknown.
+
+### East DISCOM — MPPoKVVCL
+- Official 2026 tender `2026_PKVVC_539545_1` / TS 1759 describes operation, maintenance and modernization of the Jabalpur ERP; displayed value ₹21.90 crore.
+- This proves a procurement requirement, not the existing ERP product/version, modules, award, delivery or current production status.
+- Consumer-facing channels listed by MPERC include MPOnline and Nidan; backend complaint/CRM interface remains unknown.
+
+### West DISCOM — MPPaKVVCL
+- Official 2026 tender TS 1934 / `2026_MPPKV_476990_2` covers software licences and services for IT applications under RDSS; exact application inventory not published in the indexed record.
+- TS 1978 / `2026_MPPKV_511095_1` covers Oracle Annual Technical Support.
+- TS 1976 / `2026_MPPKV_510518_1` covers three-year Data Centre, IT/non-IT components and WAN support.
+- MPPMCL tender `2026_MPPMC_502619_1` seeks an implementation consultant for a KfW-funded system-strengthening project involving West DISCOM; design/integration status not verified.
+- Consumer-facing channel listed by MPERC is Urjas; its interface with billing/CRM and field-work systems is unknown.
+
+### Cross-system handoff map
+Five handoffs documented in `data/discom_cross_system_reconciliation.json`:
+1. Consumer payment channel → DISCOM bill/payment ledger and payment aggregator.
+2. 1912/web/mobile/written complaint → DISCOM complaint and field-operation handling.
+3. DISCOM Level-1 complaint → ECGRF → Electricity Ombudsman → MPERC non-compliance route.
+4. DISCOM schedules/meter data → SLDC scheduling, implemented schedules and DSM/energy accounts.
+5. MPPMCL project governance/consultant → West DISCOM system-strengthening and operational handover.
+
+For all five, backend interfaces, reconciliation controls, ownership and actual performance remain unverified. Consumer-facing workflows are mapped as dependencies, not included as new citizen-service automation scope.
+
+### Machine-readable additions and evidence controls
+- Added `data/discom_cross_system_reconciliation.json`: three DISCOM profiles, six procurement evidence records and five cross-system handoffs.
+- Added eight source records and eight claims across the tender notices, MPMKVVCL ERP 2018 circular and MPERC grievance guide.
+- Counts now: entities 86; relationships 16; digital system observations 18; Energy process baseline 3; sources 172; evidence claims 197; system relationships 10; system responsibility observations 7.
+- All newly registered sources remain disabled/manual-review-only. No vendor award, live integration, system-of-record, SLA performance, saving, process gap or production deployment has been inferred.
+- `data/tenders.json` remains empty: the tender metadata is retained as cross-system research evidence, not yet imported as validated tender records with verified lifecycle/documents.
+
+### Exact next execution point
+1. Retrieve official tender documents/corrigenda/AOC and record award lifecycle for East TS 1759, West TS 1934/1978/1976, Central TS 1137 and MPPMCL KfW consultant tender; preserve unknown if documents inaccessible.
+2. Build an application-to-owner-to-contract crosswalk for each DISCOM, beginning with the MPMKVVCL internal application catalogue and current East/West procurement scopes.
+3. Map billing, CRM/grievance, payment gateway, AMR/MDAS, ERP finance, SCADA and SLDC interfaces only from official documentation or owner-authorised aggregate evidence.
+4. Prepare a shared-vs-DISCOM-specific capability matrix and identify owner validation questions. No automation opportunity scoring until current systems, process owners and handoffs are validated.
