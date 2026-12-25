@@ -436,3 +436,12 @@ The current static dashboard is a read-only, Hindi-first public research interfa
 - Confirmed opportunity registry remains distinct from discovery hypotheses.
 - Dashboard counts preserve source taxonomy boundaries; they are not added into an invented total.
 - This dashboard is the primary user-facing deliverable. Research expansion should continue in parallel only where it fills a visible coverage or verification gap.
+
+
+## Public MVP deployment
+- Live production dashboard: https://mp-govai-opportunity-observatory.vercel.app/
+- Hosting: Vercel Hobby team; Git-linked to this repository's `main` branch for automatic production deployments on pushes.
+- Latest dashboard commit at launch: `47bb32c803c5358fc44cfa1354b41bb492af6919`; deployment reached READY.
+- Production custom project domain is public: password protection is off and Vercel SSO protection is limited to Preview deployments. Preview URLs remain protected.
+- Static read-only frontend; public JSON datasets only. No AI backend, no government integration, no automated source monitoring or citizen/employee transactions.
+- Public deployment is independent research, not an official MP Government portal or endorsement.
