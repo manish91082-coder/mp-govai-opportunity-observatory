@@ -3413,19 +3413,88 @@
   },
   {
     "claim_id": "CLM-NBA-AR-2005-06-MP-SBB-ESTABLISHMENT-REFERENCE-2004-12-17",
-    "claim_text": "The National Biodiversity Authority Annual Report 2005–2006, page 45, includes a table titled 'Status of State Biodiversity Boards notified the establishment' and lists Madhya Pradesh with notification No. F.1-2/2003/LVII-Bhopal dated 17 Dec 2004. The same number/date identify the Madhya Pradesh Biological Diversity Rules, 2004 notification under Section 63(1) in the official Rules PDF hosted by NBA. MPSBB's 2024 official RFP separately states that the Board constitution notification was issued on 11 Apr 2005; Gazette No.309/2025 cites a separate notification F 1-2-2002-LVII dated 11 Apr 2005. This is a cross-source reference inconsistency requiring the original 2005 Board notification; the Annual Report table entry is not silently treated as the original Board-constitution instrument.",
+    "claim_text": "The National Biodiversity Authority Annual Report 2005–2006, printed page 45, has a table headed 'State Biodiversity Boards notified the establishment (till March 2006)' and lists Madhya Pradesh with notification No. F.1-2/2003/LVII-Bhopal dated 17 Dec 2004. The same number/date are independently visible as the Madhya Pradesh Biological Diversity Rules, 2004 notification. Other official sources separate the Board constitution date from the Rules date: the 2008–09 NBA report says MPSBB was constituted with effect from 11 Apr 2005; the official MP Forest-hosted 2019 MPSBB publication says the Board constitution notification was issued 11 Apr 2005; the 2024 MPSBB RFP reports the same date; and Gazette No.309/2025 cites a separate Board notification F 1-2-2002-LVII dated 11 Apr 2005, published in the Extraordinary Gazette on that date. Preserve the 2005–06 table row as a documentary anomaly and do not use F.1-2/2003/LVII dated 17 Dec 2004 as the Board constitution notice.",
     "publisher": "National Biodiversity Authority, Government of India",
     "source_url": "https://nirantar.moef.gov.in/reports_docs/20240531_133322.pdf",
     "published_date": "2006",
     "retrieved_at": "2026-12-25",
     "evidence_grade": "V1",
-    "verification_status": "official_annual_report_table_entry_with_document_identity_discrepancy",
-    "confidence": "high_for_annual_report_table_content; underlying_board_notification_identity_unresolved",
-    "scope_limit": "This claim records the annual report's table entry, not a legal conclusion that the Board was created on 17 Dec 2004. The cited number/date are demonstrably the 2004 Rules notification; compare with the 11 Apr 2005 reference reported by MPSBB's 2024 RFP and cited by Gazette No.309/2025.",
+    "verification_status": "official_annual_report_table_entry_conflicts_with_identified_2004_rules_notice_later_official_sources_report_2005_board_constitution",
+    "confidence": "high_for_table_entry_and_2004_rules_identity; table_entry_as_board_establishment_not_reconciled",
+    "scope_limit": "Records exactly what the 2005–06 table says. The referenced number/date are directly shown on the 2004 Rules Gazette PDF and are separately described as the 2004 Rules in the 2004–05 Annual Report. Later official sources report the Board constituted w.e.f. 11 Apr 2005. Keep this annual-report table anomaly; original 11 Apr 2005 Gazette notification remains unread.",
     "review_required": true,
     "relevant_printed_page": 45,
     "reported_notification_reference": "F.1-2/2003/LVII-Bhopal",
     "reported_notification_date": "2004-12-17",
-    "document_identity_status": "conflicting_secondary_official_reference_pending_original_2005_notice"
+    "document_identity_status": "2005_06_report_table_reference_not_accepted_as_original_board_notice",
+    "later_official_effective_date_claim_ids": [
+      "CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11",
+      "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019",
+      "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP"
+    ]
+  },
+  {
+    "claim_id": "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019",
+    "claim_text": "The official Madhya Pradesh Forest-hosted MPSBB Biodiversity Quiz/Leadership Book (2019), printed page 33, states that the Madhya Pradesh Biological Diversity Rules, 2004 were notified on 17 December 2004 under Section 63(1) of the Biological Diversity Act, 2002, and separately states that the notification regarding constitution of the Madhya Pradesh State Biodiversity Board was issued on 11 April 2005. This directly distinguishes the Rules notification date from the Board constitution-notification date. The publication does not reproduce the 2005 notification number or operative Gazette text.",
+    "publisher": "Madhya Pradesh State Biodiversity Board, Government of Madhya Pradesh; hosted by MP Forest Department",
+    "source_url": "https://mpforest.gov.in/mpsbb/LatestNews/Biodiversity%20English%20Book.pdf",
+    "published_date": "2019",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_state_board_publication_reports_constitution_notification_date",
+    "confidence": "high_for_published_date_statement; original_2005_notification_unread",
+    "scope_limit": "Supports the Board constitution-notification date reported as 11 Apr 2005. It does not show the original notification number, Gazette issue/printed page, exact operative words or an independently read commencement clause.",
+    "review_required": true,
+    "relevant_printed_page": 33,
+    "reported_board_constitution_notification_date": "2005-04-11",
+    "rules_notification_date": "2004-12-17",
+    "original_2005_notification_reproduced": false,
+    "supports_entity_ids": [
+      "MP-BODY-STATE-BIODIVERSITY-BOARD"
+    ]
+  },
+  {
+    "claim_id": "CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11",
+    "claim_text": "The National Biodiversity Authority Annual Report 2008–2009, printed page 44, section 3.7 'Madhya Pradesh Biodiversity Board', explicitly says the State Government constituted the Madhya Pradesh State Biodiversity Board with effect from 11 April 2005. The same report's printed page 32 table is separately headed 'The following states have notified the SBB rules'; its Madhya Pradesh row lists F-1-2-2002-L VII dated 17 December 2004. That table is a Rules-notification category and must not be confused with the narrative's Board effective date. The original 2005 Gazette notification remains unread.",
+    "publisher": "National Biodiversity Authority, Government of India",
+    "source_url": "https://nirantar.moef.gov.in/reports_docs/20240531_133100.pdf",
+    "published_date": "2009",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_annual_report_reports_board_effective_date",
+    "confidence": "high_for_explicit_effective_date_statement; original_2005_notification_unread",
+    "scope_limit": "Supports an officially reported Board constitution effective date of 11 Apr 2005. The report's separate page 32 Rules table records a 17 Dec 2004 notification and is not the Board's effective-date evidence. Original Board notification text and number still require the 2005 Gazette copy.",
+    "review_required": true,
+    "relevant_printed_page": 44,
+    "rules_table_page": 32,
+    "reported_board_effective_date": "2005-04-11",
+    "rules_table_notification_reference": "F-1-2-2002-L VII",
+    "rules_table_notification_date": "2004-12-17",
+    "supports_entity_ids": [
+      "MP-BODY-STATE-BIODIVERSITY-BOARD"
+    ]
+  },
+  {
+    "claim_id": "CLM-NBA-AR-2004-05-MP-SBB-CHAIRMAN-NOT-YET-NOTIFIED-RULES-REFERENCE",
+    "claim_text": "The National Biodiversity Authority Annual Report 2004–2005, printed page 31, records for the Madhya Pradesh Biodiversity Board: 'Chairman: Not yet notified'. Under the separate 'Activities of Madhya Pradesh Biodiversity Board' heading, it gives notification No. F.1-2/2003/LVII dated 17 December 2004 and describes the promulgation of the Madhya Pradesh State Biodiversity Rules, 2004. Printed page 20 also lists that same 17 Dec 2004 reference in a State Biodiversity Board formation table. This dated report is a pre-11 April 2005 snapshot and supports treating F.1-2/2003/LVII as the 2004 Rules notification rather than as the later Board constitution notice.",
+    "publisher": "National Biodiversity Authority, Government of India",
+    "source_url": "https://nirantar.moef.gov.in/reports_docs/20240531_133403.pdf",
+    "published_date": "2005",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_annual_report_historical_status_and_rules_reference",
+    "confidence": "high_for_reported_chairman_status_and_Rules_reference",
+    "scope_limit": "This is a dated annual-report snapshot, not the original Board constitution notification. It shows that the Chairman was not yet notified in the report's status section and that the 17 Dec 2004 notification number cited in the activities section is associated with the 2004 Rules. It does not prove when individual Board members were appointed.",
+    "review_required": true,
+    "relevant_printed_pages": [
+      20,
+      31
+    ],
+    "reported_status_at_report_time": "Chairman not yet notified",
+    "rules_notification_reference": "F.1-2/2003/LVII",
+    "rules_notification_date": "2004-12-17",
+    "supports_entity_ids": [
+      "MP-BODY-STATE-BIODIVERSITY-BOARD"
+    ]
   }
 ]

@@ -104,7 +104,7 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         self.assertEqual(board["entity_type"], "board")
         self.assertEqual(board["parent_entity_id"], "MP-DEPT-FOREST")
         self.assertEqual(board["verification_status"], "officially_reported")
-        self.assertIsNone(board["effective_from"])
+        self.assertEqual(board["effective_from"], "2005-04-11")
         self.assertEqual(board["reported_constitution_notification_date"], "2005-04-11")
         self.assertFalse(board["original_constitution_notification_retrieved"])
         self.assertEqual(sources["SRC-MPFOREST-MPSBB-BIODIVERSITY-PARK-RFP-2024"]["document_date"], "2024-10-04")
@@ -130,6 +130,20 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         self.assertEqual(annual_claim["document_identity_status"], "conflicting_secondary_official_reference_pending_original_2005_notice")
         self.assertIsNone(board["effective_from"])
         self.assertIsNone(load("registry_reconciliation")["authoritative_master_department_count"])
+
+
+    def test_official_sources_corroborate_mpsbb_effective_date_and_separate_the_2004_rules_notice(self):
+        sources = {x["source_id"]: x for x in load("sources")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims")}
+        board = next(x for x in load("entities") if x["entity_id"] == "MP-BODY-STATE-BIODIVERSITY-BOARD")
+        self.assertEqual(sources["SRC-MPFOREST-MPSBB-QUIZ-BOOK-2019"]["reported_board_constitution_notification_date"], "2005-04-11")
+        self.assertEqual(sources["SRC-NBA-ANNUAL-REPORT-2008-09-MP-SBB"]["reported_board_effective_date"], "2005-04-11")
+        self.assertEqual(sources["SRC-NBA-ANNUAL-REPORT-2004-05-MP-SBB"]["reported_status_at_report_time"], "Chairman not yet notified")
+        self.assertEqual(claims["CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11"]["reported_board_effective_date"], "2005-04-11")
+        self.assertEqual(board["effective_from"], "2005-04-11")
+        self.assertFalse(board["original_constitution_notification_retrieved"])
+        self.assertIn("NBA_annual_report_table_anomaly_preserved", board["notification_identity_reconciliation"]["conflict_status"])
+        self.assertEqual(sources["SRC-NBA-ANNUAL-REPORT-2008-09-MP-SBB"]["rules_table_notification_date"], "2004-12-17")
 
     def test_all_56_selector_labels_have_one_crosswalk_row(self):
         selector = load("departments")

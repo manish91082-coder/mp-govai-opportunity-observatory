@@ -2108,7 +2108,7 @@
     "legal_form": "Statutory and autonomous State Biodiversity Board under the Biological Diversity Act, 2002; official MPSBB publication describes it as a statutory and autonomous body of the Forest Department.",
     "ownership_status": null,
     "headquarters": "Bhopal, Madhya Pradesh",
-    "effective_from": null,
+    "effective_from": "2005-04-11",
     "effective_to": null,
     "verification_status": "officially_reported",
     "evidence_ids": [
@@ -2116,22 +2116,76 @@
       "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP",
       "CLM-MP-BIOLOGICAL-DIVERSITY-RULES-2004-NOTIFICATION-2004-12-17",
       "CLM-NBA-AR-2005-06-MP-SBB-ESTABLISHMENT-REFERENCE-2004-12-17",
-      "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
+      "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309",
+      "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019",
+      "CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11",
+      "CLM-NBA-AR-2004-05-MP-SBB-CHAIRMAN-NOT-YET-NOTIFIED-RULES-REFERENCE"
     ],
     "last_reviewed_at": "2026-12-25",
     "next_review_at": "2027-01-25",
     "record_status": "officially_reported_statutory_board_candidate",
     "reported_constitution_notification_date": "2005-04-11",
-    "reported_constitution_notification_reference": "F 1-2-2002-LVII (as cited by Gazette No.309/2025; original notice not retrieved)",
+    "reported_constitution_notification_reference": "F 1-2-2002-LVII (cited by Gazette No.309/2025; original 11 Apr 2005 notice not retrieved)",
     "reported_constitution_date_source_claim_id": "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP",
     "original_constitution_notification_retrieved": false,
     "notification_identity_reconciliation": {
-      "board_notification_reference_reported": "F 1-2-2002-LVII dated 11 April 2005",
-      "separate_2004_rules_reference": "F.1-2/2003/LVII dated 17 December 2004",
-      "annual_report_table_reference": "F.1-2/2003/LVII-Bhopal dated 17 December 2004",
-      "conflict_status": "unresolved_document_identity_discrepancy",
-      "note": "The NBA Annual Report 2005-06 lists the 17 Dec 2004 Rules reference in its state-board establishment table; the same number/date is visibly the Biological Diversity Rules notification. MPSBB's 2024 RFP states that the Board constitution notification was issued 11 Apr 2005, and Gazette No.309/2025 cites a distinct F 1-2-2002-LVII notification dated 11 Apr 2005. Keep the 2004 Rules, the reported 2005 Board constitution notice and the Annual Report table entry separate until the original 2005 notice is retrieved."
+      "board_notification_reference_reported": "F 1-2-2002-LVII dated 11 April 2005, published in the MP Extraordinary Gazette on 11 April 2005 (as quoted by Gazette No.309/2025)",
+      "separate_2004_rules_reference": "F.1-2/2003/LVII dated 17 December 2004; Gazette S.No.562; Biodiversity & Biotechnology Department",
+      "board_effective_date": "2005-04-11",
+      "effective_date_evidence_ids": [
+        "CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11",
+        "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019",
+        "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP",
+        "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
+      ],
+      "original_2005_notification_retrieved": false,
+      "conflict_status": "effective_date_corroborated_by_multiple_official_sources; original_2005_notification_text_pending; NBA_annual_report_table_anomaly_preserved",
+      "annual_report_table_references": [
+        {
+          "report": "NBA Annual Report 2004-05",
+          "printed_page": 20,
+          "heading": "The following states have formed the SBB",
+          "reference": "F.1-2/2003/LVII-Bhopal dated 17 December 2004",
+          "interpretation": "Same reference/date as 2004 Rules. The report's p31 says Chairman not yet notified and its Activities heading identifies the reference with the 2004 Rules. Not treated as original Board constitution notice."
+        },
+        {
+          "report": "NBA Annual Report 2004-05",
+          "printed_page": 31,
+          "heading": "Madhya Pradesh Biodiversity Board / Activities of Madhya Pradesh Biodiversity Board",
+          "reference": "F.1-2/2003/LVII dated 17 December 2004",
+          "interpretation": "Chairman recorded as not yet notified; 17 Dec 2004 reference described with promulgation of MP Biological Diversity Rules, 2004."
+        },
+        {
+          "report": "NBA Annual Report 2005-06",
+          "printed_page": 45,
+          "heading": "State Biodiversity Boards notified the establishment (till March 2006)",
+          "reference": "F.1-2/2003/LVII-Bhopal dated 17 December 2004",
+          "interpretation": "Table entry retained as written but conflicts with the separately identified Rules instrument and later official accounts of constitution on 11 Apr 2005. Treat as a reporting/reference anomaly."
+        },
+        {
+          "report": "NBA Annual Report 2008-09",
+          "printed_page": 32,
+          "heading": "The following states have notified the SBB rules",
+          "reference": "F-1-2-2002-L VII dated 17 December 2004",
+          "interpretation": "Rules-notification table, not Board constitution effective-date statement. Do not use this table to override page 44 narrative."
+        },
+        {
+          "report": "NBA Annual Report 2008-09",
+          "printed_page": 44,
+          "heading": "3.7 Madhya Pradesh Biodiversity Board",
+          "reference": "No separate notification number stated in narrative",
+          "interpretation": "Explicitly reports the State Government constituted MPSBB with effect from 11 April 2005."
+        }
+      ],
+      "note": "The 17 Dec 2004 Rules notification is separate from Board constitution. Later official sources corroborate Board constitution/effective date as 11 Apr 2005. Original Board Gazette notice No. F 1-2-2002-LVII remains required for direct verification of operative wording and page."
     },
-    "notes": "Official MP Forest-hosted MPSBB publication (2021) self-describes the Board as a statutory and autonomous body of the Forest Department. Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 states that the constitution notification was issued on 11 Apr 2005 and identifies MPSBB with the Forest Department for the project. Gazette No.309/2025 separately amends the 11 Apr 2005 notification, naming the Forest Department ACS/PS as Chairperson and P&R Department ACS/PS as an ex-officio member. This establishes an officially reported institutional relationship, not a Business (Allocation) Rules Schedule match or an exact effective_from date."
+    "notes": "Official MP Forest-hosted MPSBB publication (2021) self-describes the Board as a statutory and autonomous body of the Forest Department. Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 states that the constitution notification was issued on 11 Apr 2005 and identifies MPSBB with the Forest Department for the project. Gazette No.309/2025 separately amends the 11 Apr 2005 notification, naming the Forest Department ACS/PS as Chairperson and P&R Department ACS/PS as an ex-officio member. This establishes an officially reported institutional relationship, not a Business (Allocation) Rules Schedule match or an exact effective_from date. The effective_from date is now recorded as 11 Apr 2005 because the NBA Annual Report 2008-09 explicitly says constituted w.e.f. that date, the official MP Forest-hosted 2019 MPSBB publication and 2024 MPSBB RFP report the constitution notification issued on that date, and Gazette No.309/2025 quotes the original notice/date/publication. Original 2005 Gazette bytes and operative text remain unretrieved; effective_date_status therefore remains officially reported, not original-document verified.",
+    "effective_date_status": "officially_reported_constitution_effective_date: NBA Annual Report 2008-09 printed page 44 explicitly says constituted w.e.f. 11 Apr 2005; official MPSBB publication (2019, p33) and MPSBB RFP (04 Oct 2024, p5) report the constitution notification issued 11 Apr 2005; Gazette No.309/2025 cites original Notification F 1-2-2002-LVII dated 11 Apr 2005 published in the Madhya Pradesh Extraordinary Gazette that day. Original 2005 Gazette PDF and operative clause have not yet been retrieved; date is officially reported, not original-document-verified.",
+    "reported_constitution_date_source_claim_ids": [
+      "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019",
+      "CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11",
+      "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP",
+      "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
+    ]
   }
 ]
