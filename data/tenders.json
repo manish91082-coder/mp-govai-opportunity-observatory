@@ -1,1 +1,416 @@
-[]
+[
+  {
+    "tender_id": "2026_PKVVC_539545_1",
+    "reference_number": "TS 1759",
+    "title": "Operation maintenance and Modernization of ERP system under MPPKVVCL JABALPUR",
+    "description": "Official indexed tender result describes operation, maintenance and modernization of the ERP system under Madhya Pradesh Poorv Kshetra Vidyut Vitaran Company Limited, Jabalpur.",
+    "issuer_name_as_published": "Madhya Pradesh Poorv Kshetra Vidyut Vitaran Company Limited||Chief General Manager(Purchase) - MPPKVVCL||General Manager(Purchase) - MPPKVVCL",
+    "issuing_entity_id": "MP-PSU-DISCOM-EAST",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MPTENDERS-MPPKVVCL-EAST-ERP-TS1759",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SSsYDCbTix%2B9Ht%2BTzyh0LxQ%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "ERP_CORE_BUSINESS_SYSTEMS",
+      "IT_MANPOWER_AMC_SUPPORT"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "ERP_CORE_BUSINESS_SYSTEMS",
+        "field": "title",
+        "term": "ERP",
+        "score": 4
+      },
+      {
+        "category_id": "IT_MANPOWER_AMC_SUPPORT",
+        "field": "title",
+        "term": "operation maintenance",
+        "score": 4
+      }
+    ],
+    "publish_date": "2026-10-28",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": null,
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T08:45:00Z",
+    "last_seen_at": "2026-12-25T08:45:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPKVVCL-EAST-ERP-TS1759-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T08:45:00Z",
+        "change_type": "discovered_from_official_search_index",
+        "source_document_id": null,
+        "summary": "Official search result identifies ERP O&M and modernization tender; direct session detail/document retrieval not completed."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T08:45:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Pending direct official detail-page/lifecycle and tender-document verification. Do not treat ₹21.90 crore displayed value as awarded contract value."
+    }
+  },
+  {
+    "tender_id": "2026_MPPKV_476990_2",
+    "reference_number": "MD/WZ/06/PUR/NIT-325/TS-1934 Category B",
+    "title": "Engagement of Agencies for providing various Software Licenses and services through RCA for IT application of MPPKVVCL, Indore under RDSS Scheme Category B",
+    "description": "Official indexed MPTenders record; associated category A/C/E records are separately indexed. Application names and award not established.",
+    "issuer_name_as_published": "Madhya Pradesh Paschim Kshetra Vidyut Vitran Company Ltd||Director/ED/CE/Addl CE (Purchase)-Indore - MPPKVVCL",
+    "issuing_entity_id": "MP-PSU-DISCOM-WEST",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-IT-TS1934",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=view&page=WebTenderStatusLists&service=direct&sp=SP5zjSAkzukUNKCn58JcMFg%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "SOFTWARE_APPLICATION_PORTALS",
+      "IT_MANPOWER_AMC_SUPPORT"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "SOFTWARE_APPLICATION_PORTALS",
+        "field": "title",
+        "term": "software licenses",
+        "score": 4
+      },
+      {
+        "category_id": "IT_MANPOWER_AMC_SUPPORT",
+        "field": "title",
+        "term": "services",
+        "score": 1
+      }
+    ],
+    "publish_date": "2026-01-21",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": null,
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T08:45:00Z",
+    "last_seen_at": "2026-12-25T08:45:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPKVVCL-WEST-IT-TS1934-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T08:45:00Z",
+        "change_type": "discovered_from_official_search_index",
+        "source_document_id": null,
+        "summary": "Official MPTenders result describes software licences/services for IT applications; full category scope and current lifecycle not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T08:45:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Direct official page session access failed; no CAPTCHA or session bypass. Confirm categories A-E, tender docs, corrigenda, award and exact software/application list."
+    }
+  },
+  {
+    "tender_id": "2026_MPPKV_511095_1",
+    "reference_number": "MD/WZ/06/PUR/NIT-331/TS-1978",
+    "title": "SUPPLY OF ORACLE ANNUAL TECHNICAL SUPPORT ATS SERVICES AT MPPKVVCL, INDORE",
+    "description": "Official indexed MPTenders status page identifies Oracle Annual Technical Support procurement.",
+    "issuer_name_as_published": "Madhya Pradesh Paschim Kshetra Vidyut Vitran Company Ltd||Director/ED/CE/Addl CE (Purchase)-Indore - MPPKVVCL",
+    "issuing_entity_id": "MP-PSU-DISCOM-WEST",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-ORACLE-ATS-TS1978",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=view&page=WebTenderStatusLists&service=direct&sp=Ss5Oa90F8hfrXfyOwa6hVgg%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "ERP_CORE_BUSINESS_SYSTEMS",
+      "IT_MANPOWER_AMC_SUPPORT"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "ERP_CORE_BUSINESS_SYSTEMS",
+        "field": "title",
+        "term": "ORACLE",
+        "score": 4
+      },
+      {
+        "category_id": "IT_MANPOWER_AMC_SUPPORT",
+        "field": "title",
+        "term": "SUPPORT",
+        "score": 4
+      }
+    ],
+    "publish_date": null,
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": null,
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T08:45:00Z",
+    "last_seen_at": "2026-12-25T08:45:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPKVVCL-WEST-ORACLE-ATS-TS1978-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T08:45:00Z",
+        "change_type": "discovered_from_official_search_index",
+        "source_document_id": null,
+        "summary": "Official tender status result identifies Oracle ATS; exact covered licence estate and lifecycle not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T08:45:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Pending tender documents, Oracle product/licence list, current contract status and award verification."
+    }
+  },
+  {
+    "tender_id": "2026_MPPKV_510518_1",
+    "reference_number": "MD/WZ/06/PUR/NIT-331/TS-1976",
+    "title": "Providing support services for Data Centre, IT Components, Non IT Components and WAN Environment of MPPKVVCL, Indore for Period of three (03) years",
+    "description": "Official indexed MPTenders status page describes three-year support services for data centre, IT/non-IT components and WAN.",
+    "issuer_name_as_published": "Madhya Pradesh Paschim Kshetra Vidyut Vitran Company Ltd||Director/ED/CE/Addl CE (Purchase)-Indore - MPPKVVCL",
+    "issuing_entity_id": "MP-PSU-DISCOM-WEST",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-DC-WAN-TS1976",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=view&page=WebTenderStatusLists&service=direct&sp=S5ggmpOKKr35kaAtPCjNCkQ%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "COMPUTE_DATA_CENTRE",
+      "NETWORK_TELECOM",
+      "IT_MANPOWER_AMC_SUPPORT"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "COMPUTE_DATA_CENTRE",
+        "field": "title",
+        "term": "Data Centre",
+        "score": 4
+      },
+      {
+        "category_id": "NETWORK_TELECOM",
+        "field": "title",
+        "term": "WAN",
+        "score": 4
+      },
+      {
+        "category_id": "IT_MANPOWER_AMC_SUPPORT",
+        "field": "title",
+        "term": "support services",
+        "score": 4
+      }
+    ],
+    "publish_date": null,
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": null,
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": 36,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T08:45:00Z",
+    "last_seen_at": "2026-12-25T08:45:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPKVVCL-WEST-DC-WAN-TS1976-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T08:45:00Z",
+        "change_type": "discovered_from_official_search_index",
+        "source_document_id": null,
+        "summary": "Official tender result describes three-year DC/IT/WAN support requirement; detailed assets, SLAs, vendors and lifecycle not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T08:45:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Pending detailed scope, asset inventory, SLA, cybersecurity, award and operational handover evidence."
+    }
+  },
+  {
+    "tender_id": "2025_MKVVC_412613_1",
+    "reference_number": "MD/MK/04/1137",
+    "title": "Renewal of Annual Technical Support of Oracle Licenses for ERP System under MPMKVVCL Bhopal for Five Years",
+    "description": "Official indexed tender details show a five-year Oracle licence ATS procurement for Central DISCOM ERP.",
+    "issuer_name_as_published": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited||MPMKVVCL - Procurement",
+    "issuing_entity_id": "MP-PSU-DISCOM-CENTRAL",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MPTENDERS-MPMKVVCL-CENTRAL-ORACLE-ATS-2025",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink_10&page=FrontEndTenderDetails&service=direct&session=T&sp=SGwqsdR%2BmsPobupEw%2BvTlPQ%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "ERP_CORE_BUSINESS_SYSTEMS",
+      "IT_MANPOWER_AMC_SUPPORT"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "ERP_CORE_BUSINESS_SYSTEMS",
+        "field": "title",
+        "term": "ERP",
+        "score": 4
+      },
+      {
+        "category_id": "IT_MANPOWER_AMC_SUPPORT",
+        "field": "title",
+        "term": "Annual Technical Support",
+        "score": 4
+      }
+    ],
+    "publish_date": "2025-03-27",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": null,
+    "revised_deadline": null,
+    "bid_opening_date": "2025-04-24T15:00:00+05:30",
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": 60,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T08:45:00Z",
+    "last_seen_at": "2026-12-25T08:45:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPMKVVCL-CENTRAL-ORACLE-ATS-2025"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T08:45:00Z",
+        "change_type": "discovered_from_official_search_index",
+        "source_document_id": null,
+        "summary": "Official tender details identify five-year Oracle ATS procurement; current award/contract not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T08:45:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Past procurement; do not infer current ATS validity or award. Retrieve tender outcome/AOC and current contract."
+    }
+  },
+  {
+    "tender_id": "2026_MPPMC_502619_1",
+    "reference_number": "CGM/C-NCE//T-24/2026/4/2708",
+    "title": "Consulting Services for an Implementation Consultant (PIC) to assist MPPMCL and West Discom in KfW funded System strengthening project in MPPaKVVCL, Indore",
+    "description": "Official indexed tender details describe project implementation consultancy for a KfW-funded system-strengthening project involving MPPMCL and West DISCOM.",
+    "issuer_name_as_published": "Madhya Pradesh Power Management Company Limited-Jabalpur||Information Technology Department",
+    "issuing_entity_id": "MP-PSU-POWER-MANAGEMENT",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MPTENDERS-MPPMCL-WEST-KFW-PIC-2026",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink_10&page=FrontEndTenderDetails&service=direct&session=T&sp=SCA2G2UawyA54z9XW5NA1JQ%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "SYSTEM_INTEGRATION_IT_PMU"
+    ],
+    "technology_relevance_candidate": "embedded_technology_candidate",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "SYSTEM_INTEGRATION_IT_PMU",
+        "field": "title",
+        "term": "Implementation Consultant",
+        "score": 4
+      },
+      {
+        "category_id": "SYSTEM_INTEGRATION_IT_PMU",
+        "field": "title",
+        "term": "System strengthening",
+        "score": 1
+      }
+    ],
+    "publish_date": "2026-04-23",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": null,
+    "revised_deadline": null,
+    "bid_opening_date": "2026-06-30T15:30:00+05:30",
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T08:45:00Z",
+    "last_seen_at": "2026-12-25T08:45:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPMCL-WEST-KFW-PIC-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T08:45:00Z",
+        "change_type": "discovered_from_official_search_index",
+        "source_document_id": null,
+        "summary": "Official tender result identifies project implementation consultant; project award, scope and integration deliverables not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T08:45:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Cross-entity project tender. Verify whether technology deliverables are included and obtain award, TOR, project scope and approved system architecture."
+    }
+  }
+]
