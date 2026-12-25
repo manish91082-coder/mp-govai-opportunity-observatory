@@ -1695,7 +1695,14 @@
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
       "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
-      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-POWER-MANAGEMENT"
+      ],
+      "official_name_variant_source_ids": [
+        "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026"
+      ],
+      "official_name_variant_status": "official_regulator_roster_name_variant_reviewed; legal_parentage_not_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-010",
@@ -1771,7 +1778,14 @@
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
       "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
-      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-DISCOM-CENTRAL"
+      ],
+      "official_name_variant_source_ids": [
+        "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026"
+      ],
+      "official_name_variant_status": "official_regulator_roster_name_variant_reviewed; legal_parentage_not_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-012",
@@ -2458,7 +2472,14 @@
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
       "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
-      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-POWER-GENERATION"
+      ],
+      "official_name_variant_source_ids": [
+        "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026"
+      ],
+      "official_name_variant_status": "official_regulator_roster_name_variant_reviewed; legal_parentage_not_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-003",
@@ -2534,7 +2555,14 @@
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
       "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
-      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-DISCOM-EAST"
+      ],
+      "official_name_variant_source_ids": [
+        "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026"
+      ],
+      "official_name_variant_status": "official_regulator_roster_name_variant_reviewed; legal_parentage_not_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-005",
@@ -2573,7 +2601,14 @@
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
       "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
-      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-POWER-TRANSMISSION"
+      ],
+      "official_name_variant_source_ids": [
+        "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026"
+      ],
+      "official_name_variant_status": "official_regulator_roster_name_variant_reviewed; legal_parentage_not_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-006",
