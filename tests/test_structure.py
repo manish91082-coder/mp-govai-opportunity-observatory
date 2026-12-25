@@ -1509,4 +1509,20 @@ class StructureTests(unittest.TestCase):
             self.assertFalse(sources[key]["enabled"])
             self.assertEqual(sources[key]["monitoring_mode"], "manual_review_only")
 
+
+    def test_discom_cross_system_reconciliation_is_evidence_bounded(self):
+        data = load("discom_cross_system_reconciliation.json")
+        self.assertEqual(len(data["entities"]), 3)
+        self.assertEqual({x["entity_id"] for x in data["entities"]}, {"MP-PSU-DISCOM-CENTRAL","MP-PSU-DISCOM-EAST","MP-PSU-DISCOM-WEST"})
+        claims = {x["claim_id"]: x for x in load("evidence_claims.json")}
+        for item in data["procurement_evidence"]:
+            self.assertIn(item["source_id"], {x["source_id"] for x in load("sources.json")})
+            self.assertEqual(item["award_status"], "not_verified")
+        for claim_id in ["CLM-MPPKVVCL-EAST-ERP-TS1759-2026","CLM-MPPKVVCL-WEST-IT-TS1934-2026","CLM-MPPKVVCL-WEST-ORACLE-ATS-TS1978-2026","CLM-MPPKVVCL-WEST-DC-WAN-TS1976-2026","CLM-MPMKVVCL-CENTRAL-ORACLE-ATS-2025","CLM-MPPMCL-WEST-KFW-PIC-2026"]:
+            self.assertIn(claim_id, claims)
+        self.assertTrue(data["decision_controls"]["no_new_erp_recommendation"])
+        self.assertTrue(data["decision_controls"]["no_live_grid_integration"])
+        self.assertTrue(data["decision_controls"]["no_consumer_or_employee_personal_data_collected"])
+        self.assertTrue(data["decision_controls"]["all_sources_manual_review_only"])
+
 if __name__=="__main__": unittest.main()
