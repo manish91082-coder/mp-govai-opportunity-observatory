@@ -538,3 +538,20 @@ The current website is only a static research prototype, not the complete AI/dat
 The previous static-only status has been superseded in part. A dedicated Neon PostgreSQL 17 database is provisioned and seeded: 86 institutions, 49 aliases, 16 relationships, 246 sources (0 enabled), 216 evidence claims (211 source-linked), 31 system observations, 15 process observations, 12 tender candidates and 5 opportunity hypotheses. The `govai` schema has 15 tables. The private database URL is stored as encrypted Vercel `DATABASE_URL`.
 
 GitHub `main` now contains per-dataset loading diagnostics, an AI Research Assistant workspace, `api/health.js` and `api/assistant.js` with Gemini support and citation-ID validation. Vercel has `AI_PROVIDER=gemini` and `AI_MODEL=gemini-3.5-flash-lite`; private `AI_API_KEY` is still missing. Current production deployment remains at old SHA `98e24d06372729e316087c2676b9025683bd2d31`, before these API/UI changes, and live `/api/health` returns 404 on that old release. The assistant is not live until a new deployment and key configuration pass. See `CONTINUITY.md` for the exact checkpoint.
+
+## Deployment verification update — 25 December 2026, 21:20 IST
+
+The earlier ChatGPT deployment-card message “Couldn't open Deployments” was a deployment-viewer integration/UI failure, not a Vercel build failure. Direct Vercel deployment-history lookup and the interactive deployment card now both work.
+
+A fresh production deployment was explicitly created from current GitHub `main` SHA `5650a2ff3b98a168dc0d5b8aed26f9628243ad13`:
+- Deployment: `dpl_H4uU6WaZfhWAE1hyq7L9vzHGCsJy`
+- State: READY; build completed successfully.
+- Production alias: `https://mp-govai-opportunity-observatory.vercel.app`
+- The production alias now resolves to this deployment; Vercel reports no alias error.
+- Live `GET /api/health`: HTTP 200, database connected. Counts returned: 86 institutions, 16 relationships, 246 sources, 216 evidence claims, 31 systems, 15 process observations, 12 tender candidates, 5 opportunity hypotheses, 0 enabled source monitors.
+- Live `GET /api/assistant`: HTTP 405 METHOD_NOT_ALLOWED, as designed because the assistant endpoint accepts POST only.
+- The dashboard HTML and JavaScript were fetched successfully; Assistant workspace is present.
+- The health API reports `ai=provider_not_configured`. Vercel project environment inventory contains `DATABASE_URL`, `AI_PROVIDER=gemini`, `AI_MODEL=gemini-3.5-flash-lite`; no `AI_API_KEY` is present. Thus database connectivity is live, but actual model inference remains key-gated.
+- Current main validation run #670 passed on SHA `5650a2ff3b98a168dc0d5b8aed26f9628243ad13`.
+
+Do not describe the assistant as fully live until a private provider key is supplied and a real POST request returns a citation-validated answer. The deployment viewer itself is now working; no Vercel project deletion/recreation or rollback is required.
