@@ -459,3 +459,12 @@ Added `data/source_relationships.json`, a deterministic relationship layer for a
 - 61 entities, 29 system observations and 12 tender records linked.
 - 207 claim links retained.
 The Evidence Centre now supports related institution/system/tender search and displays relationship counts. These are traceability links, not proof of legal ownership or current system operation.
+
+
+## Statewide entity evidence coverage matrix — 25 December 2026
+Added `data/entity_coverage.json` for 86 canonical entity records, joined by exact entity IDs to the 56 e-Service department candidates, 56-row Schedule crosswalk, 56-entry IGOD department profile research queue, source relationship crosswalk, system observations, tender issuer IDs and workflow hypotheses.
+- Entity types include 55 department records plus directorates, attached offices, PSUs, boards, commissions, authorities and other entity candidates.
+- 61 entities have linked source records; 7 have system observations; 6 have tender records; 2 have department workflow hypotheses.
+- 54 entity records have department Schedule crosswalk links. The Schedule crosswalk still does not certify the complete current department master.
+- IGOD queue: 15 profile IDs resolved from category links, 41 not located, only 1 profile directly reviewed. A resolved profile ID is not a reviewed profile or legal parentage finding.
+The Government Entities page now shows a statewide evidence-coverage matrix and summary. All coverage is a research snapshot; missing links are not evidence of non-existence.
