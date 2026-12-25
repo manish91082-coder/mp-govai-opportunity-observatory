@@ -2366,3 +2366,26 @@ No employee PII, confidential/restricted data, credentials, private contracts, g
 
 ## Chat-thread handoff protocol
 This repository is the continuity authority, not the chat transcript. At each meaningful execution checkpoint update this file and `EXECUTION_CHECKPOINT.md` with: exact HEAD SHA, last successful CI run, deployment URL/state, data counts, files changed, decisions/guardrails, unresolved evidence and one exact next action. When starting a new chat, first read this section plus `docs/CHAT_THREAD_HANDOFF_2026-12-25.md` and current GitHub HEAD; do not restart completed research or trust stale summaries. If the assistant detects that prior context is missing, truncated or inconsistent, it must tell the user before proceeding and re-establish from repository files. ChatGPT cannot independently monitor the platform's hidden context/token limit or guarantee a proactive alert before the UI truncates a thread; do not promise such background detection. User can start a fresh thread using the handoff document at any time.
+
+
+# Corrective architecture audit — 25 December 2026
+
+**Important correction:** the current public site is only a static HTML/CSS/vanilla-JS prototype with 76 JSON files fetched from the same static site. It has no connected database, backend/API, LLM provider, RAG, global chat assistant or agent runtime. The Mini-DPR builder is deterministic template composition; browser SpeechSynthesis is fixed illustrative narration. `data/dashboard_config.json` explicitly records `ai_backend_connected=false` and `automated_monitoring=false`. The current `ARCHITECTURE.md` MVP decision deliberately excluded database, backend and LLM, which conflicts with the full AI-assisted ecosystem target in the Product Charter and AI Workbench specification. This is the key architectural scope gap to correct, not a cosmetic dashboard issue.
+
+Audit details and target architecture: `docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md`.
+
+A user-reported live data-visibility defect remains unresolved. The 76 dataset files exist in GitHub and the JS loader attempts relative JSON fetches, but this does not prove all browser requests succeed. Reproduce via browser network diagnostics and add visible dataset health/error reporting. Do not claim data loading is fixed until tested in the deployed browser.
+
+Database audit: no MP GovAI/Observatory-specific Neon project found by project-name searches; connected Supabase list also showed no matching project. Do not repurpose unrelated databases. No backend or database integration exists in the audited GitHub tree.
+
+Deployment documentation has contradictory Cloudflare Pages and Vercel statements. Vercel is the currently configured public host; the hosting decision record must be reconciled. Hosting a static site on Vercel does not create a backend or AI service.
+
+## Correct next execution point
+1. Reproduce and fix the live dataset-loading issue, with per-dataset status, visible errors and production browser verification.
+2. Freeze one accurate architecture/hosting decision and remove Cloudflare/Vercel contradictions.
+3. Confirm a dedicated, genuinely available zero-cost database project and backend runtime before provisioning; never use an unrelated project or expose secrets in browser/GitHub.
+4. Import the existing versioned JSON datasets with provenance and reconciliation into the database; preserve GitHub as code/schema/migration/source-history authority.
+5. Implement a real API and Hindi-first AI copilot with evidence retrieval, source citations, evaluation and human-review controls.
+6. Then expand agents, permitted ingestion, tender monitoring and AI-assisted Mini-DPR. Do not add a cosmetic chatbot.
+
+Until these gates pass, describe the product as a static research prototype only, not a functioning AI ecosystem.
