@@ -88,5 +88,93 @@
     "process_gap_status": "not_assessed",
     "approved_for_automation": false,
     "notes": "No legal decision automation proposed; verify current filing rules and Commission registry controls."
+  },
+  {
+    "process_id": "MPPGCL-PROC-EGENCO-ERP-IMPLEMENTATION-001",
+    "system_observation_id": "SYSOBS-MPPGCL-EGENCO-ERP-2024",
+    "system_name": "MPPGCL Project e-Genco",
+    "process_name": "Generation company business-process ERP implementation and module handholding",
+    "process_domain": "generation_enterprise_operations_and_asset_support",
+    "documented_actor_roles": [
+      "MPPGCL business-process owners (specific module owners not published in cited extract)",
+      "MPPGCL IT/project team (role split not published)",
+      "ERP implementation partner",
+      "Project Management Consultant",
+      "MPSEDC data-centre counterpart"
+    ],
+    "documented_steps": [
+      "Project e-Genco programme was initiated for ICT infrastructure, ERP-based business-process automation and a Generation Control Centre.",
+      "ERP implementation contract signed 11 March 2022 and work commenced April 2022.",
+      "Oct 2024 filing reported go-live phase started and module handholding underway.",
+      "The same filing reported GCC yet to be implemented; current state requires owner validation."
+    ],
+    "evidence_claim_ids": [
+      "CLM-MPPGCL-EGENCO-ERP-STATUS-OCT2024"
+    ],
+    "process_volume": "unknown",
+    "current_production_status": "not_verified_after_oct_2024_snapshot",
+    "current_sop_status": "not_verified",
+    "integration_status": "not_verified",
+    "process_gap_status": "not_assessed",
+    "approved_for_automation": false,
+    "notes": "Do not propose another ERP or GCC before current e-Genco acceptance, current modules and operational status are owner-validated."
+  },
+  {
+    "process_id": "MPPTCL-PROC-SAP-ERP-MIGRATION-001",
+    "system_observation_id": "SYSOBS-MPPTCL-SAP-ERP-MIGRATION-2026",
+    "system_name": "MPPTCL SAP ERP ECC / S4HANA migration procurement",
+    "process_name": "Transmission utility ERP migration programme",
+    "process_domain": "transmission_enterprise_operations",
+    "documented_actor_roles": [
+      "MPPTCL CE Procurement",
+      "MPPTCL CE Procurement-IT-ERP",
+      "System integrator candidate",
+      "Business module owners not published"
+    ],
+    "documented_steps": [
+      "Tender names an existing SAP ERP ECC platform.",
+      "MPPTCL invited a system integrator to implement or migrate to SAP S/4HANA with RISE.",
+      "Official tender status includes retender/corrigendum trail.",
+      "Current migration scope, module mapping, award, acceptance and interfaces are not verified."
+    ],
+    "evidence_claim_ids": [
+      "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026"
+    ],
+    "process_volume": "unknown",
+    "current_production_status": "tender_observed_migration_status_not_verified",
+    "current_sop_status": "not_verified",
+    "integration_status": "not_verified",
+    "process_gap_status": "not_assessed",
+    "approved_for_automation": false,
+    "notes": "Migration itself is an active procurement/change programme candidate; do not design a replacement ERP or parallel financial/asset platform."
+  },
+  {
+    "process_id": "MP-SLDC-PROC-ABT-AMR-SEA-DSM-002",
+    "system_observation_id": "SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026",
+    "system_name": "MP SLDC scheduling and commercial systems",
+    "process_name": "ABT meter-data intake, validation and State Energy/DSM/Reactive account preparation",
+    "process_domain": "grid_metering_energy_accounting_and_settlement",
+    "documented_actor_roles": [
+      "SLDC energy accounting and metering roles",
+      "MPPTCL/MPPGCL/DISCOM meter-data owner roles",
+      "Generating station and transmission/distribution interface entities"
+    ],
+    "documented_steps": [
+      "ABT compliant meters record active/reactive energy at interface points in 15-minute blocks for active energy.",
+      "Meter data is downloaded through AMR installed at SLDC or sent by the meter-owning utility through email if AMR data is not received.",
+      "SLDC validates received data; check-meter data or assessed values may be used when data is missing, under the published procedure.",
+      "SLDC prepares monthly State Energy Accounts and weekly State DSM and State Reactive Accounts using implemented schedules and actual meter data."
+    ],
+    "evidence_claim_ids": [
+      "CLM-MP-SLDC-ABT-AMR-ENERGY-ACCOUNTING-2024",
+      "CLM-MP-GRID-CODE-ROLES-AND-HANDOFFS-2024"
+    ],
+    "process_volume": "unknown",
+    "current_production_status": "2024_procedure_describes_process_current_system_status_not_verified",
+    "current_sop_status": "2024_operating_procedure_revision_status_not_reverified",
+    "integration_status": "AMR_and_email_fallback_documented; current technical interfaces_not_verified",
+    "process_gap_status": "not_assessed",
+    "approved_for_automation": false,
+    "notes": "No meter data, emails or live grid information accessed. Data-quality automation, if later considered, must remain offline/advisory and must not alter settlement or dispatch records."
   }
 ]
