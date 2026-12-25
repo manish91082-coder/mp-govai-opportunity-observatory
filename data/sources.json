@@ -3062,5 +3062,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-25",
     "notes": "Official portal-hosted pre-bid PDF. No login or live system access. Scope statements are not proof of final contract, implementation, model deployment or production use."
+  },
+  {
+    "source_id": "SRC-MPPTCL-SAP-RISE-CONSULTANCY-AOC-2025",
+    "publisher": "TenderKart (secondary tender intelligence mirror; source states tender result/AOC data)",
+    "title": "MPPTCL TR-IT/01/2025 — SAP ECC to S/4HANA with RISE consultancy tender award snapshot",
+    "url": "https://tenderkart.in/tender/05d1cfd1-6939-4905-9da1-265c0c2e3615",
+    "host": "tenderkart.in",
+    "source_type": "secondary_tender_award_snapshot",
+    "scope": "Secondary tender-result page reports tender 2025_MPPTC_398968_1 / TR-IT/01/2025, consultancy for upgrading implemented SAP ECC to S/4HANA with RISE; published 28 Jan 2025; closed 19 May 2025; technical evaluation 12 Jun 2025; awarded 24 Jun 2025; BOSONTECH IT SERVICES PRIVATE LIMITED marked L1/Accepted-AOC at ₹59.90 lakh; four bidders listed. Page lists stage documents including technical evaluation, financial evaluation and AOC. Underlying official AOC PDF has not yet been independently retrieved from MP eProcurement.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V2",
+    "last_verified_at": "2026-12-25",
+    "notes": "Secondary source only. Do not treat vendor, amount, AOC or contract scope as official/accepted until matching official MP eProcurement AOC and signed agreement are retrieved. No inference that consultancy scope equals implementation SI award or actual S/4HANA go-live."
   }
 ]
