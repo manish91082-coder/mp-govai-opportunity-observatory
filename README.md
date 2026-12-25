@@ -531,3 +531,10 @@ See `docs/CHAT_THREAD_HANDOFF_2026-12-25.md` for exact continuity, rules, resour
 ## Corrective architecture audit — 25 December 2026
 
 The current website is only a static research prototype, not the complete AI/database-backed ecosystem. Read the [original objective vs implementation audit](docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md) before further implementation. The user's reported data-loading defect is still open. Vercel is the current static host; earlier Cloudflare Pages statements are historical/contradictory and must be reconciled.
+
+
+## Current execution update — 25 December 2026
+
+The previous static-only status has been superseded in part. A dedicated Neon PostgreSQL 17 database is provisioned and seeded: 86 institutions, 49 aliases, 16 relationships, 246 sources (0 enabled), 216 evidence claims (211 source-linked), 31 system observations, 15 process observations, 12 tender candidates and 5 opportunity hypotheses. The `govai` schema has 15 tables. The private database URL is stored as encrypted Vercel `DATABASE_URL`.
+
+GitHub `main` now contains per-dataset loading diagnostics, an AI Research Assistant workspace, `api/health.js` and `api/assistant.js` with Gemini support and citation-ID validation. Vercel has `AI_PROVIDER=gemini` and `AI_MODEL=gemini-3.5-flash-lite`; private `AI_API_KEY` is still missing. Current production deployment remains at old SHA `98e24d06372729e316087c2676b9025683bd2d31`, before these API/UI changes, and live `/api/health` returns 404 on that old release. The assistant is not live until a new deployment and key configuration pass. See `CONTINUITY.md` for the exact checkpoint.
