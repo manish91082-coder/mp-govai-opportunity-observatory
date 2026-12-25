@@ -26,7 +26,10 @@
       "PSUs / JVs / Companies / Societies": 7
     },
     "official_website_registry_added": 56,
-    "official_website_registry_status": "manual_review_only; no website content/availability claim"
+    "official_website_registry_status": "manual_review_only; no website content/availability claim",
+    "alternate_official_website_candidates": 5,
+    "records_with_additional_official_evidence": 7,
+    "mpse_stale_directory_alerts": 1
   },
   "records": [
     {
@@ -1573,7 +1576,11 @@
       ],
       "alternate_evidence_claim_ids": [
         "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS"
-      ]
+      ],
+      "alternate_official_website_url": "https://mpforest.gov.in/ecotourism/",
+      "alternate_website_source_id": "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+      "alternate_website_status": "official_government_document_or_directory_linked_candidate_not_directly_verified",
+      "alternate_website_note": "MPSFRI official institute links page lists MP Forest Department Ecotourism destination; direct page content/current operation not verified."
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-007",
@@ -1850,7 +1857,11 @@
       ],
       "alternate_evidence_claim_ids": [
         "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS"
-      ]
+      ],
+      "alternate_official_website_url": "http://www.mpsfdc.com/",
+      "alternate_website_source_id": "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+      "alternate_website_status": "official_government_document_or_directory_linked_candidate_not_directly_verified",
+      "alternate_website_note": "MPSFRI official institute links page lists this destination for MP Rajya Van Vikas Nigam; separate 2026 EOI on secondary tender archive also identifies company, but no direct website check."
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-014",
@@ -1976,7 +1987,11 @@
       "alternate_evidence_claim_ids": [
         "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS",
         "CLM-MPFOREST-MPSBB-PROFILE"
-      ]
+      ],
+      "alternate_official_website_url": "https://mpforest.gov.in/mpsbb/",
+      "alternate_website_source_id": "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+      "alternate_website_status": "official_government_document_or_directory_linked_candidate_not_directly_verified",
+      "alternate_website_note": "MPSFRI official links page lists MP Forest Department MPSBB page; NBA profile independently identifies Board."
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-017",
@@ -2029,7 +2044,11 @@
         "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS",
         "CLM-MPFOREST-MFP-FEDERATION-PROFILE",
         "CLM-TRIFED-MP-MFP-MEMBER-FEDERATION"
-      ]
+      ],
+      "alternate_official_website_url": "https://www.mfpfederation.org/",
+      "alternate_website_source_id": "SRC-TRIFED-MP-MFP-MEMBER-FEDERATION",
+      "alternate_website_status": "official_government_document_or_directory_linked_candidate_not_directly_verified",
+      "alternate_website_note": "TRIFED official member-federation directory lists mfpfederation.org; MP Forest Department publication describes federation."
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-018",
@@ -2244,7 +2263,11 @@
       ],
       "alternate_evidence_claim_ids": [
         "CLM-MPUVNL-OFFICIAL-RFP-2024"
-      ]
+      ],
+      "alternate_official_website_url": "https://mprenewable.nic.in/",
+      "alternate_website_source_id": "SRC-MPUVNL-OFFICIAL-RFP-2024",
+      "alternate_website_status": "official_government_document_or_directory_linked_candidate_not_directly_verified",
+      "alternate_website_note": "MPUVNL-issued 2024 pre-bid notice prints mprenewable.nic.in as website; current availability not verified."
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-023",
