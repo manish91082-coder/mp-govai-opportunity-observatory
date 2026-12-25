@@ -460,16 +460,16 @@
     "original_deadline": "2026-06-24T15:30:00+05:30",
     "revised_deadline": null,
     "bid_opening_date": "2026-06-25T15:30:00+05:30",
-    "current_status": "unknown",
-    "status_checked_at": null,
+    "current_status": "retendered",
+    "status_checked_at": "2026-12-25T10:30:00Z",
     "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
     "contract_duration_months": null,
-    "verification_status": "pending",
+    "verification_status": "officially_reported",
     "first_discovered_at": "2026-12-25T09:30:00Z",
     "last_seen_at": "2026-12-25T09:30:00Z",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-25T10:30:00Z",
     "evidence_ids": [
       "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026"
     ],
@@ -485,8 +485,17 @@
       "review_status": "needs_more_evidence",
       "reviewed_at": "2026-12-25T09:30:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Do not infer current award, vendor or implementation status. Retrieve original tender, corrigenda, retender and AOC."
-    }
+      "notes": "Official status page shows Corrigendum-5 Retender. Separate snap-bid record 2026_MPPTC_533652_1 exists. Original tender award not established; follow retender record separately."
+    },
+    "lifecycle_observations": [
+      {
+        "observed_at": "2026-12-25T10:30:00Z",
+        "event_type": "official_retender_corrigendum",
+        "summary": "Original tender status page explicitly lists Corrigendum-5 as Retender. Treat original procurement as retendered; do not infer award of original tender.",
+        "source_checked": "official_public_tender_portal",
+        "award_status": "not_verified"
+      }
+    ]
   },
   {
     "tender_id": "2026_MPPTC_533652_1",
@@ -536,15 +545,15 @@
     "revised_deadline": null,
     "bid_opening_date": "2026-10-06T18:00:00+05:30",
     "current_status": "unknown",
-    "status_checked_at": null,
+    "status_checked_at": "2026-12-25T10:30:00Z",
     "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
     "contract_duration_months": null,
-    "verification_status": "pending",
+    "verification_status": "officially_reported",
     "first_discovered_at": "2026-12-25T09:30:00Z",
     "last_seen_at": "2026-12-25T09:30:00Z",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-25T10:30:00Z",
     "evidence_ids": [
       "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026"
     ],
@@ -560,8 +569,25 @@
       "review_status": "needs_more_evidence",
       "reviewed_at": "2026-12-25T09:30:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Verify whether this is formal retender, fresh tender or corrigendum-linked tender; retrieve AOC and full document trail."
-    }
+      "notes": "Official tender detail confirms snap-bid ID and financial bid opening date. No award/AOC/contract/implementation status verified. Retain as separate tender ID related to original 2026_MPPTC_496243_1."
+    },
+    "lifecycle_observations": [
+      {
+        "observed_at": "2026-12-25T10:30:00Z",
+        "event_type": "official_snap_bid_published",
+        "summary": "Official detail page identifies tender 2026_MPPTC_533652_1, published 03-Sep-2026, bid submission closed 06-Oct-2026, bid opening scheduled 06-Oct-2026 18:00 and financial bid opening scheduled 07-Oct-2026 10:15; Corrigendum-3 Date is listed. No AOC/award evidence was visible.",
+        "source_checked": "official_public_tender_portal",
+        "award_status": "not_verified"
+      },
+      {
+        "observed_at": "2026-12-25T10:30:00Z",
+        "event_type": "related_procurement_record",
+        "summary": "MPPTCL original tender 2026_MPPTC_496243_1 lists Corrigendum-5 Retender; relationship is the same SAP migration procurement. Snap-bid page is a separate tender ID and must not be merged with the original tender record.",
+        "related_tender_id": "2026_MPPTC_496243_1",
+        "source_checked": "official_public_tender_portal",
+        "award_status": "not_verified"
+      }
+    ]
   },
   {
     "tender_id": "2026_MPPTC_483722_1",
@@ -595,17 +621,17 @@
     "clarification_deadline": null,
     "original_deadline": "2026-03-05T15:30:00+05:30",
     "revised_deadline": null,
-    "bid_opening_date": "2026-03-06T15:30:00+05:30",
+    "bid_opening_date": "2026-03-25T17:00:00+05:30",
     "current_status": "unknown",
-    "status_checked_at": null,
+    "status_checked_at": "2026-12-25T10:30:00Z",
     "estimated_value": 650000,
     "emd_amount": 13000,
     "tender_fee": 590,
     "contract_duration_months": 12,
-    "verification_status": "pending",
+    "verification_status": "officially_reported",
     "first_discovered_at": "2026-12-25T09:30:00Z",
     "last_seen_at": "2026-12-25T09:30:00Z",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-25T10:30:00Z",
     "evidence_ids": [
       "CLM-MPPTCL-SCADA-OPERATORS-TENDER-2026"
     ],
@@ -621,8 +647,17 @@
       "review_status": "needs_more_evidence",
       "reviewed_at": "2026-12-25T09:30:00Z",
       "reviewer_role": "research_agent",
-      "notes": "No staff names, credentials or access roles. Verify award and current contract only from official AOC/contract records."
-    }
+      "notes": "Official detail page confirms manpower supply category, tender value ₹6,50,000, EMD ₹13,000, tender fee ₹590 and financial bid opening date 25-Mar-2026. No AOC or current contract evidence retrieved."
+    },
+    "lifecycle_observations": [
+      {
+        "observed_at": "2026-12-25T10:30:00Z",
+        "event_type": "official_financial_bid_opening_date_published",
+        "summary": "Official tender details publish financial bid opening date 25-Mar-2026 17:00 for two outsourced computer operators at EE SCADA Bhopal. The current award/contract status remains unknown.",
+        "source_checked": "official_public_tender_portal",
+        "award_status": "not_verified"
+      }
+    ]
   },
   {
     "tender_id": "2026_MPPGC_530872_1",
@@ -659,22 +694,22 @@
         "score": 4
       }
     ],
-    "publish_date": null,
+    "publish_date": "2026-08-21",
     "pre_bid_date": null,
     "clarification_deadline": null,
-    "original_deadline": null,
+    "original_deadline": "2026-10-19T15:00:00+05:30",
     "revised_deadline": null,
-    "bid_opening_date": null,
+    "bid_opening_date": "2026-10-21T17:30:00+05:30",
     "current_status": "unknown",
-    "status_checked_at": null,
+    "status_checked_at": "2026-12-25T10:30:00Z",
     "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
     "contract_duration_months": null,
-    "verification_status": "pending",
+    "verification_status": "officially_reported",
     "first_discovered_at": "2026-12-25T09:30:00Z",
     "last_seen_at": "2026-12-25T09:30:00Z",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-25T10:30:00Z",
     "evidence_ids": [
       "CLM-MPPGCL-SCADA-UPGRADE-TENDER-2026"
     ],
@@ -690,15 +725,24 @@
       "review_status": "needs_more_evidence",
       "reviewed_at": "2026-12-25T09:30:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Critical OT scope. No architecture, credentials or network access. Verify AOC, scope, cybersecurity acceptance and commissioning only from authorised documents."
-    }
+      "notes": "Official portal lifecycle dates/corrigendum observed. No AOC, award, contract or commissioning status verified. Critical OT scope; no architecture or live system access."
+    },
+    "lifecycle_observations": [
+      {
+        "observed_at": "2026-12-25T10:30:00Z",
+        "event_type": "official_due_date_extensions_and_corrigenda",
+        "summary": "Official portal shows due-date extensions through 14-Oct-2026, bid submission deadline 19-Oct-2026 15:00 and bid opening scheduled 21-Oct-2026 17:30. A further corrigendum of type Other was published 27-Oct-2026. Award/commissioning remains unknown.",
+        "source_checked": "official_public_tender_portal",
+        "award_status": "not_verified"
+      }
+    ]
   },
   {
-    "tender_id": "MPPGCL-WEB-PROJECT-MONITORING-2026",
-    "reference_number": null,
-    "title": "Enquiry for implementation and support of Web-Based Project Monitoring System with Reporting and Drill-Down Features for upcoming EPC Projects of MPPGCL",
+    "tender_id": "2026_MPPGC_838981_1",
+    "reference_number": "07-01/ PRG-MPPGCL/ Projects/ Enq-1/ 411",
+    "title": "Enquiry for implementation and support of Web-Based Project Monitoring System with Reporting and Drill-Down Features for upcoming EPC Projects of MPPGCL.",
     "description": "Official ePublishing result published 21 May 2026; portal record does not expose a tender ID in the indexed result. Synthetic local key used only as a candidate identifier; no portal tender ID is claimed.",
-    "issuer_name_as_published": "Madhya Pradesh Power Generating Company Limited",
+    "issuer_name_as_published": "Madhya Pradesh Power Generating Company Limited||Chief Engineer (MM)-MPPGCL- Jabalpur",
     "issuing_entity_id": "MP-PSU-POWER-GENERATION",
     "issuer_resolution_status": "resolved",
     "issuer_resolution_confidence": 1,
@@ -734,15 +778,15 @@
     "revised_deadline": null,
     "bid_opening_date": "2026-06-11T15:30:00+05:30",
     "current_status": "unknown",
-    "status_checked_at": null,
-    "estimated_value": 0,
+    "status_checked_at": "2026-12-25T10:30:00Z",
+    "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
     "contract_duration_months": 6,
-    "verification_status": "pending",
+    "verification_status": "officially_reported",
     "first_discovered_at": "2026-12-25T09:30:00Z",
     "last_seen_at": "2026-12-25T09:30:00Z",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-25T10:30:00Z",
     "evidence_ids": [
       "CLM-MPPGCL-WEB-PROJECT-MONITORING-TENDER-2026"
     ],
@@ -758,7 +802,16 @@
       "review_status": "needs_more_evidence",
       "reviewed_at": "2026-12-25T09:30:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Local candidate ID is not an official tender ID. Verify original portal identifier, award and implementation; value ₹0.00 is as displayed and not an award value."
-    }
+      "notes": "Synthetic local ID replaced with official portal tender ID 2026_MPPGC_838981_1. Official record shows 180-day period and displayed value ₹0.00 (not interpreted as project value). Bid opening date passed; award/current implementation status unknown."
+    },
+    "lifecycle_observations": [
+      {
+        "observed_at": "2026-12-25T10:30:00Z",
+        "event_type": "official_tender_identity_and_dates_verified",
+        "summary": "Official Government of India ePublishing page identifies tender ID 2026_MPPGC_838981_1, reference 07-01/ PRG-MPPGCL/ Projects/ Enq-1/ 411, published 21-May-2026, bid submission deadline 11-Jun-2026 15:00, bid opening scheduled 11-Jun-2026 15:30, 180-day period. Portal displays tender value ₹0.00; not treated as an estimated/awarded value. No AOC/award/implementation evidence retrieved.",
+        "source_checked": "official_public_tender_portal",
+        "award_status": "not_verified"
+      }
+    ]
   }
 ]
