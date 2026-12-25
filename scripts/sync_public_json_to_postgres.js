@@ -92,10 +92,11 @@ async function main() {
       counts.tenders++;
     }
     for (const x of opportunities) {
-      if (!x.hypothesis_id) continue;
+      const opportunityId = x.opportunity_id || x.hypothesis_id;
+      if (!opportunityId) continue;
       const owner = entityIds.has(x.entity_id) ? x.entity_id : null;
       await tx`INSERT INTO govai.opportunity_hypotheses(opportunity_id,entity_id,title,status,solution_options,evidence_ids,record)
-        VALUES (${x.hypothesis_id},${owner},${x.title || x.hypothesis_id},${x.status || "discovery_hypothesis_only"},${tx.json(x.solution_options || [])},${tx.json(x.evidence_ids || [])},${tx.json(x)})
+        VALUES (${opportunityId},${owner},${x.title || opportunityId},${x.status || "discovery_hypothesis_only"},${tx.json(x.solution_options || [])},${tx.json(x.evidence_ids || [])},${tx.json(x)})
         ON CONFLICT(opportunity_id) DO UPDATE SET entity_id=EXCLUDED.entity_id,title=EXCLUDED.title,status=EXCLUDED.status,solution_options=EXCLUDED.solution_options,evidence_ids=EXCLUDED.evidence_ids,record=EXCLUDED.record`;
       counts.opportunities++;
     }
