@@ -1,3 +1,8 @@
+## 4.58 — 25 December 2026
+- Reconciled source relationship metrics to 246 source rows and 215 claim links after MPERC utility roster addition.
+- Recorded authoritative dashboard MVP, data counts, legal/policy registers, source inventory and next execution point in continuity/checkpoint documents.
+- Clarified dashboard is public read-only MVP, not completed statewide coverage; AI backend and unattended monitoring remain disabled.
+
 ## 4.57 — 25 December 2026
 - Added MPERC-backed power-sector utility crosswalk: 5 IGOD P1 membership-to-entity mappings, 15 system observations and 9 technology tenders linked.
 - Added Paschim Kshetra DISCOM as an MPERC roster-only gap (3 tenders, no current P1 IGOD membership); no synthetic membership created.
