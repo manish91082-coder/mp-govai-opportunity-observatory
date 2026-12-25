@@ -220,69 +220,6 @@
       "status": "official_menu_link_observed; owner/production/integration not verified"
     },
     {
-      "system_id": "SYSOBS-MPPMCL-APP-01-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "enterprise_resource_planning",
-      "public_evidence": "SSO destination observed; application itself inaccessible without authentication",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
-      "system_id": "SYSOBS-MPPMCL-APP-02-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "corporate_email",
-      "public_evidence": "Official menu link to webmail hostname; no mailbox access",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
-      "system_id": "SYSOBS-MPPMCL-APP-03-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "e_office_identity_or_document_workflow_link",
-      "public_evidence": "Official MPPMCL menu points to Parichay; no MPPMCL-specific tenant/workflow verified",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
-      "system_id": "SYSOBS-MPPMCL-APP-04-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "it_service_management",
-      "public_evidence": "Official menu link to IT service desk hostname; page inaccessible to research browser",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
-      "system_id": "SYSOBS-MPPMCL-APP-05-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "legal_case_monitoring",
-      "public_evidence": "Landing page explicitly says Legal Monitoring System / Power Sector Legal Cases Monitoring System; powered by MPSeDC",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
-      "system_id": "SYSOBS-MPPMCL-APP-06-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "document_management_menu_label",
-      "public_evidence": "Official menu label DMS; login endpoint path includes egovwithrti; functionality and scope not verified",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
-      "system_id": "SYSOBS-MPPMCL-APP-07-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "learning_management",
-      "public_evidence": "Official menu link; application landing page inaccessible to research browser",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
-      "system_id": "SYSOBS-MPPMCL-APP-08-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "MPEPM_menu_label",
-      "public_evidence": "Official menu link; destination displays an MP Dashboard login page; MPEPM expansion/purpose not independently verified",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
-      "system_id": "SYSOBS-MPPMCL-APP-09-2026",
-      "entity_id": "MP-PSU-POWER-MANAGEMENT",
-      "category": "load_forecast_menu_label",
-      "public_evidence": "Official menu label and endpoint path; algorithm, model, owner, inputs, outputs and operational use not verified",
-      "status": "official_menu_link_observed; owner/production/integration not verified"
-    },
-    {
       "system_id": "MPPMCL-APP-OWNER-VERIFICATION-INVENTORY",
       "entity_id": "MP-PSU-POWER-MANAGEMENT",
       "category": "application_owner_and_contract_crosswalk",
