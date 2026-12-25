@@ -3897,14 +3897,14 @@
   },
   {
     "claim_id": "CLM-MPPMCL-PUBLIC-APPLICATION-CATALOGUE-2026",
-    "claim_text": "MPPMCL's official public website lists employee-facing ERP, E-Mail, E-Office and IT Helpdesk, and other applications LMS, DMS, E-Learning, MPEPM and Load Forecast. This is a public application-link catalogue; it does not establish current production status, application owner, vendor, version, integration, data controller or system-of-record.",
+    "claim_text": "MPPMCL's official Downloads page currently publishes Employee Corner links for ERP, E-Mail, E-Office and Helpdesk, and Other Applications links for LMS, DMS, E-Learning, MPEPM and Load Forecast. The LMS landing page explicitly labels itself 'Legal Monitoring System (Power Sector Legal Cases Monitoring System)' and identifies MPSeDC as powered-by provider; MPEPM destination displays an MP Dashboard login page. These are menu/link and landing-page observations only, not proof of current production use, owner, contract, version, data controller, integration or system-of-record.",
     "publisher": "Madhya Pradesh Power Management Company Limited",
-    "source_url": "https://www.mppmcl.com/about",
+    "source_url": "https://www.mppmcl.com/downloads",
     "retrieved_at": "2026-12-25",
     "evidence_grade": "V1",
     "verification_status": "official_primary_source_or_tender_metadata_observed",
     "confidence": "high_for_visible_official_links",
-    "scope_limit": "Only visible links/menu labels observed; no login or private employee records accessed.",
+    "scope_limit": "No login, authentication, private employee/case data or application functions accessed. Menu placement does not prove technical ownership.",
     "review_required": true
   },
   {
@@ -3917,6 +3917,18 @@
     "verification_status": "official_primary_source_or_tender_metadata_observed",
     "confidence": "high_for_official_tender_metadata",
     "scope_limit": "Award, supplier, delivery, scope annexures and current implementation status not verified.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPPMCL-ORG-CHART-IT-ROLE-2024",
+    "claim_text": "MPPMCL's official organisation chart labelled October 2024 shows a CGM (IT) role and a System Analyst role reporting beneath the IT branch. This establishes an IT organisational role path at the date of the chart, but does not assign ownership of ERP, E-Mail, E-Office, Helpdesk, LMS, DMS, E-Learning, MPEPM or Load Forecast individually, nor establish the current 2026 organisation structure.",
+    "publisher": "Madhya Pradesh Power Management Company Limited",
+    "source_url": "https://www.mppmcl.com/_files/ugd/3be482_cb9c6d8652404d07b97edc321c72b20f.pdf",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_company_organisation_chart_observed",
+    "confidence": "high_for_charted_roles_as_of_october_2024",
+    "scope_limit": "No individual names or personal details retained. No app-by-app owner or current reporting line inferred.",
     "review_required": true
   }
 ]
