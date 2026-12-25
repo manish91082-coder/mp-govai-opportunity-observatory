@@ -3749,6 +3749,48 @@
         "explicit_p1_membership_research_source_mapping"
       ],
       "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026",
+      "related_entity_ids": [
+        "MP-PSU-POWER-MANAGEMENT",
+        "MP-PSU-POWER-TRANSMISSION",
+        "MP-PSU-POWER-GENERATION",
+        "MP-PSU-DISCOM-EAST",
+        "MP-PSU-DISCOM-WEST",
+        "MP-PSU-DISCOM-CENTRAL"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_PKVVC_539545_1",
+        "2026_MPPKV_476990_2",
+        "2026_MPPKV_511095_1",
+        "2026_MPPKV_510518_1",
+        "2025_MKVVC_412613_1",
+        "2026_MPPMC_502619_1",
+        "2026_MPPTC_496243_1",
+        "2026_MPPTC_533652_1",
+        "2026_MPPTC_483722_1",
+        "2026_MPPGC_530872_1",
+        "2026_MPPGC_838981_1",
+        "2025_MPPTC_398968_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-BOARDS-009",
+        "IGOD-MP-BOARDS-011",
+        "IGOD-MP-PSUS-002",
+        "IGOD-MP-PSUS-004",
+        "IGOD-MP-PSUS-005"
+      ],
+      "link_basis": [
+        "official_regulator_utility_directory",
+        "explicit_canonical_issuer_entity_ids",
+        "official_directory_membership_for_five_listed_IGOD_candidates"
+      ],
+      "relationship_status": "sector_roster_linked"
     }
   ]
 }
