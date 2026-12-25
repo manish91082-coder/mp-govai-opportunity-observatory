@@ -1691,3 +1691,40 @@ Data-layer acceptance commit: eac0bcad1f3e7354477c9a504e3e88f02ef5d64e; document
 
 
 Continuity ledger refresh: the 2023–2024 pre-Rule 30A portal antecedents, 21st control DE-CCA-21, source/claim register totals and 21-control verification state above are the canonical next-step context. The 26 Apr 2024 and 14 Jul 2023 circular bodies remain unread; the 30 Apr 2024 circular body is visible only through a third-party archive page while its attached PDF is sign-in gated. Do not infer current portal identity or historical department compliance.
+
+
+## Programme-level audit and execution strategy lock — 25 December 2026
+
+### Canonical state and repository verification
+- Canonical repository: `manish91082-coder/mp-govai-opportunity-observatory`, branch `main`.
+- Pre-roadmap HEAD checked: `7de269d44ac324f0e3ba1e4e483ae41cfbd29b14`.
+- Latest verified pre-roadmap Actions run: #398 SUCCESS on that HEAD. Run #397 on `c669d41a49302509a8f61f0601c1823ad5090fda` is the substantive accepted data-validation checkpoint.
+- `main` is currently unprotected; branch protection remains a repository-governance backlog item.
+- Canonical delivery strategy: `docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md`.
+- This 25 Dec addendum supersedes older README/EXECUTION_CHECKPOINT summaries where their status or counts differ.
+
+### Verified coverage gap audit
+Current JSON counts: 56 department selector candidates; 67 entity records; one office record; three canonical relationship records; 55 district candidates; ten division candidates; 55 district–division relationship rows (53 officially reported, two contradictory); 17 IGOD profile/label observations; 82 IGOD directory-only child edges; 11 department workflow hypotheses; six statewide process observations; nine Indore historical/manual-derived process observations; five opportunity hypotheses; 13 digital-system observations; 11 system-coverage observations; ten system-relationship observations; seven system-responsibility rows; 11 department/system crosswalk rows; 18 tender taxonomy categories; zero tender records; zero validated processes; zero confirmed opportunities.
+All 136 registered sources remain disabled/manual-review-only. All 21 DE/CCA compliance controls remain `not_verified`. No source monitoring, Government contact, integration, pilot or official endorsement is claimed.
+
+### Drift decision
+No mission-level drift identified. Recent Registry, IGOD, existing-system, eOffice/eHRMS/SPARROW/eMANDI, Department Enquiry/Rule 30A and procurement-source research all map to the two intelligence engines or the decision layer. However, DE/CCA research became too concentrated relative to statewide coverage. Keep that workstream bounded and parallel; the critical path is the legal/institutional master registry and office/relationship expansion. Do not repeat inaccessible-source searches without a materially different permitted route.
+
+### 25 December source-check outcome
+- Official Government Press domain search did not surface the target 09 March 2026 Gazette No.62 / GAD Notification F 6-2-0002-2026-GAD-3-I or a readable 16 March 2026 forwarding circular. Mark the original-document retrieval unresolved, not absent.
+- A third-party GAD circular index lists the 26 April 2024 circular 425/1840713/2022/3/1 and 30 April 2024 technical-assistance instruction referencing it; the visible excerpt does not establish portal identity and the original signed attachments were not retrieved.
+- A third-party Rules index lists the 06 October 2023 Business (Allocation) Rules compilation and amendments through 30 December 2025. It is not a consolidated official Schedule as of December 2026.
+- Gazette No.372 dated 04 December 2026 is a Rule 4 ministerial charge/portfolio assignment record, not a substitute for the full legal department Schedule.
+- Discovery routes and caveats are preserved in `docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md`.
+
+### Exact next execution point
+**Sprint 2 — Phase 1 Registry Gap-Closure Batch.**
+1. Obtain the current consolidated Government Business (Allocation) Rules Schedule and relevant original amendments/commencement clauses from permitted official sources.
+2. Reconcile each of the 56 selector candidates; resolve the two unmatched IGOD parent labels and seven unresolved parent edges without forced legal matches.
+3. Expand office/HOD/directorate/attached-institution records and canonical parent/reporting/ownership relationships using dated official evidence.
+4. Resolve the two contradictory district–division mappings with current primary Revenue/GAD evidence.
+5. In parallel, keep DE-CCA-21 source/portal identity checks bounded to materially different permitted routes. If the original attachment is inaccessible, preserve the blocker and continue the registry critical path.
+6. Expand systems/process research across balanced department portfolios; no new opportunity is confirmed until owner validation and an authorised baseline exist.
+7. Keep tender intake manual-only until source permissions are established.
+
+Every substantive batch must change a canonical registry or implementation artifact, add/adjust tests where applicable, pass CI, and update this continuity with exact commit/run and unresolved gaps.
