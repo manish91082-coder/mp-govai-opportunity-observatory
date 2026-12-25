@@ -351,7 +351,8 @@
       metric("Raw IGOD memberships", mx.membership_count || memberships.length, "Directory categories are not legal entity types"),
       metric("Unique exact entity matches", mx.unique_exact_entity_matches || 0, "Name/alias match only; human confirmation pending"),
       metric("No exact entity match", mx.no_exact_entity_match || 0, "Requires evidence-led identity review"),
-      metric("With child relationship reconciliation", mx.memberships_with_child_relationship_reconciliation || 0, "Directory parent placement only")
+      metric("With child relationship reconciliation", mx.memberships_with_child_relationship_reconciliation || 0, "Directory parent placement only"),
+      metric("Priority identity review queue", mx.reconciliation_priority_counts?.P1 || 0, "P1 offices, boards, statutory bodies and public entities first")
     ].join("");
     $("#igod-membership-table").innerHTML = membershipRows.length ? membershipRows.map(x => {
       const link = membershipLinks.get(x.membership_id);
