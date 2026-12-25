@@ -3654,5 +3654,77 @@
     "confidence": "high_for_commission_self_reported_legal_timeline",
     "scope_limit": "Original 1998 Gazette notification not retrieved in this increment.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-MPMKVVCL-ERP-MODULES-2010",
+    "claim_text": "MPMKVVCL official page reports Oracle ERP implementation since 01 July 2010, covering HR, Finance and Accounts, Project, and Supply Chain Management including Procurement and Inventory. It reports data centre/NOC and MPLS connectivity. Historic TCS/KPIT vendor attribution is not treated as current.",
+    "publisher": "MPMKVVCL",
+    "source_url": "https://portal.mpcz.in/web/pioneering-initiatives/",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_company_page_historical_ERP_description",
+    "confidence": "high_for_published_description_only",
+    "scope_limit": "Current live status, active users, integrations and vendor contract not verified.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-MPMKVVCL-INTERNAL-APP-CATALOGUE-2026",
+    "claim_text": "MPMKVVCL public Internal Use Applications page lists AMR Cell-MIS, BI-Dashboard, I-SHMS, Inspection Portal, MDAS, MIS Portal, NGB, CRMS, PRAYAS, RAPDRP, RMTL Management System and SAUBHAGYA among other applications. Active status, owners and integrations are not stated.",
+    "publisher": "MPMKVVCL",
+    "source_url": "https://portal.mpcz.in/web/employee-corner/in-house-applications/",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_internal_application_catalogue",
+    "confidence": "high_for_published_description_only",
+    "scope_limit": "Catalogue is not proof of current production status or integration.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-SLDC-PORTAL-CAPABILITIES-2026",
+    "claim_text": "SLDC portal exposes scheduling, declared capacity, requisitions, injection/drawal schedules, STOA, DISCOM surplus, state energy account, DSM, wind/solar DSM, REC, meter-interface reports, SEM data and operating/outage procedures.",
+    "publisher": "SLDC Madhya Pradesh",
+    "source_url": "https://sldcmpindia.in/",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_operational_portal_menu_observation",
+    "confidence": "high_for_published_description_only",
+    "scope_limit": "Public menu does not establish complete internal architecture or data integration.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-SLDC-SCHEDULING-PROCESS-2024",
+    "claim_text": "2024 SLDC Operating Procedure describes day-ahead scheduling, real-time revisions, implemented schedules and ABT meter data used for weekly State DSM, renewable energy and reactive energy accounts. It states implemented schedules are issued within three days after day end or receipt of WRLDC implemented schedule, whichever is later.",
+    "publisher": "SLDC Madhya Pradesh",
+    "source_url": "https://sldcmpindia.com/uploads/download/operatingprocedure1.pdf",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_operating_procedure_workflow_extracted",
+    "confidence": "high_for_published_description_only",
+    "scope_limit": "2024 published procedure; current revision, performance and gaps not verified.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPERC-EFILING-LAUNCH-AND-PHYSICAL-TRANSITION-2024",
+    "claim_text": "MPERC says its e-Filing portal launched on 15 Aug 2024 and physical petition submission continued until further instructions during transition. Operational procedure and filing manuals are linked.",
+    "publisher": "MPERC",
+    "source_url": "https://mperc.in/page/e-filing",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_commission_e_filing_notice",
+    "confidence": "high_for_published_description_only",
+    "scope_limit": "Do not assume physical filing has since ceased without a later order.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-DISCOM-CONSUMER-PORTAL-CAPABILITIES-2026",
+    "claim_text": "MP Electricity Distribution Portal presents bill viewing/payment, account management, bill history, reminders and complaint registration across Bhopal, Jabalpur and Indore DISCOMs. This is consumer-facing, not evidence of an internal workforce system or integration to each DISCOM ERP.",
+    "publisher": "MPOnline / MP Electricity Distribution Portal",
+    "source_url": "https://mpeb.mponline.gov.in/mpebnew",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_consumer_portal_feature_observation",
+    "confidence": "high_for_published_description_only",
+    "scope_limit": "No consumer records accessed; backend, payment reconciliation and system-of-record mapping not verified.",
+    "review_required": true
   }
 ]
