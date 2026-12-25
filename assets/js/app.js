@@ -45,22 +45,74 @@
   }
 
   function renderOverview() {
-    const verified = [...arr("entities"), ...arr("departments"), ...arr("opportunities"), ...arr("tenders")]
-      .filter(x => x.verification_status === "verified").length;
+    const departments = arr("departments");
+    const entities = arr("entities");
+    const offices = arr("offices");
+    const tenders = arr("tenders");
     const sources = arr("sources");
+    const digital = arr("digital_system_observations");
+    const confirmedOpportunities = arr("opportunities");
+    const hypotheses = [
+      ...arr("opportunity_hypotheses"),
+      ...arr("department_workflow_hypotheses"),
+      ...arr("msme_workflow_hypotheses"),
+      ...arr("statewide_legal_workflow_hypotheses")
+    ];
     const enabledSources = sources.filter(x => x.enabled === true && x.terms_review_status === "approved").length;
+    const energy = data().energy_ecosystem_architecture_baseline || {};
+    const energyProcesses = data().energy_sector_process_baseline;
+    const mppmcl = data().mppmcl_application_owner_inventory || {};
+    const sap = data().mpptcl_sap_migration_scope_baseline || {};
+    const energySystems = Array.isArray(energy.system_inventory) ? energy.system_inventory.length : 0;
+    const energyProcessCount = Array.isArray(energyProcesses) ? energyProcesses.length : 0;
+    const mppmclApps = Array.isArray(mppmcl.applications) ? mppmcl.applications.length : 0;
+    const sapScope = Array.isArray(sap.scope_items) ? sap.scope_items.length : 0;
+    const officialTenderReported = tenders.filter(x => x.verification_status === "officially_reported").length;
+    const pendingTenderReview = tenders.filter(x => x.verification_status === "pending" || x.review?.review_status === "needs_more_evidence" || x.review?.review_status === "needs_official_primary_source").length;
     const lastRun = arr("scan_runs").slice(-1)[0];
+
     $("#overview-metrics").innerHTML = [
-      metric(t("entitiesCount"), count("departments"), state.lang === "hi" ? "e-Service entries; GAD master total नहीं" : "e-Service entries; not the GAD master total"),
-      metric(t("opportunitiesCount"), count("opportunities"), t("dataPending")),
-      metric(t("tendersCount"), count("tenders"), t("dataPending")),
-      metric(t("verified"), verified, "V1/V2 verified or officially reported only")
+      metric(state.lang === "hi" ? "विभागीय directory labels" : "Department directory labels", departments.length, state.lang === "hi" ? "e-Service labels; कानूनी master count नहीं" : "e-Service labels; not a legal master count"),
+      metric(state.lang === "hi" ? "संस्था candidates" : "Institution candidates", entities.length, state.lang === "hi" ? "मिश्रित legal / directory status" : "Mixed legal / directory status"),
+      metric(state.lang === "hi" ? "Technology tender records" : "Technology tender records", tenders.length, state.lang === "hi" ? "विभिन्न verification states" : "Mixed verification states"),
+      metric(state.lang === "hi" ? "पुष्ट automation opportunities" : "Confirmed automation opportunities", confirmedOpportunities.length, state.lang === "hi" ? "Owner-validated registry; अभी कोई नहीं" : "Owner-validated registry; none yet")
     ].join("");
+
     $("#source-health").innerHTML = `
-      <div class="health-line"><span>${state.lang === "hi" ? "पंजीकृत स्रोत" : "Registered sources"}</span><strong>${sources.length}</strong></div>
-      <div class="health-line"><span>${state.lang === "hi" ? "स्वीकृत एवं सक्षम स्रोत" : "Approved and enabled sources"}</span><strong>${enabledSources}</strong></div>
-      <div class="health-line"><span>${t("lastRun")}</span><strong>${esc(lastRun?.finished_at || "Not run")}</strong></div>
-      <div class="health-line"><span>${state.lang === "hi" ? "परियोजना अवस्था" : "Project state"}</span><strong>Phase 1 · Master registry reconciliation</strong></div>`;
+      <div class="health-line"><span>${state.lang === "hi" ? "पंजीकृत सार्वजनिक स्रोत" : "Registered public sources"}</span><strong>${sources.length}</strong></div>
+      <div class="health-line"><span>${state.lang === "hi" ? "स्वीकृत एवं सक्षम monitoring sources" : "Approved and enabled monitoring sources"}</span><strong>${enabledSources}</strong></div>
+      <div class="health-line"><span>${state.lang === "hi" ? "Tender records · official status reported" : "Tender records · official status reported"}</span><strong>${officialTenderReported}</strong></div>
+      <div class="health-line"><span>${state.lang === "hi" ? "Tender records · review pending" : "Tender records · review pending"}</span><strong>${pendingTenderReview}</strong></div>
+      <div class="health-line"><span>${t("lastRun")}</span><strong>${esc(lastRun?.finished_at || (state.lang === "hi" ? "कोई automated scan नहीं" : "No automated scan"))}</strong></div>
+      <div class="health-line"><span>${state.lang === "hi" ? "Research hypotheses" : "Research hypotheses"}</span><strong>${hypotheses.length}</strong></div>`;
+
+    $("#statewide-coverage-grid").innerHTML = [
+      metric(state.lang === "hi" ? "HOD / Office records" : "HOD / Office records", offices.length, state.lang === "hi" ? "अभी अत्यंत अपूर्ण registry" : "Registry remains highly incomplete"),
+      metric(state.lang === "hi" ? "Digital system observations" : "Digital system observations", digital.length, state.lang === "hi" ? "Public evidence; production status अलग" : "Public evidence; production status separate"),
+      metric(state.lang === "hi" ? "Statewide process observations" : "Statewide process observations", arr("statewide_process_observations").length, state.lang === "hi" ? "प्रकाशित workflow evidence" : "Published workflow evidence"),
+      metric(state.lang === "hi" ? "Workflow hypotheses" : "Workflow hypotheses", hypotheses.length, state.lang === "hi" ? "Gap प्रमाणित नहीं" : "Not confirmed gaps")
+    ].join("");
+
+    $("#energy-dashboard-summary").innerHTML = [
+      metric(state.lang === "hi" ? "Energy system inventory" : "Energy system inventory", energySystems, state.lang === "hi" ? "Cross-entity baseline records" : "Cross-entity baseline records"),
+      metric(state.lang === "hi" ? "Energy process baselines" : "Energy process baselines", energyProcessCount, state.lang === "hi" ? "Documented process candidates" : "Documented process candidates"),
+      metric(state.lang === "hi" ? "MPPMCL application links" : "MPPMCL application links", mppmclApps, state.lang === "hi" ? "Owner verification pending" : "Owner verification pending"),
+      metric(state.lang === "hi" ? "MPPTCL SAP scope areas" : "MPPTCL SAP scope areas", sapScope, state.lang === "hi" ? "Procurement scope, implementation unverified" : "Procurement scope; implementation unverified")
+    ].join("");
+
+    const recentTenders = tenders.slice(-6).reverse();
+    $("#overview-tender-table").innerHTML = recentTenders.length ? recentTenders.map(x => {
+      const issuer = x.issuer_name_as_published || x.issuing_entity_id || "Issuer unresolved";
+      const status = x.current_status || "unknown";
+      return `<tr><td><strong>${esc(x.title || x.tender_id)}</strong><div class="muted">${esc(x.tender_id)} · ${esc(x.reference_number || "Reference not published")}</div></td><td>${esc(issuer)}</td><td>${badge(status)}</td><td>${esc(x.last_verified_at || "Verification pending")}</td><td><a href="${esc(x.official_portal_url || "#")}" target="_blank" rel="noopener">${state.lang === "hi" ? "स्रोत" : "Source"}</a></td></tr>`;
+    }).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
+
+    $("#overview-status-note").innerHTML = `
+      <div class="health-line"><span>${state.lang === "hi" ? "पुष्ट अवसर" : "Validated opportunities"}</span><strong>${confirmedOpportunities.length}</strong></div>
+      <div class="health-line"><span>${state.lang === "hi" ? "Research-only hypotheses" : "Research-only hypotheses"}</span><strong>${hypotheses.length}</strong></div>
+      <div class="health-line"><span>${state.lang === "hi" ? "Automated source monitoring" : "Automated source monitoring"}</span><strong>${enabledSources > 0 ? "Partially enabled" : (state.lang === "hi" ? "बंद / manual review" : "Off / manual review")}</strong></div>
+      <p class="muted">${state.lang === "hi" ? "यह dashboard उपलब्ध public research को दिखाता है। खाली verified registry का अर्थ समस्या या tender का न होना नहीं है। कोई AI backend, live government integration या automated tender scraping सक्रिय नहीं है।" : "This dashboard presents currently available public research. An empty verified registry does not mean no problem or tender exists. No AI backend, live government integration or automated tender scraping is active."}</p>`;
+
     $("#recent-list").innerHTML = arr("changelog").length ? arr("changelog").slice(-5).reverse().map(x => `<li>${esc(x.summary || x.event || "Update")}</li>`).join("") : `<li>${t("noRecords")}</li>`;
     $("#scope-note").textContent = t("scope");
     renderDirectoryReconciliation();
