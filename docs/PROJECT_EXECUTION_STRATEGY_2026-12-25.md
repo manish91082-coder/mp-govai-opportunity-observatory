@@ -450,3 +450,11 @@ MPSBB entity `effective_from` is now `2005-04-11` with `effective_date_status` e
 
 ### Next
 Retrieve the original Gazette Extraordinary of 11 Apr 2005, notification `F 1-2-2002-LVII`, and record the operative constitution provision and page/hash. The Business (Allocation) Schedule investigation remains separate; Forest/Panchayat are still unresolved there.
+
+
+### Accepted MPSBB date-reconciliation increment — 25 Dec 2026
+- Official publications now corroborate MPSBB constitution effective date as 11 Apr 2005: NBA AR 2008–09 p44, MP Forest-hosted MPSBB Quiz/Leadership Book 2019 p33, MPSBB RFP 2024 p5, plus Gazette No.309/2025 citation to Notification F 1-2-2002-LVII published in the MP Extraordinary Gazette 11 Apr 2005.
+- Entity `MP-BODY-STATE-BIODIVERSITY-BOARD.effective_from` is set to `2005-04-11` with explicitly `officially_reported` status; original 2005 notification PDF remains unread.
+- NBA AR 2004–05 p31 says Chairman not yet notified and uses the 17 Dec 2004 F.1-2/2003/LVII reference for the 2004 Rules. NBA AR 2005–06 p45 table entry retained as anomaly. NBA AR 2008–09 p32 table is explicitly SBB Rules; p44 separately says Board constituted w.e.f. 11 Apr 2005.
+- Data commit d3476ae5, test correction 3b5ef41a, Run #430 SUCCESS; 217 tests and dataset validation / JS syntax pass.
+- Original 2005 Gazette PDF/operative clause still pending. Board–Forest relationship effective date remains null; Forest/Panchayat Allocation Schedule crosswalks remain unresolved.

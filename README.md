@@ -61,7 +61,7 @@ This repository is Public. Commit only code and public, non-sensitive research. 
 
 ## Current status
 
-**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest data/test increment: `d3476ae55c7566e241dc67ea0e911832268cbc08`; CI acceptance will be recorded after validation.
+**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest accepted data increment: `d3476ae55c7566e241dc67ea0e911832268cbc08`; test correction `3b5ef41ae6053e86f96f4cdd31ba8e821643932c`; GitHub Actions Run #430 SUCCESS (217 tests, dataset validation and JavaScript syntax passed).
 
 The goal remains two connected intelligence engines plus the evidence-grounded dashboard, AI workbench and Concept Note / Mini-DPR decision layer. See [Project Execution Strategy](docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md).
 
@@ -82,6 +82,7 @@ The goal remains two connected intelligence engines plus the evidence-grounded d
 - Official Government Press /rules Acts & Rules archive is registered separately from /gazette; its page footer says Last Updated 08 Jul 2025. No individual Rules record/PDF was retrieved through the indexed inspection.
 
 **Execution control:** no mission-level drift. Department Enquiry remains bounded. Legal/institutional registry and statewide systems/process coverage remain the critical path. Never equate a Board composition notification, directory entry or departmental association with a Business (Allocation) Rules Schedule match.
+
 
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
 NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.

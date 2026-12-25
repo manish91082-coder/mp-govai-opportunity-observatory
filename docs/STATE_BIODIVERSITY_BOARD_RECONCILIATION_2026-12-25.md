@@ -130,3 +130,8 @@ Claim: `CLM-NBA-AR-2004-05-MP-SBB-CHAIRMAN-NOT-YET-NOTIFIED-RULES-REFERENCE`
 The 2004–05 NBA report is a pre-constitution snapshot and identifies the 2004 Rules notice; the 2008–09 NBA narrative and 2019/2024 MPSBB official publications report constitution on 11 April 2005. Gazette No.309/2025 quotes the separate 11 April 2005 notification No. F 1-2-2002-LVII and says it was published in the MP Extraordinary Gazette on the same date.
 
 Accordingly, MPSBB `effective_from` is now recorded as `2005-04-11` with an **officially reported** status. The original 2005 Gazette PDF has not yet been retrieved, so its full operative wording, exact printed pages and SHA-256 remain pending. The NBA Annual Report 2005–06 p45 row and the 2008–09 p32 Rules-table row remain recorded as documentary table anomalies and are not used to override the converging Board constitution date evidence.
+
+
+## 6. Accepted CI checkpoint — 25 December 2026
+
+Data/evidence commit `d3476ae55c7566e241dc67ea0e911832268cbc08`; corrected regression-test commit `3b5ef41ae6053e86f96f4cdd31ba8e821643932c`; GitHub Actions Run #430 SUCCESS. All 217 tests passed, dataset validation passed, and JavaScript syntax checks passed. Sources: 150; evidence claims: 174; entities: 70.

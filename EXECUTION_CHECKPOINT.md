@@ -976,3 +976,11 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - NBA AR 2004–05 p31 says Chairman not yet notified and associates `F.1-2/2003/LVII` dated 17 Dec 2004 with the 2004 Rules. NBA AR 2005–06 p45 repeats this reference in a table anomaly; NBA AR 2008–09 p32 is explicitly an SBB Rules table. Keep all report entries as written; do not conflate them with the 11 Apr 2005 constitution notice.
 - Source count 150; evidence claims 174; entities 70; relationships 4; offices 1.
 - Board-to-Forest affiliation edge effective_from stays null; the date of affiliation is not separately established.
+
+
+## Accepted MPSBB effective-date reconciliation — 25 December 2026
+- Data/evidence commit: `d3476ae55c7566e241dc67ea0e911832268cbc08` (sources 150; claims 174; entities 70).
+- Test correction commit: `3b5ef41ae6053e86f96f4cdd31ba8e821643932c`.
+- GitHub Actions Run #430: SUCCESS on the corrected head; 217 tests passed, dataset validation and JavaScript syntax passed.
+- Board `MP-BODY-STATE-BIODIVERSITY-BOARD.effective_from=2005-04-11` is officially reported by NBA Annual Report 2008–09 p44, MP Forest-hosted MPSBB 2019 publication p33, MPSBB RFP 2024 p5 and Gazette No.309/2025's cited original notification/date.
+- Original 11 Apr 2005 Gazette PDF and operative clause remain unretrieved. Board-to-Forest relationship `effective_from` remains null. Forest/Panchayat Business (Allocation) Schedule status remains unresolved.

@@ -203,3 +203,25 @@ Sources: 150; claims: 174. New sources and claims are in `data/sources.json` and
 
 ### 13.5 Next legal task
 Obtain original Gazette Extraordinary of 11 Apr 2005 and inspect notification `F 1-2-2002-LVII`, including operative text, commencement and printed pages. Continue original Gazette No.378/2014 and full current Business (Allocation) Schedule independently; the MPSBB determination does not resolve Forest/Panchayat Schedule placement.
+
+
+## 14. MPSBB effective-date reconciliation accepted — 25 December 2026
+
+MPSBB `MP-BODY-STATE-BIODIVERSITY-BOARD` now records `effective_from=2005-04-11` with an officially reported status, supported by converging official sources:
+- NBA Annual Report 2008–09, printed p44, section 3.7: constituted w.e.f. 11 Apr 2005.
+- Official MP Forest-hosted MPSBB Biodiversity Quiz/Leadership Book 2019, printed p33: Rules notified 17.12.2004; Board constitution notification issued 11 Apr 2005.
+- Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024, printed p5: notification regarding constitution issued 11 Apr 2005.
+- Gazette No.309/2025 quotes original notification F 1-2-2002-LVII dated 11 Apr 2005, published in the MP Extraordinary Gazette on that date.
+
+The original 11 Apr 2005 Gazette PDF and operative clause have not yet been retrieved; the entity effective date is therefore marked `officially_reported`, not original-document-verified. The Board-to-Forest relationship edge retains `effective_from=null` because the exact start of that affiliation is not separately established.
+
+### Annual-report references correctly separated
+- NBA AR 2004–05 p31 records “Chairman: Not yet notified”; its Activities section connects F.1-2/2003/LVII dated 17 Dec 2004 to the 2004 Rules. p20 lists the same reference.
+- NBA AR 2005–06 p45 lists F.1-2/2003/LVII-Bhopal dated 17 Dec 2004 in an establishment table; retained as a table anomaly because that reference/date are the Rules notification.
+- NBA AR 2008–09 p32 is explicitly a table of states which notified SBB Rules; p44 separately states MPSBB constituted w.e.f. 11 Apr 2005.
+
+### Acceptance
+- Sources 150; claims 174; entities 70; relationships 4; offices 1.
+- Data commit `d3476ae55c7566e241dc67ea0e911832268cbc08`.
+- Corrected test commit `3b5ef41ae6053e86f96f4cdd31ba8e821643932c`.
+- Run #430 SUCCESS: 217 tests, dataset validation and JavaScript syntax passed.

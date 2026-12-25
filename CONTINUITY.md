@@ -1908,3 +1908,11 @@ Current counts: 150 sources, 174 claims, 70 entities, four institutional relatio
 
 ### Exact next legal action
 Continue retrieving original Gazette Extraordinary dated 11 Apr 2005, notification `F 1-2-2002-LVII`, from the official Gazette archive or an official MPSBB/Forest records route. Capture full operative text, printed page span, issuer, commencement and SHA-256. Do not downgrade the officially reported effective date merely because the original file is not yet retrieved; do retain the original-document caveat. Continue the separate No.378/2014 and complete Business (Allocation) Rules retrieval.
+
+
+## Accepted MPSBB effective-date reconciliation — 25 December 2026
+- Data/evidence commit: `d3476ae55c7566e241dc67ea0e911832268cbc08` (sources 150; claims 174; entities 70).
+- Test correction commit: `3b5ef41ae6053e86f96f4cdd31ba8e821643932c`.
+- GitHub Actions Run #430: SUCCESS on the corrected head; 217 tests passed, dataset validation and JavaScript syntax passed.
+- Board `MP-BODY-STATE-BIODIVERSITY-BOARD.effective_from=2005-04-11` is officially reported by NBA Annual Report 2008–09 p44, MP Forest-hosted MPSBB 2019 publication p33, MPSBB RFP 2024 p5 and Gazette No.309/2025's cited original notification/date.
+- Original 11 Apr 2005 Gazette PDF and operative clause remain unretrieved. Board-to-Forest relationship `effective_from` remains null. Forest/Panchayat Business (Allocation) Schedule status remains unresolved.

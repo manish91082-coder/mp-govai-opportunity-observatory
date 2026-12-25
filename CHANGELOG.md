@@ -1,3 +1,8 @@
+## 4.29 — 25 December 2026
+- Recorded final CI acceptance of MPSBB effective-date reconciliation: data commit d3476ae5; corrected test commit 3b5ef41a; Run #430 SUCCESS.
+- 217 tests passed; dataset validation and JavaScript syntax passed.
+- MPSBB effective_from is 2005-04-11 (officially reported); original 2005 Gazette PDF remains unread. Sources 150; claims 174; entities 70.
+
 ## 4.28 — 25 December 2026
 - Added official MP Forest-hosted MPSBB 2019 publication and NBA Annual Reports 2004–05 / 2008–09 to the notification chronology.
 - Confirmed MPSBB constitution/effective date as officially reported 11 Apr 2005: NBA AR 2008–09 p44 says constituted w.e.f.; MPSBB 2019 publication p33 and 2024 RFP p5 report the notification date; Gazette No.309/2025 cites the original notification and Gazette publication date.
