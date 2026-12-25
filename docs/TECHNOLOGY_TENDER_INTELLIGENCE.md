@@ -187,3 +187,8 @@ Detailed instructions and the blank CSV template are in `docs/TENDER_CANDIDATE_I
 - CPPP's public FAQ documents human search by organisation, location/city and product category. Its XML upload guide is a publisher-side authenticated metadata-upload process, not a public read API.
 - CPPP's June 2025 newsletter states GeM bids are also displayed on CPPP. Treat this only as a dated cross-source/duplicate-detection signal, not as proof of issuer applicability or GeM API permission.
 - These findings do not change the automated access decision: all three procurement sources stay manual-review-only until the appropriate source-specific permission/feed/API and robots conditions are established.
+
+
+## MP power-sector utility coverage bridge — 25 December 2026
+MPERC's official Important Links page lists seven power-sector utilities. `data/p1_power_sector_crosswalk.json` links five IGOD P1 memberships to canonical entity records by explicit official-name variants, and then links their system/tender observations by canonical owner/issuer IDs.
+Current snapshot: 15 system observations linked to four P1 memberships; 9 tender records linked to five P1 memberships. Paschim Kshetra DISCOM is a regulator-roster-listed utility with three tender records but no matching P1 IGOD membership. Do not infer absence of systems for East DISCOM or legal ownership from the crosswalk.
