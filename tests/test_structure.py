@@ -1492,4 +1492,21 @@ class StructureTests(unittest.TestCase):
         self.assertIn("20 Aug 1998", claims["CLM-MPERC-FORMATION-1998-2003"]["claim_text"])
         self.assertIn("not legal ownership", claims["CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"]["claim_text"])
 
+
+    def test_energy_existing_systems_inventory_and_processes_are_not_gap_or_automation_claims(self):
+        systems = {x["system_observation_id"]: x for x in load("digital_system_observations.json")}
+        processes = {x["hypothesis_id"]: x for x in load("system_process_hypotheses.json")}
+        sources = {x["source_id"]: x for x in load("sources.json")}
+        self.assertIn("SYSOBS-MP-MPMKVVCL-ORACLE-ERP-2010", systems)
+        self.assertIn("SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026", systems)
+        self.assertIn("SYSOBS-MPERC-EFILING-2024", systems)
+        for key in ["MPMKVVCL-PROC-ERP-CROSS-FUNCTIONAL-001","MP-SLDC-PROC-SCHEDULING-DSM-001","MPERC-PROC-PETITION-EFILING-001"]:
+            row=processes[key]
+            self.assertEqual(row["process_volume"],"unknown")
+            self.assertEqual(row["process_gap_status"],"not_assessed")
+            self.assertFalse(row["approved_for_automation"])
+        for key in ["SRC-MP-MPMKVVCL-ERP-INITIATIVES","SRC-MP-SLDC-PORTAL-SCHEDULING-COMMERCIAL","SRC-MPERC-EFILING-PORTAL-2024"]:
+            self.assertFalse(sources[key]["enabled"])
+            self.assertEqual(sources[key]["monitoring_mode"],"manual_review_only")
+
 if __name__=="__main__": unittest.main()
