@@ -353,7 +353,7 @@
       metric("P1 institution candidates", p1Summary.p1_candidate_count || p1Records.length, "IGOD directory memberships; not legal entity count"),
       metric("Official websites listed", p1Summary.igod_listed_official_websites || 0, "As listed by IGOD; current operation not verified"),
       metric("Exact entity candidates", p1CoverageSummary.with_exact_entity_candidate || 0, "Unique exact-name matches; review pending"),
-      metric("Systems / tenders linked", (p1CoverageSummary.systems_linked_total || 0) + " / " + (p1CoverageSummary.tenders_linked_total || 0), "Exact entity-ID joins only"),
+      metric("Systems / tenders linked", (p1CoverageSummary.system_observations_linked_to_p1_memberships || 0) + " / " + (p1CoverageSummary.tender_records_linked_to_p1_memberships || 0), "MPERC-backed official-name crosswalk"),
       metric("Alternate official website candidates", p1Summary.alternate_official_website_candidates || 0, "Government directory/document linked; not directly verified"),
       metric("Stale directory lifecycle alerts", p1Summary.mpse_stale_directory_alerts || 0, "MP Stock Exchange 2015 SEBI exit order")
     ].join("");
