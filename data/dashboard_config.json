@@ -1,10 +1,14 @@
 {
   "project_name": "MP GovAI Opportunity Observatory",
   "locale_default": "hi-IN",
-  "as_of": "2026-12-23",
-  "prototype_status": "phase_1_registry_reconciliation",
+  "as_of": "2026-12-25",
+  "prototype_status": "public_dashboard_mvp_v1",
   "public_mvp": true,
-  "metrics_source": "computed_from_verified_records_only",
+  "metrics_source": "computed_from_repository_datasets_with_evidence_state_separation",
   "message_hi": "स्वतंत्र शोध एवं अवधारणा प्रोटोटाइप। सरकारी पोर्टल या सरकारी अनुमोदन नहीं।",
-  "message_en": "Independent research and concept prototype. Not an official government platform or endorsement."
+  "message_en": "Independent research and concept prototype. Not an official government platform or endorsement.",
+  "public_access": "read_only_static_dashboard",
+  "automated_monitoring": false,
+  "ai_backend_connected": false,
+  "official_government_portal": false
 }
