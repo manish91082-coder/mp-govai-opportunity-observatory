@@ -412,5 +412,353 @@
       "reviewer_role": "research_agent",
       "notes": "Cross-entity project tender. Verify whether technology deliverables are included and obtain award, TOR, project scope and approved system architecture."
     }
+  },
+  {
+    "tender_id": "2026_MPPTC_496243_1",
+    "reference_number": "IT/TR-03/2026",
+    "title": "Selection of System Integrator for Implementation or Migration of existing SAP ERP ECC Platform to SAP S4 HANA with RISE in MPPTCL",
+    "description": "Original MPPTCL tender for SAP ECC to SAP S/4HANA with RISE migration; official status page shows a retender corrigendum trail and a later tender ID 2026_MPPTC_533652_1. Do not infer award or migration completion.",
+    "issuer_name_as_published": "MP Power Transmission Co. Ltd.||MPPTCL.CE(Procurement)",
+    "issuing_entity_id": "MP-PSU-POWER-TRANSMISSION",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MP-MPPTCL-SAP-S4-TENDER-2026",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SfiiaqS5hZkIshh99JzstwQ%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "ERP_CORE_BUSINESS_SYSTEMS",
+      "CLOUD_HOSTING_DR",
+      "SYSTEM_INTEGRATION_IT_PMU"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "ERP_CORE_BUSINESS_SYSTEMS",
+        "field": "title",
+        "term": "SAP ERP ECC",
+        "score": 4
+      },
+      {
+        "category_id": "CLOUD_HOSTING_DR",
+        "field": "title",
+        "term": "RISE",
+        "score": 1
+      },
+      {
+        "category_id": "SYSTEM_INTEGRATION_IT_PMU",
+        "field": "title",
+        "term": "System Integrator",
+        "score": 4
+      }
+    ],
+    "publish_date": "2026-04-01",
+    "pre_bid_date": "2026-04-16T15:00:00+05:30",
+    "clarification_deadline": null,
+    "original_deadline": "2026-06-24T15:30:00+05:30",
+    "revised_deadline": null,
+    "bid_opening_date": "2026-06-25T15:30:00+05:30",
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T09:30:00Z",
+    "last_seen_at": "2026-12-25T09:30:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T09:30:00Z",
+        "change_type": "discovered_from_official_search_index",
+        "source_document_id": null,
+        "summary": "Original tender metadata; official status page identifies a subsequent retender/corrigendum trail. AOC and final outcome not retrieved."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T09:30:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Do not infer current award, vendor or implementation status. Retrieve original tender, corrigenda, retender and AOC."
+    }
+  },
+  {
+    "tender_id": "2026_MPPTC_533652_1",
+    "reference_number": "IT/TR-03/2026 (Snap)",
+    "title": "Selection of System Integrator for Implementation or Migration of existing SAP ERP ECC Platform to SAP S4 HANA With Rise in MPPTCL — retender/corrigendum record",
+    "description": "Later official MPPTCL retender/corrigendum page identifies this tender ID and published corrigendum details dated 23 Oct 2026. It is related to the original 2026_MPPTC_496243_1 SAP migration procurement; final award/current status not verified.",
+    "issuer_name_as_published": "MP Power Transmission Co. Ltd.||MPPTCL.CE(Procurement)",
+    "issuing_entity_id": "MP-PSU-POWER-TRANSMISSION",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MP-MPPTCL-SAP-S4-TENDER-2026",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink_10&page=FrontEndTenderDetails&service=direct&session=T&sp=SLdqC1KIiiccY15%2BxAE3jCA%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "ERP_CORE_BUSINESS_SYSTEMS",
+      "CLOUD_HOSTING_DR",
+      "SYSTEM_INTEGRATION_IT_PMU"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "ERP_CORE_BUSINESS_SYSTEMS",
+        "field": "title",
+        "term": "SAP ERP ECC",
+        "score": 4
+      },
+      {
+        "category_id": "CLOUD_HOSTING_DR",
+        "field": "title",
+        "term": "RISE",
+        "score": 1
+      },
+      {
+        "category_id": "SYSTEM_INTEGRATION_IT_PMU",
+        "field": "title",
+        "term": "System Integrator",
+        "score": 4
+      }
+    ],
+    "publish_date": "2026-09-03",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2026-10-06T16:00:00+05:30",
+    "revised_deadline": null,
+    "bid_opening_date": "2026-10-06T18:00:00+05:30",
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T09:30:00Z",
+    "last_seen_at": "2026-12-25T09:30:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T09:30:00Z",
+        "change_type": "discovered_from_official_corrigendum_page",
+        "source_document_id": null,
+        "summary": "Later tender ID and corrigendum page dated 23 Oct 2026; exact procurement relationship and award not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T09:30:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Verify whether this is formal retender, fresh tender or corrigendum-linked tender; retrieve AOC and full document trail."
+    }
+  },
+  {
+    "tender_id": "2026_MPPTC_483722_1",
+    "reference_number": "SCADA/TS-01/2025",
+    "title": "Deployment of outsourced 2 No. Computer operator super skilled category in the EE SCADA Bhopal",
+    "description": "MPPTCL tender for two outsourced computer operators at the Executive Engineer SCADA office, Bhopal; work period 365 days. Staffing support requirement only, not evidence of SCADA/EMS architecture.",
+    "issuer_name_as_published": "MP Power Transmission Co. Ltd.||MPPTCL.CE(T and C)||MPPTCL.T and C CIRCLE BHOPAL",
+    "issuing_entity_id": "MP-PSU-POWER-TRANSMISSION",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MP-MPPTCL-SCADA-OPERATOR-TENDER-2026",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndTenderDetails&service=direct&session=T&sp=SqTHFXgv%2BxkxL3T1KayGHJ%2BSJge%2FMOuBR%2BaAsI38I%2Bs4%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "IT_MANPOWER_AMC_SUPPORT"
+    ],
+    "technology_relevance_candidate": "embedded_technology_candidate",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "IT_MANPOWER_AMC_SUPPORT",
+        "field": "title",
+        "term": "computer operator",
+        "score": 4
+      }
+    ],
+    "publish_date": "2026-02-19",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2026-03-05T15:30:00+05:30",
+    "revised_deadline": null,
+    "bid_opening_date": "2026-03-06T15:30:00+05:30",
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": 650000,
+    "emd_amount": 13000,
+    "tender_fee": 590,
+    "contract_duration_months": 12,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T09:30:00Z",
+    "last_seen_at": "2026-12-25T09:30:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPTCL-SCADA-OPERATORS-TENDER-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T09:30:00Z",
+        "change_type": "discovered_from_official_tender_detail_index",
+        "source_document_id": null,
+        "summary": "Tender detail indexed with staffing scope, value and 365-day period; award/current contract not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T09:30:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "No staff names, credentials or access roles. Verify award and current contract only from official AOC/contract records."
+    }
+  },
+  {
+    "tender_id": "2026_MPPGC_530872_1",
+    "reference_number": "WT-5245",
+    "title": "Restructuring of Old 400KV system of PH 3, up gradation existing SCADA system of 400 KV system of PH 4 and integration of upgraded SCADA system with 400 KV system of PH 3 STPS Sarni",
+    "description": "MPPGCL Satpura Thermal Power Station Sarni tender for restructuring old 400kV PH3 system, upgrading PH4 SCADA and integration with PH3. Corrigendum published 27 Oct 2026. Tender/technical scope only; no OT architecture access.",
+    "issuer_name_as_published": "Madhya Pradesh Power Generating Company Limited||Chief Engineer(Gen.)-Satpura Thermal Power Station-Sarni - MPPGCL",
+    "issuing_entity_id": "MP-PSU-POWER-GENERATION",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MP-MPPGCL-SCADA-UPGRADE-TENDER-2026",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink_10&page=FrontEndTenderDetails&service=direct&session=T&sp=SekzxN6RTUSiuxFwJn4ZO0w%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "IOT_OT_SMART_SYSTEMS",
+      "SYSTEM_INTEGRATION_IT_PMU",
+      "IT_MANPOWER_AMC_SUPPORT"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "IOT_OT_SMART_SYSTEMS",
+        "field": "title",
+        "term": "SCADA",
+        "score": 4
+      },
+      {
+        "category_id": "SYSTEM_INTEGRATION_IT_PMU",
+        "field": "title",
+        "term": "integration",
+        "score": 4
+      }
+    ],
+    "publish_date": null,
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": null,
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T09:30:00Z",
+    "last_seen_at": "2026-12-25T09:30:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPGCL-SCADA-UPGRADE-TENDER-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T09:30:00Z",
+        "change_type": "discovered_from_official_corrigendum_index",
+        "source_document_id": null,
+        "summary": "Official corrigendum page identifies SCADA upgrade/integration scope and 27 Oct 2026 corrigendum; award and commissioning unknown."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T09:30:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Critical OT scope. No architecture, credentials or network access. Verify AOC, scope, cybersecurity acceptance and commissioning only from authorised documents."
+    }
+  },
+  {
+    "tender_id": "MPPGCL-WEB-PROJECT-MONITORING-2026",
+    "reference_number": null,
+    "title": "Enquiry for implementation and support of Web-Based Project Monitoring System with Reporting and Drill-Down Features for upcoming EPC Projects of MPPGCL",
+    "description": "Official ePublishing result published 21 May 2026; portal record does not expose a tender ID in the indexed result. Synthetic local key used only as a candidate identifier; no portal tender ID is claimed.",
+    "issuer_name_as_published": "Madhya Pradesh Power Generating Company Limited",
+    "issuing_entity_id": "MP-PSU-POWER-GENERATION",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MPPGCL-PROJECT-MONITORING-SYSTEM-TENDER-2026",
+    "official_portal_url": "https://eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=Sum%2B2hXs5HnPex%2FzOjMyN5A%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "SOFTWARE_APPLICATION_PORTALS",
+      "DATA_ANALYTICS_INTEROPERABILITY"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "SOFTWARE_APPLICATION_PORTALS",
+        "field": "title",
+        "term": "Web-Based Project Monitoring System",
+        "score": 4
+      },
+      {
+        "category_id": "DATA_ANALYTICS_INTEROPERABILITY",
+        "field": "title",
+        "term": "Reporting and Drill-Down",
+        "score": 4
+      }
+    ],
+    "publish_date": "2026-05-21",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2026-06-11T15:00:00+05:30",
+    "revised_deadline": null,
+    "bid_opening_date": "2026-06-11T15:30:00+05:30",
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": 0,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": 6,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-25T09:30:00Z",
+    "last_seen_at": "2026-12-25T09:30:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-MPPGCL-WEB-PROJECT-MONITORING-TENDER-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T09:30:00Z",
+        "change_type": "discovered_from_official_epublishing_result",
+        "source_document_id": null,
+        "summary": "Official ePublishing result shows 180-day implementation/support enquiry; portal ID not visible in indexed page."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": "2026-12-25T09:30:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Local candidate ID is not an official tender ID. Verify original portal identifier, award and implementation; value ₹0.00 is as displayed and not an award value."
+    }
   }
 ]
