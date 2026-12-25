@@ -344,18 +344,24 @@
     $("#igod-category-table").innerHTML = categories.length ? categories.map(x => `<tr><td>${esc(x.category_label)}</td><td>${esc(x.result_count)}</td><td>${esc(x.captured_named_entries)} / ${esc(x.result_count)}</td><td>${esc(x.page_last_updated)}</td><td>${esc(x.capture_status)}</td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
     const q = state.query.toLowerCase();
     const p1Queue = data().p1_institution_verification_queue || {};
+    const p1Coverage = data().p1_institution_coverage || {};
     const p1Records = p1Queue.records || [];
+    const coverageRows = new Map((p1Coverage.records || []).map(x => [x.membership_id,x]));
     const p1Summary = p1Queue.summary || {};
+    const coverageSummary = p1Coverage.summary || {};
     $("#p1-institution-queue-summary").innerHTML = [
       metric("P1 institution candidates", p1Summary.p1_candidate_count || p1Records.length, "IGOD directory memberships; not legal entity count"),
       metric("Official websites listed", p1Summary.igod_listed_official_websites || 0, "As listed by IGOD; current operation not verified"),
-      metric("Official websites not listed", p1Summary.missing_igod_listed_websites || 0, "Requires alternate official source research"),
-      metric("Entity identity candidates", p1Summary.exact_entity_name_candidates || 0, "Exact name matches; human review pending")
+      metric("Exact entity candidates", coverageSummary.with_exact_entity_candidate || 0, "Unique exact-name matches; review pending"),
+      metric("Systems / tenders linked", (coverageSummary.systems_linked_total || 0) + " / " + (coverageSummary.tenders_linked_total || 0), "Exact entity-ID joins only")
     ].join("");
     const p1Visible = p1Records.filter(x => `${x.display_name} ${x.directory_category} ${x.membership_id} ${x.verification_status}`.toLowerCase().includes(q));
-    $("#p1-institution-queue-count").textContent = `Showing ${p1Visible.length} of ${p1Records.length} priority candidates. Legal parentage, establishment instruments and organisation charts are not yet verified.`;
-    $("#p1-institution-queue-table").innerHTML = p1Visible.length ? p1Visible.map(x => `<tr><td><strong>${esc(x.display_name)}</strong><div class="muted">${esc(x.membership_id)}</div></td><td>${esc(x.directory_category)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Official site ↗</a>` : "Not listed"}</td><td>${x.directory_category_source_url ? `<a href="${esc(x.directory_category_source_url)}" target="_blank" rel="noopener">IGOD listing ↗</a>` : "Not recorded"}</td><td>${esc(x.exact_entity_match_status)}</td><td>${esc(x.relationship_reconciliation_count)}</td><td>${esc(x.verification_status)}</td></tr>`).join("") : `<tr><td colspan="7" class="empty">${t("noRecords")}</td></tr>`;
-        const membershipCrosswalk = data().igod_membership_entity_crosswalk || {};
+    $("#p1-institution-queue-count").textContent = `Showing ${p1Visible.length} of ${p1Records.length} priority candidates. Legal parentage, establishment instruments and organisation charts are not yet verified. System/tender counts appear only where an exact canonical entity-ID link exists.`;
+    $("#p1-institution-queue-table").innerHTML = p1Visible.length ? p1Visible.map(x => {
+      const c = coverageRows.get(x.membership_id) || {};
+      return `<tr><td><strong>${esc(x.display_name)}</strong><div class="muted">${esc(x.membership_id)}</div></td><td>${esc(x.directory_category)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Official site ↗</a>` : "Not listed"}</td><td>${x.directory_category_source_url ? `<a href="${esc(x.directory_category_source_url)}" target="_blank" rel="noopener">IGOD listing ↗</a>` : "Not recorded"}</td><td>${esc(x.exact_entity_match_status)}</td><td>${esc(c.system_observation_ids?.length || 0)}</td><td>${esc(c.tender_ids?.length || 0)}</td><td>${esc(x.verification_status)}</td></tr>`;
+    }).join("") : `<tr><td colspan="8" class="empty">${t("noRecords")}</td></tr>`;
+    const membershipCrosswalk = data().igod_membership_entity_crosswalk || {};
     const membershipLinks = new Map((membershipCrosswalk.records || []).map(x => [x.membership_id,x]));
     const membershipRows = memberships.filter(x => `${x.display_name} ${x.directory_category}`.toLowerCase().includes(q));
     const mx = membershipCrosswalk.summary || {};
