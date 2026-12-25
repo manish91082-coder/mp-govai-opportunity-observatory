@@ -2291,3 +2291,11 @@ Added `data/p1_institution_verification_queue.json` for all 67 P1 candidates. Th
 - `data/source_relationships.json` now contains 238 records and 56 exact website-to-IGOD-membership links. 12 resources remain without an explicit relationship; existing entity/system/tender and evidence-claim metrics are preserved.
 - P1 queue: 67 directory-only candidates; 2 exact-name identity candidates; 0 legal parentage verified; 0 establishment instruments or current organisation charts verified.
 The Government Entities dashboard now displays the P1 queue with official-site links, IGOD category evidence, exact entity-match status, related directory edges and verification state. Search uses the existing entity search field. No scraping, automated monitoring, fuzzy matching, legal inference or Government-system connection was enabled.
+
+
+## P1 institutional technology-coverage matrix — 25 December 2026
+Added `data/p1_institution_coverage.json` for all 67 P1 IGOD memberships. The matrix joins only unique exact-name candidate entity IDs to system owner IDs, tender issuer IDs and explicit workflow entity IDs. No fuzzy-name joins or parentage inference are used.
+- 67 P1 memberships; 56 have an IGOD-listed website URL; 2 have unique exact-name entity candidates.
+- 0 P1 memberships currently have an exact entity-ID link to a system observation, tender record or workflow hypothesis. This is a current canonical-data linkage gap, not proof that the institutions have no systems, tenders or workflows.
+- Government Entities P1 table now shows Systems and Tenders counts alongside identity and verification status. Counts remain zero unless explicit exact entity-ID joins exist.
+Next execution should resolve the P1 entity candidates through primary establishment/parentage evidence and improve tender issuer coverage across the 67 candidates; do not create guessed links or duplicate entity records.
