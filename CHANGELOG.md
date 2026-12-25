@@ -1,3 +1,13 @@
+## 4.36 — 25 December 2026
+- Added three-DISCOM cross-system reconciliation for Central MPMKVVCL, East MPPoKVVCL and West MPPaKVVCL.
+- Captured six official procurement signals: East ERP modernization; West IT application licences/services, Oracle ATS and Data Centre/WAN support; Central Oracle ERP ATS; MPPMCL KfW system-strengthening consultant.
+- Added 2018 Central DISCOM ERP module-accountability circular and MPERC's zonal consumer-grievance escalation guide.
+- Added `data/discom_cross_system_reconciliation.json` with three DISCOM profiles, six procurement evidence records and five cross-system handoffs.
+- Registered eight sources and eight evidence claims; all disabled/manual-review-only. No tender award, production system state, integration, system-of-record or process gap inferred.
+- Counts: entities 86; relationships 16; digital systems 18; Energy process baseline 3; sources 172; evidence claims 197.
+- Tender dataset remains empty pending official tender document/lifecycle validation.
+
+
 ## 4.35 — 25 December 2026
 - CI dataset-boundary correction: retained exactly four historical e-Mandi process hypotheses in `system_process_hypotheses.json`; added three Energy process candidates to separate `energy_sector_process_baseline.json`.
 - Updated public system observation regression test for five Energy-sector systems.
