@@ -947,7 +947,16 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "locate official website or Government source; then verify establishment and parentage",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "alternate_official_source_urls": [
+        "https://indiacode.ecourtsindia.com/madhya-pradesh-rajya-pichhda-varg-ayog-adhiniyam-1995/"
+      ],
+      "alternate_source_ids": [
+        "SRC-MP-BACKWARD-CLASSES-ACT-MIRROR"
+      ],
+      "alternate_evidence_claim_ids": [
+        "CLM-MP-BACKWARD-CLASSES-ACT-MIRROR"
+      ]
     },
     {
       "queue_id": "P1Q-IGOD-MP-COMMISSIONS-006",
@@ -1555,7 +1564,16 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "locate official website or Government source; then verify establishment and parentage",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "alternate_official_source_urls": [
+        "https://www.mpsfri.org/index.php/important-links"
+      ],
+      "alternate_source_ids": [
+        "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS"
+      ],
+      "alternate_evidence_claim_ids": [
+        "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS"
+      ]
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-007",
@@ -1823,7 +1841,16 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "locate official website or Government source; then verify establishment and parentage",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "alternate_official_source_urls": [
+        "https://www.mpsfri.org/index.php/important-links"
+      ],
+      "alternate_source_ids": [
+        "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS"
+      ],
+      "alternate_evidence_claim_ids": [
+        "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS"
+      ]
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-014",
@@ -1937,7 +1964,19 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "locate official website or Government source; then verify establishment and parentage",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "alternate_official_source_urls": [
+        "https://www.mpsfri.org/index.php/important-links",
+        "https://www.nbaindia.nic.in/index.php/node/422?language_content_entity=en"
+      ],
+      "alternate_source_ids": [
+        "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+        "SRC-MPFOREST-MPSBB-PROFILE"
+      ],
+      "alternate_evidence_claim_ids": [
+        "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+        "CLM-MPFOREST-MPSBB-PROFILE"
+      ]
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-017",
@@ -1975,7 +2014,22 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "locate official website or Government source; then verify establishment and parentage",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "alternate_official_source_urls": [
+        "https://www.mpsfri.org/index.php/important-links",
+        "https://mpforest.gov.in/HRD/trainingmodule/Federation/About%20MFP-Parc.pdf",
+        "https://trifed.tribal.gov.in/index.php/en/trifed/member-federation"
+      ],
+      "alternate_source_ids": [
+        "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+        "SRC-MPFOREST-MFP-FEDERATION-PROFILE",
+        "SRC-TRIFED-MP-MFP-MEMBER-FEDERATION"
+      ],
+      "alternate_evidence_claim_ids": [
+        "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+        "CLM-MPFOREST-MFP-FEDERATION-PROFILE",
+        "CLM-TRIFED-MP-MFP-MEMBER-FEDERATION"
+      ]
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-018",
@@ -2089,7 +2143,24 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "locate official website or Government source; then verify establishment and parentage",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "alternate_official_source_urls": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/1433856687523.pdf"
+      ],
+      "alternate_source_ids": [
+        "SRC-SEBI-MPSE-EXIT-ORDER-2015"
+      ],
+      "alternate_evidence_claim_ids": [
+        "CLM-SEBI-MPSE-EXIT-ORDER-2015"
+      ],
+      "lifecycle_review_alert": {
+        "status": "material_stale_directory_risk",
+        "source_id": "SRC-SEBI-MPSE-EXIT-ORDER-2015",
+        "claim_id": "CLM-SEBI-MPSE-EXIT-ORDER-2015",
+        "finding": "SEBI permitted MPSE to exit as a stock exchange on 9 June 2015 and directed it to change its name and stop using 'Stock Exchange'.",
+        "limit": "Do not count it as an operating recognised stock exchange. Current corporate legal existence, name and government ownership/control remain unverified.",
+        "next_action": "Check MCA company master data and current Government ownership/administrative relationship before retaining as an active MP Government institution candidate."
+      }
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-021",
@@ -2164,7 +2235,16 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "locate official website or Government source; then verify establishment and parentage",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "alternate_official_source_urls": [
+        "https://mprenewable.nic.in/uploads/2024/Pre-Bid%20Meeting%20Notice%2028-11-2024.pdf"
+      ],
+      "alternate_source_ids": [
+        "SRC-MPUVNL-OFFICIAL-RFP-2024"
+      ],
+      "alternate_evidence_claim_ids": [
+        "CLM-MPUVNL-OFFICIAL-RFP-2024"
+      ]
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-023",
