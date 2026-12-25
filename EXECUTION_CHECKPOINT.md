@@ -1189,3 +1189,15 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - No live SCADA/EMS/OT/grid systems, telemetry, credentials, employee or consumer data accessed. No AI proposed in dispatch/protection controls.
 - Previous Energy process dataset test updated to allow expansion beyond the original 3 records; all process volumes remain unknown, gaps not assessed and automation approvals false.
 - Exact next step: obtain owner-authorised aggregate current-state inventories and award/contract/acceptance evidence for e-Genco, SAP migration, SCADA upgrades, MPPMCL apps and SLDC AMR/ABT/SEA/DSM. Build app-owner-contract-interface crosswalk before any opportunity scoring.
+
+
+# Latest execution checkpoint — 25 December 2026
+
+- Current dashboard: public read-only static MVP at https://mp-govai-opportunity-observatory.vercel.app/ ; production deployment READY. Main views: Overview, Government Entities, Tenders, Opportunities, Evidence Centre, Mini-DPR Studio. This is not the completed statewide intelligence ecosystem; AI backend and unattended source monitoring are not connected.
+- Latest accepted data commit: `29f6016ff8521993bb6da0de73b8ce5a6b033dab`; this commit reconciles source relationship metrics after MPERC roster addition. Latest dashboard deployment commit: `5a51d8b37dffa0cdbb13873f9bb4e455c757f8d5`.
+- CI Run #622: SUCCESS (dataset validation, structure tests, JavaScript syntax).
+- Data: 246 sources, 216 claims, 86 entity candidates, 56 department selector candidates, 31 system observations, 6 process observations, 12 tender records/candidates, 5 opportunity hypotheses, 0 validated opportunities.
+- P1: 67 IGOD memberships; five MPERC-backed official-name variant links to power-sector canonical candidates; 15 system observations linked to four memberships; 9 tender records linked to five memberships. Paschim Kshetra DISCOM remains an MPERC-roster-only gap in P1 membership taxonomy, despite three tender records.
+- Legal registers: 18 rule-version register objects/entries as structured (including base and instrument records); 10 identified Business (Allocation) Schedule amendments; 21 CCA/Department Enquiry controls, all not_verified; procurement rules allocation from MSME to Finance is cabinet-approved but implementing notification/effective date pending. Full consolidated current Schedule not yet verified; authoritative current department count remains null.
+- Online resources: 246 records in `data/sources.json`; all resource access is governed by per-record status. No unattended source monitoring approved. See `docs/CHAT_THREAD_HANDOFF_2026-12-25.md` for complete resource/rules map.
+- Immediate next action: audit/fix the existing dashboard's view-to-dataset mapping and stale copy, then build out Finance, Urban Development, MSME/Industry and Agriculture coverage in parallel bounded batches. Do not restart P1 discovery or the Power sector research already completed.
