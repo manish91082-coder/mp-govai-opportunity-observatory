@@ -683,3 +683,15 @@ The accepted main branch now holds 136 sources, 160 evidence claims, 13 digital 
 - Phase 8 statewide coverage/pilot dossier: NOT COMPLETE.
 
 The next release sequence is dashboard-first (audit current UI, data binding, truthful statuses and evidence freshness), then bounded parallel coverage expansion for Finance, Urban Development, MSME/Industry and Agriculture, while procurement issuer coverage proceeds in parallel. Do not rebuild the dashboard from scratch or spend cycles deep-diving one isolated institution without a statewide coverage payoff.
+
+
+## Corrective programme status — AI/database/backend (25 December 2026)
+
+The current static dashboard is not the target AI-powered ecosystem. The database/API, AI/RAG assistant and agent runtime are not implemented. The user's live data-visibility complaint remains an open functional defect. Treat the following as new critical phases, not optional polish:
+
+- Phase 2A: production browser data-loading diagnostics and fix.
+- Phase 2B: dedicated database + API + secure server-side configuration, after confirming a zero-cost viable platform.
+- Phase 2C: evidence-grounded bilingual AI copilot, retrieval and evaluation.
+- Phase 2D: orchestrated agent workflows, source ingestion/review and AI-assisted Mini-DPR.
+
+Full acceptance criteria: `docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md`.
