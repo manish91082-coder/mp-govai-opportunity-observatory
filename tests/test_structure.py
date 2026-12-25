@@ -297,7 +297,7 @@ class StructureTests(unittest.TestCase):
         self.assertIn("File movement, dispatch, follow-up and send-back",topics)
     def test_public_system_observations_do_not_infer_employee_usage(self):
         rows=load("digital_system_observations.json")
-        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha","eUttar — Vidhan Sabha Questions Reply Management System","Chief Secretary Office MIS","Madhya Pradesh eCabinet","Chief Minister Office CM Dashboard","Integrated eMANDI and eANUGYA","Madhya Pradesh eHRMS","SPARROW / APAR and Immovable Property Returns","SARTHAK — GIS Attendance Management System","MandiBoard Upasthiti App","Madhya Pradesh Department Enquiry System","MPMKVVCL Oracle ERP / System Integration Project","MPMKVVCL Internal Use Applications catalogue","MP SLDC scheduling and commercial information portal","MPERC e-Filing Portal","MP Electricity Distribution Portal / MPOnline gateway","MPPGCL Project e-Genco — ERP, ICT, data centre and planned Generation Control Centre","MPPTCL SAP ERP ECC to SAP S/4HANA with RISE migration procurement","MPPTCL Executive Engineer SCADA Bhopal — support staffing procurement","MPPMCL official employee and other applications catalogue"})
+        self.assertEqual({x["system_name"] for x in rows},{"Indore GIS","eOffice (district resource catalogue)","e-VidhanSabha","eUttar — Vidhan Sabha Questions Reply Management System","Chief Secretary Office MIS","Madhya Pradesh eCabinet","Chief Minister Office CM Dashboard","Integrated eMANDI and eANUGYA","Madhya Pradesh eHRMS","SPARROW / APAR and Immovable Property Returns","SARTHAK — GIS Attendance Management System","MandiBoard Upasthiti App","Madhya Pradesh Department Enquiry System","MPMKVVCL Oracle ERP / System Integration Project","MPMKVVCL Internal Use Applications catalogue","MP SLDC scheduling and commercial information portal","MPERC e-Filing Portal","MP Electricity Distribution Portal / MPOnline gateway","MPPGCL Project e-Genco — ERP, ICT, data centre and planned Generation Control Centre","MPPTCL SAP ERP ECC to SAP S/4HANA with RISE migration procurement","MPPTCL Executive Engineer SCADA Bhopal — support staffing procurement","MPPMCL official employee and other applications catalogue","MPPMCL ERP — official Employee Corner link","MPPMCL E-Mail — official Employee Corner link","MPPMCL E-Office — official Employee Corner link","MPPMCL Helpdesk — official Employee Corner link","MPPMCL LMS — official Other Applications link","MPPMCL DMS — official Other Applications link","MPPMCL E-Learning — official Other Applications link","MPPMCL MPEPM — official Other Applications link","MPPMCL Load Forecast — official Other Applications link"})
         self.assertTrue(all(x["employee_workflow_usage"]=="not_verified" for x in rows))
         self.assertTrue(all(x["department_integrations"]=="not_verified" for x in rows))
         eoffice=next(x for x in rows if x["system_name"]=="eOffice (district resource catalogue)")
@@ -1556,10 +1556,10 @@ class StructureTests(unittest.TestCase):
             self.assertEqual(row["process_volume"], "unknown")
             self.assertEqual(row["process_gap_status"], "not_assessed")
             self.assertFalse(row["approved_for_automation"])
-        for key in ["2026_MPPTC_496243_1","2026_MPPTC_533652_1","2026_MPPTC_483722_1","2026_MPPGC_530872_1","MPPGCL-WEB-PROJECT-MONITORING-2026"]:
-            self.assertEqual(tenders[key]["current_status"], "unknown")
-            self.assertEqual(tenders[key]["verification_status"], "pending")
-            self.assertIsNone(tenders[key]["last_verified_at"])
+        for key in ["2026_MPPTC_496243_1","2026_MPPTC_533652_1","2026_MPPTC_483722_1","2026_MPPGC_530872_1","2026_MPPGC_838981_1"]:
+            self.assertEqual(tenders[key]["verification_status"], "officially_reported")
+            self.assertIsNotNone(tenders[key]["last_verified_at"])
+            self.assertEqual(tenders[key]["review"]["review_status"], "needs_more_evidence")
             self.assertEqual(tenders[key]["review"]["review_status"], "needs_more_evidence")
 
 
@@ -1568,11 +1568,38 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(len(data["scope_entities"]), 7)
         self.assertEqual(len(data["cross_entity_handoffs"]), 7)
         self.assertEqual(len(data["procurement_candidates"]), 5)
-        self.assertEqual(len(data["system_inventory"]), 6)
+        self.assertEqual(len(data["system_inventory"]), 16)
         self.assertTrue(data["decision_controls"]["no_live_scada_ems_ot_or_grid_access"])
         self.assertTrue(data["decision_controls"]["no_ai_in_dispatch_or_protection_controls"])
         self.assertTrue(data["decision_controls"]["all_tender_awards_unverified"])
         self.assertTrue(data["decision_controls"]["no_process_gap_or_savings_claimed"])
-        self.assertTrue(all(x["status"] == "unknown_pending_review" for x in data["procurement_candidates"]))
+        self.assertEqual(next(x for x in data["procurement_candidates"] if x["tender_id"] == "2026_MPPTC_496243_1")["status"], "retendered_original_tender")
+        self.assertEqual(next(x for x in data["procurement_candidates"] if x["tender_id"] == "2026_MPPGC_838981_1")["status"], "bid_opening_passed_outcome_unknown")
+
+
+    def test_mppmcl_application_owner_inventory_is_link_evidence_not_owner_inference(self):
+        data = load("mppmcl_application_owner_inventory.json")
+        self.assertEqual(len(data["applications"]), 9)
+        self.assertEqual(data["organisation_role_evidence"]["roles_observed"], ["CGM (IT)", "System Analyst"])
+        self.assertTrue(data["decision_controls"]["no_login_attempted"])
+        self.assertTrue(data["decision_controls"]["no_credentials_or_private_data_accessed"])
+        self.assertTrue(data["decision_controls"]["all_owner_assignments_pending"])
+        for app in data["applications"]:
+            self.assertEqual(app["technical_owner"], "not_verified")
+            self.assertEqual(app["business_owner"], "not_verified")
+            self.assertEqual(app["data_controller"], "not_verified")
+            self.assertEqual(app["system_of_record_status"], "not_verified")
+            self.assertTrue(app["review_required"])
+
+    def test_energy_tender_lifecycle_records_distinguish_retender_from_award(self):
+        tenders = {x["tender_id"]: x for x in load("tenders.json")}
+        self.assertEqual(tenders["2026_MPPTC_496243_1"]["current_status"], "retendered")
+        self.assertTrue(any(x["event_type"] == "official_retender_corrigendum" for x in tenders["2026_MPPTC_496243_1"]["lifecycle_observations"]))
+        self.assertEqual(tenders["2026_MPPTC_533652_1"]["current_status"], "unknown")
+        self.assertTrue(any(x["event_type"] == "official_snap_bid_published" for x in tenders["2026_MPPTC_533652_1"]["lifecycle_observations"]))
+        self.assertIn("2026_MPPGC_838981_1", tenders)
+        for key in ["2026_MPPTC_533652_1","2026_MPPTC_483722_1","2026_MPPGC_530872_1","2026_MPPGC_838981_1"]:
+            self.assertEqual(tenders[key]["current_status"], "unknown")
+            self.assertTrue(all(x["award_status"] == "not_verified" for x in tenders[key]["lifecycle_observations"]))
 
 if __name__=="__main__": unittest.main()
