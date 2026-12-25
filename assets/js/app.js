@@ -829,8 +829,37 @@
     return `<span class="badge badge-${esc(s.replace(/[^a-z0-9_-]/g,"-"))}">${esc(status || "pending")}</span>`;
   }
 
+
+  function renderDataHealth() {
+    const panel = $("#data-health");
+    if (!panel || !window.GOVAI) return;
+    const loaded = Number(window.GOVAI.loadedCount || 0);
+    const total = Number(window.GOVAI.totalCount || 0);
+    const failed = Array.isArray(window.GOVAI.loadErrors) ? window.GOVAI.loadErrors : [];
+    const title = panel.querySelector(".data-health-title");
+    const detail = panel.querySelector(".data-health-detail");
+    const diagnostics = panel.querySelector(".data-health-errors");
+    const list = panel.querySelector(".data-health-error-list");
+    panel.classList.toggle("has-errors", failed.length > 0);
+    title.textContent = failed.length
+      ? (state.lang === "hi" ? "डेटा लोडिंग में समस्या मिली" : "Dataset loading errors detected")
+      : (state.lang === "hi" ? "शोध डेटा सफलतापूर्वक लोड हुआ" : "Research datasets loaded successfully");
+    detail.textContent = state.lang === "hi"
+      ? `${loaded}/${total} datasets सफलतापूर्वक लोड · ${failed.length} विफल · जाँच: ${window.GOVAI.completedAt || "जारी"}`
+      : `${loaded}/${total} datasets loaded · ${failed.length} failed · checked: ${window.GOVAI.completedAt || "pending"}`;
+    if (diagnostics && list) {
+      diagnostics.classList.toggle("hidden", failed.length === 0);
+      list.replaceChildren(...failed.map(item => {
+        const li = document.createElement("li");
+        li.textContent = `${item.dataset}: ${item.error} (${item.url})`;
+        return li;
+      }));
+    }
+  }
+
   function render() {
     if (!window.GOVAI) return;
+    renderDataHealth();
     renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence(); renderDprStudio();
     $("#studio-note").textContent = t("proposalNote");
     $("#nav-label-overview").textContent = t("overview");
