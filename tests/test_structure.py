@@ -1613,4 +1613,20 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(data["decision_controls"]["no_live_network_or_ot_access"])
         self.assertTrue(all(x["implementation_status"] in {"not_verified", "scope_ambiguity_open", "not_in_use_as_per_prebid_response"} for x in data["scope_items"]))
 
+
+    def test_mpptcl_sap_predecessor_consultancy_is_separate_and_secondary_until_primary_aoc(self):
+        tenders = {x["tender_id"]: x for x in load("tenders.json")}
+        sources = {x["source_id"]: x for x in load("sources.json")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims.json")}
+        row = tenders["2025_MPPTC_398968_1"]
+        self.assertEqual(row["verification_status"], "secondary_reported")
+        self.assertEqual(row["current_status"], "award_reported_by_secondary_source_official_aoc_not_verified")
+        self.assertEqual(row["evidence_ids"], ["CLM-MPPTCL-SAP-RISE-CONSULTANCY-AOC-SECONDARY-2025"])
+        self.assertEqual(sources["SRC-MPPTCL-SAP-RISE-CONSULTANCY-AOC-2025"]["evidence_grade"], "V2")
+        self.assertEqual(claims["CLM-MPPTCL-SAP-RISE-CONSULTANCY-AOC-SECONDARY-2025"]["verification_status"], "secondary_reported_official_aoc_not_retrieved")
+        baseline = load("mpptcl_sap_migration_scope_baseline.json")
+        self.assertIn("2025_MPPTC_398968_1", baseline["tender_ids"])
+        self.assertFalse(baseline["procurement_outcome"]["predecessor_consultancy_tender"]["official_aoc_retrieved"])
+        self.assertFalse(baseline["procurement_outcome"]["predecessor_consultancy_tender"]["deliverables_accepted"])
+
 if __name__=="__main__": unittest.main()
