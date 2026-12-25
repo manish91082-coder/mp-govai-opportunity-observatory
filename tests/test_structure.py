@@ -1490,6 +1490,6 @@ class StructureTests(unittest.TestCase):
         self.assertFalse(sources["SRC-MP-ENERGY-DEPARTMENT-PORTAL"]["enabled"])
         self.assertFalse(sources["SRC-MP-ENERGY-ESD-PORTAL"]["enabled"])
         self.assertIn("20 Aug 1998", claims["CLM-MPERC-FORMATION-1998-2003"]["claim_text"])
-        self.assertIn("does not establish", claims["CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"]["claim_text"])
+        self.assertIn("not legal ownership", claims["CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"]["claim_text"])
 
 if __name__=="__main__": unittest.main()
