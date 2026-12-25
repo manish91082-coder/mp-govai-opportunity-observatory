@@ -2282,3 +2282,12 @@ The 136-membership crosswalk now carries a review-order priority, based only on 
 - P2: 54 academies/institutions and other mixed directory entries.
 - P3: 15 schemes/programmes/missions/applications, to prevent programme or portal labels from being mistaken for independent institutions.
 This priority is a research queue order, not a finding that every directory row is a legal entity. The Government Entities dashboard displays the P1 queue size.
+
+
+## P1 institution verification queue and website source registration — 25 December 2026
+Added `data/p1_institution_verification_queue.json` for all 67 P1 candidates. The queue separates IGOD listing, website URL presence, entity-name matching, child-directory relationship edges, legal identity, parentage and primary-source verification.
+- 56/67 candidates have an official website URL listed by IGOD; 11 do not.
+- Registered all 56 IGOD-listed website URLs as separate records in `data/sources.json` (total source inventory: 238). Each is `manual_review_only`, `terms_review_status=pending_manual_review`, `enabled=false`; URL registration is not direct availability/content verification.
+- `data/source_relationships.json` now contains 238 records and 56 exact website-to-IGOD-membership links. 12 resources remain without an explicit relationship; existing entity/system/tender and evidence-claim metrics are preserved.
+- P1 queue: 67 directory-only candidates; 2 exact-name identity candidates; 0 legal parentage verified; 0 establishment instruments or current organisation charts verified.
+The Government Entities dashboard now displays the P1 queue with official-site links, IGOD category evidence, exact entity-match status, related directory edges and verification state. Search uses the existing entity search field. No scraping, automated monitoring, fuzzy matching, legal inference or Government-system connection was enabled.
