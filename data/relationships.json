@@ -125,5 +125,103 @@
     "verification_status": "officially_reported",
     "relationship_scope": "departmental_self_description; corroborated_by_IGOD_for_selected_directory_entries_only",
     "notes": "The official DoPPFI website says Finance Department is the administrative department controlling five Directorates. This is an official departmental self-description snapshot, not a Gazette-derived legal commencement date. IGOD category differences are preserved in linked evidence claims; do not infer legal form from IGOD category placement."
+  },
+  {
+    "relationship_id": "REL-ENERGY-DEPT-TO-MPPMCL",
+    "from_entity_id": "MP-DEPT-ENERGY",
+    "to_entity_id": "MP-PSU-POWER-MANAGEMENT",
+    "relationship_type": "administrative_control_over",
+    "basis_claim_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "CAG Report No.4 of 2024; original restructuring/holding-company Gazette and exact operative commencement not retrieved",
+    "verification_status": "officially_reported",
+    "relationship_scope": "explicit_CAG_report_statement",
+    "notes": "CAG report explicitly states this relationship. Do not infer commencement date from report publication date."
+  },
+  {
+    "relationship_id": "REL-ENERGY-DEPT-TO-EAST-DISCOM",
+    "from_entity_id": "MP-DEPT-ENERGY",
+    "to_entity_id": "MP-PSU-DISCOM-EAST",
+    "relationship_type": "administrative_control_over",
+    "basis_claim_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "CAG Report No.4 of 2024; original restructuring/holding-company Gazette and exact operative commencement not retrieved",
+    "verification_status": "officially_reported",
+    "relationship_scope": "explicit_CAG_report_statement",
+    "notes": "CAG report explicitly states this relationship. Do not infer commencement date from report publication date."
+  },
+  {
+    "relationship_id": "REL-ENERGY-DEPT-TO-CENTRAL-DISCOM",
+    "from_entity_id": "MP-DEPT-ENERGY",
+    "to_entity_id": "MP-PSU-DISCOM-CENTRAL",
+    "relationship_type": "administrative_control_over",
+    "basis_claim_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "CAG Report No.4 of 2024; original restructuring/holding-company Gazette and exact operative commencement not retrieved",
+    "verification_status": "officially_reported",
+    "relationship_scope": "explicit_CAG_report_statement",
+    "notes": "CAG report explicitly states this relationship. Do not infer commencement date from report publication date."
+  },
+  {
+    "relationship_id": "REL-ENERGY-DEPT-TO-WEST-DISCOM",
+    "from_entity_id": "MP-DEPT-ENERGY",
+    "to_entity_id": "MP-PSU-DISCOM-WEST",
+    "relationship_type": "administrative_control_over",
+    "basis_claim_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "CAG Report No.4 of 2024; original restructuring/holding-company Gazette and exact operative commencement not retrieved",
+    "verification_status": "officially_reported",
+    "relationship_scope": "explicit_CAG_report_statement",
+    "notes": "CAG report explicitly states this relationship. Do not infer commencement date from report publication date."
+  },
+  {
+    "relationship_id": "REL-MPPMCL-HOLDING-EAST-DISCOM",
+    "from_entity_id": "MP-PSU-POWER-MANAGEMENT",
+    "to_entity_id": "MP-PSU-DISCOM-EAST",
+    "relationship_type": "holding_company_of",
+    "basis_claim_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "CAG Report No.4 of 2024; original restructuring/holding-company Gazette and exact operative commencement not retrieved",
+    "verification_status": "officially_reported",
+    "relationship_scope": "explicit_CAG_report_statement",
+    "notes": "CAG report explicitly states this relationship. Do not infer commencement date from report publication date."
+  },
+  {
+    "relationship_id": "REL-MPPMCL-HOLDING-CENTRAL-DISCOM",
+    "from_entity_id": "MP-PSU-POWER-MANAGEMENT",
+    "to_entity_id": "MP-PSU-DISCOM-CENTRAL",
+    "relationship_type": "holding_company_of",
+    "basis_claim_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "CAG Report No.4 of 2024; original restructuring/holding-company Gazette and exact operative commencement not retrieved",
+    "verification_status": "officially_reported",
+    "relationship_scope": "explicit_CAG_report_statement",
+    "notes": "CAG report explicitly states this relationship. Do not infer commencement date from report publication date."
+  },
+  {
+    "relationship_id": "REL-MPPMCL-HOLDING-WEST-DISCOM",
+    "from_entity_id": "MP-PSU-POWER-MANAGEMENT",
+    "to_entity_id": "MP-PSU-DISCOM-WEST",
+    "relationship_type": "holding_company_of",
+    "basis_claim_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "CAG Report No.4 of 2024; original restructuring/holding-company Gazette and exact operative commencement not retrieved",
+    "verification_status": "officially_reported",
+    "relationship_scope": "explicit_CAG_report_statement",
+    "notes": "CAG report explicitly states this relationship. Do not infer commencement date from report publication date."
   }
 ]

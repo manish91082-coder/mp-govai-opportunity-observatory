@@ -2337,5 +2337,325 @@
     "last_reviewed_at": "2026-12-25",
     "next_review_at": "2027-01-25",
     "notes": "Named among five Finance Department Directorates by its own official website; the same page explicitly identifies DoPPFI as an HOD office under Finance. IGOD separately lists DoPPFI under Finance's Directorates / Commissionerates category on 24 Dec 2026. Relationship is recorded as departmentally reported, not legally effective-dated. The official DoPPFI page footer says Last Updated 12 Dec 2024. Current 2026 organogram, establishment order, exact legal form and HOD incumbent remain unverified. No personal data is stored."
+  },
+  {
+    "entity_id": "MP-PSU-POWER-MANAGEMENT",
+    "name": "Madhya Pradesh Power Management Company Limited",
+    "name_hi": "मध्यप्रदेश पावर मैनेजमेंट कंपनी लिमिटेड",
+    "aliases": [],
+    "entity_type": "psu",
+    "parent_entity_id": null,
+    "legal_form": "Government company candidate; exact incorporation and current legal status not independently checked",
+    "ownership_status": "Government company candidate; CAG inventory; holding company of three DISCOMs as explicitly stated by CAG 2024.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+      "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025",
+      "CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+      "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Government company candidate; CAG inventory; holding company of three DISCOMs as explicitly stated by CAG 2024. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-PSU-POWER-GENERATION",
+    "name": "Madhya Pradesh Power Generating Company Limited",
+    "name_hi": "मध्यप्रदेश पावर जनरेटिंग कंपनी लिमिटेड",
+    "aliases": [],
+    "entity_type": "psu",
+    "parent_entity_id": null,
+    "legal_form": "Government company candidate; exact incorporation and current legal status not independently checked",
+    "ownership_status": "Government company candidate; generation company; direct Energy administrative-control edge not independently established in this increment.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25",
+      "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Government company candidate; generation company; direct Energy administrative-control edge not independently established in this increment. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-PSU-POWER-TRANSMISSION",
+    "name": "Madhya Pradesh Power Transmission Company Limited",
+    "name_hi": "मध्यप्रदेश पावर ट्रांसमिशन कंपनी लिमिटेड",
+    "aliases": [],
+    "entity_type": "psu",
+    "parent_entity_id": null,
+    "legal_form": "Government company candidate; exact incorporation and current legal status not independently checked",
+    "ownership_status": "Government company candidate; transmission company; direct Energy administrative-control edge not independently established in this increment.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25",
+      "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Government company candidate; transmission company; direct Energy administrative-control edge not independently established in this increment. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-PSU-DISCOM-EAST",
+    "name": "Madhya Pradesh Poorv Kshetra Vidyut Vitaran Company Limited",
+    "name_hi": "मध्यप्रदेश पूर्व क्षेत्र विद्युत वितरण कंपनी लिमिटेड",
+    "aliases": [],
+    "entity_type": "psu",
+    "parent_entity_id": null,
+    "legal_form": "Government company candidate; exact incorporation and current legal status not independently checked",
+    "ownership_status": "Government company candidate; eastern distribution company; CAG 2024 confirms Energy administrative control and MPPMCL holding relationship.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+      "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025",
+      "CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+      "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Government company candidate; eastern distribution company; CAG 2024 confirms Energy administrative control and MPPMCL holding relationship. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-PSU-DISCOM-CENTRAL",
+    "name": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited",
+    "name_hi": "मध्यप्रदेश मध्य क्षेत्र विद्युत वितरण कंपनी लिमिटेड",
+    "aliases": [],
+    "entity_type": "psu",
+    "parent_entity_id": null,
+    "legal_form": "Government company candidate; exact incorporation and current legal status not independently checked",
+    "ownership_status": "Government company candidate; central distribution company; CAG 2024 confirms Energy administrative control and MPPMCL holding relationship.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+      "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025",
+      "CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+      "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Government company candidate; central distribution company; CAG 2024 confirms Energy administrative control and MPPMCL holding relationship. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-PSU-DISCOM-WEST",
+    "name": "Madhya Pradesh Paschim Kshetra Vidyut Vitaran Company Limited",
+    "name_hi": "मध्यप्रदेश पश्चिम क्षेत्र विद्युत वितरण कंपनी लिमिटेड",
+    "aliases": [],
+    "entity_type": "psu",
+    "parent_entity_id": null,
+    "legal_form": "Government company candidate; exact incorporation and current legal status not independently checked",
+    "ownership_status": "Government company candidate; western distribution company; CAG 2024 confirms Energy administrative control and MPPMCL holding relationship.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+      "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025",
+      "CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+      "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Government company candidate; western distribution company; CAG 2024 confirms Energy administrative control and MPPMCL holding relationship. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-PSU-URJA-VIKAS",
+    "name": "Madhya Pradesh Urja Vikas Nigam Limited",
+    "name_hi": "मध्यप्रदेश ऊर्जा विकास निगम लिमिटेड",
+    "aliases": [],
+    "entity_type": "psu",
+    "parent_entity_id": null,
+    "legal_form": "Government company candidate; exact incorporation and current legal status not independently checked",
+    "ownership_status": "Government company candidate; listed in CAG State PSU inventory and IGOD Energy directory. Direct administrative-control relationship not established in this increment.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Government company candidate; listed in CAG State PSU inventory and IGOD Energy directory. Direct administrative-control relationship not established in this increment. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-OFFICE-CHIEF-ELECTRICAL-INSPECTOR",
+    "name": "Chief Engineer (E/S) and Chief Electrical Inspector, Madhya Pradesh",
+    "name_hi": "मुख्य अभियंता (विद्युत सुरक्षा) एवं मुख्य विद्युत निरीक्षक",
+    "aliases": [],
+    "entity_type": "attached_office",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "Attached/subordinated office candidate per IGOD category; legal establishment instrument and direct parent order not retrieved.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Attached/subordinated office candidate per IGOD category; legal establishment instrument and direct parent order not retrieved. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-OFFICE-ELECTRICITY-INSPECTORATE",
+    "name": "Madhya Pradesh Electricity Inspectorate",
+    "name_hi": "मध्यप्रदेश विद्युत निरीक्षकालय",
+    "aliases": [],
+    "entity_type": "attached_office",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "Inspectorate office candidate; statutory basis stated on official portal; relation to Chief Electrical Inspector entry unresolved.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-MP-CEI-INSPECTORATE-LEGAL-BASIS-2026"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+      "SRC-MP-ENERGY-ESD-PORTAL"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Inspectorate office candidate; statutory basis stated on official portal; relation to Chief Electrical Inspector entry unresolved. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-REGULATOR-ELECTRICITY",
+    "name": "Madhya Pradesh Electricity Regulatory Commission",
+    "name_hi": "मध्यप्रदेश विद्युत नियामक आयोग",
+    "aliases": [],
+    "entity_type": "commission",
+    "parent_entity_id": null,
+    "legal_form": "Statutory State Electricity Regulatory Commission",
+    "ownership_status": "Separate statutory State Electricity Regulatory Commission; not placed under Energy Department.",
+    "headquarters": null,
+    "effective_from": "1998-08-20",
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [
+      "CLM-MPERC-FORMATION-1998-2003"
+    ],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+      "SRC-MPERC-FORMATION"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Separate statutory State Electricity Regulatory Commission; not placed under Energy Department. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-ENTITY-STATE-LOAD-DESPATCH-CENTRE",
+    "name": "State Load Despatch Centre, Jabalpur, Madhya Pradesh",
+    "name_hi": "राज्य भार प्रेषण केंद्र, जबलपुर",
+    "aliases": [],
+    "entity_type": "other",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "IGOD Others-category entity candidate; legal form, operator and corporate host unresolved.",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_directory_and_primary_source_candidate; legal_parentage_and_current_structure_reconciliation_pending",
+    "evidence_ids": [],
+    "source_ids": [
+      "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025"
+    ],
+    "source_directory": "IGOD Energy Department category links and official sector portals",
+    "source_directory_url": "https://igod.gov.in/organization/10046",
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "IGOD Others-category entity candidate; legal form, operator and corporate host unresolved. Discovery candidate only. No employee personal data or confidential operational data stored."
   }
 ]

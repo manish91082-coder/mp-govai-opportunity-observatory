@@ -3594,5 +3594,65 @@
       ]
     },
     "compared_departmental_claim_id": "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"
+  },
+  {
+    "claim_id": "CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25",
+    "claim_text": "The official Energy Department portal displays links to MPPMCL, MPGENCO, MPTRANSCO and East/Central/West DISCOM portals. Its footer states Last Updated On 25-Dec-2026. The /en route redirected to an Error Page but the department header, links and footer were rendered. This is evidence of official portal association only, not legal ownership, direct administrative control or a complete current sector roster.",
+    "publisher": "Energy Department, Government of Madhya Pradesh",
+    "source_url": "https://energy.mp.gov.in/en",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_portal_link_snapshot",
+    "confidence": "high_for_displayed_links_and_footer_date_only",
+    "scope_limit": "Page route returned Error Page; links do not establish corporate ownership or direct administrative control.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+    "claim_text": "CAG Performance Audit Report No.4 of 2024 states MPPMCL is holding company of all three DISCOMs; the three DISCOMs together with their holding company are owned by GoMP and work under administrative control of Energy Department. This supports four administrative-control edges (Energy to MPPMCL and three DISCOMs) and three holding-company edges (MPPMCL to three DISCOMs). It does not extend this exact statement to MPPGCL, MPPTCL or MPUVN.",
+    "publisher": "Comptroller and Auditor General of India",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2022/DDUGJY_MP-Report-No4_English_04-12-2024_SignCopy-06764fa4f38cbe3.22455925.pdf",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "constitutional_audit_report_explicit_statement",
+    "confidence": "high_for_holding_company_and_departmental_control_statement",
+    "scope_limit": "Printed page 4; original restructuring/holding-company Gazette and exact operative commencement not retrieved.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025",
+    "claim_text": "CAG MP Report No.4 of 2025 Appendix 1.1(a) lists MPPGCL, MPPTCL, three DISCOMs, MPUVN and MPPMCL among Government Companies in the State Public Sector Enterprises inventory. This supports recording them as Government-company/State-PSU candidates, not current 2026 completeness or department-specific reporting lines.",
+    "publisher": "Comptroller and Auditor General of India",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2025/MP_CA-Commercial-Report-No-4-of-2025-in-English-06932ad13728417.36969035.pdf",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "constitutional_audit_report_inventory",
+    "confidence": "high_for_audit_inventory_listing",
+    "scope_limit": "Audit period ended 31 Mar 2023; current incorporation/shareholding documents not independently retrieved.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MP-CEI-INSPECTORATE-LEGAL-BASIS-2026",
+    "claim_text": "Official MP Electricity Inspectorate portal lists supervisory/wiremen examinations, HV/EHV installation and DG registration/NOC, chartered electrical safety engineer examination and above-33KV erection permission. About Us states Inspectorate constituted under Electricity Act 2003 and MP Electricity Duty Act 1949.",
+    "publisher": "Madhya Pradesh Electricity Inspectorate / MPOnline",
+    "source_url": "https://esd.mponline.gov.in/Portal/services/home.aspx",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_portal_self_description",
+    "confidence": "high_for_displayed_services_and_stated_legal_basis",
+    "scope_limit": "Original establishment notification and complete internal hierarchy not retrieved; IGOD category does not establish legal parentage.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPERC-FORMATION-1998-2003",
+    "claim_text": "MPERC official Formation page states the Commission was constituted by MP Gazette Notification dated 20 Aug 1998 under Electricity Regulatory Commissions Act 1998; deemed constituted under MP Vidyut Sudhar Adhiniyam 2000 after 03 Jul 2001; and deemed constituted and functioning under Electricity Act 2003 after 10 Jun 2003. Model as a separate statutory regulator; IGOD placement under Energy does not establish administrative subordination.",
+    "publisher": "Madhya Pradesh Electricity Regulatory Commission",
+    "source_url": "https://mperc.in/page/formation-2",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_commission_formation_statement",
+    "confidence": "high_for_commission_self_reported_legal_timeline",
+    "scope_limit": "Original 1998 Gazette notification not retrieved in this increment.",
+    "review_required": true
   }
 ]

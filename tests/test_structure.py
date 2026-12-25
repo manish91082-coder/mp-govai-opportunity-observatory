@@ -1465,4 +1465,31 @@ class StructureTests(unittest.TestCase):
         self.assertIn("Small Savings and State Lotteries", claims["CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"]["directory_categories"]["directorates"][2])
         self.assertNotIn("Small Savings and State Lotteries", claims["CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"]["directorate_names"])
 
+
+    def test_energy_power_sector_graph_preserves_admin_control_holding_and_regulator_boundaries(self):
+        entities = {x["entity_id"]: x for x in load("entities.json")}
+        relationships = {x["relationship_id"]: x for x in load("relationships.json")}
+        sources = {x["source_id"]: x for x in load("sources.json")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims.json")}
+        power_ids = ["MP-PSU-POWER-MANAGEMENT", "MP-PSU-POWER-GENERATION", "MP-PSU-POWER-TRANSMISSION", "MP-PSU-DISCOM-EAST", "MP-PSU-DISCOM-CENTRAL", "MP-PSU-DISCOM-WEST", "MP-PSU-URJA-VIKAS"]
+        for entity_id in power_ids:
+            self.assertIn(entity_id, entities)
+            self.assertIsNone(entities[entity_id]["parent_entity_id"])
+        for suffix in ["MPPMCL", "EAST-DISCOM", "CENTRAL-DISCOM", "WEST-DISCOM"]:
+            rel = relationships["REL-ENERGY-DEPT-TO-" + suffix]
+            self.assertEqual(rel["from_entity_id"], "MP-DEPT-ENERGY")
+            self.assertEqual(rel["relationship_type"], "administrative_control_over")
+            self.assertEqual(rel["basis_claim_ids"], ["CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"])
+        for suffix in ["EAST-DISCOM", "CENTRAL-DISCOM", "WEST-DISCOM"]:
+            rel = relationships["REL-MPPMCL-HOLDING-" + suffix]
+            self.assertEqual(rel["from_entity_id"], "MP-PSU-POWER-MANAGEMENT")
+            self.assertEqual(rel["relationship_type"], "holding_company_of")
+        self.assertEqual(entities["MP-REGULATOR-ELECTRICITY"]["entity_type"], "commission")
+        self.assertIsNone(entities["MP-REGULATOR-ELECTRICITY"]["parent_entity_id"])
+        self.assertIsNone(entities["MP-ENTITY-STATE-LOAD-DESPATCH-CENTRE"]["parent_entity_id"])
+        self.assertFalse(sources["SRC-MP-ENERGY-DEPARTMENT-PORTAL"]["enabled"])
+        self.assertFalse(sources["SRC-MP-ENERGY-ESD-PORTAL"]["enabled"])
+        self.assertIn("20 Aug 1998", claims["CLM-MPERC-FORMATION-1998-2003"]["claim_text"])
+        self.assertIn("does not establish", claims["CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"]["claim_text"])
+
 if __name__=="__main__": unittest.main()
