@@ -26,3 +26,4 @@ jobs:
           node --check assets/js/data.js
           node --check api/health.js
           node --check api/assistant.js
+          node --check scripts/sync_public_json_to_postgres.js
