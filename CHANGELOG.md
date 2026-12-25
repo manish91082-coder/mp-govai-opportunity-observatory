@@ -1,3 +1,10 @@
+## 4.31 — 25 December 2026
+- Added five Finance Department directorate candidate nodes and five administrative-control relationships based on the official DoPPFI page (last updated 12 Dec 2024).
+- Preserved IGOD 24 Dec 2026 category mismatch: DTA under Boards/Undertakings; Small Savings and State Lotteries under Directorates; DFMIS and Local Fund/Audit absent from reviewed Finance child categories.
+- Current 2026 organogram and establishment instruments remain pending; all effective dates null.
+- Counts: entities 75; relationships 9; sources 153; evidence claims 178; offices 2; office timeline 15.
+- Run #437 SUCCESS; 220 tests passed; dataset validation and JavaScript syntax passed.
+
 ## 4.30 — 25 December 2026
 - Added MPSBB Board correspondence office address candidate from Board Corrigendum No.1 dated 25 Oct 2024: Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011.
 - Registered NBA's separate “Secretary Address” at E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003 as an unreconciled directory observation; did not create a second office or infer relocation.

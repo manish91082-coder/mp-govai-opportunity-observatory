@@ -997,3 +997,43 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Counts: sources 152; claims 176; entities 70; relationships 4; offices 2; office identity timeline 15.
 - Data commit d6b34214; corrected test head 5a5e3a7e; Run #435 SUCCESS with 219 tests.
 - Next: attempt further current MPSBB Board-issued confirmation of the address discrepancy; then expand office/HOD/directorate graph by department clusters. Keep unverified address/relocation facts unresolved.
+
+
+## Finance Department HOD/directorate graph increment — 25 December 2026
+
+### Official departmental source
+The official DoPPFI “About Us” page identifies DoPPFI as a Head of Department office under Finance and states that Finance Department is the administrative department controlling five Directorates:
+1. Directorate of Treasuries and Accounts.
+2. Directorate of Financial Management and Information System.
+3. Directorate of Institutional Finance.
+4. Directorate of Local Fund and Audit.
+5. Directorate of Pension Provident Fund and Insurance.
+
+Source `SRC-MP-FINANCE-DOPPFI-ABOUT-US`; claim `CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024`. Page footer: Last Updated 12 Dec 2024. This is a departmental self-description snapshot, not a current 2026 sanctioned organogram or legal establishment order.
+
+### Canonical graph additions
+Added five directorate candidate entities:
+- `MP-HOD-FINANCE-DTA`
+- `MP-HOD-FINANCE-DFMIS`
+- `MP-HOD-FINANCE-DIF`
+- `MP-HOD-FINANCE-LFA`
+- `MP-HOD-FINANCE-DOPPFI`
+
+Added five `administrative_department_controls_directorate` relationships from `MP-DEPT-FINANCE`. All effective dates remain null. No incumbents, personal contact details or sanctioned staffing data were added.
+
+### IGOD classification discrepancy preserved
+IGOD Finance profile/category links (directory snapshot last updated 24 Dec 2026) show:
+- Directorates: Institutional Finance, DoPPFI, Small Savings and State Lotteries.
+- Attached / Subordinated Offices: Registrar, Firms and Societies.
+- Boards / Undertakings: Directorate of Treasuries & Accounts, Madhya Pradesh Stock Exchange Limited.
+
+The Finance departmental website lists DTA among its five directorates, but IGOD categorises DTA under Boards / Undertakings. IGOD does not show DFMIS or Local Fund and Audit among the Finance child categories reviewed, while it shows Small Savings and State Lotteries as a directorate not in the five-item Finance website list. This may reflect differing taxonomies, dates or scope; do not infer legal form or silently harmonise. Finance root IGOD profile was not directly retrieved. Source claim `CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24`.
+
+### Current counts and acceptance
+- Entities: 75; relationships: 9; offices: 2; office identity timeline: 15.
+- Sources: 153; evidence claims: 178.
+- Data commit: `165025cebd39dfb964b9840b3ba371274742e67b`.
+- GitHub Actions Run #437: SUCCESS; 220 tests passed, dataset validation and JavaScript syntax passed.
+
+### Exact next execution point
+Obtain the Finance Department's current (2026) organogram or authenticated establishment/administrative orders for the five directorates, and reconcile DTA / Small Savings / DFMIS / Local Fund and Audit against IGOD category differences. Then expand the same evidence-first pattern to Energy and Agriculture clusters, while keeping corporate PSUs, statutory regulators, directorates and attached offices as distinct entity classes.

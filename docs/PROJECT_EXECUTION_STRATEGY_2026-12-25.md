@@ -482,3 +482,29 @@ Sources 152; claims 176; entities 70; relationships 4; offices 2; office timelin
 
 ### Next
 Use a further current MPSBB Board-issued order/publication to resolve whether Vikas Bhawan is the current sole correspondence office and whether Wan Bhawan is a separate/older Secretariat location. If no current explicit source exists, retain both as observations. Continue office/HOD/directorate coverage across other high-priority department clusters rather than over-processing this one Board.
+
+
+---
+
+## 17. Finance Department HOD/directorate graph increment — 25 December 2026
+
+### Evidence and decision
+The official DoPPFI website identifies itself as an HOD office under Finance Department and says Finance Department controls five Directorates. Page footer: Last Updated 12 Dec 2024. Record the five directorates as officially reported candidates, not a 2026 legally verified organogram.
+
+### Five new nodes
+- Treasuries and Accounts
+- Financial Management and Information System
+- Institutional Finance
+- Local Fund and Audit
+- Pension Provident Fund and Insurance (DoPPFI)
+
+Five administrative-control relationship edges connect each node to Finance Department. Effective dates remain null; no HOD incumbents or personal details stored.
+
+### Directory conflict
+IGOD's Finance category lists Institutional Finance, DoPPFI and Small Savings/State Lotteries under Directorates; DTA is listed under Boards/Undertakings; Registrar Firms and Societies under Attached/Subordinated Offices. Finance's own 2024 page includes DTA in its five-directorate list and does not include Small Savings in those five. DFMIS and Local Fund and Audit are not shown in the Finance IGOD child categories reviewed. Keep the difference unresolved; do not treat IGOD categories as legal form.
+
+### Acceptance
+Entities 75; relationships 9; sources 153; claims 178. Run #437 SUCCESS: 220 tests, dataset validation and JS syntax passed. Data commit `165025cebd39dfb964b9840b3ba371274742e67b`.
+
+### Next
+Retrieve a current 2026 Finance organogram or formal administrative order; resolve the five directorate list and IGOD differences. Then continue to Energy and Agriculture departmental graphs.

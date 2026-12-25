@@ -61,15 +61,17 @@ This repository is Public. Commit only code and public, non-sensitive research. 
 
 ## Current status
 
-**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest accepted MPSBB address-office increment: data commit `d6b34214fbeee59d13f7b8e58177bbaaf5654cb4`; corrected-test head `5a5e3a7e2d62b14310a9b98e74fd0706fa816459`; Run #435 SUCCESS (219 tests, dataset validation and JavaScript syntax passed).
+**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest Finance HOD/directorate graph data commit: `165025cebd39dfb964b9840b3ba371274742e67b`; GitHub Actions Run #437 SUCCESS (220 tests, dataset validation and JavaScript syntax passed).
 
 The goal remains two connected intelligence engines plus the evidence-grounded dashboard, AI workbench and Concept Note / Mini-DPR decision layer. See [Project Execution Strategy](docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md).
 
 **Current research inventory (not completeness claims):**
 - MP e-Service: 56 department-related selector labels; discovery candidates, not a certified GAD legal master.
-- IGOD Departments listing: 54 results, page footer Last Updated 24 Dec 2026; Directorates / Commissionerates: 15 results, page footer Last Updated 23 Dec 2026.
-- Canonical entity registry: 70 records, including Forest and Panchayat department candidates plus Madhya Pradesh State Biodiversity Board. These do not change the 56-row department selector crosswalk or certify the legal department count.
-- Institutional relationships: 4, including MPSBB's officially reported statutory/autonomous-body affiliation to Forest Department. Offices: 2; office-identity timeline observations: 15.
+- IGOD Departments listing: 54 results, page footer Last Updated 24 Dec 2026; Directorates / Commissionerates: 15 results, page footer Last Updated 24 Dec 2026.
+- Canonical entity registry: 75 records, including Finance Department's five HOD/directorate candidates added in this increment. These do not change the 56-row department selector crosswalk or certify the legal department count.
+- Institutional relationships: 9, including five Finance Department-to-directorate relationships and the MPSBB affiliation relationship. Offices: 2; office-identity timeline observations: 15.
+- Finance Department: its official DoPPFI website (page last updated 12 Dec 2024) identifies five directorates: Treasuries and Accounts; Financial Management and Information System; Institutional Finance; Local Fund and Audit; Pension Provident Fund and Insurance. All five are represented as subordinate HOD/directorate candidates with effective dates null. This is a departmental self-description snapshot, not a verified 2026 organogram or establishment order.
+- Finance classification discrepancy: IGOD (24 Dec 2026) lists Institutional Finance, DoPPFI and Small Savings/State Lotteries under Directorates; places Directorate of Treasuries & Accounts under Boards/Undertakings; and does not show DFMIS or Local Fund and Audit in the Finance child categories reviewed. Do not silently harmonise these classifications or infer legal form from directory taxonomy.
 - MPSBB constitution/effective date: `2005-04-11`, officially reported by NBA 2008–09 p44, MPSBB 2019 publication p33, 2024 MPSBB RFP p5 and Gazette No.309/2025. Original 2005 Gazette PDF/operative clause remains unretrieved. The 2004 Rules notification is separate: 17 Dec 2004, `F.1-2/2003/LVII`, Gazette S.No.562.
 - MPSBB Board-issued Corrigendum No.1 dated 25 Oct 2024 reports correspondence address Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011. NBA's Madhya Pradesh profile separately labels E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003 as “Secretary Address”. Both are preserved as separate address observations; no two-office, relocation, closure or exclusivity conclusion is drawn. One Board correspondence-office address candidate is recorded; effective date null.
 - Forest and Panchayat remain unmatched/pending in the current Business (Allocation) Schedule crosswalk. Gazette/Board references do not constitute a Schedule match.
@@ -77,11 +79,11 @@ The goal remains two connected intelligence engines plus the evidence-grounded d
 - IGOD institutional inventory: 136 raw memberships, 82 directory-only child edges; 56 profile queue entries, 14 IDs resolved, one profile reviewed, 41 not yet located.
 - Operational inventory: 13 system observations, 11 system-coverage observations, ten unresolved/possible system relationships, 11 department workflow hypotheses, six statewide process observations, nine Indore historical/manual-derived process observations, five opportunity hypotheses. No confirmed workflow gaps/opportunities.
 - Tender taxonomy: 18 categories; no verified tender records. Validated process and confirmed opportunity registries remain empty.
-- Sources: 152; evidence claims: 176. All sources remain disabled and manual-review-only.
+- Sources: 153; evidence claims: 178. All sources remain disabled and manual-review-only.
 - Business (Allocation) Rules: 06 Oct 2023 is a third-party compilation cut-off, not a proven original promulgation date. Gazette No.396 is a Rule 4 portfolio issue, not a Schedule amendment. Gazette No.378 is historical issue metadata with unread operative PDF; “omission” vs “merger” remains unresolved.
 - Official Government Press /rules Acts & Rules archive is registered separately from /gazette; its page footer says Last Updated 08 Jul 2025. No individual Rules record/PDF was retrieved through the indexed inspection.
 
-**Execution control:** no mission-level drift. Department Enquiry remains bounded. Legal/institutional registry and statewide systems/process coverage remain the critical path. Never equate a correspondence address, directory entry or Board affiliation with legal office establishment or a Business (Allocation) Rules Schedule match.
+**Execution control:** no mission-level drift. Department Enquiry remains bounded. Legal/institutional registry and statewide systems/process coverage remain the critical path. Never equate a correspondence address, directory entry or departmental self-description snapshot with a current sanctioned organogram, legal office establishment or Business (Allocation) Rules Schedule match.
 
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
 NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.

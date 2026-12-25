@@ -239,3 +239,14 @@ The canonical dataset now contains one office candidate `MP-OFFICE-STATE-BIODIVE
 Timeline observation `MPSBB-TL-2024-10-25-CORRIGENDUM-CORRESPONDENCE-ADDRESS` records the 25 Oct 2024 Board-letterhead snapshot with `formal_office_establishment=false` and `immediate_effect=null`.
 
 Sources 152; claims 176; offices 2; office identity timeline 15. Run #435 SUCCESS (219 tests; data validator and JavaScript syntax passed).
+
+
+## 16. Finance Department five-directorate HOD graph — 25 December 2026
+
+The official DoPPFI website identifies DoPPFI as an HOD office under Finance and states that Finance is the administrative department controlling five Directorates: Treasuries and Accounts; Financial Management and Information System; Institutional Finance; Local Fund and Audit; and Pension Provident Fund and Insurance. The page footer states Last Updated 12 Dec 2024. Source `SRC-MP-FINANCE-DOPPFI-ABOUT-US`; claim `CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024`.
+
+Five directorate candidates and five Finance-to-directorate administrative-control relationships have been added. IDs: `MP-HOD-FINANCE-DTA`, `MP-HOD-FINANCE-DFMIS`, `MP-HOD-FINANCE-DIF`, `MP-HOD-FINANCE-LFA`, `MP-HOD-FINANCE-DOPPFI`. Effective dates remain null. Current 2026 organogram, formal establishment instruments and incumbents are unverified.
+
+IGOD Finance category snapshot (24 Dec 2026) lists Institutional Finance, DoPPFI and Small Savings/State Lotteries as Directorates; Registrar Firms and Societies as Attached/Subordinated; and Directorate of Treasuries & Accounts plus MP Stock Exchange as Boards/Undertakings. This conflicts with Finance's own 2024 list (which includes DTA but not Small Savings). DFMIS and Local Fund and Audit are not shown in the Finance IGOD child categories reviewed. Preserve the discrepancy and do not infer legal form from directory taxonomy.
+
+Acceptance: entities 75; relationships 9; sources 153; claims 178. GitHub Actions Run #437 SUCCESS; 220 tests, dataset validation and JS syntax passed.
