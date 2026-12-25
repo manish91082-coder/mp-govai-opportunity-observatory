@@ -1,0 +1,296 @@
+{
+  "snapshot_date": "2026-12-25",
+  "title": "Madhya Pradesh Energy Ecosystem — Public-Evidence Architecture Baseline v0.1",
+  "purpose": "Map institutional roles, public system footprints, process boundaries, procurement signals and unresolved interfaces across MPPGCL, MPPTCL, MPPMCL, MP SLDC and the three DISCOMs. This is a research baseline, not an authorised enterprise architecture or operational system audit.",
+  "scope_entities": [
+    {
+      "entity_id": "MP-PSU-POWER-GENERATION",
+      "name": "Madhya Pradesh Power Generating Company Limited",
+      "sector_role": "state generation company",
+      "evidence_status": "entity_candidate_in_registry; current legal parentage not reconciled",
+      "known_system_ids": [
+        "SYSOBS-MPPGCL-EGENCO-ERP-2024"
+      ],
+      "known_procurement_ids": [
+        "2026_MPPGC_530872_1",
+        "MPPGCL-WEB-PROJECT-MONITORING-2026"
+      ],
+      "key_unknowns": [
+        "Current e-Genco ERP go-live, module list, support contract and acceptance",
+        "Generation Control Centre implementation status after Oct 2024",
+        "SCADA upgrade tender award and commissioning",
+        "Project monitoring system procurement outcome and deployment"
+      ]
+    },
+    {
+      "entity_id": "MP-PSU-POWER-TRANSMISSION",
+      "name": "Madhya Pradesh Power Transmission Company Limited",
+      "sector_role": "State Transmission Utility / transmission company as described in grid code and procurement records",
+      "evidence_status": "entity_candidate_in_registry; current legal parentage not reconciled",
+      "known_system_ids": [
+        "SYSOBS-MPPTCL-SAP-ERP-MIGRATION-2026",
+        "SYSOBS-MPPTCL-SCADA-OFFICE-SUPPORT-2026"
+      ],
+      "known_procurement_ids": [
+        "2026_MPPTC_496243_1",
+        "2026_MPPTC_533652_1",
+        "2026_MPPTC_483722_1"
+      ],
+      "key_unknowns": [
+        "SAP ECC to S/4HANA migration award, current scope, hosting and go-live",
+        "Transmission SCADA/EMS system inventory, ownership and boundaries",
+        "Current outage management, asset maintenance and GIS systems",
+        "Current control-room staffing, role authorisation and segregation of duties"
+      ]
+    },
+    {
+      "entity_id": "MP-PSU-POWER-MANAGEMENT",
+      "name": "Madhya Pradesh Power Management Company Limited",
+      "sector_role": "Holding company for the three DISCOMs as stated on official website; public sector coordination and power management role",
+      "evidence_status": "official company site confirms holding-company description; detailed power procurement and scheduling responsibilities require current statutory/contractual crosswalk",
+      "known_system_ids": [
+        "SYSOBS-MPPMCL-EMPLOYEE-APP-PORTFOLIO-2026",
+        "SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026"
+      ],
+      "known_procurement_ids": [
+        "2026_MPPMC_502619_1"
+      ],
+      "key_unknowns": [
+        "Ownership and technical owner of ERP, MPEPM and Load Forecast apps",
+        "Power purchase contract, requisition, scheduling and settlement role split with SLDC and DISCOMs",
+        "Application data flows, identity and authoritative records"
+      ]
+    },
+    {
+      "entity_id": "MP-ENTITY-STATE-LOAD-DESPATCH-CENTRE",
+      "name": "State Load Despatch Centre, Jabalpur",
+      "sector_role": "Apex state body for integrated grid operation, scheduling/dispatch, grid monitoring, transmission supervision and energy accounting under Electricity Act/Grid Code as reflected in official procedure",
+      "evidence_status": "official operating procedure and MPERC Grid Code observed; legal/administrative parent and current system operator boundary not reconciled",
+      "known_system_ids": [
+        "SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026"
+      ],
+      "known_procurement_ids": [],
+      "key_unknowns": [
+        "Current SCADA/EMS/AMR/ABT platform and system integrator",
+        "Current version of 2024 operating procedure and later amendments",
+        "System-of-record and sign-off roles for SEA/DSM/Reactive accounts",
+        "Current IT/OT segmentation and cybersecurity governance; no technical access undertaken"
+      ]
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-CENTRAL",
+      "name": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited",
+      "sector_role": "Central distribution licensee",
+      "evidence_status": "previous DISCOM baseline; detailed system map pending owner validation",
+      "known_system_ids": [
+        "SYSOBS-MP-MPMKVVCL-ORACLE-ERP-2010",
+        "SYSOBS-MP-MPMKVVCL-INTERNAL-APP-CATALOGUE-2026"
+      ],
+      "known_procurement_ids": [
+        "2025_MKVVC_412613_1"
+      ]
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-EAST",
+      "name": "Madhya Pradesh Poorv Kshetra Vidyut Vitaran Company Limited",
+      "sector_role": "East distribution licensee",
+      "evidence_status": "previous DISCOM baseline; detailed system map pending owner validation",
+      "known_system_ids": [],
+      "known_procurement_ids": [
+        "2026_PKVVC_539545_1"
+      ]
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-WEST",
+      "name": "Madhya Pradesh Paschim Kshetra Vidyut Vitaran Company Limited",
+      "sector_role": "West distribution licensee",
+      "evidence_status": "previous DISCOM baseline; detailed system map pending owner validation",
+      "known_system_ids": [],
+      "known_procurement_ids": [
+        "2026_MPPKV_476990_2",
+        "2026_MPPKV_511095_1",
+        "2026_MPPKV_510518_1"
+      ]
+    }
+  ],
+  "system_inventory": [
+    {
+      "system_id": "SYSOBS-MPPGCL-EGENCO-ERP-2024",
+      "entity_id": "MP-PSU-POWER-GENERATION",
+      "category": "ERP/ICT programme",
+      "public_evidence": "Oct 2024 MPPGCL tariff petition states ERP implementation contract, module handholding/go-live phase, MPSDC colocation, WAN/LAN, email/VC and GCC programme.",
+      "status": "historical_progress_snapshot; Dec 2026 status unknown"
+    },
+    {
+      "system_id": "SYSOBS-MPPTCL-SAP-ERP-MIGRATION-2026",
+      "entity_id": "MP-PSU-POWER-TRANSMISSION",
+      "category": "SAP ERP migration",
+      "public_evidence": "Official 2026 tender for existing SAP ECC implementation/migration to SAP S/4HANA with RISE; original and later retender/corrigendum IDs observed.",
+      "status": "procurement trail observed; award/migration unknown"
+    },
+    {
+      "system_id": "SYSOBS-MPPTCL-SCADA-OFFICE-SUPPORT-2026",
+      "entity_id": "MP-PSU-POWER-TRANSMISSION",
+      "category": "SCADA office support",
+      "public_evidence": "Tender for two outsourced computer operators in EE SCADA Bhopal.",
+      "status": "staffing procurement observed; control system architecture unknown"
+    },
+    {
+      "system_id": "SYSOBS-MPPMCL-EMPLOYEE-APP-PORTFOLIO-2026",
+      "entity_id": "MP-PSU-POWER-MANAGEMENT",
+      "category": "corporate internal application portfolio",
+      "public_evidence": "Official site links ERP, E-Mail, E-Office, IT Helpdesk, LMS, DMS, E-Learning, MPEPM and Load Forecast.",
+      "status": "public link catalogue observed; current use/owner/integration unknown"
+    },
+    {
+      "system_id": "SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026",
+      "entity_id": "MP-ENTITY-STATE-LOAD-DESPATCH-CENTRE",
+      "category": "scheduling, metering and energy accounting",
+      "public_evidence": "Official 2024 Operating Procedure describes schedule, AMR/ABT, validation, SEA, DSM and reactive energy accounts.",
+      "status": "procedure evidence observed; current application/platform unknown"
+    },
+    {
+      "system_id": "SYSOBS-MP-MPMKVVCL-ORACLE-ERP-2010",
+      "entity_id": "MP-PSU-DISCOM-CENTRAL",
+      "category": "distribution ERP",
+      "public_evidence": "Prior official company ERP module evidence; current module state under review.",
+      "status": "historic evidence; current state unknown"
+    }
+  ],
+  "documented_processes": [
+    {
+      "process_id": "MPPTCL-PROC-SAP-ERP-MIGRATION-001",
+      "process_domain": "transmission enterprise operations",
+      "system_id": "SYSOBS-MPPTCL-SAP-ERP-MIGRATION-2026",
+      "process_evidence": "ERP migration procurement trail",
+      "process_gap": "not_assessed",
+      "automation_approval": false
+    },
+    {
+      "process_id": "MPPGCL-PROC-EGENCO-ERP-IMPLEMENTATION-001",
+      "process_domain": "generation enterprise operations",
+      "system_id": "SYSOBS-MPPGCL-EGENCO-ERP-2024",
+      "process_evidence": "Project e-Genco ERP programme, Oct 2024 status snapshot",
+      "process_gap": "not_assessed",
+      "automation_approval": false
+    },
+    {
+      "process_id": "MP-SLDC-PROC-SCHEDULING-DSM-001",
+      "process_domain": "grid scheduling and dispatch",
+      "system_id": "SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026",
+      "process_evidence": "Day-ahead requisition, real-time revisions, implemented schedule",
+      "process_gap": "not_assessed",
+      "automation_approval": false
+    },
+    {
+      "process_id": "MP-SLDC-PROC-ABT-AMR-SEA-DSM-002",
+      "process_domain": "metering, energy accounting and settlement",
+      "system_id": "SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026",
+      "process_evidence": "AMR/ABT intake, validation, SEA, DSM and reactive accounts",
+      "process_gap": "not_assessed",
+      "automation_approval": false
+    }
+  ],
+  "cross_entity_handoffs": [
+    {
+      "handoff_id": "ENERGY-HO-01",
+      "from": "MPPMCL and DISCOM requisition inputs",
+      "to": "SLDC day-ahead scheduling / WRLDC requisition",
+      "documented_by": "SLDC Operating Procedure 2024",
+      "status": "process documented; exact application interface and current role delegation unknown"
+    },
+    {
+      "handoff_id": "ENERGY-HO-02",
+      "from": "MPPGCL / IPP / renewable generation schedules and declared capability",
+      "to": "SLDC scheduling, dispatch coordination and implemented schedule",
+      "documented_by": "MPEGC 2024 and SLDC Operating Procedure 2024",
+      "status": "regulatory/process interface documented; system integration unknown"
+    },
+    {
+      "handoff_id": "ENERGY-HO-03",
+      "from": "ABT meters at generation-transmission, transmission-distribution and other interface points",
+      "to": "SLDC AMR intake and meter-data validation",
+      "documented_by": "SLDC Operating Procedure 2024",
+      "status": "AMR transfer and email fallback documented; current platform and data-quality performance unknown"
+    },
+    {
+      "handoff_id": "ENERGY-HO-04",
+      "from": "SLDC implemented schedules and validated ABT meter data",
+      "to": "Monthly SEA, weekly State DSM and State Reactive accounts / beneficiary settlement",
+      "documented_by": "SLDC Operating Procedure 2024",
+      "status": "published process documented; financial-system integration and reconciliation ownership unknown"
+    },
+    {
+      "handoff_id": "ENERGY-HO-05",
+      "from": "MPPTCL / STU transmission system and users",
+      "to": "SLDC operational planning, outage coordination and grid monitoring",
+      "documented_by": "MPEGC 2024",
+      "status": "regulatory responsibility boundary documented; telemetry/control interface not reviewed"
+    },
+    {
+      "handoff_id": "ENERGY-HO-06",
+      "from": "MPPGCL e-Genco ERP / ICT programme",
+      "to": "Generation Control Centre programme",
+      "documented_by": "MPPGCL Oct 2024 tariff petition",
+      "status": "same programme objective documented; GCC was reported yet to be implemented in Oct 2024; Dec 2026 state unknown"
+    },
+    {
+      "handoff_id": "ENERGY-HO-07",
+      "from": "MPPMCL public Load Forecast application link",
+      "to": "MPPMCL requisition / SLDC scheduling process",
+      "documented_by": "MPPMCL website and SLDC Operating Procedure",
+      "status": "possible business relationship only; direct system/data interface not established"
+    }
+  ],
+  "procurement_candidates": [
+    {
+      "tender_id": "2026_MPPTC_496243_1",
+      "entity_id": "MP-PSU-POWER-TRANSMISSION",
+      "topic": "SAP ECC to S/4HANA with RISE",
+      "status": "unknown_pending_review"
+    },
+    {
+      "tender_id": "2026_MPPTC_533652_1",
+      "entity_id": "MP-PSU-POWER-TRANSMISSION",
+      "topic": "SAP ECC to S/4HANA with RISE retender/corrigendum record",
+      "status": "unknown_pending_review"
+    },
+    {
+      "tender_id": "2026_MPPTC_483722_1",
+      "entity_id": "MP-PSU-POWER-TRANSMISSION",
+      "topic": "SCADA office computer operator support",
+      "status": "unknown_pending_review"
+    },
+    {
+      "tender_id": "2026_MPPGC_530872_1",
+      "entity_id": "MP-PSU-POWER-GENERATION",
+      "topic": "Sarni 400kV SCADA upgrade and integration",
+      "status": "unknown_pending_review"
+    },
+    {
+      "tender_id": "MPPGCL-WEB-PROJECT-MONITORING-2026",
+      "entity_id": "MP-PSU-POWER-GENERATION",
+      "topic": "Web project monitoring for EPC projects",
+      "status": "unknown_pending_review"
+    }
+  ],
+  "decision_controls": {
+    "all_sources_disabled_manual_review_only": true,
+    "all_tender_awards_unverified": true,
+    "no_process_gap_or_savings_claimed": true,
+    "no_live_scada_ems_ot_or_grid_access": true,
+    "no_consumer_or_employee_personal_data": true,
+    "no_ai_in_dispatch_or_protection_controls": true,
+    "no_new_erp_or_duplicate_application_recommendation": true,
+    "no_legal_parentage_or_operator_inference_for_sldc": true
+  },
+  "next_owner_validation_questions": [
+    "MPPGCL: What is current e-Genco ERP go-live/acceptance status, module inventory, support contract, business process owners, and GCC status?",
+    "MPPTCL: What is SAP migration original/retender outcome, signed contract, RISE hosting/data residency, modules, integration and acceptance status?",
+    "MPPTCL/SLDC: Which SCADA/EMS systems are operated by which entity, what is the approved role/access boundary, and what is the current cyber/OT governance document? Aggregate architecture only.",
+    "MPPMCL: What are the owners, purpose, system-of-record status and interfaces of ERP, MPEPM, Load Forecast, E-Office, DMS, LMS and IT Helpdesk?",
+    "SLDC: Is the 1 Apr 2024 Operating Procedure still current? What are current ABT/AMR systems, approved data exchange methods, SEA/DSM account sign-off roles and retention rules?",
+    "All utilities: What are the official system interface registers and current vendor/contract inventory, approved for disclosure at aggregate level?"
+  ],
+  "interpretation": "This baseline is sufficient to guide the next research round, not to score or approve automation opportunities. It distinguishes regulatory/process flows from actual digital interfaces. The first next action is owner/contract/evidence reconciliation, not new software design."
+}
