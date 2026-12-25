@@ -9,9 +9,10 @@
       "documented_system_surfaces": [
         {
           "surface": "Oracle ERP",
-          "evidence": "Official MPMKVVCL company page describes Oracle ERP modules HR, Finance and Accounts, Projects, Procurement and Inventory; 2018 internal circular assigns module accountability to business section heads and IT as support/modification function.",
+          "evidence": "Official MPMKVVCL company page describes Oracle ERP modules HR, Finance and Accounts, Projects, Procurement and Inventory; 2018 internal circular assigns module accountability to business section heads and IT as support/modification function. A 2018 ERP utilization circular assigns module-level accountability to business section heads and limits IT's described role to support and modifications; current applicability is unverified.",
           "claim_ids": [
-            "CLM-MP-MPMKVVCL-ERP-MODULES-2010"
+            "CLM-MP-MPMKVVCL-ERP-MODULES-2010",
+            "CLM-MPMKVVCL-ERP-MODULE-ACCOUNTABILITY-2018"
           ],
           "status": "historic_official_system_description_and_2018_operating_instruction; current deployment not reverified"
         },
@@ -36,7 +37,8 @@
         "ERP-supported HR, finance, projects, procurement and inventory (historic documented module scope)",
         "Consumer bill/payment and complaints",
         "Saral Sanyojan new LT connection",
-        "UPAY consumer complaint and bill services"
+        "UPAY consumer complaint and bill services",
+        "Business-section-owned ERP module operation and change routing (2018 circular; current applicability not verified)"
       ],
       "consumer_channels": [
         "MPCZ portal",
@@ -45,14 +47,15 @@
       ],
       "system_of_record": "not_verified",
       "interfaces_to_shared_MPOnline_gateway": "not_verified",
-      "grievance_escalation": "DISCOM level 1 -> ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition, as described by MPERC consumer guide",
+      "grievance_escalation": "DISCOM level 1 channels (Central: UPAY; East: Nidan; West: Urjas, plus 1912/web/written) -> relevant ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition where applicable, as described by MPERC guide",
       "open_questions": [
         "Current Oracle ERP module status/version and current ATS/SI contract",
         "Whether ERP is authoritative for HR, finance, procurement and inventory today",
         "Mapping of internal app catalogue to business owner and ERP interfaces",
         "Consumer portal and payment gateway reconciliation to billing/ledger",
         "Grievance case management integration with UPAY, portal and CRM"
-      ]
+      ],
+      "documented_grievance_claim_id": "CLM-MPERC-DISCOM-GRIEVANCE-CHANNELS-2026"
     },
     {
       "entity_id": "MP-PSU-DISCOM-EAST",
@@ -88,14 +91,15 @@
       ],
       "system_of_record": "not_verified",
       "interfaces_to_shared_MPOnline_gateway": "not_verified",
-      "grievance_escalation": "DISCOM level 1 -> ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition",
+      "grievance_escalation": "DISCOM level 1 channels (Central: UPAY; East: Nidan; West: Urjas, plus 1912/web/written) -> relevant ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition where applicable, as described by MPERC guide",
       "open_questions": [
         "ERP incumbent product/version, modules and current system integrator",
         "What modernization means in tender scope: cloud migration, upgrade, support or functional redesign",
         "Integration with billing, CRM, meter data, finance and HR",
         "Nidan app to complaint CRM/ticketing interface",
         "ERP master data ownership and DR/hosting arrangements"
-      ]
+      ],
+      "documented_grievance_claim_id": "CLM-MPERC-DISCOM-GRIEVANCE-CHANNELS-2026"
     },
     {
       "entity_id": "MP-PSU-DISCOM-WEST",
@@ -157,14 +161,15 @@
       ],
       "system_of_record": "not_verified",
       "interfaces_to_shared_MPOnline_gateway": "not_verified",
-      "grievance_escalation": "DISCOM level 1 -> ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition",
+      "grievance_escalation": "DISCOM level 1 channels (Central: UPAY; East: Nidan; West: Urjas, plus 1912/web/written) -> relevant ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition where applicable, as described by MPERC guide",
       "open_questions": [
         "Exact Oracle product, modules, licences and ERP boundary",
         "Complete IT application catalogue, product owners and licence-to-application mapping",
         "WAN/DC topology, cloud/on-prem boundary, backup/DR and cybersecurity responsibilities",
         "Relationship between KfW system-strengthening project and existing ERP/SCADA/MDAS/CRM systems",
         "Urjas app to CRM/ticketing/billing integration and complaint ownership"
-      ]
+      ],
+      "documented_grievance_claim_id": "CLM-MPERC-DISCOM-GRIEVANCE-CHANNELS-2026"
     }
   ],
   "cross_system_handoffs": [
