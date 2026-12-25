@@ -549,25 +549,47 @@
 
   function renderSourceDirectory() {
     const all = arr("sources");
+    const relations = new Map(arr("source_relationships").map(x => [x.source_id,x]));
+    const entities = new Map(arr("entities").map(x => [x.entity_id,x]));
+    const systems = new Map(arr("digital_system_observations").map(x => [x.system_observation_id,x]));
+    const tenders = new Map(arr("tenders").map(x => [x.tender_id,x]));
     const q = ($("#source-search")?.value || "").trim().toLowerCase();
     const typeQ = ($("#source-type-search")?.value || "").trim().toLowerCase();
+    const relatedQ = ($("#source-related-search")?.value || "").trim().toLowerCase();
+    const relatedNames = r => !r ? [] : [
+      ...r.related_entity_ids.map(id => entities.get(id)?.name || entities.get(id)?.name_en || id),
+      ...r.related_system_observation_ids.map(id => systems.get(id)?.system_name || id),
+      ...r.related_tender_ids.map(id => tenders.get(id)?.title || id)
+    ];
     const filtered = all.filter(s => {
-      const text = [s.source_id,s.title,s.publisher,s.url,s.host,s.scope,s.notes,s.source_type].join(" ").toLowerCase();
-      return (!q || text.includes(q)) && (!typeQ || String(s.source_type || "").toLowerCase().includes(typeQ));
+      const r = relations.get(s.source_id);
+      const text = [s.source_id,s.title,s.publisher,s.url,s.host,s.scope,s.notes,s.source_type,...relatedNames(r),...(r?.related_claim_ids || [])].join(" ").toLowerCase();
+      return (!q || text.includes(q)) && (!typeQ || String(s.source_type || "").toLowerCase().includes(typeQ)) && (!relatedQ || relatedNames(r).join(" ").toLowerCase().includes(relatedQ));
     }).sort((a,b) => String(b.last_verified_at || "").localeCompare(String(a.last_verified_at || "")));
     const shown = filtered.slice(0,50);
     const approved = all.filter(s => s.enabled === true && s.terms_review_status === "approved").length;
     const categories = Object.entries(all.reduce((o,s) => { const k=s.source_type || "unclassified"; o[k]=(o[k]||0)+1; return o; },{})).sort((a,b)=>b[1]-a[1]).slice(0,10);
+    const relRows = [...relations.values()];
+    const linked = relRows.filter(r => r.relationship_status === "linked").length;
+    const evidenceOnly = relRows.filter(r => r.relationship_status === "evidence_linked").length;
+    const noLink = relRows.filter(r => r.relationship_status === "unlinked").length;
+    const entityCount = new Set(relRows.flatMap(r => r.related_entity_ids)).size;
+    const systemCount = new Set(relRows.flatMap(r => r.related_system_observation_ids)).size;
+    const tenderCount = new Set(relRows.flatMap(r => r.related_tender_ids)).size;
     $("#source-registry-summary").innerHTML = [
-      metric("Registered online resources", all.length, "Canonical data/sources.json"),
-      metric("Approved + enabled monitors", approved, "No automated monitoring enabled"),
-      metric("Source categories", Object.keys(all.reduce((o,s)=>(o[s.source_type||"unclassified"]=1,o),{})).length, "Different source types retained")
+      metric("Registered resources", all.length, "Canonical data/sources.json"),
+      metric("Institution / system / tender linked", linked, entityCount + " institutions · " + systemCount + " systems · " + tenderCount + " tenders"),
+      metric("Evidence-linked / not yet linked", evidenceOnly + " / " + noLink, "Claims retained; unresolved links not guessed")
     ].join("");
     $("#source-category-summary").innerHTML = categories.map(([name,count]) => `<div class="health-line"><span>${esc(name.replaceAll("_"," "))}</span><strong>${count}</strong></div>`).join("");
     $("#source-result-count").textContent = `Showing ${shown.length} of ${filtered.length} matching resources (${all.length} registered)`;
     $("#source-table").innerHTML = shown.length ? shown.map(s => {
+      const r = relations.get(s.source_id);
       const state = s.enabled === true && s.terms_review_status === "approved" ? "Approved / enabled" : "Manual review only";
-      return `<tr><td><strong>${esc(s.title || s.source_id)}</strong><div class="muted">${esc(s.source_id || "")}</div></td><td>${esc(s.publisher || s.host || "")}</td><td>${esc(String(s.source_type || "unclassified").replaceAll("_"," "))}</td><td>${badge(state)}</td><td>${esc(s.last_verified_at || "Not recorded")}</td><td><a href="${esc(s.url || "#")}" target="_blank" rel="noopener">Open source ↗</a></td></tr>`;
+      const names = relatedNames(r);
+      const relationText = names.length ? names.slice(0,2).join("; ") + (names.length > 2 ? " +" + (names.length-2) + " more" : "") : (r?.related_claim_ids.length ? "Evidence claim only" : "Relationship not established");
+      const detail = r ? [r.related_entity_ids.length+" entities",r.related_system_observation_ids.length+" systems",r.related_tender_ids.length+" tenders",r.related_claim_ids.length+" claims"].join(" · ") : "No crosswalk record";
+      return `<tr><td><strong>${esc(s.title || s.source_id)}</strong><div class="muted">${esc(s.source_id || "")}</div></td><td>${esc(s.publisher || s.host || "")}</td><td>${esc(String(s.source_type || "unclassified").replaceAll("_"," "))}</td><td><div>${esc(relationText)}</div><div class="muted">${esc(detail)}</div></td><td>${badge(state)}<div class="muted">${esc(s.last_verified_at || "Not recorded")}</div></td><td><a href="${esc(s.url || "#")}" target="_blank" rel="noopener">Open source ↗</a></td></tr>`;
     }).join("") : `<tr><td colspan="6" class="empty">No matching resources. Try a broader search.</td></tr>`;
   }
 
