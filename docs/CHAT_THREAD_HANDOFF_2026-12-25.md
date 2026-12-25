@@ -61,3 +61,11 @@ Dashboard-first, not another isolated research deep dive:
 
 ## 9. Chat continuity and alert limitation
 At every meaningful checkpoint the assistant must commit the exact last execution point and one next action to GitHub. If context is missing, truncated or contradictory, stop and tell the user; re-read the repository before proceeding. A fresh chat should begin by asking the assistant to read this handoff and current HEAD. The assistant cannot inspect hidden context-window usage, schedule itself to warn before truncation, or send an independent background alert. Do not promise automatic pre-limit notification. The canonical GitHub handoff is the recovery mechanism.
+
+
+## 10. Critical correction: original objective vs actual implementation
+The 25 Dec 2026 audit established that the current website is a static HTML/CSS/JS prototype with 76 JSON datasets fetched from the same static site. There is no database integration, backend/API, LLM, RAG, chat assistant UI or agent runtime. Mini-DPR is deterministic template output; voice uses browser SpeechSynthesis. The user's report that data is not visible is an unresolved production browser defect. No MP GovAI/Observatory-specific Neon project was found by search, and connected Supabase projects contained no matching project. Do not use unrelated databases.
+
+Read `docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md` before implementing. It defines the original-objective comparison, target five-layer architecture, zero-cost constraints, phased corrections and acceptance criteria. The prior static MVP must be preserved as groundwork, not misrepresented as the full ecosystem.
+
+**Next execution must start with:** reproduce/fix deployed JSON loading and add visible diagnostics; reconcile Vercel/Cloudflare documentation; confirm dedicated database/backend viability; then implement API, data platform and evidence-grounded AI copilot. Do not start with a cosmetic chatbot.
