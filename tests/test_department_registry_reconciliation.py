@@ -80,7 +80,7 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         self.assertFalse(source["original_government_press_pdf_verified"])
         self.assertIn("Panchayat and Rural Development Department", claim["claim_text"])
         self.assertIn("Forest Department", claim["claim_text"])
-        self.assertEqual(set(claim["supports_entity_ids"]), {"MP-DEPT-FOREST", "MP-DEPT-PANCHAYAT_RURAL"})
+        self.assertEqual(set(claim["supports_entity_ids"]), {"MP-DEPT-FOREST", "MP-DEPT-PANCHAYAT_RURAL", "MP-BODY-STATE-BIODIVERSITY-BOARD"})
         for entity_id in ("MP-DEPT-FOREST", "MP-DEPT-PANCHAYAT_RURAL"):
             department = next(x for x in departments if x["entity_id"] == entity_id)
             relation = next(x for x in crosswalk if x["source_entity_id"] == entity_id)
