@@ -1,0 +1,30 @@
+name: Sync Public Research Data to Neon
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: govai-database-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Set up Node
+        uses: actions/setup-node@1a4442cacd436585916779262731d5b162bc6ec7
+        with:
+          node-version: 24
+      - name: Require private database secret
+        run: |
+          if [ -z "$DATABASE_URL" ]; then
+            echo "::error::Add DATABASE_URL as a private repository Actions secret before running this workflow."
+            exit 1
+          fi
+      - name: Install dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Sync versioned public JSON datasets
+        run: npm run db:sync
