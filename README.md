@@ -49,6 +49,14 @@ Research internal government operations and employee-support opportunities using
 - No current live deployment, process volume, integration, workflow gap, savings or automation opportunity is asserted. Existing-system-first remains mandatory.
 - Next: reconcile ERP and application catalogue against current contracts/owner inventory, map three DISCOM interfaces, verify SLDC ABT/WBES architecture and current procedure, and clarify MPERC physical-filing transition.
 
+## Latest Energy sector baseline — accepted 25 Dec 2026
+- Five existing-system observations added: MPMKVVCL Oracle ERP, internal application catalogue, SLDC scheduling/commercial portal, MPERC e-Filing and MPOnline consumer gateway.
+- Three documented process candidates are stored separately in `data/energy_sector_process_baseline.json`. The fixed four-record historical e-Mandi registry `data/system_process_hypotheses.json` remains unchanged.
+- Six new source records and six evidence claims; all sources remain disabled/manual-review-only.
+- Counts: digital system observations 18; Energy process baseline 3; historical e-Mandi hypotheses 4; sources 164; evidence claims 189; entities 86; relationships 16.
+- GitHub Actions Run #455 SUCCESS; 222 tests passed, dataset validation and JavaScript syntax passed.
+- No current live deployment, process volume, integration, workflow gap, savings or automation opportunity is asserted.
+
 ## Business (Allocation) Rules version control
 A separate rules-version register tracks the 06 Oct 2023 compiled Rules index and later amendments listed through Gazette No.369 dated 30 Dec 2025. It is an incomplete version chain, not a consolidated 2026 Schedule. Gazette No.372 dated 4 Dec 2026 is a ministerial charge assignment under Rule 4, not by itself a full department roster. The authoritative department count remains null.
 
