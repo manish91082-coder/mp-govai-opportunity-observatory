@@ -2943,16 +2943,20 @@
     "source_id": "SRC-MP-MPPTCL-SAP-S4-TENDER-2026",
     "publisher": "Madhya Pradesh eProcurement System",
     "title": "MPPTCL SAP ERP ECC to SAP S/4HANA with RISE — original tender and retender/corrigendum trail",
-    "url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SfiiaqS5hZkIshh99JzstwQ%3D%3D",
+    "url": "https://mptenders.gov.in/nicgep/app?component=view&page=WebTenderStatusLists&service=direct&sp=SfiiaqS5hZkIshh99JzstwQ%3D%3D",
     "host": "mptenders.gov.in",
     "source_type": "official_state_eprocurement_tender_notice",
-    "scope": "Tender IDs 2026_MPPTC_496243_1 and 2026_MPPTC_533652_1; published tender page and subsequent retender/corrigendum. Tender document and final award/current delivery not verified.",
+    "scope": "Original tender 2026_MPPTC_496243_1 status page lists Corrigendum-5 Retender; separate snap-bid 2026_MPPTC_533652_1 was published 03-Sep-2026 and its detail page lists financial bid opening 07-Oct-2026 10:15 and Corrigendum-3 Date. Award/AOC, contract and migration status are not established.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-25",
-    "notes": "Public research only. No login, private records, credentials, live telemetry or operational network access. Tender award and implementation status not inferred."
+    "notes": "Public research only. No login, private records, credentials, live telemetry or operational network access. Tender award and implementation status not inferred.",
+    "additional_urls": [
+      "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SfiiaqS5hZkIshh99JzstwQ%3D%3D",
+      "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndTenderDetails&service=direct&session=T&sp=SMijV3OfubMPEselBC%2BA5D%2BSJge%2FMOuBR%2BaAsI38I%2Bs4%3D"
+    ]
   },
   {
     "source_id": "SRC-MP-MPPTCL-SCADA-OPERATOR-TENDER-2026",
@@ -3017,11 +3021,11 @@
   {
     "source_id": "SRC-MPPGCL-PROJECT-MONITORING-SYSTEM-TENDER-2026",
     "publisher": "Government of India ePublishing System / MPPGCL",
-    "title": "MPPGCL enquiry for web-based project monitoring system for upcoming EPC projects",
+    "title": "MPPGCL web-based EPC project monitoring system tender — 2026_MPPGC_838981_1",
     "url": "https://eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=Sum%2B2hXs5HnPex%2FzOjMyN5A%3D%3D",
     "host": "eprocure.gov.in",
     "source_type": "official_central_epublishing_tender_notice",
-    "scope": "Published 21 May 2026; MPPGCL enquiry for implementation and support of web-based project monitoring with reporting and drill-down for upcoming EPC projects; award/current implementation not verified.",
+    "scope": "Official Government of India ePublishing record identifies tender ID 2026_MPPGC_838981_1, reference 07-01/ PRG-MPPGCL/ Projects/ Enq-1/ 411; published 21 May 2026; bid submission closed 11 June 2026 15:00; bid opening scheduled 11 June 2026 15:30; 180-day period. Portal displays ₹0.00 tender value, not interpreted as project/award value. AOC and implementation status not found.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
