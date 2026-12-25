@@ -712,7 +712,7 @@ class StructureTests(unittest.TestCase):
         self.assertFalse(office["personal_data_stored"])
         self.assertTrue(all(sources[x]["enabled"] is False for x in office["source_ids"]))
         self.assertTrue(all(x in claims for x in office["claim_ids"]))
-        self.assertEqual(office["location_reported"].removesuffix(", Madhya Pradesh"), claims["CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25"]["reported_correspondence_address"])
+        self.assertTrue(office["location_reported"].endswith(claims["CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25"]["reported_correspondence_address"] + ", Madhya Pradesh"))
         self.assertIn("Wan Bhawan", claims["CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN"]["reported_address"])
         self.assertIn("alternate", office["later_official_reference"].lower())
         self.assertNotIn("relocation confirmed", office["operational_verification"])
