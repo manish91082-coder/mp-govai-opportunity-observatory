@@ -27,7 +27,10 @@
     "tender_records_linked_to_p1_memberships": 9,
     "tender_records_in_sector_roster": 12,
     "sector_roster_source_id": "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026",
-    "tender_linkage_method_note": "P1 tender counts use separately documented official-name-variant crosswalk, not exact name matches; exact entity match count remains unchanged."
+    "tender_linkage_method_note": "P1 tender counts use separately documented official-name-variant crosswalk, not exact name matches; exact entity match count remains unchanged.",
+    "system_observations_linked_to_p1_memberships": 15,
+    "memberships_with_system_observations": 4,
+    "memberships_with_tender_records": 5
   },
   "records": [
     {
@@ -804,7 +807,18 @@
       "directory_evidence_source_id": "SRC-IGOD-MP-BOARDS",
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
-      "system_observation_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MPPMCL-EMPLOYEE-APP-PORTFOLIO-2026",
+        "SYSOBS-MPPMCL-APP-01-2026",
+        "SYSOBS-MPPMCL-APP-02-2026",
+        "SYSOBS-MPPMCL-APP-03-2026",
+        "SYSOBS-MPPMCL-APP-04-2026",
+        "SYSOBS-MPPMCL-APP-05-2026",
+        "SYSOBS-MPPMCL-APP-06-2026",
+        "SYSOBS-MPPMCL-APP-07-2026",
+        "SYSOBS-MPPMCL-APP-08-2026",
+        "SYSOBS-MPPMCL-APP-09-2026"
+      ],
       "tender_ids": [
         "2026_MPPMC_502619_1"
       ],
@@ -815,7 +829,8 @@
       "official_name_variant_entity_candidate_ids": [
         "MP-PSU-POWER-MANAGEMENT"
       ],
-      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant",
+      "system_link_method": "canonical owner_entity_candidate_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-010",
@@ -846,7 +861,10 @@
       "directory_evidence_source_id": "SRC-IGOD-MP-BOARDS",
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
-      "system_observation_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MP-MPMKVVCL-ORACLE-ERP-2010",
+        "SYSOBS-MP-MPMKVVCL-INTERNAL-APP-CATALOGUE-2026"
+      ],
       "tender_ids": [
         "2025_MKVVC_412613_1"
       ],
@@ -857,7 +875,8 @@
       "official_name_variant_entity_candidate_ids": [
         "MP-PSU-DISCOM-CENTRAL"
       ],
-      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant",
+      "system_link_method": "canonical owner_entity_candidate_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-012",
@@ -1152,7 +1171,9 @@
       "directory_evidence_source_id": "SRC-IGOD-MP-PSUS",
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
-      "system_observation_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MPPGCL-EGENCO-ERP-2024"
+      ],
       "tender_ids": [
         "2026_MPPGC_530872_1",
         "2026_MPPGC_838981_1"
@@ -1164,7 +1185,8 @@
       "official_name_variant_entity_candidate_ids": [
         "MP-PSU-POWER-GENERATION"
       ],
-      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant",
+      "system_link_method": "canonical owner_entity_candidate_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-PSUS-003",
@@ -1206,7 +1228,8 @@
       "official_name_variant_entity_candidate_ids": [
         "MP-PSU-DISCOM-EAST"
       ],
-      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant",
+      "system_link_method": "canonical owner_entity_candidate_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-PSUS-005",
@@ -1219,7 +1242,10 @@
       "directory_evidence_source_id": "SRC-IGOD-MP-PSUS",
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
-      "system_observation_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MPPTCL-SAP-ERP-MIGRATION-2026",
+        "SYSOBS-MPPTCL-SCADA-OFFICE-SUPPORT-2026"
+      ],
       "tender_ids": [
         "2026_MPPTC_496243_1",
         "2026_MPPTC_533652_1",
@@ -1233,7 +1259,8 @@
       "official_name_variant_entity_candidate_ids": [
         "MP-PSU-POWER-TRANSMISSION"
       ],
-      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant",
+      "system_link_method": "canonical owner_entity_candidate_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-PSUS-006",
