@@ -3,13 +3,14 @@
   "generated_at": "2026-12-25",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "records": 182,
-    "linked": 45,
-    "unlinked": 137,
-    "entityLinks": 146,
-    "systemsLinked": 29,
-    "tendersLinked": 12,
-    "claimsLinked": 207
+    "source_count": 182,
+    "linked_to_entity_system_or_tender": 45,
+    "evidence_claim_only": 125,
+    "no_explicit_relationship": 12,
+    "unique_entities_linked": 61,
+    "system_observations_linked": 29,
+    "tenders_linked": 12,
+    "evidence_claim_links": 207
   },
   "records": [
     {
@@ -80,7 +81,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-CATEGORIES",
@@ -128,7 +129,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAZETTE-GAD-2026-12-04",
@@ -142,7 +143,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-CAG-MP-REPORT-6-2025",
@@ -155,7 +156,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-TENDERS",
@@ -187,7 +188,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
@@ -258,7 +259,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-BUSINESS-ALLOCATION-RULES-INDEX",
@@ -271,7 +272,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-ATTACHED",
@@ -284,7 +285,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-COMMISSIONS",
@@ -298,7 +299,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-STATUTORY",
@@ -311,7 +312,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-BOARDS",
@@ -324,7 +325,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-PSUS",
@@ -337,7 +338,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-ACADEMIES",
@@ -350,7 +351,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-SCHEMES",
@@ -363,7 +364,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-OTHERS",
@@ -376,7 +377,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-DISTRICTS",
@@ -389,7 +390,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-NDTV-MP-CABINET-2026-03-17",
@@ -403,7 +404,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-TOI-MP-CABINET-2026-03-18",
@@ -426,7 +427,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-BHOPAL",
@@ -439,7 +440,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-CHAMBAL",
@@ -452,7 +453,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-GWALIOR",
@@ -465,7 +466,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-INDORE",
@@ -478,7 +479,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-JABALPUR",
@@ -491,7 +492,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-NARMADAPURAM",
@@ -504,7 +505,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-REWA",
@@ -517,7 +518,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-SAGAR",
@@ -530,7 +531,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-SHAHDOL",
@@ -543,7 +544,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DIVISION-UJJAIN",
@@ -556,7 +557,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-LGD-MAIN",
@@ -569,7 +570,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-LGD-SUBDISTRICT-LOOKUP",
@@ -609,7 +610,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-TEHSIL-LIST",
@@ -622,7 +623,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-SUBDIVISION-BLOCKS",
@@ -635,7 +636,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-REVENUE-SETUP",
@@ -648,7 +649,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-DEMOGRAPHY",
@@ -662,7 +663,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-TEHSIL-VILLAGE",
@@ -675,7 +676,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-GIS",
@@ -720,7 +721,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF",
@@ -733,7 +734,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-PDF",
@@ -746,7 +747,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-PDF",
@@ -759,7 +760,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-PDF",
@@ -772,7 +773,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-EOFFICE-EMPLOYEE-EMAIL-FORMAT-PDF",
@@ -785,7 +786,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
@@ -799,7 +800,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-EOFFICE-SYSTEM-REQUIREMENTS-PDF",
@@ -812,7 +813,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
@@ -830,7 +831,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-ABOUT-DIRECTORY",
@@ -843,7 +844,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23",
@@ -858,7 +859,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAD-EOFFICE-ESIGN-CIRCULAR-2025-02-14",
@@ -872,7 +873,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-01-09",
@@ -885,7 +886,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-01-16",
@@ -898,7 +899,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-AGNIBAN-INDORE-EOFFICE-2025-03-16",
@@ -911,7 +912,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
@@ -926,7 +927,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
@@ -940,7 +941,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDORE-TEHSIL-DHAARANADHIKAR-PDF-LIST",
@@ -953,7 +954,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-INDORE-SUBDISTRICTS-LGD",
@@ -966,7 +967,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-OGD-LGD-CATALOG",
@@ -979,7 +980,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-OGD-LGD-SUBDISTRICT-CSV-URL",
@@ -992,7 +993,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPHC-WA-628-2025-47-DEPARTMENTS",
@@ -1005,7 +1006,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20240212-30",
@@ -1018,7 +1019,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20240322-110",
@@ -1031,7 +1032,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20240710-197",
@@ -1044,7 +1045,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20240926-280",
@@ -1057,7 +1058,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20240926-279",
@@ -1070,7 +1071,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20241118-317",
@@ -1083,7 +1084,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-CIRCULARS-JUN-JUL",
@@ -1098,7 +1099,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-INDIANEMPLOYEES-GAD-PARLIAMENTARY-AFFAIRS-ALLOCATION-2025-07-08",
@@ -1111,7 +1112,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20250619-157",
@@ -1124,7 +1125,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12",
@@ -1137,7 +1138,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20250826-239",
@@ -1151,7 +1152,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20260612-154",
@@ -1165,7 +1166,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372",
@@ -1179,7 +1180,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07",
@@ -1192,7 +1193,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-2026-12-09",
@@ -1205,7 +1206,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19",
@@ -1218,7 +1219,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-CABINET-REVENUE-RESTRUCTURE-2025-06-03",
@@ -1231,7 +1232,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-REVENUE-CLRM-CANCELLATION-2025-09-04",
@@ -1244,7 +1245,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-REVENUE-CLRM-NAME-SEAL-2025-09-08",
@@ -1266,7 +1267,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPVIDHANSABHA-CLRM-CADRE-343-2025-12-04",
@@ -1279,7 +1280,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAZETTE-CLRM-NO41-2025-10-10",
@@ -1292,7 +1293,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAZETTE-CLRM-NO50-2025-12-12",
@@ -1305,7 +1306,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAZETTE-CLRM-NO22-2026-05-29",
@@ -1318,7 +1319,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAZETTE-CLRM-NO26-2026-06-26",
@@ -1331,7 +1332,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAZETTE-CLRM-NO34-2026-08-21",
@@ -1344,7 +1345,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAZETTE-CLRM-NO37-2026-09-11",
@@ -1357,7 +1358,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
@@ -1386,7 +1387,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
@@ -1408,7 +1409,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-CAG-MP-PARLIAMENTARY-AFFAIRS-FUNCTIONS-AND-AUDIT-UNITS-2023-07",
@@ -1421,7 +1422,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-CAG-MP-PARLIAMENTARY-AFFAIRS-AUDITABLE-UNITS-LIST",
@@ -1434,7 +1435,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-NIC-MP-STATE-PROFILE-MARCH-2025-NEVA",
@@ -1447,7 +1448,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GEM-PORTAL",
@@ -1500,7 +1501,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-ECABINET-PUBLIC-PORTAL-2026",
@@ -1513,7 +1514,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GOVTPRESS-GAZETTE-SEARCH-PORTAL",
@@ -1526,7 +1527,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
@@ -1555,7 +1556,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-EMANDI-MP-SECRETARY-USER-MANUAL",
@@ -1568,7 +1569,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-EUPARJAN-PORTAL-2026-12-24",
@@ -1581,7 +1582,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-FOREST-SAFARI-BOOKING-2026-12-24",
@@ -1594,7 +1595,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-EHRMS-PORTAL-2022-07-25",
@@ -1623,7 +1624,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-NIC-MP-SPARROW-IMPLEMENTATION-2025-02-05",
@@ -1668,7 +1669,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
@@ -1697,7 +1698,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPSEDC-MAPIT-ASSETS-TRANSFER-2021-02-08",
@@ -1735,7 +1736,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-SOCIAL-JUSTICE-EHRMS-LETTER-2026-02-03",
@@ -1748,7 +1749,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-SARTHAK-MOBILE-MANUAL-HISTORICAL",
@@ -1761,7 +1762,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPHC-MAPIT-DISSOLUTION-ORDER-2021-12-04",
@@ -1774,7 +1775,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
@@ -1789,7 +1790,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAD-CCA-RULES-FORWARDING-CIRCULAR-2026-03-16",
@@ -1802,7 +1803,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
@@ -1815,7 +1816,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DE-NODAL-ROSTER-2026-12-24",
@@ -1828,7 +1829,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAD-EHRMS-ORDER-2080-METADATA-2024-11-21",
@@ -1841,7 +1842,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-SRSGOVT-MP-GAD-CCA-INDEX-2026-03-16",
@@ -1855,7 +1856,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAD-DE-PORTAL-TECH-ASSISTANCE-2024-04-30",
@@ -1868,7 +1869,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-2024-04-26",
@@ -1881,7 +1882,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-2023-07-14",
@@ -1895,7 +1896,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DISTRICT-PANDHURNA-ABOUT-DISTRICT",
@@ -1908,7 +1909,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-DISTRICT-MAIHAR-ABOUT-DISTRICT",
@@ -1921,7 +1922,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-RULE4-PORTFOLIO-ASSIGNMENT-2023-12-30-396",
@@ -1934,7 +1935,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-FOREST-HISTORICAL-2014-08-25-378",
@@ -1947,7 +1948,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2014-08-25-378-ISSUE-INDEX",
@@ -1960,7 +1961,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE",
@@ -1973,7 +1974,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309",
@@ -2038,7 +2039,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-NBA-ANNUAL-REPORT-2005-06-MP-SBB-ESTABLISHMENT-TABLE",
@@ -2051,7 +2052,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPFOREST-MPSBB-QUIZ-BOOK-2019",
@@ -2317,7 +2318,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPERC-EFILING-PORTAL-2024",
@@ -2476,7 +2477,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPERC-DISCOM-CONSUMER-GRIEVANCE-CHANNELS-2026",
@@ -2489,7 +2490,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MP-MPPGCL-MYTP-EGENCO-2024",
@@ -2576,7 +2577,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPPMCL-EMPLOYEE-APPLICATION-PORTFOLIO-2026",
@@ -2633,7 +2634,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPPTCL-SAP-S4-PREBID-CLARIFICATIONS-2026",
@@ -2646,7 +2647,7 @@
       "link_basis": [
         "exact_claim_source_url_match"
       ],
-      "relationship_status": "unlinked"
+      "relationship_status": "evidence_linked"
     },
     {
       "source_id": "SRC-MPPTCL-SAP-RISE-CONSULTANCY-AOC-2025",
