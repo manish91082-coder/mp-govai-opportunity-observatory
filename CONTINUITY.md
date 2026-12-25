@@ -2437,3 +2437,12 @@ A fresh production deployment was explicitly created from current GitHub `main` 
 - Current main validation run #670 passed on SHA `5650a2ff3b98a168dc0d5b8aed26f9628243ad13`.
 
 Do not describe the assistant as fully live until a private provider key is supplied and a real POST request returns a citation-validated answer. The deployment viewer itself is now working; no Vercel project deletion/recreation or rollback is required.
+
+
+### Vercel deployment viewer and deployment-quota incident — 25 Dec 2026
+
+- The earlier ChatGPT card error “Couldn't open Deployments” was not a build error. Direct Vercel history and `open_deployments` now return deployment records and the interactive card successfully.
+- Current deployed application commit remains `5650a2ff3b98a168dc0d5b8aed26f9628243ad13` and deployment `dpl_H4uU6WaZfhWAE1hyq7L9vzHGCsJy` is READY on the production alias. Its live `/api/health` returns HTTP 200 with database connected and the verified row counts above.
+- After documentation-only continuity updates, GitHub main advanced to `8b49512d55303a55e1bc9f67699c8c6e85f167fa`; GitHub Actions #675 passed. No application code changed after deployed SHA 5650a2f; the difference is documentation/checkpoint updates only.
+- Attempt to deploy the documentation-only HEAD was blocked by Vercel HTTP 402 `api-deployments-free-per-day`: more than 100 deployments in 24 hours, retry after 86400 seconds. Do not retry through the API, CLI or another route to bypass this cap. Wait for quota reset or ask the account owner to resolve the plan/resource limit. Existing READY production deployment remains healthy.
+- Next deployment should be a single consolidated release after the Vercel quota reset, and only if application code changed. Avoid repeated deployments per commit; batch changes and use one release candidate.
