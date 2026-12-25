@@ -2893,5 +2893,35 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-25",
     "notes": "Tender ID 2026_MPPMC_502619_1. Public tender metadata only; no authenticated tender documents, bid submissions, vendor-confidential data or procurement action accessed."
+  },
+  {
+    "source_id": "SRC-MPMKVVCL-ERP-UTILIZATION-CIRCULAR-2018",
+    "publisher": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited",
+    "title": "ERP Utilization Circular — module accountability and change routing",
+    "url": "https://portal.mpcz.in/upload_files/pdf/employee_corner/it/erp_works/Utilization_of_ERP_Work.pdf",
+    "host": "portal.mpcz.in",
+    "source_type": "official_company_circular",
+    "scope": "2018 circular identifies HRMS, Project, Purchase, Inventory and Finance module section heads; states business sections own their ERP modules while IT provides support and modifications, effective 1 May 2018.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Historic company circular; current applicability and any superseding instructions not verified."
+  },
+  {
+    "source_id": "SRC-MPERC-DISCOM-CONSUMER-GRIEVANCE-CHANNELS-2026",
+    "publisher": "Madhya Pradesh Electricity Regulatory Commission",
+    "title": "Electricity Consumer Grievance Redressal Guide — DISCOM channels and statutory escalation",
+    "url": "https://mperc.in/page/complaint-resolution-guide-2",
+    "host": "mperc.in",
+    "source_type": "official_regulatory_consumer_process_guide",
+    "scope": "MPERC page identifies 1912, DISCOM web portals, UPAY Central, Urjas West, Nidan East, written complaints, ECGRF, Electricity Ombudsman and MPERC non-compliance petition route.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Public process guide only; case-management integration and current service performance not verified."
   }
 ]
