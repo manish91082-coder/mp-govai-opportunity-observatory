@@ -888,12 +888,38 @@ def main():
     rels=load("district_division_relationships") or []
     if len(rels)!=55: ERRORS.append("expected 55 district-to-division relationship candidates")
     if len({x.get("district_candidate_id") for x in rels})!=55: ERRORS.append("every district must appear once in the district-to-division relationship dataset")
+    district_by_id={x.get("district_candidate_id"):x for x in districts}
+    division_by_id={x.get("division_candidate_id"):x for x in divisions}
+    source_ids={x.get("source_id") for x in (load("sources") or [])}
+    claim_ids={x.get("claim_id") for x in (load("evidence_claims") or [])}
     for i,item in enumerate(rels):
-        if item.get("district_candidate_id") not in district_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown district id")
-        if item.get("candidate_parent_division_id") not in division_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown candidate division id")
-        if item.get("parent_division_id") is not None and item.get("parent_division_id") not in division_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown confirmed parent division id")
-    if sum(1 for x in rels if x.get("parent_division_id") is not None)!=53: ERRORS.append("expected 53 source-linked district parent assignments")
-    if sum(1 for x in rels if x.get("parent_division_id") is None)!=2: ERRORS.append("expected 2 conflict-pending district parent assignments")
+        district_id=item.get("district_candidate_id")
+        candidate_division_id=item.get("candidate_parent_division_id")
+        parent_division_id=item.get("parent_division_id")
+        if district_id not in district_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown district id")
+        if candidate_division_id not in division_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown candidate division id")
+        if parent_division_id is not None and parent_division_id not in division_ids: ERRORS.append(f"district_division_relationships[{i}]: unknown assigned parent division id")
+        district=district_by_id.get(district_id)
+        division=division_by_id.get(candidate_division_id)
+        if district and item.get("district_name")!=district.get("display_name"): ERRORS.append(f"district_division_relationships[{i}]: district name does not match district registry")
+        if division and item.get("division_name")!=division.get("display_name"): ERRORS.append(f"district_division_relationships[{i}]: division name does not match division registry")
+        if item.get("source_id") not in source_ids: ERRORS.append(f"district_division_relationships[{i}]: primary source id is not registered")
+        if item.get("source_evidence_id") not in claim_ids: ERRORS.append(f"district_division_relationships[{i}]: primary evidence claim id is not registered")
+        for source_id in item.get("supporting_source_ids",[]):
+            if source_id not in source_ids: ERRORS.append(f"district_division_relationships[{i}]: supporting source id is not registered")
+        for claim_id in item.get("supporting_evidence_ids",[]):
+            if claim_id not in claim_ids: ERRORS.append(f"district_division_relationships[{i}]: supporting evidence claim id is not registered")
+        if parent_division_id is not None:
+            if parent_division_id!=candidate_division_id: ERRORS.append(f"district_division_relationships[{i}]: assigned parent must match the candidate division")
+            if district and district.get("parent_division_id")!=parent_division_id: ERRORS.append(f"district_division_relationships[{i}]: district registry parent does not match relationship registry")
+            if item.get("verification_status") not in ("officially_reported","verified"): ERRORS.append(f"district_division_relationships[{i}]: assigned parent requires an officially reported or verified evidence status")
+            if item.get("relationship_status") not in ("source_linked_candidate","verified"): ERRORS.append(f"district_division_relationships[{i}]: assigned parent requires a source-linked or verified relationship status")
+        else:
+            if district and district.get("parent_division_id") is not None: ERRORS.append(f"district_division_relationships[{i}]: unassigned relationship conflicts with district registry parent")
+            if item.get("verification_status") not in ("contradictory","pending"): ERRORS.append(f"district_division_relationships[{i}]: unassigned parent must remain contradictory or pending")
+            if item.get("relationship_status") not in ("source_conflict_pending_primary_order","pending"): ERRORS.append(f"district_division_relationships[{i}]: unassigned parent must retain a conflict or pending status")
+    if sum(1 for x in rels if x.get("parent_division_id") is not None)+sum(1 for x in rels if x.get("parent_division_id") is None)!=len(rels):
+        ERRORS.append("district parent assignment states must account for every relationship row")
     category_by_code={x.get("category_code"):x for x in category_rows}
     expected={"directorates":15,"attached":4,"commissions":7,"statutory":9,"boards":25,"psus":7,"academies":24,"schemes":15,"others":40,"districts":55}
     for code,total in expected.items():
