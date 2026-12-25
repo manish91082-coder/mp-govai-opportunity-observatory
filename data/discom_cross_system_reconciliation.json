@@ -286,5 +286,6 @@
     "Role-based responsibility map for complaint intake, field assignment, closure, ECGRF appeal and reconciliation.",
     "MPOnline gateway operator/data-controller responsibilities and each DISCOM's ledger reconciliation controls.",
     "KfW project scope, architecture governance, cyber review, acceptance criteria and operational handover."
-  ]
+  ],
+  "procurement_evidence_note": "Six official-indexed procurement candidates are now recorded in data/tenders.json, each pending/unknown with last_verified_at=null. The tender detail pages returned expired-session/unauthorised-access responses on direct open; no access controls were bypassed. No tender award or lifecycle status is verified."
 }
