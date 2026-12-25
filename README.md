@@ -64,6 +64,11 @@ Research internal government operations and employee-support opportunities using
 - Added `data/discom_cross_system_reconciliation.json`: 3 DISCOM profiles, 6 procurement records and 5 inter-system handoffs. Sources remain disabled/manual-review-only.
 - Backend interfaces, system-of-record, vendor awards, live status and process gaps remain unverified. `data/tenders.json` remains empty pending tender-document/lifecycle validation.
 
+## DISCOM tender intelligence — 25 Dec 2026
+- Six MPTenders-indexed candidates added to `data/tenders.json`: Central Oracle ERP ATS; East ERP O&M/modernization; West IT application licences/services, Oracle ATS, Data Centre/WAN support; MPPMCL KfW project implementation consultant.
+- All six remain pending/unknown with review_status=needs_more_evidence. Direct detail-page opens returned expired-session/unauthorised-access responses; no CAPTCHA/session bypass was attempted.
+- GitHub Actions Run #474 SUCCESS; 224 tests passed, dataset validation and JavaScript syntax passed.
+
 ## Business (Allocation) Rules version control
 A separate rules-version register tracks the 06 Oct 2023 compiled Rules index and later amendments listed through Gazette No.369 dated 30 Dec 2025. It is an incomplete version chain, not a consolidated 2026 Schedule. Gazette No.372 dated 4 Dec 2026 is a ministerial charge assignment under Rule 4, not by itself a full department roster. The authoritative department count remains null.
 
