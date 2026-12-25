@@ -774,13 +774,18 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-07",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
     "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
     "candidate_parent_division_id": "MP-DIVISION-07",
-    "parent_relationship_status": "source_conflict_pending_primary_order",
-    "parent_relationship_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223"
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223",
+    "supporting_evidence_ids": [
+      "CLM-MP-DIVISION-REWA-DISTRICTS-20261223",
+      "CLM-MP-DISTRICT-MAIHAR-DIVISION-MEMBERSHIP-2026-12-25"
+    ],
+    "last_relationship_reviewed_at": "2026-12-25"
   },
   {
     "district_candidate_id": "MP-DISTRICT-028",
@@ -1035,13 +1040,18 @@
       "igod_source_id": null
     },
     "record_status": "geography_directory_candidate",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-05",
     "current_revenue_district_status": "not_revalidated_against_latest_revenue_notification",
     "evidence_grade": "V1",
     "notes": "Listed in the official Government of Madhya Pradesh District Portal. Not present in the first 25 names visible in IGOD's 55-result category page; this is a capture-position mismatch, not evidence of non-existence.",
     "candidate_parent_division_id": "MP-DIVISION-05",
-    "parent_relationship_status": "source_conflict_pending_primary_order",
-    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
+    "parent_relationship_status": "source_linked_candidate",
+    "parent_relationship_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223",
+    "supporting_evidence_ids": [
+      "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223",
+      "CLM-MP-DISTRICT-PANDHURNA-DIVISION-MEMBERSHIP-2026-12-25"
+    ],
+    "last_relationship_reviewed_at": "2026-12-25"
   },
   {
     "district_candidate_id": "MP-DISTRICT-037",
