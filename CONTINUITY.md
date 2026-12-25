@@ -2172,3 +2172,13 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Counts: sources 180; evidence claims 206; digital system observations 31; tenders 11; MPPMCL application links 9; Energy architecture unique system inventory 16.
 - No award, signed contract, application deployment, system integration or app owner is inferred. All new sources remain disabled/manual-review-only. No authentication or private data access.
 - Next execution: AOC/contract/acceptance retrieval for the four procurement candidates with passed bid-opening dates and owner-authorised application-owner/contract/interface crosswalk for MPPMCL.
+
+
+### MPPTCL SAP migration scope baseline — 25 December 2026
+- Added official pre-bid clarification source and claim for IT/TR-03/2026.
+- Extracted nine procurement scope areas: ECC process/data migration; new-module Blueprint/fit-gap; RISE/MPSWAN IPsec connectivity; 25 reports/250 KPIs; analytics OEM capacity for 100 ML models and 100 annual training runs; unresolved SAP Joule use-case scope; Plant Maintenance functional-location master data; Icertis/Ariba contract management; OPGW customer portal marked not in use.
+- This is tender scope only. No implementation, model deployment, AI assistant, contract-management go-live or migration acceptance inferred.
+- Official MPPTCL status index lists technical evaluation, financial evaluation and AOC stages, but official stage result documents/AOC were not retrieved. A third-party tender mirror reports two technically qualified bidders and no published price-bid result at its crawl; stored only as an unverified lead, not authoritative evidence.
+- Added `data/mpptcl_sap_migration_scope_baseline.json` with nine scope items, procurement outcome status, owner-validation queue and no-duplicate-system controls.
+- Updated `MPPTCL-PROC-SAP-ERP-MIGRATION-001` with documented tender scope; process volumes, SOPs, owners, gaps and implementation remain unverified.
+- Next gate: official stage result/AOC/final contract/acceptance evidence, then authorised role-based process walkthrough.
