@@ -420,3 +420,9 @@ New historic policy observations are POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30 
 ## Latest accepted repository checkpoint — 24 December 2026, 17:12 IST
 
 Current counts: 136 sources; 160 evidence claims; 13 digital-system observations; 11 system-coverage observations; 10 unresolved system relationships; 12 statewide policy-control observations; 7 system-responsibility rows; 3 owner-validation queues; 21 Department Enquiry compliance controls. All 136 sources remain disabled/manual-review-only. All 21 DE controls remain not_verified. GitHub Actions #395 passed dataset validation, 208 tests and JavaScript syntax checks.
+
+## Energy tender lifecycle and MPPMCL application owner reconciliation — 25 Dec 2026
+- MPPTCL original SAP tender 2026_MPPTC_496243_1 is marked retendered on the official portal; separate snap-bid 2026_MPPTC_533652_1 remains a distinct record. No AOC/award verified.
+- MPPGCL project monitoring official tender ID: 2026_MPPGC_838981_1.
+- MPPMCL official website publishes nine application links; app-by-app owner, contract and integrations are pending.
+- Machine-readable app inventory: `data/mppmcl_application_owner_inventory.json`. All nine records are research observations only; no login or private data access.
