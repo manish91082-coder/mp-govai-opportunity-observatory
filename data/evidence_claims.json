@@ -3323,5 +3323,35 @@
       "Government Business (Allocation) Rules",
       "कार्य आवंटन नियम"
     ]
+  },
+  {
+    "claim_id": "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309",
+    "claim_text": "Madhya Pradesh Gazette (Extraordinary) No.309, dated 11 November 2025, Department: Forest, reproduces notification FOR/5/0003/2024-Sec-2-10 (FOR). In the amendment to Rule 9 of the Madhya Pradesh Biological Diversity Rules, 2004, it names the Additional Chief Secretary/Principal Secretary, Government of Madhya Pradesh, Panchayat and Rural Development Department, in the ex-officio member list. In a related amendment to the State Biodiversity Board notification F 1-2-2002-LVII dated 11 April 2005, it substitutes the Chairperson entry with the Additional Chief Secretary/Principal Secretary, Government of Madhya Pradesh, Forest Department. This is an official Gazette text reproduced by an archive mirror and establishes that both department names are used in a Government Gazette instrument on 11 November 2025; it does not establish their precise Business (Allocation) Rules Schedule placement or effective date as separate legal departments.",
+    "publisher": "Government of Madhya Pradesh, Forest Department; text reproduced by Indian Gazettes archive mirror",
+    "source_url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2025-11-11.309.Extraordinary/",
+    "published_date": "2025-11-11",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "gazette_archive_text_reproduced_official_department_names_used_in_operational_instrument",
+    "confidence": "high_for_text_reproduced_by_archive_mirror; original_Government_Press_PDF_not_retrieved",
+    "scope_limit": "Supports official gazetted nomenclature/reference for Forest Department and Panchayat and Rural Development Department as at the instrument date. It does not establish the legal Schedule heading, Rule 2 identity, Schedule clause/serial, commencement or current consolidated Business (Allocation) Rules position. Preserve those as separate unresolved questions.",
+    "review_required": true,
+    "gazette_number": "309",
+    "gazette_date": "2025-11-11",
+    "notification_number": "FOR/5/0003/2024-Sec-2-10 (FOR)",
+    "cited_underlying_notification": "F 1-2-2002-LVII dated 11 April 2005",
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false,
+    "supports_entity_ids": [
+      "MP-DEPT-FOREST",
+      "MP-DEPT-PANCHAYAT_RURAL"
+    ],
+    "does_not_establish": [
+      "Business (Allocation) Rules Schedule placement",
+      "department creation date",
+      "legal effective_from date",
+      "full parentage or office hierarchy",
+      "authoritative department count"
+    ]
   }
 ]

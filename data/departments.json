@@ -290,11 +290,12 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-25",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Additional Gazette reference (11 Nov 2025): Gazette No.309 / Forest Department notification FOR/5/0003/2024-Sec-2-10 (FOR) names this department in the State Biodiversity Board composition/office list. This supports official gazetted nomenclature/reference only; the current Business (Allocation) Rules Schedule position remains unverified, and this selector record remains a directory candidate."
   },
   {
     "entity_id": "MP-DEPT-IPIP",
@@ -666,11 +667,12 @@
     "verification_status": "officially_reported",
     "evidence_grade": "V1",
     "evidence_ids": [
-      "CLM-ESERVICE-DEPTLIST-56-20261223"
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
     ],
-    "last_reviewed_at": "2026-12-23",
+    "last_reviewed_at": "2026-12-25",
     "next_review_at": "2027-01-23",
-    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department."
+    "notes": "Listed in the official MP e-Service department selector. This entry is a discovery candidate, not yet a GAD-reconciled master department. Additional Gazette reference (11 Nov 2025): Gazette No.309 / Forest Department notification FOR/5/0003/2024-Sec-2-10 (FOR) names this department in the State Biodiversity Board composition/office list. This supports official gazetted nomenclature/reference only; the current Business (Allocation) Rules Schedule position remains unverified, and this selector record remains a directory candidate."
   },
   {
     "entity_id": "MP-DEPT-PLANNING_STATS",

@@ -67,6 +67,29 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         self.assertEqual(register["official_rules_archive_observation"]["operating_mode"], "manual_review_only")
         self.assertIsNone(register["authoritative_department_count"])
 
+
+    def test_gazette_309_supports_forest_and_panchayat_names_without_resolving_allocation_schedule(self):
+        sources = load("sources")
+        claims = load("evidence_claims")
+        departments = load("departments")
+        crosswalk = load("department_schedule_registry_crosswalk")
+        source = next(x for x in sources if x["source_id"] == "SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309")
+        self.assertEqual(source["gazette_number"], "309")
+        self.assertEqual(source["gazette_date"], "2025-11-11")
+        self.assertFalse(source["original_government_press_pdf_verified"])
+        self.assertIn("Panchayat and Rural Development Department", claim["claim_text"])
+        self.assertIn("Forest Department", claim["claim_text"])
+        self.assertEqual(set(claim["supports_entity_ids"]), {"MP-DEPT-FOREST", "MP-DEPT-PANCHAYAT_RURAL"})
+        for entity_id in ("MP-DEPT-FOREST", "MP-DEPT-PANCHAYAT_RURAL"):
+            department = next(x for x in departments if x["entity_id"] == entity_id)
+            relation = next(x for x in crosswalk if x["source_entity_id"] == entity_id)
+            self.assertIn(claim["claim_id"], department["evidence_ids"])
+            self.assertIn(claim["claim_id"], relation["evidence_ids"])
+            self.assertIsNone(relation["canonical_entity_id"])
+            self.assertEqual(relation["relationship_type"], "unmatched_in_reviewed_amendment_ledger")
+            self.assertFalse(relation["gazetted_name_reference"]["schedule_placement_verified"])
+
     def test_all_56_selector_labels_have_one_crosswalk_row(self):
         selector = load("departments")
         crosswalk = load("department_schedule_registry_crosswalk")

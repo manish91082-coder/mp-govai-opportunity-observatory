@@ -2425,5 +2425,25 @@
     "individual_pdf_retrieved": false,
     "api_or_feed_established": false,
     "unattended_access_permission_established": false
+  },
+  {
+    "source_id": "SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309",
+    "publisher": "Government of Madhya Pradesh, Forest Department; Gazette No.309 Extraordinary, text reproduced by Indian Gazettes archive mirror",
+    "title": "Madhya Pradesh Biological Diversity Rules, 2004 amendment — Gazette No.309 dated 11 November 2025",
+    "url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2025-11-11.309.Extraordinary/",
+    "host": "egazette.servantsofknowledge.in",
+    "source_type": "state_gazette_archive_mirror_official_gazette_text",
+    "scope": "The reproduced Gazette No.309 text identifies the Forest Department, Government of Madhya Pradesh, as the department issuing the notification and cites notification FOR/5/0003/2024-Sec-2-10 (FOR), Bhopal, 11 Nov 2025. It substitutes Rule 9 of the Madhya Pradesh Biological Diversity Rules, 2004 and separately amends the 11 Apr 2005 State Biodiversity Board notification: Forest Department is named for the Chairperson entry, and the Additional Chief Secretary/Principal Secretary, Panchayat and Rural Development Department is named in the ex-officio membership list. This is a gazetted reference to the two department names, not a Business (Allocation) Rules Schedule allocation or a complete legal identity record.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Text reproduced by an Indian Gazettes archive mirror. The issue page identifies Gazette No.309 dated 11 Nov 2025; the original Government Press PDF bytes/checksum were not retrieved in this increment. Use only as official gazetted nomenclature/reference evidence. It does not prove department creation date, Schedule heading/serial number, complete administrative hierarchy, or current effective legal identity under the Business (Allocation) Rules.",
+    "gazette_number": "309",
+    "gazette_date": "2025-11-11",
+    "notification_number": "FOR/5/0003/2024-Sec-2-10 (FOR)",
+    "original_government_press_pdf_verified": false,
+    "pdf_bytes_retrieved": false
   }
 ]
