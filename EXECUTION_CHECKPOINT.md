@@ -950,3 +950,17 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Documentation/continuity commit: `f667912edcc8335394adfb5bc4d42a2335bbd4d2`; Run #422 SUCCESS.
 - Both runs passed dataset validation, all structure tests, and JavaScript syntax checks.
 - Current repository source count: 143; evidence claims: 167. Gazette No.309 claim is linked to Forest and Panchayat selector and Schedule crosswalk records, while both remain directory candidates / unresolved Schedule matches.
+
+
+## MPSBB institutional graph increment — 25 Dec 2026
+
+- Added the statutory State Biodiversity Board as `MP-BODY-STATE-BIODIVERSITY-BOARD`, entity_type `board`, parent candidate Forest Department.
+- Added Forest and Panchayat as entity candidates in `entities.json`, preserving `directory_candidate` / GAD reconciliation pending state.
+- Added relationship `REL-MP-FOREST-DEPT-TO-STATE-BIODIVERSITY-BOARD` (`statutory_autonomous_body_of`, officially reported, effective_from null).
+- Official MP Forest-hosted 2021 MPSBB publication self-describes the Board as a “Statutory and Autonomous Body of Forest Department, Govt. of M.P.”
+- Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 says the Board constitution notification was issued 11 Apr 2005 and identifies MPSBB/Forest jointly as PIA and technical-support agencies. Original notice not reproduced.
+- Government of India NBA-hosted MP Biological Diversity Rules, 2004: 17 Dec 2004, Gazette S.No.562, Notification F.1-2/2003/LVII, Department Biodiversity & Biotechnology, Section 63(1). Separate from the 11 Apr 2005 Board notification F 1-2-2002-LVII cited in Gazette No.309/2025.
+- NBA Annual Report 2005–06 page 45 lists F.1-2/2003/LVII dated 17 Dec 2004 as MP Board establishment reference. Retained as a document identity discrepancy pending original 2005 notice.
+- Counts: sources 147; claims 171; entities 70; institutional relationships 4; offices 1; 56 department selector and Schedule crosswalk rows unchanged.
+- Data commit d5e2284c; test correction 03121718; Run #425 SUCCESS (216 tests, dataset validation and JavaScript syntax passed).
+- Board effective_from remains null; original 2005 notice not retrieved; Forest and Panchayat remain unmatched in the Business (Allocation) Schedule; authoritative department count null.

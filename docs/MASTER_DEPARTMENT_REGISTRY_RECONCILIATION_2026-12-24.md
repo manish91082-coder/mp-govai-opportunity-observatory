@@ -146,3 +146,25 @@ The instrument therefore provides a dated Gazette-level reference to both depart
 - Source/claim counts: 143 / 167.
 
 **Next legal evidence step:** use the 2025 Gazette reference to trace the State Biodiversity Board's underlying 2005 notification and department/board administrative relationship separately, while continuing the original No.378/2014 and complete 06 Oct 2023 Rules Schedule retrieval. Do not transform a board membership reference into a Schedule match.
+
+
+## 12. MPSBB statutory Board and Forest Department relationship — 25 December 2026
+
+### Evidence and chronology
+1. **2004 Rules (distinct instrument):** Government of Madhya Pradesh, Biodiversity & Biotechnology Department, Gazette S.No.562, 17 Dec 2004, Notification `F.1-2/2003/LVII`, issued under Section 63(1) of the Biological Diversity Act, 2002. The NBA-hosted Gazette copy shows Rule 2(c) defining the Board as the Madhya Pradesh State Biodiversity Board established under Section 22. Rule 1 says the Rules come into force upon publication in the State Gazette.
+2. **2005 Board constitution date:** MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 says the constitution notification was issued on 11 Apr 2005. Gazette No.309/2025 cites a separate 11 Apr 2005 Board notification `F 1-2-2002-LVII` and modifies the Board composition. The original 2005 notification is not yet retrieved.
+3. **Annual Report discrepancy:** NBA Annual Report 2005–2006 page 45 lists MP's State Biodiversity Board establishment notification as `F.1-2/2003/LVII` dated 17 Dec 2004. This is the same number/date as the separate 2004 Rules instrument. Record the table entry as written, but do not merge it with the 11 Apr 2005 notification reference cited by the later RFP and Gazette No.309.
+4. **Departmental affiliation:** official 2021 MPSBB BABSC publication identifies the Board as a “Statutory and Autonomous Body of Forest Department, Govt. of M.P.” The 2024 RFP identifies MPSBB together with Forest Department as project implementation and technical-support agencies.
+
+### Canonical graph addition
+- Entity `MP-BODY-STATE-BIODIVERSITY-BOARD` added as type `board`, parent `MP-DEPT-FOREST`.
+- Forest and Panchayat added as entity candidates only.
+- Relationship `REL-MP-FOREST-DEPT-TO-STATE-BIODIVERSITY-BOARD` records the officially reported statutory/autonomous-body relationship.
+- The entity is not classified as a Government department or office. No department Schedule match is created.
+- Effective date remains null until the original 2005 notification is retrieved and inspected.
+
+### Counts
+Sources 147; evidence claims 171; entities 70; institutional relationships 4; offices 1; departments 56; department Schedule crosswalk 56. Forest and Panchayat remain unmatched in the reviewed Business (Allocation) Schedule; legal department count remains null.
+
+### Next work
+Retrieve the original Board notification dated 11 Apr 2005, No. F 1-2-2002-LVII, record issue number/pages/operative text/commencement/hash and reconcile the NBA Annual Report table discrepancy. In parallel, continue No.378/2014 and the complete Business (Allocation) Rules Schedule; do not conflate the Biodiversity legal instruments with departmental allocation rules.

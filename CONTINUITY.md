@@ -1846,3 +1846,36 @@ Trace the State Biodiversity Board's original 2005 notification and its administ
 - Documentation/continuity commit: `f667912edcc8335394adfb5bc4d42a2335bbd4d2`; Run #422 SUCCESS.
 - Both runs passed dataset validation, all structure tests, and JavaScript syntax checks.
 - Current repository source count: 143; evidence claims: 167. Gazette No.309 claim is linked to Forest and Panchayat selector and Schedule crosswalk records, while both remain directory candidates / unresolved Schedule matches.
+
+
+## MPSBB statutory Board entity and Forest affiliation — accepted increment, 25 December 2026
+
+### Evidence and exact distinction
+- Official MP Forest-hosted MPSBB BABSC publication (copyright 2021) describes the Board on its cover as “Statutory and Autonomous Body of Forest Department, Govt. of M.P.” Claim: `CLM-MPSBB-STATUTORY-AUTONOMOUS-BODY-FOREST-2021`.
+- Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 states that MPSBB was constituted under the Biological Diversity Act, 2002 and that its constitution notification was issued 11 Apr 2005. It identifies MPSBB alongside MP Forest Department as Project Implementation Agency and technical-support agencies. Claim: `CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP`. Original 2005 notice not reproduced.
+- Government of India NBA-hosted Rules PDF confirms the distinct Madhya Pradesh Biological Diversity Rules, 2004: Bhopal 17 Dec 2004, Gazette S.No.562, Notification `F.1-2/2003/LVII`, issued by Biodiversity & Biotechnology Department under Section 63(1). Rule 2(c) defines the State Biodiversity Board as established under Section 22. Claim: `CLM-MP-BIOLOGICAL-DIVERSITY-RULES-2004-NOTIFICATION-2004-12-17`.
+- Gazette No.309/2025 cites the distinct 11 Apr 2005 notification `F 1-2-2002-LVII` when amending Board composition. It names Forest Department ACS/PS as Chairperson and P&R Department ACS/PS as an ex-officio member.
+- NBA Annual Report 2005–06, page 45, lists Madhya Pradesh's establishment notification as `F.1-2/2003/LVII` dated 17 Dec 2004, the same number/date independently shown as the Rules notification. Claim: `CLM-NBA-AR-2005-06-MP-SBB-ESTABLISHMENT-REFERENCE-2004-12-17`. This is retained as an official annual-report table entry and a document-identity discrepancy, not silently accepted as the original Board constitution instrument.
+
+### Canonical entity graph changes
+- Added entity candidate `MP-DEPT-FOREST` to `data/entities.json` with `record_status=directory_candidate`; current Schedule position remains pending.
+- Added entity candidate `MP-DEPT-PANCHAYAT_RURAL` with `record_status=directory_candidate`; current Schedule position remains pending.
+- Added `MP-BODY-STATE-BIODIVERSITY-BOARD` as a Board entity, with `parent_entity_id=MP-DEPT-FOREST`, based on the Board's own official publication and RFP. Its reported constitution notification date is stored as 11 Apr 2005, but `effective_from=null` and `original_constitution_notification_retrieved=false`.
+- Added relationship `REL-MP-FOREST-DEPT-TO-STATE-BIODIVERSITY-BOARD` as `statutory_autonomous_body_of`, officially reported, with `effective_from=null`.
+- Existing Gazette No.309 evidence claim now also links to the Board entity.
+- The MPSBB Board is not inserted as a department or an office; no department Schedule crosswalk row is added.
+
+### Counts and acceptance
+- Sources: 147 (all disabled/manual-review-only).
+- Evidence claims: 171.
+- Entities: 70 (from 67; three nodes added: Forest candidate, Panchayat candidate, MPSBB Board).
+- Canonical institutional relationships: 4 (from 3; one Board-to-Forest link added).
+- Offices: 1 (unchanged).
+- Department selector labels: 56 (unchanged); Schedule crosswalk remains 56 rows.
+- Forest and Panchayat still remain `unmatched_in_reviewed_amendment_ledger`; authoritative department count remains null.
+- Data commit: `d5e2284c48a3cd385e312dd6bc9e09a0429a2091`.
+- Regression correction commit: `03121718634fde5610c99a712ced6423093ea65e`.
+- GitHub Actions Run #425: SUCCESS; all 216 tests passed, dataset validation and JavaScript syntax passed.
+
+### Exact next legal task
+Retrieve the original Board constitution/composition notification dated 11 Apr 2005, No. `F 1-2-2002-LVII`, to confirm operative wording, exact issuing department, original Gazette issue number/page and commencement. Reconcile the NBA Annual Report 2005–06 table entry against the 2004 Rules notification without conflation. Continue No.378/2014 and full current Business (Allocation) Schedule retrieval separately. Forest/Panchayat department Schedule matches remain unresolved; no department total is asserted.

@@ -1,3 +1,10 @@
+## 4.27 — 25 December 2026
+- Added MPSBB as a separate statutory Board entity and recorded its officially reported affiliation to the Forest Department.
+- Added Forest and Panchayat as entity candidates while retaining both as pending GAD Schedule reconciliation.
+- Distinguished the 17 Dec 2004 Rules notification F.1-2/2003/LVII from the 11 Apr 2005 Board notification F 1-2-2002-LVII cited by Gazette No.309/2025.
+- Preserved the NBA Annual Report 2005–06 reference discrepancy; original 2005 Board notice remains pending.
+- Sources 147; claims 171; entities 70; relationships 4; offices 1. Run #425 SUCCESS; 216 tests passed.
+
 ## 4.26 — 25 December 2026
 - Recorded CI acceptance of Gazette No.309/2025 department-name reference increment: data commit 8cef323e / Run #421 SUCCESS; documentation commit f667912e / Run #422 SUCCESS.
 - Both runs passed dataset validation, structure tests and JavaScript syntax checks.

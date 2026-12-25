@@ -402,3 +402,28 @@ Next, trace the 11 Apr 2005 State Biodiversity Board notification and the Forest
 - Data commit `8cef323ee11a5db0c84937c0c624935a5f137676`: Run #421 SUCCESS.
 - Documentation commit `f667912edcc8335394adfb5bc4d42a2335bbd4d2`: Run #422 SUCCESS.
 - Dataset validation, structure tests and JavaScript syntax checks passed on both commits.
+
+
+---
+
+## 14. MPSBB statutory Board institutional graph — 25 December 2026
+
+A new statewide institutional node was added, supported by official MP Forest-hosted Board publications and an official MPSBB RFP.
+
+### Board identity and Forest relationship
+- The 2021 MPSBB BABSC publication describes the Board as a “Statutory and Autonomous Body of Forest Department, Govt. of M.P.”
+- MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 identifies MPSBB and MP Forest Department jointly as the Project Implementation Agency and technical-support agencies; it reports the Board constitution notification as issued 11 Apr 2005.
+- The institutional graph now contains entity `MP-BODY-STATE-BIODIVERSITY-BOARD`, entity type `board`, parent candidate `MP-DEPT-FOREST`, and relationship `REL-MP-FOREST-DEPT-TO-STATE-BIODIVERSITY-BOARD`.
+- Forest and Panchayat selector candidates were added as candidate entity nodes so the statewide entity graph can represent them without promoting them to a verified legal department master.
+
+### Notification identity discrepancy
+- The 2004 Biological Diversity Rules are a separate instrument: 17 Dec 2004, Gazette S.No.562, Notification F.1-2/2003/LVII, Biodiversity & Biotechnology Department, under Section 63(1).
+- MPSBB's 2024 RFP reports the Board constitution notification date as 11 Apr 2005.
+- Gazette No.309/2025 cites an 11 Apr 2005 Board notification F 1-2-2002-LVII and modifies the Board's membership composition.
+- NBA Annual Report 2005–06 page 45 lists F.1-2/2003/LVII dated 17 Dec 2004 in its State Biodiversity Board establishment table; this is the same reference/date as the Rules notification. Retain as a documentary identity discrepancy until the original 11 Apr 2005 notice is read.
+
+### Governance limits
+The Board is a separate Board entity, not a department, directorate or office. Its reported Forest Department affiliation is source-backed, but no effective_from date is asserted. Original Board notification remains outstanding. This entity graph update does not settle Forest/Panchayat Business (Allocation) Schedule placement and does not change the authoritative department count.
+
+### Next execution
+Obtain the original 11 Apr 2005 Board constitution/composition notification No. F 1-2-2002-LVII. Capture Gazette serial, printed pages, operative text, issuing department, commencement and SHA-256. Reconcile the Annual Report 2005–06 reference discrepancy. Continue original Gazette No.378/2014 and full current Business (Allocation) Schedule retrieval in a separate legal workstream.
