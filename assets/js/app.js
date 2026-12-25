@@ -547,6 +547,30 @@
     }).join("") : `<tr><td colspan="6" class="empty">${t("noRecords")}</td></tr>`;
   }
 
+  function renderSourceDirectory() {
+    const all = arr("sources");
+    const q = ($("#source-search")?.value || "").trim().toLowerCase();
+    const typeQ = ($("#source-type-search")?.value || "").trim().toLowerCase();
+    const filtered = all.filter(s => {
+      const text = [s.source_id,s.title,s.publisher,s.url,s.host,s.scope,s.notes,s.source_type].join(" ").toLowerCase();
+      return (!q || text.includes(q)) && (!typeQ || String(s.source_type || "").toLowerCase().includes(typeQ));
+    }).sort((a,b) => String(b.last_verified_at || "").localeCompare(String(a.last_verified_at || "")));
+    const shown = filtered.slice(0,50);
+    const approved = all.filter(s => s.enabled === true && s.terms_review_status === "approved").length;
+    const categories = Object.entries(all.reduce((o,s) => { const k=s.source_type || "unclassified"; o[k]=(o[k]||0)+1; return o; },{})).sort((a,b)=>b[1]-a[1]).slice(0,10);
+    $("#source-registry-summary").innerHTML = [
+      metric("Registered online resources", all.length, "Canonical data/sources.json"),
+      metric("Approved + enabled monitors", approved, "No automated monitoring enabled"),
+      metric("Source categories", Object.keys(all.reduce((o,s)=>(o[s.source_type||"unclassified"]=1,o),{})).length, "Different source types retained")
+    ].join("");
+    $("#source-category-summary").innerHTML = categories.map(([name,count]) => `<div class="health-line"><span>${esc(name.replaceAll("_"," "))}</span><strong>${count}</strong></div>`).join("");
+    $("#source-result-count").textContent = `Showing ${shown.length} of ${filtered.length} matching resources (${all.length} registered)`;
+    $("#source-table").innerHTML = shown.length ? shown.map(s => {
+      const state = s.enabled === true && s.terms_review_status === "approved" ? "Approved / enabled" : "Manual review only";
+      return `<tr><td><strong>${esc(s.title || s.source_id)}</strong><div class="muted">${esc(s.source_id || "")}</div></td><td>${esc(s.publisher || s.host || "")}</td><td>${esc(String(s.source_type || "unclassified").replaceAll("_"," "))}</td><td>${badge(state)}</td><td>${esc(s.last_verified_at || "Not recorded")}</td><td><a href="${esc(s.url || "#")}" target="_blank" rel="noopener">Open source ↗</a></td></tr>`;
+    }).join("") : `<tr><td colspan="6" class="empty">No matching resources. Try a broader search.</td></tr>`;
+  }
+
   function renderEvidence() {
     const rows = arr("evidence_claims");
     $("#evidence-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.claim_id)}</td><td>${esc(x.claim_text)}</td><td>${esc(x.evidence_grade || "U")}</td><td>${esc(x.retrieved_at || "")}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
@@ -765,7 +789,7 @@
     if (event.target.id === "voice-play") speakDemo();
     if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   });
-  $("#entity-search").addEventListener("input", e => { state.query = e.target.value; renderEntities(); });
+  $("#entity-search").addEventListener("input", e => { state.query = e.target.value; renderEntities(); });\n  $("#source-search").addEventListener("input", renderSourceDirectory);\n  $("#source-type-search").addEventListener("input", renderSourceDirectory);
   $("#tender-search").addEventListener("input", e => { state.tenderQuery = e.target.value; renderTenders(); });
   $("#entity-type").addEventListener("change", e => { state.entityType = e.target.value; renderEntities(); });
   $("#tender-status").addEventListener("change", e => { state.tenderStatus = e.target.value; renderTenders(); });
