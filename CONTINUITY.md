@@ -2201,3 +2201,12 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Key decision: verify accepted consultancy outputs before requesting a fresh as-is/fit-gap/target-architecture study or proposing duplicate discovery work.
 - No consultancy completion, accepted deliverables, implementation award, migration completion or production go-live inferred.
 - Next step: retrieve official 2025 AOC/agreement and accepted consultancy artefacts; retrieve official 2026 technical evaluation/AOC and final SI contract; reconcile deliverables and scope.
+
+
+### CI acceptance — predecessor SAP consultancy chronology, 25 December 2026
+- GitHub Actions Run #529 SUCCESS: 230 tests passed; dataset validation and JavaScript syntax passed.
+- Added separate MPPTCL consultancy tender 2025_MPPTC_398968_1 / TR-IT/01/2025, predecessor to 2026 SAP System Integrator procurement.
+- Secondary TenderKart record reports BOSONTECH IT SERVICES PRIVATE LIMITED as L1/Accepted-AOC at ₹59.90 lakh on 24-Jun-2025; this remains V2 secondary evidence pending official MP eProcurement AOC and signed agreement.
+- No consultancy deliverables, acceptance, SI award, migration completion or production go-live inferred.
+- Cross-procurement deliverable reconciliation is now mandatory to avoid duplicate discovery, architecture, fit-gap or KPI work.
+- Next gate: official 2025 AOC/agreement and accepted consultancy outputs; official 2026 technical/financial evaluation, AOC and final SI contract.
