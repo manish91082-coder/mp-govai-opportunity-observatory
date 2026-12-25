@@ -3942,5 +3942,17 @@
     "confidence": "high_for_published_clarification_text",
     "scope_limit": "Pre-bid clarifications are procurement-scope evidence only. They do not establish final award, signed contract, completed migration, deployed analytics/ML, production SAP Joule, or current use of any module.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPPTCL-SAP-RISE-CONSULTANCY-AOC-SECONDARY-2025",
+    "claim_text": "A secondary tender-result page reports that MPPTCL tender 2025_MPPTC_398968_1 / TR-IT/01/2025 for consultancy services to upgrade the implemented SAP ECC ERP system to S/4HANA with RISE was awarded on 24 June 2025; it lists BOSONTECH IT SERVICES PRIVATE LIMITED as L1/Accepted-AOC at ₹59.90 lakh and four bidders. The page lists technical evaluation, financial evaluation and AOC stage documents. This is a secondary-source lead only; the official MP eProcurement AOC PDF and signed consultancy agreement have not yet been independently verified.",
+    "publisher": "TenderKart (secondary tender intelligence mirror)",
+    "source_url": "https://tenderkart.in/tender/05d1cfd1-6939-4905-9da1-265c0c2e3615",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V2",
+    "verification_status": "secondary_reported_official_aoc_not_retrieved",
+    "confidence": "moderate_for_lead_only",
+    "scope_limit": "Not accepted as official award evidence until official portal AOC and agreement are retrieved. Does not prove consultant deliverables, acceptance, subsequent SI selection, migration completion or production go-live.",
+    "review_required": true
   }
 ]
