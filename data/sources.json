@@ -4022,5 +4022,20 @@
     "evidence_grade": "V2",
     "last_verified_at": "2026-12-25",
     "notes": "Public source indexed for research. Do not infer current operation, legal parentage, ownership or completeness beyond the stated scope."
+  },
+  {
+    "source_id": "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026",
+    "publisher": "Madhya Pradesh Electricity Regulatory Commission",
+    "title": "Important links — Madhya Pradesh power sector utilities",
+    "url": "https://mperc.in/page/important-links",
+    "host": "mperc.in",
+    "source_type": "official_state_regulator_utility_directory",
+    "scope": "MPERC important-links page lists the Energy Department and seven power-sector utilities: MPPMCL, MPPTCL, MPPGCL, MPPKVVCL (East), MPPKVVCL (West), MPMKVVCL (Central) and MPUVNL. It is a regulator-maintained link directory, not a legal incorporation/ownership order or operational status audit.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Search-indexed official MPERC page reviewed; direct open blocked by tool. Links and utility names recorded within page scope only."
   }
 ]
