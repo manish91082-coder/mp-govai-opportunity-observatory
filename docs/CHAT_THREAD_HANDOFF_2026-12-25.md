@@ -69,3 +69,12 @@ The 25 Dec 2026 audit established that the current website is a static HTML/CSS/
 Read `docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md` before implementing. It defines the original-objective comparison, target five-layer architecture, zero-cost constraints, phased corrections and acceptance criteria. The prior static MVP must be preserved as groundwork, not misrepresented as the full ecosystem.
 
 **Next execution must start with:** reproduce/fix deployed JSON loading and add visible diagnostics; reconcile Vercel/Cloudflare documentation; confirm dedicated database/backend viability; then implement API, data platform and evidence-grounded AI copilot. Do not start with a cosmetic chatbot.
+
+
+## 11. Latest execution handoff — database/API/AI (25 Dec 2026)
+
+Neon project `bold-cake-45013752` (PostgreSQL 17, Singapore), branch `br-frosty-pine-brnh1o9a`, database `mp_govai`, schema `govai`. SQL-confirmed counts: 86 institutions, 49 aliases, 16 relationships, 246 sources (0 enabled), 216 claims (211 linked), 31 systems, 15 process observations, 12 tender candidates and 5 hypotheses. Migration: `migrations/001_initial_schema.sql`.
+
+GitHub `main` contains the data-health loader, AI Assistant workspace, `api/health.js`, `api/assistant.js` (Gemini adapter + citation-ID guard), and package dependency. Vercel environment: encrypted `DATABASE_URL`, `AI_PROVIDER=gemini`, `AI_MODEL=gemini-3.5-flash-lite`; `AI_API_KEY` is not configured. Latest production deployment remains SHA `98e24d06372729e316087c2676b9025683bd2d31`, before API/UI files; production `/api/health` returns 404. Deploy current main before claiming API live. GitHub Actions #656 succeeded with 230 tests and JavaScript syntax checks; verify the latest main commit's run.
+
+**Next exact action:** deploy current main to Vercel; verify deployed SHA, data-health count and `/api/health`; then add the private Google AI Studio key as Vercel `AI_API_KEY`, test Hindi/English evidence-backed queries, and record citations/AI runs. Free Gemini tier may use prompts/responses to improve Google products, so only public research data may be sent. Do not send confidential Government or employee data.
