@@ -1208,3 +1208,33 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 Current site is static HTML/CSS/JS + 76 repository JSON files. No database, backend/API, LLM, RAG, chat assistant or agent runtime is connected. Mini-DPR is deterministic template output; voice demo is browser SpeechSynthesis. The user reports live data not visible; browser-level failure is not yet reproduced and must be fixed before new feature work. No matching dedicated Neon/Supabase MP GovAI database was found. Full audit: `docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md`.
 
 Next exact action: diagnose live browser JSON requests and make dataset loading failures visible; then settle the database/backend architecture before AI implementation. No cosmetic chatbot or claim of AI functionality.
+
+
+## Execution update — 25 December 2026, database foundation and AI/API implementation
+
+This section supersedes earlier checkpoint statements that no dedicated database exists. A dedicated Neon PostgreSQL 17 project has now been provisioned:
+- Project: `bold-cake-45013752`; region AWS Asia Pacific (Singapore); default branch `br-frosty-pine-brnh1o9a`; database `mp_govai`; role `govai_app`.
+- Schema: `govai`; 15 relational tables. Migration: `migrations/001_initial_schema.sql`.
+- SQL-verified seed counts: 86 institutions, 49 aliases, 16 relationships, 246 sources, 216 evidence claims (211 linked to source records), 31 system observations, 15 process observations, 12 tender candidates and 5 opportunity hypotheses.
+- All 246 sources remain disabled; zero unattended monitors are enabled. Tender rows are candidates, not all verified active/awarded. Opportunities remain hypotheses. No employee PII or confidential Government data was imported.
+- Private pooled connection is stored as encrypted Vercel `DATABASE_URL`; never expose it in GitHub or browser code.
+
+### Backend and AI status
+- GitHub contains `api/health.js`, `api/assistant.js`, root `package.json`, the AI Research Assistant workspace and visible per-dataset health diagnostics.
+- The assistant API retrieves records from PostgreSQL, logs AI runs and rejects citation IDs outside the retrieved evidence set.
+- Vercel config values: `AI_PROVIDER=gemini`, `AI_MODEL=gemini-3.5-flash-lite`. Private `AI_API_KEY` is still missing, so actual model inference is not active.
+- Gemini free tier is the zero-new-subscription candidate, subject to model/account/quota eligibility. Google states that free-tier prompts/responses may be used to improve products; send public research data only. Never send employee, confidential, case-level or non-public Government data.
+
+### Production deployment gate
+- Latest Vercel production deployment remains at commit `98e24d06372729e316087c2676b9025683bd2d31`, before the API files and Assistant UI.
+- Live `/api/health` on that older deployment returned 404. Current GitHub `main` has newer code but has not yet reached production. Do not call the assistant operational.
+- A first Neon Function experiment failed to load its unbundled PostgreSQL dependency and was deleted. The chosen backend is the repository's Vercel Node API plus Neon PostgreSQL.
+
+### Exact next execution point
+1. Verify GitHub Actions for current HEAD.
+2. Deploy current GitHub `main` to Vercel and verify exact deployed SHA, data-health panel and `/api/health`.
+3. Add the Google AI Studio key as private Vercel `AI_API_KEY` (never paste it into GitHub or browser code), then redeploy.
+4. Run Hindi/English evidence-grounding tests; verify citations, source links, AI run logs, rate limits and failure states.
+5. Add a reproducible JSON-to-PostgreSQL sync script and reconciliation tests, then expand hybrid retrieval and agent workflows.
+
+Until deployment and key gates pass, describe the database as provisioned and seeded, API as implemented in GitHub, and AI inference as key-pending. Do not claim a live AI assistant or complete statewide Observatory.
