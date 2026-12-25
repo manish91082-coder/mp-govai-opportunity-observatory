@@ -38,5 +38,19 @@
     "effective_date_status": "explicit immediate-effect clause in Revenue Department order dated 27 Oct 2025",
     "verification_status": "officially_reported",
     "notes": "Formal integration under clause 1 of order F-3-3/2022/सात/4. Post surrender/redesignation details depend on Annexures 2 and 3, which were not obtained."
+  },
+  {
+    "relationship_id": "REL-MP-FOREST-DEPT-TO-STATE-BIODIVERSITY-BOARD",
+    "from_entity_id": "MP-DEPT-FOREST",
+    "to_entity_id": "MP-BODY-STATE-BIODIVERSITY-BOARD",
+    "relationship_type": "statutory_autonomous_body_of",
+    "basis_claim_ids": [
+      "CLM-MPSBB-STATUTORY-AUTONOMOUS-BODY-FOREST-2021",
+      "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP"
+    ],
+    "effective_from": null,
+    "effective_date_status": "Official Board publication (2021) self-describes the Board as a statutory/autonomous body of the Forest Department; 2024 official MPSBB RFP also identifies both as joint implementing/technical agencies. Original Board constitution notification and legal effective date not independently inspected; keep effective_from null.",
+    "verification_status": "officially_reported",
+    "notes": "Administrative/institutional affiliation reported by MPSBB itself. Do not infer shareholding, separate schedule listing, full budgetary control, or operational reporting chain from this edge alone."
   }
 ]

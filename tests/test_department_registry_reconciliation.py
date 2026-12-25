@@ -90,6 +90,47 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
             self.assertEqual(relation["relationship_type"], "unmatched_in_reviewed_amendment_ledger")
             self.assertFalse(relation["gazetted_name_reference"]["schedule_placement_verified"])
 
+
+    def test_mpsbb_is_registered_as_a_statutory_board_under_forest_department(self):
+        entities = {x["entity_id"]: x for x in load("entities")}
+        relationships = load("relationships")
+        sources = {x["source_id"]: x for x in load("sources")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims")}
+        forest = entities["MP-DEPT-FOREST"]
+        panchayat = entities["MP-DEPT-PANCHAYAT_RURAL"]
+        board = entities["MP-BODY-STATE-BIODIVERSITY-BOARD"]
+        self.assertEqual(forest["record_status"], "directory_candidate")
+        self.assertEqual(panchayat["record_status"], "directory_candidate")
+        self.assertEqual(board["entity_type"], "board")
+        self.assertEqual(board["parent_entity_id"], "MP-DEPT-FOREST")
+        self.assertEqual(board["verification_status"], "officially_reported")
+        self.assertIsNone(board["effective_from"])
+        self.assertEqual(board["reported_constitution_notification_date"], "2005-04-11")
+        self.assertFalse(board["original_constitution_notification_retrieved"])
+        self.assertEqual(sources["SRC-MPFOREST-MPSBB-BIODIVERSITY-PARK-RFP-2024"]["document_date"], "2024-10-04")
+        self.assertEqual(claims["CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP"]["reported_constitution_notification_date"], "2005-04-11")
+        rel = next(x for x in relationships if x["relationship_id"] == "REL-MP-FOREST-DEPT-TO-STATE-BIODIVERSITY-BOARD")
+        self.assertEqual(rel["from_entity_id"], "MP-DEPT-FOREST")
+        self.assertEqual(rel["to_entity_id"], "MP-BODY-STATE-BIODIVERSITY-BOARD")
+        self.assertEqual(rel["relationship_type"], "statutory_autonomous_body_of")
+        self.assertIsNone(rel["effective_from"])
+        self.assertTrue(set(rel["basis_claim_ids"]).issubset(set(claims)))
+
+    def test_2004_biodiversity_rules_notification_is_not_merged_with_2005_board_notification(self):
+        sources = {x["source_id"]: x for x in load("sources")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims")}
+        board = next(x for x in load("entities") if x["entity_id"] == "MP-BODY-STATE-BIODIVERSITY-BOARD")
+        rules_source = sources["SRC-NBA-MP-BIOLOGICAL-DIVERSITY-RULES-2004"]
+        rules_claim = claims["CLM-MP-BIOLOGICAL-DIVERSITY-RULES-2004-NOTIFICATION-2004-12-17"]
+        annual_claim = claims["CLM-NBA-AR-2005-06-MP-SBB-ESTABLISHMENT-REFERENCE-2004-12-17"]
+        self.assertEqual(rules_source["notification_number"], "F.1-2/2003/LVII")
+        self.assertEqual(rules_source["document_date"], "2004-12-17")
+        self.assertEqual(rules_claim["notification_number"], "F.1-2/2003/LVII")
+        self.assertEqual(board["reported_constitution_notification_reference"], "F 1-2-2002-LVII (as cited by Gazette No.309/2025; original notice not retrieved)")
+        self.assertEqual(annual_claim["document_identity_status"], "conflicting_secondary_official_reference_pending_original_2005_notice")
+        self.assertIsNone(board["effective_from"])
+        self.assertIsNone(load("registry_reconciliation")["authoritative_master_department_count"])
+
     def test_all_56_selector_labels_have_one_crosswalk_row(self):
         selector = load("departments")
         crosswalk = load("department_schedule_registry_crosswalk")

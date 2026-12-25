@@ -2042,5 +2042,96 @@
     "last_reviewed_at": "2026-12-24",
     "next_review_at": "2027-01-23",
     "notes": "Candidate identity linked to the e-Service selector label and the No.369 (30 Dec 2025) Schedule amendment clause 48. The amendment allocates/revises business in the Rules Schedule; it does not itself establish department creation/abolition, exact commencement, current HOD/subordinate hierarchy or the full December 2026 consolidated Schedule. Original Government Press PDF/checksum remains unverified. Keep as canonical candidate, not a legally verified master entry."
+  },
+  {
+    "entity_id": "MP-DEPT-FOREST",
+    "name": "Forest Department",
+    "name_hi": "वन विभाग",
+    "aliases": [
+      "वन विभाग"
+    ],
+    "entity_type": "department",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Government department candidate; current Business (Allocation) Rules Schedule reconciliation remains pending",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "evidence_ids": [
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309",
+      "CLM-MPSBB-STATUTORY-AUTONOMOUS-BODY-FOREST-2021",
+      "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP"
+    ],
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "record_status": "directory_candidate",
+    "classification_status": "pending_GAD_reconciliation",
+    "notes": "Entity node created to support the statewide institutional graph. Official MP e-Service and Gazette references establish the department name; MPSBB's official publication/RFP identify MPSBB as a statutory/autonomous body of or associated with Forest Department. Forest remains unmatched in the reviewed Business (Allocation) Schedule amendment ledger; this entity record is a candidate, not a verified legal master department."
+  },
+  {
+    "entity_id": "MP-DEPT-PANCHAYAT_RURAL",
+    "name": "Panchayat and Rural Development Department",
+    "name_hi": "पंचायत और ग्रामीण विकास विभाग",
+    "aliases": [
+      "Panchayat & Rural Development Department"
+    ],
+    "entity_type": "department",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "State Government department candidate; current Business (Allocation) Rules Schedule reconciliation remains pending",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "evidence_ids": [
+      "CLM-ESERVICE-DEPTLIST-56-20261223",
+      "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
+    ],
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "record_status": "directory_candidate",
+    "classification_status": "pending_GAD_reconciliation",
+    "notes": "Entity node created for the statewide graph. Official MP e-Service selector and Gazette No.309/2025 establish official use of the department name. Its current Business (Allocation) Rules Schedule identity/heading and effective date remain unresolved; this record is not a verified master department."
+  },
+  {
+    "entity_id": "MP-BODY-STATE-BIODIVERSITY-BOARD",
+    "name": "Madhya Pradesh State Biodiversity Board",
+    "name_hi": "मध्यप्रदेश राज्य जैव विविधता बोर्ड",
+    "aliases": [
+      "MPSBB",
+      "Madhya Pradesh Biodiversity Board"
+    ],
+    "entity_type": "board",
+    "parent_entity_id": "MP-DEPT-FOREST",
+    "legal_form": "Statutory and autonomous State Biodiversity Board under the Biological Diversity Act, 2002; official MPSBB publication describes it as a statutory and autonomous body of the Forest Department.",
+    "ownership_status": null,
+    "headquarters": "Bhopal, Madhya Pradesh",
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "evidence_ids": [
+      "CLM-MPSBB-STATUTORY-AUTONOMOUS-BODY-FOREST-2021",
+      "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP",
+      "CLM-MP-BIOLOGICAL-DIVERSITY-RULES-2004-NOTIFICATION-2004-12-17",
+      "CLM-NBA-AR-2005-06-MP-SBB-ESTABLISHMENT-REFERENCE-2004-12-17",
+      "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
+    ],
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "record_status": "officially_reported_statutory_board_candidate",
+    "reported_constitution_notification_date": "2005-04-11",
+    "reported_constitution_notification_reference": "F 1-2-2002-LVII (as cited by Gazette No.309/2025; original notice not retrieved)",
+    "reported_constitution_date_source_claim_id": "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP",
+    "original_constitution_notification_retrieved": false,
+    "notification_identity_reconciliation": {
+      "board_notification_reference_reported": "F 1-2-2002-LVII dated 11 April 2005",
+      "separate_2004_rules_reference": "F.1-2/2003/LVII dated 17 December 2004",
+      "annual_report_table_reference": "F.1-2/2003/LVII-Bhopal dated 17 December 2004",
+      "conflict_status": "unresolved_document_identity_discrepancy",
+      "note": "The NBA Annual Report 2005-06 lists the 17 Dec 2004 Rules reference in its state-board establishment table; the same number/date is visibly the Biological Diversity Rules notification. MPSBB's 2024 RFP states that the Board constitution notification was issued 11 Apr 2005, and Gazette No.309/2025 cites a distinct F 1-2-2002-LVII notification dated 11 Apr 2005. Keep the 2004 Rules, the reported 2005 Board constitution notice and the Annual Report table entry separate until the original 2005 notice is retrieved."
+    },
+    "notes": "Official MP Forest-hosted MPSBB publication (2021) self-describes the Board as a statutory and autonomous body of the Forest Department. Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 states that the constitution notification was issued on 11 Apr 2005 and identifies MPSBB with the Forest Department for the project. Gazette No.309/2025 separately amends the 11 Apr 2005 notification, naming the Forest Department ACS/PS as Chairperson and P&R Department ACS/PS as an ex-officio member. This establishes an officially reported institutional relationship, not a Business (Allocation) Rules Schedule match or an exact effective_from date."
   }
 ]
