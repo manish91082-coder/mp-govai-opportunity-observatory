@@ -1,0 +1,2705 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-25",
+  "generation_method": "Deterministic joins by canonical entity IDs only. Directory profile discovery, schedule crosswalk, source relationships, system observations, tender issuer IDs and workflow hypotheses are kept as separate evidence dimensions. No parentage, legal status or missing link is inferred.",
+  "summary": {
+    "entity_count": 86,
+    "by_entity_type": {
+      "department": 55,
+      "directorate": 7,
+      "attached_office": 6,
+      "mission": 1,
+      "authority": 1,
+      "university": 1,
+      "other": 2,
+      "corporation": 1,
+      "society": 1,
+      "commissionerate": 1,
+      "legislature_secretariat": 1,
+      "board": 1,
+      "psu": 7,
+      "commission": 1
+    },
+    "entities_with_sources": 61,
+    "entities_with_systems": 7,
+    "entities_with_tenders": 6,
+    "entities_with_workflow_hypotheses": 2,
+    "entities_with_department_schedule_crosswalk": 54,
+    "department_profile_queue_count": 56,
+    "department_profiles_directly_reviewed": 1,
+    "department_profile_ids_resolved": 15,
+    "department_profile_ids_not_resolved": 41
+  },
+  "records": [
+    {
+      "entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "name": "Public Health and Medical Education Department",
+      "name_hi": "लोक स्वास्थ्य एवं चिकित्सा शिक्षा विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-HEALTH_FAMILY",
+        "DSX-MP-DEPT-MEDICAL_ED"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-HEALTH_FAMILY",
+        "MP-DEPT-MEDICAL_ED"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-HEALTH_FAMILY"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "two_legacy_selector_labels_one_phme_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HOD-PHFW-DIRECTORATE",
+      "name": "Directorate of Public Health and Family Welfare",
+      "name_hi": "लोक स्वास्थ्य एवं परिवार कल्याण संचालनालय",
+      "entity_type": "directorate",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE",
+      "name": "Directorate of Medical Education",
+      "name_hi": "चिकित्सा शिक्षा संचालनालय",
+      "entity_type": "directorate",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-OFFICE-FOOD-DRUG-ADMIN",
+      "name": "Controller, Food and Drug Administration",
+      "name_hi": "नियंत्रक, खाद्य एवं औषधि प्रशासन",
+      "entity_type": "attached_office",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-MISSION-NHM-MP",
+      "name": "National Health Mission, Madhya Pradesh",
+      "name_hi": "राष्ट्रीय स्वास्थ्य मिशन, मध्यप्रदेश",
+      "entity_type": "mission",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-AUTH-STATE-HEALTH",
+      "name": "State Health Authority, Madhya Pradesh",
+      "name_hi": "राज्य स्वास्थ्य प्राधिकरण, मध्यप्रदेश",
+      "entity_type": "authority",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-UNIV-MEDICAL-SCIENCES",
+      "name": "Madhya Pradesh Medical Science University",
+      "name_hi": "मध्यप्रदेश आयुर्विज्ञान विश्वविद्यालय",
+      "entity_type": "university",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-GROUP-GOVT-MEDICAL-COLLEGES",
+      "name": "Government / Autonomous Medical Colleges and Associated Hospitals (group)",
+      "name_hi": "शासकीय / स्वशासी चिकित्सा महाविद्यालय एवं सम्बद्ध अस्पताल (समूह)",
+      "entity_type": "other",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "institution_group_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-OFFICE-AYUSHMAN-NIRAMAYAM",
+      "name": "Ayushman Bharat Niramayam, Madhya Pradesh (office)",
+      "name_hi": "आयुष्मान भारत निरामयम् मध्यप्रदेश (कार्यालय)",
+      "entity_type": "attached_office",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-CORP-PHSC",
+      "name": "Madhya Pradesh Public Health Services Corporation Limited",
+      "name_hi": "मध्यप्रदेश पब्लिक हेल्थ सर्विसेज कॉर्पोरेशन लिमिटेड",
+      "entity_type": "corporation",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-SOCIETY-STATE-AIDS-CONTROL",
+      "name": "Madhya Pradesh State AIDS Control Society",
+      "name_hi": "मध्यप्रदेश राज्य एड्स नियंत्रण समिति",
+      "entity_type": "society",
+      "parent_entity_id": "MP-DEPT-HEALTH_MEDICAL",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-COW_HUSBANDRY_ANIMAL",
+      "name": "Cow Husbandry and Animal Husbandry Department",
+      "name_hi": "गौपालन एवं पशुपालन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "secondary",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [
+        "MP-DEPT-ANIMAL_HUSBANDRY"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-ANIMAL_HUSBANDRY"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-REVENUE",
+      "name": "Revenue Department",
+      "name_hi": "राजस्व विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-REVENUE"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-REVENUE"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-REVENUE"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-FINANCE",
+      "name": "Finance Department",
+      "name_hi": "वित्त विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-FINANCE"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-FINANCE"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-FINANCE"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-COMMISSIONERATE-LAND-RESOURCE-MANAGEMENT",
+      "name": "Commissioner, Land Resource Management",
+      "name_hi": "आयुक्त, भू-संसाधन प्रबंधन",
+      "entity_type": "commissionerate",
+      "parent_entity_id": "MP-DEPT-REVENUE",
+      "record_status": "formal_department_head_office_established_by_revenue_order_2025-10-27",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-PARLIAMENTARY",
+      "name": "Parliamentary Affairs Department",
+      "name_hi": "संसदीय कार्य विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-PARLIAMENTARY"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-PARLIAMENTARY"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-PARLIAMENTARY"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [
+        "HYP-PA-S1-SESSION-CALENDAR",
+        "HYP-PA-S2-LEGISLATIVE-BUSINESS",
+        "HYP-PA-S3-GOVT-TIME-ALLOCATION",
+        "HYP-PA-S4-PARTY-WHIP-LIAISON",
+        "HYP-PA-S5-SELECT-COMMITTEE-SELECTION",
+        "HYP-PA-S6-COMMITTEE-APPOINTMENTS",
+        "HYP-PA-S7-CONSULTATIVE-COMMITTEES",
+        "HYP-PA-S8-MINISTERIAL-ASSURANCES",
+        "HYP-PA-S9-PRIVATE-MEMBER-BILLS",
+        "HYP-PA-S10-CABINET-PARLIAMENTARY-SUPPORT",
+        "HYP-PA-S11-INTERDEPARTMENTAL-PROCEDURE"
+      ],
+      "system_crosswalk_ids": [
+        "PA-S1-EVIDHAN-SYSTEM-CHECK",
+        "PA-S2-EVIDHAN-SYSTEM-CHECK",
+        "PA-S3-EVIDHAN-SYSTEM-CHECK",
+        "PA-S4-EVIDHAN-SYSTEM-CHECK",
+        "PA-S5-EVIDHAN-SYSTEM-CHECK",
+        "PA-S6-EVIDHAN-SYSTEM-CHECK",
+        "PA-S7-EVIDHAN-SYSTEM-CHECK",
+        "PA-S8-EVIDHAN-SYSTEM-CHECK",
+        "PA-S9-EVIDHAN-SYSTEM-CHECK",
+        "PA-S10-EVIDHAN-SYSTEM-CHECK",
+        "PA-S11-EVIDHAN-SYSTEM-CHECK"
+      ],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no157_historical_schedule_heading_first_page_only",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HISTORICAL-OFFICE-COMMISSIONER-LAND-RECORDS",
+      "name": "Commissioner, Land Records and Survey & Settlement office",
+      "name_hi": "आयुक्त, भू-अभिलेख तथा भू-परिमाप और बंदोबस्त कार्यालय",
+      "entity_type": "attached_office",
+      "parent_entity_id": "MP-DEPT-REVENUE",
+      "record_status": "historical_office_component_integrated_into_CLRM_2025-10-27",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HISTORICAL-OFFICE-PRINCIPAL-REVENUE-COMMISSIONER",
+      "name": "Principal Revenue Commissioner office",
+      "name_hi": "प्रमुख राजस्व आयुक्त कार्यालय",
+      "entity_type": "attached_office",
+      "parent_entity_id": "MP-DEPT-REVENUE",
+      "record_status": "historical_office_component_integrated_into_CLRM_2025-10-27",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-MSME",
+      "name": "Micro, Small and Medium Enterprises Department",
+      "name_hi": "सूक्ष्म, लघु और मध्यम उद्यम विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-MSME"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-MSME"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-MSME"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [
+        "HYP-MSME-S14-STARTUP-INCUBATION-SUPPORT"
+      ],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-TRANSPORT",
+      "name": "Transport Department",
+      "name_hi": "परिवहन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-TRANSPORT"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-TRANSPORT"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-TRANSPORT"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-PWD",
+      "name": "Public Works Department",
+      "name_hi": "लोक निर्माण विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-PWD"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-PWD"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-PWD"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-ANIMAL_HUSBANDRY",
+      "name": "Animal Husbandry and Dairy Department",
+      "name_hi": "पशुपालन एवं डेयरी विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-ANIMAL_HUSBANDRY"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-ANIMAL_HUSBANDRY"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-ANIMAL_HUSBANDRY"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "2024_schedule_heading_observed_2026_rename_notification_pending",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-ENERGY",
+      "name": "Energy Department",
+      "name_hi": "ऊर्जा विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-ENERGY"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-ENERGY"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-ENERGY"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no280_historical_schedule_heading_first_page_only",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-BGTRR",
+      "name": "Bhopal Gas Tragedy Relief and Rehabilitation Department",
+      "name_hi": "भोपाल गैस त्रासदी राहत एवं पुनर्वास विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-BGTRR"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-BGTRR"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-BGTRR"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no317_historical_schedule_heading_first_page_only",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-VIDHAN-SABHA-SECRETARIAT",
+      "name": "Madhya Pradesh Vidhan Sabha Secretariat",
+      "name_hi": "मध्यप्रदेश विधान सभा सचिवालय",
+      "entity_type": "legislature_secretariat",
+      "parent_entity_id": null,
+      "record_status": "separate_institution_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-EVIDHAN-SABHA-2025"
+      ],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 0,
+      "system_count": 1,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-GAD",
+      "name": "General Administration Department",
+      "name_hi": "सामान्य प्रशासन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-GAD"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-GAD"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-GAD"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-HOME",
+      "name": "Home Department",
+      "name_hi": "गृह विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-HOME"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-HOME"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-HOME"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-JAIL",
+      "name": "Jail Department",
+      "name_hi": "जेल विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-JAIL"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-JAIL"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-JAIL"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-COMMERCIAL_TAX",
+      "name": "Commercial Taxes Department",
+      "name_hi": "वाणिज्यिक कर विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-COMMERCIAL_TAX"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-COMMERCIAL_TAX"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-COMMERCIAL_TAX"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-SPORTS_YOUTH",
+      "name": "Sports and Youth Welfare Department",
+      "name_hi": "खेल और युवा कल्याण विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-SPORTS_YOUTH"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-SPORTS_YOUTH"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-SPORTS_YOUTH"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-IPIP",
+      "name": "Industrial Policy and Investment Promotion Department",
+      "name_hi": "उद्योग नीति एवं निवेश प्रोत्साहन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-IPIP"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-IPIP"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-IPIP"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-MINERAL",
+      "name": "Mineral Resources Department",
+      "name_hi": "खनिज साधन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-MINERAL"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-MINERAL"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-MINERAL"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-AGRICULTURE",
+      "name": "Farmer Welfare and Agriculture Development Department",
+      "name_hi": "किसान कल्याण तथा कृषि विकास विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-AGRICULTURE"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-AGRICULTURE"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-AGRICULTURE"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-COOPERATION",
+      "name": "Cooperation Department",
+      "name_hi": "सहकारिता विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-COOPERATION"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-COOPERATION"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-COOPERATION"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-LABOUR",
+      "name": "Labour Department",
+      "name_hi": "श्रम विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-LABOUR"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-LABOUR"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-LABOUR"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-URBAN_HOUSING",
+      "name": "Urban Development and Housing Department",
+      "name_hi": "नगरीय विकास एवं आवास विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-URBAN_HOUSING"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-URBAN_HOUSING"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-URBAN_HOUSING"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-SCHOOL_ED",
+      "name": "School Education Department",
+      "name_hi": "स्कूल शिक्षा विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-SCHOOL_ED"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-SCHOOL_ED"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-SCHOOL_ED"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-LAW_LEGISLATIVE",
+      "name": "Law and Legislative Affairs Department",
+      "name_hi": "विधि और विधायी कार्य विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-LAW_LEGISLATIVE"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-LAW_LEGISLATIVE"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-LAW_LEGISLATIVE"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-PLANNING_STATS",
+      "name": "Planning, Economics and Statistics Department",
+      "name_hi": "योजना आर्थिक एवं सांख्यिकी विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-PLANNING_STATS"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-PLANNING_STATS"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-PLANNING_STATS"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-PUBLIC_RELATIONS",
+      "name": "Public Relations Department",
+      "name_hi": "जनसम्पर्क विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-PUBLIC_RELATIONS"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-PUBLIC_RELATIONS"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-PUBLIC_RELATIONS"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-TRIBAL_AFFAIRS",
+      "name": "Tribal Affairs Department",
+      "name_hi": "जनजातीय कार्य विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-TRIBAL_AFFAIRS"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-TRIBAL_AFFAIRS"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-TRIBAL_AFFAIRS"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-SOCIAL_JUSTICE",
+      "name": "Social Justice and Empowerment Department",
+      "name_hi": "सामाजिक न्याय एवं निःशक्तजन कल्याण विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-SOCIAL_JUSTICE"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-SOCIAL_JUSTICE"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-SOCIAL_JUSTICE"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-NARMADA_VALLEY",
+      "name": "Narmada Valley Development Department",
+      "name_hi": "नर्मदा घाटी विकास विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-NARMADA_VALLEY"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-NARMADA_VALLEY"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-NARMADA_VALLEY"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-FOOD_CIVIL",
+      "name": "Food, Civil Supplies and Consumer Protection Department",
+      "name_hi": "खाद्य, नागरिक आपूर्ति एवं उपभोक्ता संरक्षण विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-FOOD_CIVIL"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-FOOD_CIVIL"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-FOOD_CIVIL"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-CULTURE",
+      "name": "Culture Department",
+      "name_hi": "संस्कृति विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-CULTURE"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-CULTURE"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-CULTURE"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-WATER_RESOURCES",
+      "name": "Water Resources Department",
+      "name_hi": "जल संसाधन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-WATER_RESOURCES"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-WATER_RESOURCES"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-WATER_RESOURCES"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-TOURISM",
+      "name": "Tourism Department",
+      "name_hi": "पर्यटन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-TOURISM"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-TOURISM"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-TOURISM"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-PUBLIC_HEALTH_ENG",
+      "name": "Public Health Engineering Department",
+      "name_hi": "लोक स्वास्थ्य यांत्रिकी विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-PUBLIC_HEALTH_ENG"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-PUBLIC_HEALTH_ENG"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-PUBLIC_HEALTH_ENG"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-FISHERIES",
+      "name": "Fishermen Welfare and Fisheries Development Department",
+      "name_hi": "मछुआ कल्याण तथा मत्स्य विकास विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-FISHERIES"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-FISHERIES"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-FISHERIES"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-HIGHER_ED",
+      "name": "Higher Education Department",
+      "name_hi": "उच्च शिक्षा विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-HIGHER_ED"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-HIGHER_ED"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-HIGHER_ED"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-SCI_TECH",
+      "name": "Science and Technology Department",
+      "name_hi": "विज्ञान एवं टेक्नोलॉजी विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-SCI_TECH"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-SCI_TECH"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-SCI_TECH"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-TECH_ED_SKILL",
+      "name": "Technical Education, Skill Development and Employment Department",
+      "name_hi": "तकनीकी शिक्षा, कौशल विकास एवं रोजगार विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-TECH_ED_SKILL"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-TECH_ED_SKILL"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-TECH_ED_SKILL"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-AVIATION",
+      "name": "Aviation Department",
+      "name_hi": "विमानन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-AVIATION"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-AVIATION"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-AVIATION"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-WCD",
+      "name": "Women and Child Development Department",
+      "name_hi": "महिला एवं बाल विकास विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-WCD"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-WCD"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-WCD"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-COTTAGE_GRAMODYOG",
+      "name": "Cottage and Village Industries Department",
+      "name_hi": "कुटीर एवं ग्रामोउद्योग विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-COTTAGE_GRAMODYOG"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-COTTAGE_GRAMODYOG"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-COTTAGE_GRAMODYOG"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-BC_MINORITIES",
+      "name": "Backward Classes and Minorities Welfare Department",
+      "name_hi": "पिछड़ा वर्ग एवं अल्पसंख्यक कल्याण विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-BC_MINORITIES"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-BC_MINORITIES"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-BC_MINORITIES"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-HORTICULTURE_FP",
+      "name": "Horticulture and Food Processing Department",
+      "name_hi": "उद्यानिकी तथा खाद्य प्रसंस्करण विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-HORTICULTURE_FP"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-HORTICULTURE_FP"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-HORTICULTURE_FP"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-AYUSH",
+      "name": "AYUSH Department",
+      "name_hi": "आयुष विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-AYUSH"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-AYUSH"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-AYUSH"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-NEW_RENEWABLE",
+      "name": "New and Renewable Energy Department",
+      "name_hi": "नवीन एवं नवकरणीय उर्जा विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-NEW_RENEWABLE"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-NEW_RENEWABLE"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-NEW_RENEWABLE"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-PUBLIC_SERVICE_MGMT",
+      "name": "Public Service Management Department",
+      "name_hi": "लोक सेवा प्रबंधन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-PUBLIC_SERVICE_MGMT"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-PUBLIC_SERVICE_MGMT"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-PUBLIC_SERVICE_MGMT"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-DENOTIFIED_NOMADIC",
+      "name": "Denotified, Nomadic and Semi-Nomadic Tribes Development Department",
+      "name_hi": "विमुक्‍त घुमक्‍कड़ एवं अर्द्ध घुमक्‍क्‍ड़ जनजातीय विकास विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-DENOTIFIED_NOMADIC"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-DENOTIFIED_NOMADIC"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-DENOTIFIED_NOMADIC"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-SC_WELFARE",
+      "name": "Scheduled Caste Welfare Department",
+      "name_hi": "अनुसूचित जाति कल्याण विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-SC_WELFARE"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-SC_WELFARE"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-SC_WELFARE"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-OVERSEAS_INDIAN",
+      "name": "Overseas Indian Department",
+      "name_hi": "प्रवासी भारतीय विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-OVERSEAS_INDIAN"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-OVERSEAS_INDIAN"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-OVERSEAS_INDIAN"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-ENVIRONMENT",
+      "name": "Environment Department",
+      "name_hi": "पर्यावरण विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-ENVIRONMENT"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-ENVIRONMENT"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-ENVIRONMENT"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-RELIGIOUS_TRUSTS",
+      "name": "Religious Trusts and Endowments Department",
+      "name_hi": "धार्मिक न्यास एवं धर्मस्व विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-RELIGIOUS_TRUSTS"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-RELIGIOUS_TRUSTS"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-RELIGIOUS_TRUSTS"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-PUBLIC_ASSETS",
+      "name": "Public Assets Management Department",
+      "name_hi": "लोक संपत्ति प्रबंधन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-PUBLIC_ASSETS"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-PUBLIC_ASSETS"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-PUBLIC_ASSETS"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-ANAND",
+      "name": "Anand (Happiness) Department",
+      "name_hi": "आनंद विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "canonical_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+        "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-ANAND"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-ANAND"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-ANAND"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_yet_located",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "matched_to_no369_schedule_candidate",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-FOREST",
+      "name": "Forest Department",
+      "name_hi": "वन विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "directory_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309",
+        "SRC-MPFOREST-MPSBB-BABSC-PUBLICATION-2021",
+        "SRC-MPFOREST-MPSBB-BIODIVERSITY-PARK-RFP-2024"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-FOREST"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-FOREST"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-FOREST"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 3,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_id_resolved_from_category_links",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "no_direct_match_in_reviewed_schedule_amendments_not_absence_evidence",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-DEPT-PANCHAYAT_RURAL",
+      "name": "Panchayat and Rural Development Department",
+      "name_hi": "पंचायत और ग्रामीण विकास विभाग",
+      "entity_type": "department",
+      "parent_entity_id": null,
+      "record_status": "directory_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
+        "SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
+      ],
+      "schedule_crosswalk_ids": [
+        "DSX-MP-DEPT-PANCHAYAT_RURAL"
+      ],
+      "department_candidate_ids": [
+        "MP-DEPT-PANCHAYAT_RURAL"
+      ],
+      "igod_profile_queue_ids": [
+        "IGOD-PROFILE-QUEUE-MP-DEPT-PANCHAYAT_RURAL"
+      ],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "profile_found_and_reviewed",
+      "igod_profile_directly_reviewed": true,
+      "schedule_reconciliation_status": "no_direct_match_in_reviewed_schedule_amendments_not_absence_evidence",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-BODY-STATE-BIODIVERSITY-BOARD",
+      "name": "Madhya Pradesh State Biodiversity Board",
+      "name_hi": "मध्यप्रदेश राज्य जैव विविधता बोर्ड",
+      "entity_type": "board",
+      "parent_entity_id": "MP-DEPT-FOREST",
+      "record_status": "officially_reported_statutory_board_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309",
+        "SRC-MPFOREST-MPSBB-BABSC-PUBLICATION-2021",
+        "SRC-MPFOREST-MPSBB-BIODIVERSITY-PARK-RFP-2024",
+        "SRC-MPFOREST-MPSBB-QUIZ-BOOK-2019",
+        "SRC-NBA-ANNUAL-REPORT-2008-09-MP-SBB",
+        "SRC-NBA-ANNUAL-REPORT-2004-05-MP-SBB",
+        "SRC-MPFOREST-MPSBB-CORRIGENDUM-1-2024-10-25",
+        "SRC-NBA-MP-SBB-PROFILE-PAGE"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 8,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HOD-FINANCE-DTA",
+      "name": "Directorate of Treasuries and Accounts",
+      "name_hi": "कोष एवं लेखा संचालनालय",
+      "entity_type": "directorate",
+      "parent_entity_id": "MP-DEPT-FINANCE",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-IGOD-MP-DEPARTMENTS",
+        "SRC-MP-FINANCE-DOPPFI-ABOUT-US"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HOD-FINANCE-DFMIS",
+      "name": "Directorate of Financial Management and Information System",
+      "name_hi": "वित्तीय प्रबंधन एवं सूचना प्रणाली संचालनालय",
+      "entity_type": "directorate",
+      "parent_entity_id": "MP-DEPT-FINANCE",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-IGOD-MP-DEPARTMENTS",
+        "SRC-MP-FINANCE-DOPPFI-ABOUT-US"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HOD-FINANCE-DIF",
+      "name": "Directorate of Institutional Finance",
+      "name_hi": "संस्थागत वित्त संचालनालय",
+      "entity_type": "directorate",
+      "parent_entity_id": "MP-DEPT-FINANCE",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-IGOD-MP-DEPARTMENTS",
+        "SRC-MP-FINANCE-DOPPFI-ABOUT-US"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HOD-FINANCE-LFA",
+      "name": "Directorate of Local Fund and Audit",
+      "name_hi": "स्थानीय निधि लेखा एवं अंकेक्षण संचालनालय",
+      "entity_type": "directorate",
+      "parent_entity_id": "MP-DEPT-FINANCE",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-IGOD-MP-DEPARTMENTS",
+        "SRC-MP-FINANCE-DOPPFI-ABOUT-US"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-HOD-FINANCE-DOPPFI",
+      "name": "Directorate of Pension Provident Fund and Insurance",
+      "name_hi": "पेंशन, भविष्य निधि एवं बीमा संचालनालय",
+      "entity_type": "directorate",
+      "parent_entity_id": "MP-DEPT-FINANCE",
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-IGOD-MP-DEPARTMENTS",
+        "SRC-MP-FINANCE-DOPPFI-ABOUT-US"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-PSU-POWER-MANAGEMENT",
+      "name": "Madhya Pradesh Power Management Company Limited",
+      "name_hi": "मध्यप्रदेश पावर मैनेजमेंट कंपनी लिमिटेड",
+      "entity_type": "psu",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+        "SRC-MPTENDERS-MPPMCL-WEST-KFW-PIC-2026"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MPPMCL-EMPLOYEE-APP-PORTFOLIO-2026",
+        "SYSOBS-MPPMCL-APP-01-2026",
+        "SYSOBS-MPPMCL-APP-02-2026",
+        "SYSOBS-MPPMCL-APP-03-2026",
+        "SYSOBS-MPPMCL-APP-04-2026",
+        "SYSOBS-MPPMCL-APP-05-2026",
+        "SYSOBS-MPPMCL-APP-06-2026",
+        "SYSOBS-MPPMCL-APP-07-2026",
+        "SYSOBS-MPPMCL-APP-08-2026",
+        "SYSOBS-MPPMCL-APP-09-2026"
+      ],
+      "tender_ids": [
+        "2026_MPPMC_502619_1"
+      ],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 4,
+      "system_count": 10,
+      "tender_count": 1,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-PSU-POWER-GENERATION",
+      "name": "Madhya Pradesh Power Generating Company Limited",
+      "name_hi": "मध्यप्रदेश पावर जनरेटिंग कंपनी लिमिटेड",
+      "entity_type": "psu",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+        "SRC-MP-MPPGCL-SCADA-UPGRADE-TENDER-2026",
+        "SRC-MPPGCL-PROJECT-MONITORING-SYSTEM-TENDER-2026"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MPPGCL-EGENCO-ERP-2024"
+      ],
+      "tender_ids": [
+        "2026_MPPGC_530872_1",
+        "2026_MPPGC_838981_1"
+      ],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 4,
+      "system_count": 1,
+      "tender_count": 2,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-PSU-POWER-TRANSMISSION",
+      "name": "Madhya Pradesh Power Transmission Company Limited",
+      "name_hi": "मध्यप्रदेश पावर ट्रांसमिशन कंपनी लिमिटेड",
+      "entity_type": "psu",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+        "SRC-MP-MPPTCL-SAP-S4-TENDER-2026",
+        "SRC-MP-MPPTCL-SCADA-OPERATOR-TENDER-2026",
+        "SRC-MPPTCL-SAP-RISE-CONSULTANCY-AOC-2025"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MPPTCL-SAP-ERP-MIGRATION-2026",
+        "SYSOBS-MPPTCL-SCADA-OFFICE-SUPPORT-2026"
+      ],
+      "tender_ids": [
+        "2026_MPPTC_496243_1",
+        "2026_MPPTC_533652_1",
+        "2026_MPPTC_483722_1",
+        "2025_MPPTC_398968_1"
+      ],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 5,
+      "system_count": 2,
+      "tender_count": 4,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-EAST",
+      "name": "Madhya Pradesh Poorv Kshetra Vidyut Vitaran Company Limited",
+      "name_hi": "मध्यप्रदेश पूर्व क्षेत्र विद्युत वितरण कंपनी लिमिटेड",
+      "entity_type": "psu",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+        "SRC-MPTENDERS-MPPKVVCL-EAST-ERP-TS1759"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [
+        "2026_PKVVC_539545_1"
+      ],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 4,
+      "system_count": 0,
+      "tender_count": 1,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-CENTRAL",
+      "name": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited",
+      "name_hi": "मध्यप्रदेश मध्य क्षेत्र विद्युत वितरण कंपनी लिमिटेड",
+      "entity_type": "psu",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+        "SRC-MPTENDERS-MPMKVVCL-CENTRAL-ORACLE-ATS-2025"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MP-MPMKVVCL-ORACLE-ERP-2010",
+        "SYSOBS-MP-MPMKVVCL-INTERNAL-APP-CATALOGUE-2026"
+      ],
+      "tender_ids": [
+        "2025_MKVVC_412613_1"
+      ],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 4,
+      "system_count": 2,
+      "tender_count": 1,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-WEST",
+      "name": "Madhya Pradesh Paschim Kshetra Vidyut Vitaran Company Limited",
+      "name_hi": "मध्यप्रदेश पश्चिम क्षेत्र विद्युत वितरण कंपनी लिमिटेड",
+      "entity_type": "psu",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+        "SRC-MPTENDERS-MPPKVVCL-WEST-IT-TS1934",
+        "SRC-MPTENDERS-MPPKVVCL-WEST-ORACLE-ATS-TS1978",
+        "SRC-MPTENDERS-MPPKVVCL-WEST-DC-WAN-TS1976"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [
+        "2026_MPPKV_476990_2",
+        "2026_MPPKV_511095_1",
+        "2026_MPPKV_510518_1"
+      ],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 6,
+      "system_count": 0,
+      "tender_count": 3,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-PSU-URJA-VIKAS",
+      "name": "Madhya Pradesh Urja Vikas Nigam Limited",
+      "name_hi": "मध्यप्रदेश ऊर्जा विकास निगम लिमिटेड",
+      "entity_type": "psu",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-OFFICE-CHIEF-ELECTRICAL-INSPECTOR",
+      "name": "Chief Engineer (E/S) and Chief Electrical Inspector, Madhya Pradesh",
+      "name_hi": "मुख्य अभियंता (विद्युत सुरक्षा) एवं मुख्य विद्युत निरीक्षक",
+      "entity_type": "attached_office",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-OFFICE-ELECTRICITY-INSPECTORATE",
+      "name": "Madhya Pradesh Electricity Inspectorate",
+      "name_hi": "मध्यप्रदेश विद्युत निरीक्षकालय",
+      "entity_type": "attached_office",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+        "SRC-MP-ENERGY-ESD-PORTAL"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 3,
+      "system_count": 0,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-REGULATOR-ELECTRICITY",
+      "name": "Madhya Pradesh Electricity Regulatory Commission",
+      "name_hi": "मध्यप्रदेश विद्युत नियामक आयोग",
+      "entity_type": "commission",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+        "SRC-MPERC-FORMATION"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MPERC-EFILING-2024"
+      ],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 3,
+      "system_count": 1,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    },
+    {
+      "entity_id": "MP-ENTITY-STATE-LOAD-DESPATCH-CENTRE",
+      "name": "State Load Despatch Centre, Jabalpur, Madhya Pradesh",
+      "name_hi": "राज्य भार प्रेषण केंद्र, जबलपुर",
+      "entity_type": "other",
+      "parent_entity_id": null,
+      "record_status": "subordinate_entity_candidate",
+      "verification_status": "officially_reported",
+      "source_ids": [
+        "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+        "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025"
+      ],
+      "schedule_crosswalk_ids": [],
+      "department_candidate_ids": [],
+      "igod_profile_queue_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026"
+      ],
+      "tender_ids": [],
+      "workflow_hypothesis_ids": [],
+      "system_crosswalk_ids": [],
+      "source_link_count": 2,
+      "system_count": 1,
+      "tender_count": 0,
+      "igod_profile_status": "not_in_department_profile_queue",
+      "igod_profile_directly_reviewed": false,
+      "schedule_reconciliation_status": "not_in_department_schedule_crosswalk",
+      "notes": "Coverage is an evidence inventory snapshot. Missing links mean not currently linked in the canonical datasets, not that the institution/system/source does not exist."
+    }
+  ]
+}
