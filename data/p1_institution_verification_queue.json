@@ -7,7 +7,7 @@
     "p1_candidate_count": 67,
     "igod_listed_official_websites": 56,
     "missing_igod_listed_websites": 11,
-    "official_websites_already_individually_registered": 0,
+    "official_websites_already_individually_registered": 56,
     "category_source_ids": 6,
     "records_with_child_relationship_reconciliation": 43,
     "exact_entity_name_candidates": 2,
@@ -24,7 +24,9 @@
       "Statutory / Autonomous Bodies": 9,
       "Boards / Undertakings": 25,
       "PSUs / JVs / Companies / Societies": 7
-    }
+    },
+    "official_website_registry_added": 56,
+    "official_website_registry_status": "manual_review_only; no website content/availability claim"
   },
   "records": [
     {
@@ -36,8 +38,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://www.dif.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-001",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -63,7 +65,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-002",
@@ -74,8 +77,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://medicaleducation.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-002",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -99,7 +102,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-003",
@@ -148,8 +152,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://www.pension.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-004",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -175,7 +179,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-005",
@@ -186,8 +191,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://www.sainikkalyan.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-005",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -213,7 +218,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-006",
@@ -262,8 +268,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://www.mptesde.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-007",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -287,7 +293,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-008",
@@ -298,8 +305,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://mptownplan.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-008",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -325,7 +332,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-009",
@@ -336,8 +344,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://cfdamp.nic.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-009",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -361,7 +369,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-010",
@@ -372,8 +381,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://www.mpigr.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-010",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -399,7 +408,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-011",
@@ -410,8 +420,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://mplokayukt.nic.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-011",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -437,7 +447,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-012",
@@ -448,8 +459,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://stategarage.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-012",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -475,7 +486,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-013",
@@ -486,8 +498,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://www.eprosecution.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-013",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -513,7 +525,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-014",
@@ -562,8 +575,8 @@
       "institution_kind_candidate": "directorate_or_commissionerate_candidate",
       "official_website_url": "https://mpskills.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-015",
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
@@ -587,7 +600,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-ATTACHED-001",
@@ -598,8 +612,8 @@
       "institution_kind_candidate": "attached_or_subordinated_office_candidate",
       "official_website_url": "https://cei.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-016",
       "directory_category_source_id": "SRC-IGOD-MP-ATTACHED",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E005/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-ATTACHED-4-20261223",
@@ -627,7 +641,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-ATTACHED-002",
@@ -638,8 +653,8 @@
       "institution_kind_candidate": "attached_or_subordinated_office_candidate",
       "official_website_url": "https://sampada.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-017",
       "directory_category_source_id": "SRC-IGOD-MP-ATTACHED",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E005/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-ATTACHED-4-20261223",
@@ -665,7 +680,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-ATTACHED-003",
@@ -676,8 +692,8 @@
       "institution_kind_candidate": "attached_or_subordinated_office_candidate",
       "official_website_url": "https://socialsecurity.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-018",
       "directory_category_source_id": "SRC-IGOD-MP-ATTACHED",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E005/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-ATTACHED-4-20261223",
@@ -701,7 +717,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-ATTACHED-004",
@@ -712,8 +729,8 @@
       "institution_kind_candidate": "attached_or_subordinated_office_candidate",
       "official_website_url": "https://registrarfirms.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-019",
       "directory_category_source_id": "SRC-IGOD-MP-ATTACHED",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E005/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-ATTACHED-4-20261223",
@@ -739,7 +756,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-COMMISSIONS-001",
@@ -750,8 +768,8 @@
       "institution_kind_candidate": "commission_or_committee_candidate",
       "official_website_url": "https://gwaliordivisionmp.nic.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-020",
       "directory_category_source_id": "SRC-IGOD-MP-COMMISSIONS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E013/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-COMMISSIONS-7-20261224",
@@ -775,7 +793,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-COMMISSIONS-002",
@@ -786,8 +805,8 @@
       "institution_kind_candidate": "commission_or_committee_candidate",
       "official_website_url": "https://www.mpscdrc.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-021",
       "directory_category_source_id": "SRC-IGOD-MP-COMMISSIONS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E013/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-COMMISSIONS-7-20261224",
@@ -813,7 +832,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-COMMISSIONS-003",
@@ -824,8 +844,8 @@
       "institution_kind_candidate": "commission_or_committee_candidate",
       "official_website_url": "https://mperc.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-022",
       "directory_category_source_id": "SRC-IGOD-MP-COMMISSIONS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E013/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-COMMISSIONS-7-20261224",
@@ -851,7 +871,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-COMMISSIONS-004",
@@ -862,8 +883,8 @@
       "institution_kind_candidate": "commission_or_committee_candidate",
       "official_website_url": "https://mpplanningcommission.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-023",
       "directory_category_source_id": "SRC-IGOD-MP-COMMISSIONS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E013/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-COMMISSIONS-7-20261224",
@@ -887,7 +908,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-COMMISSIONS-005",
@@ -972,8 +994,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://epco.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-026",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -999,7 +1021,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-STATUTORY-002",
@@ -1010,8 +1033,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://www.jiwaji.edu/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-027",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -1037,7 +1060,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-STATUTORY-003",
@@ -1048,8 +1072,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://www.mpctab.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-028",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -1075,7 +1099,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-STATUTORY-004",
@@ -1086,8 +1111,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://academy.mppolice.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-029",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -1113,7 +1138,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-STATUTORY-005",
@@ -1124,8 +1150,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://sanchidairy.com/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-030",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -1151,7 +1177,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-STATUTORY-006",
@@ -1162,8 +1189,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://www.mining.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-031",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -1187,7 +1214,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-STATUTORY-007",
@@ -1198,8 +1226,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://pharmacy.mponline.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-032",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -1223,7 +1251,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-STATUTORY-008",
@@ -1234,8 +1263,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://www.klsgaci.edu.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-033",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -1261,7 +1290,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-STATUTORY-009",
@@ -1272,8 +1302,8 @@
       "institution_kind_candidate": "statutory_or_autonomous_body_candidate",
       "official_website_url": "https://rera.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-034",
       "directory_category_source_id": "SRC-IGOD-MP-STATUTORY",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E051/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-STATUTORY-9-20261223",
@@ -1297,7 +1327,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-001",
@@ -1308,8 +1339,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://boardofrevenue.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-035",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1333,7 +1364,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-002",
@@ -1344,8 +1376,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mpbse.nic.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-036",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1369,7 +1401,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-003",
@@ -1380,8 +1413,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://cpamp.nic.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-037",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1407,7 +1440,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-004",
@@ -1418,8 +1452,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mpbhulekh.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-038",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1443,7 +1477,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-005",
@@ -1454,8 +1489,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mptreasury.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-039",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1481,7 +1516,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-006",
@@ -1530,8 +1566,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://esb.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-041",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1555,7 +1591,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-008",
@@ -1566,8 +1603,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://www.mphousing.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-042",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1593,7 +1630,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-009",
@@ -1604,8 +1642,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mppmcl.com/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-043",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1631,7 +1669,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-010",
@@ -1642,8 +1681,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mplun.mpmsme.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-044",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1667,7 +1706,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-011",
@@ -1678,8 +1718,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://portal.mpcz.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-045",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1705,7 +1745,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-012",
@@ -1716,8 +1757,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://www.mppcb.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-046",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1743,7 +1784,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-013",
@@ -1792,8 +1834,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mprdc.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-048",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1817,7 +1859,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-015",
@@ -1828,8 +1871,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://www.mprrda.org/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-049",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1855,7 +1898,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-016",
@@ -1942,8 +1986,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://www.mpssca.org/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-052",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -1969,7 +2013,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-019",
@@ -1980,8 +2025,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mpstdc.com/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-053",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -2005,7 +2050,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-020",
@@ -2054,8 +2100,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mptbc.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-055",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -2079,7 +2125,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-022",
@@ -2128,8 +2175,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mpss.mponline.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-057",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -2153,7 +2200,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-024",
@@ -2164,8 +2212,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://sws.invest.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-058",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -2191,7 +2239,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-BOARDS-025",
@@ -2202,8 +2251,8 @@
       "institution_kind_candidate": "board_or_undertaking_candidate",
       "official_website_url": "https://mpsdma.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-059",
       "directory_category_source_id": "SRC-IGOD-MP-BOARDS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E011/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-BOARDS-25-20261223",
@@ -2227,7 +2276,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-001",
@@ -2238,8 +2288,8 @@
       "institution_kind_candidate": "company_psu_jv_or_society_candidate",
       "official_website_url": "https://iforms.mponline.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-060",
       "directory_category_source_id": "SRC-IGOD-MP-PSUS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E059/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-PSUS-7-20261223",
@@ -2265,7 +2315,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-002",
@@ -2276,8 +2327,8 @@
       "institution_kind_candidate": "company_psu_jv_or_society_candidate",
       "official_website_url": "https://www.mppgcl.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-061",
       "directory_category_source_id": "SRC-IGOD-MP-PSUS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E059/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-PSUS-7-20261223",
@@ -2303,7 +2354,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-003",
@@ -2314,8 +2366,8 @@
       "institution_kind_candidate": "company_psu_jv_or_society_candidate",
       "official_website_url": "https://mpmetrorail.com/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-062",
       "directory_category_source_id": "SRC-IGOD-MP-PSUS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E059/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-PSUS-7-20261223",
@@ -2339,7 +2391,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-004",
@@ -2350,8 +2403,8 @@
       "institution_kind_candidate": "company_psu_jv_or_society_candidate",
       "official_website_url": "https://www.mpez.co.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-063",
       "directory_category_source_id": "SRC-IGOD-MP-PSUS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E059/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-PSUS-7-20261223",
@@ -2377,7 +2430,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-005",
@@ -2388,8 +2442,8 @@
       "institution_kind_candidate": "company_psu_jv_or_society_candidate",
       "official_website_url": "https://www.mptransco.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-064",
       "directory_category_source_id": "SRC-IGOD-MP-PSUS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E059/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-PSUS-7-20261223",
@@ -2415,7 +2469,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-006",
@@ -2426,8 +2481,8 @@
       "institution_kind_candidate": "company_psu_jv_or_society_candidate",
       "official_website_url": "https://www.mpudc.co.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-065",
       "directory_category_source_id": "SRC-IGOD-MP-PSUS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E059/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-PSUS-7-20261223",
@@ -2451,7 +2506,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-PSUS-007",
@@ -2462,8 +2518,8 @@
       "institution_kind_candidate": "company_psu_jv_or_society_candidate",
       "official_website_url": "https://mpscsc.mp.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-066",
       "directory_category_source_id": "SRC-IGOD-MP-PSUS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E059/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-PSUS-7-20261223",
@@ -2489,7 +2545,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {
       "queue_id": "P1Q-IGOD-MP-COMMISSIONS-007",
@@ -2500,8 +2557,8 @@
       "institution_kind_candidate": "commission_or_committee_candidate",
       "official_website_url": "https://sscmpr.gov.in/",
       "official_website_listed_by_igod": true,
-      "official_website_in_source_registry": false,
-      "official_website_source_id": null,
+      "official_website_in_source_registry": true,
+      "official_website_source_id": "SRC-IGOD-P1-WEBSITE-067",
       "directory_category_source_id": "SRC-IGOD-MP-COMMISSIONS",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E013/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-COMMISSIONS-7-20261224",
@@ -2527,7 +2584,8 @@
         "existing digital systems and technology procurement footprint"
       ],
       "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     }
   ]
 }
