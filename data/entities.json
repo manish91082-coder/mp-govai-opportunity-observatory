@@ -2179,13 +2179,20 @@
       ],
       "note": "The 17 Dec 2004 Rules notification is separate from Board constitution. Later official sources corroborate Board constitution/effective date as 11 Apr 2005. Original Board Gazette notice No. F 1-2-2002-LVII remains required for direct verification of operative wording and page."
     },
-    "notes": "Official MP Forest-hosted MPSBB publication (2021) self-describes the Board as a statutory and autonomous body of the Forest Department. Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 states that the constitution notification was issued on 11 Apr 2005 and identifies MPSBB with the Forest Department for the project. Gazette No.309/2025 separately amends the 11 Apr 2005 notification, naming the Forest Department ACS/PS as Chairperson and P&R Department ACS/PS as an ex-officio member. This establishes an officially reported institutional relationship, not a Business (Allocation) Rules Schedule match or an exact effective_from date. The effective_from date is now recorded as 11 Apr 2005 because the NBA Annual Report 2008-09 explicitly says constituted w.e.f. that date, the official MP Forest-hosted 2019 MPSBB publication and 2024 MPSBB RFP report the constitution notification issued on that date, and Gazette No.309/2025 quotes the original notice/date/publication. Original 2005 Gazette bytes and operative text remain unretrieved; effective_date_status therefore remains officially reported, not original-document verified.",
+    "notes": "Official MP Forest-hosted MPSBB publication (2021) self-describes the Board as a statutory and autonomous body of the Forest Department. Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 states that the constitution notification was issued on 11 Apr 2005 and identifies MPSBB with the Forest Department for the project. Gazette No.309/2025 separately amends the 11 Apr 2005 notification, naming the Forest Department ACS/PS as Chairperson and P&R Department ACS/PS as an ex-officio member. This establishes an officially reported institutional relationship, not a Business (Allocation) Rules Schedule match or an exact effective_from date. The effective_from date is now recorded as 11 Apr 2005 because the NBA Annual Report 2008-09 explicitly says constituted w.e.f. that date, the official MP Forest-hosted 2019 MPSBB publication and 2024 MPSBB RFP report the constitution notification issued on that date, and Gazette No.309/2025 quotes the original notice/date/publication. Original 2005 Gazette bytes and operative text remain unretrieved; effective_date_status therefore remains officially reported, not original-document verified. Address evidence added 25 Dec 2026: MPSBB's official 25 Oct 2024 Corrigendum No.1 letterhead reports Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011; NBA's undated Madhya Pradesh profile labels E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003 as the 'Secretary Address'. Both are preserved as different address observations. No relocation, dual-office status or exclusive headquarters is inferred.",
     "effective_date_status": "officially_reported_constitution_effective_date: NBA Annual Report 2008-09 printed page 44 explicitly says constituted w.e.f. 11 Apr 2005; official MPSBB publication (2019, p33) and MPSBB RFP (04 Oct 2024, p5) report the constitution notification issued 11 Apr 2005; Gazette No.309/2025 cites original Notification F 1-2-2002-LVII dated 11 Apr 2005 published in the Madhya Pradesh Extraordinary Gazette that day. Original 2005 Gazette PDF and operative clause have not yet been retrieved; date is officially reported, not original-document-verified.",
     "reported_constitution_date_source_claim_ids": [
       "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019",
       "CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11",
       "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP",
       "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
+    ],
+    "office_ids_reported": [
+      "MP-OFFICE-STATE-BIODIVERSITY-BOARD-CORRESPONDENCE"
+    ],
+    "address_observation_claim_ids": [
+      "CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25",
+      "CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN"
     ]
   }
 ]

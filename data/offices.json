@@ -34,5 +34,31 @@
     "evidence_grade": "S_with_V1_legislative_corroboration",
     "personal_data_stored": false,
     "notes": "Cabinet summary (03 Jun 2025) reports one main and one auxiliary HQ; formal Revenue Department order dated 27 Oct 2025 integrates the two departmental-head offices immediately. Annexure 1 shows 22 categories, 110 + 100 = 210 posts; row 21 Assistant Grade III = 69. Assembly Q&A separately reports 343 sanctioned Assistant Grade III cadre posts with State-level roster; 69 and 343 are separate unreconciled measures. Annexures 2/3 and original signed Government-hosted PDF/checksum remain pending."
+  },
+  {
+    "office_id": "MP-OFFICE-STATE-BIODIVERSITY-BOARD-CORRESPONDENCE",
+    "office_name": "Madhya Pradesh State Biodiversity Board — Correspondence Office Address Candidate",
+    "office_name_hi": "मध्यप्रदेश राज्य जैव विविधता बोर्ड — पत्राचार कार्यालय पता (अभ्यर्थी)",
+    "entity_id": "MP-BODY-STATE-BIODIVERSITY-BOARD",
+    "parent_department_id": "MP-DEPT-FOREST",
+    "office_type": "statutory_board_correspondence_office_candidate",
+    "jurisdiction_level": "state",
+    "location_reported": "Makhan Lal Chaturvedi University, Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011, Madhya Pradesh",
+    "schedule_status": "not_established_as_separately_schedule_listed_office; recorded as Board-issued correspondence address only",
+    "later_official_reference": "NBA Madhya Pradesh Board profile separately labels E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003 as Secretary Address; current relationship between the two address records is unresolved.",
+    "operational_verification": "official_MPSBB_corrigendum_letterhead_address_observed; NBA directory alternate Secretary Address observed; physical occupancy, relocation, exclusivity and current dual-office status not independently verified",
+    "effective_from": null,
+    "source_ids": [
+      "SRC-MPFOREST-MPSBB-CORRIGENDUM-1-2024-10-25",
+      "SRC-NBA-MP-SBB-PROFILE-PAGE"
+    ],
+    "claim_ids": [
+      "CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25",
+      "CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN"
+    ],
+    "evidence_grade": "V1",
+    "personal_data_stored": false,
+    "record_status": "officially_reported_correspondence_address_candidate",
+    "notes": "This is a correspondence/contact address candidate for the MPSBB Board entity, not a separate department, HOD post, legal person or Gazette Schedule entry. No named officers, telephone numbers or personal contact details are stored. Do not create a second physical office from the NBA address until Board confirmation or a current order resolves the discrepancy."
   }
 ]

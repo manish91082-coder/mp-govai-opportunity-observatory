@@ -698,6 +698,34 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(source["page_image_retrieved"])
         self.assertEqual(claim["verification_status"], "gazette_page_image_read_schedule_delta_transcribed_original_pdf_bytes_and_checksum_pending")
 
+
+    def test_mpsbb_office_address_candidate_preserves_official_address_conflict(self):
+        offices = load("offices.json")
+        sources = {x["source_id"]: x for x in load("sources.json")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims.json")}
+        board = next(x for x in load("entities.json") if x["entity_id"] == "MP-BODY-STATE-BIODIVERSITY-BOARD")
+        office = next(x for x in offices if x["office_id"] == "MP-OFFICE-STATE-BIODIVERSITY-BOARD-CORRESPONDENCE")
+        self.assertEqual(office["entity_id"], board["entity_id"])
+        self.assertEqual(office["parent_department_id"], "MP-DEPT-FOREST")
+        self.assertIn("B-38, Vikas Bhawan", office["location_reported"])
+        self.assertIsNone(office["effective_from"])
+        self.assertFalse(office["personal_data_stored"])
+        self.assertTrue(all(sources[x]["enabled"] is False for x in office["source_ids"]))
+        self.assertTrue(all(x in claims for x in office["claim_ids"]))
+        self.assertEqual(claims["CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25"]["reported_correspondence_address"], office["location_reported"].removeprefix("Makhan Lal Chaturvedi University, Fourth Floor, "))
+        self.assertIn("Wan Bhawan", claims["CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN"]["reported_address"])
+        self.assertIn("alternate", office["later_official_reference"].lower())
+        self.assertNotIn("relocation confirmed", office["operational_verification"])
+
+    def test_mpsbb_office_address_timeline_is_observation_not_establishment(self):
+        rows = load("office_identity_timeline.json")
+        item = next(x for x in rows if x["event_id"] == "MPSBB-TL-2024-10-25-CORRIGENDUM-CORRESPONDENCE-ADDRESS")
+        self.assertEqual(item["event_date"], "2024-10-25")
+        self.assertFalse(item["formal_office_establishment"])
+        self.assertIsNone(item["immediate_effect"])
+        self.assertIn("not establish", item["legal_effect_summary"])
+        self.assertIn("Wan Bhawan", item["caveat"])
+
     def test_no239_office_schedule_history_keeps_removed_entries_distinct_from_abolition(self):
         rows = load("office_schedule_history.json")
         offices = load("offices.json")
@@ -721,7 +749,7 @@ class StructureTests(unittest.TestCase):
 
     def test_office_identity_timeline_allows_unknown_immediacy_as_explicit_null(self):
         rows = load("office_identity_timeline.json")
-        self.assertEqual(len(rows), 14)
+        self.assertEqual(len(rows), 15)
         self.assertTrue(all("immediate_effect" in x for x in rows))
         unknown = [x for x in rows if x["immediate_effect"] is None]
         self.assertGreaterEqual(len(unknown), 8)

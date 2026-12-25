@@ -3496,5 +3496,41 @@
     "supports_entity_ids": [
       "MP-BODY-STATE-BIODIVERSITY-BOARD"
     ]
+  },
+  {
+    "claim_id": "CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25",
+    "claim_text": "Madhya Pradesh State Biodiversity Board Corrigendum No.1, reference No./MPSBB/RFP/2024/3221, dated 25 October 2024, hosted on the official MP Forest Department website, displays the Board letterhead correspondence address as 'Makhan Lal Chaturvedi University, Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011'. This is a Board-issued correspondence/contact address observation. The corrigendum does not state that a new legal office was established, that a previous office was relocated, or that this is the only Board address.",
+    "publisher": "Madhya Pradesh State Biodiversity Board, Department of Forest, Government of Madhya Pradesh",
+    "source_url": "https://www.mpforest.gov.in/mpsbb/Latestnews/Corrigendum.pdf",
+    "published_date": "2024-10-25",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_board_corrigendum_letterhead_correspondence_address_observed",
+    "confidence": "high_for_address_printed_on_official_board_corrigendum",
+    "scope_limit": "Supports the address printed on the Board's official letterhead in Corrigendum No.1. It is not an office-establishment, relocation, lease, permanent-HQ or effective-date order. No separate schedule listing is inferred.",
+    "review_required": true,
+    "document_reference": "No./MPSBB/RFP/2024/3221",
+    "relevant_page": 1,
+    "reported_correspondence_address": "Makhan Lal Chaturvedi University, Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011",
+    "office_entity_id": "MP-BODY-STATE-BIODIVERSITY-BOARD",
+    "address_record_id": "MP-OFFICE-STATE-BIODIVERSITY-BOARD-CORRESPONDENCE"
+  },
+  {
+    "claim_id": "CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN",
+    "claim_text": "The National Biodiversity Authority, Government of India, Madhya Pradesh State Biodiversity Board profile labels the address 'Madhya Pradesh State Biodiversity Board, E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462 003' as the 'Secretary Address'. The reviewed profile rendering shows no visible page-level last-updated date. This is an official Government of India directory address observation. It differs from the Board's official 25 Oct 2024 Corrigendum No.1 letterhead/correspondence address at Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011. Without a Board clarification or current office order, do not infer two current physical offices, relocation, closure or supersession.",
+    "publisher": "National Biodiversity Authority, Government of India",
+    "source_url": "https://www.nbaindia.nic.in/index.php/node/422?language_content_entity=en",
+    "published_date": null,
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_directory_secretary_address_observed_update_date_not_displayed",
+    "confidence": "high_for_visible_directory_address_label_and_text; freshness_not_displayed",
+    "scope_limit": "Records exactly the address labelled Secretary Address in the NBA profile. It does not establish a formal office establishment, current occupancy, address validity date, headquarters status or relocation.",
+    "review_required": true,
+    "directory_role_label": "Secretary Address",
+    "reported_address": "E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003",
+    "profile_last_updated_displayed": false,
+    "compared_address_claim_id": "CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25",
+    "office_entity_id": "MP-BODY-STATE-BIODIVERSITY-BOARD"
   }
 ]

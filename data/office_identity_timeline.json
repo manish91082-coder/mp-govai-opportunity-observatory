@@ -285,5 +285,28 @@
     ],
     "evidence_grade": "V1",
     "caveat": "This confirms a later official reference and order attribution, not complete present sanctioned structure or all field-office functions."
+  },
+  {
+    "event_id": "MPSBB-TL-2024-10-25-CORRIGENDUM-CORRESPONDENCE-ADDRESS",
+    "event_date": "2024-10-25",
+    "event_type": "official_correspondence_address_observation",
+    "document_reference": "MPSBB Corrigendum No.1, No./MPSBB/RFP/2024/3221",
+    "identity_dimension": "board_correspondence_contact_address",
+    "document_heading": "Madhya Pradesh State Biodiversity Board letterhead",
+    "operative_authority_text": "Board-issued Corrigendum No.1 displays its letterhead correspondence address as Makhan Lal Chaturvedi University, Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011.",
+    "signatory_text": null,
+    "legal_effect_summary": "Official address snapshot on a Board-issued corrigendum. It records the address displayed for correspondence; it does not establish an office's legal creation, relocation or exclusive headquarters.",
+    "immediate_effect": null,
+    "formal_office_establishment": false,
+    "source_ids": [
+      "SRC-MPFOREST-MPSBB-CORRIGENDUM-1-2024-10-25",
+      "SRC-NBA-MP-SBB-PROFILE-PAGE"
+    ],
+    "claim_ids": [
+      "CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25",
+      "CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN"
+    ],
+    "evidence_grade": "V1",
+    "caveat": "NBA's undated Madhya Pradesh profile separately lists E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003 as the Secretary Address. The relationship between the two addresses is unresolved. This is an address observation only; do not infer two physical offices, relocation or closure."
   }
 ]
