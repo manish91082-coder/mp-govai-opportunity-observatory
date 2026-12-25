@@ -16,6 +16,7 @@
       <button data-tab="tenders"><span class="ico">▤</span><span id="nav-label-tenders">टेंडर इंटेलिजेंस</span></button>
       <button data-tab="opportunities"><span class="ico">✧</span><span id="nav-label-opportunities">ऑटोमेशन अवसर</span></button>
       <button data-tab="evidence"><span class="ico">⌕</span><span id="nav-label-evidence">साक्ष्य केंद्र</span></button>
+      <button data-tab="assistant"><span class="ico">✦</span><span id="nav-label-assistant">AI Research Assistant</span></button>
       <button data-tab="studio"><span class="ico">▧</span><span id="nav-label-studio">कॉन्सेप्ट नोट / Mini-DPR</span></button>
     </nav></div>
     <div class="sidebar-foot">Evidence before claims.<br>Human review before publication.<br>Independent research prototype.</div>
@@ -250,6 +251,19 @@
   <p class="muted">The directory contains registered resources, not 182 independently verified live services. Source-to-entity/system/tender relationships are deterministic joins only. Unresolved relationships are left unlinked, not guessed. All source records remain manual-review-only; automated checks, crawling and tender scraping are not enabled.</p>
 </article>
 <div class="table-panel table-wrap"><table><thead><tr><th>Claim ID</th><th>Claim</th><th>Grade</th><th>Retrieved</th><th>Source</th></tr></thead><tbody id="evidence-table"></tbody></table></div></section>
+      <section id="view-assistant" class="view">
+        <div class="section-head"><div><div class="eyebrow">EVIDENCE-GROUNDED AI WORKBENCH</div><h3>AI Research Assistant</h3><p>Hindi-first research assistant. Answers must cite repository evidence and distinguish verified records, observations, hypotheses and unknowns.</p></div></div>
+        <article class="panel ai-assistant-panel">
+          <div id="assistant-api-status" class="assistant-status" role="status" aria-live="polite">Backend status जाँचा जा रहा है…</div>
+          <div id="assistant-messages" class="assistant-messages" aria-live="polite"><div class="assistant-welcome">मध्यप्रदेश शासन की संस्थाओं, आंतरिक प्रक्रियाओं, मौजूदा systems, technology tenders और evidence के बारे में प्रश्न पूछें।</div></div>
+          <form id="assistant-form" class="assistant-form">
+            <label for="assistant-question">आपका शोध प्रश्न</label>
+            <textarea id="assistant-question" class="input assistant-question" rows="3" maxlength="4000" placeholder="उदाहरण: MSME विभाग के बारे में उपलब्ध सत्यापित evidence और unresolved gaps क्या हैं?" required></textarea>
+            <div class="toolbar"><button id="assistant-submit" class="btn primary" type="submit">प्रश्न पूछें</button><button id="assistant-clear" class="btn" type="button">वार्तालाप साफ करें</button></div>
+          </form>
+          <p class="panel-sub">AI inference तभी सक्रिय होगा जब अधिकृत model provider और server-side key configure हों। API key browser में कभी नहीं रखी जाएगी।</p>
+        </article>
+      </section>
       <section id="view-studio" class="view">
         <div class="section-head"><div><div class="eyebrow">EXECUTIVE DEMO & DPR STUDIO</div><h3>Concept Note / Mini-DPR Studio</h3><p>Evidence-grounded structured draft builder. The public dashboard has no connected AI provider or secure backend; this version composes drafts from existing source-linked research records and preserves unknowns.</p></div></div>
         <div class="studio-box">
