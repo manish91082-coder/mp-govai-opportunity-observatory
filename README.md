@@ -61,21 +61,25 @@ This repository is Public. Commit only code and public, non-sensitive research. 
 
 ## Current status
 
-The canonical product has two intelligence engines: (1) operational automation opportunity discovery across MP Government institutions, and (2) public IT/AI/automation/technology tender intelligence. Both feed the interactive research dashboard, evidence centre and source-linked Concept Note / preliminary Mini-DPR Studio.
+**As-of baseline: 25 December 2026.** The live repository is `manish91082-coder/mp-govai-opportunity-observatory`, branch `main`. The last pre-roadmap HEAD was `7de269d44ac324f0e3ba1e4e483ae41cfbd29b14`; GitHub Actions Run #398 passed dataset validation, structure tests and JavaScript syntax checks. The substantive accepted data checkpoint immediately before the continuity refresh was Run #397 on `c669d41a49302509a8f61f0601c1823ad5090fda`. The [live Actions page](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions) is authoritative for subsequent commits.
 
-Latest accepted research baseline before the 24 Dec directory-refresh commit: main HEAD `28feba515b53a1e6c769731b85f53a415d3f7ab7`; GitHub Actions Run #314 succeeded with dataset validation, 189 automated tests and JavaScript syntax checks. The live [Actions page](https://github.com/manish91082-coder/mp-govai-opportunity-observatory/actions) is authoritative for validation of subsequent commits.
+The current delivery strategy and anti-drift rules are in [Project Execution Strategy, 25 Dec 2026](docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md). The goal remains the two connected intelligence engines (operational automation opportunity discovery and technology procurement intelligence) plus the evidence-grounded dashboard, AI workbench and Concept Note / Mini-DPR decision layer.
 
-Current research snapshot:
-- 56 MP e-Service selector labels are preserved as candidates; not a certified GAD count.
-- 67 entity candidates and 56 selector-to-Schedule crosswalk rows are maintained; legal master department count remains null.
-- IGOD has 136 raw directory memberships and 82 department-profile child edges; 75 edges have a single selector-candidate mapping and 7 remain unresolved. These are directory-only relationships, not confirmed legal parentage.
-- IGOD department profile queue: 1 profile reviewed, 14 organization IDs resolved from category links, 41 not yet located. A new 24 Dec observation records 54 IGOD department-list results and that page's update footer; it is not a department master count and the complete result names are not extracted.
-- Operational research includes 6 statewide process observations, 11 dated system-coverage observations and 13 structured digital-system records. NIC's September 2026 profile documents existing eMANDI/eANUGYA coverage plus HR, Payroll and attendance modules; no new automation opportunity is verified. Four Secretary-manual e-Mandi process hypotheses remain historical only until current owner/SOP validation.
-- Tender taxonomy/classifier has 18 categories; manual CSV/JSON candidate intake is implemented. No verified tender records have been ingested.
-- 136 sources remain disabled/manual-review-only until source-specific terms, technical access and permission gates are passed. No procurement portal crawler is enabled. The NIC September 2026 State Profile is reused as an existing source; no duplicate source was created for eMANDI.
-- The public dashboard and deterministic draft composer exist. No AI provider/backend, live daily crawler, government production integration or verified hosted deployment is connected.
+**Current research inventory (not completeness claims):**
+- MP e-Service: 56 department-related selector labels, all retained as candidates rather than a certified GAD legal master.
+- Entity registry: 67 candidate/observation records; legal forms, current status and parentage remain mixed and must be individually resolved.
+- Geography: 55 district candidates, 10 division candidates and 55 district–division relationship records; 53 are officially reported and two remain contradictory/unresolved.
+- IGOD: 17 department/profile observations and 82 directory-only child edges; 41 of the 56 profile queue entries remain not yet located. Directory edges do not establish legal parentage or ownership.
+- The canonical office/relationship registries remain very incomplete: `offices.json` has one record and `relationships.json` has three. This is a critical statewide institutional-graph gap.
+- Operational research includes 13 digital-system observations, 11 system-coverage observations, 10 unresolved/possible system relationships, seven first-pass responsibility rows, 11 department workflow hypotheses, six statewide published-process observations, nine Indore historical/manual-derived process observations and five opportunity hypotheses. These are not  verified current SOPs or confirmed workflow gaps.
+- The validated process registry and confirmed opportunity registry remain empty. No opportunity has been promoted to confirmed.
+- Technology tender taxonomy has 18 categories and manual CSV/JSON candidate intake is implemented. `tenders.json` and `tender_documents.json` remain empty; no verified tender record has been ingested.
+- The source register has 136 records; all are disabled and manual-review-only. No automated tender/source crawler is enabled.
+- Static dashboard and deterministic draft composer exist. No AI provider/RAG backend, verified live deployment or Government production integration is connected.
 
-Do not present IGOD/e-Service counts as the official department count, directory links as legal parentage, published process observations as validated gaps, or tender candidates as verified procurement lifecycle records. The 24 Dec IGOD refresh and its limitations are documented in `PROJECT_PLAN.md` and the evidence registry.
+**Important execution decision:** no mission-level drift was found. Department Enquiry / Rule 30A is relevant but received disproportionate depth compared with statewide coverage. It remains a bounded parallel research stream; the critical path is completing the legal/institutional registry and expanding process/system coverage across department portfolios. Unresolved source attachments must not cause repeated identical searches or block the statewide critical path.
+
+Do not present IGOD/e-Service counts as the official department count, directory links as legal parentage, published process observations as validated gaps, opportunity hypotheses as confirmed opportunities, or tender candidates as verified procurement lifecycle records. All unknowns remain explicit.
 
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
 NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.
