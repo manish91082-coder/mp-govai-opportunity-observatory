@@ -1,3 +1,11 @@
+## 4.33 — 25 December 2026
+- Added 11 Energy/power-sector entity candidates: seven Government-company/PSU candidates, two Inspectorate/CEI candidates retained separately, MPERC as a separate statutory regulator, and SLDC as unresolved entity candidate.
+- Added seven evidence-backed relationships: Energy administrative control over MPPMCL plus three DISCOMs; MPPMCL holding-company relationship to all three DISCOMs.
+- Did not infer Energy administrative control over MPPGCL, MPPTCL or MPUVN; did not place MPERC under Energy; did not assign SLDC to MPPTCL.
+- Registered five sources and five evidence claims; all sources disabled/manual-review-only.
+- Counts: entities 86; relationships 16; sources 158; evidence claims 183.
+- Run #439 failed on one test assertion text mismatch; corrected test in commit 279c2f5. Run #440 SUCCESS; 221 tests passed, dataset validation and JS syntax passed.
+
 ## 4.31 — 25 December 2026
 - Added five Finance Department directorate candidate nodes and five administrative-control relationships based on the official DoPPFI page (last updated 12 Dec 2024).
 - Preserved IGOD 24 Dec 2026 category mismatch: DTA under Boards/Undertakings; Small Savings and State Lotteries under Directorates; DFMIS and Local Fund/Audit absent from reviewed Finance child categories.

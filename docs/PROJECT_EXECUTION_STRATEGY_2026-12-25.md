@@ -508,3 +508,39 @@ Entities 75; relationships 9; sources 153; claims 178. Run #437 SUCCESS: 220 tes
 
 ### Next
 Retrieve a current 2026 Finance organogram or formal administrative order; resolve the five directorate list and IGOD differences. Then continue to Energy and Agriculture departmental graphs.
+
+
+## Energy Department / power-sector institutional graph increment — 25 December 2026
+
+### Department boundary
+Energy Department already exists as `MP-DEPT-ENERGY`; New and Renewable Energy Department remains a separate department candidate. This increment expands the Energy Department power-sector graph without merging those two departments.
+
+### Registered evidence (all sources disabled / manual review only)
+- `SRC-MP-ENERGY-DEPARTMENT-PORTAL`: Energy Department portal displays links to MPPMCL, MPPGCL, MPPTCL and East/Central/West DISCOM portals; footer Last Updated 25-Dec-2026. The /en route redirected to an Error Page; treat the rendered links as sector association only.
+- `SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024`: CAG Report No.4 of 2024 explicitly states MPPMCL is holding company of three DISCOMs and the holding company plus three DISCOMs are owned by GoMP and under Energy Department administrative control.
+- `SRC-CAG-MP-SPSE-POWER-COMPANIES-2025`: CAG Report No.4 of 2025 Appendix 1.1(a) lists MPPGCL, MPPTCL, three DISCOMs, MPUVN and MPPMCL among Government Companies. Audit period ended March 2023.
+- `SRC-MP-ENERGY-ESD-PORTAL`: official Electricity Inspectorate/MPOnline portal states its legal basis and lists examination, installation/NOC and high-voltage permission services.
+- `SRC-MPERC-FORMATION`: MPERC formation page reports constitution by Gazette notification on 20 Aug 1998 and deemed continuation under the 2000 State Act and Electricity Act 2003.
+
+### Added entity candidates (11)
+Seven Government-company/PSU candidates: MPPMCL, MPPGCL, MPPTCL, East DISCOM, Central DISCOM, West DISCOM and MPUVN.
+Other institutional candidates: Chief Engineer (E/S) and Chief Electrical Inspector; Madhya Pradesh Electricity Inspectorate; MPERC; State Load Despatch Centre, Jabalpur.
+
+All are discovery candidates grounded in the cited source scopes. The two Inspectorate labels are not merged pending identity verification. SLDC is not assigned to MPPTCL or any department as legal parent. MPERC is a separate statutory regulator and is not placed under Energy Department merely because of IGOD directory placement.
+
+### Added relationships (7)
+- Energy Department administrative control over MPPMCL and three DISCOMs (4 edges), based on CAG Report No.4 of 2024.
+- MPPMCL holding-company relationship to three DISCOMs (3 edges), based on the same CAG statement.
+- No direct Energy Department administrative-control edge is asserted for MPPGCL, MPPTCL or MPUVN in this increment. Official portal links and CAG company inventory do not independently prove that relationship.
+
+### Public service catalogue observation
+The Electricity Inspectorate portal lists supervisory/wiremen examinations, HV/EHV installation and DG registration/NOC, chartered electrical safety engineer examination and above-33KV erection permission. These are service-catalogue observations only. No employee/citizen case data was accessed; no workflow gap or automation opportunity is confirmed.
+
+### Acceptance
+- Entities: 86; relationships: 16; sources: 158; evidence claims: 183.
+- Data commit: `7febf976ee1052dcd56bbb224688c80bfcae26a9`.
+- Test correction commit: `279c2f5a75f8585d7c65b46d6c7bbe89d3a52008`.
+- GitHub Actions Run #440: SUCCESS; 221 tests passed; dataset validation and JavaScript syntax passed.
+
+### Exact next verification point
+Retrieve the original 2005 restructuring/transfer Gazette and 2012 MPPMCL holding-company notification; current company incorporation/shareholding records; current Energy Department organogram and CEI establishment/control order; identity reconciliation between Chief Electrical Inspector and Electricity Inspectorate; and Grid Code/SLDC operator evidence. Then map existing systems and process surfaces across the power-sector entities before any automation hypotheses.
