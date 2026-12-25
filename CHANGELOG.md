@@ -1,3 +1,9 @@
+## 4.56 — 25 December 2026
+- Added seven P1 institutional evidence sources/claims; source registry 245, evidence claims 215.
+- Added five alternate official website candidates linked from Government sources.
+- Flagged IGOD's Madhya Pradesh Stock Exchange listing for lifecycle review based on SEBI's 9 June 2015 exit order; not counted as an operating recognised exchange.
+- P1 dashboard now displays additional evidence links and lifecycle alerts.
+
 ## 4.55 — 25 December 2026
 - Added exact-ID P1 institutional technology-coverage matrix for 67 IGOD memberships.
 - Exposed system and tender coverage counts in Government Entities P1 queue; zero exact-ID links remain visible as gaps, not interpreted as absence.
