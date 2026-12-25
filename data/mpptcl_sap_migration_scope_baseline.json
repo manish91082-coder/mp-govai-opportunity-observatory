@@ -1,0 +1,140 @@
+{
+  "snapshot_date": "2026-12-25",
+  "title": "MPPTCL SAP ECC to S/4HANA with RISE — procurement scope and process-control baseline v0.1",
+  "tender_ids": [
+    "2026_MPPTC_496243_1",
+    "2026_MPPTC_533652_1"
+  ],
+  "source_ids": [
+    "SRC-MP-MPPTCL-SAP-S4-TENDER-2026",
+    "SRC-MPPTCL-SAP-S4-PREBID-CLARIFICATIONS-2026"
+  ],
+  "claim_ids": [
+    "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026",
+    "CLM-MPPTCL-SAP-S4-PREBID-SCOPE-2026"
+  ],
+  "scope_items": [
+    {
+      "id": "SCOPE-01",
+      "area": "core_erp_migration",
+      "evidence": "Existing SAP ECC processes and data to be migrated to SAP S/4HANA with RISE.",
+      "implementation_status": "not_verified",
+      "owner": "not_verified",
+      "acceptance_evidence": "not_obtained",
+      "duplicate_solution_guardrail": "Do not propose replacement ERP or parallel core finance/HR/procurement platform."
+    },
+    {
+      "id": "SCOPE-02",
+      "area": "new_module_blueprint_and_gap_assessment",
+      "evidence": "Pre-bid response says new modules require Business Blueprint and gap assessment by SI.",
+      "implementation_status": "not_verified",
+      "owner": "business_module_owners_not_published",
+      "acceptance_evidence": "not_obtained",
+      "guardrail": "Need final module list, process maps, RACI, fit-gap, approved deviations and sign-offs."
+    },
+    {
+      "id": "SCOPE-03",
+      "area": "cloud_connectivity_and_network_security",
+      "evidence": "S/4HANA RISE connectivity with MPSWAN or other MPPTCL networks; MPPTCL response confirms IPsec VPN through existing firewall.",
+      "implementation_status": "not_verified",
+      "owner": "network_security_owner_not_verified",
+      "acceptance_evidence": "not_obtained",
+      "guardrail": "No network scans, connection attempts, credentials, architecture assumptions or OT bridge."
+    },
+    {
+      "id": "SCOPE-04",
+      "area": "reporting_and_kpi_analytics",
+      "evidence": "Pre-bid response refers to up to 25 reports and 250 KPIs.",
+      "implementation_status": "not_verified",
+      "owner": "analytics_business_owners_not_verified",
+      "acceptance_evidence": "not_obtained",
+      "guardrail": "No KPI performance or business benefit claimed until KPI dictionary, data lineage, refresh and acceptance are validated."
+    },
+    {
+      "id": "SCOPE-05",
+      "area": "machine_learning_platform_capability",
+      "evidence": "Pre-bid response states analytics OEM platform must support at least 100 ML models and at least 100 model training runs/experiments annually without additional cost.",
+      "implementation_status": "not_verified",
+      "owner": "analytics_platform_owner_not_verified",
+      "acceptance_evidence": "not_obtained",
+      "guardrail": "Capability requirement is not proof of model deployment or operational use. Require model inventory, validation, monitoring, drift, access and human decision controls."
+    },
+    {
+      "id": "SCOPE-06",
+      "area": "sap_joule_or_genai_scope",
+      "evidence": "Pre-bid response records a bidder request to specify SAP Joule use cases and MPPTCL clarification is required against the final RFP/contract.",
+      "implementation_status": "scope_ambiguity_open",
+      "owner": "not_verified",
+      "acceptance_evidence": "final_scope_not_obtained",
+      "guardrail": "Do not assume Joule deployment or recommend duplicate GenAI assistant until final contracted use cases, data boundaries and acceptance criteria are available."
+    },
+    {
+      "id": "SCOPE-07",
+      "area": "plant_maintenance_master_data",
+      "evidence": "Pre-bid response references Plant Maintenance functional-location structuring/master data.",
+      "implementation_status": "not_verified",
+      "owner": "asset_maintenance_owner_not_verified",
+      "acceptance_evidence": "not_obtained",
+      "guardrail": "No asset register, hierarchy or maintenance-gap claim until approved master-data and process evidence."
+    },
+    {
+      "id": "SCOPE-08",
+      "area": "contract_lifecycle_management",
+      "evidence": "Pre-bid response says Icertis/Ariba BOM item is to be implemented for MPPTCL contracts and contract management; no Ariba licence required was recorded in the response.",
+      "implementation_status": "not_verified",
+      "owner": "contract_management_owner_not_verified",
+      "acceptance_evidence": "not_obtained",
+      "guardrail": "Do not propose a parallel CLM or assume contract repository digitisation is live."
+    },
+    {
+      "id": "SCOPE-09",
+      "area": "opgw_customer_portal_interface",
+      "evidence": "MPPTCL response to pre-bid query states OPGW customer portal is 'Not in Use'.",
+      "implementation_status": "not_in_use_as_per_prebid_response",
+      "owner": "not_verified",
+      "acceptance_evidence": "not_applicable_until_revalidated",
+      "guardrail": "Do not model this portal as an active integration."
+    }
+  ],
+  "procurement_outcome": {
+    "original_tender_status": "retendered",
+    "snap_bid_status": "technical_evaluation_stage_lead_from_secondary_mirror_only",
+    "official_portal_stage_index": [
+      "technical_bid_opening",
+      "technical_evaluation",
+      "financial_bid_opening",
+      "financial_evaluation",
+      "AOC"
+    ],
+    "official_stage_result_documents_retrieved": false,
+    "third_party_lead": {
+      "source_url": "https://tenders.infralens.in/tender/selection-of-system-integrator-for-implementation-or-migration-of-2026-mpptc-533652-1",
+      "reported": "two bidders technically qualified; price-bid result not published at crawl; no award shown",
+      "accepted_as_official_evidence": false
+    },
+    "award_status": "not_verified",
+    "signed_contract": "not_verified",
+    "migration_completion": "not_verified",
+    "production_go_live": "not_verified"
+  },
+  "owner_validation_queue": [
+    "Confirm current business owner and technical owner for each SAP module and cross-module process.",
+    "Obtain approved as-is process catalogue, role/RACI, SOP versions, exception paths, volumes and cycle-time baselines.",
+    "Obtain final RFP, corrigenda, technical evaluation result, financial evaluation, AOC, signed contract and amendments.",
+    "Confirm RISE subscription scope, data residency, backup/DR, encryption/key ownership, audit logs, MPSWAN/IPsec architecture and security acceptance.",
+    "Obtain KPI dictionary for 250 KPIs and report catalogue (up to 25), data lineage, refresh and sign-off roles.",
+    "Confirm whether any ML models have been built/deployed; request approved aggregate model inventory and governance artefacts.",
+    "Resolve final SAP Joule/GenAI scope and use cases against contract, including access, data boundary and human accountability.",
+    "Confirm Plant Maintenance functional-location master-data ownership and Icertis/Ariba contract management scope and go-live."
+  ],
+  "decision_controls": {
+    "no_new_erp_recommendation": true,
+    "no_parallel_clm_recommendation": true,
+    "no_unverified_ml_or_genai_claims": true,
+    "no_live_network_or_ot_access": true,
+    "no_employee_or_confidential_data": true,
+    "no_automation_approval": true,
+    "all_award_and_implementation_statuses_unverified": true
+  },
+  "next_step": "Acquire official tender stage result/AOC documents and final contract/acceptance evidence; then conduct role-based process walkthrough using approved redacted artefacts before scoring automation opportunities."
+}
