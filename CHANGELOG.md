@@ -1,3 +1,11 @@
+## 4.47 — 25 December 2026
+- Public dashboard MVP v1 deployed to production: https://mp-govai-opportunity-observatory.vercel.app/
+- Vercel Hobby Git-linked project connected to canonical GitHub main branch; production deployment READY.
+- Production alias configured for public access; password protection disabled and SSO restricted to Preview deployments.
+- Live endpoint checks returned HTTP 200 for HTML, JS and core JSON datasets.
+- Dashboard-first delivery now active; backend research continues incrementally without blocking the public dashboard.
+
+
 ## 4.46 — 25 December 2026
 - Dashboard-first pivot: public read-only dashboard is now the primary delivery milestone; narrow single-entity deep dives must not block MVP.
 - Upgraded overview command view with registry coverage, process/system/hypothesis status, energy research coverage and latest tender signals.
