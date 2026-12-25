@@ -2137,3 +2137,13 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - No live SCADA/EMS/OT/grid systems, telemetry, credentials, employee or consumer data accessed. No AI proposed in dispatch/protection controls.
 - Previous Energy process dataset test updated to allow expansion beyond the original 3 records; all process volumes remain unknown, gaps not assessed and automation approvals false.
 - Exact next step: obtain owner-authorised aggregate current-state inventories and award/contract/acceptance evidence for e-Genco, SAP migration, SCADA upgrades, MPPMCL apps and SLDC AMR/ABT/SEA/DSM. Build app-owner-contract-interface crosswalk before any opportunity scoring.
+
+
+### CI correction and acceptance — 25 December 2026
+- First Energy expansion validation Run #493 failed only because two strict regression assertions had not yet been expanded for the newly added 4 system observations and 3 process records (expected 18 system names and 3 process rows; actual 22 and 6).
+- Updated the exact system-name allowlist and Energy process count assertion; no production dataset facts were rolled back.
+- Run #494: SUCCESS; 226 tests passed; dataset validation and JavaScript syntax passed.
+- Accepted test commit: `793ebcfd82ba41bc73876b1111a20447e4a925b0`.
+- Counts after accepted increment: entities 86; digital system observations 22; Energy process baseline 6; sources 179; evidence claims 205; system relationships 10; system responsibility observations 7; tender records 11.
+- Energy ecosystem baseline: 7 entities, 6 system inventory rows, 4 documented process references, 7 cross-entity handoffs and 5 pending procurement candidates.
+- Next execution gate remains owner/contract/acceptance reconciliation for MPPGCL e-Genco, MPPTCL SAP migration, MPPTCL/MPPGCL SCADA procurements, MPPMCL application portfolio and SLDC AMR/ABT/SEA/DSM. Do not score automation opportunities until current process owners and interfaces are validated.
