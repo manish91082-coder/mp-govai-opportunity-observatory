@@ -749,3 +749,12 @@ Do not spend further cycles deepening one narrow legal/process thread unless it 
 ### Product completion gates
 
 Use the Definition of Done in Product Goal Baseline v2. In particular, do not claim complete dashboard, automatic data collection, maximum-parallel ingestion, complete tender coverage, one-stop document access or full AI functionality until the relevant runtime, source-policy, coverage and user-experience acceptance tests pass.
+
+
+---
+
+# Master execution plan — 25 December 2026
+
+The detailed phase-by-phase execution order, current built-vs-missing inventory, dependencies, parallel workstreams, acceptance tests, status vocabulary and exact restart point are governed by [Master Execution & Completion Plan v1](docs/MASTER_EXECUTION_AND_COMPLETION_PLAN_V1_2026-12-25.md).
+
+**Immediate restart checkpoint:** Phase 1 — Production deployment and data integrity gate. Verify the exact Vercel project/alias/deployed SHA, production APIs and static datasets, reconcile Neon counts with repository JSON (including 246 vs 251 source count), confirm AI provider state privately, and browser-test current production before starting broad new feature work.
