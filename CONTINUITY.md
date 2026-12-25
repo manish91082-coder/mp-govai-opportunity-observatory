@@ -2113,3 +2113,11 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 2. Build an application-to-owner-to-contract crosswalk for each DISCOM, beginning with the MPMKVVCL internal application catalogue and current East/West procurement scopes.
 3. Map billing, CRM/grievance, payment gateway, AMR/MDAS, ERP finance, SCADA and SLDC interfaces only from official documentation or owner-authorised aggregate evidence.
 4. Prepare a shared-vs-DISCOM-specific capability matrix and identify owner validation questions. No automation opportunity scoring until current systems, process owners and handoffs are validated.
+
+
+### Technology tender engine — DISCOM procurement candidates added, 25 December 2026
+- Six official MPTenders-indexed candidates were added to `data/tenders.json`: East TS 1759 ERP O&M/modernization; West TS 1934 IT application licences/services; West TS 1978 Oracle ATS; West TS 1976 Data Centre/IT/WAN support; Central TS 1137 Oracle ERP ATS; MPPMCL KfW system-strengthening implementation consultant.
+- All six are explicitly `current_status=unknown`, `verification_status=pending`, `last_verified_at=null`, `classification_status=candidate_rule_based_unreviewed`, and `review_status=needs_more_evidence`. No award or lifecycle status is inferred.
+- Official indexed search results supplied metadata. Direct MPTenders detail-page opens during this review returned expired-session/unauthorised-access responses; no CAPTCHA/session bypass, login or undocumented endpoint was attempted. Tender documents, corrigenda and AOC are not retrieved.
+- CI Run #474 SUCCESS; 224 tests passed; dataset validation and JavaScript syntax passed.
+- `data/tenders.json` now has six pending candidates, not six verified/active tenders.
