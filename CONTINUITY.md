@@ -2580,3 +2580,14 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - The baseline explicitly distinguishes dashboard dataset loading, CI validation, manual intake and actual unattended source collection.
 - Current truth remains: 0 enabled source monitors; AI provider not configured in production health; live entity/tender route deployment requires independent runtime verification; product is not feature-complete or data-complete.
 - Next work must be planned against the consolidated baseline, not by extending narrow research threads without a clear contribution to statewide intelligence or product acceptance.
+
+
+---
+
+## Master execution and completion plan — 25 December 2026
+
+- Added [Master Execution & Completion Plan v1](docs/MASTER_EXECUTION_AND_COMPLETION_PLAN_V1_2026-12-25.md), commit `0caaef8f237e9dbeb02def475e2d37b5d42353f3`.
+- The plan records built vs missing features, current data inventory, repository/backend/workflow reality, 12 execution phases, 10 parallel workstreams, dependencies, acceptance criteria, anti-drift rules and Definition of Done.
+- **Exact next restart point: Phase 1 — Production deployment and data integrity gate.** First verify the existing Vercel project/alias/deployed SHA and production APIs; reconcile database and JSON counts (including 246 vs 251 source discrepancy); verify AI provider state without exposing secrets; then browser-test.
+- Current repository HEAD at plan creation was `0caaef8f237e9dbeb02def475e2d37b5d42353f3`. This commit records the plan only; no new application feature or production deployment is claimed.
+- Do not start broad feature expansion until the production/data truth gate is completed, except independent non-invasive UX inventory or source-policy preparation.
