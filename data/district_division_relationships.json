@@ -500,17 +500,25 @@
     "division_candidate_id": "MP-DIVISION-05",
     "division_name": "Jabalpur",
     "candidate_parent_division_id": "MP-DIVISION-05",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-05",
     "relationship_type": "district_under_revenue_division",
-    "verification_status": "contradictory",
-    "relationship_status": "source_conflict_pending_primary_order",
+    "verification_status": "officially_reported",
+    "relationship_status": "source_linked_candidate",
     "source_id": "SRC-MP-DIVISION-JABALPUR",
     "source_url": "https://jabalpurdivisionmp.nic.in/en/",
     "source_evidence_id": "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223",
-    "retrieved_at": "2026-12-23",
+    "retrieved_at": "2026-12-25",
     "effective_from": null,
     "evidence_grade": "V1",
-    "notes": "Jabalpur Division home page lists Pandhurna as a ninth district, but a separate About Division page says eight and omits Pandhurna. Keep parent_division_id null until the current Revenue/GAD notification resolves the page conflict."
+    "notes": "Directory-level relationship reconciled 25 Dec 2026: the Jabalpur Division home page (last updated 07.12.2026) lists nine districts including Pandhurna, and the official Pandhurna district page states it is the ninth district of Jabalpur Division. The separate older About Division page lists eight and omits Pandhurna; retain that page-level inconsistency as a caveat. parent_division_id is populated as an officially reported directory relationship; legal effective date remains null pending primary Revenue/GAD order.",
+    "supporting_source_ids": [
+      "SRC-MP-DIVISION-JABALPUR",
+      "SRC-MP-DISTRICT-PANDHURNA-ABOUT-DISTRICT"
+    ],
+    "supporting_evidence_ids": [
+      "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223",
+      "CLM-MP-DISTRICT-PANDHURNA-DIVISION-MEMBERSHIP-2026-12-25"
+    ]
   },
   {
     "relationship_id": "REL-MP-DISTRICT-005-MP-DIVISION-JABALPUR",
@@ -728,17 +736,25 @@
     "division_candidate_id": "MP-DIVISION-07",
     "division_name": "Rewa",
     "candidate_parent_division_id": "MP-DIVISION-07",
-    "parent_division_id": null,
+    "parent_division_id": "MP-DIVISION-07",
     "relationship_type": "district_under_revenue_division",
-    "verification_status": "contradictory",
-    "relationship_status": "source_conflict_pending_primary_order",
+    "verification_status": "officially_reported",
+    "relationship_status": "source_linked_candidate",
     "source_id": "SRC-MP-DIVISION-REWA",
     "source_url": "https://rewadivisionmp.nic.in/en/divisional-districts/",
     "source_evidence_id": "CLM-MP-DIVISION-REWA-DISTRICTS-20261223",
-    "retrieved_at": "2026-12-23",
+    "retrieved_at": "2026-12-25",
     "effective_from": null,
     "evidence_grade": "V1",
-    "notes": "Rewa Division dedicated Divisional Districts page lists Maihar among six districts; the division home page carries an older five-district narrative without Maihar. Keep parent_division_id null pending current Revenue/GAD confirmation."
+    "notes": "Directory-level relationship reconciled 25 Dec 2026: the dedicated Rewa Divisional Districts page (last updated 22.06.2026), Rewa Division home-page district-link list (last updated 23.10.2026) and official Maihar district page all include/place Maihar in Rewa Division. The home-page prose separately says 'As of 2010' and lists five districts; this is retained as a historical snapshot rather than current contrary membership. parent_division_id is populated as an officially reported directory relationship; legal effective date remains null pending primary Revenue/GAD order.",
+    "supporting_source_ids": [
+      "SRC-MP-DIVISION-REWA",
+      "SRC-MP-DISTRICT-MAIHAR-ABOUT-DISTRICT"
+    ],
+    "supporting_evidence_ids": [
+      "CLM-MP-DIVISION-REWA-DISTRICTS-20261223",
+      "CLM-MP-DISTRICT-MAIHAR-DIVISION-MEMBERSHIP-2026-12-25"
+    ]
   },
   {
     "relationship_id": "REL-MP-DISTRICT-042-MP-DIVISION-SAGAR",
