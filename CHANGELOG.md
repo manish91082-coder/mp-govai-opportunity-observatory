@@ -1,3 +1,11 @@
+## 4.46 — 25 December 2026
+- Dashboard-first pivot: public read-only dashboard is now the primary delivery milestone; narrow single-entity deep dives must not block MVP.
+- Upgraded overview command view with registry coverage, process/system/hypothesis status, energy research coverage and latest tender signals.
+- Added frontend loading for Energy ecosystem/process, MPPTCL SAP scope, MPPMCL app-owner inventory, system owner queue and tender document datasets.
+- Explicitly labels data coverage and unknowns; no live monitoring, AI backend or Government integration implied.
+- Target hosting: Vercel Hobby Git-linked deployment from canonical GitHub repository.
+
+
 ## 4.45 — 25 December 2026
 - Run #529 SUCCESS: 230 tests passed; dataset validation and JavaScript syntax passed.
 - Added predecessor MPPTCL SAP consultancy procurement as a separate V2 evidence record, distinct from 2026 SI procurement.
