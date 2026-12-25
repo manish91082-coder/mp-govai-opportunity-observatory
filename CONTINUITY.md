@@ -2237,3 +2237,12 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - The Evidence Centre now renders a searchable online resource directory with top category summary, publisher, source type, review date and direct link. Up to 50 matching records are shown per query.
 - Do not activate scraping or scheduled scans without per-source terms/robots/access permission. Existing source-watch workflow is manual dispatch only and conservatively skips all disabled/unapproved sources.
 - Dashboard-first execution must use this inventory as the source backbone; expand source coverage by missing entity/sector/source category, not by duplicating already registered URLs.
+
+## Latest verified execution — 25 December 2026
+- Public dashboard production deployment is READY at https://mp-govai-opportunity-observatory.vercel.app/
+- Evidence Centre source directory is live and HTTP 200 verified.
+- Latest code commit: `c775943a5fd535f728a1251777314c5a504261b3`.
+- GitHub Actions Run #548: SUCCESS; 230 tests passed and JavaScript syntax checks passed.
+- Source inventory: 182 records, 180 unique URLs, 114 distinct source_type labels. Two duplicate-URL pairs are retained because each pair records a different evidence/document scope; do not blindly deduplicate.
+- Source access state: all 182 records manual-review-only; zero enabled; zero automated-access terms approved.
+- Next execution priority: connect source directory records to entity/tender/process coverage, then broaden issuer/entity coverage across all MP ministries, departments, HODs, corporations, boards, PSUs, authorities and commissions. Do not deep-dive a single institution unless it resolves a statewide data gap.
