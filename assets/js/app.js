@@ -2,7 +2,7 @@
   const $ = (selector) => document.querySelector(selector);
   const state = { tab: "overview", lang: "hi", query: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
-    overview: "कार्यकारी अवलोकन", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
+    overview: "कार्यकारी अवलोकन", assistant: "AI Research Assistant", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
     verified: "सत्यापित रिकॉर्ड", entitiesCount: "डायरेक्टरी प्रविष्टियाँ", tendersCount: "टेंडर रिकॉर्ड",
     opportunitiesCount: "अवसर रिकॉर्ड", profileCoverage: "प्रोफाइल कवरेज", recent: "हाल की गतिविधि",
@@ -830,6 +830,72 @@
   }
 
 
+
+  async function checkAssistantApi() {
+    const status = $("#assistant-api-status");
+    if (!status) return;
+    try {
+      const response = await fetch("/api/health", { headers: { "Accept": "application/json" }, cache: "no-store" });
+      const result = await response.json();
+      if (!response.ok || !result.ok) throw new Error(result.error || "API unavailable");
+      status.textContent = state.lang === "hi"
+        ? `Database connected · ${result.counts.institutions} संस्थाएँ · ${result.counts.sources} sources · AI: ${result.ai === "provider_configured" ? "configured" : "provider configuration pending"}`
+        : `Database connected · ${result.counts.institutions} institutions · ${result.counts.sources} sources · AI: ${result.ai}`;
+      status.classList.toggle("is-ready", true);
+    } catch (error) {
+      status.textContent = state.lang === "hi"
+        ? "Backend deployment अभी उपलब्ध नहीं है। कृपया deployment के बाद पुनः जाँचें।"
+        : "Backend deployment is not yet available. Recheck after deployment.";
+      status.classList.remove("is-ready");
+    }
+  }
+
+  async function askAssistant(event) {
+    event.preventDefault();
+    const input = $("#assistant-question");
+    const button = $("#assistant-submit");
+    const messages = $("#assistant-messages");
+    const question = String(input.value || "").trim();
+    if (!question) return;
+    const user = document.createElement("div");
+    user.className = "assistant-message assistant-user";
+    user.textContent = question;
+    messages.appendChild(user);
+    const pending = document.createElement("div");
+    pending.className = "assistant-message assistant-response";
+    pending.textContent = state.lang === "hi" ? "Evidence retrieve किया जा रहा है…" : "Retrieving evidence…";
+    messages.appendChild(pending);
+    button.disabled = true;
+    try {
+      const response = await fetch("/api/assistant", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ question })
+      });
+      const result = await response.json();
+      pending.textContent = result.answer || result.message || result.detail || result.error || "No response";
+      if (result.evidence_ids && result.evidence_ids.length) {
+        const citations = document.createElement("div");
+        citations.className = "assistant-citations";
+        citations.textContent = (state.lang === "hi" ? "साक्ष्य रिकॉर्ड: " : "Evidence records: ") + result.evidence_ids.join(", ");
+        pending.appendChild(citations);
+      } else if (result.retrieved_evidence_count !== undefined) {
+        const citations = document.createElement("div");
+        citations.className = "assistant-citations";
+        citations.textContent = (state.lang === "hi" ? "Retrieved evidence: " : "Retrieved evidence: ") + result.retrieved_evidence_count;
+        pending.appendChild(citations);
+      }
+      if (!response.ok) pending.classList.add("assistant-warning");
+    } catch (error) {
+      pending.textContent = state.lang === "hi" ? "Assistant API से संपर्क नहीं हो पाया।" : "Could not reach the assistant API.";
+      pending.classList.add("assistant-warning");
+    } finally {
+      button.disabled = false;
+      input.value = "";
+      messages.scrollTop = messages.scrollHeight;
+    }
+  }
+
   function renderDataHealth() {
     const panel = $("#data-health");
     if (!panel || !window.GOVAI) return;
@@ -863,6 +929,7 @@
     renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence(); renderDprStudio();
     $("#studio-note").textContent = t("proposalNote");
     $("#nav-label-overview").textContent = t("overview");
+    $("#nav-label-assistant").textContent = t("assistant");
     $("#nav-label-entities").textContent = t("entities");
     $("#nav-label-tenders").textContent = t("tenders");
     $("#nav-label-opportunities").textContent = t("opportunities");
@@ -895,6 +962,8 @@
     if (event.target.id === "voice-play") speakDemo();
     if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   });
+  $("#assistant-form")?.addEventListener("submit", askAssistant);
+  $("#assistant-clear")?.addEventListener("click", () => { $("#assistant-messages").replaceChildren(); });
   $("#entity-search").addEventListener("input", e => { state.query = e.target.value; renderEntities(); });
   $("#source-search").addEventListener("input", renderSourceDirectory);
   $("#source-type-search").addEventListener("input", renderSourceDirectory);
@@ -913,4 +982,5 @@
   $("#dpr-print").addEventListener("click", printDprDraft);
   $("#dpr-download").addEventListener("click", downloadDprDraft);
   window.GOVAI.ready.then(render);
+  checkAssistantApi();
 })();
