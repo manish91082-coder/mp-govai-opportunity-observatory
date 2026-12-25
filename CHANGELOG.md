@@ -1,3 +1,7 @@
+## 4.55 — 25 December 2026
+- Added exact-ID P1 institutional technology-coverage matrix for 67 IGOD memberships.
+- Exposed system and tender coverage counts in Government Entities P1 queue; zero exact-ID links remain visible as gaps, not interpreted as absence.
+
 ## 4.54 — 25 December 2026
 - Added P1 institutional verification queue for 67 IGOD-listed candidates.
 - Registered 56 IGOD-listed official website URLs in the manual-review-only source inventory; total sources now 238.
