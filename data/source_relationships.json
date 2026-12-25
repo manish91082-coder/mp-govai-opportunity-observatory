@@ -1,0 +1,2671 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-25",
+  "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
+  "metrics": {
+    "records": 182,
+    "linked": 45,
+    "unlinked": 137,
+    "entityLinks": 146,
+    "systemsLinked": 29,
+    "tendersLinked": 12,
+    "claimsLinked": 207
+  },
+  "records": [
+    {
+      "source_id": "SRC-MP-ESERVICE-DEPARTMENT-LIST",
+      "related_entity_ids": [
+        "MP-DEPT-GAD",
+        "MP-DEPT-HOME",
+        "MP-DEPT-JAIL",
+        "MP-DEPT-COMMERCIAL_TAX",
+        "MP-DEPT-SPORTS_YOUTH",
+        "MP-DEPT-IPIP",
+        "MP-DEPT-MINERAL",
+        "MP-DEPT-AGRICULTURE",
+        "MP-DEPT-COOPERATION",
+        "MP-DEPT-LABOUR",
+        "MP-DEPT-URBAN_HOUSING",
+        "MP-DEPT-SCHOOL_ED",
+        "MP-DEPT-LAW_LEGISLATIVE",
+        "MP-DEPT-PLANNING_STATS",
+        "MP-DEPT-PUBLIC_RELATIONS",
+        "MP-DEPT-TRIBAL_AFFAIRS",
+        "MP-DEPT-SOCIAL_JUSTICE",
+        "MP-DEPT-NARMADA_VALLEY",
+        "MP-DEPT-FOOD_CIVIL",
+        "MP-DEPT-CULTURE",
+        "MP-DEPT-WATER_RESOURCES",
+        "MP-DEPT-TOURISM",
+        "MP-DEPT-PUBLIC_HEALTH_ENG",
+        "MP-DEPT-FISHERIES",
+        "MP-DEPT-HIGHER_ED",
+        "MP-DEPT-SCI_TECH",
+        "MP-DEPT-TECH_ED_SKILL",
+        "MP-DEPT-AVIATION",
+        "MP-DEPT-WCD",
+        "MP-DEPT-COTTAGE_GRAMODYOG",
+        "MP-DEPT-BC_MINORITIES",
+        "MP-DEPT-HORTICULTURE_FP",
+        "MP-DEPT-AYUSH",
+        "MP-DEPT-NEW_RENEWABLE",
+        "MP-DEPT-PUBLIC_SERVICE_MGMT",
+        "MP-DEPT-DENOTIFIED_NOMADIC",
+        "MP-DEPT-SC_WELFARE",
+        "MP-DEPT-OVERSEAS_INDIAN",
+        "MP-DEPT-ENVIRONMENT",
+        "MP-DEPT-RELIGIOUS_TRUSTS",
+        "MP-DEPT-PUBLIC_ASSETS",
+        "MP-DEPT-ANAND"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-ESERVICE-DEPTLIST-56-20261223"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-GOV-DEPARTMENT-NAV",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPGOV-NAV-47-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-CATEGORIES",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-DEPARTMENTS",
+      "related_entity_ids": [
+        "MP-HOD-FINANCE-DTA",
+        "MP-HOD-FINANCE-DFMIS",
+        "MP-HOD-FINANCE-DIF",
+        "MP-HOD-FINANCE-LFA",
+        "MP-HOD-FINANCE-DOPPFI"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-MP-DEPARTMENTS-54-20261223",
+        "CLM-IGOD-MP-DEPT-CATEGORY-LINK-BATCH-20261224",
+        "CLM-IGOD-MP-UNMATCHED-DEPT-HEADINGS-20261224",
+        "CLM-IGOD-HOUSING-ENVIRONMENT-AMBIGUOUS-PARENT-20261224",
+        "CLM-IGOD-BIODIVERSITY-BIOTECH-DEPT-20261224",
+        "CLM-IGOD-MP-DEPARTMENTS-54-20261224",
+        "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-DIRECTORATES",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-MP-DIRECTORATES-15-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAZETTE-GAD-2026-12-04",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-GAZETTE-MINISTER-CHARGE-20261204",
+        "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-CAG-MP-REPORT-6-2025",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-CAG-MP-55-DEPARTMENTS-AUDIT-CONTEXT"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-TENDERS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INVEST-MP-POLICIES",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-PHME-ADMIN-REPORT-2023-24",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-PHME-ADMIN-REPORT-2023-24",
+        "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
+      "related_entity_ids": [
+        "MP-DEPT-GAD",
+        "MP-DEPT-HOME",
+        "MP-DEPT-JAIL",
+        "MP-DEPT-COMMERCIAL_TAX",
+        "MP-DEPT-SPORTS_YOUTH",
+        "MP-DEPT-IPIP",
+        "MP-DEPT-MINERAL",
+        "MP-DEPT-AGRICULTURE",
+        "MP-DEPT-COOPERATION",
+        "MP-DEPT-LABOUR",
+        "MP-DEPT-URBAN_HOUSING",
+        "MP-DEPT-SCHOOL_ED",
+        "MP-DEPT-LAW_LEGISLATIVE",
+        "MP-DEPT-PLANNING_STATS",
+        "MP-DEPT-PUBLIC_RELATIONS",
+        "MP-DEPT-TRIBAL_AFFAIRS",
+        "MP-DEPT-SOCIAL_JUSTICE",
+        "MP-DEPT-NARMADA_VALLEY",
+        "MP-DEPT-FOOD_CIVIL",
+        "MP-DEPT-CULTURE",
+        "MP-DEPT-WATER_RESOURCES",
+        "MP-DEPT-TOURISM",
+        "MP-DEPT-PUBLIC_HEALTH_ENG",
+        "MP-DEPT-FISHERIES",
+        "MP-DEPT-HIGHER_ED",
+        "MP-DEPT-SCI_TECH",
+        "MP-DEPT-TECH_ED_SKILL",
+        "MP-DEPT-AVIATION",
+        "MP-DEPT-WCD",
+        "MP-DEPT-COTTAGE_GRAMODYOG",
+        "MP-DEPT-BC_MINORITIES",
+        "MP-DEPT-HORTICULTURE_FP",
+        "MP-DEPT-AYUSH",
+        "MP-DEPT-NEW_RENEWABLE",
+        "MP-DEPT-PUBLIC_SERVICE_MGMT",
+        "MP-DEPT-DENOTIFIED_NOMADIC",
+        "MP-DEPT-SC_WELFARE",
+        "MP-DEPT-OVERSEAS_INDIAN",
+        "MP-DEPT-ENVIRONMENT",
+        "MP-DEPT-RELIGIOUS_TRUSTS",
+        "MP-DEPT-PUBLIC_ASSETS",
+        "MP-DEPT-ANAND"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-PHME-GAD-SCHEDULE-2025",
+        "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-GAD-PHME-MERGER-ORDER-2024",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-PHME-MERGER-GAD-2024"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-BUSINESS-ALLOCATION-RULES-INDEX",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-RULES-CHRONOLOGY"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-ATTACHED",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-ATTACHED-4-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-COMMISSIONS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-COMMISSIONS-6-20261223",
+        "CLM-IGOD-MP-COMMISSIONS-7-20261224"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-STATUTORY",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-STATUTORY-9-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-BOARDS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-BOARDS-25-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-PSUS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-PSUS-7-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-ACADEMIES",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-ACADEMIES-24-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-SCHEMES",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-SCHEMES-15-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-OTHERS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-OTHERS-40-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-DISTRICTS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-DISTRICTS-55-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-NDTV-MP-CABINET-2026-03-17",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-CABINET-ANIMAL-HUSBANDRY-RENAME-2026",
+        "CLM-CABINET-PROCUREMENT-RULES-TRANSFER-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-TOI-MP-CABINET-2026-03-18",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DISTRICT-PORTAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DISTRICT-PORTAL-55-20261223",
+        "CLM-MP-DIVISION-10-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-BHOPAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-BHOPAL-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-CHAMBAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-CHAMBAL-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-GWALIOR",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-GWALIOR-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-INDORE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-INDORE-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-JABALPUR",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-JABALPUR-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-NARMADAPURAM",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-NARMADAPURAM-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-REWA",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-REWA-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-SAGAR",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-SAGAR-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-SHAHDOL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-SHAHDOL-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DIVISION-UJJAIN",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DIVISION-UJJAIN-DISTRICTS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-LGD-MAIN",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-LGD-PURPOSE-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-LGD-SUBDISTRICT-LOOKUP",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-LGD-BLOCK-LOOKUP",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-LGD-VILLAGE-LOOKUP",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPVIDHANSABHA-ADMIN-REORG-2026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-ADMIN-REORG-FREEZE-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-TEHSIL-LIST",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-TEHSIL-LIST-10"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-SUBDIVISION-BLOCKS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-SUBDIVISION-BLOCKS-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-REVENUE-SETUP",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-REVENUE-SETUP-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-DEMOGRAPHY",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-DEMOGRAPHY-2026-07-30",
+        "CLM-INDORE-DEMOGRAPHY-FOOTER-CORRECTION-2019-08-08"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-TEHSIL-VILLAGE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-TEHSIL-VILLAGES-2019"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-GIS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-INDORE-GIS-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-GIS-DESCRIPTION-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-KNOWLEDGE-PAGE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-INDORE-EOFFICE-RESOURCES-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-RESOURCE-CATALOGUE-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-INDORE-DISTRICT-OFFICER-ROLE-DIRECTORY",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-ROLE-DIRECTORY-2026-10-16"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-RECEIPTS-MANUAL-PDF",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-RECEIPTS-MANUAL-2021"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-PDF",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-DIGITISATION-MIGRATION-MANUAL-2021"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-PDF",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-EFILE-PROCESS-MANUAL-2021"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-PDF",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-FILE-MOVEMENT-FORMAT-2021"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-EMPLOYEE-EMAIL-FORMAT-PDF",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EMPLOYEE-EMAIL-TEMPLATE-PRIVACY-2021"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-PREIMPLEMENTATION-CHECKLIST-PDF",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-PREIMPLEMENTATION-2019",
+        "CLM-INDORE-EOFFICE-PRODUCT-SUITE-MODULES-2021"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-SYSTEM-REQUIREMENTS-PDF",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-SYSTEM-REQUIREMENTS-LEGACY"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-EOFFICE-MORE-FILE-MODULES-PDF",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-MORE-MODULES-2021",
+        "CLM-INDORE-EOFFICE-PARKED-PENDENCY-CONTROL",
+        "CLM-INDORE-EOFFICE-INBOX-FILE-LIFECYCLE-2021",
+        "CLM-INDORE-EOFFICE-BULK-CLOSING-APPROVAL-2021",
+        "CLM-INDORE-EOFFICE-PHYSICAL-CONVERSION-PART-VOLUME-2021",
+        "CLM-INDORE-EOFFICE-PRIVILEGED-INITIATED-ACTION-2021"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-ABOUT-DIRECTORY",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-DIRECTORY-SCOPE-DISCLAIMER-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-ASSEMBLY-PROCEEDINGS-2026-02-23",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-EOFFICE-STATE-COVERAGE-2026-02-23",
+        "CLM-MP-KMS-STATE-COVERAGE-2026-02-23",
+        "CLM-MP-SPARROW-STATE-COVERAGE-2026-02-23"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAD-EOFFICE-ESIGN-CIRCULAR-2025-02-14",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-EOFFICE-ESIGN-MANDATE-2025-02-14",
+        "CLM-MP-GAD-EOFFICE-DRAFT-APPROVAL-GATE-2025-02-14"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-01-09",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-EOFFICE-ROLLOUT-DEADLINES-2025-01-09"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-01-16",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-EOFFICE-ORDER-2025-01-16-METADATA"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-AGNIBAN-INDORE-EOFFICE-2025-03-16",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-EOFFICE-ROLLOUT-PREPARATION-2025-03-16"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPPCB-INDORE-DISTRICT-ENVIRONMENT-PLAN-2021",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-DEP-2021-TEHSIL-INTERNAL-CONFLICT",
+        "CLM-INDORE-DEP-2021-ADMINISTRATIVE-ROLE-STRUCTURE",
+        "CLM-INDORE-DEP-2021-LOCAL-INSTITUTION-COUNTS"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-TEHSIL-GAZETTE-2018-12-28",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-GAZETTE-TEHSIL-CREATION-2018-12-28",
+        "CLM-INDORE-GAZETTE-PH-TRANSFER-SCHEDULE-2018-12-28"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDORE-TEHSIL-DHAARANADHIKAR-PDF-LIST",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-INDORE-TEHSIL-DHAARANADHIKAR-PDF-LIST-2021-10-04"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-INDORE-SUBDISTRICTS-LGD",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-INDORE-LGD-SUBDISTRICTS-10-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-OGD-LGD-CATALOG",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-OGD-LGD-CATALOG-METADATA-20261222"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-OGD-LGD-SUBDISTRICT-CSV-URL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-OGD-LGD-SUBDISTRICT-CSV-LINK-20261223"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPHC-WA-628-2025-47-DEPARTMENTS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPHC-47-SECRETARIAT-DEPARTMENTS-2025-05-20"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20240212-30",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20240212-30-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20240322-110",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20240322-110-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20240710-197",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20240710-197-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20240926-280",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20240926-280-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20240926-279",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20240926-279-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20241118-317",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20241118-317-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDIANEMPLOYEES-GAD-EOFFICE-2025-CIRCULARS-JUN-JUL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-EOFFICE-MINISTRY-STEERING-COMMITTEE-META-2025-06-02",
+        "CLM-MP-GAD-EOFFICE-HOD-DISTRICT-DIVISION-META-2025-06-11",
+        "CLM-MP-GAD-EOFFICE-DISTRICT-DIVISION-META-2025-07-02"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-INDIANEMPLOYEES-GAD-PARLIAMENTARY-AFFAIRS-ALLOCATION-2025-07-08",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-PARLIAMENTARY-AFFAIRS-WORK-ALLOCATION-GAZETTE-2025-06-19-META"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20250619-157",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20250619-157-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-RAILWAY-WORK-ALLOCATION-2024-07-12-META"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20250826-239",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20250826-239-INDEX",
+        "CLM-GAD-ALLOCATION-20250826-239-SCHEDULE-DELTA"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-20260612-154",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-20260612-154-INDEX",
+        "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-GAZETTE-MINISTER-CHARGE-20261204",
+        "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-ALLOCATION-RULES-NO369-CIRCULAR-2026-01-07-META"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-2026-12-09",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPVIDHANSABHA-GEORESOURCE-COMMISSIONER-ORDER789-2026-07-12"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-GAD-FINANCE-ALLOCATION-NO154-FOLLOWUP-2026-06-19"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-CABINET-REVENUE-RESTRUCTURE-2025-06-03",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-CABINET-REVENUE-RESTRUCTURE-2025-06-03"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-REVENUE-CLRM-CANCELLATION-2025-09-04",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-REVENUE-CLRM-CANCELLATION-2025-09-04"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-REVENUE-CLRM-NAME-SEAL-2025-09-08",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-REVENUE-CLRM-INTEGRATION-2025-10-27",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-REVENUE-CLRM-INTEGRATION-2025-10-27"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPVIDHANSABHA-CLRM-CADRE-343-2025-12-04",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPVIDHANSABHA-CLRM-CADRE-343-2025-12-04"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAZETTE-CLRM-NO41-2025-10-10",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAZETTE-CLRM-NO41-2025-10-10"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAZETTE-CLRM-NO50-2025-12-12",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAZETTE-CLRM-NO50-2025-12-12"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAZETTE-CLRM-NO22-2026-05-29",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAZETTE-CLRM-NO22-2026-05-29"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAZETTE-CLRM-NO26-2026-06-26",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAZETTE-CLRM-NO26-2026-06-26"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAZETTE-CLRM-NO34-2026-08-21",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAZETTE-CLRM-NO34-2026-08-21"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAZETTE-CLRM-NO37-2026-09-11",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAZETTE-CLRM-NO37-2026-09-11"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-NIC-MP-STATE-PROFILE-EVIDHAN-2025-07",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-EVIDHAN-SABHA-2025"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NIC-EVIDHAN-SABHA-IMPLEMENTED-WORKFLOW-2025-07"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPVIDHANSABHA-RTI-MANUAL-2022-11-16",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPVS-SECRETARIAT-RECORDS-AND-FILE-PROCESS-2022-11-16"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPVIDHANSABHA-RULES-PROCEDURE-17E-2023-02",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPVIDHANSABHA-SECRETARIAT-ORGANOGRAM-LIVE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPVS-SECRETARIAT-BRANCH-INTERFACE-2026-12-24"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-CAG-MP-PARLIAMENTARY-AFFAIRS-FUNCTIONS-AND-AUDIT-UNITS-2023-07",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-CAG-MP-PARLIAMENTARY-AFFAIRS-ESTABLISHED-1986-MANDATE"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-CAG-MP-PARLIAMENTARY-AFFAIRS-AUDITABLE-UNITS-LIST",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-CAG-MP-PA-FOUR-AUDITABLE-UNITS-2023"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-NIC-MP-STATE-PROFILE-MARCH-2025-NEVA",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NIC-MP-NEVA-IMPLEMENTATION-STATUS-AND-EVIDHAN-MOBILE-AUDIENCE-2025-03"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GEM-PORTAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-CPPP-PORTAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-NIC-MP-STATE-PROFILE-SEPT-2026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-EUTTAR-2026-09",
+        "SYSOBS-MP-CS-OFFICE-MIS-2026-09",
+        "SYSOBS-MP-ECABINET-2026-09",
+        "SYSOBS-MP-CM-DASHBOARD-2026-09"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NIC-MP-EUTTAR-IMPLEMENTED-2026-09",
+        "CLM-NIC-MP-CS-OFFICE-MIS-IMPLEMENTED-2026-09",
+        "CLM-NIC-MP-ECABINET-IMPLEMENTED-2026-01",
+        "CLM-NIC-MP-CM-DASHBOARD-WORKFLOWS-2026-09"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-SIDHI-GOVT-WEBSITES-2026-05",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SIDHI-GOVT-DIRECTORY-EUTTAR-LINK-2026-05"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-ECABINET-PUBLIC-PORTAL-2026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-ECABINET-PUBLIC-PORTAL-DESCRIPTION-2026-12"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GOVTPRESS-GAZETTE-SEARCH-PORTAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GOVTPRESS-GAZETTE-PORTAL-OBSERVED-2026-12-24"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-IGOD-MP-PRD-DEPARTMENT-DETAIL",
+      "related_entity_ids": [
+        "MP-DEPT-PANCHAYAT_RURAL"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-IGOD-MP-PRD-DETAIL-20261224"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-EMANDI-MP-PORTAL-2026-12-24",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-EMANDI-MP-ROLE-LOGIN-SURFACE-20261224"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-EMANDI-MP-SECRETARY-USER-MANUAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-EMANDI-MP-SECRETARY-MANUAL-WORKFLOWS-20261224"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-EUPARJAN-PORTAL-2026-12-24",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-EUPARJAN-MP-CURRENT-PUBLIC-PROCESS-20261224"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-FOREST-SAFARI-BOOKING-2026-12-24",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-FOREST-SAFARI-CITIZEN-BOOKING-20261224"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-EHRMS-PORTAL-2022-07-25",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-EHRMS-2022"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-EHRMS-PORTAL-HISTORICAL-2022-07-25"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-NEGD-INDIASTACK-EHRMS-MP",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NEGD-MP-EHRMS-IMPLEMENTING-AGENCY"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-NIC-MP-SPARROW-IMPLEMENTATION-2025-02-05",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-SPARROW-2025"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NIC-MP-SPARROW-10-DEPARTMENTS-2025-02-05"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-SARTHAK-ATTENDANCE-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NEGD-MP-SARTHAK-ATTENDANCE-2026-12-24"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-EHRMS-VIDEO-MANUAL-2022-07-25",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-EHRMS-ATTENDANCE-MODULE-2022-07-25"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-MANDIBOARD-UPASTHITI-2024"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-EMANDI-MANDIBOARD-UPASTHITI-MANUAL-2024-09-06"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-SEMI-POLICY-2025-MPSEDC-DOST",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPSEDC-DOST-NODAL-AGENCY-2025"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPSEDC-MAPIT-ASSETS-TRANSFER-2021-02-08",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [],
+      "link_basis": [],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DEPARTMENT-ENQUIRY-ABOUT-2024",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-DEPARTMENT-ENQUIRY-2024"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DEPARTMENT-ENQUIRY-SYSTEM-WORKFLOW-2026-12-24"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-DEPARTMENT-ENQUIRY-DEPT-ADMIN-ROLES-2026-12-24",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DEPARTMENT-ENQUIRY-ADMIN-ROLE-DESIGN-2026-12-24"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-SOCIAL-JUSTICE-EHRMS-LETTER-2026-02-03",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-SOCIAL-JUSTICE-EHRMS-ADOPTION-2026-02-03"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-SARTHAK-MOBILE-MANUAL-HISTORICAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SARTHAK-LEGACY-MAPIT-USER-MANUAL-2026-12-24"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPHC-MAPIT-DISSOLUTION-ORDER-2021-12-04",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPHC-MAPIT-ACTIVITIES-CONTRACTS-TRANSFER-2021-02-08"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-CCA-RULES-AMENDMENT-GAZETTE-62-2026-03-09",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-CCA-RULE14-7-VC-2026-03-09",
+        "CLM-MP-CCA-RULE30-SERVICE-2026-03-09",
+        "CLM-MP-CCA-RULE30A-DEPARTMENT-PORTAL-MANDATE-2026-03-09"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAD-CCA-RULES-FORWARDING-CIRCULAR-2026-03-16",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-CCA-CIRCULAR-METADATA-2026-03-16"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DE-ONBOARDING-MANUAL-2024-05-17",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DE-ONBOARDING-MANUAL-ROLE-TOPOLOGY-2024-05-17"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DE-NODAL-ROSTER-2026-12-24",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DE-NODAL-ROSTER-SNAPSHOT-2026-12-24"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAD-EHRMS-ORDER-2080-METADATA-2024-11-21",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-EHRMS-ORDER-2080-METADATA-2024-11-21"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-SRSGOVT-MP-GAD-CCA-INDEX-2026-03-16",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SRSGOVT-MP-GAD-CCA-INDEX-METADATA-2026-03-16",
+        "CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAD-DE-PORTAL-TECH-ASSISTANCE-2024-04-30",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-DE-PORTAL-PENDING-CASES-ONLINE-2024-04-30"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-2024-04-26",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-DE-TIMEBOUND-PORTAL-CIRCULAR-METADATA-2024-04-26"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-2023-07-14",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SRSGOVT-MP-GAD-CCA-INDEX-METADATA-2026-03-16",
+        "CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DISTRICT-PANDHURNA-ABOUT-DISTRICT",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DISTRICT-PANDHURNA-DIVISION-MEMBERSHIP-2026-12-25"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-DISTRICT-MAIHAR-ABOUT-DISTRICT",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DISTRICT-MAIHAR-DIVISION-MEMBERSHIP-2026-12-25"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-RULE4-PORTFOLIO-ASSIGNMENT-2023-12-30-396",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-RULE4-PORTFOLIO-ORDER-2023-12-30-396-METADATA"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-FOREST-HISTORICAL-2014-08-25-378",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-FOREST-BIODIVERSITY-MERGER-2014-09-04-METADATA"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2014-08-25-378-ISSUE-INDEX",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAD-GAZETTE-378-2014-08-25-ISSUE-METADATA"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GOVTPRESS-RULES-ARCHIVE-OBSERVED-2026-12-25"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309",
+      "related_entity_ids": [
+        "MP-DEPT-FOREST",
+        "MP-DEPT-PANCHAYAT_RURAL",
+        "MP-BODY-STATE-BIODIVERSITY-BOARD"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPFOREST-MPSBB-BABSC-PUBLICATION-2021",
+      "related_entity_ids": [
+        "MP-BODY-STATE-BIODIVERSITY-BOARD",
+        "MP-DEPT-FOREST"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPSBB-STATUTORY-AUTONOMOUS-BODY-FOREST-2021"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPFOREST-MPSBB-BIODIVERSITY-PARK-RFP-2024",
+      "related_entity_ids": [
+        "MP-BODY-STATE-BIODIVERSITY-BOARD",
+        "MP-DEPT-FOREST"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-RFP"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-NBA-MP-BIOLOGICAL-DIVERSITY-RULES-2004",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-BIOLOGICAL-DIVERSITY-RULES-2004-NOTIFICATION-2004-12-17"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-NBA-ANNUAL-REPORT-2005-06-MP-SBB-ESTABLISHMENT-TABLE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NBA-AR-2005-06-MP-SBB-ESTABLISHMENT-REFERENCE-2004-12-17"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPFOREST-MPSBB-QUIZ-BOOK-2019",
+      "related_entity_ids": [
+        "MP-BODY-STATE-BIODIVERSITY-BOARD"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-NBA-ANNUAL-REPORT-2008-09-MP-SBB",
+      "related_entity_ids": [
+        "MP-BODY-STATE-BIODIVERSITY-BOARD"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-NBA-ANNUAL-REPORT-2004-05-MP-SBB",
+      "related_entity_ids": [
+        "MP-BODY-STATE-BIODIVERSITY-BOARD"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NBA-AR-2004-05-MP-SBB-CHAIRMAN-NOT-YET-NOTIFIED-RULES-REFERENCE"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPFOREST-MPSBB-CORRIGENDUM-1-2024-10-25",
+      "related_entity_ids": [
+        "MP-BODY-STATE-BIODIVERSITY-BOARD"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-NBA-MP-SBB-PROFILE-PAGE",
+      "related_entity_ids": [
+        "MP-BODY-STATE-BIODIVERSITY-BOARD"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-FINANCE-DOPPFI-ABOUT-US",
+      "related_entity_ids": [
+        "MP-HOD-FINANCE-DTA",
+        "MP-HOD-FINANCE-DFMIS",
+        "MP-HOD-FINANCE-DIF",
+        "MP-HOD-FINANCE-LFA",
+        "MP-HOD-FINANCE-DOPPFI"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match",
+        "claim_entity_reference"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
+      "related_entity_ids": [
+        "MP-PSU-POWER-MANAGEMENT",
+        "MP-PSU-POWER-GENERATION",
+        "MP-PSU-POWER-TRANSMISSION",
+        "MP-PSU-DISCOM-EAST",
+        "MP-PSU-DISCOM-CENTRAL",
+        "MP-PSU-DISCOM-WEST",
+        "MP-PSU-URJA-VIKAS",
+        "MP-OFFICE-CHIEF-ELECTRICAL-INSPECTOR",
+        "MP-OFFICE-ELECTRICITY-INSPECTORATE",
+        "MP-REGULATOR-ELECTRICITY",
+        "MP-ENTITY-STATE-LOAD-DESPATCH-CENTRE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-ENERGY-PORTAL-UTILITY-LINKS-2026-12-25"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-CAG-MP-DISCOM-ADMIN-CONTROL-2024",
+      "related_entity_ids": [
+        "MP-PSU-POWER-MANAGEMENT",
+        "MP-PSU-DISCOM-EAST",
+        "MP-PSU-DISCOM-CENTRAL",
+        "MP-PSU-DISCOM-WEST"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-CAG-MP-DISCOM-ADMIN-CONTROL-2024"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-CAG-MP-SPSE-POWER-COMPANIES-2025",
+      "related_entity_ids": [
+        "MP-PSU-POWER-MANAGEMENT",
+        "MP-PSU-POWER-GENERATION",
+        "MP-PSU-POWER-TRANSMISSION",
+        "MP-PSU-DISCOM-EAST",
+        "MP-PSU-DISCOM-CENTRAL",
+        "MP-PSU-DISCOM-WEST",
+        "MP-PSU-URJA-VIKAS",
+        "MP-OFFICE-CHIEF-ELECTRICAL-INSPECTOR",
+        "MP-OFFICE-ELECTRICITY-INSPECTORATE",
+        "MP-REGULATOR-ELECTRICITY",
+        "MP-ENTITY-STATE-LOAD-DESPATCH-CENTRE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-CAG-MP-POWER-COMPANIES-SPSE-2025"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-ENERGY-ESD-PORTAL",
+      "related_entity_ids": [
+        "MP-OFFICE-ELECTRICITY-INSPECTORATE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-CEI-INSPECTORATE-LEGAL-BASIS-2026"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPERC-FORMATION",
+      "related_entity_ids": [
+        "MP-REGULATOR-ELECTRICITY"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPERC-FORMATION-1998-2003"
+      ],
+      "link_basis": [
+        "explicit_entity_source_ids",
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-MPMKVVCL-ERP-INITIATIVES",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-MPMKVVCL-ORACLE-ERP-2010"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-MPMKVVCL-ERP-MODULES-2010"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-MPMKVVCL-INTERNAL-APPS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-MPMKVVCL-INTERNAL-APP-CATALOGUE-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-MPMKVVCL-INTERNAL-APP-CATALOGUE-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-SLDC-PORTAL-SCHEDULING-COMMERCIAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-SLDC-SCHEDULING-COMMERCIAL-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-SLDC-PORTAL-CAPABILITIES-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-SLDC-OPERATING-PROCEDURE-2024",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-SLDC-SCHEDULING-PROCESS-2024",
+        "CLM-MP-SLDC-ABT-AMR-ENERGY-ACCOUNTING-2024"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPERC-EFILING-PORTAL-2024",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MPERC-EFILING-2024"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPERC-EFILING-LAUNCH-AND-PHYSICAL-TRANSITION-2024"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-MPEB-CONSUMER-PORTAL",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MP-DISCOM-CONSUMER-PORTAL-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-DISCOM-CONSUMER-PORTAL-CAPABILITIES-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPTENDERS-MPPKVVCL-EAST-ERP-TS1759",
+      "related_entity_ids": [
+        "MP-PSU-DISCOM-EAST"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_PKVVC_539545_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPKVVCL-EAST-ERP-TS1759-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-IT-TS1934",
+      "related_entity_ids": [
+        "MP-PSU-DISCOM-WEST"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_MPPKV_476990_2"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPKVVCL-WEST-IT-TS1934-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-ORACLE-ATS-TS1978",
+      "related_entity_ids": [
+        "MP-PSU-DISCOM-WEST"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_MPPKV_511095_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPKVVCL-WEST-ORACLE-ATS-TS1978-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-DC-WAN-TS1976",
+      "related_entity_ids": [
+        "MP-PSU-DISCOM-WEST"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_MPPKV_510518_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPKVVCL-WEST-DC-WAN-TS1976-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPTENDERS-MPMKVVCL-CENTRAL-ORACLE-ATS-2025",
+      "related_entity_ids": [
+        "MP-PSU-DISCOM-CENTRAL"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2025_MKVVC_412613_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPMKVVCL-CENTRAL-ORACLE-ATS-2025"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPTENDERS-MPPMCL-WEST-KFW-PIC-2026",
+      "related_entity_ids": [
+        "MP-PSU-POWER-MANAGEMENT"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_MPPMC_502619_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPMCL-WEST-KFW-PIC-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPMKVVCL-ERP-UTILIZATION-CIRCULAR-2018",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPMKVVCL-ERP-MODULE-ACCOUNTABILITY-2018"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPERC-DISCOM-CONSUMER-GRIEVANCE-CHANNELS-2026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPERC-DISCOM-GRIEVANCE-CHANNELS-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MP-MPPGCL-MYTP-EGENCO-2024",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MPPGCL-EGENCO-ERP-2024"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPPGCL-EGENCO-ERP-STATUS-OCT2024"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-MPPTCL-SAP-S4-TENDER-2026",
+      "related_entity_ids": [
+        "MP-PSU-POWER-TRANSMISSION"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_MPPTC_496243_1",
+        "2026_MPPTC_533652_1"
+      ],
+      "related_claim_ids": [],
+      "link_basis": [
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-MPPTCL-SCADA-OPERATOR-TENDER-2026",
+      "related_entity_ids": [
+        "MP-PSU-POWER-TRANSMISSION"
+      ],
+      "related_system_observation_ids": [
+        "SYSOBS-MPPTCL-SCADA-OFFICE-SUPPORT-2026"
+      ],
+      "related_tender_ids": [
+        "2026_MPPTC_483722_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPTCL-SCADA-OPERATORS-TENDER-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-MPPGCL-SCADA-UPGRADE-TENDER-2026",
+      "related_entity_ids": [
+        "MP-PSU-POWER-GENERATION"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_MPPGC_530872_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPGCL-SCADA-UPGRADE-TENDER-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MP-MPEGC-2024",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-GRID-CODE-ROLES-AND-HANDOFFS-2024"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPPMCL-EMPLOYEE-APPLICATION-PORTFOLIO-2026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [
+        "SYSOBS-MPPMCL-EMPLOYEE-APP-PORTFOLIO-2026",
+        "SYSOBS-MPPMCL-APP-01-2026",
+        "SYSOBS-MPPMCL-APP-02-2026",
+        "SYSOBS-MPPMCL-APP-03-2026",
+        "SYSOBS-MPPMCL-APP-04-2026",
+        "SYSOBS-MPPMCL-APP-05-2026",
+        "SYSOBS-MPPMCL-APP-06-2026",
+        "SYSOBS-MPPMCL-APP-07-2026",
+        "SYSOBS-MPPMCL-APP-08-2026",
+        "SYSOBS-MPPMCL-APP-09-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPPMCL-PUBLIC-APPLICATION-CATALOGUE-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "system_source_claim_url_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPPGCL-PROJECT-MONITORING-SYSTEM-TENDER-2026",
+      "related_entity_ids": [
+        "MP-PSU-POWER-GENERATION"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_MPPGC_838981_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPGCL-WEB-PROJECT-MONITORING-TENDER-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPPMCL-ORG-STRUCTURE-OCT2024",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPPMCL-ORG-CHART-IT-ROLE-2024"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPPTCL-SAP-S4-PREBID-CLARIFICATIONS-2026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPPTCL-SAP-S4-PREBID-SCOPE-2026"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match"
+      ],
+      "relationship_status": "unlinked"
+    },
+    {
+      "source_id": "SRC-MPPTCL-SAP-RISE-CONSULTANCY-AOC-2025",
+      "related_entity_ids": [
+        "MP-PSU-POWER-TRANSMISSION"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2025_MPPTC_398968_1"
+      ],
+      "related_claim_ids": [
+        "CLM-MPPTCL-SAP-RISE-CONSULTANCY-AOC-SECONDARY-2025"
+      ],
+      "link_basis": [
+        "exact_claim_source_url_match",
+        "tender_source_id",
+        "tender_issuer_entity_id"
+      ],
+      "relationship_status": "linked"
+    }
+  ]
+}
