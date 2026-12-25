@@ -127,8 +127,8 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         self.assertEqual(rules_source["document_date"], "2004-12-17")
         self.assertEqual(rules_claim["notification_number"], "F.1-2/2003/LVII")
         self.assertEqual(board["reported_constitution_notification_reference"], "F 1-2-2002-LVII (cited by Gazette No.309/2025; original 11 Apr 2005 notice not retrieved)")
-        self.assertEqual(annual_claim["document_identity_status"], "conflicting_secondary_official_reference_pending_original_2005_notice")
-        self.assertIsNone(board["effective_from"])
+        self.assertEqual(annual_claim["document_identity_status"], "2005_06_report_table_reference_not_accepted_as_original_board_notice")
+        self.assertEqual(board["effective_from"], "2005-04-11")
         self.assertIsNone(load("registry_reconciliation")["authoritative_master_department_count"])
 
 
