@@ -318,3 +318,14 @@ Accordingly, MPSBB `effective_from` is now recorded as `2005-04-11` with an **of
 ## 6. Accepted CI checkpoint — 25 December 2026
 
 Data/evidence commit `d3476ae55c7566e241dc67ea0e911832268cbc08`; corrected regression-test commit `3b5ef41ae6053e86f96f4cdd31ba8e821643932c`; GitHub Actions Run #430 SUCCESS. All 217 tests passed, dataset validation passed, and JavaScript syntax checks passed. Sources: 150; evidence claims: 174; entities: 70.
+
+
+## 7. Database and AI/API foundation — 25 December 2026
+
+- Provisioned dedicated Neon PostgreSQL 17 project and 15-table `govai` schema.
+- Seeded core public research records and verified SQL row counts.
+- Stored private database URL as encrypted Vercel `DATABASE_URL`.
+- Added `api/health.js`, `api/assistant.js`, Gemini adapter, citation-ID validation and AI run logging.
+- Added AI Research Assistant workspace and per-dataset loading diagnostics.
+- GitHub Actions #656 SUCCESS: 230 tests, dataset validation and JavaScript syntax checks.
+- Production remains at older SHA `98e24d06372729e316087c2676b9025683bd2d31`; API/UI updates await deployment. `AI_API_KEY` remains unconfigured; inference is not active.
