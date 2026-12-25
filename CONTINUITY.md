@@ -2220,3 +2220,11 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Public dashboard deploy target: Vercel Hobby, Git-linked to canonical GitHub repository, with static JSON data. No paid infrastructure, no TinyFish and no production Government connectivity.
 - Research priority thereafter: broad statewide entity and tender coverage, not deeper MPPTCL-only procurement chronology. Back-end data improvements continue incrementally and in parallel without blocking dashboard availability.
 - Current data truth: 56 e-Service labels; 86 mixed entity candidates; 2 office records; 31 digital-system observations; 6 statewide process observations; 12 tender records; 5 core opportunity hypotheses plus departmental/MSME/legal hypotheses; 0 confirmed opportunity records. These measures are not additive and are not complete statewide coverage.
+
+## Public MVP deployment — live — 25 December 2026
+- Production dashboard URL: https://mp-govai-opportunity-observatory.vercel.app/
+- Vercel project `mp-govai-opportunity-observatory` linked to canonical GitHub repository on `main`, Hobby team.
+- Latest UI deployment `dpl_DJunqLomzBGgDXaxtmJhk5q2TSd2` reached READY from commit `47bb32c803c5358fc44cfa1354b41bb492af6919`.
+- HTTP fetch verification: production alias returned 200; index, app.js, data.js, MPPTCL SAP scope JSON, MPPMCL application inventory JSON, Energy architecture JSON and tender JSON returned 200.
+- Vercel password protection off; SSO protection restricted to Preview deployments. Production domain is configured for public access.
+- Subsequent Git pushes to main auto-deploy. Public dashboard remains read-only and independent; no AI backend, live Government integration, automated source monitoring or endorsement.
