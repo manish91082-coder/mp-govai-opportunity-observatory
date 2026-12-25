@@ -2228,3 +2228,12 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - HTTP fetch verification: production alias returned 200; index, app.js, data.js, MPPTCL SAP scope JSON, MPPMCL application inventory JSON, Energy architecture JSON and tender JSON returned 200.
 - Vercel password protection off; SSO protection restricted to Preview deployments. Production domain is configured for public access.
 - Subsequent Git pushes to main auto-deploy. Public dashboard remains read-only and independent; no AI backend, live Government integration, automated source monitoring or endorsement.
+
+## Online resource inventory — 25 December 2026
+- Canonical inventory: `data/sources.json`; current count 182 resource records.
+- Previous 114 / 136 counts are stale checkpoints, superseded by the current 182-row file.
+- 0 sources enabled; 0 terms approved for automated monitoring; all 182 have `monitoring_mode=manual_review_only`.
+- Categories span state directories, IGOD, Gazette/legal sources, departments/HODs, corporation/board/PSU portals, existing application catalogues, manuals, audit/regulatory sources, and state/central procurement/tender sources.
+- The Evidence Centre now renders a searchable online resource directory with top category summary, publisher, source type, review date and direct link. Up to 50 matching records are shown per query.
+- Do not activate scraping or scheduled scans without per-source terms/robots/access permission. Existing source-watch workflow is manual dispatch only and conservatively skips all disabled/unapproved sources.
+- Dashboard-first execution must use this inventory as the source backbone; expand source coverage by missing entity/sector/source category, not by duplicating already registered URLs.
