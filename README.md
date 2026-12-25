@@ -560,3 +560,8 @@ Do not describe the assistant as fully live until a private provider key is supp
 ## Canonical product goal and completion criteria
 
 The authoritative integrated mission, institutional scope, operational-automation engine, all-category procurement engine, AI-first dashboard requirements, online source universe, bounded parallel ingestion design and definition of done are maintained in [Product Goal Baseline v2](docs/PRODUCT_GOAL_BASELINE_V2_2026-12-25.md). This baseline governs future scope and status claims.
+
+
+## Master execution and completion plan
+
+The authoritative step-by-step delivery plan, built/missing inventory, dependencies, parallel workstreams, acceptance tests and next execution checkpoint are in [Master Execution & Completion Plan v1](docs/MASTER_EXECUTION_AND_COMPLETION_PLAN_V1_2026-12-25.md).
