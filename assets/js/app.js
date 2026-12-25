@@ -832,6 +832,44 @@
 
 
 
+  async function loadLiveDatabaseStatus() {
+    const stateNode = $("#live-db-state");
+    const metricsNode = $("#live-db-metrics");
+    const metaNode = $("#live-db-meta");
+    const refresh = $("#live-db-refresh");
+    if (!stateNode || !metricsNode || !metaNode) return;
+    if (refresh) refresh.disabled = true;
+    stateNode.innerHTML = '<span>Production database status</span><strong>Checking…</strong>';
+    try {
+      const response = await fetch(API_BASE + "/api/health", { headers: { "Accept": "application/json" }, cache: "no-store" });
+      const result = await response.json();
+      if (!response.ok || !result.ok || !result.counts) throw new Error(result.error || "Live database unavailable");
+      const c = result.counts;
+      stateNode.innerHTML = '<span>Production database</span><strong class="status-good">Connected · HTTP 200</strong>';
+      const items = [
+        ["Institutions", c.institutions],
+        ["Relationships", c.relationships],
+        ["Sources", c.sources],
+        ["Evidence claims", c.evidence_claims],
+        ["Digital systems", c.systems],
+        ["Process observations", c.process_observations],
+        ["Tender candidates", c.tenders],
+        ["Opportunity hypotheses", c.opportunity_hypotheses]
+      ];
+      metricsNode.innerHTML = items.map(([label, value]) =>
+        '<article class="metric-card"><div class="metric-label">' + esc(label) + '</div><div class="metric-value">' + Number(value || 0).toLocaleString() + '</div><div class="metric-note">Live PostgreSQL record count</div></article>'
+      ).join("");
+      const ai = result.ai === "provider_configured" ? "Configured · inference still requires a live request test" : "Not configured · API key required";
+      metaNode.textContent = "AI: " + ai + " · Enabled source monitors: " + Number(c.enabled_sources || 0) + " · As of: " + (result.as_of || "not supplied");
+    } catch (error) {
+      stateNode.innerHTML = '<span>Production database</span><strong>Unavailable</strong>';
+      metricsNode.replaceChildren();
+      metaNode.textContent = "Live data could not be loaded: " + String(error.message || error);
+    } finally {
+      if (refresh) refresh.disabled = false;
+    }
+  }
+
   async function checkAssistantApi() {
     const status = $("#assistant-api-status");
     if (!status) return;
@@ -963,6 +1001,7 @@
     if (event.target.id === "voice-play") speakDemo();
     if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   });
+  $("#live-db-refresh")?.addEventListener("click", loadLiveDatabaseStatus);
   $("#assistant-form")?.addEventListener("submit", askAssistant);
   $("#assistant-clear")?.addEventListener("click", () => { $("#assistant-messages").replaceChildren(); });
   $("#entity-search").addEventListener("input", e => { state.query = e.target.value; renderEntities(); });
@@ -984,4 +1023,5 @@
   $("#dpr-download").addEventListener("click", downloadDprDraft);
   window.GOVAI.ready.then(render);
   checkAssistantApi();
+  loadLiveDatabaseStatus();
 })();
