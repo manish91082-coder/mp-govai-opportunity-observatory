@@ -229,7 +229,18 @@
         </div>
         <div class="table-panel table-wrap"><table><thead><tr><th>Tender / reference</th><th>Issuing department / organisation</th><th>Technology category</th><th>Latest deadline</th><th>Lifecycle</th><th>Last verified</th><th>Official source</th></tr></thead><tbody id="tender-table"></tbody></table></div>
         <div class="notice">खाली सूची का अर्थ यह नहीं कि कोई टेंडर जारी नहीं हुआ। पहले source-specific access review, discovery, official status verification और data ingestion होना आवश्यक है। किसी टेंडर का प्रकाशन unsolicited proposal के निमंत्रण का प्रमाण नहीं है।</div>
-      </section>
+      
+<article class="panel" style="margin:16px 0">
+<div class="section-head"><div><h3>Live institutional explorer · PostgreSQL</h3><p class="panel-sub">Live read-only search over canonical Neon institution records. Candidate status and unresolved legal identity remain visible.</p></div><span class="badge badge-pending">Database-backed · read only</span></div>
+<div class="toolbar" style="margin:12px 0"><input id="live-entity-search" class="input" placeholder="संस्था का नाम खोजें"><select id="live-entity-type" class="select"><option value="all">All entity types</option><option value="department">Department</option><option value="directorate">Directorate</option><option value="corporation">Corporation</option><option value="board">Board</option><option value="authority">Authority</option><option value="attached_office">Attached office</option><option value="university">University</option><option value="society">Society</option></select><button id="live-entity-refresh" class="btn" type="button">Refresh</button></div>
+<p id="live-entity-meta" class="muted">Loading live institutional records…</p><div class="table-panel table-wrap"><table><thead><tr><th>Institution</th><th>Type</th><th>Legal / parent context</th><th>Verification</th><th>Last reviewed</th></tr></thead><tbody id="live-entity-table"><tr><td colspan="5">Loading…</td></tr></tbody></table></div>
+</article>
+<article class="panel" style="margin:16px 0">
+<div class="section-head"><div><h3>Live technology tender explorer · PostgreSQL</h3><p class="panel-sub">Live read-only query of tender candidates. Classification and lifecycle verification state remain explicit.</p></div><span class="badge badge-pending">Database-backed · read only</span></div>
+<div class="toolbar" style="margin:12px 0"><input id="live-tender-search" class="input" placeholder="Tender title / reference / issuer खोजें"><select id="live-tender-status" class="select"><option value="all">All lifecycle states</option><option value="unknown">Unknown</option><option value="open">Open</option><option value="closed">Closed</option><option value="cancelled">Cancelled</option><option value="awarded">Awarded</option></select><button id="live-tender-refresh" class="btn" type="button">Refresh</button></div>
+<p id="live-tender-meta" class="muted">Loading live tender records…</p><div class="table-panel table-wrap"><table><thead><tr><th>Tender / reference</th><th>Issuer</th><th>Technology categories</th><th>Deadline</th><th>Status</th><th>Verification</th><th>Official source</th></tr></thead><tbody id="live-tender-table"><tr><td colspan="7">Loading…</td></tr></tbody></table></div>
+</article>
+</section>
       <section id="view-opportunities" class="view">
         <div class="section-head"><div><div class="eyebrow">PROCESS & AUTOMATION DISCOVERY</div><h3>Operational Back-Office Automation Explorer</h3><p>Department and entity workflow hypotheses, existing-system overlap, validation needs and human-control boundaries. Hypotheses are not confirmed gaps.</p></div></div>
         <div class="metrics" id="opportunity-summary"></div>
