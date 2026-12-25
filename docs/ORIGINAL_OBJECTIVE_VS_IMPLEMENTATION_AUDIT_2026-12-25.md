@@ -235,3 +235,12 @@ Do not call the ecosystem complete until all of the following pass:
 The existing static MVP is not worthless and should not be discarded. Its datasets, source provenance, crosswalks, schemas, research and tests are valuable groundwork. But it is only the research-data and frontend prototype layer.
 
 The project must now return to its original ambition: **a database-backed, fully AI-assisted, evidence-grounded, continuously maintained MP Government operations and technology intelligence ecosystem**, with a real AI copilot and connected agent workflows. Do not describe the current static website as that finished system.
+
+
+## 11. Execution addendum — 25 December 2026
+
+The audit's former “no database/backend” status is partially superseded by implementation. A dedicated Neon PostgreSQL 17 project (`bold-cake-45013752`, Singapore) is provisioned with 15 tables in schema `govai`. SQL-verified seed counts: 86 institutions, 49 aliases, 16 relationships, 246 sources, 216 evidence claims (211 source-linked), 31 system observations, 15 process observations, 12 tender candidates and 5 opportunity hypotheses. All sources remain disabled for unattended monitoring.
+
+Vercel has encrypted `DATABASE_URL` and config `AI_PROVIDER=gemini`, `AI_MODEL=gemini-3.5-flash-lite`. `AI_API_KEY` is not configured. API source `api/health.js` and `api/assistant.js`, Assistant UI and data-health diagnostics are committed in GitHub. The latest production deployment still points to old commit `98e24d06372729e316087c2676b9025683bd2d31`; `/api/health` on that deployment returns 404 because the API files postdate it. Thus the API and assistant are not yet live in production.
+
+Next release gate: deploy current `main`, verify production browser/API, then configure private `AI_API_KEY` and run a real Hindi/English assistant test. Gemini free-tier content may be used by Google to improve products, so this public Observatory must send public research records only. Do not send confidential Government or employee data.
