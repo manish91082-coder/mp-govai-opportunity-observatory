@@ -24,3 +24,5 @@ jobs:
         run: |
           node --check assets/js/app.js
           node --check assets/js/data.js
+          node --check api/health.js
+          node --check api/assistant.js
