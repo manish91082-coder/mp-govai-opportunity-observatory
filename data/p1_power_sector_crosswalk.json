@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-25",
+  "title": "MP power-sector institutional and technology procurement crosswalk",
+  "method": "Use MPERC official utility directory as a shared roster; match five IGOD P1 display names to canonical entity records by documented full-name/abbreviation variants, preserving source membership IDs and exact canonical issuer IDs. Tender linkage uses the already populated issuing_entity_id; no tender issuer is inferred from tender title. Paschim Kshetra DISCOM is on MPERC roster and has three tender records but no matching P1 IGOD membership in the current 67-row queue.",
+  "source_ids": [
+    "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026"
+  ],
+  "claim_ids": [
+    "CLM-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026"
+  ],
+  "summary": {
+    "mperc_roster_utilities": 7,
+    "igod_p1_membership_links": 5,
+    "additional_roster_entities_without_p1_membership": 1,
+    "canonical_entities_in_tender_data": 6,
+    "tender_records": 12,
+    "tender_records_linked_to_p1_memberships": 9,
+    "system_observations_linked": 15
+  },
+  "igod_membership_mappings": [
+    {
+      "membership": "IGOD-MP-BOARDS-009",
+      "entity": "MP-PSU-POWER-MANAGEMENT",
+      "canonical": "Madhya Pradesh Power Management Company Limited",
+      "igod": "M.P. Power Management Company Limited",
+      "tenderIds": [
+        "2026_MPPMC_502619_1"
+      ],
+      "match_type": "official_name_variant_supported_by_MPERC_roster",
+      "verification_status": "directory_name_crosswalk_reviewed; legal_parentage_not_verified"
+    },
+    {
+      "membership": "IGOD-MP-PSUS-005",
+      "entity": "MP-PSU-POWER-TRANSMISSION",
+      "canonical": "Madhya Pradesh Power Transmission Company Limited",
+      "igod": "Madhya Pradesh Power Transmission Company Ltd. (MPPTCL)",
+      "tenderIds": [
+        "2026_MPPTC_496243_1",
+        "2026_MPPTC_533652_1",
+        "2026_MPPTC_483722_1",
+        "2025_MPPTC_398968_1"
+      ],
+      "match_type": "official_name_variant_supported_by_MPERC_roster",
+      "verification_status": "directory_name_crosswalk_reviewed; legal_parentage_not_verified"
+    },
+    {
+      "membership": "IGOD-MP-PSUS-002",
+      "entity": "MP-PSU-POWER-GENERATION",
+      "canonical": "Madhya Pradesh Power Generating Company Limited",
+      "igod": "M.P Power Generating Company Limited (MPPGCL)",
+      "tenderIds": [
+        "2026_MPPGC_530872_1",
+        "2026_MPPGC_838981_1"
+      ],
+      "match_type": "official_name_variant_supported_by_MPERC_roster",
+      "verification_status": "directory_name_crosswalk_reviewed; legal_parentage_not_verified"
+    },
+    {
+      "membership": "IGOD-MP-PSUS-004",
+      "entity": "MP-PSU-DISCOM-EAST",
+      "canonical": "Madhya Pradesh Poorv Kshetra Vidyut Vitaran Company Limited",
+      "igod": "Madhya Pradesh Poorv Kshetra Vidyut Vitran Company Limited (MPPKVVCL)",
+      "tenderIds": [
+        "2026_PKVVC_539545_1"
+      ],
+      "match_type": "official_name_variant_supported_by_MPERC_roster",
+      "verification_status": "directory_name_crosswalk_reviewed; legal_parentage_not_verified"
+    },
+    {
+      "membership": "IGOD-MP-BOARDS-011",
+      "entity": "MP-PSU-DISCOM-CENTRAL",
+      "canonical": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited",
+      "igod": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Co. Ltd.",
+      "tenderIds": [
+        "2025_MKVVC_412613_1"
+      ],
+      "match_type": "official_name_variant_supported_by_MPERC_roster",
+      "verification_status": "directory_name_crosswalk_reviewed; legal_parentage_not_verified"
+    }
+  ],
+  "additional_roster_entities": [
+    {
+      "entity": "MP-PSU-DISCOM-WEST",
+      "canonical": "Madhya Pradesh Paschim Kshetra Vidyut Vitaran Company Limited",
+      "igod_membership_present": false,
+      "tenderIds": [
+        "2026_MPPKV_476990_2",
+        "2026_MPPKV_511095_1",
+        "2026_MPPKV_510518_1"
+      ],
+      "source_id": "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026",
+      "match_type": "MPERC_roster_only",
+      "verification_status": "official_roster_listing; separate P1 queue coverage required"
+    },
+    {
+      "entity": "MP-PSU-URJA-VIKAS-NIGAM",
+      "canonical": "Madhya Pradesh Urja Vikas Nigam Limited",
+      "igod_membership_present": true,
+      "tenderIds": [],
+      "source_id": "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026",
+      "match_type": "MPERC_roster_only",
+      "verification_status": "official_roster_listing; separate P1 queue coverage required"
+    }
+  ],
+  "guardrails": [
+    "MPERC roster is not an incorporation or ownership instrument.",
+    "IGOD listing is not legal parentage proof.",
+    "Tender lifecycle and award remain as recorded in each tender row; this crosswalk does not promote them to verified awards.",
+    "No system owner/operational deployment inferred."
+  ]
+}
