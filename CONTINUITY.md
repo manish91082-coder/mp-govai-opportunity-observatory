@@ -2265,3 +2265,12 @@ Added `data/entity_coverage.json` for 86 canonical entity records, joined by exa
 - 54 entity records have department Schedule crosswalk links. The Schedule crosswalk still does not certify the complete current department master.
 - IGOD queue: 15 profile IDs resolved from category links, 41 not located, only 1 profile directly reviewed. A resolved profile ID is not a reviewed profile or legal parentage finding.
 The Government Entities page now shows a statewide evidence-coverage matrix and summary. All coverage is a research snapshot; missing links are not evidence of non-existence.
+
+
+## IGOD directory membership → entity identity reconciliation — 25 December 2026
+Added `data/igod_membership_entity_crosswalk.json` for all 136 raw IGOD directory memberships. Matching is limited to case/punctuation/whitespace-normalized exact equality against `entities.json` names and aliases; the existing IGOD child-relationship reconciliation IDs are attached as a separate dimension.
+- 2 unique exact-name candidates: Principal Revenue Commissioner and Chief Engineer (E/S) / Chief Electrical Inspector. Both remain review-pending and are not auto-linked as legal identities.
+- 0 ambiguous exact matches; 134 memberships have no exact match to the current 86-record entity registry.
+- 75 memberships appear in the existing child-directory relationship reconciliation. That directory placement does not establish legal parentage or ownership.
+- No entities were auto-created; no parent links or legal forms were inferred from IGOD categories.
+The Government Entities page now exposes match status beside each raw membership and displays the category-level reconciliation summary. The earlier UI badge of 135 was a stale display label and has been corrected to 136.
