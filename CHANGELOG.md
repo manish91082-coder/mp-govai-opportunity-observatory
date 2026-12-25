@@ -1,3 +1,10 @@
+## 4.45 — 25 December 2026
+- Run #529 SUCCESS: 230 tests passed; dataset validation and JavaScript syntax passed.
+- Added predecessor MPPTCL SAP consultancy procurement as a separate V2 evidence record, distinct from 2026 SI procurement.
+- Award/vendor/value remain secondary-reported until official AOC and signed agreement are retrieved.
+- Added cross-procurement duplicate-work guardrail; no deliverables accepted or migration completion inferred.
+
+
 ## 4.44 — 25 December 2026
 - Added predecessor MPPTCL SAP upgrade consultancy tender 2025_MPPTC_398968_1 / TR-IT/01/2025 as a separate procurement record.
 - Secondary tender-result page reports BOSONTECH IT SERVICES PRIVATE LIMITED L1/Accepted-AOC at ₹59.90 lakh on 24-Jun-2025; official AOC and signed agreement remain unverified (V2).
