@@ -984,3 +984,16 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - GitHub Actions Run #430: SUCCESS on the corrected head; 217 tests passed, dataset validation and JavaScript syntax passed.
 - Board `MP-BODY-STATE-BIODIVERSITY-BOARD.effective_from=2005-04-11` is officially reported by NBA Annual Report 2008–09 p44, MP Forest-hosted MPSBB 2019 publication p33, MPSBB RFP 2024 p5 and Gazette No.309/2025's cited original notification/date.
 - Original 11 Apr 2005 Gazette PDF and operative clause remain unretrieved. Board-to-Forest relationship `effective_from` remains null. Forest/Panchayat Business (Allocation) Schedule status remains unresolved.
+
+
+## MPSBB office address graph increment — 25 Dec 2026
+
+- Added Board-issued correspondence office candidate `MP-OFFICE-STATE-BIODIVERSITY-BOARD-CORRESPONDENCE`, linked to MPSBB Board entity and Forest Department.
+- MPSBB Corrigendum No.1, No./MPSBB/RFP/2024/3221, 25 Oct 2024, reports address: Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011.
+- NBA Madhya Pradesh Board profile separately labels E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003 as “Secretary Address”; no visible page update date. Preserve as unresolved alternate directory observation.
+- No separate second physical office, relocation, closure or exclusivity inferred. Office effective_from null.
+- Added office identity observation with formal_office_establishment=false and immediate_effect=null.
+- No named officers, phone numbers or personal contact data stored.
+- Counts: sources 152; claims 176; entities 70; relationships 4; offices 2; office identity timeline 15.
+- Data commit d6b34214; corrected test head 5a5e3a7e; Run #435 SUCCESS with 219 tests.
+- Next: attempt further current MPSBB Board-issued confirmation of the address discrepancy; then expand office/HOD/directorate graph by department clusters. Keep unverified address/relocation facts unresolved.

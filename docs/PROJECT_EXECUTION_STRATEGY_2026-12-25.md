@@ -458,3 +458,27 @@ Retrieve the original Gazette Extraordinary of 11 Apr 2005, notification `F 1-2-
 - NBA AR 2004–05 p31 says Chairman not yet notified and uses the 17 Dec 2004 F.1-2/2003/LVII reference for the 2004 Rules. NBA AR 2005–06 p45 table entry retained as anomaly. NBA AR 2008–09 p32 table is explicitly SBB Rules; p44 separately says Board constituted w.e.f. 11 Apr 2005.
 - Data commit d3476ae5, test correction 3b5ef41a, Run #430 SUCCESS; 217 tests and dataset validation / JS syntax pass.
 - Original 2005 Gazette PDF/operative clause still pending. Board–Forest relationship effective date remains null; Forest/Panchayat Allocation Schedule crosswalks remain unresolved.
+
+
+---
+
+## 16. MPSBB correspondence-office address evidence and office graph increment — 25 December 2026
+
+The canonical office registry had one row. A Board-issued corrigendum and NBA's official Board directory now provide an additional office-address evidence case.
+
+### Address observations
+1. MPSBB Corrigendum No.1, No./MPSBB/RFP/2024/3221 dated 25 Oct 2024, shows the Board letterhead correspondence address at Makhan Lal Chaturvedi University, Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011.
+2. NBA's Madhya Pradesh profile separately labels E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003 as the “Secretary Address”. Its displayed page has no visible update date.
+
+### Data treatment
+- One office candidate was added for the Board-issued Vikas Bhawan correspondence address.
+- The NBA Wan Bhawan record remains an alternate directory address observation; not added as a second office.
+- The office record is linked to MPSBB Board with Forest as parent department.
+- A date-stamped office identity observation records the 25 Oct 2024 letterhead address. It explicitly does not establish office formation or relocation.
+- No named officials or personal contact details have been stored.
+
+### Acceptance and limits
+Sources 152; claims 176; entities 70; relationships 4; offices 2; office timeline events 15. Run #435 SUCCESS: 219 tests, dataset validation and JS syntax passed. The address conflict remains unresolved; office effective_from remains null. The Board's 2005 effective date remains officially reported; original constitution notice pending.
+
+### Next
+Use a further current MPSBB Board-issued order/publication to resolve whether Vikas Bhawan is the current sole correspondence office and whether Wan Bhawan is a separate/older Secretariat location. If no current explicit source exists, retain both as observations. Continue office/HOD/directorate coverage across other high-priority department clusters rather than over-processing this one Board.

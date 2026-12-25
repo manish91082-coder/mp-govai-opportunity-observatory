@@ -225,3 +225,17 @@ The original 11 Apr 2005 Gazette PDF and operative clause have not yet been retr
 - Data commit `d3476ae55c7566e241dc67ea0e911832268cbc08`.
 - Corrected test commit `3b5ef41ae6053e86f96f4cdd31ba8e821643932c`.
 - Run #430 SUCCESS: 217 tests, dataset validation and JavaScript syntax passed.
+
+
+## 15. MPSBB correspondence-office address candidate — 25 December 2026
+
+MPSBB Corrigendum No.1, reference `No./MPSBB/RFP/2024/3221`, dated 25 Oct 2024, displays the Board's correspondence address as:
+**Makhan Lal Chaturvedi University, Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011.**
+
+The NBA Madhya Pradesh Board profile separately labels **E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003** as “Secretary Address”. The profile rendering has no visible last-updated date.
+
+The canonical dataset now contains one office candidate `MP-OFFICE-STATE-BIODIVERSITY-BOARD-CORRESPONDENCE`, using the Board-issued Vikas Bhawan correspondence address. The NBA Wan Bhawan address is retained as a separate directory-reported address observation. This is not evidence of two current physical offices, a relocation or closure, and not a Gazette Schedule-listed office. No office establishment/effective date is inferred.
+
+Timeline observation `MPSBB-TL-2024-10-25-CORRIGENDUM-CORRESPONDENCE-ADDRESS` records the 25 Oct 2024 Board-letterhead snapshot with `formal_office_establishment=false` and `immediate_effect=null`.
+
+Sources 152; claims 176; offices 2; office identity timeline 15. Run #435 SUCCESS (219 tests; data validator and JavaScript syntax passed).

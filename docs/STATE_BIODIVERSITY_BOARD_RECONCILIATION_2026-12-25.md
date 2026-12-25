@@ -135,3 +135,26 @@ Accordingly, MPSBB `effective_from` is now recorded as `2005-04-11` with an **of
 ## 6. Accepted CI checkpoint — 25 December 2026
 
 Data/evidence commit `d3476ae55c7566e241dc67ea0e911832268cbc08`; corrected regression-test commit `3b5ef41ae6053e86f96f4cdd31ba8e821643932c`; GitHub Actions Run #430 SUCCESS. All 217 tests passed, dataset validation passed, and JavaScript syntax checks passed. Sources: 150; evidence claims: 174; entities: 70.
+
+
+## 7. MPSBB correspondence address candidate and NBA directory discrepancy — 25 December 2026
+
+### Board-issued address
+MPSBB Corrigendum No.1, reference No./MPSBB/RFP/2024/3221, dated 25 Oct 2024, prints the Board's official letterhead correspondence address as **Makhan Lal Chaturvedi University, Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011**.
+
+Source: https://www.mpforest.gov.in/mpsbb/Latestnews/Corrigendum.pdf  
+Claim: `CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25`
+
+### NBA directory address
+The National Biodiversity Authority's Madhya Pradesh Board profile labels **E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003** as “Secretary Address”. No page-level update date is displayed.
+
+Source: https://www.nbaindia.nic.in/index.php/node/422?language_content_entity=en  
+Claim: `CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN`
+
+### Decision
+The canonical office registry stores one candidate correspondence-office entry at the address printed on the Board's own 25 Oct 2024 corrigendum. The NBA address is retained as an unreconciled, separate directory observation. It is not assumed to be a second physical office, a current relocation, or a predecessor address.
+
+No office establishment/effective date is asserted. The timeline event is an address observation only with `formal_office_establishment=false` and `immediate_effect=null`. No named officer or personal contact details have been stored.
+
+### Counts and validation
+Sources 152; claims 176; entities 70; institutional relationships 4; offices 2; office timeline observations 15. Run #435 SUCCESS; 219 tests passed plus data validation and JavaScript syntax.

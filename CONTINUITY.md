@@ -1916,3 +1916,32 @@ Continue retrieving original Gazette Extraordinary dated 11 Apr 2005, notificati
 - GitHub Actions Run #430: SUCCESS on the corrected head; 217 tests passed, dataset validation and JavaScript syntax passed.
 - Board `MP-BODY-STATE-BIODIVERSITY-BOARD.effective_from=2005-04-11` is officially reported by NBA Annual Report 2008–09 p44, MP Forest-hosted MPSBB 2019 publication p33, MPSBB RFP 2024 p5 and Gazette No.309/2025's cited original notification/date.
 - Original 11 Apr 2005 Gazette PDF and operative clause remain unretrieved. Board-to-Forest relationship `effective_from` remains null. Forest/Panchayat Business (Allocation) Schedule status remains unresolved.
+
+
+## MPSBB office address candidate and directory discrepancy — 25 December 2026
+
+### New address evidence
+- MPSBB Board Corrigendum No.1, Ref. No./MPSBB/RFP/2024/3221, dated 25 Oct 2024, prints the Board letterhead correspondence address as **Makhan Lal Chaturvedi University, Fourth Floor, B-38, Vikas Bhawan, Zone-1, M.P. Nagar, Bhopal-462011**.
+  - Source: `SRC-MPFOREST-MPSBB-CORRIGENDUM-1-2024-10-25`
+  - Claim: `CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25`
+- NBA's official Madhya Pradesh Board profile labels **E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003** as the “Secretary Address”. The profile has no visible page-level last-updated date in the inspected rendering.
+  - Source: `SRC-NBA-MP-SBB-PROFILE-PAGE`
+  - Claim: `CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN`
+
+### Canonical treatment
+- Added one office candidate `MP-OFFICE-STATE-BIODIVERSITY-BOARD-CORRESPONDENCE` under Board entity `MP-BODY-STATE-BIODIVERSITY-BOARD`, parent department Forest.
+- Office location is the Board-issued 25 Oct 2024 correspondence address (Vikas Bhawan).
+- NBA Wan Bhawan Secretary Address is retained as a separate directory-reported address observation in the office record's later reference and in the source/claim registers.
+- Added timeline observation `MPSBB-TL-2024-10-25-CORRIGENDUM-CORRESPONDENCE-ADDRESS` with `formal_office_establishment=false`, `immediate_effect=null`.
+- No named officers, telephone numbers or personal contact details were stored.
+- No inference of two physical offices, relocation, closure, exclusive headquarters or formal office establishment.
+- Office `effective_from` remains null.
+
+### Updated counts and validation
+- Sources: 152; claims: 176; entities: 70; institutional relationships: 4; offices: 2; office identity timeline: 15.
+- Data commit: `d6b34214fbeee59d13f7b8e58177bbaaf5654cb4`.
+- Corrected regression test head: `5a5e3a7e2d62b14310a9b98e74fd0706fa816459`.
+- Run #435: SUCCESS; 219 tests, dataset validation and JavaScript syntax all passed.
+
+### Exact next execution point
+Resolve the two MPSBB address observations through another current Board-issued source or formal office order if publicly available; otherwise preserve both as unreconciled, dated observations. Then continue statewide coverage: HOD/directorate/attached-office and board/corporation/PSU graph expansion across balanced department clusters. Do not treat MPSBB's correspondence address as proof of a new legal office or Schedule-listed office.
