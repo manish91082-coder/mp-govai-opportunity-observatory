@@ -2472,3 +2472,15 @@ Do not describe the assistant as fully live until a private provider key is supp
 5. Continue the statewide dashboard coverage build only after the sync and AI gates are measurable; keep the seven dashboard workspaces, statewide institutions, internal process automation, existing-system upgrade and technology tenders as the product's core.
 
 Do not delete aliases, modify production Government records, enable source monitoring, or claim AI inference is active without explicit evidence and appropriate review.
+
+
+## Evidence provenance repair — 25 December 2026, five source links restored
+
+- Compared every evidence claim's `source_url` with the 246-row `data/sources.json` registry and found five claims with no exact source-registry record.
+- Added five provenance records to `data/sources.json` with stable IDs and exact URLs: `SRC-MP-CLRM-OFFICE-ORDER-299-2025`, `SRC-MP-VIDHANSABHA-RULES-17TH-2023`, `SRC-NIC-MP-STATE-PROFILE-EMANDI-HR-2026`, `SRC-CPCT-MPSEDC-MAPIT-TRANSFER-ORDER-2021`, `SRC-MPTENDERS-MPPTCL-SAP-S4-2026`.
+- Inserted the same five source records into Neon and linked the corresponding five claims in a single SQL transaction. Post-transaction SQL verification: 251 sources; 216 claims; 216 linked claims; 0 unlinked claims; 0 enabled unattended source monitors.
+- GitHub commit for source registry repair: `5847585bd1c1dfe9f19ba4dc4ba566484a69dddf`; Actions #680 SUCCESS on this exact SHA.
+- This is a provenance repair, not a new verification of the five underlying claims. Each claim's original verification_status and scope limitations remain unchanged; sources remain manual-review-only and disabled.
+- Outstanding separate data-quality issue: 16 duplicate alias pairs (49 rows vs 33 distinct pairs). No rows were deleted. A reviewed deduplication migration remains pending.
+
+Next: prepare an auditable alias reconciliation report and controlled migration; then validate the one-shot GitHub Actions JSON-to-Neon sync. The sync workflow has not yet been run, and the live AI model key remains pending.
