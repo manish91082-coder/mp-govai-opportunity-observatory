@@ -12,11 +12,11 @@
     voice: "डेमो सुनें", voiceStop: "रोकें", transcript: "डेमो ट्रांसक्रिप्ट", lastRun: "अंतिम स्रोत जाँच",
     evidenceGrade: "साक्ष्य स्तर", source: "स्रोत", status: "स्थिति", name: "नाम", type: "प्रकार",
     title: "शीर्षक", department: "विभाग", date: "तिथि", details: "विवरण", all: "सभी",
-    proposalNote: "यह structured, source-linked draft builder है। इसमें चुनी गई research hypothesis साफ तौर पर unverified रहेगी; dashboard में अभी कोई AI provider/backend जुड़ा नहीं है।",
+    proposalNote: "यह structured, source-linked draft builder है। इसमें चुनी गई research hypothesis साफ तौर पर unverified रहेगी; AI backend जुड़ चुका है; model provider की private API key configuration अभी बाकी है।",
     scope: "वर्तमान दायरा: विभागों के आंतरिक प्रशासनिक और कर्मचारी कार्यप्रवाह। नागरिक सेवाएँ शामिल नहीं हैं।"
   };
   const en = {
-    overview: "Executive overview", entities: "Government entities", tenders: "Tender intelligence",
+    overview: "Executive overview", assistant: "AI Research Assistant", entities: "Government entities", tenders: "Tender intelligence",
     opportunities: "Automation opportunities", evidence: "Evidence centre", studio: "Concept Note / Mini-DPR",
     verified: "Verified records", entitiesCount: "Directory entries", tendersCount: "Tender records",
     opportunitiesCount: "Opportunity records", profileCoverage: "Profile coverage", recent: "Recent activity",
@@ -25,7 +25,7 @@
     voice: "Play demo narration", voiceStop: "Stop", transcript: "Demo transcript", lastRun: "Last source check",
     evidenceGrade: "Evidence grade", source: "Source", status: "Status", name: "Name", type: "Type",
     title: "Title", department: "Department", date: "Date", details: "Details", all: "All",
-    proposalNote: "This is a structured, source-linked draft builder. Selected research hypotheses remain explicitly unverified; no AI provider/backend is connected to the dashboard yet.",
+    proposalNote: "This is a structured, source-linked draft builder. Selected research hypotheses remain explicitly unverified; the database-backed assistant API is implemented; model-provider key configuration is still pending.",
     scope: "Current scope: internal administrative and employee workflows. Citizen services are excluded."
   };
   const t = (key) => (state.lang === "hi" ? hi : en)[key] || key;
