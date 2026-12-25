@@ -3,15 +3,15 @@
   "generated_at": "2026-12-25",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "source_count": 238,
+    "source_count": 245,
     "linked_to_entity_system_or_tender": 45,
     "evidence_claim_only": 125,
     "no_explicit_relationship": 12,
     "unique_entities_linked": 61,
     "system_observations_linked": 29,
     "tenders_linked": 12,
-    "evidence_claim_links": 207,
-    "membership_linked_sources": 56
+    "evidence_claim_links": 214,
+    "membership_linked_sources": 63
   },
   "records": [
     {
@@ -3634,6 +3634,121 @@
       "related_igod_membership_ids": [
         "IGOD-MP-COMMISSIONS-007"
       ]
+    },
+    {
+      "source_id": "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPFOREST-MPSFRI-INSTITUTION-LINKS"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-BOARDS-006",
+        "IGOD-MP-BOARDS-013",
+        "IGOD-MP-BOARDS-016",
+        "IGOD-MP-BOARDS-017"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping"
+      ],
+      "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-MPFOREST-MPSBB-PROFILE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPFOREST-MPSBB-PROFILE"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-BOARDS-016"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping"
+      ],
+      "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-MPFOREST-MFP-FEDERATION-PROFILE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPFOREST-MFP-FEDERATION-PROFILE"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-BOARDS-017"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping"
+      ],
+      "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-TRIFED-MP-MFP-MEMBER-FEDERATION",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-TRIFED-MP-MFP-MEMBER-FEDERATION"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-BOARDS-017"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping"
+      ],
+      "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-MPUVNL-OFFICIAL-RFP-2024",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MPUVNL-OFFICIAL-RFP-2024"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-BOARDS-022"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping"
+      ],
+      "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-SEBI-MPSE-EXIT-ORDER-2015",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SEBI-MPSE-EXIT-ORDER-2015"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-BOARDS-020"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping"
+      ],
+      "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-MP-BACKWARD-CLASSES-ACT-MIRROR",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-MP-BACKWARD-CLASSES-ACT-MIRROR"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-COMMISSIONS-005"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping"
+      ],
+      "relationship_status": "membership_linked"
     }
   ]
 }
