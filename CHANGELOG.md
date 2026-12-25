@@ -1,3 +1,7 @@
+## 4.53 — 25 December 2026
+- Added P1/P2/P3 research triage to all 136 IGOD membership crosswalk records.
+- Exposed the 67-record P1 institutional identity review queue in the dashboard.
+
 ## 4.52 — 25 December 2026
 - Added exact-name IGOD membership-to-entity crosswalk for all 136 raw directory memberships.
 - Exposed identity reconciliation status and category summary in the Government Entities dashboard.
