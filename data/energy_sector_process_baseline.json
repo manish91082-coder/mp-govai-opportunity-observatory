@@ -132,6 +132,7 @@
       "Business module owners not published"
     ],
     "documented_steps": [
+      "Predecessor consultancy procurement 2025_MPPTC_398968_1 / TR-IT/01/2025 for SAP ECC to S/4HANA with RISE upgrade was published in Jan 2025; a secondary tender-results page reports BOSONTECH IT SERVICES PRIVATE LIMITED as L1/Accepted-AOC at ₹59.90 lakh on 24 Jun 2025. Official AOC and signed consultancy agreement remain to be independently retrieved.",
       "Existing SAP ERP ECC platform is the stated source platform; tender seeks implementation or migration to SAP S/4HANA with RISE.",
       "Official pre-bid response states existing processes and data are to be migrated; for new modules the System Integrator prepares Business Blueprint and gap assessment.",
       "RISE cloud connectivity is to be provided between MPPTCL HQ/network and the cloud platform through MPSWAN or other MPPTCL network; MPPTCL confirmed IPsec VPN through its existing firewall in the pre-bid response.",
@@ -143,7 +144,8 @@
     ],
     "evidence_claim_ids": [
       "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026",
-      "CLM-MPPTCL-SAP-S4-PREBID-SCOPE-2026"
+      "CLM-MPPTCL-SAP-S4-PREBID-SCOPE-2026",
+      "CLM-MPPTCL-SAP-RISE-CONSULTANCY-AOC-SECONDARY-2025"
     ],
     "process_volume": "unknown",
     "current_production_status": "tender_observed_migration_status_not_verified",
@@ -151,7 +153,7 @@
     "integration_status": "not_verified",
     "process_gap_status": "not_assessed",
     "approved_for_automation": false,
-    "notes": "Procurement-scope baseline is richer than a generic ERP migration label. Use it to prevent duplicate ERP/analytics/contract-management recommendations. All current process volumes, controls, owners, gaps and production status remain unverified; no automation approval."
+    "notes": "Procurement-scope baseline is richer than a generic ERP migration label. Use it to prevent duplicate ERP/analytics/contract-management recommendations. All current process volumes, controls, owners, gaps and production status remain unverified; no automation approval. A 2025 consultancy procurement is now identified as a predecessor workstream. Keep this distinct from 2026 System Integrator implementation/migration procurement; consultant appointment does not prove migration implementation or completion."
   },
   {
     "process_id": "MP-SLDC-PROC-ABT-AMR-SEA-DSM-002",
