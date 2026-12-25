@@ -1,3 +1,10 @@
+## 4.41 — 25 December 2026
+- Run #509 SUCCESS: 228 tests passed; dataset validation and JavaScript syntax passed.
+- Accepted regression tests for tender lifecycle separation and MPPMCL nine-app public-link inventory.
+- Counts: sources 180; claims 206; digital systems 31; tenders 11; MPPMCL apps 9; Energy architecture unique system rows 16.
+- No awards, contracts, deployments, app owners or integrations inferred; all sources remain disabled/manual-review-only.
+
+
 ## 4.40 — 25 December 2026
 - Official MPPTCL SAP tender lifecycle reconciled: original 2026_MPPTC_496243_1 marked retendered; snap-bid 2026_MPPTC_533652_1 remains separate with published financial bid opening date and Corrigendum-3. No AOC/award verified.
 - Verified lifecycle metadata for MPPTCL SCADA staffing tender and MPPGCL Sarni SCADA tender; outcomes remain unknown.
