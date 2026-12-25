@@ -1562,4 +1562,17 @@ class StructureTests(unittest.TestCase):
             self.assertIsNone(tenders[key]["last_verified_at"])
             self.assertEqual(tenders[key]["review"]["review_status"], "needs_more_evidence")
 
+
+    def test_statewide_energy_ecosystem_baseline_preserves_system_and_ot_boundaries(self):
+        data = load("energy_ecosystem_architecture_baseline.json")
+        self.assertEqual(len(data["scope_entities"]), 7)
+        self.assertEqual(len(data["cross_entity_handoffs"]), 7)
+        self.assertEqual(len(data["procurement_candidates"]), 5)
+        self.assertEqual(len(data["system_inventory"]), 6)
+        self.assertTrue(data["decision_controls"]["no_live_scada_ems_ot_or_grid_access"])
+        self.assertTrue(data["decision_controls"]["no_ai_in_dispatch_or_protection_controls"])
+        self.assertTrue(data["decision_controls"]["all_tender_awards_unverified"])
+        self.assertTrue(data["decision_controls"]["no_process_gap_or_savings_claimed"])
+        self.assertTrue(all(x["status"] == "unknown_pending_review" for x in data["procurement_candidates"]))
+
 if __name__=="__main__": unittest.main()
