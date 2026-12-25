@@ -1,5 +1,6 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
+  const API_BASE = "https://br-frosty-pine-brnh1o9a-govaiapi.compute.c-6.ap-southeast-1.aws.neon.tech";
   const state = { tab: "overview", lang: "hi", query: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", assistant: "AI Research Assistant", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
@@ -835,7 +836,7 @@
     const status = $("#assistant-api-status");
     if (!status) return;
     try {
-      const response = await fetch("/api/health", { headers: { "Accept": "application/json" }, cache: "no-store" });
+      const response = await fetch(API_BASE + "/health", { headers: { "Accept": "application/json" }, cache: "no-store" });
       const result = await response.json();
       if (!response.ok || !result.ok) throw new Error(result.error || "API unavailable");
       status.textContent = state.lang === "hi"
@@ -867,7 +868,7 @@
     messages.appendChild(pending);
     button.disabled = true;
     try {
-      const response = await fetch("/api/assistant", {
+      const response = await fetch(API_BASE + "/assistant", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
         body: JSON.stringify({ question })
