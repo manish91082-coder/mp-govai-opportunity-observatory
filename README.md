@@ -555,3 +555,8 @@ A fresh production deployment was explicitly created from current GitHub `main` 
 - Current main validation run #670 passed on SHA `5650a2ff3b98a168dc0d5b8aed26f9628243ad13`.
 
 Do not describe the assistant as fully live until a private provider key is supplied and a real POST request returns a citation-validated answer. The deployment viewer itself is now working; no Vercel project deletion/recreation or rollback is required.
+
+
+## Canonical product goal and completion criteria
+
+The authoritative integrated mission, institutional scope, operational-automation engine, all-category procurement engine, AI-first dashboard requirements, online source universe, bounded parallel ingestion design and definition of done are maintained in [Product Goal Baseline v2](docs/PRODUCT_GOAL_BASELINE_V2_2026-12-25.md). This baseline governs future scope and status claims.
