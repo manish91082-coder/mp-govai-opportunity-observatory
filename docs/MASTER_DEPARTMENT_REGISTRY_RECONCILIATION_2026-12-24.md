@@ -76,3 +76,16 @@ The 53 mapped selector labels point to 52 distinct Schedule-heading candidate id
 The official Government Press [Terms of Use](https://govtpress.mp.gov.in/terms-of-use) and [Hyperlink Policy](https://govtpress.mp.gov.in/hyperlink-policy) pages were inspected. Both returned only the statement that information would be shared soon and displayed a last-updated date of 15 November 2018. No operative unattended-download, public API/export or bulk-access conditions were published on those reviewed pages.
 
 This does not establish that automated access is either permitted or prohibited. It means permission is **not established**. Keep the Gazette search portal registered but disabled/manual-review-only; use individual public document links with human review and seek written clarification before any unattended retrieval.
+
+
+## 7. Legal-source chronology correction and historical Forest lead — 25 December 2026
+
+**06 October 2023 is the indexed compilation cut-off, not a proven original promulgation date.** The third-party Acts & Rules entry describes the Business (Allocation) Rules as compiled till that date. Its Google Drive preview displayed Loading / Sign in; PDF bytes were not retrieved. Do not claim the compilation is an authenticated complete current Schedule.
+
+**Separate Rule 4 ministerial charge instrument — 30 December 2023.** Gazette No.372 (04 Dec 2026) directly refers to GAD notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 Dec 2023, says it is partially modified, and expressly invokes Rule 4 for ministerial charge assignment. A third-party Gazette index lists Gazette No.396 dated 30 Dec 2023 with a ministerial assignment title. This is a probable issue-level match, not verified from the original No.396 PDF. It remains in the separate Rule 4 portfolio layer, not the Rules Schedule amendment chain.
+
+**Historical Forest lead.** A third-party index records a GAD circular dated 04 Sep 2014, reference F 1-06/2014/एक(1), titled as the merger of Bio-Diversity Department into Forest Department and Bio-Technology Department into Science & Technology, and says the Work Allocation Rules were amended through Extraordinary Gazette No.378 dated 25 Aug 2014. This is a historical lead only. It does not prove the exact 2023 consolidated Schedule heading, commencement or current legal entity status. Forest remains unresolved and its canonical entity ID remains null.
+
+**Panchayat & Rural Development remains unresolved.** No equivalent allocation-rule instrument was established in this review. e-Service and IGOD records remain directory candidates only, not proof of legal Schedule placement.
+
+Current consolidated Schedule as of 25 Dec 2026: not verified. Authoritative legal department count: null.

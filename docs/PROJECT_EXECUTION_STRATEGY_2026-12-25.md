@@ -335,3 +335,21 @@ These figures are non-additive and distinct from the 56 MP e-Service selector la
 8. Continue balanced multi-portfolio process/system research and manual-only tender intake. Keep DE-CCA bounded and parallel.
 
 No government communication, procurement, external submission, new integration, live deployment or paid scraping purchase is authorised by this roadmap.
+
+
+---
+
+## 10. Phase 1 legal chronology increment — 25 December 2026
+
+The 06 Oct 2023 indexed document is a compilation “as amended up to” that date, not a proven original promulgation date. Its Google Drive preview required sign-in/returned Loading; underlying bytes were not inspected.
+
+Gazette No.372 (04 Dec 2026) directly cites GAD notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 Dec 2023 as a Rule 4 portfolio instrument. Gazette No.396 is a probable third-party index match for this order, but original issue PDF is pending. Keep this outside Schedule amendments.
+
+A third-party GAD circular index records a 04 Sep 2014 circular F 1-06/2014/एक(1) citing Gazette No.378 dated 25 Aug 2014 for Biodiversity → Forest and Bio-Technology → Science & Technology allocation-rule changes. This is a historical Forest lead, not proof of the current 2023 Schedule heading. Its canonical crosswalk remains null/unresolved pending the original No.378 and complete current Schedule. Panchayat & Rural Development also remains unresolved.
+
+### Next sequence
+1. Retrieve and inspect the full 06 Oct 2023 Rules compilation or official Government Press equivalent.
+2. Retrieve Gazette No.378 and the 04 Sep 2014 GAD circular to validate Forest historical wording.
+3. Retrieve Gazette No.396 to confirm whether it is the GAD Rule 4 order cited by No.372.
+4. Inspect the complete Schedule for the exact Forest and Panchayat headings and reconcile all effective amendments.
+5. Keep the authoritative legal department count null until the complete current Schedule is verified.

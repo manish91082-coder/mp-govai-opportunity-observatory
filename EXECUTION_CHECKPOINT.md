@@ -907,3 +907,12 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Operational data remains research-only: 11 departmental workflow hypotheses, six statewide process observations, nine Indore process observations and five opportunity hypotheses; no validated processes or confirmed opportunities. Tender taxonomy 18; verified tender records zero. All 136+ source register entries remain disabled/manual-review-only; all 21 DE/CCA controls remain not_verified.
 - **Next execution:** Phase 1 legal/institutional registry gap closure: current full Business (Allocation) Rules Schedule and amendment chain; Forest and Panchayat unmatched schedule reconciliation; GAD Personnel unit classification; pending Animal Husbandry rename; direct IGOD profile queue retrieval; expansion of offices/HODs/subordinate bodies. Balance process/system and tender intelligence; do not let DE-CCA dominate the statewide mission.
 - No government contact, tender submission, procurement, live production integration or deployment initiated.
+
+
+## Phase 1 legal chronology increment — 25 Dec 2026
+
+- 06 Oct 2023 is a compilation cut-off label, not a proven original promulgation date; PDF bytes not retrieved.
+- Gazette No.372 (04 Dec 2026) references GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 Dec 2023 in a Rule 4 portfolio context. Gazette No.396 on that date is a probable index match; original PDF pending. Not a Schedule amendment.
+- Third-party 2014 circular index records F 1-06/2014/एक(1), citing Gazette No.378 of 25 Aug 2014 for Biodiversity → Forest and Bio-Technology → Science & Technology allocation change. Historical metadata only; Forest is not promoted to current legal Schedule match.
+- Panchayat & Rural Development remains unresolved.
+- Updated Rules register, sources, evidence claims, Forest crosswalk and tests. Current sources 140; claims 164; authoritative department count null; complete current Schedule unverified.

@@ -1784,3 +1784,15 @@ Every substantive batch must change a canonical registry or implementation artif
 
 ### No external action
 No government contact, official request, tender submission, procurement action, production integration, pilot deployment or paid scraping service was initiated. No source monitoring has been enabled.
+
+
+## Legal-source chronology and Forest crosswalk increment — 25 December 2026
+
+- **06 Oct 2023:** third-party indexed compilation cut-off (“compiled till 06 Oct 2023”), not proven original promulgation date. Google Drive preview displayed Loading / Sign in; PDF bytes were not retrieved.
+- **30 Dec 2023:** Gazette No.372 (04 Dec 2026) directly cites GAD notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 Dec 2023 in a Rule 4 ministerial charge context. Third-party index lists Gazette No.396 on the same date with a ministerial assignment title. Probable match only; original No.396 PDF pending. Recorded in related_but_distinct_orders, not identified_amendments.
+- **Forest historical lead:** third-party GAD circular index lists F 1-06/2014/एक(1), 04 Sep 2014, saying Gazette No.378 dated 25 Aug 2014 amended Work Allocation Rules for Biodiversity → Forest and Bio-Technology → Science & Technology. Original circular and Gazette not retrieved. Forest crosswalk remains unresolved; canonical_entity_id remains null.
+- **Panchayat & Rural Development:** no equivalent Schedule instrument established. Its e-Service/IGOD records remain directory candidates only.
+
+Data snapshot: 140 sources, 164 claims; 56 selector crosswalk rows; Forest historical metadata lead only; Panchayat unresolved; full current Schedule not verified; authoritative department count null. Latest Schedule amendment identified remains 12 Jun 2026 (Gazette No.154 first-page-only; extent pending).
+
+**Next action:** inspect the complete 06 Oct 2023 compiled Rules or official Government Press equivalent; retrieve Gazette No.378 and the 04 Sep 2014 GAD circular; inspect the whole Schedule for Panchayat; retrieve Gazette No.396 to verify Rule 4 document identity. Do not promote either crosswalk without exact operative Schedule text and effective instrument.

@@ -1,3 +1,10 @@
+## 4.21 — 25 December 2026
+- Corrected legal-source chronology: 06 Oct 2023 is the indexed compilation cut-off, not a proven original promulgation date.
+- Separated the 30 Dec 2023 Rule 4 ministerial charge instrument cited by Gazette No.372 from the Rules Schedule amendment chain; Gazette No.396 is a probable index match only.
+- Added the 2014 Gazette No.378 / GAD circular reference as historical Forest allocation-rule metadata; retained Forest's current legal Schedule crosswalk as unresolved.
+- Kept Panchayat & Rural Development unresolved pending the complete compiled Rules Schedule and primary instruments.
+- Updated the Rules version register, source/claim records, Forest crosswalk and regression tests. Current sources 140; evidence claims 164. Authoritative department count remains null.
+
 ## 4.20 — 25 December 2026
 - Locked the full MP GovAI Observatory execution strategy and anti-drift roadmap.
 - Reconciled Pandhurna → Jabalpur and Maihar → Rewa as source-linked, officially reported directory relationships; preserved null legal effective dates and page-level caveats.
