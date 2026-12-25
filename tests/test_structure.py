@@ -1602,4 +1602,15 @@ class StructureTests(unittest.TestCase):
             self.assertEqual(tenders[key]["current_status"], "unknown")
             self.assertTrue(all(x["award_status"] == "not_verified" for x in tenders[key]["lifecycle_observations"]))
 
+
+    def test_mpptcl_sap_migration_scope_baseline_is_evidence_bounded(self):
+        data = load("mpptcl_sap_migration_scope_baseline.json")
+        self.assertEqual(len(data["scope_items"]), 9)
+        self.assertEqual(data["procurement_outcome"]["award_status"], "not_verified")
+        self.assertFalse(data["procurement_outcome"]["official_stage_result_documents_retrieved"])
+        self.assertTrue(data["decision_controls"]["no_new_erp_recommendation"])
+        self.assertTrue(data["decision_controls"]["no_unverified_ml_or_genai_claims"])
+        self.assertTrue(data["decision_controls"]["no_live_network_or_ot_access"])
+        self.assertTrue(all(x["implementation_status"] in {"not_verified", "scope_ambiguity_open", "not_in_use_as_per_prebid_response"} for x in data["scope_items"]))
+
 if __name__=="__main__": unittest.main()
