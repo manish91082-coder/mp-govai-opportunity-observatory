@@ -1,11 +1,18 @@
 {
   "register_id": "MP-GAD-BUSINESS-ALLOCATION-RULES-VERSION-REGISTER",
   "status": "INCOMPLETE_VERSION_CHAIN",
-  "as_of_date": "2026-12-24",
+  "as_of_date": "2026-12-25",
   "base_compilation": {
     "date": "2023-10-06",
     "source_id": "SRC-GAD-BUSINESS-ALLOCATION-RULES-INDEX",
-    "retrieved_full_text": false
+    "retrieved_full_text": false,
+    "record_type": "third_party_compiled_consolidation",
+    "date_semantics": "The third-party document title describes the Business (Allocation) Rules as amended up to 06 October 2023. This is a compilation cut-off/date label, not established here as the original promulgation date of the Rules or as proof that this is the complete legally operative Schedule on 25 December 2026.",
+    "source_title": "Madhya Pradesh Government Business (Allocation) Rules, compiled till 06 Oct 2023",
+    "compilation_source_url": "https://www.indianemployees.com/acts-rules/details/madhya-pradesh-government-business-allocation-rules-amended-till-06-10-2023",
+    "pdf_preview_url": "https://drive.google.com/file/d/1k5IJT2gQ7H_RGv1-hUsDdTAC9a4gt5Fr/preview",
+    "preview_status": "Google Drive preview displayed Loading / Sign in; underlying PDF bytes not retrieved in this review",
+    "original_government_press_pdf_verified": false
   },
   "identified_amendments": [
     {
@@ -189,7 +196,7 @@
   "latest_schedule_amendment_identified": "2026-06-12",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "No.239 (26 Aug 2025) Revenue Schedule deltas are transcribed from the complete observed page; verify original Government Press PDF/checksum and any commencement clause. No.154 (12 Jun 2026) Finance Schedule first-page policy items are transcribed, but retrieve all remaining pages and verify the complete Schedule and checksum. Then retrieve full original texts for No.30, No.110, No.197, Nos.279/280, No.317, No.157 and No.369; incorporate No.372 only in the separate Rule 4 ministerial portfolio layer. Obtain the complete current consolidated GAD Schedule before promoting any directory candidate or declaring an authoritative department count. Related circular GAD/2/0021/2024/GAD-101-(GAD), indexed 19 Jun 2026, is now transcribed as a one-page transmission/website-upload instruction for No.154; confirm the official website upload independently and obtain the original signed circular PDF/hash. Gazette No.157 (19 Jun 2025) page 313 has now been read: Schedule heading Forty-Eight—Parliamentary Affairs Department is replaced and 11 policy subjects are visible. The 08 Jul 2025 GAD forwarding circular has been read and its full reference is GAD/2/0012/2024-GAD-1-01(GAD); it requests website upload, but does not prove upload. Retrieve continuation pages and original Government Press PDF/hash for No.157. No.30 page 59 is now read and linked to the PHME merger/name-change record as one strongly correlated GAD instrument. Obtain the original signed GAD/Government Press PDF to normalize F-1-05-2020-एक (1) vs F-1-5/2020/एक (1), resolve the secondary circular index date 13 Feb vs Gazette/report date 12 Feb, read the continuation and deleted legacy Rule 2 label, and verify commencement. No.197 page 393 now transcribed: Transport Department serial 6 removed (deleted wording unknown) and PWD serial 10 added for new railway line proposals/construction and Railway Department coordination. Gazette reference GAD-2-0008-2024-GAD-1-एक-(GAD) and 12 Jul circular GAD/2/0008/2024 share the same reference root and Railway-project subject; treat as one strongly correlated instrument family pending original circular and Government Press PDF. Do not infer the exact deleted Transport function transferred to PWD. The official Government Press Gazette search page was directly observed on 24 Dec 2026 and displays a 23 Dec 2026 last-updated date. Use it as the preferred source-discovery route to retrieve original Gazette files, but verify each file and do not infer an API or unattended access permission.",
+  "next_action": "Retrieve and inspect the 06 Oct 2023 compiled Rules PDF or an official Government Press equivalent, recording bytes, page count and checksum. Do not call 30 Dec 2023 the original date of the base Rules: it is separately evidenced for a Rule 4 ministerial charge instrument (probable Gazette No.396 match) cited in Gazette No.372. For Forest, obtain original Gazette No.378 and GAD forwarding circular F 1-06/2014/एक(1), then inspect the complete 2023 compiled Schedule to determine the exact current heading. For Panchayat & Rural Development, inspect the complete Schedule and original department-creation/merger/amendment instruments; no direct legal Schedule match is accepted yet. Keep the authoritative department count null until the complete current Schedule and effective amendments are verified.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",
@@ -306,6 +313,27 @@
         "CLM-GAD-ALLOCATION-20260612-154-FINANCE-SCHEDULE"
       ],
       "note": "A related transmission/publication instruction to GAD establishment branch; not a further Schedule amendment. The Gazette notification is No.154 / GAD/2/0021/2024/GAD-I-01(GAD). The circular adds the suffix GAD-101-(GAD) and must remain a separate document record."
+    },
+    {
+      "date": "2023-12-30",
+      "gazette_number": "396",
+      "document_reference": "GAD-4-0002-2023-GAD-I-01(GAD)-1696",
+      "subject": "Rule 4 ministerial charge / portfolio assignment instrument; probable Gazette No.396 match",
+      "status": "third_party_Gazette_No396_index_metadata_plus_2026_Gazette_No372_cross_reference; exact_issue_document_identity_probable_not_verified; original_PDF_pending",
+      "source_ids": [
+        "SRC-GAD-RULE4-PORTFOLIO-ASSIGNMENT-2023-12-30-396",
+        "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372"
+      ],
+      "claim_ids": [
+        "CLM-MP-GAD-RULE4-PORTFOLIO-ORDER-2023-12-30-396-METADATA",
+        "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX"
+      ],
+      "rule_invoked": "Rule 4",
+      "effect_type": "ministerial_charge_portfolio_assignment",
+      "not_schedule_amendment": true,
+      "not_a_department_creation_or_abolition": true,
+      "identity_match_status": "probable_not_verified",
+      "note": "The 2026 Gazette No.372 archive-rendered text cites this exact GAD notification number/date and describes it as a prior instrument partially modified under Rule 4. A third-party index separately lists Gazette No.396 on the same date with the ministerial charge/department allocation title. Retain the link as probable until original Gazette No.396 is retrieved."
     }
   ],
   "document_identity_reconciliations": [
@@ -381,5 +409,22 @@
     "api_or_feed_established": false,
     "unattended_access_permission_established": false,
     "operating_mode": "manual_review_only"
-  }
+  },
+  "historical_pre_compilation_instruments": [
+    {
+      "gazette_number": "378",
+      "gazette_date": "2014-08-25",
+      "document_reference": "F 1-06/2014/एक(1) (GAD forwarding circular, 04 Sep 2014)",
+      "subject": "Historical Work Allocation Rules amendment index: Biodiversity Department into Forest Department; Bio-Technology Department into Science and Technology Department",
+      "status": "third_party_index_metadata_only; original Gazette No.378 and signed GAD circular not retrieved",
+      "source_ids": [
+        "SRC-GAD-ALLOCATION-FOREST-HISTORICAL-2014-08-25-378"
+      ],
+      "claim_ids": [
+        "CLM-MP-GAD-FOREST-BIODIVERSITY-MERGER-2014-09-04-METADATA"
+      ],
+      "relevance": "Historical lead for the Forest selector crosswalk only; not proof of the current consolidated 2023 Schedule or current legal entity status."
+    }
+  ],
+  "current_consolidated_schedule_as_of_2026_12_25": false
 }

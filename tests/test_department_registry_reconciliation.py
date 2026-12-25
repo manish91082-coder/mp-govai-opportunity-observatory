@@ -10,6 +10,29 @@ def load(name):
 
 
 class DepartmentRegistryReconciliationTests(unittest.TestCase):
+
+    def test_base_rules_compilation_cutoff_is_not_misrepresented_as_original_rule_date(self):
+        register = json.loads((ROOT / "data" / "rules_version_register.json").read_text(encoding="utf-8"))
+        base = register["base_compilation"]
+        self.assertEqual(base["date"], "2023-10-06")
+        self.assertIn("compilation cut-off", base["date_semantics"])
+        self.assertFalse(base["retrieved_full_text"])
+        self.assertIsNone(register["authoritative_department_count"])
+        order = next(x for x in register["related_but_distinct_orders"] if x.get("gazette_number") == "396")
+        self.assertEqual(order["rule_invoked"], "Rule 4")
+        self.assertTrue(order["not_schedule_amendment"])
+        self.assertEqual(order["identity_match_status"], "probable_not_verified")
+
+    def test_forest_has_historical_allocation_lead_but_is_not_promoted_to_current_schedule_match(self):
+        row = next(x for x in load("department_schedule_registry_crosswalk") if x["source_entity_id"] == "MP-DEPT-FOREST")
+        lead = row["historical_schedule_lead"]
+        self.assertEqual(lead["gazette_number"], "378")
+        self.assertEqual(lead["gazette_date"], "2014-08-25")
+        self.assertFalse(lead["current_2023_schedule_heading_verified"])
+        self.assertIsNone(row["canonical_entity_id"])
+        self.assertEqual(row["relationship_type"], "unmatched_in_reviewed_amendment_ledger")
+        self.assertIn("not_absence_evidence", row["reconciliation_status"])
+
     def test_all_56_selector_labels_have_one_crosswalk_row(self):
         selector = load("departments")
         crosswalk = load("department_schedule_registry_crosswalk")

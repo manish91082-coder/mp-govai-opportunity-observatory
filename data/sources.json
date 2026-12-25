@@ -2344,5 +2344,39 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-25",
     "notes": "Rechecked 25 Dec 2026. Directory/administrative membership evidence only; does not establish legal commencement date or replace a Revenue/GAD order."
+  },
+  {
+    "source_id": "SRC-GAD-RULE4-PORTFOLIO-ASSIGNMENT-2023-12-30-396",
+    "publisher": "IndianEmployees.com (third-party Madhya Pradesh Gazette index; underlying issuer is GAD, Government of Madhya Pradesh)",
+    "title": "Gazette No.396 — Ministerial charge / departments and items of business assignment",
+    "url": "https://www.indianemployees.com/gazette-notifications/details/in-charge-of-the-chief-minister-deputy-chief-minister-minister-minister-of-state-list-of-work",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_gazette_index",
+    "scope": "The index identifies a Madhya Pradesh Extraordinary Gazette No.396 dated 30 Dec 2023 concerning assignment of departments and/or items of business to Ministers. Gazette No.372 dated 04 Dec 2026 independently cites GAD notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 Dec 2023 as a Rule 4 ministerial charge instrument. The matching date and subject make Gazette No.396 a probable issue-level match, but the original No.396 PDF and exact notification reference have not been independently verified.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-25",
+    "notes": "Metadata lead only. Keep this document in the separate Rule 4 ministerial portfolio layer, not in Schedule amendments. Do not infer department creation, legal identity or change to Rule 2/3 Schedule. Exact mapping of No.396 to notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 remains probable, not confirmed, until original Gazette PDF review.",
+    "pdf_bytes_retrieved": false,
+    "original_government_press_pdf_verified": false
+  },
+  {
+    "source_id": "SRC-GAD-ALLOCATION-FOREST-HISTORICAL-2014-08-25-378",
+    "publisher": "IndianEmployees.com (third-party circular index reproducing metadata for an MP GAD circular)",
+    "title": "GAD circular metadata: Biodiversity Department merger into Forest Department; cites Gazette No.378 dated 25 Aug 2014",
+    "url": "https://www.indianemployees.com/circular/details/merger-of-bio-diversity-department-into-forest-department-and-bio-technology-department-into-science-and-technology",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_circular_index",
+    "scope": "The indexed GAD circular is dated 04 Sep 2014, reference F 1-06/2014/एक(1), and its title says the Biodiversity Department was merged into Forest Department and Bio-Technology into Science and Technology through a Business (Allocation) Rules amendment in Extraordinary Gazette No.378 dated 25 Aug 2014. This is historical allocation-rule evidence that Forest was referenced in an earlier instrument; it does not establish the exact Schedule wording, current 2023 consolidated Schedule heading, legal commencement or current entity identity.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-25",
+    "notes": "Third-party metadata only. The embedded Drive preview did not expose the signed circular or Gazette attachment. Preserve as a historical Forest Schedule lead; do not promote Forest to a current legal Schedule match based on this title alone.",
+    "pdf_bytes_retrieved": false,
+    "original_gazette_pdf_verified": false
   }
 ]
