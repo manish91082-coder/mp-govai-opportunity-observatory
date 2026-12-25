@@ -460,13 +460,13 @@
     "url": "https://jabalpurdivisionmp.nic.in/en/",
     "host": "jabalpurdivisionmp.nic.in",
     "source_type": "official_division_administration_portal",
-    "scope": "Home page lists nine districts including Pandhurna. The separate About Division page says eight and omits Pandhurna; Pandhurna remains conflict-pending.",
+    "scope": "The current official Jabalpur Division home page lists nine districts including Pandhurna and displays Last Updated 07.12.2026. The linked About Division page separately lists eight districts and omits Pandhurna; retain this as a page-level inconsistency, with the more recently updated home-page district list and Pandhurna district page corroborating the ninth-district membership.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
-    "last_verified_at": "2026-12-23",
-    "notes": "Home page lists nine districts including Pandhurna. The separate About Division page says eight and omits Pandhurna; Pandhurna remains conflict-pending."
+    "last_verified_at": "2026-12-25",
+    "notes": "Rechecked 25 Dec 2026. Current home page plus official Pandhurna district About page corroborate Pandhurna as an officially reported Jabalpur Division district. An older separate About Division page still lists eight and omits Pandhurna. This resolves the directory-level relationship for the current crosswalk, but no legal effective date is asserted."
   },
   {
     "source_id": "SRC-MP-DIVISION-NARMADAPURAM",
@@ -490,13 +490,13 @@
     "url": "https://rewadivisionmp.nic.in/en/divisional-districts/",
     "host": "rewadivisionmp.nic.in",
     "source_type": "official_division_administration_portal",
-    "scope": "Dedicated Divisional Districts page lists Rewa, Satna, Sidhi, Singrauli, Mauganj and Maihar. Division home page has an older five-district narrative without Maihar; Maihar remains conflict-pending.",
+    "scope": "The dedicated Rewa Divisional Districts page lists six districts including Maihar and displays Last Updated 22.06.2026. The Rewa Division home page displays Last Updated 23.10.2026 and its current district-link list also includes Maihar; its About narrative explicitly describes the 2010 five-district snapshot.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
-    "last_verified_at": "2026-12-23",
-    "notes": "Dedicated Divisional Districts page lists Rewa, Satna, Sidhi, Singrauli, Mauganj and Maihar. Division home page has an older five-district narrative without Maihar; Maihar remains conflict-pending."
+    "last_verified_at": "2026-12-25",
+    "notes": "Rechecked 25 Dec 2026. The dedicated Divisional Districts page and the current home-page district links both include Maihar. The home-page narrative's 'As of 2010' five-district description is historical and must be retained as a dated caveat, not used to overturn the current six-link list. No legal effective date is asserted."
   },
   {
     "source_id": "SRC-MP-DIVISION-SAGAR",
@@ -2314,5 +2314,35 @@
     "evidence_grade": "S",
     "last_verified_at": "2026-12-24",
     "notes": "Metadata-only. Do not claim the 2023 circular implemented the current Department Enquiry System, or infer exact Rule 10 amendments, service methods, covered staff, live usage or workflow completion until original GAD document is read."
+  },
+  {
+    "source_id": "SRC-MP-DISTRICT-PANDHURNA-ABOUT-DISTRICT",
+    "publisher": "District Administration Pandhurna, Government of Madhya Pradesh",
+    "title": "Pandhurna District — About District / Revenue Division membership",
+    "url": "https://pandhurna.nic.in/en/about-district/",
+    "host": "pandhurna.nic.in",
+    "source_type": "official_district_administration_portal",
+    "scope": "The district administration page states Pandhurna is the ninth district of Jabalpur Division. The page footer displays Last Updated 15.03.2024.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Rechecked 25 Dec 2026. Directory/administrative membership evidence only; does not establish legal commencement date or replace a Revenue/GAD order."
+  },
+  {
+    "source_id": "SRC-MP-DISTRICT-MAIHAR-ABOUT-DISTRICT",
+    "publisher": "District Administration Maihar, Government of Madhya Pradesh",
+    "title": "Maihar District — About District / Revenue Division membership",
+    "url": "https://maihar.nic.in/en/about-district/",
+    "host": "maihar.nic.in",
+    "source_type": "official_district_administration_portal",
+    "scope": "The district administration page states Maihar is the sixth district of Rewa Division. The page footer displays Last Updated 01.07.2024.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Rechecked 25 Dec 2026. Directory/administrative membership evidence only; does not establish legal commencement date or replace a Revenue/GAD order."
   }
 ]
