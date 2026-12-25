@@ -52,5 +52,78 @@
     "effective_date_status": "Official Board publication (2021) self-describes the Board as a statutory/autonomous body of the Forest Department; 2024 official MPSBB RFP also identifies both as joint implementing/technical agencies. Original Board constitution notification and legal effective date not independently inspected; keep effective_from null.",
     "verification_status": "officially_reported",
     "notes": "Administrative/institutional affiliation reported by MPSBB itself. Do not infer shareholding, separate schedule listing, full budgetary control, or operational reporting chain from this edge alone."
+  },
+  {
+    "relationship_id": "REL-FINANCE-DEPT-TO-DTA",
+    "from_entity_id": "MP-DEPT-FINANCE",
+    "to_entity_id": "MP-HOD-FINANCE-DTA",
+    "relationship_type": "administrative_department_controls_directorate",
+    "basis_claim_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+      "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"
+    ],
+    "effective_from": null,
+    "effective_date_status": "official_Finance_HOD_website_snapshot_last_updated_2024-12-12; no commencement date or 2026 sanctioned organogram independently verified",
+    "verification_status": "officially_reported",
+    "relationship_scope": "departmental_self_description; corroborated_by_IGOD_for_selected_directory_entries_only",
+    "notes": "The official DoPPFI website says Finance Department is the administrative department controlling five Directorates. This is an official departmental self-description snapshot, not a Gazette-derived legal commencement date. IGOD category differences are preserved in linked evidence claims; do not infer legal form from IGOD category placement."
+  },
+  {
+    "relationship_id": "REL-FINANCE-DEPT-TO-DFMIS",
+    "from_entity_id": "MP-DEPT-FINANCE",
+    "to_entity_id": "MP-HOD-FINANCE-DFMIS",
+    "relationship_type": "administrative_department_controls_directorate",
+    "basis_claim_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "official_Finance_HOD_website_snapshot_last_updated_2024-12-12; no commencement date or 2026 sanctioned organogram independently verified",
+    "verification_status": "officially_reported",
+    "relationship_scope": "departmental_self_description; corroborated_by_IGOD_for_selected_directory_entries_only",
+    "notes": "The official DoPPFI website says Finance Department is the administrative department controlling five Directorates. This is an official departmental self-description snapshot, not a Gazette-derived legal commencement date. IGOD category differences are preserved in linked evidence claims; do not infer legal form from IGOD category placement."
+  },
+  {
+    "relationship_id": "REL-FINANCE-DEPT-TO-DIF",
+    "from_entity_id": "MP-DEPT-FINANCE",
+    "to_entity_id": "MP-HOD-FINANCE-DIF",
+    "relationship_type": "administrative_department_controls_directorate",
+    "basis_claim_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+      "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"
+    ],
+    "effective_from": null,
+    "effective_date_status": "official_Finance_HOD_website_snapshot_last_updated_2024-12-12; no commencement date or 2026 sanctioned organogram independently verified",
+    "verification_status": "officially_reported",
+    "relationship_scope": "departmental_self_description; corroborated_by_IGOD_for_selected_directory_entries_only",
+    "notes": "The official DoPPFI website says Finance Department is the administrative department controlling five Directorates. This is an official departmental self-description snapshot, not a Gazette-derived legal commencement date. IGOD category differences are preserved in linked evidence claims; do not infer legal form from IGOD category placement."
+  },
+  {
+    "relationship_id": "REL-FINANCE-DEPT-TO-LFA",
+    "from_entity_id": "MP-DEPT-FINANCE",
+    "to_entity_id": "MP-HOD-FINANCE-LFA",
+    "relationship_type": "administrative_department_controls_directorate",
+    "basis_claim_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"
+    ],
+    "effective_from": null,
+    "effective_date_status": "official_Finance_HOD_website_snapshot_last_updated_2024-12-12; no commencement date or 2026 sanctioned organogram independently verified",
+    "verification_status": "officially_reported",
+    "relationship_scope": "departmental_self_description; corroborated_by_IGOD_for_selected_directory_entries_only",
+    "notes": "The official DoPPFI website says Finance Department is the administrative department controlling five Directorates. This is an official departmental self-description snapshot, not a Gazette-derived legal commencement date. IGOD category differences are preserved in linked evidence claims; do not infer legal form from IGOD category placement."
+  },
+  {
+    "relationship_id": "REL-FINANCE-DEPT-TO-DOPPFI",
+    "from_entity_id": "MP-DEPT-FINANCE",
+    "to_entity_id": "MP-HOD-FINANCE-DOPPFI",
+    "relationship_type": "administrative_department_controls_directorate",
+    "basis_claim_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+      "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"
+    ],
+    "effective_from": null,
+    "effective_date_status": "official_Finance_HOD_website_snapshot_last_updated_2024-12-12; no commencement date or 2026 sanctioned organogram independently verified",
+    "verification_status": "officially_reported",
+    "relationship_scope": "departmental_self_description; corroborated_by_IGOD_for_selected_directory_entries_only",
+    "notes": "The official DoPPFI website says Finance Department is the administrative department controlling five Directorates. This is an official departmental self-description snapshot, not a Gazette-derived legal commencement date. IGOD category differences are preserved in linked evidence claims; do not infer legal form from IGOD category placement."
   }
 ]

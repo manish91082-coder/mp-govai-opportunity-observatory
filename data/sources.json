@@ -2622,5 +2622,21 @@
     "address_reported": "E-Block, Ground Floor, Wan Bhawan, Tulsi Nagar, Bhopal-462003",
     "page_last_updated": null,
     "notes": "Official National Biodiversity Authority directory profile. No named officer, phone number or personal contact details are stored in this project record. The page's freshness is not displayed; address conflict remains unreconciled."
+  },
+  {
+    "source_id": "SRC-MP-FINANCE-DOPPFI-ABOUT-US",
+    "publisher": "Directorate of Pension, Provident Fund and Insurance (DoPPFI), Department of Finance, Government of Madhya Pradesh",
+    "title": "About Us — DoPPFI / Finance Department administrative structure",
+    "url": "https://pension.mp.gov.in/about-us",
+    "host": "pension.mp.gov.in",
+    "source_type": "official_departmental_hod_website",
+    "scope": "Official DoPPFI page identifies DoPPFI as an HOD office under Finance and states Finance is the administrative department controlling five Directorates: Treasuries and Accounts; Financial Management and Information System; Institutional Finance; Local Fund and Audit; and Pension Provident Fund and Insurance. Footer says Last Updated 12 Dec 2024. This is a departmental self-description snapshot, not a current 2026 sanctioned organogram or legal establishment order.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "page_last_updated": "2024-12-12",
+    "notes": "Primary departmental self-description for Finance HOD/directorate relationships. Preserve as a 12 Dec 2024 snapshot; no named office holders, employee data, sanctioned strength, lower reporting tiers or legal commencement dates inferred."
   }
 ]

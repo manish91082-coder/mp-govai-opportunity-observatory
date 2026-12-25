@@ -3532,5 +3532,67 @@
     "profile_last_updated_displayed": false,
     "compared_address_claim_id": "CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25",
     "office_entity_id": "MP-BODY-STATE-BIODIVERSITY-BOARD"
+  },
+  {
+    "claim_id": "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+    "claim_text": "The official Directorate of Pension, Provident Fund and Insurance (DoPPFI) website, whose footer states Last Updated 12 Dec 2024, identifies DoPPFI as a Head of Department (HOD) office under the Finance Department, Government of Madhya Pradesh. The same page states that Finance is the administrative department controlling five Directorates: (1) Directorate of Treasuries and Accounts; (2) Directorate of Financial Management and Information System; (3) Directorate of Institutional Finance; (4) Directorate of Local Fund and Audit; and (5) Directorate of Pension Provident Fund and Insurance. This supports five directorate candidates and department-to-directorate administrative-control relationships as officially reported in the 2024 departmental snapshot. It does not prove the exact current 2026 sanctioned organogram, establishment orders, effective dates or current HOD incumbents.",
+    "publisher": "Directorate of Pension, Provident Fund and Insurance, Department of Finance, Government of Madhya Pradesh",
+    "source_url": "https://pension.mp.gov.in/about-us",
+    "published_date": null,
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_departmental_self_description_snapshot",
+    "confidence": "high_for_five_directorate_names_and_reported_departmental_control_as_at_page_snapshot",
+    "scope_limit": "Page last updated 12 Dec 2024. No current 2026 organogram, formal establishment orders, effective dates, sanctioned posts or named incumbents verified.",
+    "review_required": true,
+    "page_last_updated": "2024-12-12",
+    "directorate_names": [
+      "Directorate of Treasuries and Accounts",
+      "Directorate of Financial Management and Information System",
+      "Directorate of Institutional Finance",
+      "Directorate of Local Fund and Audit",
+      "Directorate of Pension Provident Fund and Insurance"
+    ],
+    "supports_entity_ids": [
+      "MP-HOD-FINANCE-DTA",
+      "MP-HOD-FINANCE-DFMIS",
+      "MP-HOD-FINANCE-DIF",
+      "MP-HOD-FINANCE-LFA",
+      "MP-HOD-FINANCE-DOPPFI"
+    ]
+  },
+  {
+    "claim_id": "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24",
+    "claim_text": "The IGOD Madhya Pradesh department listing, last updated 24 Dec 2026, places Finance Department under 54 directory results. Finance-specific category links resolved from the Finance heading show three entries under Directorates / Commissionerates: Directorate of Institutional Finance, Directorate of Pension Provident Fund and Insurance (DoPPFI), and Directorate of Small Savings and State Lotteries; one entry under Attached / Subordinated Offices: Registrar, Firms and Societies; and two entries under Boards / Undertakings: Directorate of Treasuries & Accounts and Madhya Pradesh Stock Exchange Limited. This differs from the Finance Department's own DoPPFI website, which lists five Directorates and includes Directorate of Treasuries and Accounts but does not list Directorate of Small Savings and State Lotteries among those five. Preserve both classifications as separate source observations; do not silently harmonise or infer legal form from IGOD category labels.",
+    "publisher": "Integrated Government Online Directory (IGOD), National Informatics Centre",
+    "source_url": "https://igod.gov.in/sg/MP/E003/organizations",
+    "related_source_urls": [
+      "https://igod.gov.in/organization/4512/E004/list_all",
+      "https://igod.gov.in/organization/4512/E005/list_all",
+      "https://igod.gov.in/organization/4512/E011/list_all"
+    ],
+    "published_date": "2026-12-24",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_directory_category_snapshot",
+    "confidence": "high_for_displayed_category_names_and_placements",
+    "scope_limit": "Directory categories are not legal entity types or authoritative administrative control. Finance root profile not directly retrieved. DoPPFI site is an earlier 2024 snapshot; mismatch requires Finance Department clarification.",
+    "review_required": true,
+    "finance_igod_organization_id": "4512",
+    "directory_categories": {
+      "directorates": [
+        "Directorate of Institutional Finance, Madhya Pradesh",
+        "Directorate of Pension Provident Fund and Insurance (DoPPFI), Madhya Pradesh",
+        "Directorate of Small Savings and State Lotteries, Madhya Pradesh"
+      ],
+      "attached": [
+        "Registrar, Firms and Societies, Madhya Pradesh"
+      ],
+      "boards": [
+        "Directorate of Treasuries & Accounts, Madhya Pradesh",
+        "Madhya Pradesh Stock Exchange Limited (MPSE), Madhya Pradesh"
+      ]
+    },
+    "compared_departmental_claim_id": "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"
   }
 ]

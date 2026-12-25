@@ -1441,4 +1441,28 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(obs["source_page_last_update"], "2026-12-24")
         self.assertFalse(obs["can_be_used_as_master_department_count"])
 
+
+    def test_finance_department_five_directorate_graph_preserves_official_source_scope_and_igod_mismatch(self):
+        entities = {x["entity_id"]: x for x in load("entities.json")}
+        relationships = {x["relationship_id"]: x for x in load("relationships.json")}
+        sources = {x["source_id"]: x for x in load("sources.json")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims.json")}
+        directorate_ids = ["MP-HOD-FINANCE-DTA", "MP-HOD-FINANCE-DFMIS", "MP-HOD-FINANCE-DIF", "MP-HOD-FINANCE-LFA", "MP-HOD-FINANCE-DOPPFI"]
+        self.assertEqual(len([x for x in entities.values() if x["entity_id"] in directorate_ids]), 5)
+        self.assertEqual(claims["CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"]["page_last_updated"], "2024-12-12")
+        self.assertEqual(len(claims["CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"]["directorate_names"]), 5)
+        self.assertEqual(claims["CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"]["directory_categories"]["boards"][0], "Directorate of Treasuries & Accounts, Madhya Pradesh")
+        self.assertFalse(sources["SRC-MP-FINANCE-DOPPFI-ABOUT-US"]["enabled"])
+        for entity_id in directorate_ids:
+            entity = entities[entity_id]
+            relationship = relationships["REL-FINANCE-DEPT-TO-" + entity_id.replace("MP-HOD-FINANCE-", "")]
+            self.assertEqual(entity["parent_entity_id"], "MP-DEPT-FINANCE")
+            self.assertIsNone(entity["effective_from"])
+            self.assertEqual(relationship["from_entity_id"], "MP-DEPT-FINANCE")
+            self.assertEqual(relationship["to_entity_id"], entity_id)
+            self.assertIsNone(relationship["effective_from"])
+            self.assertIn("2024-12-12", relationship["effective_date_status"])
+        self.assertIn("Small Savings and State Lotteries", claims["CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"]["directory_categories"]["directorates"][2])
+        self.assertNotIn("Small Savings and State Lotteries", claims["CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"]["directorate_names"])
+
 if __name__=="__main__": unittest.main()

@@ -2194,5 +2194,148 @@
       "CLM-MPSBB-CORRESPONDENCE-ADDRESS-VIKAS-BHAWAN-2024-10-25",
       "CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN"
     ]
+  },
+  {
+    "entity_id": "MP-HOD-FINANCE-DTA",
+    "name": "Directorate of Treasuries and Accounts",
+    "name_hi": "कोष एवं लेखा संचालनालय",
+    "aliases": [
+      "Treasuries & Accounts"
+    ],
+    "entity_type": "directorate",
+    "parent_entity_id": "MP-DEPT-FINANCE",
+    "legal_form": null,
+    "ownership_status": "State Government HOD/directorate candidate; legal establishment instrument not inspected",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_departmental_self_description_2024; current_2026_organogram_and_establishment_order_pending",
+    "evidence_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+      "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-FINANCE-DOPPFI-ABOUT-US",
+      "SRC-IGOD-MP-DEPARTMENTS"
+    ],
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Departmental self-description lists this as one of Finance's five Directorates. IGOD 24 Dec 2026 separately places 'Directorate of Treasuries & Accounts' under Finance's Boards / Undertakings category. Preserve this taxonomy conflict; the IGOD label is not legal-form proof. Relationship is recorded as departmentally reported, not legally effective-dated. The official DoPPFI page footer says Last Updated 12 Dec 2024. Current 2026 organogram, establishment order, exact legal form and HOD incumbent remain unverified. No personal data is stored."
+  },
+  {
+    "entity_id": "MP-HOD-FINANCE-DFMIS",
+    "name": "Directorate of Financial Management and Information System",
+    "name_hi": "वित्तीय प्रबंधन एवं सूचना प्रणाली संचालनालय",
+    "aliases": [
+      "Financial Management & Information System"
+    ],
+    "entity_type": "directorate",
+    "parent_entity_id": "MP-DEPT-FINANCE",
+    "legal_form": null,
+    "ownership_status": "State Government HOD/directorate candidate; legal establishment instrument not inspected",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_departmental_self_description_2024; current_2026_organogram_and_establishment_order_pending",
+    "evidence_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"
+    ],
+    "source_ids": [
+      "SRC-MP-FINANCE-DOPPFI-ABOUT-US",
+      "SRC-IGOD-MP-DEPARTMENTS"
+    ],
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Named among five Finance Department Directorates by the official DoPPFI page last updated 12 Dec 2024. No separate IGOD child listing or 2026 establishment/organogram evidence was located in this increment. Relationship is recorded as departmentally reported, not legally effective-dated. The official DoPPFI page footer says Last Updated 12 Dec 2024. Current 2026 organogram, establishment order, exact legal form and HOD incumbent remain unverified. No personal data is stored."
+  },
+  {
+    "entity_id": "MP-HOD-FINANCE-DIF",
+    "name": "Directorate of Institutional Finance",
+    "name_hi": "संस्थागत वित्त संचालनालय",
+    "aliases": [
+      "Institutional Finance"
+    ],
+    "entity_type": "directorate",
+    "parent_entity_id": "MP-DEPT-FINANCE",
+    "legal_form": null,
+    "ownership_status": "State Government HOD/directorate candidate; legal establishment instrument not inspected",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_departmental_self_description_2024; current_2026_organogram_and_establishment_order_pending",
+    "evidence_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+      "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-FINANCE-DOPPFI-ABOUT-US",
+      "SRC-IGOD-MP-DEPARTMENTS"
+    ],
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Named among five Finance Department Directorates by the official DoPPFI page and separately listed by IGOD under Finance's Directorates / Commissionerates category on 24 Dec 2026. Relationship is recorded as departmentally reported, not legally effective-dated. The official DoPPFI page footer says Last Updated 12 Dec 2024. Current 2026 organogram, establishment order, exact legal form and HOD incumbent remain unverified. No personal data is stored."
+  },
+  {
+    "entity_id": "MP-HOD-FINANCE-LFA",
+    "name": "Directorate of Local Fund and Audit",
+    "name_hi": "स्थानीय निधि लेखा एवं अंकेक्षण संचालनालय",
+    "aliases": [
+      "Local Fund and Audit"
+    ],
+    "entity_type": "directorate",
+    "parent_entity_id": "MP-DEPT-FINANCE",
+    "legal_form": null,
+    "ownership_status": "State Government HOD/directorate candidate; legal establishment instrument not inspected",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_departmental_self_description_2024; current_2026_organogram_and_establishment_order_pending",
+    "evidence_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024"
+    ],
+    "source_ids": [
+      "SRC-MP-FINANCE-DOPPFI-ABOUT-US",
+      "SRC-IGOD-MP-DEPARTMENTS"
+    ],
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Named among five Finance Department Directorates by the official DoPPFI page last updated 12 Dec 2024. No separate IGOD child listing or 2026 establishment/organogram evidence was located in this increment. Relationship is recorded as departmentally reported, not legally effective-dated. The official DoPPFI page footer says Last Updated 12 Dec 2024. Current 2026 organogram, establishment order, exact legal form and HOD incumbent remain unverified. No personal data is stored."
+  },
+  {
+    "entity_id": "MP-HOD-FINANCE-DOPPFI",
+    "name": "Directorate of Pension Provident Fund and Insurance",
+    "name_hi": "पेंशन, भविष्य निधि एवं बीमा संचालनालय",
+    "aliases": [
+      "DoPPFI"
+    ],
+    "entity_type": "directorate",
+    "parent_entity_id": "MP-DEPT-FINANCE",
+    "legal_form": null,
+    "ownership_status": "State Government HOD/directorate candidate; legal establishment instrument not inspected",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "subordinate_entity_candidate",
+    "classification_status": "official_departmental_self_description_2024; current_2026_organogram_and_establishment_order_pending",
+    "evidence_ids": [
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+      "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24"
+    ],
+    "source_ids": [
+      "SRC-MP-FINANCE-DOPPFI-ABOUT-US",
+      "SRC-IGOD-MP-DEPARTMENTS"
+    ],
+    "last_reviewed_at": "2026-12-25",
+    "next_review_at": "2027-01-25",
+    "notes": "Named among five Finance Department Directorates by its own official website; the same page explicitly identifies DoPPFI as an HOD office under Finance. IGOD separately lists DoPPFI under Finance's Directorates / Commissionerates category on 24 Dec 2026. Relationship is recorded as departmentally reported, not legally effective-dated. The official DoPPFI page footer says Last Updated 12 Dec 2024. Current 2026 organogram, establishment order, exact legal form and HOD incumbent remain unverified. No personal data is stored."
   }
 ]
