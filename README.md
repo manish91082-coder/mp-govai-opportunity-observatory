@@ -449,3 +449,13 @@ The current static dashboard is a read-only, Hindi-first public research interfa
 
 ## Online resource inventory in the public dashboard
 The canonical online resource catalogue is `data/sources.json`. At the 25 Dec 2026 dashboard-first checkpoint it contains 182 registered resource records spanning official directories, government portals, Gazette/legal sources, department and institution sites, digital system/app catalogues, manuals, regulatory/audit material and tender notices. All 182 remain manual-review-only; 0 are enabled and 0 have approved automated-access terms. The Evidence Centre now exposes a searchable public resource directory, category summaries and direct publisher links. Search supports resource title, publisher, URL, host, scope, source ID and source type. The UI displays up to 50 matches at a time. This is an inventory, not proof that every URL is currently live or that unattended collection is permitted.
+
+
+## Source relationship crosswalk — 25 December 2026
+Added `data/source_relationships.json`, a deterministic relationship layer for all 182 registered sources. Joins use only explicit entity.source_ids, exact evidence-claim source URL matches, system observation source_claim_id through exact claim URL, and tender source_id / issuer entity ID. No fuzzy-name or inferred legal-parent relationship is created.
+- 45 sources linked to at least one entity, system or tender.
+- 125 sources have evidence-claim links but no direct entity/system/tender relationship.
+- 12 sources have no explicit relationship yet and are queued for controlled reconciliation.
+- 61 entities, 29 system observations and 12 tender records linked.
+- 207 claim links retained.
+The Evidence Centre now supports related institution/system/tender search and displays relationship counts. These are traceability links, not proof of legal ownership or current system operation.
