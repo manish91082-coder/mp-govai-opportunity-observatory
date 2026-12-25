@@ -57,6 +57,13 @@ Research internal government operations and employee-support opportunities using
 - GitHub Actions Run #455 SUCCESS; 222 tests passed, dataset validation and JavaScript syntax passed.
 - No current live deployment, process volume, integration, workflow gap, savings or automation opportunity is asserted.
 
+## Three-DISCOM cross-system baseline — 25 Dec 2026
+- Central MPMKVVCL: Oracle ERP/module responsibility evidence, internal application catalogue and 2025 Oracle ATS tender.
+- East MPPoKVVCL: 2026 ERP operation, maintenance and modernization tender TS 1759 (₹21.90 crore as displayed; delivery/award not verified).
+- West MPPaKVVCL: 2026 IT application licences/services TS 1934, Oracle ATS TS 1978, Data Centre/IT/WAN support TS 1976 and MPPMCL KfW system-strengthening consultant tender.
+- Added `data/discom_cross_system_reconciliation.json`: 3 DISCOM profiles, 6 procurement records and 5 inter-system handoffs. Sources remain disabled/manual-review-only.
+- Backend interfaces, system-of-record, vendor awards, live status and process gaps remain unverified. `data/tenders.json` remains empty pending tender-document/lifecycle validation.
+
 ## Business (Allocation) Rules version control
 A separate rules-version register tracks the 06 Oct 2023 compiled Rules index and later amendments listed through Gazette No.369 dated 30 Dec 2025. It is an incomplete version chain, not a consolidated 2026 Schedule. Gazette No.372 dated 4 Dec 2026 is a ministerial charge assignment under Rule 4, not by itself a full department roster. The authoritative department count remains null.
 
