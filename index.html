@@ -24,8 +24,15 @@
     <header class="topbar"><div class="breadcrumb">Madhya Pradesh / Research Observatory / <strong>Phase 0</strong></div><div class="top-actions"><span class="pill" id="prototype-label">स्वतंत्र शोध प्रोटोटाइप</span><button class="btn" id="language-toggle" aria-label="Change language">EN</button></div></header>
     <div class="content">
       <section id="view-overview" class="view active">
-        <div class="hero"><div><div class="eyebrow">MP GOVERNMENT • INTERNAL OPERATIONS INTELLIGENCE</div><h2>Evidence-led Government<br>Opportunity Observatory</h2><p id="scope-note">वर्तमान दायरा: विभागों के आंतरिक प्रशासनिक और कर्मचारी कार्यप्रवाह। नागरिक सेवाएँ शामिल नहीं हैं।</p></div><div class="hero-tag"><strong>Phase 1 / Registry Reconciliation</strong><span>Data contracts and dashboard scaffold</span></div></div>
+        <div class="hero"><div><div class="eyebrow">MP GOVERNMENT • INTERNAL OPERATIONS INTELLIGENCE</div><h2>Evidence-led Government<br>Opportunity Observatory</h2><p id="scope-note">वर्तमान दायरा: विभागों के आंतरिक प्रशासनिक और कर्मचारी कार्यप्रवाह। नागरिक सेवाएँ शामिल नहीं हैं।</p></div><div class="hero-tag"><strong>Public Dashboard MVP · v1</strong><span>Evidence-linked statewide intelligence</span></div></div>
         <div class="metrics" id="overview-metrics"></div>
+        <div class="grid-two" style="margin:16px 0">
+          <article class="panel"><h3>राज्यव्यापी coverage snapshot</h3><p class="panel-sub">अलग-अलग registries के observed counts; इन्हें जोड़कर legal institution total न निकालें।</p><div id="statewide-coverage-grid" class="metrics"></div></article>
+          <article class="panel"><h3>अभी उपलब्ध intelligence</h3><p class="panel-sub">Verified facts, research hypotheses और pending validation अलग रखे गए हैं।</p><div id="overview-status-note"></div></article>
+        </div>
+        <article class="panel" style="margin:16px 0"><h3>Energy sector · current research coverage</h3><p class="panel-sub">Generation, transmission, SLDC और power management research baseline. Ownership तथा implementation verification अभी बाकी है।</p><div id="energy-dashboard-summary" class="metrics"></div></article>
+        <article class="panel" style="margin:16px 0"><div class="section-head"><div><h3>Latest technology procurement signals</h3><p>Candidate records; award या implementation तभी माना जाएगा जब primary evidence उपलब्ध हो।</p></div><button class="btn" data-tab="tenders">सभी टेंडर देखें</button></div><div class="table-panel table-wrap"><table><thead><tr><th>Tender / Reference</th><th>Issuer</th><th>Lifecycle state</th><th>Last verified</th><th>Official source</th></tr></thead><tbody id="overview-tender-table"></tbody></table></div></article>
+
         <div class="grid-two"><article class="panel"><h3>Source & Registry Health</h3><p class="panel-sub">Only structured records are counted. Empty is not evidence of absence.</p><div id="source-health"></div></article><article class="panel"><h3 id="recent-heading">हाल की गतिविधि</h3><p class="panel-sub">Auditable project updates</p><ul class="activity-list" id="recent-list"></ul></article></div>
         <div class="notice">यह स्वतंत्र शोध एवं अवधारणा प्रोटोटाइप है। यह मध्यप्रदेश शासन का आधिकारिक पोर्टल नहीं है। कोई भी बदलता हुआ source पहले review queue में जाएगा, सीधे verified तथ्य नहीं बनेगा।</div>
         <article class="panel" style="margin-top:16px">
