@@ -345,7 +345,25 @@
     const q = state.query.toLowerCase();
     const membershipRows = memberships.filter(x => `${x.display_name} ${x.directory_category}`.toLowerCase().includes(q));
     $("#igod-membership-table").innerHTML = membershipRows.length ? membershipRows.map(x => `<tr><td>${esc(x.directory_category)}</td><td>${esc(x.display_name)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Website</a>` : "Not listed"}</td><td>${esc(x.parent_relationship_status)}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
-    const rows = [...arr("departments"), ...arr("entities")].filter(x => {
+    const coverageData = data().entity_coverage || {};
+    const coverageRows = coverageData.records || [];
+    const coverageSummary = coverageData.summary || {};
+    $("#entity-coverage-summary").innerHTML = [
+      metric("Canonical entity records", coverageSummary.entity_count || coverageRows.length, "Not a certified complete institution universe"),
+      metric("Entities with linked sources", coverageSummary.entities_with_sources || 0, "Exact source / evidence relationships"),
+      metric("Entities with system observations", coverageSummary.entities_with_systems || 0, "Public system evidence only"),
+      metric("Entities with tender records", coverageSummary.entities_with_tenders || 0, "Issuer-linked procurement candidates"),
+      metric("Schedule crosswalk", (coverageSummary.entities_with_department_schedule_crosswalk || 0) + " / " + (coverageSummary.by_entity_type?.department || 0), "Department candidates; legal master still unresolved"),
+      metric("IGOD profiles directly reviewed", (coverageSummary.department_profiles_directly_reviewed || 0) + " / " + (coverageSummary.department_profile_queue_count || 0), "Profile ID resolution is not direct profile verification")
+    ].join("");
+    const visibleCoverage = coverageRows.filter(x => {
+      const text = [x.name,x.name_hi,x.entity_id,x.entity_type,x.record_status,x.verification_status,x.igod_profile_status].join(" ").toLowerCase();
+      return text.includes(state.query) && (state.entityType === "all" || x.entity_type === state.entityType);
+    });
+    $("#entity-coverage-table").innerHTML = visibleCoverage.length ? visibleCoverage.map(x => `<tr><td><strong>${esc(x.name_hi || x.name)}</strong><div class="muted">${esc(x.entity_id)}</div></td><td>${esc(x.entity_type)}</td><td>${esc(x.source_link_count)}</td><td>${esc(x.system_count)}</td><td>${esc(x.tender_count)}</td><td>${esc(x.schedule_reconciliation_status)}</td><td>${esc(x.igod_profile_status)}</td></tr>`).join("") : `<tr><td colspan="7" class="empty">${t("noRecords")}</td></tr>`;
+    $("#entity-coverage-result-count").textContent = `Showing ${visibleCoverage.length} of ${coverageRows.length} canonical entity coverage records. Missing links mean not yet reconciled, not non-existence.`;
+
+        const rows = [...arr("departments"), ...arr("entities")].filter(x => {
       const text = `${x.name || ""} ${x.name_hi || ""} ${(x.aliases || []).join(" ")}`.toLowerCase();
       return text.includes(q) && (state.entityType === "all" || x.entity_type === state.entityType);
     });
