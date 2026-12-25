@@ -42,6 +42,13 @@
       </section>
       <section id="view-entities" class="view"><div class="section-head"><div><div class="eyebrow">MASTER ENTITY REGISTRY</div><h3>Government entities</h3><p>GAD, IGOD और e-Service taxonomies का reconciliation अभी बाकी है।</p></div><div class="toolbar"><input id="entity-search" class="input" placeholder="संस्था खोजें / Search entities"><select id="entity-type" class="select"><option value="all">All types</option><option value="department">Department</option><option value="directorate">Directorate</option><option value="corporation">Corporation</option><option value="board">Board</option><option value="authority">Authority</option><option value="attached_office">Attached office</option><option value="mission">Mission</option><option value="university">University</option><option value="society">Society</option><option value="other">Other / group</option></select></div></div><article class="panel" style="margin-bottom:14px"><div id="navigation-crosswalk-summary"></div></article><article class="panel" style="margin-bottom:14px"><div id="procurement-policy-change-panel"></div></article>
 <article class="panel" style="margin-bottom:14px">
+  <div class="section-head"><div><h3>Entity registry · searchable institutional index</h3><p>Departments, directorates, corporations, boards, authorities and other observed entities. Classification is provisional where legal status or parentage remains unresolved.</p></div><span class="badge badge-pending">Candidate registry · not a certified complete universe</span></div>
+  <div class="table-panel table-wrap"><table><thead><tr><th>Name</th><th>Type</th><th>Classification</th><th>Last reviewed</th></tr></thead><tbody id="entity-table"></tbody></table></div>
+</article>
+<details class="panel" style="margin-bottom:14px">
+  <summary><strong>Advanced registry research & source appendices</strong> · IGOD, district mapping, Indore pilot, system overlap, legal schedule and policy evidence</summary>
+  <p class="panel-sub">यह विस्तृत research material है। सामान्य dashboard उपयोग के लिए इसे खोलना आवश्यक नहीं।</p>
+<article class="panel" style="margin-bottom:14px">
   <div class="section-head"><div><h3>IGOD category inventory</h3><p>अलग directory categories के raw counts और capture completeness; इन्हें जोड़कर संस्था-संख्या न निकालें।</p></div><span class="badge badge-pending">Raw directory layer</span></div>
   <div id="igod-category-summary" class="grid-two"></div>
   <div class="table-panel table-wrap"><table><thead><tr><th>Category</th><th>Directory results</th><th>Names captured</th><th>Page last updated</th><th>Capture status</th></tr></thead><tbody id="igod-category-table"></tbody></table></div>
@@ -182,7 +189,8 @@
 <article class="panel" style="margin-bottom:14px">
   <div class="section-head"><div><h3>IGOD raw directory memberships</h3><p>ये अभी entity candidates नहीं हैं। Duplicate, legal form और parent department का मिलान बाकी है।</p></div><span class="badge badge-pending">135 raw memberships</span></div>
   <div class="table-panel table-wrap"><table><thead><tr><th>Directory category</th><th>Directory label</th><th>Official website</th><th>Parent relationship</th></tr></thead><tbody id="igod-membership-table"></tbody></table></div>
-</article><div class="table-panel table-wrap"><table><thead><tr><th>Name</th><th>Type</th><th>Classification</th><th>Last reviewed</th></tr></thead><tbody id="entity-table"></tbody></table></div></section>
+</article>
+</details></section>
       <section id="view-tenders" class="view">
         <div class="section-head"><div><div class="eyebrow">PROCUREMENT INTELLIGENCE</div><h3>MP Tender Intelligence</h3><p>Public IT, AI, automation and technology-bearing tenders. Department/entity, category and lifecycle filters; official status must be rechecked.</p></div></div>
         <article class="panel" style="margin-bottom:14px"><h4>Source monitoring health / स्रोत मॉनिटरिंग स्थिति</h4><div id="tender-source-health" class="health-list"></div></article>
