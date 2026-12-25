@@ -132,13 +132,18 @@
       "Business module owners not published"
     ],
     "documented_steps": [
-      "Tender names an existing SAP ERP ECC platform.",
-      "MPPTCL invited a system integrator to implement or migrate to SAP S/4HANA with RISE.",
-      "Official tender status includes retender/corrigendum trail.",
-      "Current migration scope, module mapping, award, acceptance and interfaces are not verified."
+      "Existing SAP ERP ECC platform is the stated source platform; tender seeks implementation or migration to SAP S/4HANA with RISE.",
+      "Official pre-bid response states existing processes and data are to be migrated; for new modules the System Integrator prepares Business Blueprint and gap assessment.",
+      "RISE cloud connectivity is to be provided between MPPTCL HQ/network and the cloud platform through MPSWAN or other MPPTCL network; MPPTCL confirmed IPsec VPN through its existing firewall in the pre-bid response.",
+      "Analytics scope references up to 25 reports and 250 KPIs; analytics OEM platform is required to support at least 100 ML models and 100 training runs/experiments per year without additional cost.",
+      "Plant Maintenance functional-location master data and contract management using an Icertis/Ariba BOM item appear in pre-bid clarifications.",
+      "MPPTCL marked OPGW customer portal as not in use in one pre-bid response; do not assume that interface exists.",
+      "Pre-bid query challenged generic SAP Joule use-case scope and requested specific use cases; final AI scope and contractual acceptance criteria remain to be checked.",
+      "Technical evaluation/award, signed contract, final module scope, migration completion, cloud data residency, deployed ML/Joule and go-live remain unverified."
     ],
     "evidence_claim_ids": [
-      "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026"
+      "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026",
+      "CLM-MPPTCL-SAP-S4-PREBID-SCOPE-2026"
     ],
     "process_volume": "unknown",
     "current_production_status": "tender_observed_migration_status_not_verified",
@@ -146,7 +151,7 @@
     "integration_status": "not_verified",
     "process_gap_status": "not_assessed",
     "approved_for_automation": false,
-    "notes": "Migration itself is an active procurement/change programme candidate; do not design a replacement ERP or parallel financial/asset platform."
+    "notes": "Procurement-scope baseline is richer than a generic ERP migration label. Use it to prevent duplicate ERP/analytics/contract-management recommendations. All current process volumes, controls, owners, gaps and production status remain unverified; no automation approval."
   },
   {
     "process_id": "MP-SLDC-PROC-ABT-AMR-SEA-DSM-002",
