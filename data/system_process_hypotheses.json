@@ -162,5 +162,120 @@
     "approved_for_automation": false,
     "personal_data_values_collected": false,
     "notes": "Manual records are treated as historical process references. No market transactions, farmer/trader personal records, payment values, bank details or employee identities are collected."
+  },
+  {
+    "hypothesis_id": "MPMKVVCL-PROC-ERP-CROSS-FUNCTIONAL-001",
+    "system_candidate_id": "MP-PSU-DISCOM-CENTRAL",
+    "system_name": "MPMKVVCL Oracle ERP / SI Project",
+    "process_name": "HR, finance, project and supply-chain transaction lifecycle",
+    "process_domain": "utility_internal_enterprise_operations",
+    "documented_actor_roles": [
+      "HR roles",
+      "Finance and Accounts roles",
+      "Project roles",
+      "Procurement and Inventory roles"
+    ],
+    "workflow_steps": [
+      "Official company page documents ERP modules for HR, Finance and Accounts, Project and Supply Chain including Procurement and Inventory.",
+      "Page reports connectivity across distribution centres, subdivisions, divisions, circles, regional and corporate offices.",
+      "Current approval chains, transaction volumes, exceptions and role permissions are not published."
+    ],
+    "source_urls": [
+      "https://portal.mpcz.in/web/pioneering-initiatives/"
+    ],
+    "evidence_claim_ids": [
+      "CLM-MP-MPMKVVCL-ERP-MODULES-2010"
+    ],
+    "evidence_status": "official_company_page_documents_historic_ERP_modules",
+    "current_production_status": "not_verified",
+    "current_employee_usage": "not_verified",
+    "process_volume": "unknown",
+    "current_sop_status": "not_verified",
+    "integration_status": "not_verified",
+    "process_gap_status": "not_assessed",
+    "candidate_status": "documented_system_scope_process_candidate_only",
+    "automation_opportunity_status": "not_assessed_no_verified_gap",
+    "approved_for_automation": false,
+    "personal_data_values_collected": false,
+    "notes": "Do not propose replacement ERP or duplicate HR/finance/procurement automation until current modules and system-of-record roles are verified."
+  },
+  {
+    "hypothesis_id": "MP-SLDC-PROC-SCHEDULING-DSM-001",
+    "system_candidate_id": "MP-ENTITY-STATE-LOAD-DESPATCH-CENTRE",
+    "system_name": "MP SLDC scheduling and commercial systems",
+    "process_name": "Day-ahead schedule, real-time revision, implemented schedule and energy accounting",
+    "process_domain": "grid_scheduling_dispatch_metering_and_energy_accounting",
+    "documented_actor_roles": [
+      "SLDC scheduling roles",
+      "DISCOM scheduling roles",
+      "Generating station roles",
+      "Grid users / open-access participants"
+    ],
+    "workflow_steps": [
+      "Prepare day-ahead requisitions and schedules.",
+      "Process real-time schedule revisions during contingencies.",
+      "Prepare implemented schedules after operating day.",
+      "Collect ABT-compliant meter data.",
+      "Prepare weekly State DSM, renewable energy and reactive energy accounts.",
+      "Publish schedules and commercial reports."
+    ],
+    "source_urls": [
+      "https://sldcmpindia.in/",
+      "https://sldcmpindia.com/uploads/download/operatingprocedure1.pdf"
+    ],
+    "evidence_claim_ids": [
+      "CLM-MP-SLDC-SCHEDULING-PROCESS-2024",
+      "CLM-MP-SLDC-PORTAL-CAPABILITIES-2026"
+    ],
+    "evidence_status": "official_2024_procedure_and_public_portal_menu",
+    "current_production_status": "not_verified",
+    "current_employee_usage": "not_verified",
+    "process_volume": "unknown",
+    "current_sop_status": "2024_procedure_current_revision_not_verified",
+    "integration_status": "ABT_and_WBES_integration_not_verified",
+    "process_gap_status": "not_assessed",
+    "candidate_status": "documented_process_candidate_only",
+    "automation_opportunity_status": "not_assessed_no_verified_gap",
+    "approved_for_automation": false,
+    "personal_data_values_collected": false,
+    "notes": "Grid scheduling is safety-critical. Any future AI must be advisory, human-authorised, deterministic-control compatible and isolated from live grid operation."
+  },
+  {
+    "hypothesis_id": "MPERC-PROC-PETITION-EFILING-001",
+    "system_candidate_id": "MP-REGULATOR-ELECTRICITY",
+    "system_name": "MPERC e-Filing Portal",
+    "process_name": "Regulatory petition electronic submission and fee processing",
+    "process_domain": "statutory_regulatory_case_intake",
+    "documented_actor_roles": [
+      "Petitioner / stakeholder",
+      "Counsel / advocate",
+      "Commission registry roles not verified"
+    ],
+    "workflow_steps": [
+      "Stakeholder registers.",
+      "Petitioner enters general information and receives reference number.",
+      "Respondent, related petition, asset details and attachments are entered.",
+      "System calculates petition/application fee.",
+      "Fee is paid through RTGS, NEFT or online payment as described in filing instructions.",
+      "Registry scrutiny and defect workflows require further evidence."
+    ],
+    "source_urls": [
+      "https://mperc.in/page/e-filing"
+    ],
+    "evidence_claim_ids": [
+      "CLM-MPERC-EFILING-LAUNCH-AND-PHYSICAL-TRANSITION-2024"
+    ],
+    "evidence_status": "official_launch_and_manual_links_observed",
+    "current_production_status": "not_verified",
+    "current_employee_usage": "not_verified",
+    "process_volume": "unknown",
+    "current_sop_status": "subsequent_physical_filing_transition_order_unknown",
+    "integration_status": "not_verified",
+    "process_gap_status": "not_assessed",
+    "candidate_status": "documented_process_candidate_only",
+    "automation_opportunity_status": "not_assessed_no_verified_gap",
+    "approved_for_automation": false,
+    "personal_data_values_collected": false,
+    "notes": "No legal decision automation proposed; verify current filing rules and Commission registry controls."
   }
 ]
