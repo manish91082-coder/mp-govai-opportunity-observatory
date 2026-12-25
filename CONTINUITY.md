@@ -2307,3 +2307,12 @@ Added seven source records and seven evidence claims to the canonical registries
 - Seven P1 candidates have additional source/claim references; all sources remain manual-review-only, disabled and pending terms review.
 - Important stale-directory exception: IGOD lists Madhya Pradesh Stock Exchange Limited. SEBI's 9 June 2015 order allowed its exit as a stock exchange and directed a name change and cessation of 'Stock Exchange' wording. The P1 record now carries a lifecycle review alert; do not treat it as an operating recognised stock exchange. Current corporate existence and Government ownership/control remain unverified.
 - P1 dashboard now exposes alternate evidence links and lifecycle alerts. The primary-source review is still incomplete for the remaining missing website entries and legal parentage.
+
+
+## MP power-sector institutional and technology crosswalk — 25 December 2026
+Added `data/p1_power_sector_crosswalk.json` using the Madhya Pradesh Electricity Regulatory Commission's official Important Links utility roster. It identifies seven MP power-sector utilities and reconciles five IGOD P1 directory memberships to canonical entity records using documented official-name/abbreviation variants. The source is a regulator directory, not an incorporation or shareholding instrument.
+- Five IGOD P1 membership rows now connect to five canonical power utility entity records without overwriting the original exact-name-match status or asserting legal parentage.
+- Four of those memberships have 15 linked system observations (10 Power Management, 2 Central DISCOM, 1 Generation, 2 Transmission); East DISCOM has no system observation linked in this dataset.
+- Five P1 memberships connect to 9 technology tender records (Power Management 1, Transmission 4, Generation 2, East DISCOM 1, Central DISCOM 1).
+- The MPERC roster also lists Paschim Kshetra DISCOM and Urja Vikas Nigam. Paschim DISCOM has 3 existing tender records but no matching membership in the current 67-row IGOD P1 queue. It is retained as an external roster-only coverage gap, not inserted as a fabricated IGOD membership.
+- Current tender lifecycle and award statuses remain unchanged; this crosswalk does not claim a contract was awarded or that any system is operational merely because a procurement or observation record exists.
