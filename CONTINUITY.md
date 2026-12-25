@@ -2210,3 +2210,13 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - No consultancy deliverables, acceptance, SI award, migration completion or production go-live inferred.
 - Cross-procurement deliverable reconciliation is now mandatory to avoid duplicate discovery, architecture, fit-gap or KPI work.
 - Next gate: official 2025 AOC/agreement and accepted consultancy outputs; official 2026 technical/financial evaluation, AOC and final SI contract.
+
+## Dashboard-first execution pivot — 25 December 2026
+- Owner direction: stop narrow, deep, serial research loops. The product goal is one public, read-only, Hindi-first statewide dashboard covering all MP ministries/departments, HODs/directorates, corporations/nigams, boards, PSUs, authorities, commissions and eligible institutions; show their known problems/process evidence, AI/non-AI automation opportunities, existing systems/technology upgrade signals and technology tenders.
+- Delivery priority changed to dashboard-first. Existing research remains evidence input; no further single-entity deep dive should block public MVP delivery.
+- Existing frontend already had six workspaces (overview, entities, tenders, opportunities, evidence, Mini-DPR). This execution upgrades the overview into a real command view with explicit directory/system/process/hypothesis/tender/energy coverage and evidence caveats.
+- Added data loader bindings for Energy architecture, Energy process baseline, MPPTCL SAP scope, MPPMCL application inventory, system owner validation queue and tender documents.
+- Dashboard must not imply complete coverage, official Government status, automated monitoring, live integrations, AI runtime or verified opportunity where not evidenced.
+- Public dashboard deploy target: Vercel Hobby, Git-linked to canonical GitHub repository, with static JSON data. No paid infrastructure, no TinyFish and no production Government connectivity.
+- Research priority thereafter: broad statewide entity and tender coverage, not deeper MPPTCL-only procurement chronology. Back-end data improvements continue incrementally and in parallel without blocking dashboard availability.
+- Current data truth: 56 e-Service labels; 86 mixed entity candidates; 2 office records; 31 digital-system observations; 6 statewide process observations; 12 tender records; 5 core opportunity hypotheses plus departmental/MSME/legal hypotheses; 0 confirmed opportunity records. These measures are not additive and are not complete statewide coverage.
