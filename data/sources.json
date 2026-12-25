@@ -3047,5 +3047,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-25",
     "notes": "Role structure only; no personal names retained in the project dataset and no individual responsibilities inferred beyond the chart's reporting line."
+  },
+  {
+    "source_id": "SRC-MPPTCL-SAP-S4-PREBID-CLARIFICATIONS-2026",
+    "publisher": "MP Power Transmission Company Limited / Madhya Pradesh eProcurement System",
+    "title": "MPPTCL IT/TR-03/2026 — official pre-bid query responses for SAP ECC to S/4HANA with RISE",
+    "url": "https://mptenders.gov.in/nicgep/FrontEndFileDownloadServlet?marap=VWZHK1pjK1FTTkNEU1RWUmFLaHRVdHU0NWZhYmM0Wk1jdEE2endsakY1YjlxSzZES3c1TGZrM2pQVExJSm15RXc5NDNuVFBkWGpsUQpTOGJBWDN0eWtmMUtRWER4TnhnYWIvbmRIR0lkMmRiNHdlVTNrWlJSbVpETFBkRVdtU0hZ",
+    "host": "mptenders.gov.in",
+    "source_type": "official_tender_prebid_clarification",
+    "scope": "Official pre-bid response document for IT/TR-03/2026. Publicly indexed sections describe RISE cloud connectivity through MPSWAN/IPsec VPN, migration of existing processes/data, business blueprint and gap assessment for new modules, 25 reports and 250 KPIs, analytics platform capability for at least 100 ML models and 100 training runs/experiments annually without additional cost, SAP Joule scope clarification request, Plant Maintenance functional-location master data, Icertis/Ariba contract-management BOM item, and OPGW customer portal marked not in use. Each item remains tender-scope evidence, not implementation evidence.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Official portal-hosted pre-bid PDF. No login or live system access. Scope statements are not proof of final contract, implementation, model deployment or production use."
   }
 ]
