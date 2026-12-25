@@ -1,3 +1,10 @@
+## 4.42 — 25 December 2026
+- Added official MPPTCL SAP S/4HANA/RISE pre-bid clarification source and evidence claim.
+- Added nine-scope-item procurement baseline covering migration, fit-gap, cloud connectivity, KPI/analytics, ML capability requirement, SAP Joule ambiguity, Plant Maintenance master data, Icertis/Ariba and inactive OPGW portal.
+- Official portal stage index exposes evaluation and AOC stages, but stage result documents/AOC not retrieved. Third-party technical evaluation summary remains an unverified lead only.
+- Added evidence-bounded regression test; no implementation, award, ML/GenAI deployment or automation approval inferred.
+
+
 ## 4.41 — 25 December 2026
 - Run #509 SUCCESS: 228 tests passed; dataset validation and JavaScript syntax passed.
 - Accepted regression tests for tender lifecycle separation and MPPMCL nine-app public-link inventory.
