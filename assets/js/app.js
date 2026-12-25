@@ -343,8 +343,22 @@
     ].join("");
     $("#igod-category-table").innerHTML = categories.length ? categories.map(x => `<tr><td>${esc(x.category_label)}</td><td>${esc(x.result_count)}</td><td>${esc(x.captured_named_entries)} / ${esc(x.result_count)}</td><td>${esc(x.page_last_updated)}</td><td>${esc(x.capture_status)}</td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
     const q = state.query.toLowerCase();
+    const membershipCrosswalk = data().igod_membership_entity_crosswalk || {};
+    const membershipLinks = new Map((membershipCrosswalk.records || []).map(x => [x.membership_id,x]));
     const membershipRows = memberships.filter(x => `${x.display_name} ${x.directory_category}`.toLowerCase().includes(q));
-    $("#igod-membership-table").innerHTML = membershipRows.length ? membershipRows.map(x => `<tr><td>${esc(x.directory_category)}</td><td>${esc(x.display_name)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Website</a>` : "Not listed"}</td><td>${esc(x.parent_relationship_status)}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
+    const mx = membershipCrosswalk.summary || {};
+    $("#igod-membership-crosswalk-summary").innerHTML = [
+      metric("Raw IGOD memberships", mx.membership_count || memberships.length, "Directory categories are not legal entity types"),
+      metric("Unique exact entity matches", mx.unique_exact_entity_matches || 0, "Name/alias match only; human confirmation pending"),
+      metric("No exact entity match", mx.no_exact_entity_match || 0, "Requires evidence-led identity review"),
+      metric("With child relationship reconciliation", mx.memberships_with_child_relationship_reconciliation || 0, "Directory parent placement only")
+    ].join("");
+    $("#igod-membership-table").innerHTML = membershipRows.length ? membershipRows.map(x => {
+      const link = membershipLinks.get(x.membership_id);
+      const entityText = link?.canonical_entity_id ? link.canonical_entity_id + " · review pending" : link?.entity_match_status === "ambiguous_exact_name_match" ? "Ambiguous exact match" : "No exact entity match";
+      const entityStatus = link?.canonical_entity_id ? "Exact name candidate" : link?.entity_match_status === "ambiguous_exact_name_match" ? "Manual resolution" : "Unreconciled";
+      return `<tr><td>${esc(x.directory_category)}</td><td>${esc(x.display_name)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Website</a>` : "Not listed"}</td><td><div>${esc(entityText)}</div><div class="muted">${esc(entityStatus)}</div></td><td>${esc(x.parent_relationship_status)}</td></tr>`;
+    }).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
     const coverageData = data().entity_coverage || {};
     const coverageRows = coverageData.records || [];
     const coverageSummary = coverageData.summary || {};
