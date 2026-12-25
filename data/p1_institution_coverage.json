@@ -21,7 +21,13 @@
       "Boards / Undertakings": 25,
       "PSUs / JVs / Companies / Societies": 7
     },
-    "alternate_official_website_candidates": 5
+    "alternate_official_website_candidates": 5,
+    "memberships_with_regulator_roster_name_variant": 5,
+    "memberships_with_exact_entity_linked_tenders": 5,
+    "tender_records_linked_to_p1_memberships": 9,
+    "tender_records_in_sector_roster": 12,
+    "sector_roster_source_id": "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026",
+    "tender_linkage_method_note": "P1 tender counts use separately documented official-name-variant crosswalk, not exact name matches; exact entity match count remains unchanged."
   },
   "records": [
     {
@@ -799,11 +805,17 @@
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
       "system_observation_ids": [],
-      "tender_ids": [],
+      "tender_ids": [
+        "2026_MPPMC_502619_1"
+      ],
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 2,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-POWER-MANAGEMENT"
+      ],
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-010",
@@ -835,11 +847,17 @@
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
       "system_observation_ids": [],
-      "tender_ids": [],
+      "tender_ids": [
+        "2025_MKVVC_412613_1"
+      ],
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 2,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-DISCOM-CENTRAL"
+      ],
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-012",
@@ -1135,11 +1153,18 @@
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
       "system_observation_ids": [],
-      "tender_ids": [],
+      "tender_ids": [
+        "2026_MPPGC_530872_1",
+        "2026_MPPGC_838981_1"
+      ],
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 2,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-POWER-GENERATION"
+      ],
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-PSUS-003",
@@ -1171,11 +1196,17 @@
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
       "system_observation_ids": [],
-      "tender_ids": [],
+      "tender_ids": [
+        "2026_PKVVC_539545_1"
+      ],
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 2,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-DISCOM-EAST"
+      ],
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-PSUS-005",
@@ -1189,11 +1220,20 @@
       "exact_identity_match_status": "no_exact_name_match",
       "legal_parentage_verified": false,
       "system_observation_ids": [],
-      "tender_ids": [],
+      "tender_ids": [
+        "2026_MPPTC_496243_1",
+        "2026_MPPTC_533652_1",
+        "2026_MPPTC_483722_1",
+        "2025_MPPTC_398968_1"
+      ],
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 2,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "official_name_variant_entity_candidate_ids": [
+        "MP-PSU-POWER-TRANSMISSION"
+      ],
+      "tender_link_method": "canonical issuer_entity_id joined through MPERC roster-backed IGOD name variant"
     },
     {
       "membership_id": "IGOD-MP-PSUS-006",
