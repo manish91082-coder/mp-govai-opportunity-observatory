@@ -178,13 +178,15 @@ class StructureTests(unittest.TestCase):
         self.assertEqual(len(rels),55)
         self.assertEqual(len({x["district_candidate_id"] for x in rels}),55)
         self.assertEqual({x["district_candidate_id"] for x in rels},{x["district_candidate_id"] for x in districts})
-        division_ids={x["division_candidate_id"] for x in divisions}
+        division_by_id={x["division_candidate_id"]:x for x in divisions}
+        division_ids=set(division_by_id)
         district_by_id={x["district_candidate_id"]:x for x in districts}
         self.assertTrue(all(x["candidate_parent_division_id"] in division_ids for x in rels))
         for row in rels:
             district=district_by_id[row["district_candidate_id"]]
+            division=division_by_id[row["candidate_parent_division_id"]]
             self.assertEqual(row["district_name"],district["display_name"])
-            self.assertEqual(row["division_id"] if "division_id" in row else row["candidate_parent_division_id"],row["candidate_parent_division_id"])
+            self.assertEqual(row["division_name"],division["display_name"])
             self.assertEqual(row.get("parent_division_id"),district.get("parent_division_id"))
             self.assertIn(row["source_id"],sources)
             self.assertIn(row["source_evidence_id"],claims)
