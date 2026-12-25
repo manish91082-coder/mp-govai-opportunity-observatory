@@ -20,7 +20,8 @@
       "Statutory / Autonomous Bodies": 9,
       "Boards / Undertakings": 25,
       "PSUs / JVs / Companies / Societies": 7
-    }
+    },
+    "alternate_official_website_candidates": 5
   },
   "records": [
     {
@@ -745,7 +746,10 @@
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 1,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "alternate_official_website_url": "https://mpforest.gov.in/ecotourism/",
+      "alternate_website_source_id": "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+      "alternate_website_status": "candidate_not_directly_verified"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-007",
@@ -871,7 +875,10 @@
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 1,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "alternate_official_website_url": "http://www.mpsfdc.com/",
+      "alternate_website_source_id": "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+      "alternate_website_status": "candidate_not_directly_verified"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-014",
@@ -925,7 +932,10 @@
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 1,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "alternate_official_website_url": "https://mpforest.gov.in/mpsbb/",
+      "alternate_website_source_id": "SRC-MPFOREST-MPSFRI-INSTITUTION-LINKS",
+      "alternate_website_status": "candidate_not_directly_verified"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-017",
@@ -943,7 +953,10 @@
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 1,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "alternate_official_website_url": "https://www.mfpfederation.org/",
+      "alternate_website_source_id": "SRC-TRIFED-MP-MFP-MEMBER-FEDERATION",
+      "alternate_website_status": "candidate_not_directly_verified"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-018",
@@ -1033,7 +1046,10 @@
       "workflow_hypothesis_ids": [],
       "source_relationship_record_count": 1,
       "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution",
+      "alternate_official_website_url": "https://mprenewable.nic.in/",
+      "alternate_website_source_id": "SRC-MPUVNL-OFFICIAL-RFP-2024",
+      "alternate_website_status": "candidate_not_directly_verified"
     },
     {
       "membership_id": "IGOD-MP-BOARDS-023",
