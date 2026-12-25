@@ -4045,5 +4045,18 @@
     "confidence": "moderate_pending_primary_source",
     "scope_limit": "Secondary mirror reproduces the 1995 Madhya Pradesh Act establishing the State Commission for Backward Classes. Original Madhya Pradesh Gazette and current amendment/constitution orders remain to be obtained.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026",
+    "claim_text": "The Madhya Pradesh Electricity Regulatory Commission's official Important Links page lists seven MP power-sector utilities: M.P. Power Management Company Limited, MP Power Transmission Company Limited, MP Power Generating Company Limited, Poorv Kshetra DISCOM, Paschim Kshetra DISCOM, Madhya Kshetra DISCOM and Madhya Pradesh Urja Vikas Nigam Limited.",
+    "publisher": "Madhya Pradesh Electricity Regulatory Commission",
+    "source_url": "https://mperc.in/page/important-links",
+    "published_date": null,
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_names_and_directory_membership_only",
+    "scope_limit": "Utility names and linked destinations on MPERC important-links page; does not independently establish current legal form, shareholding, parentage or operating status.",
+    "review_required": true
   }
 ]
