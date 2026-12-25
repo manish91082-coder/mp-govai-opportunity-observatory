@@ -2446,3 +2446,29 @@ Do not describe the assistant as fully live until a private provider key is supp
 - After documentation-only continuity updates, GitHub main advanced to `8b49512d55303a55e1bc9f67699c8c6e85f167fa`; GitHub Actions #675 passed. No application code changed after deployed SHA 5650a2f; the difference is documentation/checkpoint updates only.
 - Attempt to deploy the documentation-only HEAD was blocked by Vercel HTTP 402 `api-deployments-free-per-day`: more than 100 deployments in 24 hours, retry after 86400 seconds. Do not retry through the API, CLI or another route to bypass this cap. Wait for quota reset or ask the account owner to resolve the plan/resource limit. Existing READY production deployment remains healthy.
 - Next deployment should be a single consolidated release after the Vercel quota reset, and only if application code changed. Avoid repeated deployments per commit; batch changes and use one release candidate.
+
+
+## Execution checkpoint — 25 December 2026, alias integrity and release verification
+
+### GitHub and release
+- Current GitHub `main` at checkpoint: `01494aa00df3baac4db56509dc6ecd9beb785d8a` (`fix: make entity alias sync idempotent`).
+- GitHub Actions #678 completed SUCCESS on that exact SHA; dataset validation, all structure tests and JS syntax checks passed.
+- Vercel production deployment `dpl_cvmymd9vs9h8BGos6n4pn4ocAT8f` is READY on the canonical production alias and was built from the exact SHA above. Deployment viewer's prior “Couldn't open Deployments” issue is resolved; `open_deployments` now returns the current live deployment card.
+- Live production `GET /api/health` returned HTTP 200 and confirmed Neon DB connectivity with 86 institutions, 16 relationships, 246 sources, 216 evidence claims, 31 systems, 15 process observations, 12 tender candidates, 5 opportunity hypotheses and 0 enabled source monitors.
+- Live production `GET /api/assistant` returned HTTP 405 METHOD_NOT_ALLOWED as expected; the assistant route requires POST. This is not a successful AI inference test.
+- Vercel environment inventory confirms `DATABASE_URL`, `AI_PROVIDER=gemini`, `AI_MODEL=gemini-3.5-flash-lite`; `AI_API_KEY` is absent. Real LLM inference is still not configured.
+
+### Database integrity findings
+- SQL audit: 49 alias rows but only 33 distinct (entity_id, alias) pairs. Sixteen pairs have two copies each. Duplicate examples include aliases for PHME, Animal Husbandry, MSME, MPPHSC, NHM MP and Land Resource Management. No rows were deleted; controlled deduplication is pending.
+- 216 claims: 211 have at least one source_id; five remain unlinked. The unlinked IDs are `CLM-MP-REVENUE-CLRM-NAME-SEAL-2025-09-08`, `CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026`, `CLM-MPSEDC-MAPIT-ASSETS-PROJECTS-TRANSFER-2021-02-08`, `CLM-MPVS-RULES-QUESTIONS-AND-ASSURANCES-2023`, and `CLM-NIC-MP-EMANDI-HR-PAYROLL-COVERAGE-2026-09`. Each has a source_url in its JSON record; source matching by exact URL did not find a source row for these five.
+- Fixed the repeat-sync alias insert in `scripts/sync_public_json_to_postgres.js`: it now sets `language_code='und'` and uses the explicit unique key `(entity_id,alias,language_code)`. This makes future upserts idempotent for untagged aliases. Existing duplicate null-language rows are intentionally untouched pending a reviewed cleanup migration.
+- Manual Neon sync workflow exists at `.github/workflows/sync-database.yml`, but has not yet been run. Do not claim the GitHub-to-Neon repeatable sync is proven until it completes successfully. Verify the required private GitHub Actions `DATABASE_URL` secret before dispatch; do not expose the value.
+
+### Next exact execution point
+1. Reconcile the five unlinked claim source URLs against `data/sources.json`; add only exact, verified mappings.
+2. Prepare a non-destructive alias deduplication report/migration, preserving provenance and reviewing all 16 duplicate pairs before any deletion.
+3. Verify the private GitHub Actions `DATABASE_URL` secret is present, then run the manual `Sync Public Research Data to Neon` workflow once and reconcile DB row counts against the JSON source of truth.
+4. Obtain/configure the private Google AI Studio key as Vercel `AI_API_KEY`; run an actual POST Hindi/English assistant request and verify citations and `govai.ai_runs`.
+5. Continue the statewide dashboard coverage build only after the sync and AI gates are measurable; keep the seven dashboard workspaces, statewide institutions, internal process automation, existing-system upgrade and technology tenders as the product's core.
+
+Do not delete aliases, modify production Government records, enable source monitoring, or claim AI inference is active without explicit evidence and appropriate review.
