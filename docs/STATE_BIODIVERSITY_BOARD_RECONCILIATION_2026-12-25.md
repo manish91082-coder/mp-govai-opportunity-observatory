@@ -3,11 +3,11 @@
 **Date:** 25 December 2026  
 **Project:** MP GovAI Opportunity Observatory  
 **Workstream:** Phase 1 — Master Government Entity Registry  
-**Status:** Board entity and Forest affiliation recorded as officially reported; original 11 April 2005 notification pending.
+**Status:** Board entity and Forest affiliation recorded as officially reported; Board effective date now corroborated as 11 April 2005; original 11 April 2005 notification PDF still pending.
 
 ## 1. Decision
 
-Add the Madhya Pradesh State Biodiversity Board (MPSBB) as a separate statutory Board node in the statewide institutional graph, linked to the Forest Department based on the Board's own official publication. Do not classify it as a department or office. Keep its `effective_from` null until the original constitution notification is retrieved.
+Maintain the Madhya Pradesh State Biodiversity Board (MPSBB) as a separate statutory Board node in the statewide institutional graph, linked to the Forest Department based on the Board's own official publication. Do not classify it as a department or office. Record `effective_from=2005-04-11` as officially reported by converging Government publications, while retaining `original_constitution_notification_retrieved=false` until the original Gazette is inspected.
 
 ## 2. Evidence
 
@@ -73,7 +73,7 @@ This is the same reference and date that the Government of India-hosted Rules PD
 - MPSBB `parent_entity_id`: `MP-DEPT-FOREST`.
 - `data/relationships.json`: added `REL-MP-FOREST-DEPT-TO-STATE-BIODIVERSITY-BOARD` with relationship type `statutory_autonomous_body_of`.
 - The existing Gazette No.309 claim now also references the MPSBB Board entity.
-- MPSBB `effective_from` remains null; 11 April 2005 is stored as a reported constitution-notification date, not a verified effective date.
+- MPSBB `effective_from=2005-04-11` is now recorded as officially reported by the NBA 2008-09 Annual Report and official MPSBB publications; original 2005 notice remains unretrieved.
 - Forest and Panchayat remain `directory_candidate` / pending GAD Schedule reconciliation. No department Schedule crosswalk entry is promoted.
 
 ## 4. Current counts and CI
@@ -97,3 +97,36 @@ GitHub Actions Run #425: SUCCESS; 216 tests passed, dataset validation and JavaS
 Retrieve the original notification dated 11 April 2005, `F 1-2-2002-LVII`. Record its Gazette number, printed pages, complete operative text, issuer, commencement and SHA-256. Compare it against the Annual Report's 2004 Rules reference without merging the instruments.
 
 Continue the separate Business (Allocation) Rules workstream: original Gazette No.378/2014 and the complete current Schedule remain outstanding. Neither the MPSBB Board's Forest affiliation nor the Board composition reference proves Forest's current Business Allocation Schedule placement.
+
+
+## 2F. Additional official date corroboration and annual-report reconciliation
+
+### Official MP Forest-hosted Biodiversity Quiz/Leadership Book, 2019
+Printed page 33, section 11.2:
+- MP Biological Diversity Rules, 2004 notified 17.12.2004 under Section 63(1).
+- Separate sentence: notification regarding constitution of the Board issued on 11 April 2005.
+
+Source: https://mpforest.gov.in/mpsbb/LatestNews/Biodiversity%20English%20Book.pdf  
+Claim: `CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019`
+
+This is a State Forest-hosted Board publication and independently separates the two dates.
+
+### NBA Annual Report 2008–2009
+- Printed page 44, section 3.7, says MPSBB was constituted by the State Government **w.e.f. 11 April 2005**.
+- Printed page 32 table is titled “The following states have notified the SBB rules”; it lists Madhya Pradesh with `F-1-2-2002-L VII` dated 17.12.04. This is a Rules table, not the Board effective-date statement.
+
+Source: https://nirantar.moef.gov.in/reports_docs/20240531_133100.pdf  
+Claim: `CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11`
+
+### NBA Annual Report 2004–2005
+- Printed page 31 records “Chairman: Not yet notified”.
+- The same section's Activities heading cites `F.1-2/2003/LVII` dated 17 Dec 2004 while describing the MP Biological Diversity Rules, 2004.
+- Printed page 20 also lists that Rules reference.
+
+Source: https://nirantar.moef.gov.in/reports_docs/20240531_133403.pdf  
+Claim: `CLM-NBA-AR-2004-05-MP-SBB-CHAIRMAN-NOT-YET-NOTIFIED-RULES-REFERENCE`
+
+### Conclusion on the date/reference discrepancy
+The 2004–05 NBA report is a pre-constitution snapshot and identifies the 2004 Rules notice; the 2008–09 NBA narrative and 2019/2024 MPSBB official publications report constitution on 11 April 2005. Gazette No.309/2025 quotes the separate 11 April 2005 notification No. F 1-2-2002-LVII and says it was published in the MP Extraordinary Gazette on the same date.
+
+Accordingly, MPSBB `effective_from` is now recorded as `2005-04-11` with an **officially reported** status. The original 2005 Gazette PDF has not yet been retrieved, so its full operative wording, exact printed pages and SHA-256 remain pending. The NBA Annual Report 2005–06 p45 row and the 2008–09 p32 Rules-table row remain recorded as documentary table anomalies and are not used to override the converging Board constitution date evidence.

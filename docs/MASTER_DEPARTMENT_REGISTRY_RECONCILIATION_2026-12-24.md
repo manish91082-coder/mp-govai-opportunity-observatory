@@ -168,3 +168,38 @@ Sources 147; evidence claims 171; entities 70; institutional relationships 4; of
 
 ### Next work
 Retrieve the original Board notification dated 11 Apr 2005, No. F 1-2-2002-LVII, record issue number/pages/operative text/commencement/hash and reconcile the NBA Annual Report table discrepancy. In parallel, continue No.378/2014 and the complete Business (Allocation) Rules Schedule; do not conflate the Biodiversity legal instruments with departmental allocation rules.
+
+
+## 13. MPSBB constitution effective date corroborated by official publications — 25 December 2026
+
+### 13.1 Effective date
+The entity record now sets MPSBB `effective_from=2005-04-11` with status **officially reported**. The date is supported by:
+- NBA Annual Report 2008–09, printed p44, section 3.7: State Government constituted MPSBB w.e.f. 11 April 2005.
+- MP Forest-hosted official MPSBB Biodiversity Quiz/Leadership Book 2019, printed p33: MP Rules were notified 17.12.2004; Board constitution notification was issued 11 April 2005.
+- MPSBB RFP No. MPSBB/2280, 04 Oct 2024, printed p5: constitution notification issued 11 April 2005.
+- Gazette No.309/2025: quotes Board notification `F 1-2-2002-LVII` dated 11 April 2005 and says it was published in the MP Extraordinary Gazette on the same date.
+
+The original 2005 Gazette PDF is still not retrieved. Thus the effective date is officially reported, but the exact operative clause, original issue pages and hash have not been independently inspected.
+
+### 13.2 Annual-report reference anomaly
+- NBA Annual Report 2004–05, p31: “Chairman: Not yet notified”; its Activities section identifies `F.1-2/2003/LVII` dated 17 Dec 2004 with the 2004 Rules. p20 lists the same reference.
+- NBA Annual Report 2005–06, p45: the “State Biodiversity Boards notified the establishment (till March 2006)” table lists `F.1-2/2003/LVII-Bhopal` dated 17 Dec 2004 for MP. This is preserved as a documentary anomaly; the same number/date are the 2004 Rules notification.
+- NBA Annual Report 2008–09, p32: its table is explicitly “The following states have notified the SBB rules” and gives `F-1-2-2002-L VII` dated 17 Dec 2004; this is not the Board effective-date statement. Its p44 narrative separately says the Board was constituted w.e.f. 11 Apr 2005.
+
+These old table references are retained as the reports state them, but they are not treated as the original 2005 Board constitution notice.
+
+### 13.3 Canonical model
+- `MP-BODY-STATE-BIODIVERSITY-BOARD.effective_from=2005-04-11` (officially reported).
+- `original_constitution_notification_retrieved=false`.
+- Board-to-Forest affiliation relation `effective_from=null`; affiliation start date is not independently established.
+- 2004 Rules remain 17 Dec 2004, `F.1-2/2003/LVII`, Gazette S.No.562.
+- 2005 Board constitution notice reference remains `F 1-2-2002-LVII`, 11 Apr 2005, as quoted by Gazette No.309/2025; original PDF pending.
+
+### 13.4 New evidence records
+Sources: 150; claims: 174. New sources and claims are in `data/sources.json` and `data/evidence_claims.json` under:
+- `SRC-MPFOREST-MPSBB-QUIZ-BOOK-2019` / `CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019`
+- `SRC-NBA-ANNUAL-REPORT-2008-09-MP-SBB` / `CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11`
+- `SRC-NBA-ANNUAL-REPORT-2004-05-MP-SBB` / `CLM-NBA-AR-2004-05-MP-SBB-CHAIRMAN-NOT-YET-NOTIFIED-RULES-REFERENCE`
+
+### 13.5 Next legal task
+Obtain original Gazette Extraordinary of 11 Apr 2005 and inspect notification `F 1-2-2002-LVII`, including operative text, commencement and printed pages. Continue original Gazette No.378/2014 and full current Business (Allocation) Schedule independently; the MPSBB determination does not resolve Forest/Panchayat Schedule placement.

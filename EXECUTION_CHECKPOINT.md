@@ -964,3 +964,15 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Counts: sources 147; claims 171; entities 70; institutional relationships 4; offices 1; 56 department selector and Schedule crosswalk rows unchanged.
 - Data commit d5e2284c; test correction 03121718; Run #425 SUCCESS (216 tests, dataset validation and JavaScript syntax passed).
 - Board effective_from remains null; original 2005 notice not retrieved; Forest and Panchayat remain unmatched in the Business (Allocation) Schedule; authoritative department count null.
+
+
+## MPSBB effective date and report reconciliation — 25 Dec 2026
+
+- MPSBB `effective_from` now set to `2005-04-11` as **officially reported**.
+- NBA Annual Report 2008–09 p44 explicitly says MPSBB constituted w.e.f. 11 April 2005.
+- Official MP Forest-hosted MPSBB Quiz/Leadership Book 2019 p33 and official MPSBB RFP 2024 p5 state the constitution notification date was 11 April 2005.
+- Gazette No.309/2025 cites the original Board notification `F 1-2-2002-LVII` dated 11 Apr 2005 and publication in the Extraordinary Gazette on that date.
+- Original 2005 notification PDF remains unretrieved; exact operative clause/page/hash pending. Board effective date is marked officially reported, not original-document-verified.
+- NBA AR 2004–05 p31 says Chairman not yet notified and associates `F.1-2/2003/LVII` dated 17 Dec 2004 with the 2004 Rules. NBA AR 2005–06 p45 repeats this reference in a table anomaly; NBA AR 2008–09 p32 is explicitly an SBB Rules table. Keep all report entries as written; do not conflate them with the 11 Apr 2005 constitution notice.
+- Source count 150; evidence claims 174; entities 70; relationships 4; offices 1.
+- Board-to-Forest affiliation edge effective_from stays null; the date of affiliation is not separately established.

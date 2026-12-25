@@ -427,3 +427,26 @@ The Board is a separate Board entity, not a department, directorate or office. I
 
 ### Next execution
 Obtain the original 11 Apr 2005 Board constitution/composition notification No. F 1-2-2002-LVII. Capture Gazette serial, printed pages, operative text, issuing department, commencement and SHA-256. Reconcile the Annual Report 2005–06 reference discrepancy. Continue original Gazette No.378/2014 and full current Business (Allocation) Schedule retrieval in a separate legal workstream.
+
+
+---
+
+## 15. MPSBB constitution date confirmed by converging official reports — 25 December 2026
+
+### Evidence convergence
+The Board's establishment date can now be recorded as officially reported 11 April 2005:
+- NBA Annual Report 2008–09 p44 explicitly says MPSBB was constituted w.e.f. 11 April 2005.
+- Official MP Forest-hosted MPSBB Biodiversity Quiz/Leadership Book 2019 p33 separates 17 Dec 2004 Rules notification from 11 Apr 2005 Board-constitution notification.
+- Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024 p5 reports that its constitution notification was issued on 11 Apr 2005.
+- Gazette No.309/2025 quotes a separate original notification `F 1-2-2002-LVII` dated and published in the MP Extraordinary Gazette on 11 Apr 2005.
+
+### Annual-report references: no longer merged into one supposed notice
+- NBA AR 2004–05 p31 says the Chairman was “Not yet notified”; its Activities text labels `F.1-2/2003/LVII` dated 17 Dec 2004 with the 2004 Rules. p20 likewise shows this reference.
+- NBA AR 2005–06 p45 has an “SBB notified establishment” table which lists that same 17 Dec 2004 Rules reference for MP; preserve this as a historical report-table anomaly.
+- NBA AR 2008–09 p32 is a Rules-notification table, listing F-1-2-2002-L VII dated 17 Dec 2004; p44 independently states Board constituted w.e.f. 11 Apr 2005. Do not use the p32 Rules table as the Board effective-date record.
+
+### Registry treatment
+MPSBB entity `effective_from` is now `2005-04-11` with `effective_date_status` explicitly labelled officially reported. Original 2005 Gazette text remains pending, so the exact operative provision, printed pages and hash are not independently checked. The Board-to-Forest affiliation edge effective date remains null.
+
+### Next
+Retrieve the original Gazette Extraordinary of 11 Apr 2005, notification `F 1-2-2002-LVII`, and record the operative constitution provision and page/hash. The Business (Allocation) Schedule investigation remains separate; Forest/Panchayat are still unresolved there.

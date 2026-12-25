@@ -1879,3 +1879,32 @@ Trace the State Biodiversity Board's original 2005 notification and its administ
 
 ### Exact next legal task
 Retrieve the original Board constitution/composition notification dated 11 Apr 2005, No. `F 1-2-2002-LVII`, to confirm operative wording, exact issuing department, original Gazette issue number/page and commencement. Reconcile the NBA Annual Report 2005–06 table entry against the 2004 Rules notification without conflation. Continue No.378/2014 and full current Business (Allocation) Schedule retrieval separately. Forest/Panchayat department Schedule matches remain unresolved; no department total is asserted.
+
+
+## MPSBB constitution date corroboration and NBA report reconciliation — 25 December 2026
+
+### Effective date now recorded as officially reported
+The MPSBB entity `MP-BODY-STATE-BIODIVERSITY-BOARD` now has `effective_from=2005-04-11`, with `effective_date_status` explicitly labelled **officially reported**, not original-document-verified. This update is supported by several independent Government publications:
+- NBA Annual Report 2008–09, printed p44, section 3.7, says MPSBB was constituted by the State Government “w.e.f. 11 April 2005”.
+- Official MP Forest-hosted MPSBB Biodiversity Quiz/Leadership Book (2019), printed p33, separately says the MP Biological Diversity Rules were notified 17.12.2004 and the Board constitution notification was issued 11 April 2005.
+- Official MPSBB RFP No. MPSBB/2280 dated 04 Oct 2024, p5, reports the Board constitution notification issued 11 April 2005.
+- Gazette No.309/2025 quotes the original Board notification `F 1-2-2002-LVII` dated 11 April 2005 and says it was published in the Madhya Pradesh Extraordinary Gazette on that date.
+
+### NBA Annual Report table references reconciled more precisely
+- NBA Annual Report 2004–05, p31, lists “Chairman: Not yet notified”; its Activities subsection cites `F.1-2/2003/LVII` dated 17 Dec 2004 while describing the MP Biological Diversity Rules, 2004. Its p20 table also lists that same 2004 Rules reference. This is a pre-constitution/transition-stage snapshot, not the original 2005 Board notice.
+- NBA Annual Report 2005–06, p45, table “State Biodiversity Boards notified the establishment (till March 2006)” lists MP as `F.1-2/2003/LVII-Bhopal` dated 17 Dec 2004. This is preserved as a report-table anomaly because that exact reference/date is the separate Rules notification; it is not accepted as the Board's 2005 constitution notice.
+- NBA Annual Report 2008–09, p32, table heading is “The following states have notified the SBB rules”; its MP row lists `F-1-2-2002-L VII` dated 17 Dec 2004. This is a Rules table, not Board constitution date evidence. The same report's p44 narrative separately gives the Board effective date as 11 Apr 2005.
+
+### Canonical state
+- Board entity `MP-BODY-STATE-BIODIVERSITY-BOARD`: `effective_from=2005-04-11`; status officially reported; original notice retrieved=false.
+- Board's Forest affiliation relationship remains `effective_from=null`, because the exact start of the administrative affiliation has not been established separately.
+- The separate 2004 Rules remain 17 Dec 2004, Gazette S.No.562, Notification `F.1-2/2003/LVII`.
+- Original 11 Apr 2005 Gazette/notification `F 1-2-2002-LVII` is still not retrieved; exact operative wording, original issue pages and SHA-256 remain pending.
+
+### Newly registered sources and claims
+Sources added: `SRC-MPFOREST-MPSBB-QUIZ-BOOK-2019`, `SRC-NBA-ANNUAL-REPORT-2008-09-MP-SBB`, `SRC-NBA-ANNUAL-REPORT-2004-05-MP-SBB`.
+Claims added: `CLM-MPSBB-CONSTITUTION-NOTIFICATION-DATE-2005-04-11-BOOK-2019`, `CLM-NBA-AR-2008-09-MPSBB-EFFECTIVE-DATE-2005-04-11`, `CLM-NBA-AR-2004-05-MP-SBB-CHAIRMAN-NOT-YET-NOTIFIED-RULES-REFERENCE`.
+Current counts: 150 sources, 174 claims, 70 entities, four institutional relationships, one office.
+
+### Exact next legal action
+Continue retrieving original Gazette Extraordinary dated 11 Apr 2005, notification `F 1-2-2002-LVII`, from the official Gazette archive or an official MPSBB/Forest records route. Capture full operative text, printed page span, issuer, commencement and SHA-256. Do not downgrade the officially reported effective date merely because the original file is not yet retrieved; do retain the original-document caveat. Continue the separate No.378/2014 and complete Business (Allocation) Rules retrieval.

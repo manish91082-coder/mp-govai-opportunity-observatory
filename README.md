@@ -61,7 +61,7 @@ This repository is Public. Commit only code and public, non-sensitive research. 
 
 ## Current status
 
-**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest accepted data increment: `d5e2284c48a3cd385e312dd6bc9e09a0429a2091`; test correction commit `03121718634fde5610c99a712ced6423093ea65e`; Run #425 SUCCESS (216 tests, dataset validation and JavaScript syntax passed).
+**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest data/test increment: `d3476ae55c7566e241dc67ea0e911832268cbc08`; CI acceptance will be recorded after validation.
 
 The goal remains two connected intelligence engines plus the evidence-grounded dashboard, AI workbench and Concept Note / Mini-DPR decision layer. See [Project Execution Strategy](docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md).
 
@@ -70,14 +70,14 @@ The goal remains two connected intelligence engines plus the evidence-grounded d
 - IGOD Departments listing: 54 results, page footer Last Updated 24 Dec 2026; Directorates / Commissionerates: 15 results, page footer Last Updated 23 Dec 2026.
 - Canonical entity registry: 70 records, including Forest and Panchayat department candidates plus Madhya Pradesh State Biodiversity Board. These do not change the 56-row department selector crosswalk or certify the legal department count.
 - Institutional relationships: 4, including the officially reported MPSBB statutory/autonomous-body relationship to Forest Department. Offices: 1.
-- MPSBB: official 2021 MP Forest-hosted publication self-describes it as a statutory and autonomous body of Forest Department; official MPSBB RFP dated 04 Oct 2024 reports the Board constitution notification as 11 Apr 2005 and identifies MPSBB with Forest Department as joint PIA. The original 2005 notification is not retrieved; MPSBB `effective_from` remains null.
-- Chronology caveat: the 17 Dec 2004 Rules notification is `F.1-2/2003/LVII`, Gazette S.No.562, Biodiversity & Biotechnology Department. Gazette No.309/2025 cites a separate 11 Apr 2005 Board notification `F 1-2-2002-LVII`. The NBA Annual Report 2005–06 establishment table repeats the 2004 Rules reference for MP, creating an unresolved document-identity discrepancy. These instruments remain separate.
+- MPSBB Board constitution/effective date: `2005-04-11`, now recorded as **officially reported**. The NBA 2008–09 Annual Report says constituted w.e.f. 11 April 2005; the official 2019 MPSBB publication and 2024 MPSBB RFP independently report the constitution notification date. Gazette No.309/2025 cites the original notification `F 1-2-2002-LVII` dated 11 April 2005 and the Gazette publication date. The original 2005 Gazette PDF/operative clause remains unretrieved, so the date is not marked original-document-verified.
+- The 17 Dec 2004 Rules notification is `F.1-2/2003/LVII`, Gazette S.No.562, Biodiversity & Biotechnology Department. It is distinct from the 11 Apr 2005 Board constitution notification. NBA annual-report tables contain 17 Dec 2004 entries in Rules/establishment tables; those anomalies are preserved, not silently normalized. The 2004–05 report also recorded “Chairman: Not yet notified” and tied the 17 Dec 2004 reference to the Rules.
 - Forest and Panchayat remain unmatched/pending in the current Business (Allocation) Schedule crosswalk. Gazette/Board references do not constitute a Schedule match.
 - Geography: 55 district candidates, ten divisions, all 55 directory-level district-division relationships officially reported; legal effective dates remain unverified.
 - IGOD institutional inventory: 136 raw memberships, 82 directory-only child edges; 56 profile queue entries, 14 IDs resolved, one profile reviewed, 41 not yet located.
 - Operational inventory: 13 system observations, 11 system-coverage observations, ten unresolved/possible system relationships, 11 department workflow hypotheses, six statewide process observations, nine Indore historical/manual-derived process observations, five opportunity hypotheses. No confirmed workflow gaps/opportunities.
 - Tender taxonomy: 18 categories; no verified tender records. Validated process and confirmed opportunity registries remain empty.
-- Sources: 147; evidence claims: 171. All sources remain disabled and manual-review-only.
+- Sources: 150; evidence claims: 174. All sources remain disabled and manual-review-only.
 - Business (Allocation) Rules: 06 Oct 2023 is a third-party compilation cut-off, not a proven original promulgation date. Gazette No.396 is a Rule 4 portfolio issue, not a Schedule amendment. Gazette No.378 is historical issue metadata with unread operative PDF; “omission” vs “merger” remains unresolved.
 - Official Government Press /rules Acts & Rules archive is registered separately from /gazette; its page footer says Last Updated 08 Jul 2025. No individual Rules record/PDF was retrieved through the indexed inspection.
 

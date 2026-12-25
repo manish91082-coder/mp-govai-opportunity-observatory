@@ -1,3 +1,10 @@
+## 4.28 — 25 December 2026
+- Added official MP Forest-hosted MPSBB 2019 publication and NBA Annual Reports 2004–05 / 2008–09 to the notification chronology.
+- Confirmed MPSBB constitution/effective date as officially reported 11 Apr 2005: NBA AR 2008–09 p44 says constituted w.e.f.; MPSBB 2019 publication p33 and 2024 RFP p5 report the notification date; Gazette No.309/2025 cites the original notification and Gazette publication date.
+- Set MPSBB entity effective_from to 2005-04-11 with an explicit officially-reported status; original 2005 Gazette PDF remains unread.
+- Reconciled old NBA report tables: 2008–09 p32 is an SBB Rules table; 2004–05 p31 says Chairman not yet notified and ties F.1-2/2003/LVII to the 2004 Rules; 2005–06 p45 is preserved as a report-table anomaly.
+- Sources 150; claims 174; entities 70; institutional relationships 4; offices 1.
+
 ## 4.27 — 25 December 2026
 - Added MPSBB as a separate statutory Board entity and recorded its officially reported affiliation to the Forest Department.
 - Added Forest and Panchayat as entity candidates while retaining both as pending GAD Schedule reconciliation.
