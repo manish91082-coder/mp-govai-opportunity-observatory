@@ -1,0 +1,273 @@
+# MP GovAI Opportunity Observatory — Project Execution Strategy and Anti-Drift Roadmap
+
+**Version:** 1.0  
+**Date:** 25 December 2026  
+**Status:** Approved execution baseline for continuation in this repository  
+**Jurisdiction:** Government of Madhya Pradesh, India  
+**Canonical repository:** https://github.com/manish91082-coder/mp-govai-opportunity-observatory  
+**Canonical branch:** `main`
+
+---
+
+## 1. Executive goal lock
+
+Build a continuously updated, evidence-led intelligence and proposal workbench for the Government of Madhya Pradesh that covers:
+
+1. **Operational automation intelligence:** identify and map the complete eligible State Government institutional universe; understand its mandates, internal day-to-day and periodic processes, employee role families, existing systems, control boundaries and evidenced operational friction; compare non-AI and AI-enabled improvement options; and promote only owner-validated opportunities.
+2. **Technology procurement intelligence:** discover publicly accessible technology-bearing procurement notices issued by eligible MP Government organisations; preserve issuer identity, official source, notice lifecycle, deadlines, corrigenda, award/status and demand signals; and connect those signals to existing-system and opportunity research.
+3. **Decision and proposal layer:** connect institutions, processes, systems, tenders and evidence in a Hindi-first interactive dashboard and governed AI workbench; generate source-linked Concept Notes and preliminary Mini-DPR drafts with explicit unknowns, costs, risks, human approvals and verification states.
+
+The Observatory is the **independent research, discovery, procurement-intelligence and proposal workbench**. It is not the Government's production employee assistant and is not an official Government portal. The future MP GovAI Operational Workforce Platform remains a separate, separately approved programme.
+
+### Non-negotiable scope
+
+- Jurisdiction is Madhya Pradesh only.
+- Public MVP research is limited to public sources and expressly approved non-sensitive material.
+- No employee personal data, individual case records, confidential government files, credentials, private contracts or restricted datasets.
+- No production integration with e-Office, eHRMS, IFMIS, SPARROW, departmental MIS, NIC/MPSeDC systems or government networks.
+- No automated approvals, signatures, payments, procurement actions, tender submissions or official communications.
+- No replacement software proposal until current systems, capabilities, owner, integrations and operating boundaries are assessed.
+- No official emblem, seal, government domain or implied government endorsement without authorisation.
+
+## 2. Current verified baseline — 25 December 2026
+
+The following counts are read from the current repository's JSON registries, not inferred from dashboard labels.
+
+| Area | Current repository state | Interpretation |
+|---|---:|---|
+| MP e-Service department labels | 56 | Directory candidates, not a certified legal department total |
+| Entity registry | 67 | Candidates/observations of mixed legal and institutional status; not all canonical legal entities |
+| Office registry | 1 | Statewide office/HOD/directorate hierarchy is very incomplete |
+| Canonical relationship registry | 3 | Does not include the separate IGOD directory-only relationship dataset |
+| District candidates | 55 | Source-linked geographic directory candidates |
+| Division candidates | 10 | Source-linked geographic directory candidates |
+| District–division relationship candidates | 55 | 53 officially reported; 2 contradictory and unresolved |
+| IGOD department/profile observations | 17 | 1 directly retrieved profile, 14 profile IDs resolved through directory links, 2 unresolved parent labels |
+| IGOD department-directory child edges | 82 | Directory taxonomy only; not proof of legal parentage or ownership |
+| Department workflow hypotheses | 11 | All discovery-only, not verified processes or gaps |
+| Statewide published process observations | 6 | Partial source-described workflows; not current owner-verified SOPs |
+| Indore process-surface observations | 9 | Historical/manual-derived research candidates; deployment not verified |
+| Opportunity hypotheses | 5 | All unverified; none is a confirmed workflow gap |
+| Confirmed opportunity registry | 0 | Correctly empty pending owner validation |
+| Digital-system observations | 13 | Public system research inventory |
+| System-coverage observations | 11 | Dated, source-specific reported coverage |
+| System-overlap relationships | 10 | Unresolved or possible overlaps; anti-duplication gates |
+| System-responsibility observations | 7 | First-pass responsibility matrix, not complete owner confirmation |
+| Department/system crosswalk rows | 11 | Partial |
+| Registered sources | 136 | All currently disabled and manual-review-only |
+| Tender taxonomy | 18 categories | Classifier taxonomy exists |
+| Verified tender records | 0 | Correctly empty |
+| Tender document records | 0 | Correctly empty |
+| Validated process registry | 0 | Research observations must not be silently promoted to validated processes |
+| GitHub Actions | Run #398 SUCCESS | Validates current pre-roadmap HEAD, not product completion |
+| Latest pre-roadmap HEAD | `7de269d44ac324f0e3ba1e4e483ae41cfbd29b14` | Commit on `main`; subsequent roadmap commit will supersede it |
+| Branch protection | Disabled | Governance-hardening backlog item |
+| Hosted live deployment | Not verified | Cloudflare Pages is a candidate, not a live deployment |
+| AI provider/backend/RAG | Not connected | No functioning production-style AI copilot is claimed |
+
+**Immediate implication:** the largest programme gap is the statewide institutional graph and its coverage of offices, HODs, attached institutions and public bodies. The repository has 56 department label candidates and 67 entity records, but only one office record and three canonical relationship records. The directory-only IGOD edges are useful discovery evidence but cannot substitute for legal parentage, ownership or reporting relationships.
+
+## 3. Drift and unnecessary-processing audit
+
+### Finding
+
+No mission-level drift is identified. Recent department registry, IGOD, eOffice/eHRMS/SPARROW, eMANDI, Department Enquiry, statutory-control and procurement-access research all relate to the agreed Observatory mission.
+
+There is, however, an execution-concentration risk: the Department Enquiry / Rule 30A thread received unusually deep attention relative to the rest of the State's institutional universe. It is relevant, but it must not become the programme's centre of gravity.
+
+### Decision
+
+- Keep Department Enquiry as one bounded internal-workflow/system-validation workstream.
+- Do not continue repeating searches for the same inaccessible circular or Gazette attachment.
+- The DE/CCA matrix remains useful and must retain its 21 controls as `not_verified` until authoritative evidence and owner confirmation are available.
+- Time-box each inaccessible-source investigation to two materially different permitted routes. After that, record the blocker, preserve the evidence gap, and move the critical path forward through other official sources or workstreams.
+- Phase 1 registry completion is the critical path. System/process coverage and procurement-intelligence preparation run in parallel.
+- Research observations, workflow hypotheses, validated processes, confirmed gaps and approved opportunities are separate record states. Never promote one state to another merely to make a dashboard look complete.
+
+### Unnecessary-processing rules
+
+1. Do not recreate Phase 0, the repository, dashboard scaffold, schemas or prior source lists.
+2. Do not re-count or re-capture a source taxonomy unless a new dated observation or material change is available.
+3. Do not create a new dataset where an existing canonical registry can be extended safely.
+4. Do not research an isolated system or workflow without an explicit link to an institution, process, system, evidence claim and anti-duplication decision.
+5. Do not spend repeated cycles on a source whose attachment is inaccessible; mark it blocked with the attempts and alternate route.
+6. Do not enable unattended crawling, bypass CAPTCHA/session controls, or infer access permission from a public page.
+7. Do not claim completeness, current deployment, legal identity, current volume, cost, savings or workflow gap without evidence and date.
+8. Every research increment must close a named gap in registry coverage, system/process understanding, procurement intelligence, evidence quality or decision readiness.
+
+## 4. Remaining delivery roadmap
+
+The workstreams below are deliberately connected. They are not independent mini-projects.
+
+### Workstream A — Master Government Entity Registry (critical path)
+
+**Objective:** establish a defensible current registry of departments, portfolios, HODs, directorates, commissionerates, attached/subordinate offices, districts, divisions, field formations, corporations, boards, nigams, PSUs/JVs, authorities, commissions, statutory/autonomous bodies, missions, societies and other eligible State-controlled/public institutions.
+
+**Execution sequence**
+1. Acquire and reconcile the complete current Government Business (Allocation) Rules Schedule and every relevant amendment, commencement clause, department creation/merger/rename instrument and GAD reorganisation order.
+2. Keep legal department identity, cabinet portfolio assignment, HOD/directorate hierarchy, ownership, reporting, audit grouping and geographic jurisdiction as separate relationship types.
+3. Complete the 56-label selector crosswalk without treating selector counts as legal counts.
+4. Resolve the 41 not-yet-located IGOD department profile queue entries through permitted official discovery; retrieve profile pages directly where possible.
+5. Resolve the two unmatched IGOD parent labels and the seven currently unresolved directory parent edges without forced matches.
+6. Expand `offices.json` and `relationships.json` from the current one-office/three-relationship baseline using official orders and organisation pages.
+7. Reconcile 55 district candidates and ten divisions; resolve the two contradictory division relationships using current Revenue/GAD primary evidence.
+8. Add legal form, parent, owner/shareholding, effective dates, aliases, geography, source claims and confidence only when the relevant evidence supports them.
+
+**Acceptance:** every canonical legal identity and relationship is source-linked, dated and reviewable; unknowns remain null/pending; duplicate and contradiction audits pass; no department total is asserted until the complete current legal Schedule is verified.
+
+### Workstream B — Existing-system and operational-process intelligence
+
+**Objective:** map the systems already performing government work before recommending additional automation.
+
+**Coverage waves**
+- Wave 1: General Administration / Secretariat operations; Finance / treasury / budget / procurement; Revenue / land and district administration.
+- Wave 2: Agriculture and allied departments; Public Works, Water Resources, Narmada Valley and PHED; Urban Administration and local-body administration.
+- Wave 3: Health, medical education, school and higher education, technical education and workforce/training.
+- Wave 4: Home, police, jail, transport, labour, social justice, tribal welfare, food/civil supplies and other departments.
+- Wave 5: State corporations, boards, PSUs, authorities, commissions, universities, missions and societies after legal identity/ownership is established.
+
+For each institution, capture:
+- Mandate/function and source.
+- Day-to-day, weekly, monthly, quarterly, annual and event-driven tasks.
+- Role families and responsibility boundaries, not named staff.
+- Inputs, outputs, forms/registers, steps, hand-offs, approvals, exceptions and escalation paths.
+- Existing application/system, module, owner/operator, implementation agency, deployment scope, version, interfaces and source date.
+- Legal, data, cyber, records-retention, human-approval and procurement constraints.
+- Aggregate baseline requirements and candidate KPIs, marked `data_required` until authorised.
+
+Compare process redesign, native system configuration, deterministic rules, workflow/RPA, BI, classical ML, document intelligence, GenAI and agentic assistance. Select the least complex fit. A public process description is not proof of current local SOP or a verified gap.
+
+**Acceptance:** each process observation is linked to an institution and source; owner-validated records are distinct from historical/manual-derived observations; every opportunity has an existing-system/duplicate check and measurable baseline plan.
+
+### Workstream C — Technology tender intelligence
+
+**Objective:** operate the second intelligence engine without unlawful or fragile collection.
+
+1. Retain MP Tenders as the primary MP tender source candidate.
+2. Retain GeM and CPPP as conditional supplementary sources only when issuer eligibility/applicability and permitted access method are evidenced.
+3. Keep all 136 sources disabled/manual-review-only until source-specific terms, robots/access policy, rate limits and permitted fields are established.
+4. Use the existing path-confined manual CSV/JSON candidate-intake workflow for public notices when a human can lawfully inspect the official notice.
+5. Preserve source URL, issuing organisation as published, raw notice text/metadata, retrieval time, corrigendum versions, lifecycle uncertainty and evidence spans.
+6. Resolve the issuer against the entity registry, but retain a null candidate where legal identity is unclear.
+7. Never describe a stale or unverified candidate as active, closing soon, awarded or cancelled.
+8. Seek written access clarification where an automated feed/API/export is not documented. Do not bypass CAPTCHA or session controls.
+
+**Acceptance:** source-specific access decisions are recorded; candidates are human-reviewed; verified tender records are separate from candidate/review artifacts; daily digests show checked/skipped/blocked/failed/stale coverage and never claim to be exhaustive where sources are unavailable.
+
+### Workstream D — Dashboard, evidence centre and AI workbench
+
+**Objective:** make the two engines usable by decision-makers and technical reviewers.
+
+- Maintain a Hindi-first responsive dashboard with an English toggle.
+- Provide verified coverage indicators, visible data-as-of dates, stale badges and evidence-confidence labels.
+- Connect institution → process → system → evidence → tender → opportunity → proposal.
+- Provide Minister/Chief Secretary/Secretary/HOD/technical reviewer views without changing legal access rights.
+- Implement source-grounded search, extraction, summarisation, comparison and draft writing only after a provider-neutral architecture, approved data boundaries, evidence citations and evaluation tests are in place.
+- The deterministic Concept Note / Mini-DPR composer may remain available, but missing facts must be shown as unknown or data-required. Do not claim a functioning AI/RAG backend until one is actually connected and tested.
+- Narrated demos must be illustrative, transcript-first and explicitly distinguish documented current process from hypothetical workflow.
+
+**Acceptance:** every displayed factual statement is traceable to a source/claim; demo and generated draft outputs carry a clear illustrative/draft status; accessibility, security, performance and evidence-traceability gates pass.
+
+### Workstream E — Executive proposals and pilot dossier
+
+**Objective:** convert only validated opportunities into decision-ready proposals.
+
+Each Concept Note / Mini-DPR must include:
+- Problem and process evidence.
+- Current-system capability and anti-duplication comparison.
+- As-is / to-be workflow and human approvals.
+- Solution alternatives and options appraisal.
+- Scope, exclusions, architecture, integrations and data requirements.
+- Privacy, cybersecurity, records retention, legal basis and AI-risk controls.
+- Implementation plan, procurement route, operating model and exit strategy.
+- Cost/TCO/benefits only when supported by measured or explicitly labelled assumptions.
+- Baseline, target KPI, measurement method, risk and decision required.
+
+**Acceptance:** an opportunity cannot be called confirmed or pilot-ready until an authorised process owner validates the current workflow, evidence and baseline; Government deployment or contact requires separate explicit authorisation.
+
+## 5. Next execution programme
+
+### Sprint 1 — Re-establish trustworthy execution baseline
+
+1. Commit this strategy document and link it from README.
+2. Refresh README, CONTINUITY and EXECUTION_CHECKPOINT so they agree on the latest verified research checkpoint, current live HEAD and workflow run.
+3. Retain one canonical operational continuity file; Library v0.1–v0.5 and ZIP copies are historical only.
+4. Add no new dashboard feature during this housekeeping increment.
+
+### Sprint 2 — Registry gap-closure batch (next substantive build)
+
+**Priority 1:** official current GAD Business (Allocation) Rules Schedule and amendment chain.  
+**Priority 2:** resolve the 56 selector labels and remaining legal identity conflicts.  
+**Priority 3:** expand legal/institutional entities, HODs, offices and parent/reporting relationships.  
+**Priority 4:** resolve district/division contradictions and build the statewide geographic hierarchy.  
+**Parallel bounded task:** continue DE-CCA-21 portal-identity evidence only through distinct permitted primary-source routes; if source attachments remain inaccessible, mark blocked and continue the registry critical path.
+
+Each batch must add/revise source and claim records, update the appropriate canonical registry and crosswalk, add validator/regression tests where rules change, and pass CI.
+
+### Sprint 3 — Multi-portfolio operational coverage
+
+Create a balanced sample across the first five department clusters before deep-diving further into any one cluster. Prefer recurring back-office processes with publicly documented source material, clear existing-system boundaries and measurable aggregate KPIs. Keep sensitive or constitutional decisions out of automation.
+
+### Sprint 4 — Tender candidate operations
+
+Use the existing manual intake workflow on official public notices, verify entity resolution and lifecycle fields, and prepare source-owner permission requests. Do not activate automated source monitoring without documented permission.
+
+### Sprint 5 — Integrate and release the decision workbench
+
+Connect the validated registries, source freshness, system map, opportunity review, tender intelligence and Mini-DPR Studio. Complete QA, accessibility, security, hosting and executive demonstration checks.
+
+### Sprint 6 — Evidence-backed proposal portfolio
+
+Prepare a balanced portfolio of validated quick wins, medium-scale improvements and strategic projects across departments. No invented cost/savings and no duplicate platform proposals.
+
+## 6. Governance, technology and operating constraints
+
+- **Canonical storage:** this GitHub repository only. Do not create recurring ZIP exports or parallel Library copies as project state.
+- **Cloud-first, zero-cost/open-source-first:** use GitHub repository, GitHub Actions and static hosting where free-tier terms and limits permit. Do not add a paid scraping vendor or TinyFish; use official public sources and the existing manual review/intake route unless a permitted feed/API is established.
+- **Hosting:** Cloudflare Pages remains a static-only candidate. No Workers, Pages Functions, D1 or R2 in the public MVP. No live deployment claim until account-authorised setup and URL/build verification.
+- **Automation:** scheduled jobs are best-effort, not real-time or exhaustive. Provide manual dispatch, run ledger, last-success/last-failure and source-specific skipped/blocked states.
+- **Source policy:** official allowlist, no CAPTCHA/session/authentication bypass, same-host/approved access, conservative rate limits, source snapshots/hashes, human review and permission evidence.
+- **Security:** public repository contains only code and public, non-sensitive research. Never commit secrets, personal employee data, case records, restricted documents or unpublished contracts.
+- **Branch governance:** main is currently unprotected. Evaluate branch protection and review requirements as a separate repository-governance task; do not assume protection exists.
+- **Language:** Hindi-first interface and outputs, with English toggle and preservation of official names/terminology.
+- **Traceability:** every meaningful commit must state the project objective, source/evidence added, datasets affected, tests/acceptance result and next checkpoint.
+
+## 7. Anti-drift release gate
+
+Before accepting any increment, ask:
+
+1. Which of the two intelligence engines or the decision layer does this serve?
+2. Which specific institutional coverage, process/system, tender, evidence or proposal gap does it close?
+3. Is there an official/public source and a claim-level trace?
+4. Have existing systems and overlap been checked?
+5. Are legal identity, current deployment, role ownership, workflow gap and costs correctly labelled as verified, reported, hypothesis or unknown?
+6. Does the increment preserve privacy, source policy and human authority?
+7. Did automated validation and regression tests pass?
+8. Does it advance statewide coverage rather than deepen one isolated workflow without proportional value?
+
+If an increment cannot answer these questions, it is research backlog only and must not displace the critical path.
+
+---
+
+## 8. Research update from 25 December 2026 — bounded source outcome
+
+The latest Rule 30A / 2024 Department Enquiry source check produced the following result:
+
+- The MP Government Press website exposes individual Gazette issue PDFs through its official host, and a Gazette issue dated 17 April 2026 was discoverable there. This confirms an official issue-file route exists; it does **not** verify the target Gazette No.62 or its contents.
+- Search of the official Government Press domain did not surface the 09 March 2026 Gazette No.62 / GAD Notification F 6-2-0002-2026-GAD-3-I or a readable 16 March 2026 GAD forwarding circular.
+- A third-party GAD circular index lists circular 425/1840713/2022/3/1 dated 26 April 2024 and a 30 April 2024 technical-assistance instruction that references it. The visible listing excerpt does not establish the portal's product/application identity, and the attached documents were not obtained as original signed Government PDFs.
+- A third-party Acts & Rules index lists the 06 October 2023 Business (Allocation) Rules compilation and links amendments up to 30 December 2025. This is a discovery index, not a complete official consolidated Schedule as of December 2026.
+- Gazette No.372 dated 04 December 2026 is recorded separately as a Rule 4 ministerial charge/portfolio assignment instrument. It is not, by itself, the current legal master list of departments.
+
+**Decision:** do not declare the target documents absent and do not infer legal or operational compliance. Mark original-document retrieval as unresolved. Do not repeat identical search attempts. Continue the registry critical path using other permitted primary evidence and return to the target documents only through a materially different official route or an authorised supply.
+
+### Discovery URLs (not all are primary legal evidence)
+
+- MP Government Press: https://govtpress.mp.gov.in
+- Official Gazette issue-file example, 17 April 2026: https://govtpress.mp.gov.in/uploads/gazette/2026-04-17-16-part-1.pdf
+- IndianEmployees GAD circular index: https://www.indianemployees.com/circular/department/mp-general-administration/16
+- IndianEmployees Departmental Enquiry circular index: https://www.indianemployees.com/circular/category/mp-departmental-enquiry-prosecution-penalty
+- IndianEmployees Business (Allocation) Rules index: https://www.indianemployees.com/acts-rules/department/mp-general-administration
+- MP Tenders: https://mptenders.gov.in/nicgep/app
+
+**This strategy document does not authorise any government contact, procurement action, external submission, production integration or new software purchase.**
