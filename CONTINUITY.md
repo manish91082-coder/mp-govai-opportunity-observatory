@@ -2191,3 +2191,13 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - The tender's official portal stage index lists evaluation and AOC stages, but official stage-result documents and AOC were not retrieved. A third-party mirror's two-technically-qualified-bidders report remains an unverified lead only.
 - No implementation, signed contract, ML/GenAI deployment, go-live, process gap, savings or automation approval inferred.
 - Exact next gate: obtain official technical evaluation, financial evaluation, AOC, final contract and acceptance records; then request authorised process/RACI/KPI and app-owner artefacts.
+
+
+### Predecessor SAP consultancy procurement discovered — 25 December 2026
+- Identified predecessor MPPTCL consultancy tender `2025_MPPTC_398968_1`, reference `TR-IT/01/2025`, for consultancy to upgrade implemented SAP ECC ERP to S/4HANA with RISE.
+- Secondary tender-result page reports four bidders and BOSONTECH IT SERVICES PRIVATE LIMITED as L1/Accepted-AOC at ₹59.90 lakh, award date 24 June 2025; it lists technical evaluation, financial evaluation and AOC documents. Official MP eProcurement AOC PDF and signed consultancy agreement have not yet been retrieved. Recorded as V2 secondary evidence only.
+- Added separate tender record; did not merge it with 2026 SI tender `2026_MPPTC_496243_1` / snap-bid `2026_MPPTC_533652_1`.
+- Updated SAP scope baseline with predecessor procurement, official-AOC verification gate and consultancy-to-SI deliverables crosswalk.
+- Key decision: verify accepted consultancy outputs before requesting a fresh as-is/fit-gap/target-architecture study or proposing duplicate discovery work.
+- No consultancy completion, accepted deliverables, implementation award, migration completion or production go-live inferred.
+- Next step: retrieve official 2025 AOC/agreement and accepted consultancy artefacts; retrieve official 2026 technical evaluation/AOC and final SI contract; reconcile deliverables and scope.
