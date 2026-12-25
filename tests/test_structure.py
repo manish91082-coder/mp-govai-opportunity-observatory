@@ -1537,4 +1537,29 @@ class StructureTests(unittest.TestCase):
             self.assertEqual(row["classification_status"], "candidate_rule_based_unreviewed")
             self.assertEqual(row["review"]["review_status"], "needs_more_evidence")
 
+
+    def test_energy_ecosystem_architecture_baseline_is_evidence_bounded(self):
+        systems = {x["system_observation_id"]: x for x in load("digital_system_observations.json")}
+        processes = load("energy_sector_process_baseline.json")
+        sources = {x["source_id"]: x for x in load("sources.json")}
+        claims = {x["claim_id"]: x for x in load("evidence_claims.json")}
+        tenders = {x["tender_id"]: x for x in load("tenders.json")}
+        for key in ["SYSOBS-MPPGCL-EGENCO-ERP-2024","SYSOBS-MPPTCL-SAP-ERP-MIGRATION-2026","SYSOBS-MPPTCL-SCADA-OFFICE-SUPPORT-2026","SYSOBS-MPPMCL-EMPLOYEE-APP-PORTFOLIO-2026"]:
+            self.assertIn(key, systems)
+        for key in ["CLM-MPPGCL-EGENCO-ERP-STATUS-OCT2024","CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026","CLM-MPPTCL-SCADA-OPERATORS-TENDER-2026","CLM-MPPGCL-SCADA-UPGRADE-TENDER-2026","CLM-MP-SLDC-ABT-AMR-ENERGY-ACCOUNTING-2024","CLM-MP-GRID-CODE-ROLES-AND-HANDOFFS-2024","CLM-MPPMCL-PUBLIC-APPLICATION-CATALOGUE-2026","CLM-MPPGCL-WEB-PROJECT-MONITORING-TENDER-2026"]:
+            self.assertIn(key, claims)
+        for key in ["SRC-MP-MPPGCL-MYTP-EGENCO-2024","SRC-MP-MPPTCL-SAP-S4-TENDER-2026","SRC-MP-MPPTCL-SCADA-OPERATOR-TENDER-2026","SRC-MP-MPPGCL-SCADA-UPGRADE-TENDER-2026","SRC-MP-SLDC-OPERATING-PROCEDURE-2024","SRC-MP-MPEGC-2024","SRC-MPPMCL-EMPLOYEE-APPLICATION-PORTFOLIO-2026","SRC-MPPGCL-PROJECT-MONITORING-SYSTEM-TENDER-2026"]:
+            self.assertFalse(sources[key]["enabled"])
+            self.assertEqual(sources[key]["monitoring_mode"], "manual_review_only")
+        self.assertGreaterEqual(len(processes), 6)
+        for row in processes:
+            self.assertEqual(row["process_volume"], "unknown")
+            self.assertEqual(row["process_gap_status"], "not_assessed")
+            self.assertFalse(row["approved_for_automation"])
+        for key in ["2026_MPPTC_496243_1","2026_MPPTC_533652_1","2026_MPPTC_483722_1","2026_MPPGC_530872_1","MPPGCL-WEB-PROJECT-MONITORING-2026"]:
+            self.assertEqual(tenders[key]["current_status"], "unknown")
+            self.assertEqual(tenders[key]["verification_status"], "pending")
+            self.assertIsNone(tenders[key]["last_verified_at"])
+            self.assertEqual(tenders[key]["review"]["review_status"], "needs_more_evidence")
+
 if __name__=="__main__": unittest.main()
