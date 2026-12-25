@@ -1525,4 +1525,16 @@ class StructureTests(unittest.TestCase):
         self.assertTrue(data["decision_controls"]["no_consumer_or_employee_personal_data_collected"])
         self.assertTrue(data["decision_controls"]["all_sources_manual_review_only"])
 
+
+    def test_discom_procurement_tenders_are_unverified_candidates_not_awards(self):
+        rows = load("tenders.json")
+        selected = {x["tender_id"]: x for x in rows if x["tender_id"] in {"2026_PKVVC_539545_1","2026_MPPKV_476990_2","2026_MPPKV_511095_1","2026_MPPKV_510518_1","2025_MKVVC_412613_1","2026_MPPMC_502619_1"}}
+        self.assertEqual(len(selected), 6)
+        for row in selected.values():
+            self.assertEqual(row["current_status"], "unknown")
+            self.assertEqual(row["verification_status"], "pending")
+            self.assertIsNone(row["last_verified_at"])
+            self.assertEqual(row["classification_status"], "candidate_rule_based_unreviewed")
+            self.assertEqual(row["review"]["review_status"], "needs_more_evidence")
+
 if __name__=="__main__": unittest.main()
