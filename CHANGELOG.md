@@ -1,3 +1,8 @@
+## 4.43 — 25 December 2026
+- Run #519 SUCCESS: 229 tests passed.
+- MPPTCL SAP pre-bid scope baseline accepted with nine evidence-bounded scope areas.
+- Award/contract/implementation status remains not_verified; secondary tender-evaluation report remains an unverified lead.
+
 ## 4.42 — 25 December 2026
 - Added official MPPTCL SAP S/4HANA/RISE pre-bid clarification source and evidence claim.
 - Added nine-scope-item procurement baseline covering migration, fit-gap, cloud connectivity, KPI/analytics, ML capability requirement, SAP Joule ambiguity, Plant Maintenance master data, Icertis/Ariba and inactive OPGW portal.
