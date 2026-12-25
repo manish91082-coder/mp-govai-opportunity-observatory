@@ -934,3 +934,12 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Registered SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE and CLM-MP-GOVTPRESS-RULES-ARCHIVE-OBSERVED-2026-12-25.
 - Sources 142; claims 166. All manual-only. Authoritative department count remains null.
 - Next: manually search exact Hindi/English Rules title on /rules, then original Gazette No.378/2014 and No.396/2023 separately on /gazette. Capture PDF URL, byte length, page count and SHA-256; transcribe operative provisions and commencement only after reading.
+
+
+## Phase 1 — Gazette No.309 department-name cross-reference — 25 Dec 2026
+
+- Gazette No.309, dated 11 Nov 2025, Forest Department notification FOR/5/0003/2024-Sec-2-10 (FOR), refers to Forest Department in the State Biodiversity Board Chairperson entry and Panchayat and Rural Development Department in its ex-officio membership list.
+- Added source `SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309` and claim `CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309`.
+- Linked claim to the two selector candidates and both legal Schedule crosswalk rows. Neither row has been promoted to a current Schedule match.
+- Source count 143; claim count 167; original Gazette No.309 Government Press PDF/checksum not retrieved. Archive-mirror reproduced text only.
+- Next: trace the State Biodiversity Board's 11 Apr 2005 base notification and Forest administrative relationship separately; continue obtaining original Gazette No.378 and the complete 06 Oct 2023 Rules Schedule. No authoritative department count asserted.

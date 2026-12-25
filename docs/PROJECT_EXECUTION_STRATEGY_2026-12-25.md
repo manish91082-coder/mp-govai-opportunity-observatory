@@ -383,3 +383,16 @@ Manual title searches:
 - कार्य आवंटन नियम
 
 Next, submit these searches manually on /rules, inspect the result and attachment. Separately search /gazette for No.378/2014 and No.396/2023. For each PDF, capture URL, byte length, page count, SHA-256, operative pages and commencement clause. Keep access manual-only and do not infer unattended permission.
+
+
+---
+
+## 13. Gazette No.309/2025 departmental name references — 25 December 2026
+
+Gazette (Extraordinary) No.309 dated 11 Nov 2025, Forest Department notification FOR/5/0003/2024-Sec-2-10 (FOR), amends Rule 9 of the Madhya Pradesh Biological Diversity Rules, 2004 and the 11 Apr 2005 State Biodiversity Board notification. Its reproduced text names:
+- Forest Department in the Additional Chief Secretary/Principal Secretary Chairperson entry for the State Biodiversity Board; and
+- Panchayat and Rural Development Department in the Additional Chief Secretary/Principal Secretary ex-officio member entry.
+
+This is a dated, gazetted reference to both names. It is **not** a Business (Allocation) Rules amendment and does not establish the exact Schedule heading, department creation, commencement or legal master count. The claim is linked to the two existing e-Service selector candidates and their legal Schedule crosswalks, but neither crosswalk is promoted. Original Government Press PDF/checksum remains unverified; the current text comes from an archive mirror.
+
+Next, trace the 11 Apr 2005 State Biodiversity Board notification and the Forest administrative relationship separately; continue the No.378/2014 and complete 06 Oct 2023 Rules Schedule retrieval. Keep the two questions (gazetted department-name reference vs Schedule allocation) separate.

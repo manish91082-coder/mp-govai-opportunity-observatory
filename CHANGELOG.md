@@ -1,3 +1,9 @@
+## 4.25 — 25 December 2026
+- Added Gazette No.309/2025 Forest Department notification as a dated gazetted name/reference source for Forest and Panchayat & Rural Development.
+- Linked the new claim to both department selector candidates and both Schedule crosswalk rows; retained directory-candidate/unmatched status and null legal effective dates.
+- Clarified that Gazette No.309 amends Biological Diversity Rules / State Biodiversity Board composition, not Business (Allocation) Rules.
+- Source count 143; evidence claims 167. Original Government Press PDF/checksum remains unverified.
+
 ## 4.24 — 25 December 2026
 - Discovered the separate official Government Press Acts & Rules archive at /rules through the current sitemap; page footer Last Updated 08 Jul 2025.
 - Registered the archive as a distinct official source and claim. No individual Business (Allocation) Rules record/PDF was returned by the public indexed rendering; no document absence inferred.

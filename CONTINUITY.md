@@ -1818,3 +1818,24 @@ Data snapshot: 140 sources, 164 claims; 56 selector crosswalk rows; Forest histo
 
 ### Exact next action
 Submit the above title searches on the official /rules interface, then inspect any returned entry and attachment. Separately search /gazette by issue number/date for Gazette No.378/2014 and No.396/2023. For every returned PDF, capture URL, byte length, page count and SHA-256 before extracting operative text. Do not infer absence from an unsubmitted query or empty initial page. Keep unattended access disabled.
+
+
+## Gazette No.309/2025 departmental name reference — 25 December 2026
+
+### Evidence found
+Madhya Pradesh Gazette (Extraordinary) No.309 dated 11 Nov 2025, Forest Department notification `FOR/5/0003/2024-Sec-2-10 (FOR)`, reproduces an amendment to Rule 9 of the Madhya Pradesh Biological Diversity Rules, 2004 and amendments to the 11 Apr 2005 State Biodiversity Board notification.
+
+It names:
+- Forest Department as the department of the Additional Chief Secretary/Principal Secretary serving as Chairperson of the State Biodiversity Board; and
+- Panchayat and Rural Development Department as the department of the Additional Chief Secretary/Principal Secretary listed as an ex-officio member under Rule 9.
+
+### Registry treatment
+- New source: `SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309`.
+- New claim: `CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309`.
+- Claim linked to Forest and Panchayat records in `data/departments.json` and their Schedule crosswalks.
+- These are Gazette-level name/reference observations. They do not establish the Business (Allocation) Rules Schedule placement, department creation date, commencement, complete parentage or a legal master count.
+- Forest and Panchayat remain directory candidates; `canonical_entity_id` and `effective_from` remain null; both Schedule crosswalk rows remain unmatched/pending.
+- Source count 143; evidence claim count 167. All sources remain disabled/manual-review-only. The Gazette text is reproduced by an archive mirror; original Government Press PDF bytes/checksum were not retrieved.
+
+### Next step
+Trace the State Biodiversity Board's original 2005 notification and its administrative relationship to Forest separately from the Rules Schedule; retrieve original Gazette No.378/2014 and the complete 06 Oct 2023 Rules Schedule. Use Gazette No.309 only to validate gazetted nomenclature and office references, not to infer allocation-of-business.

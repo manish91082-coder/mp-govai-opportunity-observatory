@@ -122,3 +122,27 @@ The page was inspected on 25 Dec 2026. The public indexed rendering did not expo
 **Exact title-search terms:** मध्यप्रदेश शासन कार्य (आवंटन) नियम; Government Business (Allocation) Rules; कार्य आवंटन नियम.
 
 Use /rules for the 06 Oct 2023 compilation entry and /gazette separately for original Gazette Nos.378/2014 and 396/2023. For any returned file, record the title, document/issue date, file URL, byte length, page count, SHA-256, operative clauses, printed page span and commencement. Do not infer absence from an unsubmitted/empty initial page and do not enable unattended access without permission.
+
+
+## 11. Gazette No.309/2025 — official departmental nomenclature references, not Schedule proof
+
+A reproduced text of Madhya Pradesh Gazette (Extraordinary) No.309, dated 11 November 2025, issued by the Forest Department, carries notification `FOR/5/0003/2024-Sec-2-10 (FOR)`. It amends Rule 9 of the Madhya Pradesh Biological Diversity Rules, 2004 and also amends the 11 April 2005 State Biodiversity Board notification.
+
+The reproduced provisions:
+- name the Additional Chief Secretary / Principal Secretary, Government of Madhya Pradesh, **Panchayat and Rural Development Department** in the ex-officio membership list under the amended Rule 9; and
+- replace the Chairperson entry in the State Biodiversity Board notification with the Additional Chief Secretary / Principal Secretary, Government of Madhya Pradesh, **Forest Department**.
+
+The instrument therefore provides a dated Gazette-level reference to both department names in operative Government text. It strengthens the evidence that the labels are not merely portal-generated names.
+
+**What it does not establish:** it is not a Business (Allocation) Rules amendment. It does not prove the departments' exact Rule 2/Rule 3 Schedule heading, Schedule serial, original creation date, legal commencement, current HOD chain or an authoritative department count. The source is an archive mirror reproducing Gazette text; the original Government Press PDF bytes/checksum were not retrieved in this increment.
+
+### Registry treatment
+
+- Added source `SRC-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309`.
+- Added claim `CLM-MP-GAZETTE-FOREST-PANCHAYAT-REFERENCE-2025-11-11-309`.
+- Linked the claim to both selector candidates in `data/departments.json` and both rows in `data/department_schedule_registry_crosswalk.json`.
+- Both selector records remain `directory_candidate`; their `classification_status` remains pending GAD reconciliation.
+- Both legal Schedule crosswalk rows remain `unmatched_in_reviewed_amendment_ledger`; `canonical_entity_id`, Schedule heading, Gazette No.369 number and `effective_from` remain null.
+- Source/claim counts: 143 / 167.
+
+**Next legal evidence step:** use the 2025 Gazette reference to trace the State Biodiversity Board's underlying 2005 notification and department/board administrative relationship separately, while continuing the original No.378/2014 and complete 06 Oct 2023 Rules Schedule retrieval. Do not transform a board membership reference into a Schedule match.

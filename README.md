@@ -61,7 +61,7 @@ This repository is Public. Commit only code and public, non-sensitive research. 
 
 ## Current status
 
-**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest increment registers the official Government Press Acts & Rules archive as a distinct manual-review source; verify the latest Actions run for acceptance.
+**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest increment adds Gazette No.309/2025 as a gazetted nomenclature reference for Forest and Panchayat & Rural Development; this does not resolve their Business (Allocation) Schedule entries.
 
 The goal remains two connected intelligence engines plus the evidence-grounded dashboard, AI workbench and Concept Note / Mini-DPR decision layer. See [Project Execution Strategy, 25 Dec 2026](docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md).
 
@@ -70,15 +70,16 @@ The goal remains two connected intelligence engines plus the evidence-grounded d
 - IGOD Departments listing: 54 results, page footer Last Updated 24 Dec 2026; Directorates / Commissionerates: 15 results, page footer Last Updated 23 Dec 2026.
 - Entity registry: 67 candidate/observation records. Offices: 1; canonical institutional relationships: 3.
 - Geography: 55 district candidates, ten divisions, all 55 directory-level district-division relationships officially reported; legal effective dates remain unverified.
-- IGOD institutional inventory: 136 raw memberships, 82 directory-only child edges; 56 profile queue entries, 14 IDs resolved, one profile reviewed, 41 not yet located.
+- IGOD institutional inventory: 136 raw memberships, 82 directory-only child edges; 56 department profile queue entries, 14 IDs resolved, one profile reviewed, 41 not yet located.
+- Forest and Panchayat selector candidates now carry a Gazette No.309/2025 claim that their department names are used in a gazetted instrument: Forest Department is named in the State Biodiversity Board chairperson entry and Panchayat & Rural Development Department's ACS/PS is named in the ex-officio membership list. This is official nomenclature/reference evidence only, not proof of Schedule placement or department creation/effective date.
 - Operational inventory: 13 system observations, 11 system-coverage observations, ten unresolved/possible system relationships, 11 department workflow hypotheses, six statewide process observations, nine Indore historical/manual-derived process observations, five opportunity hypotheses. No confirmed workflow gaps/opportunities.
 - Tender taxonomy: 18 categories; no verified tender records. Validated process and confirmed opportunity registries remain empty.
-- Sources: 142; evidence claims: 166. All sources remain disabled/manual-review-only.
+- Sources: 143; evidence claims: 167. All sources remain disabled and manual-review-only.
 - Legal chronology: 06 Oct 2023 is a third-party compilation cut-off, not proven original promulgation date. Gazette No.396 is a Rule 4 portfolio issue, not a Schedule amendment. Gazette No.378 is historical issue metadata with unread operative PDF; “omission” vs “merger” wording remains unresolved.
 - Official Government Press /rules Acts & Rules archive is registered separately from /gazette; its page footer says Last Updated 08 Jul 2025. No individual Rules record/PDF was retrieved through this inspection.
 - Forest and Panchayat remain unresolved in current legal Schedule reconciliation; full current Schedule and authoritative department count remain unverified/null.
 
-**Execution control:** no mission-level drift. Department Enquiry remains bounded. Legal/institutional registry and statewide systems/process coverage remain the critical path. Never equate page-level archive presence with an individual document or a directory/historical label with legal identity.
+**Execution control:** no mission-level drift. Department Enquiry remains bounded. Legal/institutional registry and statewide systems/process coverage remain the critical path. Never equate a Gazette reference to a department's name with its Schedule allocation or a directory label with legal identity.
 
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
 NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.
