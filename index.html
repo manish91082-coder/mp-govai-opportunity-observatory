@@ -32,6 +32,12 @@
       <section id="view-overview" class="view active">
         <div class="hero"><div><div class="eyebrow">MP GOVERNMENT • INTERNAL OPERATIONS INTELLIGENCE</div><h2>Evidence-led Government<br>Opportunity Observatory</h2><p id="scope-note">वर्तमान दायरा: विभागों के आंतरिक प्रशासनिक और कर्मचारी कार्यप्रवाह। नागरिक सेवाएँ शामिल नहीं हैं।</p></div><div class="hero-tag"><strong>Public Dashboard MVP · v1</strong><span>Evidence-linked statewide intelligence</span></div></div>
         <div class="metrics" id="overview-metrics"></div>
+        <article class="panel" style="margin:16px 0" aria-live="polite">
+          <div class="section-head"><div><h3>Live database intelligence · Neon PostgreSQL</h3><p class="panel-sub">ये आँकड़े production API से सीधे आते हैं। इन्हें नीचे दिए गए public research snapshots से अलग समझें।</p></div><button class="btn" id="live-db-refresh" type="button">Refresh live data</button></div>
+          <div id="live-db-state" class="health-line"><span>Production database status</span><strong>Checking…</strong></div>
+          <div id="live-db-metrics" class="metrics" style="margin-top:12px"></div>
+          <p id="live-db-meta" class="muted" style="margin-top:10px">Live database check pending.</p>
+        </article>
         <div class="grid-two" style="margin:16px 0">
           <article class="panel"><h3>राज्यव्यापी coverage snapshot</h3><p class="panel-sub">अलग-अलग registries के observed counts; इन्हें जोड़कर legal institution total न निकालें।</p><div id="statewide-coverage-grid" class="metrics"></div></article>
           <article class="panel"><h3>अभी उपलब्ध intelligence</h3><p class="panel-sub">Verified facts, research hypotheses और pending validation अलग रखे गए हैं।</p><div id="overview-status-note"></div></article>
