@@ -1,3 +1,10 @@
+## 4.48 — 25 December 2026
+- Connected the existing canonical online resource inventory to the public Evidence Centre.
+- Added searchable source directory over all 182 registered resource records, top source-category summary, publisher/source type/review date and direct source links.
+- Clearly labels all sources as manual-review-only; no automated monitoring enabled or access permissions inferred.
+- Updated continuity and README to supersede stale 114/136 resource counts with the current 182-row inventory.
+
+
 ## 4.47 — 25 December 2026
 - Public dashboard MVP v1 deployed to production: https://mp-govai-opportunity-observatory.vercel.app/
 - Vercel Hobby Git-linked project connected to canonical GitHub main branch; production deployment READY.
