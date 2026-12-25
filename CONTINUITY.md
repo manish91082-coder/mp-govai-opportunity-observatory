@@ -2513,3 +2513,24 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Production alias remains healthy (HTTP 200). Live database API counts: 86 institutions, 16 relationships, 251 sources, 216 claims, 216 linked claims, 31 systems, 15 processes, 12 tenders, 5 opportunity hypotheses, 0 enabled source monitors. AI still reports `provider_not_configured`.
 - Latest Vercel production deployment observed is READY on SHA `db3c8f48edefe99feefdec95f8b31d6c1a04c068` (documentation-only audit commit). Later changes to tests and continuity do not change the app runtime. Production health was rechecked after the latest GitHub commit.
 - Alias DB cleanup and full GitHub Actions-to-Neon workflow execution remain open. No claim is made that the complete repeatable workflow was run.
+
+
+## Dashboard live-database panel increment — 25 December 2026, 22:35 IST
+
+### Code delivered to canonical main
+- Added a dedicated "Live database intelligence · Neon PostgreSQL" panel to the public overview in `index.html`, with a manual refresh control and a separate live-metrics container.
+- Added `loadLiveDatabaseStatus()` to `assets/js/app.js`. It calls the existing no-store `GET /api/health` endpoint and displays the live production database counts for institutions, relationships, sources, evidence claims, systems, process observations, tenders and opportunity hypotheses. It separately labels AI provider configuration and enabled source monitors; it does not imply that an AI response was tested.
+- HTML commit: `7ac7afde93581af0f1865e4d9d2b0dc75fb11405`.
+- JavaScript commit / current main before this continuity update: `284e237969206b64d797698a2e8c6ef2b0c82ca2`.
+- GitHub Actions #689 SUCCESS on JS commit `284e237969206b64d797698a2e8c6ef2b0c82ca2`. Existing 233 tests and syntax checks passed.
+
+### Deployment gate, explicitly not passed
+- Vercel latest production deployment observed: READY deployment `dpl_3q4DtTUTqGDBuyYNWZgESkQpvmr6`, built from HTML-only commit `7ac7afde93581af0f1865e4d9d2b0dc75fb11405`.
+- Attempt to deploy current main commit `284e237969206b64d797698a2e8c6ef2b0c82ca2` returned HTTP 402 `api-deployments-free-per-day` (more than 100 deployment API requests in 24 hours; retry after 86400 seconds). No deployment was created for the JS commit.
+- Therefore the live-database panel markup is in production, but its dynamic live metric loader is merged into GitHub main and CI-passed, not yet confirmed deployed. Do not tell the user the dynamic panel is live until a READY deployment built from `284e237...` or a later main SHA is verified.
+- Production `GET /api/health` remains HTTP 200 and returns Neon counts: 86 institutions, 16 relationships, 251 sources, 216 claims, 31 systems, 15 processes, 12 tenders, 5 opportunity hypotheses, 0 enabled monitors; AI status `provider_not_configured`.
+
+### Product direction / next execution
+- This increment closes a visible dashboard observability gap by surfacing actual Neon counts separately from the static JSON research snapshot.
+- Next, after deployment quota resets, verify the production dashboard serves the new app.js and that the live panel displays the same counts as `/api/health`. Then add database-backed searchable entity/tender/process read endpoints and bind the existing Explorer views to them, with clear static-vs-live provenance and safe query limits.
+- Do not claim the AI assistant is fully operational: `AI_API_KEY` is absent and live model inference is not configured. Do not claim the JSON-to-Neon Actions sync workflow has run; its dispatch and secret presence are not verified.
