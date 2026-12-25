@@ -822,5 +822,94 @@
         "award_status": "not_verified"
       }
     ]
+  },
+  {
+    "tender_id": "2025_MPPTC_398968_1",
+    "reference_number": "TR-IT/01/2025",
+    "title": "Engagement of agency for consultancy services for upgrading implemented SAP ECC ERP System to S/4HANA with RISE Model in MPPTCL",
+    "description": "Predecessor consultancy procurement for the SAP ECC to S/4HANA with RISE upgrade programme. Secondary tender intelligence page reports award to BOSONTECH IT SERVICES PRIVATE LIMITED at ₹59.90 lakh on 24-Jun-2025; official AOC and signed agreement not yet retrieved.",
+    "issuer_name_as_published": "MP Power Transmission Co. Ltd.||MPPTCL.CE(HR and A)||Superintending Engineer (IT-ERP)",
+    "issuing_entity_id": "MP-PSU-POWER-TRANSMISSION",
+    "issuer_resolution_status": "resolved",
+    "issuer_resolution_confidence": 1,
+    "source_id": "SRC-MPPTCL-SAP-RISE-CONSULTANCY-AOC-2025",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app",
+    "document_urls": [
+      "https://tenderkart.in/tender/05d1cfd1-6939-4905-9da1-265c0c2e3615"
+    ],
+    "source_document_ids": [
+      "SRC-MPPTCL-SAP-RISE-CONSULTANCY-AOC-2025"
+    ],
+    "category": [
+      "ERP_CORE_BUSINESS_SYSTEMS",
+      "SYSTEM_INTEGRATION_IT_PMU"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "candidate_rule_based_unreviewed",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "ERP_CORE_BUSINESS_SYSTEMS",
+        "field": "title",
+        "term": "SAP ERP ECC",
+        "score": 4
+      },
+      {
+        "category_id": "CLOUD_HOSTING_DR",
+        "field": "title",
+        "term": "RISE",
+        "score": 1
+      },
+      {
+        "category_id": "SYSTEM_INTEGRATION_IT_PMU",
+        "field": "title",
+        "term": "System Integrator",
+        "score": 4
+      }
+    ],
+    "publish_date": "2025-01-28",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2025-05-19T15:00:00+05:30",
+    "revised_deadline": null,
+    "bid_opening_date": "2025-05-20T00:00:00+05:30",
+    "current_status": "award_reported_by_secondary_source_official_aoc_not_verified",
+    "status_checked_at": "2026-12-25T11:15:00Z",
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "secondary_reported",
+    "first_discovered_at": "2026-12-25T09:30:00Z",
+    "last_seen_at": "2026-12-25T09:30:00Z",
+    "last_verified_at": "2026-12-25",
+    "evidence_ids": [
+      "CLM-MPPTCL-SAP-RISE-CONSULTANCY-AOC-SECONDARY-2025"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-25T11:15:00Z",
+        "change_type": "discovered_from_secondary_award_snapshot",
+        "source_document_id": "SRC-MPPTCL-SAP-RISE-CONSULTANCY-AOC-2025",
+        "summary": "Secondary source reports BOSONTECH IT SERVICES PRIVATE LIMITED L1/Accepted-AOC at ₹59.90 lakh, award date 24-Jun-2025; official AOC not retrieved."
+      }
+    ],
+    "review": {
+      "review_status": "needs_official_primary_source",
+      "reviewed_at": "2026-12-25T11:15:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Secondary award lead only. Obtain official MP eProcurement AOC PDF, financial evaluation and signed consultancy agreement. Do not infer actual deliverables or completion."
+    },
+    "lifecycle_observations": [
+      {
+        "observed_at": "2026-12-25T11:15:00Z",
+        "event_type": "secondary_award_report",
+        "summary": "TenderKart page reports four bidders; BOSONTECH IT SERVICES PRIVATE LIMITED marked L1/Accepted-AOC at ₹59.90 lakh; award date 24-Jun-2025. Page lists AOC PDF. Underlying official AOC and agreement not retrieved.",
+        "source_checked": "secondary_tender_result_page",
+        "source_url": "https://tenderkart.in/tender/05d1cfd1-6939-4905-9da1-265c0c2e3615",
+        "award_status": "reported_secondary_not_officially_verified",
+        "evidence_grade": "V2"
+      }
+    ]
   }
 ]
