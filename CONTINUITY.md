@@ -2534,3 +2534,38 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - This increment closes a visible dashboard observability gap by surfacing actual Neon counts separately from the static JSON research snapshot.
 - Next, after deployment quota resets, verify the production dashboard serves the new app.js and that the live panel displays the same counts as `/api/health`. Then add database-backed searchable entity/tender/process read endpoints and bind the existing Explorer views to them, with clear static-vs-live provenance and safe query limits.
 - Do not claim the AI assistant is fully operational: `AI_API_KEY` is absent and live model inference is not configured. Do not claim the JSON-to-Neon Actions sync workflow has run; its dispatch and secret presence are not verified.
+
+ 
+## Live PostgreSQL entity + tender explorers — 25 December 2026
+
+### Implemented on canonical main
+- Added read-only paginated institution search endpoint: `api/entities.js`.
+  - GET only; query by name, Hindi name, ID and aliases; filter by entity type.
+  - Hard maximum 100 rows, bounded offset, no write path, no PII.
+  - Returns verification status, source update date and full public research record.
+- Added read-only paginated tender search endpoint: `api/tenders.js`.
+  - GET only; query title/reference/tender ID/published issuer name; filter lifecycle status.
+  - Hard maximum 100 rows, bounded offset; joins issuer identity from the canonical institution table.
+  - Returns official URL, last verification date, lifecycle and original public tender record. Unknown/unverified status remains visible.
+- Added independent live database search panels to the Entity and Tender workspaces in `index.html`.
+- Added frontend fetch/render handlers and refresh/search controls in `assets/js/app.js`.
+- Added syntax validation for both API endpoints in `.github/workflows/validate.yml`.
+- API commit: `ecfc3adfc04106eeeeb77ba595c4f2ddea2a5199` (entities).
+- API commit: `cf25231ab72630e26f2863d7001c40508057241a` (tenders).
+- Dashboard commit: `ea3409ed7cdc4f47fc94a772c350cb6913b779e6` (panel placement correction).
+- Frontend commit: `5257d5b892a5d923c4df1bbcccb30519df14e48c`.
+- Validation workflow commit: `6cfae02ef09065a82fc4a112dce97252ee84192f`.
+
+### Validation and deployment state
+- GitHub Actions #695 passed for frontend commit `5257d5b...`.
+- GitHub Actions #696 was queued for the final validation-workflow commit at the time of this checkpoint; record final status after completion.
+- The Vercel deployment API previously hit the 24-hour free-tier deployment request limit. Do not claim the new API routes or Explorer panels are production-deployed until a READY production deployment built from `6cfae02...` (or later) is observed and both API routes return expected live Neon results.
+- Existing production Neon health snapshot at last verified check: 86 institutions, 16 relationships, 251 sources, 216 evidence claims, 31 systems, 15 process observations, 12 tender candidates, 5 opportunity hypotheses; zero enabled source monitors. This count is not proof of complete statewide coverage.
+- The APIs query the current Neon tables and are designed to remain read-only. A live runtime response test is still required after deployment.
+
+### Next execution
+1. Verify Actions #696 success and inspect the exact commit SHA.
+2. After Vercel quota allows a deploy, deploy the latest canonical main and test `/api/entities` and `/api/tenders` directly against Neon, including empty query, Hindi query, entity-type filter, status filter, and method rejection.
+3. Add bounded pagination controls and cross-links from tender issuer to entity profile; then build the systems/process live explorers using the same evidence-first read-only pattern.
+4. Keep public JSON snapshot views available as transparent fallbacks; do not silently mix snapshot and live counts.
+5. Keep AI inference status distinct: no AI provider key was confirmed; no AI runtime success may be claimed.
