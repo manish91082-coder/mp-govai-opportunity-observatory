@@ -1,3 +1,9 @@
+## 4.49 — 25 December 2026
+- Fixed source-directory event listener syntax found by CI; reran validation successfully.
+- GitHub Actions Run #548 passed: 230 tests and JavaScript syntax checks.
+- Verified public production dashboard HTTP 200 with searchable source directory and source-category filter present.
+
+
 ## 4.48 — 25 December 2026
 - Connected the existing canonical online resource inventory to the public Evidence Centre.
 - Added searchable source directory over all 182 registered resource records, top source-category summary, publisher/source type/review date and direct source links.
