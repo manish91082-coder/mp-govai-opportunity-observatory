@@ -353,3 +353,17 @@ A third-party GAD circular index records a 04 Sep 2014 circular F 1-06/2014/ए�
 3. Retrieve Gazette No.396 to confirm whether it is the GAD Rule 4 order cited by No.372.
 4. Inspect the complete Schedule for the exact Forest and Panchayat headings and reconcile all effective amendments.
 5. Keep the authoritative legal department count null until the complete current Schedule is verified.
+
+
+---
+
+## 11. Gazette issue-metadata refinement — 25 December 2026
+
+Gazette No.378/2014's issue detail title is “Omission of Biodiversity and Biotechnology Department”. A distinct GAD circular index describes merger of Biodiversity into Forest and Bio-Technology into Science & Technology. Both underlying PDFs remain unread; the wording difference must not be resolved by inference. Forest remains a historical lead only, not a current legal Schedule match.
+
+Gazette No.396/2023's issue detail page confirms the issue date and ministerial charge/department allocation title. Gazette No.372 independently cites a 30 Dec 2023 Rule 4 GAD notification. The exact No.396 printed notification text is still unread, so it remains a separate Rule 4 portfolio record, not a Schedule amendment.
+
+Both Drive previews require sign-in/return Loading; no PDF bytes, page count or checksum retrieved. Sources now 141 and evidence claims 165.
+
+### Next execution point
+Obtain the original No.378 and No.396 PDFs through a permissible accessible route or Government-hosted copy, then transcribe operative provisions and notification references. For the base Rules and Panchayat, retrieve the complete 06 Oct 2023 compilation/current consolidated Schedule before updating legal identities. Do not make a department-count assertion yet.

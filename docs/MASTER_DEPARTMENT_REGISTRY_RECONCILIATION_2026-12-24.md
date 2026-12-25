@@ -89,3 +89,21 @@ This does not establish that automated access is either permitted or prohibited.
 **Panchayat & Rural Development remains unresolved.** No equivalent allocation-rule instrument was established in this review. e-Service and IGOD records remain directory candidates only, not proof of legal Schedule placement.
 
 Current consolidated Schedule as of 25 Dec 2026: not verified. Authoritative legal department count: null.
+
+
+## 8. Gazette issue-metadata refinement — 25 December 2026
+
+### Gazette No.378 — exact issue listing, operative wording unresolved
+The third-party Gazette issue detail page identifies No.378 dated 25 August 2014, General Administration Department, with the title “Amendment in Madhya Pradesh Government Business (Allocation) Rules — Omission of Biodiversity and Biotechnology Department”. Its embedded Google Drive file is named `1410665432-2014-08-25-378.pdf`. The preview returns Loading / Sign in; the actual PDF remains unread.
+
+A separate third-party GAD circular index dated 04 September 2014, reference F 1-06/2014/एक(1), describes the matter as Biodiversity Department merger into Forest Department and Bio-Technology Department merger into Science & Technology. These are two distinct metadata descriptions. The “omission” title alone does not establish where the functions were reallocated or the exact legal operation. Do not silently reconcile them. The original No.378 PDF and circular are still required.
+
+**Effect on Registry:** Forest now has a historical allocation-rule lead with issue number/date/title and the embedded filename, but its current 2023 Schedule match remains unresolved, `canonical_entity_id=null`, and no current legal parentage is inferred.
+
+### Gazette No.396 — issue metadata confirmed, original issue unread
+The Gazette No.396 detail page identifies date 30 December 2023 and a title concerning departments/items of business assigned to the Chief Minister, Deputy Chief Minister, Ministers and Ministers of State. Its embedded file is named `2023-12-30-Ex-396_compressed.pdf`. Gazette No.372 dated 04 December 2026 independently cites GAD notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 December 2023 and explicitly invokes Rule 4.
+
+The issue-level No.396 metadata is confirmed from the third-party catalogue, and the No.372 Rule 4 cross-reference is visible in the archive-rendered Gazette text. Since the original No.396 PDF is unread, do not claim the exact notification number has been read from No.396 itself. This remains a Rule 4 ministerial-charge record in `related_but_distinct_orders`, not a Schedule amendment.
+
+### File-access outcome
+Both embedded files open to Google Drive previews showing Loading / Sign in. The actual PDF bytes were not retrievable in this run. No legal operative text, commencement clause, checksum or page span is asserted from those files.

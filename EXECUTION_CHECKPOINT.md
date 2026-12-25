@@ -916,3 +916,11 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Third-party 2014 circular index records F 1-06/2014/एक(1), citing Gazette No.378 of 25 Aug 2014 for Biodiversity → Forest and Bio-Technology → Science & Technology allocation change. Historical metadata only; Forest is not promoted to current legal Schedule match.
 - Panchayat & Rural Development remains unresolved.
 - Updated Rules register, sources, evidence claims, Forest crosswalk and tests. Current sources 140; claims 164; authoritative department count null; complete current Schedule unverified.
+
+
+## Phase 1 issue-metadata refinement — 25 Dec 2026
+
+- Gazette No.378 (25 Aug 2014): catalogue title says “Omission of Biodiversity and Biotechnology Department”; embedded file name 1410665432-2014-08-25-378.pdf. Separate GAD circular index dated 04 Sep 2014 F 1-06/2014/एक(1) says merger into Forest / Science & Technology. PDFs unread, exact operative change unresolved.
+- Gazette No.396 (30 Dec 2023): issue metadata title confirms ministerial portfolio assignment; embedded file 2023-12-30-Ex-396_compressed.pdf. Gazette No.372 independently cross-references a Rule 4 GAD notification dated 30 Dec 2023. No.396 remains a separate Rule 4 order, not a Schedule amendment.
+- Both Drive previews are sign-in gated. No PDF bytes or legal operative text was read.
+- Current data: 141 sources, 165 evidence claims. Forest remains unresolved/current canonical ID null; Panchayat unresolved; legal department count null.

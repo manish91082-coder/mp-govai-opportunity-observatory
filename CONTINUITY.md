@@ -1796,3 +1796,12 @@ No government contact, official request, tender submission, procurement action, 
 Data snapshot: 140 sources, 164 claims; 56 selector crosswalk rows; Forest historical metadata lead only; Panchayat unresolved; full current Schedule not verified; authoritative department count null. Latest Schedule amendment identified remains 12 Jun 2026 (Gazette No.154 first-page-only; extent pending).
 
 **Next action:** inspect the complete 06 Oct 2023 compiled Rules or official Government Press equivalent; retrieve Gazette No.378 and the 04 Sep 2014 GAD circular; inspect the whole Schedule for Panchayat; retrieve Gazette No.396 to verify Rule 4 document identity. Do not promote either crosswalk without exact operative Schedule text and effective instrument.
+
+
+## Gazette 378 / 396 issue-metadata refinement — 25 December 2026
+
+- Gazette No.378 issue detail page now confirms the third-party catalogue's issue number 378, date 25 Aug 2014, GAD department and title “Omission of Biodiversity and Biotechnology Department”; embedded PDF filename: `1410665432-2014-08-25-378.pdf`.
+- A separate 04 Sep 2014 GAD circular index F 1-06/2014/एक(1) calls the matter a merger of Biodiversity into Forest and Bio-Technology into Science & Technology. These titles conflict in framing; neither original document could be read. Record the distinction; do not infer the exact operative legal change.
+- Gazette No.396 issue detail page confirms date 30 Dec 2023 and ministerial charge/department allocation title; embedded filename: `2023-12-30-Ex-396_compressed.pdf`. Gazette No.372's archive-rendered text independently cites a GAD Rule 4 order on 30 Dec 2023. No.396 remains in `related_but_distinct_orders`, not the Schedule amendment chain.
+- Both Google Drive previews return Loading / Sign in. PDF bytes, page count, checksum and operative wording remain unavailable.
+- Sources: 141; claims: 165. Forest canonical ID remains null; Panchayat unresolved; authoritative department count null; complete current Schedule not verified.

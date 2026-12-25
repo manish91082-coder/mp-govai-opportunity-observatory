@@ -1,3 +1,8 @@
+## 4.22 — 25 December 2026
+- Refined Gazette No.378/2014 issue metadata: catalogue title says “Omission”, while the related circular index says “merger”; original PDF remains unread and operative wording unresolved.
+- Refined Gazette No.396/2023 issue metadata and embedded PDF filename; kept it as a distinct Rule 4 ministerial-charge record, not a Schedule amendment.
+- Recorded both Drive access blockers and preserved null legal conclusions. Sources 141; claims 165.
+
 ## 4.21 — 25 December 2026
 - Corrected legal-source chronology: 06 Oct 2023 is the indexed compilation cut-off, not a proven original promulgation date.
 - Separated the 30 Dec 2023 Rule 4 ministerial charge instrument cited by Gazette No.372 from the Rules Schedule amendment chain; Gazette No.396 is a probable index match only.
