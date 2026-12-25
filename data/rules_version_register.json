@@ -319,7 +319,7 @@
       "gazette_number": "396",
       "document_reference": "GAD-4-0002-2023-GAD-I-01(GAD)-1696",
       "subject": "Rule 4 ministerial charge / portfolio assignment instrument; probable Gazette No.396 match",
-      "status": "third_party_Gazette_No396_index_metadata_plus_2026_Gazette_No372_cross_reference; exact_issue_document_identity_probable_not_verified; original_PDF_pending",
+      "status": "third_party_issue_metadata_confirmed_plus_Gazette_No372_Rule4_cross_reference; original_No396_PDF_unread",
       "source_ids": [
         "SRC-GAD-RULE4-PORTFOLIO-ASSIGNMENT-2023-12-30-396",
         "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372"
@@ -332,8 +332,11 @@
       "effect_type": "ministerial_charge_portfolio_assignment",
       "not_schedule_amendment": true,
       "not_a_department_creation_or_abolition": true,
-      "identity_match_status": "probable_not_verified",
-      "note": "The 2026 Gazette No.372 archive-rendered text cites this exact GAD notification number/date and describes it as a prior instrument partially modified under Rule 4. A third-party index separately lists Gazette No.396 on the same date with the ministerial charge/department allocation title. Retain the link as probable until original Gazette No.396 is retrieved."
+      "identity_match_status": "issue_metadata_confirmed; exact GAD notification-to-issue text not verified because No.396 PDF is unread",
+      "note": "The 2026 Gazette No.372 archive-rendered text cites this exact GAD notification number/date and describes it as a prior instrument partially modified under Rule 4. A third-party index separately lists Gazette No.396 on the same date with the ministerial charge/department allocation title. Retain the link as probable until original Gazette No.396 is retrieved.",
+      "embedded_pdf_filename": "2023-12-30-Ex-396_compressed.pdf",
+      "issue_detail_url": "https://www.indianemployees.com/gazette-notifications/details/in-charge-of-the-chief-minister-deputy-chief-minister-minister-minister-of-state-list-of-work",
+      "original_pdf_retrieved": false
     }
   ],
   "document_identity_reconciliations": [
@@ -418,12 +421,17 @@
       "subject": "Historical Work Allocation Rules amendment index: Biodiversity Department into Forest Department; Bio-Technology Department into Science and Technology Department",
       "status": "third_party_index_metadata_only; original Gazette No.378 and signed GAD circular not retrieved",
       "source_ids": [
-        "SRC-GAD-ALLOCATION-FOREST-HISTORICAL-2014-08-25-378"
+        "SRC-GAD-ALLOCATION-FOREST-HISTORICAL-2014-08-25-378",
+        "SRC-GAD-ALLOCATION-GAZETTE-2014-08-25-378-ISSUE-INDEX"
       ],
       "claim_ids": [
-        "CLM-MP-GAD-FOREST-BIODIVERSITY-MERGER-2014-09-04-METADATA"
+        "CLM-MP-GAD-FOREST-BIODIVERSITY-MERGER-2014-09-04-METADATA",
+        "CLM-MP-GAD-GAZETTE-378-2014-08-25-ISSUE-METADATA"
       ],
-      "relevance": "Historical lead for the Forest selector crosswalk only; not proof of the current consolidated 2023 Schedule or current legal entity status."
+      "relevance": "Historical allocation-rule issue metadata is confirmed. A separate GAD circular index uses 'merger into Forest' wording, while the Gazette No.378 issue title says 'omission'. The original issue text is required to reconcile the legal operation. This remains a historical lead only, not proof of current 2023 Schedule placement.",
+      "issue_title_as_indexed": "Amendment in Madhya Pradesh Government Business (Allocation) Rules — Omission of Biodiversity and Biotechnology Department",
+      "embedded_pdf_filename": "1410665432-2014-08-25-378.pdf",
+      "issue_metadata_status": "third_party_issue_metadata_confirmed; PDF contents unread"
     }
   ],
   "current_consolidated_schedule_as_of_2026_12_25": false

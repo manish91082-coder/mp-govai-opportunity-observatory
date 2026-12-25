@@ -196,13 +196,14 @@
     "evidence_ids": [
       "CLM-ESERVICE-DEPTLIST-56-20261223",
       "CLM-GAD-ALLOCATION-GAZETTE-2025-12-30-SCHEDULE-DELTA",
-      "CLM-MP-GAD-FOREST-BIODIVERSITY-MERGER-2014-09-04-METADATA"
+      "CLM-MP-GAD-FOREST-BIODIVERSITY-MERGER-2014-09-04-METADATA",
+      "CLM-MP-GAD-GAZETTE-378-2014-08-25-ISSUE-METADATA"
     ],
     "gazette_number": null,
     "schedule_heading_raw": null,
     "effective_from": null,
     "effective_date_status": "Unresolved; requires full consolidated Rules Schedule and current GAD order/confirmation.",
-    "notes": "No direct match was found in the No.369 48-clause amendment matrix or the other reviewed amendment headings. This is not evidence that the department does not exist or is absent from the full Schedule. Historical lead added 25 Dec 2026: a third-party GAD circular index dated 04 Sep 2014 (F 1-06/2014/एक(1)) says Gazette No.378 dated 25 Aug 2014 amended the Work Allocation Rules to merge Biodiversity into Forest. This supports an earlier allocation-rule link to Forest but does not verify the exact current 06 Oct 2023 compiled Schedule heading. Keep canonical_entity_id null and the current selector crosswalk unresolved pending original No.378 and complete current Schedule.",
+    "notes": "No direct match was found in the No.369 48-clause amendment matrix or the other reviewed amendment headings. This is not evidence that the department does not exist or is absent from the full Schedule. Historical lead added 25 Dec 2026: a third-party GAD circular index dated 04 Sep 2014 (F 1-06/2014/एक(1)) says Gazette No.378 dated 25 Aug 2014 amended the Work Allocation Rules to merge Biodiversity into Forest. This supports an earlier allocation-rule link to Forest but does not verify the exact current 06 Oct 2023 compiled Schedule heading. Keep canonical_entity_id null and the current selector crosswalk unresolved pending original No.378 and complete current Schedule. Additional issue-level evidence on 25 Dec 2026: the No.378 Gazette detail page lists the official issue title as 'Omission of Biodiversity and Biotechnology Department' and embeds 1410665432-2014-08-25-378.pdf. A separate GAD circular index uses 'merger into Forest' wording. PDF content remains sign-in gated and unread, so the exact legal operation is unresolved. This still does not establish the current 2023 Schedule heading.",
     "historical_schedule_lead": {
       "gazette_number": "378",
       "gazette_date": "2014-08-25",
@@ -213,7 +214,12 @@
       "lead_text": "Third-party GAD circular index describes the Biodiversity Department merging into Forest Department through a Business (Allocation) Rules amendment.",
       "evidence_status": "third_party_index_metadata_only",
       "current_2023_schedule_heading_verified": false,
-      "original_gazette_retrieved": false
+      "original_gazette_retrieved": false,
+      "issue_source_id": "SRC-GAD-ALLOCATION-GAZETTE-2014-08-25-378-ISSUE-INDEX",
+      "issue_evidence_id": "CLM-MP-GAD-GAZETTE-378-2014-08-25-ISSUE-METADATA",
+      "issue_title_as_indexed": "Amendment in Madhya Pradesh Government Business (Allocation) Rules — Omission of Biodiversity and Biotechnology Department",
+      "embedded_pdf_filename": "1410665432-2014-08-25-378.pdf",
+      "title_vs_circular_wording_difference": "Gazette issue detail title says Omission of Biodiversity and Biotechnology Department; the 04 Sep 2014 GAD circular index says merger of Biodiversity into Forest and Bio-Technology into Science & Technology. Original Gazette and circular are unread; do not resolve the wording from titles alone."
     }
   },
   {

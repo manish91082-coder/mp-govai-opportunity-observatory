@@ -3248,16 +3248,19 @@
     "published_date": "2023-12-30",
     "retrieved_at": "2026-12-25",
     "evidence_grade": "S",
-    "verification_status": "third_party_index_metadata_only_with_probable_rule4_cross_reference",
-    "confidence": "high_for_indexed_issue_title_and_date; probable_not_verified_document_identity",
-    "scope_limit": "This is a Rule 4 ministerial portfolio/charge instrument lead, not evidence of the Rule 2 legal department list or Rule 3 Schedule. Do not include it in the Rules Schedule amendment chain or use it to create/rename a department. Gazette No.372's reference is direct archive-rendered text; the mapping to No.396 remains unverified pending the original No.396 PDF.",
+    "verification_status": "third_party_issue_metadata_confirmed_rule4_order_linkage_cross_referenced_original_pdf_unread",
+    "confidence": "high_for_catalogue_issue_metadata_and_No372_archive_cross_reference; original_issue_pdf_unread",
+    "scope_limit": "Gazette No.396, 30 Dec 2023, and its ministerial charge title are confirmed by the third-party issue detail page, which embeds a file named 2023-12-30-Ex-396_compressed.pdf. Gazette No.372's archive-rendered text directly cites GAD-4-0002-2023-GAD-I-01(GAD)-1696 dated 30 Dec 2023 as a Rule 4 instrument. The original No.396 PDF remains unread, so the exact printed notification number, pages and operative text are not independently verified. Keep this as a Rule 4 ministerial portfolio instrument, not a Rules Schedule amendment.",
     "review_required": true,
     "related_claim_ids": [
       "CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX"
     ],
     "original_document_retrieved": false,
     "original_government_press_pdf_verified": false,
-    "document_identity_match_status": "probable_not_verified"
+    "document_identity_match_status": "probable_not_verified",
+    "embedded_pdf_filename": "2023-12-30-Ex-396_compressed.pdf",
+    "pdf_bytes_retrieved": false,
+    "issue_detail_url": "https://www.indianemployees.com/gazette-notifications/details/in-charge-of-the-chief-minister-deputy-chief-minister-minister-minister-of-state-list-of-work"
   },
   {
     "claim_id": "CLM-MP-GAD-FOREST-BIODIVERSITY-MERGER-2014-09-04-METADATA",
@@ -3276,5 +3279,21 @@
     "cited_gazette_date": "2014-08-25",
     "original_signed_circular_retrieved": false,
     "original_gazette_pdf_retrieved": false
+  },
+  {
+    "claim_id": "CLM-MP-GAD-GAZETTE-378-2014-08-25-ISSUE-METADATA",
+    "claim_text": "The IndianEmployees Gazette issue detail page lists Madhya Pradesh Extraordinary Gazette No.378 dated 25 August 2014, issued under the General Administration Department, with the title 'Amendment in Madhya Pradesh Government Business (Allocation) Rules — Omission of Biodiversity and Biotechnology Department'. The embedded file is named 1410665432-2014-08-25-378.pdf, but its Drive preview displays Loading / Sign in and the actual PDF text was not retrieved.",
+    "publisher": "IndianEmployees.com Gazette issue index (metadata for a Gazette issued by Madhya Pradesh General Administration Department)",
+    "source_url": "https://www.indianemployees.com/gazette-notifications/details/amendment-in-madhya-pradesh-government-business-allocation-rules-omission-of-biodiversity-and-biotechnology-department",
+    "published_date": "2014-08-25",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "S",
+    "verification_status": "third_party_issue_metadata_confirmed_pdf_contents_unread",
+    "confidence": "high_for_issue_number_date_department_and_catalogue_title_only",
+    "scope_limit": "The catalogue title establishes issue metadata, not the amendment's operative wording, the receiving/merging department, effective date, or the current 2023 consolidated Schedule. It differs in wording from the separate 04 Sep 2014 circular index, which uses 'merger into Forest' language. The original Gazette PDF is required to reconcile this wording.",
+    "review_required": true,
+    "embedded_pdf_filename": "1410665432-2014-08-25-378.pdf",
+    "pdf_bytes_retrieved": false,
+    "original_government_press_pdf_verified": false
   }
 ]

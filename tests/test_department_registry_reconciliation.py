@@ -21,7 +21,7 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         order = next(x for x in register["related_but_distinct_orders"] if x.get("gazette_number") == "396")
         self.assertEqual(order["rule_invoked"], "Rule 4")
         self.assertTrue(order["not_schedule_amendment"])
-        self.assertEqual(order["identity_match_status"], "probable_not_verified")
+        self.assertIn("issue_metadata_confirmed", order["identity_match_status"])
 
     def test_forest_has_historical_allocation_lead_but_is_not_promoted_to_current_schedule_match(self):
         row = next(x for x in load("department_schedule_registry_crosswalk") if x["source_entity_id"] == "MP-DEPT-FOREST")
@@ -32,6 +32,23 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         self.assertIsNone(row["canonical_entity_id"])
         self.assertEqual(row["relationship_type"], "unmatched_in_reviewed_amendment_ledger")
         self.assertIn("not_absence_evidence", row["reconciliation_status"])
+
+
+    def test_gazette_378_issue_title_and_pdf_filename_are_recorded_without_inferred_operative_effect(self):
+        register = json.loads((ROOT / "data" / "rules_version_register.json").read_text(encoding="utf-8"))
+        hist = next(x for x in register["historical_pre_compilation_instruments"] if str(x["gazette_number"]) == "378")
+        self.assertEqual(hist["embedded_pdf_filename"], "1410665432-2014-08-25-378.pdf")
+        self.assertIn("Omission of Biodiversity", hist["issue_title_as_indexed"])
+        self.assertIn("unread", hist["issue_metadata_status"].lower())
+        forest = next(x for x in load("department_schedule_registry_crosswalk") if x["source_entity_id"] == "MP-DEPT-FOREST")
+        self.assertIsNone(forest["canonical_entity_id"])
+
+    def test_gazette_396_issue_metadata_is_separate_from_schedule_amendments(self):
+        register = json.loads((ROOT / "data" / "rules_version_register.json").read_text(encoding="utf-8"))
+        order = next(x for x in register["related_but_distinct_orders"] if x.get("gazette_number") == "396")
+        self.assertEqual(order["embedded_pdf_filename"], "2023-12-30-Ex-396_compressed.pdf")
+        self.assertTrue(order["not_schedule_amendment"])
+        self.assertIn("original_No396_PDF_unread", order["status"])
 
     def test_all_56_selector_labels_have_one_crosswalk_row(self):
         selector = load("departments")

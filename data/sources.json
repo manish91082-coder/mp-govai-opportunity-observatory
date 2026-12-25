@@ -2358,9 +2358,12 @@
     "enabled": false,
     "evidence_grade": "S",
     "last_verified_at": "2026-12-25",
-    "notes": "Metadata lead only. Keep this document in the separate Rule 4 ministerial portfolio layer, not in Schedule amendments. Do not infer department creation, legal identity or change to Rule 2/3 Schedule. Exact mapping of No.396 to notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 remains probable, not confirmed, until original Gazette PDF review.",
+    "notes": "Metadata lead only. Keep this document in the separate Rule 4 ministerial portfolio layer, not in Schedule amendments. Do not infer department creation, legal identity or change to Rule 2/3 Schedule. Exact mapping of No.396 to notification GAD-4-0002-2023-GAD-I-01(GAD)-1696 remains probable, not confirmed, until original Gazette PDF review. Exact issue detail page records Gazette No.396 dated 30 Dec 2023 with a ministerial charge/department list title and embedded PDF filename 2023-12-30-Ex-396_compressed.pdf. Preview returns Loading / Sign in; PDF contents unread. Gazette No.372 separately cites a GAD Rule 4 notification on the same date; original PDF is needed to verify exact notification-to-issue linkage.",
     "pdf_bytes_retrieved": false,
-    "original_government_press_pdf_verified": false
+    "original_government_press_pdf_verified": false,
+    "embedded_pdf_filename": "2023-12-30-Ex-396_compressed.pdf",
+    "pdf_preview_url": "https://drive.google.com/file/d/13ihIy99Z7f4FrBhquxgZeoFjR5rqdC4k/preview",
+    "issue_metadata_status": "third_party_issue_detail_page_confirmed_no396_date_30_dec_2023_title_and_embedded_filename; PDF bytes unavailable"
   },
   {
     "source_id": "SRC-GAD-ALLOCATION-FOREST-HISTORICAL-2014-08-25-378",
@@ -2378,5 +2381,24 @@
     "notes": "Third-party metadata only. The embedded Drive preview did not expose the signed circular or Gazette attachment. Preserve as a historical Forest Schedule lead; do not promote Forest to a current legal Schedule match based on this title alone.",
     "pdf_bytes_retrieved": false,
     "original_gazette_pdf_verified": false
+  },
+  {
+    "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2014-08-25-378-ISSUE-INDEX",
+    "publisher": "IndianEmployees.com (third-party Gazette index; metadata for a Madhya Pradesh Extraordinary Gazette issue)",
+    "title": "Gazette No.378 — Amendment in Madhya Pradesh Government Business (Allocation) Rules: Omission of Biodiversity and Biotechnology Department",
+    "url": "https://www.indianemployees.com/gazette-notifications/details/amendment-in-madhya-pradesh-government-business-allocation-rules-omission-of-biodiversity-and-biotechnology-department",
+    "host": "www.indianemployees.com",
+    "source_type": "third_party_gazette_issue_index",
+    "scope": "The issue detail page lists Gazette No.378 dated 25 Aug 2014, GAD, with exact title 'Amendment in Madhya Pradesh Government Business (Allocation) Rules — Omission of Biodiversity and Biotechnology Department'. The embedded Google Drive file is named 1410665432-2014-08-25-378.pdf. The preview displays Loading / Sign in and the file bytes/operative text have not been retrieved.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "S",
+    "last_verified_at": "2026-12-25",
+    "pdf_preview_url": "https://drive.google.com/file/d/1uK5oAhBw1ZZO1zOJ8-9wLfO5YCzw-wFU/preview",
+    "embedded_pdf_filename": "1410665432-2014-08-25-378.pdf",
+    "pdf_bytes_retrieved": false,
+    "original_government_press_pdf_verified": false,
+    "notes": "Issue number/date/title are verified only from a third-party catalogue page. The title says 'omission'; a separate 04 Sep 2014 third-party GAD circular index describes Biodiversity as merged into Forest and Bio-Technology into Science & Technology. Do not infer the exact operative wording or current consolidated Schedule placement until the original PDF is read."
   }
 ]
