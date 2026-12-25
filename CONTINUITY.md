@@ -1728,3 +1728,59 @@ No mission-level drift identified. Recent Registry, IGOD, existing-system, eOffi
 7. Keep tender intake manual-only until source permissions are established.
 
 Every substantive batch must change a canonical registry or implementation artifact, add/adjust tests where applicable, pass CI, and update this continuity with exact commit/run and unresolved gaps.
+
+## Accepted execution checkpoint — 25 December 2026 (post-geography and IGOD freshness increment)
+
+### Canonical baseline
+- Repository: `manish91082-coder/mp-govai-opportunity-observatory`; branch: `main`.
+- Last fully accepted data/test commit before this continuity synchronisation: `8065ee1872a505c35299d33efb4976828841f7cb`.
+- GitHub Actions Run #413: SUCCESS. Dataset validator, structure test suite and JavaScript syntax checks all passed.
+- The latest strategy is `docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md`; this file remains the canonical operational continuity ledger.
+- `main` is currently unprotected. No branch protection/review policy is claimed.
+
+### Completed work since the prior checkpoint
+1. **Geographic registry reconciliation:** Pandhurna → Jabalpur and Maihar → Rewa were previously conflict-pending. Current official division/district pages now corroborate both administrative directory relationships. Canonical data updated in `sources.json`, `evidence_claims.json`, `district_directory_candidates.json` and `district_division_relationships.json`. District–division rows now total 55 officially reported, zero contradictory, zero unassigned. Both effective dates remain null; do not describe these as legally confirmed Revenue/GAD relationships.
+2. **Validator hardening:** replaced hard-coded 53 assigned / 2 unresolved expectations with cross-registry invariants covering district/division identity, candidate and assigned parents, district registry alignment, source IDs, claim IDs and valid assigned/unresolved statuses.
+3. **Regression tests:** replaced the old 53/2 assertion with source-linked cross-registry checks and tests for Pandhurna/Maihar caveats. Added a freshness assertion for the IGOD department page.
+4. **IGOD refresh:** current NIC/IGOD Departments page displays 54 results and the footer states Last Updated: Dec 24, 2026. The 54-result snapshot is separately recorded as a 25 Dec retrieval. MP e-Service still has 56 selector candidates; the two counts are not additive or equivalent. IGOD Directorates / Commissionerates page displays 15 results and is separately preserved as raw category membership.
+5. **Programme governance:** the project execution strategy, six workstreams, anti-drift gate and next-sprint sequence are recorded in the canonical strategy document.
+
+### Current data snapshot
+- Sources: 138 (all disabled/manual-review-only).
+- Evidence claims: 162.
+- e-Service department selector candidates: 56.
+- IGOD Departments results: 54 (page updated 24 Dec 2026).
+- IGOD Directorates / Commissionerates results: 15 (page updated 23 Dec 2026).
+- Raw IGOD directory memberships: 136.
+- Entity candidates/observations: 67.
+- Office records: 1.
+- Canonical institutional relationship records: 3.
+- District candidates: 55; division candidates: 10.
+- District–division relationships: 55 officially reported at directory level; 0 contradictory; 0 unassigned. Legal effective dates remain unverified.
+- Department profile research queue: 56; 14 profile IDs resolved from category links, one profile directly retrieved/reviewed, 41 not yet located.
+- Department workflow hypotheses: 11; statewide process observations: 6; Indore process observations: 9; opportunity hypotheses: 5. All remain research-only/unverified, and no confirmed workflow gap/opportunity is asserted.
+- Systems: 13 digital-system observations, 11 coverage observations, ten possible/unresolved system relationships, seven responsibility observations, 11 department/system crosswalk rows.
+- Tender taxonomy: 18 categories; tender records: 0; tender-document records: 0.
+- Validated process registry: 0; confirmed opportunity registry: 0.
+- All 21 DE/CCA controls remain `not_verified`; all sources remain manual-only.
+
+### CI history and correction
+- Runs #406 and #407 failed because the validator and test suite still encoded the obsolete geographic split (53 assigned, two pending) after two newly sourced directory relationships were accepted.
+- The correction was not to force the old count; it was to make validation state-aware and cross-registry based.
+- Run #410 SUCCESS validated the hardened validator and regression tests.
+- Run #412 SUCCESS validated the IGOD freshness data refresh.
+- Run #413 SUCCESS validated the latest data/test commit `8065ee1872a505c35299d33efb4976828841f7cb`.
+- Runs cancelled by the workflow's cancel-in-progress concurrency during successive commits are not failures of the final accepted state.
+
+### Exact next execution point — Phase 1 institutional registry gap closure
+1. Obtain the complete current Madhya Pradesh Government Business (Allocation) Rules Schedule, starting from the original 06 Oct 2023 Rules and reconciling every amendment and commencement instrument through 25 Dec 2026. A third-party index is a discovery route only. Gazette No.369 (30 Dec 2025) is a 48-clause amendment matrix, not the whole consolidated Schedule. Gazette No.154 (12 Jun 2026) has only its first Finance Schedule page read; complete document extent is pending. Gazette No.372 (04 Dec 2026) assigns ministerial charge under Rule 4 and is not a legal master department list.
+2. Resolve the two selector crosswalk entries with no direct match in the reviewed amendment ledger: Forest and Panchayat & Rural Development. Absence from the reviewed No.369 amendment clauses is not evidence of non-existence or omission from the full Schedule.
+3. Resolve GAD Personnel as a potential functional unit without counting it as a separate department until GAD confirms.
+4. Keep two legacy selector labels (Public Health & Family Welfare and Medical Education) mapped to one PHME candidate; keep the 2026 Animal Husbandry/Cow Husbandry rename pending its operative notification. Do not create duplicates.
+5. Expand HODs, directorates, attached/subordinate offices, boards, corporations, PSUs, authorities, commissions and societies by legal form/parent/ownership only when primary evidence supports the relationship. Current `offices.json` and `relationships.json` gaps are the backbone problem.
+6. Work through the 56-entry IGOD department-profile queue: directly retrieve the 14 known profile IDs through a permitted route; locate the other 41 only where an official stable profile exists. Do not infer non-existence from a missing profile.
+7. Expand operational system/process coverage across balanced department clusters in parallel; DE-CCA remains time-boxed and subordinate to statewide registry coverage.
+8. Continue tender intelligence manual-only until source permissions/feeds are established.
+
+### No external action
+No government contact, official request, tender submission, procurement action, production integration, pilot deployment or paid scraping service was initiated. No source monitoring has been enabled.

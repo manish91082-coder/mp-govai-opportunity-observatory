@@ -894,3 +894,16 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Official Government Press search did not surface the target Gazette No.62 / 09 Mar 2026 GAD notification or a readable 16 Mar 2026 forwarding circular. Third-party listings provide discovery leads only, not original legal evidence. Original retrieval remains unresolved.
 - Exact next execution: Phase 1 Master Government Entity Registry gap-closure batch; DE-CCA-21 remains bounded/parallel and may not block statewide registry expansion. Follow the six-sprint sequence and anti-drift release gate in the canonical strategy document.
 - No Government contact, external submission, new integration, production pilot or automated source monitoring was initiated by this checkpoint.
+
+
+## Accepted project checkpoint — 25 Dec 2026
+
+- Strategy and anti-drift roadmap: `docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md`.
+- Last accepted data/test commit: `8065ee1872a505c35299d33efb4976828841f7cb`; Actions Run #413 SUCCESS (dataset validation, structure tests and JS syntax all passed).
+- Geographic registry: Pandhurna → Jabalpur and Maihar → Rewa reconciled as officially reported directory relationships using current official division/district pages. Current count: 55/55 assigned, zero contradictory, zero unassigned. Do not infer legal effective dates; `effective_from` stays null pending Revenue/GAD instrument.
+- CI failure #406/#407 cause: hard-coded 53/2 expectations. Fixed by evidence-backed cross-registry validation and corresponding regression tests. Run #410 SUCCESS.
+- IGOD freshness: 54 Departments results, page updated 24 Dec 2026; retrieved 25 Dec. Distinct from 56 e-Service selector candidates. Directorates/Commissionerates directory has 15 results, last updated 23 Dec. Current directory page counts are not legal master counts.
+- Data snapshot: 138 sources, 162 evidence claims, 67 entity candidates, one office record, three canonical relationship records, 55 districts, ten divisions, 136 raw IGOD memberships; 56 IGOD department profile queue entries (14 IDs resolved, one direct profile review, 41 not located).
+- Operational data remains research-only: 11 departmental workflow hypotheses, six statewide process observations, nine Indore process observations and five opportunity hypotheses; no validated processes or confirmed opportunities. Tender taxonomy 18; verified tender records zero. All 136+ source register entries remain disabled/manual-review-only; all 21 DE/CCA controls remain not_verified.
+- **Next execution:** Phase 1 legal/institutional registry gap closure: current full Business (Allocation) Rules Schedule and amendment chain; Forest and Panchayat unmatched schedule reconciliation; GAD Personnel unit classification; pending Animal Husbandry rename; direct IGOD profile queue retrieval; expansion of offices/HODs/subordinate bodies. Balance process/system and tender intelligence; do not let DE-CCA dominate the statewide mission.
+- No government contact, tender submission, procurement, live production integration or deployment initiated.

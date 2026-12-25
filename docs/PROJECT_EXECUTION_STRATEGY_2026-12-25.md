@@ -271,3 +271,67 @@ The latest Rule 30A / 2024 Department Enquiry source check produced the followin
 - MP Tenders: https://mptenders.gov.in/nicgep/app
 
 **This strategy document does not authorise any government contact, procurement action, external submission, production integration or new software purchase.**
+
+
+---
+
+## 9. Accepted execution update — 25 December 2026
+
+### Geographic registry increment completed
+
+Pandhurna → Jabalpur and Maihar → Rewa were the two unresolved district–division rows at the start of the 25 Dec batch. The official division home/list pages and official district pages now corroborate both relationships.
+
+Canonical updates:
+- Added/updated official source and evidence records in `data/sources.json` and `data/evidence_claims.json`.
+- Populated the two district candidate parent links in `data/district_directory_candidates.json`.
+- Updated the two relationship rows in `data/district_division_relationships.json` to `officially_reported` / `source_linked_candidate`.
+- Effective dates remain null. The data is an official directory-level relationship, not proof of the legal commencement date or a substitute for a Revenue/GAD order.
+
+**Current geographic state:** 55 rows, 55 officially reported directory relationships, zero contradictory rows, zero unassigned parents.
+
+### CI and regression correction
+
+The first run after the two relationship changes failed because the previous validator and test explicitly required 53 parent assignments and two conflict-pending assignments. The underlying data change was supported; the acceptance rule had become stale.
+
+The validator now:
+- checks each relationship against the district and division candidate registries;
+- checks names against the registry records;
+- checks primary source and claim IDs, plus any supporting source/claim IDs;
+- checks that assigned parents match both the candidate parent and the district registry;
+- permits assigned records only with an `officially_reported` or `verified` status and a source-linked/verified relationship status;
+- preserves null parent links only for explicitly contradictory/pending records.
+
+The regression suite now checks these cross-registry invariants and specifically protects the Pandhurna/Maihar effective-date caveat. It no longer hard-codes a 53/2 distribution.
+
+- Run #410 SUCCESS: hardened validator and geographic regression tests passed.
+- Run #412 SUCCESS: IGOD freshness dataset refresh passed.
+- Run #413 SUCCESS: final data/test checkpoint `8065ee1872a505c35299d33efb4976828841f7cb`; dataset validation, full structure suite and JavaScript syntax checks passed.
+
+### IGOD current snapshot
+
+The NIC-hosted IGOD Departments listing was rechecked on 25 Dec 2026. It displayed 54 results and its footer said “Last Updated: Dec 24, 2026”. The official Directorates / Commissionerates category displayed 15 results and its footer said “Last Updated: Dec 23, 2026”. The department observation now carries its 25 Dec retrieval and 24 Dec displayed update date.
+
+These figures are non-additive and distinct from the 56 MP e-Service selector labels. Neither IGOD nor e-Service category counts certify the current legal GAD department roster. The raw 136 IGOD institutional memberships remain unclassified for legal form and parentage unless a separate primary source proves them.
+
+### Current statewide critical gaps
+
+- 56 MP e-Service selector candidates; 54 IGOD department-directory results.
+- 67 entity candidate/observation records; `offices.json` contains one record and `relationships.json` contains three.
+- 55 district candidates and ten division candidates, with the directory-level division relationship rows now reconciled.
+- 56 IGOD profile queue entries: 14 IDs resolved from category links, one profile directly reviewed, 41 not located.
+- 11 workflow hypotheses, six statewide process observations, nine Indore process observations and five opportunity hypotheses; no confirmed gaps/opportunities.
+- 13 system observations, 11 system-coverage observations and ten system-relationship observations; owner and overlap questions remain.
+- 138 sources remain disabled/manual-review-only; tender records remain zero.
+
+### Next batch — legal and institutional registry completion
+
+1. Retrieve the complete original Madhya Pradesh Government Business (Allocation) Rules, 06 Oct 2023, and the full Schedule, then reconcile all amendment instruments through 25 Dec 2026. Do not treat third-party index pages as primary instruments.
+2. Treat Gazette No.369 (30 Dec 2025) as a 48-clause amendment matrix, not as the complete department Schedule. Gazette No.154 (12 Jun 2026) currently has only its first Finance Schedule page read; obtain the full instrument and extent. Gazette No.372 (04 Dec 2026) is a ministerial portfolio assignment under Rule 4, not the legal department master.
+3. Resolve Forest and Panchayat & Rural Development, which have no direct matches in the reviewed amendment matrix, using the base Rules Schedule and current primary GAD evidence. Do not infer absence.
+4. Obtain GAD confirmation on whether the e-Service Personnel label is an internal functional unit; keep it outside the separate-department count until confirmed.
+5. Preserve the two legacy PHME labels as one successor candidate and keep the Animal Husbandry/Cow Husbandry rename pending its operative notification.
+6. Work through the 56-entry IGOD profile queue; resolve the 14 known profile IDs through permitted direct review and locate the other 41 only where stable official profiles exist.
+7. Expand institutional offices/HODs/attached offices/boards/PSUs/authorities with source-linked parentage and legal-form fields. Keep unknowns null.
+8. Continue balanced multi-portfolio process/system research and manual-only tender intake. Keep DE-CCA bounded and parallel.
+
+No government communication, procurement, external submission, new integration, live deployment or paid scraping purchase is authorised by this roadmap.

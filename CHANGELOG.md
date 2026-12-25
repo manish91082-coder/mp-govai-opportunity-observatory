@@ -1,3 +1,11 @@
+## 4.20 — 25 December 2026
+- Locked the full MP GovAI Observatory execution strategy and anti-drift roadmap.
+- Reconciled Pandhurna → Jabalpur and Maihar → Rewa as source-linked, officially reported directory relationships; preserved null legal effective dates and page-level caveats.
+- Replaced obsolete hard-coded 53/2 geographic validation with evidence-backed cross-registry invariants; updated regression tests.
+- Refreshed the NIC/IGOD Departments snapshot to 54 results, page updated 24 Dec 2026; preserved the distinct 56 e-Service selector candidate count.
+- Latest pre-documentation-sync validation: Run #413 SUCCESS; dataset validation, structure tests and JavaScript syntax checks passed.
+- Next critical path: complete the legal/institutional master registry and office/HOD/parentage coverage; maintain balanced systems/process and tender intelligence, with Department Enquiry as a bounded parallel workstream.
+
 ## 4.19 — 24 December 2026
 - Rebuilt statewide system coverage summary/table to render all eight records dynamically with source link, snapshot date and precision, reported metrics/units, provenance, evidence grade, current Dec 2026 status and source caveat.
 - Added regression test for source-date/caveat rendering.
