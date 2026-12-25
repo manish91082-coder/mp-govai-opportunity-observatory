@@ -881,3 +881,16 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Selector profile queue: 56 rows; 1 direct, 14 category-link-resolved, 41 not yet located.
 - Run #309: SUCCESS. 114 sources validated, 189 tests passed, both JS syntax checks passed.
 - No legal master department total asserted; no legal parentage/ownership/control promoted from IGOD taxonomy alone.
+
+
+## Programme-level audit and anti-drift checkpoint — 25 Dec 2026
+
+- Canonical strategy: `docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md`.
+- Last pre-roadmap HEAD verified: `7de269d44ac324f0e3ba1e4e483ae41cfbd29b14`; Run #398 SUCCESS. The substantive data checkpoint before continuity refresh was Run #397 on `c669d41a49302509a8f61f0601c1823ad5090fda`.
+- Audit: no mission-level drift. Department Enquiry/Rule 30A is relevant but over-concentrated relative to the statewide mission; retain it as a bounded parallel workstream.
+- Critical gap: entity graph coverage. Current `departments.json` 56 candidates, `entities.json` 67 records, `offices.json` one record, `relationships.json` three records; geography candidates 55 districts/10 divisions with two contradictory district-division relationships.
+- Additional inventory: 17 IGOD department/profile observations, 82 directory-only child edges, 11 department workflow hypotheses, six statewide process observations, nine Indore process observations, five opportunity hypotheses, 13 system observations, 11 coverage observations, ten system relationship rows, seven responsibility rows and 11 department/system crosswalk rows.
+- All 136 sources remain disabled/manual-review-only; all 21 DE/CCA controls remain not_verified; tender taxonomy 18; tender records zero; validated process and confirmed opportunity registries empty.
+- Official Government Press search did not surface the target Gazette No.62 / 09 Mar 2026 GAD notification or a readable 16 Mar 2026 forwarding circular. Third-party listings provide discovery leads only, not original legal evidence. Original retrieval remains unresolved.
+- Exact next execution: Phase 1 Master Government Entity Registry gap-closure batch; DE-CCA-21 remains bounded/parallel and may not block statewide registry expansion. Follow the six-sprint sequence and anti-drift release gate in the canonical strategy document.
+- No Government contact, external submission, new integration, production pilot or automated source monitoring was initiated by this checkpoint.
