@@ -41,6 +41,14 @@ Research internal government operations and employee-support opportunities using
 - Health merger correction: the e-Service labels for Public Health and Family Welfare and Medical Education are crosswalked to one canonical Public Health and Medical Education Department using the official 2023-24 department administrative report and Gazette No.369 dated 30 Dec 2025. They are not counted as two current departments.
 - The 2023-24 department report is used as a worked hierarchy case; its offices and post counts are historical until 2026 confirmation.
 
+## Latest Energy sector existing-systems baseline — 25 Dec 2026
+- Five existing-system observations added: MPMKVVCL Oracle ERP, MPMKVVCL internal application catalogue, MP SLDC scheduling/commercial portal, MPERC e-Filing, and the shared MPOnline consumer gateway.
+- Three documented process candidates added: utility ERP cross-functional scope, SLDC scheduling/DSM and MPERC petition filing.
+- Six new source records and six evidence claims; all sources remain disabled/manual-review-only.
+- Digital system observations: 18; process hypotheses: 7; sources: 164; evidence claims: 189.
+- No current live deployment, process volume, integration, workflow gap, savings or automation opportunity is asserted. Existing-system-first remains mandatory.
+- Next: reconcile ERP and application catalogue against current contracts/owner inventory, map three DISCOM interfaces, verify SLDC ABT/WBES architecture and current procedure, and clarify MPERC physical-filing transition.
+
 ## Business (Allocation) Rules version control
 A separate rules-version register tracks the 06 Oct 2023 compiled Rules index and later amendments listed through Gazette No.369 dated 30 Dec 2025. It is an incomplete version chain, not a consolidated 2026 Schedule. Gazette No.372 dated 4 Dec 2026 is a ministerial charge assignment under Rule 4, not by itself a full department roster. The authoritative department count remains null.
 
