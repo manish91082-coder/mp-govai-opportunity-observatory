@@ -1,0 +1,285 @@
+{
+  "snapshot_date": "2026-12-25",
+  "purpose": "Evidence-led comparison of existing technology and procurement surfaces across the three Madhya Pradesh distribution companies; not an architecture audit or endorsement.",
+  "entities": [
+    {
+      "entity_id": "MP-PSU-DISCOM-CENTRAL",
+      "name": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited",
+      "zone": "Central / Bhopal",
+      "documented_system_surfaces": [
+        {
+          "surface": "Oracle ERP",
+          "evidence": "Official MPMKVVCL company page describes Oracle ERP modules HR, Finance and Accounts, Projects, Procurement and Inventory; 2018 internal circular assigns module accountability to business section heads and IT as support/modification function.",
+          "claim_ids": [
+            "CLM-MP-MPMKVVCL-ERP-MODULES-2010"
+          ],
+          "status": "historic_official_system_description_and_2018_operating_instruction; current deployment not reverified"
+        },
+        {
+          "surface": "Internal application catalogue",
+          "evidence": "Official internal-use catalogue lists AMR Cell-MIS, BI-Dashboard, I-SHMS, Inspection Portal, MDAS, MIS, NGB, CRMS, PRAYAS, RAPDRP, RMTL, SAUBHAGYA, ERP, Grievance Monitoring, Inward-Dispatch, Legal Monitoring, Maintenance Dashboard and Web SCADA among other entries.",
+          "claim_ids": [
+            "CLM-MP-MPMKVVCL-INTERNAL-APP-CATALOGUE-2026"
+          ],
+          "status": "public_catalogue_observed; application status, owner and interfaces not verified"
+        },
+        {
+          "surface": "Oracle licence support procurement",
+          "evidence": "2025 tender for five-year Oracle licence ATS for ERP.",
+          "claim_ids": [
+            "CLM-MPMKVVCL-CENTRAL-ORACLE-ATS-2025"
+          ],
+          "status": "tender_published_award_and_current_contract_not_verified"
+        }
+      ],
+      "process_surfaces": [
+        "ERP-supported HR, finance, projects, procurement and inventory (historic documented module scope)",
+        "Consumer bill/payment and complaints",
+        "Saral Sanyojan new LT connection",
+        "UPAY consumer complaint and bill services"
+      ],
+      "consumer_channels": [
+        "MPCZ portal",
+        "UPAY app",
+        "WhatsApp chatbot and call centre as described in official FAQ"
+      ],
+      "system_of_record": "not_verified",
+      "interfaces_to_shared_MPOnline_gateway": "not_verified",
+      "grievance_escalation": "DISCOM level 1 -> ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition, as described by MPERC consumer guide",
+      "open_questions": [
+        "Current Oracle ERP module status/version and current ATS/SI contract",
+        "Whether ERP is authoritative for HR, finance, procurement and inventory today",
+        "Mapping of internal app catalogue to business owner and ERP interfaces",
+        "Consumer portal and payment gateway reconciliation to billing/ledger",
+        "Grievance case management integration with UPAY, portal and CRM"
+      ]
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-EAST",
+      "name": "Madhya Pradesh Poorv Kshetra Vidyut Vitaran Company Limited",
+      "zone": "East / Jabalpur",
+      "documented_system_surfaces": [
+        {
+          "surface": "ERP operation, maintenance and modernization procurement",
+          "evidence": "2026 tender TS 1759 / 2026_PKVVC_539545_1 for ERP operation, maintenance and modernization; displayed value ₹21.90 crore.",
+          "claim_ids": [
+            "CLM-MPPKVVCL-EAST-ERP-TS1759-2026"
+          ],
+          "status": "official_tender_metadata_observed; existing ERP product/version, award and implementation status not verified"
+        },
+        {
+          "surface": "Consumer gateway / Nidan",
+          "evidence": "Shared MPOnline gateway lists Jabalpur DISCOM; MPERC complaint guide lists Nidan as Eastern Zone consumer app.",
+          "claim_ids": [
+            "CLM-MP-DISCOM-CONSUMER-PORTAL-CAPABILITIES-2026"
+          ],
+          "status": "consumer-facing surfaces only; internal CRM and backend not verified"
+        }
+      ],
+      "process_surfaces": [
+        "ERP operations and modernization requirement",
+        "Consumer bill payment",
+        "Complaint intake and resolution"
+      ],
+      "consumer_channels": [
+        "MPOnline Jabalpur DISCOM selection",
+        "Nidan app",
+        "1912 / written complaint channels"
+      ],
+      "system_of_record": "not_verified",
+      "interfaces_to_shared_MPOnline_gateway": "not_verified",
+      "grievance_escalation": "DISCOM level 1 -> ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition",
+      "open_questions": [
+        "ERP incumbent product/version, modules and current system integrator",
+        "What modernization means in tender scope: cloud migration, upgrade, support or functional redesign",
+        "Integration with billing, CRM, meter data, finance and HR",
+        "Nidan app to complaint CRM/ticketing interface",
+        "ERP master data ownership and DR/hosting arrangements"
+      ]
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-WEST",
+      "name": "Madhya Pradesh Paschim Kshetra Vidyut Vitaran Company Limited",
+      "zone": "West / Indore",
+      "documented_system_surfaces": [
+        {
+          "surface": "Oracle product support",
+          "evidence": "2026 tender TS 1978 / 2026_MPPKV_511095_1 for Oracle Annual Technical Support.",
+          "claim_ids": [
+            "CLM-MPPKVVCL-WEST-ORACLE-ATS-TS1978-2026"
+          ],
+          "status": "official_tender_metadata_observed; covered products and deployed ERP architecture not verified"
+        },
+        {
+          "surface": "IT application software licences and services",
+          "evidence": "2026 TS 1934 rate-contract procurement for software licences and services for IT applications under RDSS, with category A/B/C/E records.",
+          "claim_ids": [
+            "CLM-MPPKVVCL-WEST-IT-TS1934-2026"
+          ],
+          "status": "official_tender_metadata_observed; application inventory, licence baseline and award not verified"
+        },
+        {
+          "surface": "Data Centre, IT/non-IT and WAN support",
+          "evidence": "2026 TS 1976 for three-year support services for Data Centre, IT/non-IT components and WAN environment.",
+          "claim_ids": [
+            "CLM-MPPKVVCL-WEST-DC-WAN-TS1976-2026"
+          ],
+          "status": "official_tender_metadata_observed; topology, assets, SLA and current operator not verified"
+        },
+        {
+          "surface": "KfW-funded system strengthening project",
+          "evidence": "MPPMCL tender TS 2026_MPPMC_502619_1 for project implementation consultant to assist MPPMCL and West DISCOM.",
+          "claim_ids": [
+            "CLM-MPPMCL-WEST-KFW-PIC-2026"
+          ],
+          "status": "official_tender_metadata_observed; system design and integration not verified"
+        },
+        {
+          "surface": "Urjas consumer application",
+          "evidence": "MPERC lists Urjas for West Zone; app-store listing identifies MPPKVVCL as developer and describes consumer services including billing, connection requests and complaints.",
+          "claim_ids": [
+            "CLM-MP-DISCOM-CONSUMER-PORTAL-CAPABILITIES-2026"
+          ],
+          "status": "consumer-facing app; integration and current backend not verified"
+        }
+      ],
+      "process_surfaces": [
+        "IT application licence/service procurement",
+        "Oracle support procurement",
+        "Data Centre and WAN support",
+        "Consumer billing, service requests and grievances",
+        "KfW system-strengthening project governance"
+      ],
+      "consumer_channels": [
+        "MPOnline Indore DISCOM selection",
+        "Urjas app",
+        "1912 / written complaint channels"
+      ],
+      "system_of_record": "not_verified",
+      "interfaces_to_shared_MPOnline_gateway": "not_verified",
+      "grievance_escalation": "DISCOM level 1 -> ECGRF -> Electricity Ombudsman -> MPERC non-compliance petition",
+      "open_questions": [
+        "Exact Oracle product, modules, licences and ERP boundary",
+        "Complete IT application catalogue, product owners and licence-to-application mapping",
+        "WAN/DC topology, cloud/on-prem boundary, backup/DR and cybersecurity responsibilities",
+        "Relationship between KfW system-strengthening project and existing ERP/SCADA/MDAS/CRM systems",
+        "Urjas app to CRM/ticketing/billing integration and complaint ownership"
+      ]
+    }
+  ],
+  "cross_system_handoffs": [
+    {
+      "handoff": "Consumer payment",
+      "from": "Consumer channel (MPOnline portal / DISCOM app)",
+      "to": "Relevant DISCOM bill/payment ledger and payment aggregator",
+      "status": "service journey is publicly described; backend posting, reconciliation and authoritative ledger are not verified",
+      "risk_to_assess": "Payment settlement exceptions, duplicate/reversed payments, receipt-to-ledger reconciliation; no quantified gap established."
+    },
+    {
+      "handoff": "Consumer complaint",
+      "from": "1912 / DISCOM web portal / UPAY-Nidan-Urjas / written application",
+      "to": "Relevant DISCOM complaint handling and field operations",
+      "status": "MPERC publishes channel and zonal app list; internal CRM, assignment and closure integration not verified",
+      "risk_to_assess": "Duplicate complaint identity, assignment handoff, SLA evidence and closure communication; no quantified gap established."
+    },
+    {
+      "handoff": "Statutory grievance escalation",
+      "from": "DISCOM level-1 complaint",
+      "to": "ECGRF, then Electricity Ombudsman, then MPERC non-compliance petition where applicable",
+      "status": "MPERC published process guide; case-management system integration between levels not verified",
+      "risk_to_assess": "Evidence continuity and appeal-status reconciliation; legal authority must remain with statutory actors."
+    },
+    {
+      "handoff": "Grid schedule and energy accounting",
+      "from": "DISCOM requisitions, schedules and interface meter data",
+      "to": "SLDC schedule/implemented schedule and State DSM/energy accounts",
+      "status": "Grid Code and SLDC operating procedure document responsibilities; actual API/system interfaces not verified",
+      "risk_to_assess": "15-minute schedule revisions, meter-data exceptions, manual fallback and weekly account reconciliation; grid operations are safety-critical."
+    },
+    {
+      "handoff": "System strengthening governance",
+      "from": "MPPMCL project implementation consultant / project governance",
+      "to": "West DISCOM operational systems and network environment",
+      "status": "Tender confirms consultant engagement requirement; design, deliverables, integration and acceptance status not verified",
+      "risk_to_assess": "Architecture governance, change control, security review, vendor boundaries and operational handover."
+    }
+  ],
+  "procurement_evidence": [
+    {
+      "entity_id": "MP-PSU-DISCOM-EAST",
+      "source_id": "SRC-MPTENDERS-MPPKVVCL-EAST-ERP-TS1759",
+      "tender_id": "2026_PKVVC_539545_1",
+      "reference": "TS 1759",
+      "category": "ERP operation, maintenance and modernization",
+      "published_value_inr": 219000000,
+      "value_status": "as_displayed_on_official_tender_result_not_award_value",
+      "award_status": "not_verified"
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-WEST",
+      "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-IT-TS1934",
+      "tender_id": "2026_MPPKV_476990_2",
+      "reference": "TS 1934 Category B",
+      "category": "IT application software licences and services under RDSS",
+      "published_value_inr": null,
+      "value_status": "not_captured",
+      "award_status": "not_verified"
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-WEST",
+      "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-ORACLE-ATS-TS1978",
+      "tender_id": "2026_MPPKV_511095_1",
+      "reference": "TS 1978",
+      "category": "Oracle Annual Technical Support",
+      "published_value_inr": null,
+      "value_status": "not_captured",
+      "award_status": "not_verified"
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-WEST",
+      "source_id": "SRC-MPTENDERS-MPPKVVCL-WEST-DC-WAN-TS1976",
+      "tender_id": "2026_MPPKV_510518_1",
+      "reference": "TS 1976",
+      "category": "Data Centre, IT/non-IT components and WAN support for three years",
+      "published_value_inr": null,
+      "value_status": "not_captured",
+      "award_status": "not_verified"
+    },
+    {
+      "entity_id": "MP-PSU-DISCOM-CENTRAL",
+      "source_id": "SRC-MPTENDERS-MPMKVVCL-CENTRAL-ORACLE-ATS-2025",
+      "tender_id": "2025_MKVVC_412613_1",
+      "reference": "MD/MK/04/1137",
+      "category": "Five-year Oracle licence ATS for ERP",
+      "published_value_inr": null,
+      "value_status": "not_captured",
+      "award_status": "not_verified"
+    },
+    {
+      "entity_id": "MP-PSU-POWER-MANAGEMENT",
+      "source_id": "SRC-MPTENDERS-MPPMCL-WEST-KFW-PIC-2026",
+      "tender_id": "2026_MPPMC_502619_1",
+      "reference": "CGM/C-NCE//T-24/2026/4/2708",
+      "category": "Implementation consultant for KfW-funded system strengthening in West DISCOM",
+      "published_value_inr": null,
+      "value_status": "not_captured",
+      "award_status": "not_verified"
+    }
+  ],
+  "decision_controls": {
+    "no_new_erp_recommendation": true,
+    "no_duplicate_crm_or_billing_recommendation": true,
+    "no_live_grid_integration": true,
+    "no_consumer_or_employee_personal_data_collected": true,
+    "no_vendor_award_or_contract_status_inferred": true,
+    "all_sources_manual_review_only": true
+  },
+  "next_owner_validation_requirements": [
+    "Current authorised application and ERP inventory for each DISCOM with product/version, module, owner and system-of-record designation.",
+    "Tender award/contract, scope annexures, SLAs and change history for TS 1759, TS 1934, TS 1978, TS 1976 and central TS 1137.",
+    "Aggregate interface inventory across billing, CRM, payment gateway, meter data/MDAS/AMR, ERP finance, HR, SCADA and SLDC; no credentials or customer/employee records.",
+    "Role-based responsibility map for complaint intake, field assignment, closure, ECGRF appeal and reconciliation.",
+    "MPOnline gateway operator/data-controller responsibilities and each DISCOM's ledger reconciliation controls.",
+    "KfW project scope, architecture governance, cyber review, acceptance criteria and operational handover."
+  ]
+}
