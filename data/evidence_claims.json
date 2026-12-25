@@ -3295,5 +3295,33 @@
     "embedded_pdf_filename": "1410665432-2014-08-25-378.pdf",
     "pdf_bytes_retrieved": false,
     "original_government_press_pdf_verified": false
+  },
+  {
+    "claim_id": "CLM-MP-GOVTPRESS-RULES-ARCHIVE-OBSERVED-2026-12-25",
+    "claim_text": "The official Controller, Government Printing and Stationery, Madhya Pradesh website sitemap links to a dedicated Acts and Rules page at https://govtpress.mp.gov.in/rules. When inspected on 25 December 2026, that page displayed a title-search input, another input, a selector and a search control, and its footer stated 'Last Updated: 08 Jul, 2025'. The public indexed rendering did not expose a submitted search result for the Madhya Pradesh Government Business (Allocation) Rules in this inspection. This confirms the official archive route and page-level freshness only; it does not prove that the required Rules record is absent or present, and no individual Rules PDF was retrieved.",
+    "publisher": "Controller, Government Printing and Stationery, Madhya Pradesh (Revenue Department)",
+    "source_url": "https://govtpress.mp.gov.in/rules",
+    "published_date": null,
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_rules_archive_interface_observed_individual_record_not_retrieved",
+    "confidence": "high_for_official_route_and_displayed_page_date_only",
+    "scope_limit": "Interface evidence only. The last-updated date is for the page, not necessarily for every record within it. No submitted exact-title search result was obtained through this review, and no document absence is inferred. Individual records and PDFs require separate retrieval.",
+    "review_required": true,
+    "page_last_updated": "2025-07-08",
+    "controls_observed": [
+      "input",
+      "title search input",
+      "selector",
+      "search control"
+    ],
+    "individual_business_allocation_rules_record_retrieved": false,
+    "individual_rules_pdf_retrieved": false,
+    "unattended_access_permission_established": false,
+    "search_terms_to_try": [
+      "मध्यप्रदेश शासन कार्य (आवंटन) नियम",
+      "Government Business (Allocation) Rules",
+      "कार्य आवंटन नियम"
+    ]
   }
 ]

@@ -196,7 +196,7 @@
   "latest_schedule_amendment_identified": "2026-06-12",
   "current_consolidated_schedule_as_of_2026_12_23": false,
   "authoritative_department_count": null,
-  "next_action": "Retrieve and inspect the 06 Oct 2023 compiled Rules PDF or an official Government Press equivalent, recording bytes, page count and checksum. Do not call 30 Dec 2023 the original date of the base Rules: it is separately evidenced for a Rule 4 ministerial charge instrument (probable Gazette No.396 match) cited in Gazette No.372. For Forest, obtain original Gazette No.378 and GAD forwarding circular F 1-06/2014/एक(1), then inspect the complete 2023 compiled Schedule to determine the exact current heading. For Panchayat & Rural Development, inspect the complete Schedule and original department-creation/merger/amendment instruments; no direct legal Schedule match is accepted yet. Keep the authoritative department count null until the complete current Schedule and effective amendments are verified.",
+  "next_action": "Use the official Government Press Acts & Rules archive at https://govtpress.mp.gov.in/rules (discovered via the official sitemap; page last updated 08 Jul 2025) for a human-submitted exact-title search: 'मध्यप्रदेश शासन कार्य (आवंटन) नियम' and 'Government Business (Allocation) Rules'. Download and inspect any returned 06 Oct 2023 compilation record, capturing visible title, publication/compilation date, file URL, byte length, page count and SHA-256; do not treat a no-result screen as absence evidence. Separately use https://govtpress.mp.gov.in/gazette for original Gazette No.378/2014 and No.396/2023 issue searches. The Gazette page last updated 24 Dec 2026; its search interface has three selectors and a name input. Keep any manually obtained PDF read-only and manual-review-only. For Forest, reconcile the No.378 issue title 'Omission of Biodiversity and Biotechnology Department' with circular F 1-06/2014/एक(1) only from original operative text; do not infer a merger destination. For No.396, verify whether it contains notification GAD-4-0002-2023-GAD-I-01(GAD)-1696. Panchayat & Rural Development remains unresolved pending the full Schedule. Keep authoritative department count null until the complete current Schedule and effective amendments are verified.",
   "cabinet_approvals_pending_publication": [
     {
       "date": "2026-03-17",
@@ -434,5 +434,31 @@
       "issue_metadata_status": "third_party_issue_metadata_confirmed; PDF contents unread"
     }
   ],
-  "current_consolidated_schedule_as_of_2026_12_25": false
+  "current_consolidated_schedule_as_of_2026_12_25": false,
+  "official_rules_archive_observation": {
+    "source_id": "SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE",
+    "claim_id": "CLM-MP-GOVTPRESS-RULES-ARCHIVE-OBSERVED-2026-12-25",
+    "url": "https://govtpress.mp.gov.in/rules",
+    "publisher": "Controller, Government Printing and Stationery, Madhya Pradesh (Revenue Department)",
+    "discovered_via": "official Government Press website sitemap",
+    "observed_at": "2026-12-25",
+    "page_last_updated": "2025-07-08",
+    "interface_elements": [
+      "input",
+      "title search input",
+      "selector",
+      "search control"
+    ],
+    "individual_business_allocation_rules_record_retrieved": false,
+    "individual_rules_pdf_retrieved": false,
+    "unattended_access_permission_established": false,
+    "operating_mode": "manual_review_only",
+    "exact_title_search_required": true,
+    "suggested_search_terms": [
+      "मध्यप्रदेश शासन कार्य (आवंटन) नियम",
+      "Government Business (Allocation) Rules",
+      "कार्य आवंटन नियम"
+    ],
+    "interpretation": "This is a distinct official Rules archive route, separate from /gazette. Its 08 Jul 2025 footer is a page-level update timestamp, not proof that the underlying rule record is absent or not current. No search result was retrieved during this inspection."
+  }
 }

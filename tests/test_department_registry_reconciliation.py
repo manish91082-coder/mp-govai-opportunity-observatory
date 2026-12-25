@@ -50,6 +50,23 @@ class DepartmentRegistryReconciliationTests(unittest.TestCase):
         self.assertTrue(order["not_schedule_amendment"])
         self.assertIn("original_No396_PDF_unread", order["status"])
 
+
+    def test_official_govtpress_rules_archive_is_a_distinct_manual_review_route(self):
+        sources = load("sources")
+        claims = load("evidence_claims")
+        source = next(x for x in sources if x["source_id"] == "SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE")
+        claim = next(x for x in claims if x["claim_id"] == "CLM-MP-GOVTPRESS-RULES-ARCHIVE-OBSERVED-2026-12-25")
+        register = json.loads((ROOT / "data" / "rules_version_register.json").read_text(encoding="utf-8"))
+        self.assertEqual(source["url"], "https://govtpress.mp.gov.in/rules")
+        self.assertFalse(source["enabled"])
+        self.assertEqual(source["monitoring_mode"], "manual_review_only")
+        self.assertEqual(source["page_last_updated"], "2025-07-08")
+        self.assertFalse(claim["individual_business_allocation_rules_record_retrieved"])
+        self.assertFalse(claim["individual_rules_pdf_retrieved"])
+        self.assertEqual(register["official_rules_archive_observation"]["source_id"], source["source_id"])
+        self.assertEqual(register["official_rules_archive_observation"]["operating_mode"], "manual_review_only")
+        self.assertIsNone(register["authoritative_department_count"])
+
     def test_all_56_selector_labels_have_one_crosswalk_row(self):
         selector = load("departments")
         crosswalk = load("department_schedule_registry_crosswalk")

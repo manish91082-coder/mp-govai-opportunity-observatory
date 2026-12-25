@@ -2400,5 +2400,30 @@
     "pdf_bytes_retrieved": false,
     "original_government_press_pdf_verified": false,
     "notes": "Issue number/date/title are verified only from a third-party catalogue page. The title says 'omission'; a separate 04 Sep 2014 third-party GAD circular index describes Biodiversity as merged into Forest and Bio-Technology into Science & Technology. Do not infer the exact operative wording or current consolidated Schedule placement until the original PDF is read."
+  },
+  {
+    "source_id": "SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE",
+    "publisher": "Controller, Government Printing and Stationery, Madhya Pradesh (Revenue Department)",
+    "title": "Official Madhya Pradesh Government Press Acts and Rules archive",
+    "url": "https://govtpress.mp.gov.in/rules",
+    "host": "govtpress.mp.gov.in",
+    "source_type": "official_state_rules_archive_search_interface",
+    "scope": "The official Government Press sitemap links to a dedicated Acts and Rules page at /rules. The page shows an input, a title-search input, a selector and a search control. The page footer states Last Updated: 08 Jul 2025. This confirms a separate official Rules archive/search route and its page-level displayed update date only; no specific Business (Allocation) Rules record or attachment was retrieved in this observation.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Official Government Press Rules archive route discovered through the site's current sitemap on 25 Dec 2026. Page-level interface observation only. The public indexed page rendering did not provide a submitted search result for the exact Business (Allocation) Rules title. Manually use the title search for the Hindi/English exact title and inspect returned record/document. Do not infer document absence from the initial page or its 08 Jul 2025 update date. Keep manual-review-only.",
+    "search_terms_to_try": [
+      "मध्यप्रदेश शासन कार्य (आवंटन) नियम",
+      "Government Business (Allocation) Rules",
+      "कार्य आवंटन नियम"
+    ],
+    "page_last_updated": "2025-07-08",
+    "individual_rules_record_retrieved": false,
+    "individual_pdf_retrieved": false,
+    "api_or_feed_established": false,
+    "unattended_access_permission_established": false
   }
 ]
