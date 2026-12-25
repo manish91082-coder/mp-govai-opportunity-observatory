@@ -27,7 +27,7 @@ Canonical detailed specifications:
 - [Procurement Data Access Request Template](docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md)
 - [Manual Tender Candidate Intake](docs/TENDER_CANDIDATE_INTAKE.md)
 
-Current reality (25 Dec 2026): a public, read-only static dashboard MVP is deployed at https://mp-govai-opportunity-observatory.vercel.app/ with six main views. The repository contains 12 tender candidate/records (not all verified active/awarded), five opportunity hypotheses and zero validated opportunities. Source monitoring is disabled/manual-review-only; no AI backend/RAG is connected; Mini-DPR Studio is a draft/prototype, not a fully connected AI generator. This is an MVP, not completed statewide coverage.
+Corrective audit (25 Dec 2026): the deployed website is a static HTML/CSS/JavaScript prototype that fetches 76 JSON files from the static site. It has no connected database, backend/API, LLM, RAG, AI assistant or agent runtime. Mini-DPR is deterministic template composition; voice is browser SpeechSynthesis. The user reports a live data-visibility failure; it is not yet reproduced/fixed. See `docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md`.
 
 ## Public MVP scope
 Research internal government operations and employee-support opportunities using public or expressly approved non-sensitive evidence. No employee PII, confidential government data, credentials, private contracts, production government integrations, official approvals, signatures, payments or tender submissions. Citizen-facing services are excluded from this phase.
@@ -526,3 +526,8 @@ Added `data/p1_power_sector_crosswalk.json` using the Madhya Pradesh Electricity
 Current reality (25 Dec 2026): a public, read-only static dashboard MVP is deployed at https://mp-govai-opportunity-observatory.vercel.app/ with six main views. The repository contains 12 tender candidate/records (not all verified active/awarded), five opportunity hypotheses and zero validated opportunities. Source monitoring is disabled/manual-review-only; no AI backend/RAG is connected; Mini-DPR Studio is a draft/prototype, not a fully connected AI generator. This is an MVP, not completed statewide coverage.
 
 See `docs/CHAT_THREAD_HANDOFF_2026-12-25.md` for exact continuity, rules, resources and next execution point.
+
+
+## Corrective architecture audit — 25 December 2026
+
+The current website is only a static research prototype, not the complete AI/database-backed ecosystem. Read the [original objective vs implementation audit](docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md) before further implementation. The user's reported data-loading defect is still open. Vercel is the current static host; earlier Cloudflare Pages statements are historical/contradictory and must be reconciled.
