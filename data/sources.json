@@ -3003,16 +3003,16 @@
     "source_id": "SRC-MPPMCL-EMPLOYEE-APPLICATION-PORTFOLIO-2026",
     "publisher": "Madhya Pradesh Power Management Company Limited",
     "title": "MPPMCL official website — Employee Corner and Other Applications catalogue",
-    "url": "https://www.mppmcl.com/about",
+    "url": "https://www.mppmcl.com/downloads",
     "host": "mppmcl.com",
     "source_type": "official_company_application_directory",
-    "scope": "Public site lists ERP, E-Mail, E-Office, IT Helpdesk, LMS, DMS, E-Learning, MPEPM and Load Forecast applications. Link listing does not prove current usage, owner, version, integration or data controller.",
+    "scope": "Current official MPPMCL Downloads page (retrieved 25 Dec 2026) lists employee-corner links ERP (login.mppmcl.com), E-Mail (webmail.mppmcl.com), E-Office (parichay.nic.in), Helpdesk (itservicedesk.mppmcl.com), and Other Applications LMS (lms.mppmcl.com), DMS (egov.mppmcl.com), E-Learning (elearning.mppmcl.com), MPEPM (mplive.mpetrm.com), Load Forecast (stlf.mppmcl.com). LMS page labels itself Legal Monitoring System / Power Sector Legal Cases Monitoring System and says Powered by MPSeDC. MPEPM destination shows MP Dashboard login page. This is public link/landing-page evidence only; no authentication or internal application data accessed.",
     "monitoring_mode": "manual_review_only",
     "terms_review_status": "pending_manual_review",
     "enabled": false,
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-25",
-    "notes": "Public research only. No login, private records, credentials, live telemetry or operational network access. Tender award and implementation status not inferred."
+    "notes": "Links are verified as published on the official MPPMCL website, not as current production deployments or proof of data flows. Menu labels and hostnames are recorded exactly; vendor, contract, technical owner, system-of-record and integrations remain unverified. No login attempted."
   },
   {
     "source_id": "SRC-MPPGCL-PROJECT-MONITORING-SYSTEM-TENDER-2026",
@@ -3028,5 +3028,20 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-25",
     "notes": "Public research only. No login, private records, credentials, live telemetry or operational network access. Tender award and implementation status not inferred."
+  },
+  {
+    "source_id": "SRC-MPPMCL-ORG-STRUCTURE-OCT2024",
+    "publisher": "Madhya Pradesh Power Management Company Limited",
+    "title": "MPPMCL official organisation structure chart — October 2024",
+    "url": "https://www.mppmcl.com/_files/ugd/3be482_cb9c6d8652404d07b97edc321c72b20f.pdf",
+    "host": "mppmcl.com",
+    "source_type": "official_company_organisation_chart",
+    "scope": "One-page official organisation chart labelled October 2024. It shows a CGM (IT) role and a System Analyst reporting under the IT branch. It does not map individual application ownership, data controller, vendor or current post-October-2024 structure.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-25",
+    "notes": "Role structure only; no personal names retained in the project dataset and no individual responsibilities inferred beyond the chart's reporting line."
   }
 ]
