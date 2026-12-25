@@ -2274,3 +2274,11 @@ Added `data/igod_membership_entity_crosswalk.json` for all 136 raw IGOD director
 - 75 memberships appear in the existing child-directory relationship reconciliation. That directory placement does not establish legal parentage or ownership.
 - No entities were auto-created; no parent links or legal forms were inferred from IGOD categories.
 The Government Entities page now exposes match status beside each raw membership and displays the category-level reconciliation summary. The earlier UI badge of 135 was a stale display label and has been corrected to 136.
+
+
+## IGOD identity reconciliation triage — 25 December 2026
+The 136-membership crosswalk now carries a review-order priority, based only on the source directory category, not legal form or ownership:
+- P1: 67 directorate/attached-office/commission/statutory-body/board/PSU/company/society memberships.
+- P2: 54 academies/institutions and other mixed directory entries.
+- P3: 15 schemes/programmes/missions/applications, to prevent programme or portal labels from being mistaken for independent institutions.
+This priority is a research queue order, not a finding that every directory row is a legal entity. The Government Entities dashboard displays the P1 queue size.
