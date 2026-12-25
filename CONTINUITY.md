@@ -2246,3 +2246,13 @@ For all five, backend interfaces, reconciliation controls, ownership and actual 
 - Source inventory: 182 records, 180 unique URLs, 114 distinct source_type labels. Two duplicate-URL pairs are retained because each pair records a different evidence/document scope; do not blindly deduplicate.
 - Source access state: all 182 records manual-review-only; zero enabled; zero automated-access terms approved.
 - Next execution priority: connect source directory records to entity/tender/process coverage, then broaden issuer/entity coverage across all MP ministries, departments, HODs, corporations, boards, PSUs, authorities and commissions. Do not deep-dive a single institution unless it resolves a statewide data gap.
+
+
+## Source relationship crosswalk — 25 December 2026
+Added `data/source_relationships.json`, a deterministic relationship layer for all 182 registered sources. Joins use only explicit entity.source_ids, exact evidence-claim source URL matches, system observation source_claim_id through exact claim URL, and tender source_id / issuer entity ID. No fuzzy-name or inferred legal-parent relationship is created.
+- 45 sources linked to at least one entity, system or tender.
+- 125 sources have evidence-claim links but no direct entity/system/tender relationship.
+- 12 sources have no explicit relationship yet and are queued for controlled reconciliation.
+- 61 entities, 29 system observations and 12 tender records linked.
+- 207 claim links retained.
+The Evidence Centre now supports related institution/system/tender search and displays relationship counts. These are traceability links, not proof of legal ownership or current system operation.
