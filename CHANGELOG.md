@@ -1,3 +1,11 @@
+## 4.40 — 25 December 2026
+- Official MPPTCL SAP tender lifecycle reconciled: original 2026_MPPTC_496243_1 marked retendered; snap-bid 2026_MPPTC_533652_1 remains separate with published financial bid opening date and Corrigendum-3. No AOC/award verified.
+- Verified lifecycle metadata for MPPTCL SCADA staffing tender and MPPGCL Sarni SCADA tender; outcomes remain unknown.
+- Replaced synthetic MPPGCL project-monitoring key with official tender ID 2026_MPPGC_838981_1 and reference 07-01/ PRG-MPPGCL/ Projects/ Enq-1/ 411.
+- Added nine MPPMCL application-link observations and `data/mppmcl_application_owner_inventory.json`; added official Oct 2024 organisation chart evidence for CGM(IT)/System Analyst roles. Individual app owners remain unverified.
+- Updated Energy architecture inventory to 16 unique system rows and digital system observations to 31. No logins, credentials, employee/legal case data or internal application data accessed.
+
+
 ## 4.39 — 25 December 2026
 - Corrected two strict regression assertions after the Energy ecosystem data expansion: expected public system inventory and process baseline counts.
 - Run #493 failed on stale test expectations; Run #494 SUCCESS with 226 tests passed. Dataset validation and JavaScript syntax passed.
