@@ -36,7 +36,7 @@ async function main() {
         ON CONFLICT(entity_id) DO UPDATE SET name=EXCLUDED.name,name_hi=EXCLUDED.name_hi,entity_type=EXCLUDED.entity_type,legal_status=EXCLUDED.legal_status,verification_status=EXCLUDED.verification_status,source_updated_at=EXCLUDED.source_updated_at,record=EXCLUDED.record,updated_at=now()`;
       counts.institutions++;
       for (const alias of asArray(x.aliases)) {
-        await tx`INSERT INTO govai.entity_aliases(entity_id,alias) VALUES (${x.entity_id},${String(alias)}) ON CONFLICT DO NOTHING`;
+        await tx`INSERT INTO govai.entity_aliases(entity_id,alias,language_code) VALUES (${x.entity_id},${String(alias)},"und") ON CONFLICT(entity_id,alias,language_code) DO NOTHING`;
         counts.aliases++;
       }
     }
