@@ -3726,5 +3726,77 @@
     "confidence": "high_for_published_description_only",
     "scope_limit": "No consumer records accessed; backend, payment reconciliation and system-of-record mapping not verified.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPPKVVCL-EAST-ERP-TS1759-2026",
+    "claim_text": "Official MP eProcurement result identifies MPPKVVCL Jabalpur tender 2026_PKVVC_539545_1 / TS 1759 for operation, maintenance and modernization of the ERP system. Displayed tender value is ₹21.90 crore. This confirms an ERP procurement requirement in 2026, not the deployed ERP version, modules, awarded vendor or completion.",
+    "publisher": "Madhya Pradesh eProcurement System",
+    "source_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink_0&page=Home&service=direct&session=T&sp=SSsYDCbTix%2B9Ht%2BTzyh0LxQ%3D%3D",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_state_eprocurement_tender_metadata_observed",
+    "confidence": "high_for_official_tender_metadata",
+    "scope_limit": "Award and implementation status, scope annexures and current production baseline not independently verified.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPPKVVCL-WEST-IT-TS1934-2026",
+    "claim_text": "Official MP eProcurement records identify MPPKVVCL Indore TS 1934 for agencies providing software licences and services through a rate contract for IT applications under RDSS Category B; separate category A/C/E tender IDs are also indexed. Exact applications, licensing estate, award and actual deployment are not verified.",
+    "publisher": "Madhya Pradesh eProcurement System",
+    "source_url": "https://mptenders.gov.in/nicgep/app?component=view&page=WebTenderStatusLists&service=direct&sp=SP5zjSAkzukUNKCn58JcMFg%3D%3D",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_state_eprocurement_tender_metadata_observed",
+    "confidence": "high_for_official_tender_metadata",
+    "scope_limit": "Tender category and procurement requirement only; do not infer the named software products or installed application inventory.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPPKVVCL-WEST-ORACLE-ATS-TS1978-2026",
+    "claim_text": "Official MP eProcurement status page identifies MPPKVVCL Indore tender 2026_MPPKV_511095_1 / TS 1978 for supply of Oracle Annual Technical Support. This is evidence of Oracle product support procurement, not proof of Oracle ERP modules, deployment architecture or contract award.",
+    "publisher": "Madhya Pradesh eProcurement System",
+    "source_url": "https://mptenders.gov.in/nicgep/app?component=view&page=WebTenderStatusLists&service=direct&sp=Ss5Oa90F8hfrXfyOwa6hVgg%3D%3D",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_state_eprocurement_tender_metadata_observed",
+    "confidence": "high_for_official_tender_metadata",
+    "scope_limit": "Oracle product identity and covered licences require tender document; award/current contract not verified.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPPKVVCL-WEST-DC-WAN-TS1976-2026",
+    "claim_text": "Official MP eProcurement status page identifies MPPKVVCL Indore tender 2026_MPPKV_510518_1 / TS 1976 for three-year support services for Data Centre, IT/non-IT components and WAN environment. Detailed topology, SLAs, providers and live operating status are not published in the indexed result.",
+    "publisher": "Madhya Pradesh eProcurement System",
+    "source_url": "https://mptenders.gov.in/nicgep/app?component=view&page=WebTenderStatusLists&service=direct&sp=S5ggmpOKKr35kaAtPCjNCkQ%3D%3D",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_state_eprocurement_tender_metadata_observed",
+    "confidence": "high_for_official_tender_metadata",
+    "scope_limit": "Tender scope metadata only; no network diagram, asset list, security data or provider performance reviewed.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPMKVVCL-CENTRAL-ORACLE-ATS-2025",
+    "claim_text": "Official MP eProcurement tender details identify MPMKVVCL Central tender 2025_MKVVC_412613_1 for five-year renewal of Annual Technical Support of Oracle licences for its ERP system. This is a separate Central DISCOM procurement trail; award/current contract performance not verified.",
+    "publisher": "Madhya Pradesh eProcurement System",
+    "source_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink_10&page=FrontEndTenderDetails&service=direct&session=T&sp=SGwqsdR%2BmsPobupEw%2BvTlPQ%3D%3D",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_state_eprocurement_tender_metadata_observed",
+    "confidence": "high_for_official_tender_metadata",
+    "scope_limit": "Tender publication is not proof of current Oracle licence inventory or current contract validity.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPPMCL-WEST-KFW-PIC-2026",
+    "claim_text": "Official MP eProcurement tender details identify MPPMCL tender 2026_MPPMC_502619_1 for a project implementation consultant to assist MPPMCL and West DISCOM in a KfW-funded system-strengthening project. This signals a cross-entity project governance interface, not a verified system integration.",
+    "publisher": "Madhya Pradesh eProcurement System",
+    "source_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink_10&page=FrontEndTenderDetails&service=direct&session=T&sp=SCA2G2UawyA54z9XW5NA1JQ%3D%3D",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_state_eprocurement_tender_metadata_observed",
+    "confidence": "high_for_official_tender_metadata",
+    "scope_limit": "Project scope, financing conditions, implementation design, appointed consultant and integration deliverables require tender documents/owner confirmation.",
+    "review_required": true
   }
 ]
