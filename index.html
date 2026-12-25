@@ -222,7 +222,15 @@
           <div class="table-panel table-wrap"><table><thead><tr><th>Process / record</th><th>Domain</th><th>Workflow evidence</th><th>Roles / volume</th><th>Candidate status</th><th>Source</th></tr></thead><tbody id="process-evidence-table"></tbody></table></div>
         </article>
       </section>
-      <section id="view-evidence" class="view"><div class="section-head"><div><div class="eyebrow">SOURCE TRACEABILITY</div><h3>Evidence centre</h3><p>Every material claim must map to an attributable source and review date.</p></div></div><div class="table-panel table-wrap"><table><thead><tr><th>Claim ID</th><th>Claim</th><th>Grade</th><th>Retrieved</th><th>Source</th></tr></thead><tbody id="evidence-table"></tbody></table></div></section>
+      <section id="view-evidence" class="view"><div class="section-head"><div><div class="eyebrow">SOURCE TRACEABILITY</div><h3>Evidence centre</h3><p>Every material claim must map to an attributable source and review date.</p></div></div><article class="panel" style="margin:16px 0">
+  <div class="section-head"><div><h3>Online resource directory · canonical source inventory</h3><p>पहले से संकलित public online resources. प्रत्येक resource का publisher, URL, category, review date और access state अलग रखा गया है।</p></div><span class="badge badge-pending">Evidence inventory · not live monitoring</span></div>
+  <div id="source-registry-summary" class="metrics"></div>
+  <div class="grid-two" style="margin:14px 0"><div><h4>Top resource categories</h4><div id="source-category-summary"></div></div><div><h4>Find a resource</h4><label for="source-search">Title, publisher, URL, host, scope or ID</label><input id="source-search" class="input" style="width:100%;margin:6px 0 12px" placeholder="Search online resources..."><label for="source-type-search">Filter source category</label><input id="source-type-search" class="input" style="width:100%;margin:6px 0" placeholder="e.g. official_directory, tender, gazette"></div></div>
+  <p id="source-result-count" class="panel-sub"></p>
+  <div class="table-panel table-wrap"><table><thead><tr><th>Resource</th><th>Publisher</th><th>Category</th><th>Access state</th><th>Last reviewed</th><th>Link</th></tr></thead><tbody id="source-table"></tbody></table></div>
+  <p class="muted">The directory contains registered resources, not 182 independently verified live services. All current source records remain manual-review-only; automated checks, crawling and tender scraping are not enabled. Open each publisher's original page to recheck current status.</p>
+</article>
+<div class="table-panel table-wrap"><table><thead><tr><th>Claim ID</th><th>Claim</th><th>Grade</th><th>Retrieved</th><th>Source</th></tr></thead><tbody id="evidence-table"></tbody></table></div></section>
       <section id="view-studio" class="view">
         <div class="section-head"><div><div class="eyebrow">EXECUTIVE DEMO & DPR STUDIO</div><h3>Concept Note / Mini-DPR Studio</h3><p>Evidence-grounded structured draft builder. The public dashboard has no connected AI provider or secure backend; this version composes drafts from existing source-linked research records and preserves unknowns.</p></div></div>
         <div class="studio-box">
