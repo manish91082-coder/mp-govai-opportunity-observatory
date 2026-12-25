@@ -669,3 +669,17 @@ Added historic policy observations POL-MP-DE-PORTAL-IMPLEMENTATION-2024-04-30 an
 ## Latest accepted checkpoint — 24 December 2026, 17:12 IST
 
 The accepted main branch now holds 136 sources, 160 evidence claims, 13 digital systems, 11 coverage observations, 10 unresolved system relationships, 12 policy observations, 7 system responsibility rows, 3 owner-validation queues and 21 Department Enquiry compliance controls. All 21 DE controls are not_verified and all source/claim references resolve. The new DE-CCA-21 records the historic 30 Apr 2024 GAD portal-only departmental-enquiry instruction; 26 Apr 2024 circular and 14 Jul 2023 Rule 10 online-SCN entry remain metadata/attachment retrieval gaps. These historic instructions are not evidence of current product identity or compliance. CI #395 passed dataset validation, 208 tests and JavaScript syntax.
+
+
+## Current delivery status — 25 December 2026
+- Phase 0 scaffold: COMPLETE.
+- Phase 1 registry: IN PROGRESS; 86 canonical entity candidates and 56 department selector candidates, but current legal master count and full parentage remain unverified.
+- Phase 2 public dashboard MVP: DEPLOYED and accessible read-only at https://mp-govai-opportunity-observatory.vercel.app/ ; not final statewide coverage.
+- Phase 3 systems/process inventory: IN PROGRESS; 31 system observations and 6 process observations, with owner validation gaps.
+- Phase 4 tender intelligence: candidate dataset populated with 12 records; lifecycle/document verification incomplete.
+- Phase 5 source monitoring: NOT ENABLED; manual review only pending source-specific permissions.
+- Phase 6 opportunity inventory: 5 hypotheses; 0 validated opportunities.
+- Phase 7 Mini-DPR: draft/prototype capability exists; not a fully connected AI generator or approved DPR workflow.
+- Phase 8 statewide coverage/pilot dossier: NOT COMPLETE.
+
+The next release sequence is dashboard-first (audit current UI, data binding, truthful statuses and evidence freshness), then bounded parallel coverage expansion for Finance, Urban Development, MSME/Industry and Agriculture, while procurement issuer coverage proceeds in parallel. Do not rebuild the dashboard from scratch or spend cycles deep-diving one isolated institution without a statewide coverage payoff.
