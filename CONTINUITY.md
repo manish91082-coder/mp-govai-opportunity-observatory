@@ -1805,3 +1805,16 @@ Data snapshot: 140 sources, 164 claims; 56 selector crosswalk rows; Forest histo
 - Gazette No.396 issue detail page confirms date 30 Dec 2023 and ministerial charge/department allocation title; embedded filename: `2023-12-30-Ex-396_compressed.pdf`. Gazette No.372's archive-rendered text independently cites a GAD Rule 4 order on 30 Dec 2023. No.396 remains in `related_but_distinct_orders`, not the Schedule amendment chain.
 - Both Google Drive previews return Loading / Sign in. PDF bytes, page count, checksum and operative wording remain unavailable.
 - Sources: 141; claims: 165. Forest canonical ID remains null; Panchayat unresolved; authoritative department count null; complete current Schedule not verified.
+
+
+## Official Government Press Rules archive route — 25 December 2026
+
+- The official Government Press sitemap links to a distinct Acts & Rules archive at https://govtpress.mp.gov.in/rules; this is separate from /gazette.
+- The Rules page displays title-search controls and footer Last Updated 08 Jul 2025. The date describes the page, not necessarily every record.
+- The public indexed rendering did not expose a submitted exact-title result for Business (Allocation) Rules. No individual record/PDF was retrieved. No document absence is inferred.
+- Registered source: SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE. Claim: CLM-MP-GOVTPRESS-RULES-ARCHIVE-OBSERVED-2026-12-25.
+- Exact title searches for manual submission: मध्यप्रदेश शासन कार्य (आवंटन) नियम; Government Business (Allocation) Rules; कार्य आवंटन नियम.
+- Source register now 142; evidence claims 166; all sources remain disabled/manual-review-only.
+
+### Exact next action
+Submit the above title searches on the official /rules interface, then inspect any returned entry and attachment. Separately search /gazette by issue number/date for Gazette No.378/2014 and No.396/2023. For every returned PDF, capture URL, byte length, page count and SHA-256 before extracting operative text. Do not infer absence from an unsubmitted query or empty initial page. Keep unattended access disabled.

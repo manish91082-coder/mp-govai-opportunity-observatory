@@ -924,3 +924,13 @@ Next: complete approved/manual IGOD pagination, then entity-to-directory crosswa
 - Gazette No.396 (30 Dec 2023): issue metadata title confirms ministerial portfolio assignment; embedded file 2023-12-30-Ex-396_compressed.pdf. Gazette No.372 independently cross-references a Rule 4 GAD notification dated 30 Dec 2023. No.396 remains a separate Rule 4 order, not a Schedule amendment.
 - Both Drive previews are sign-in gated. No PDF bytes or legal operative text was read.
 - Current data: 141 sources, 165 evidence claims. Forest remains unresolved/current canonical ID null; Panchayat unresolved; legal department count null.
+
+
+## Official Government Press Rules archive discovery — 25 Dec 2026
+
+- Official Government Press sitemap identifies a distinct Acts & Rules archive at https://govtpress.mp.gov.in/rules.
+- Page-level footer Last Updated: 08 Jul 2025; separate from the /gazette interface, whose page last updated 24 Dec 2026.
+- Title-search controls are visible; no submitted exact-title result or individual Business (Allocation) Rules PDF was retrieved by this inspection. No absence inferred.
+- Registered SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE and CLM-MP-GOVTPRESS-RULES-ARCHIVE-OBSERVED-2026-12-25.
+- Sources 142; claims 166. All manual-only. Authoritative department count remains null.
+- Next: manually search exact Hindi/English Rules title on /rules, then original Gazette No.378/2014 and No.396/2023 separately on /gazette. Capture PDF URL, byte length, page count and SHA-256; transcribe operative provisions and commencement only after reading.

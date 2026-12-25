@@ -107,3 +107,18 @@ The issue-level No.396 metadata is confirmed from the third-party catalogue, and
 
 ### File-access outcome
 Both embedded files open to Google Drive previews showing Loading / Sign in. The actual PDF bytes were not retrievable in this run. No legal operative text, commencement clause, checksum or page span is asserted from those files.
+
+
+## 10. Official Government Press Acts & Rules archive route — 25 December 2026
+
+The official Government Press website sitemap identifies a dedicated Acts & Rules archive at https://govtpress.mp.gov.in/rules, separate from its Gazette search interface at https://govtpress.mp.gov.in/gazette. The Rules page displays title-search controls and a footer Last Updated: 08 Jul 2025.
+
+The page was inspected on 25 Dec 2026. The public indexed rendering did not expose a submitted exact-title search result for the Business (Allocation) Rules. Therefore:
+- the official archive route is confirmed;
+- no individual Business (Allocation) Rules record or PDF is claimed as retrieved;
+- the 08 Jul 2025 footer is a page-level update date, not proof of document absence or non-current status;
+- the archive remains disabled/manual-review-only.
+
+**Exact title-search terms:** मध्यप्रदेश शासन कार्य (आवंटन) नियम; Government Business (Allocation) Rules; कार्य आवंटन नियम.
+
+Use /rules for the 06 Oct 2023 compilation entry and /gazette separately for original Gazette Nos.378/2014 and 396/2023. For any returned file, record the title, document/issue date, file URL, byte length, page count, SHA-256, operative clauses, printed page span and commencement. Do not infer absence from an unsubmitted/empty initial page and do not enable unattended access without permission.

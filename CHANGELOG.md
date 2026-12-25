@@ -1,3 +1,9 @@
+## 4.24 — 25 December 2026
+- Discovered the separate official Government Press Acts & Rules archive at /rules through the current sitemap; page footer Last Updated 08 Jul 2025.
+- Registered the archive as a distinct official source and claim. No individual Business (Allocation) Rules record/PDF was returned by the public indexed rendering; no document absence inferred.
+- Kept /rules and /gazette as separate manual-review retrieval routes.
+- Added regression test for source status and non-absence interpretation. Sources 142; claims 166.
+
 ## 4.22 — 25 December 2026
 - Refined Gazette No.378/2014 issue metadata: catalogue title says “Omission”, while the related circular index says “merger”; original PDF remains unread and operative wording unresolved.
 - Refined Gazette No.396/2023 issue metadata and embedded PDF filename; kept it as a distinct Rule 4 ministerial-charge record, not a Schedule amendment.

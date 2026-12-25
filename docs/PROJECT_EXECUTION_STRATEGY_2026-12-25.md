@@ -367,3 +367,19 @@ Both Drive previews require sign-in/return Loading; no PDF bytes, page count or 
 
 ### Next execution point
 Obtain the original No.378 and No.396 PDFs through a permissible accessible route or Government-hosted copy, then transcribe operative provisions and notification references. For the base Rules and Panchayat, retrieve the complete 06 Oct 2023 compilation/current consolidated Schedule before updating legal identities. Do not make a department-count assertion yet.
+
+
+---
+
+## 12. Official Government Press Acts & Rules archive route — 25 December 2026
+
+The official Government Press sitemap links to a distinct Acts & Rules archive at https://govtpress.mp.gov.in/rules, separate from the Gazette search page at /gazette. The Rules archive shows title-search controls and a Last Updated footer of 08 Jul 2025. The footer is page-level freshness only.
+
+This route is registered as SRC-MP-GOVTPRESS-ACTS-RULES-ARCHIVE. Claim CLM-MP-GOVTPRESS-RULES-ARCHIVE-OBSERVED-2026-12-25 records its interface and limitations. The public indexed rendering did not expose a submitted Business (Allocation) Rules result and no individual PDF was retrieved. Do not infer absence.
+
+Manual title searches:
+- मध्यप्रदेश शासन कार्य (आवंटन) नियम
+- Government Business (Allocation) Rules
+- कार्य आवंटन नियम
+
+Next, submit these searches manually on /rules, inspect the result and attachment. Separately search /gazette for No.378/2014 and No.396/2023. For each PDF, capture URL, byte length, page count, SHA-256, operative pages and commencement clause. Keep access manual-only and do not infer unattended permission.

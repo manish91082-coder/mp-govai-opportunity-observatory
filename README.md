@@ -61,24 +61,24 @@ This repository is Public. Commit only code and public, non-sensitive research. 
 
 ## Current status
 
-**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. The legal-source increment records Gazette issue metadata for Nos.378/2014 and 396/2023, while preserving the fact that embedded PDFs remain unread.
+**As-of baseline: 25 December 2026.** Canonical repository: [manish91082-coder/mp-govai-opportunity-observatory](https://github.com/manish91082-coder/mp-govai-opportunity-observatory), branch `main`. Latest increment registers the official Government Press Acts & Rules archive as a distinct manual-review source; verify the latest Actions run for acceptance.
 
 The goal remains two connected intelligence engines plus the evidence-grounded dashboard, AI workbench and Concept Note / Mini-DPR decision layer. See [Project Execution Strategy, 25 Dec 2026](docs/PROJECT_EXECUTION_STRATEGY_2026-12-25.md).
 
 **Current research inventory (not completeness claims):**
-- MP e-Service: 56 department-related selector labels; discovery candidates, not a certified legal GAD master.
+- MP e-Service: 56 department-related selector labels; discovery candidates, not a certified GAD legal master.
 - IGOD Departments listing: 54 results, page footer Last Updated 24 Dec 2026; Directorates / Commissionerates: 15 results, page footer Last Updated 23 Dec 2026.
 - Entity registry: 67 candidate/observation records. Offices: 1; canonical institutional relationships: 3.
 - Geography: 55 district candidates, ten divisions, all 55 directory-level district-division relationships officially reported; legal effective dates remain unverified.
-- IGOD: 136 raw institutional memberships, 82 directory-only child edges; 56 department profile queue entries, 14 IDs resolved from category links, one profile directly reviewed, 41 not yet located.
-- Operational inventory: 13 digital-system observations, 11 system-coverage observations, ten unresolved/possible system relationships, 11 department workflow hypotheses, six statewide process observations, nine Indore historical/manual-derived process observations and five opportunity hypotheses. None is a confirmed workflow gap/opportunity.
-- Validated process and confirmed opportunity registries remain empty. Tender taxonomy has 18 categories; verified tender records remain zero.
-- Sources: 141; evidence claims: 165. All sources remain disabled and manual-review-only.
-- Rules register: 06 Oct 2023 is an indexed compilation cut-off, not a proven original promulgation date. No.396/2023 is a Rule 4 ministerial-charge issue, not a Schedule amendment. No.378/2014 is a historical issue metadata lead: the catalogue title says “omission”, while the circular index says “merger”; both embedded PDFs remain unread.
-- Forest and Panchayat & Rural Development remain unresolved in the current Schedule crosswalk. The complete current Schedule and authoritative legal department count remain unverified/null.
-- No AI provider/RAG backend, verified live deployment or Government production integration is connected.
+- IGOD institutional inventory: 136 raw memberships, 82 directory-only child edges; 56 profile queue entries, 14 IDs resolved, one profile reviewed, 41 not yet located.
+- Operational inventory: 13 system observations, 11 system-coverage observations, ten unresolved/possible system relationships, 11 department workflow hypotheses, six statewide process observations, nine Indore historical/manual-derived process observations, five opportunity hypotheses. No confirmed workflow gaps/opportunities.
+- Tender taxonomy: 18 categories; no verified tender records. Validated process and confirmed opportunity registries remain empty.
+- Sources: 142; evidence claims: 166. All sources remain disabled/manual-review-only.
+- Legal chronology: 06 Oct 2023 is a third-party compilation cut-off, not proven original promulgation date. Gazette No.396 is a Rule 4 portfolio issue, not a Schedule amendment. Gazette No.378 is historical issue metadata with unread operative PDF; “omission” vs “merger” wording remains unresolved.
+- Official Government Press /rules Acts & Rules archive is registered separately from /gazette; its page footer says Last Updated 08 Jul 2025. No individual Rules record/PDF was retrieved through this inspection.
+- Forest and Panchayat remain unresolved in current legal Schedule reconciliation; full current Schedule and authoritative department count remain unverified/null.
 
-**Execution control:** no mission-level drift. Department Enquiry / Rule 30A remains bounded and parallel; legal/institutional registry and statewide systems/process coverage remain the critical path. Do not promote catalogue titles or directory data into legal conclusions.
+**Execution control:** no mission-level drift. Department Enquiry remains bounded. Legal/institutional registry and statewide systems/process coverage remain the critical path. Never equate page-level archive presence with an individual document or a directory/historical label with legal identity.
 
 ## 2026 Cabinet-approved changes awaiting legal instrument — 23 December 2026
 NDTV MPCG (17 Mar 2026) and Times of India (18 Mar 2026) reported that the Madhya Pradesh Cabinet approved (a) renaming the Animal Husbandry and Dairy Development Department and its directorate to Cow Husbandry and Animal Husbandry Department / Directorate, and (b) moving allocation of the Madhya Pradesh Stores Purchase and Service Procurement Rules from MSME to Finance Department.
