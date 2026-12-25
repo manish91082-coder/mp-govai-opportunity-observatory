@@ -3798,5 +3798,29 @@
     "confidence": "high_for_official_tender_metadata",
     "scope_limit": "Project scope, financing conditions, implementation design, appointed consultant and integration deliverables require tender documents/owner confirmation.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPMKVVCL-ERP-MODULE-ACCOUNTABILITY-2018",
+    "claim_text": "MPMKVVCL's 2018 ERP Utilization Circular assigns HRMS to CGM (HR&A), Project to CGM (W&P), Purchase to CGM (Procurement), Inventory to GM (Store), and Finance to CFO. It states that each section is responsible for its ERP module and IT provides support and modifications; changes should be routed through the concerned section head. The circular was effective 1 May 2018. Current applicability and any superseding instruction are not verified.",
+    "publisher": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited",
+    "source_url": "https://portal.mpcz.in/upload_files/pdf/employee_corner/it/erp_works/Utilization_of_ERP_Work.pdf",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_company_circular_historic_module_responsibility_observed",
+    "confidence": "high_for_circular_text",
+    "scope_limit": "2018 responsibility model only; current role assignments and applicability not verified.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPERC-DISCOM-GRIEVANCE-CHANNELS-2026",
+    "claim_text": "MPERC's public consumer grievance guide identifies Level 1 complaint channels as 1912, DISCOM portals, mobile apps and written applications; it names UPAY for Central, Urjas for West and Nidan for East. It then describes escalation to the relevant ECGRF, Electricity Ombudsman and MPERC non-compliance petition where applicable. This documents a published service/escalation path, not backend integration or actual SLA performance.",
+    "publisher": "Madhya Pradesh Electricity Regulatory Commission",
+    "source_url": "https://mperc.in/page/complaint-resolution-guide-2",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_regulator_published_consumer_grievance_channel_and_escalation_guide",
+    "confidence": "high_for_published_process_description",
+    "scope_limit": "No complaint cases, SLA data, employee records or backend system integrations reviewed.",
+    "review_required": true
   }
 ]
