@@ -2021,3 +2021,37 @@ The Electricity Inspectorate portal lists supervisory/wiremen examinations, HV/E
 
 ### Exact next verification point
 Retrieve the original 2005 restructuring/transfer Gazette and 2012 MPPMCL holding-company notification; current company incorporation/shareholding records; current Energy Department organogram and CEI establishment/control order; identity reconciliation between Chief Electrical Inspector and Electricity Inspectorate; and Grid Code/SLDC operator evidence. Then map existing systems and process surfaces across the power-sector entities before any automation hypotheses.
+
+
+## Energy sector existing systems and process baseline — 25 December 2026
+
+### Objective and boundary
+After the Energy Department power-sector institutional graph, the next increment maps existing systems and documented process surfaces before any automation opportunity is proposed. Existing-system-first: no replacement ERP, grid-control platform or regulatory petition system is proposed.
+
+### Official source observations registered
+- `SRC-MP-MPMKVVCL-ERP-INITIATIVES` / claim `CLM-MP-MPMKVVCL-ERP-MODULES-2010`: MPMKVVCL company page reports Oracle ERP since 1 July 2010 across HR, Finance and Accounts, Project, Supply Chain including Procurement and Inventory; data centre/NOC and MPLS connectivity. Current production status, modules, integrations and vendor contract are not verified.
+- `SRC-MP-MPMKVVCL-INTERNAL-APPS` / claim `CLM-MP-MPMKVVCL-INTERNAL-APP-CATALOGUE-2026`: public internal-use catalogue lists AMR Cell-MIS, BI-Dashboard, I-SHMS, Inspection Portal, MDAS, MIS, NGB, CRMS, PRAYAS, RAPDRP, RMTL Management System, SAUBHAGYA and others. Active status, owner, integration and authoritative-record roles remain unverified.
+- `SRC-MP-SLDC-PORTAL-SCHEDULING-COMMERCIAL` / claim `CLM-MP-SLDC-PORTAL-CAPABILITIES-2026`: SLDC public portal exposes scheduling, declared capacity, requisitions, injection/drawal schedules, STOA, state energy account, DSM, wind/solar DSM, REC, meter-interface reports and SEM data.
+- `SRC-MP-SLDC-OPERATING-PROCEDURE-2024` / claim `CLM-MP-SLDC-SCHEDULING-PROCESS-2024`: 2024 procedure describes day-ahead scheduling, real-time revisions, implemented schedules and ABT meter data for weekly DSM/RE/reactive-energy accounts. Current procedure revision and actual performance are not verified.
+- `SRC-MPERC-EFILING-PORTAL-2024` / claim `CLM-MPERC-EFILING-LAUNCH-AND-PHYSICAL-TRANSITION-2024`: MPERC states e-Filing launched 15 Aug 2024; physical petition filing continued during transition until further instructions. Later transition order/status is not verified.
+- `SRC-MP-MPEB-CONSUMER-PORTAL` / claim `CLM-MP-DISCOM-CONSUMER-PORTAL-CAPABILITIES-2026`: MPOnline distribution gateway exposes bill/payment/account/history/grievance services for three DISCOMs. This is consumer-facing and explicitly not classified as internal workforce automation.
+
+### Machine-readable additions
+- Five digital system observations added to `data/digital_system_observations.json`.
+- Three documented process candidates added to `data/system_process_hypotheses.json`: MPMKVVCL cross-functional ERP scope; SLDC scheduling/DSM; MPERC petition e-Filing.
+- Six source records and six evidence claims added. All sources remain disabled and manual-review-only.
+- Test added to ensure no process volumes, confirmed gaps or automation approvals are fabricated.
+
+### Interpretation / anti-drift controls
+- Do not recommend replacement of MPMKVVCL ERP; first reconcile current Oracle modules and the internal-app catalogue.
+- Treat SLDC scheduling as critical infrastructure. Any later AI is advisory only, human-authorised and isolated from live grid dispatch.
+- MPERC adjudication remains with authorised Commission actors; no legal-decision automation.
+- Consumer gateway is a public service surface, not an internal employee system.
+- No employee/consumer data, credentials, case files, live telemetry or operational grid data were accessed.
+- No process volume, process gap, efficiency saving or automation opportunity is validated in this increment.
+
+### Counts after data increment
+Digital system observations: 18; process hypotheses: 7; sources: 164; evidence claims: 189. The canonical entity/relationship counts remain 86 and 16.
+
+### Exact next execution point
+Reconcile MPMKVVCL ERP and application catalogue with current tenders/contracts and current owner-issued inventory; identify authoritative systems and interfaces across all three DISCOMs. For SLDC, obtain current ABT/WBES software architecture, operator roles and current Grid Operating Procedure revision, without accessing live grid systems. For MPERC, retrieve post-launch directions clarifying whether physical petition filing continues. Then prepare a cross-system responsibility and handoff map. Only after this owner-validated baseline may process-gap assessment and opportunity scoring begin.
