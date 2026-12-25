@@ -789,7 +789,9 @@
     if (event.target.id === "voice-play") speakDemo();
     if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   });
-  $("#entity-search").addEventListener("input", e => { state.query = e.target.value; renderEntities(); });\n  $("#source-search").addEventListener("input", renderSourceDirectory);\n  $("#source-type-search").addEventListener("input", renderSourceDirectory);
+  $("#entity-search").addEventListener("input", e => { state.query = e.target.value; renderEntities(); });
+  $("#source-search").addEventListener("input", renderSourceDirectory);
+  $("#source-type-search").addEventListener("input", renderSourceDirectory);
   $("#tender-search").addEventListener("input", e => { state.tenderQuery = e.target.value; renderTenders(); });
   $("#entity-type").addEventListener("change", e => { state.entityType = e.target.value; renderEntities(); });
   $("#tender-status").addEventListener("change", e => { state.tenderStatus = e.target.value; renderTenders(); });
