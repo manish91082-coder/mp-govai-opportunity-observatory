@@ -1,3 +1,8 @@
+## 4.51 — 25 December 2026
+- Added 86-record statewide entity evidence coverage matrix with source, system, tender, Schedule and IGOD profile dimensions.
+- Added entity coverage panel to Government Entities page, filterable with existing entity search/type controls.
+- Kept unresolved legal master count, parentage and profile status explicit; no inferred entity merges.
+
 ## 4.50 — 25 December 2026
 - Added deterministic source-to-entity/system/tender/evidence crosswalk for all 182 registered resources.
 - Added Evidence Centre related-entity/system/tender search and relationship summaries.
