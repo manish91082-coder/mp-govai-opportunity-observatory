@@ -1,3 +1,12 @@
+## 4.38 — 25 December 2026
+- Expanded Energy sector research to MPPGCL, MPPTCL, MPPMCL and MP SLDC in addition to three DISCOMs.
+- Added public evidence for MPPGCL Project e-Genco (Oct 2024 status), MPPTCL SAP ECC to S/4HANA with RISE migration procurement, MPPTCL SCADA office staffing tender, MPPGCL Sarni 400kV SCADA upgrade tender, MPPMCL employee application catalogue and SLDC 2024 Operating Procedure / MPERC Grid Code.
+- Added 5 procurement candidates; all remain unknown/pending/needs_more_evidence. No tender award, current implementation or go-live inferred.
+- Added 8 sources, 8 claims, 4 system observations, 3 process records and `data/energy_ecosystem_architecture_baseline.json` with 7 entities, 6 system rows, 4 process records and 7 cross-entity handoffs.
+- Process volumes remain unknown, gaps not assessed, automation approvals false. All new sources disabled/manual-review-only.
+- No live SCADA/EMS/OT/grid access or sensitive data collection. No AI proposed in dispatch/protection controls.
+
+
 ## 4.37 — 25 December 2026
 - Added six official MPTenders-indexed DISCOM/Power Management technology procurement candidates to `data/tenders.json`.
 - All six are pending/unknown, last_verified_at=null, candidate_rule_based_unreviewed and needs_more_evidence; no tender award or lifecycle state inferred.
