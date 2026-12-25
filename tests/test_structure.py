@@ -169,18 +169,41 @@ class StructureTests(unittest.TestCase):
         khandwa=next(x for x in rows if x["name_en"]=="Khandwa")
         self.assertEqual(khandwa["igod_crosscheck"]["igod_display_name"],"Khandwa (East Nimar)")
         self.assertEqual(khandwa["parent_division_id"], next(x["division_candidate_id"] for x in load("division_directory_candidates.json") if x["name_en"]=="Indore"))
-    def test_district_division_relationships_cover_55_with_53_confirmed_and_2_conflicts(self):
+    def test_district_division_relationships_are_source_linked_and_cross_registry_consistent(self):
         rels=load("district_division_relationships.json")
         districts=load("district_directory_candidates.json")
         divisions=load("division_directory_candidates.json")
+        sources={x["source_id"] for x in load("sources.json")}
+        claims={x["claim_id"] for x in load("evidence_claims.json")}
         self.assertEqual(len(rels),55)
         self.assertEqual(len({x["district_candidate_id"] for x in rels}),55)
         self.assertEqual({x["district_candidate_id"] for x in rels},{x["district_candidate_id"] for x in districts})
         division_ids={x["division_candidate_id"] for x in divisions}
+        district_by_id={x["district_candidate_id"]:x for x in districts}
         self.assertTrue(all(x["candidate_parent_division_id"] in division_ids for x in rels))
-        self.assertEqual(sum(1 for x in rels if x["parent_division_id"] is not None),53)
-        conflicts=[x for x in rels if x["parent_division_id"] is None]
-        self.assertEqual({x["district_name"] for x in conflicts},{"Pandhurna","Maihar"})
+        for row in rels:
+            district=district_by_id[row["district_candidate_id"]]
+            self.assertEqual(row["district_name"],district["display_name"])
+            self.assertEqual(row["division_id"] if "division_id" in row else row["candidate_parent_division_id"],row["candidate_parent_division_id"])
+            self.assertEqual(row.get("parent_division_id"),district.get("parent_division_id"))
+            self.assertIn(row["source_id"],sources)
+            self.assertIn(row["source_evidence_id"],claims)
+            self.assertTrue(row.get("source_url"))
+        assigned=[x for x in rels if x["parent_division_id"] is not None]
+        unresolved=[x for x in rels if x["parent_division_id"] is None]
+        self.assertEqual(len(assigned)+len(unresolved),len(rels))
+        self.assertTrue(all(x["parent_division_id"]==x["candidate_parent_division_id"] for x in assigned))
+        self.assertTrue(all(x["verification_status"] in ("officially_reported","verified") for x in assigned))
+        self.assertTrue(all(x["relationship_status"] in ("source_linked_candidate","verified") for x in assigned))
+        self.assertTrue(all(x["verification_status"] in ("contradictory","pending") for x in unresolved))
+        self.assertTrue(all(x["relationship_status"] in ("source_conflict_pending_primary_order","pending") for x in unresolved))
+        # Directory-level relationship evidence does not establish a legal effective date.
+        for district_name, division_id in (("Pandhurna","MP-DIVISION-05"),("Maihar","MP-DIVISION-07")):
+            row=next(x for x in rels if x["district_name"]==district_name)
+            self.assertEqual(row["parent_division_id"],division_id)
+            self.assertEqual(row["verification_status"],"officially_reported")
+            self.assertEqual(row["relationship_status"],"source_linked_candidate")
+            self.assertIsNone(row.get("effective_from"))
     def test_official_division_district_counts_total_55(self):
         rows=load("district_division_relationships.json")
         expected={"Bhopal":5,"Chambal":3,"Gwalior":5,"Indore":8,"Jabalpur":9,"Narmadapuram":3,"Rewa":6,"Sagar":6,"Shahdol":3,"Ujjain":7}
