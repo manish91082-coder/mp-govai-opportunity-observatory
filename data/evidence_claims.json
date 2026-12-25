@@ -3930,5 +3930,17 @@
     "confidence": "high_for_charted_roles_as_of_october_2024",
     "scope_limit": "No individual names or personal details retained. No app-by-app owner or current reporting line inferred.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-MPPTCL-SAP-S4-PREBID-SCOPE-2026",
+    "claim_text": "MPPTCL's official pre-bid response for IT/TR-03/2026 describes a broad SAP migration scope: connectivity between S/4HANA on RISE and MPSWAN using IPsec VPN; migration of existing processes and data; business blueprint and gap assessment for new modules; up to 25 reports and 250 KPIs; an analytics OEM platform capable of at least 100 ML models and 100 training runs/experiments per year without additional cost; Plant Maintenance functional-location master data; an Icertis/Ariba contract-management BOM item; and OPGW customer portal marked 'Not in Use'. The document also records a bidder query seeking specificity for SAP Joule use cases, so the final AI scope must be checked against the final tender/corrigenda/contract.",
+    "publisher": "MP Power Transmission Company Limited",
+    "source_url": "https://mptenders.gov.in/nicgep/FrontEndFileDownloadServlet?marap=VWZHK1pjK1FTTkNEU1RWUmFLaHRVdHU0NWZhYmM0Wk1jdEE2endsakY1YjlxSzZES3c1TGZrM2pQVExJSm15RXc5NDNuVFBkWGpsUQpTOGJBWDN0eWtmMUtRWER4TnhnYWIvbmRIR0lkMmRiNHdlVTNrWlJSbVpETFBkRVdtU0hZ",
+    "retrieved_at": "2026-12-25",
+    "evidence_grade": "V1",
+    "verification_status": "official_prebid_response_observed",
+    "confidence": "high_for_published_clarification_text",
+    "scope_limit": "Pre-bid clarifications are procurement-scope evidence only. They do not establish final award, signed contract, completed migration, deployed analytics/ML, production SAP Joule, or current use of any module.",
+    "review_required": true
   }
 ]
