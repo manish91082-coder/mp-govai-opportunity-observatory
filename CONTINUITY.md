@@ -2504,3 +2504,12 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - First run #684 failed on an over-strict test assumption that every source URL must be unique. Audit showed three legitimate shared URLs across different source records/scopes. No source data was modified. The test was corrected to allow shared URLs while preserving source_id uniqueness and claim URL linkage.
 - Corrected CI run #685 SUCCESS on commit `1addffb1899346ca2c14eaaa0bef9819a04cdd5d`. This proves the new JSON-level integrity guards pass; it does not remediate the 16 database alias duplicates.
 - Keep DB alias cleanup as a separately reviewed destructive migration. The GitHub Actions DB-sync workflow still has no available dispatch capability in the connected GitHub action set; no dispatch or secret check is claimed.
+
+
+## Latest validation and production reconciliation — 25 December 2026, 22:24 IST
+
+- Current GitHub `main`: `a2b91b8f8719d4b9bc15a99272d1143f4421f100`.
+- Actions #686 SUCCESS on this exact SHA; 233 tests passed, including the new evidence/alias integrity tests; dataset validation and JS syntax checks passed.
+- Production alias remains healthy (HTTP 200). Live database API counts: 86 institutions, 16 relationships, 251 sources, 216 claims, 216 linked claims, 31 systems, 15 processes, 12 tenders, 5 opportunity hypotheses, 0 enabled source monitors. AI still reports `provider_not_configured`.
+- Latest Vercel production deployment observed is READY on SHA `db3c8f48edefe99feefdec95f8b31d6c1a04c068` (documentation-only audit commit). Later changes to tests and continuity do not change the app runtime. Production health was rechecked after the latest GitHub commit.
+- Alias DB cleanup and full GitHub Actions-to-Neon workflow execution remain open. No claim is made that the complete repeatable workflow was run.
