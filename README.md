@@ -69,6 +69,12 @@ Research internal government operations and employee-support opportunities using
 - All six remain pending/unknown with review_status=needs_more_evidence. Direct detail-page opens returned expired-session/unauthorised-access responses; no CAPTCHA/session bypass was attempted.
 - GitHub Actions Run #474 SUCCESS; 224 tests passed, dataset validation and JavaScript syntax passed.
 
+## Statewide Energy ecosystem architecture baseline — 25 Dec 2026
+- Research scope covers MPPGCL, MPPTCL, MPPMCL, MP SLDC and the three DISCOMs.
+- Public evidence records MPPGCL Project e-Genco (Oct 2024 historical status), MPPTCL SAP ECC to S/4HANA with RISE migration procurement, SCADA staffing and Sarni SCADA upgrade tenders, MPPMCL internal application catalogue, and SLDC 2024 scheduling/ABT/AMR/energy-accounting procedure.
+- Machine-readable baseline: `data/energy_ecosystem_architecture_baseline.json` (7 entities, 6 system rows, 4 process records, 7 cross-entity handoffs, 5 pending procurement candidates).
+- All awards, current deployments and interfaces remain unverified; no process gaps/savings or automation approvals inferred. No live grid/OT access.
+
 ## Business (Allocation) Rules version control
 A separate rules-version register tracks the 06 Oct 2023 compiled Rules index and later amendments listed through Gazette No.369 dated 30 Dec 2025. It is an incomplete version chain, not a consolidated 2026 Schedule. Gazette No.372 dated 4 Dec 2026 is a ministerial charge assignment under Rule 4, not by itself a full department roster. The authoritative department count remains null.
 
