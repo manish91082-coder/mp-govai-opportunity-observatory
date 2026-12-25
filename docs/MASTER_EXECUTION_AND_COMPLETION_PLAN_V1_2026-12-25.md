@@ -1,0 +1,465 @@
+# MP GovAI Opportunity Observatory — Master Execution & Completion Plan
+
+**Plan version:** 1.0  
+**Baseline date:** 25 December 2026  
+**Canonical product goal:** docs/PRODUCT_GOAL_BASELINE_V2_2026-12-25.md  
+**Repository:** https://github.com/manish91082-coder/mp-govai-opportunity-observatory  
+**Plan status:** Approved planning baseline; execution has not been started by this document commit.  
+**Rule:** This document is the single operational plan for what exists, what remains, the order of execution, acceptance evidence and the exact restart point. Update this file and CONTINUITY.md at every meaningful execution checkpoint.
+
+---
+
+## 0. Executive decision
+
+The product is a statewide MP Government intelligence observatory whose **primary mission** is discovering and analysing internal operational improvement and AI/technology automation opportunities across all eligible Government institutions. The connected procurement engine captures public tenders across categories and gives a dedicated technology-bearing view. Both feed one cross-linked, Hindi-first, AI-assisted dashboard.
+
+The current product is a substantial research/data/frontend foundation with a provisioned PostgreSQL database and backend code. It is **not yet a production-verified, feature-complete, automatically collecting, fully AI-powered one-stop ecosystem**.
+
+The project must stop treating every research increment as an independent destination. Every work item must directly advance one of these outcomes:
+1. Complete and usable public dashboard.
+2. Institution-wide operational/system/process intelligence.
+3. Reliable, lawful, parallel source and tender collection.
+4. Evidence-grounded AI analysis embedded in every workspace.
+5. Cross-linked one-stop records and proposal outputs.
+
+No unrelated deep research is to be started unless it resolves a named blocker or creates a measurable dataset/product deliverable.
+
+## 1. Current-state inventory: what is already built
+
+Status vocabulary:
+- **IN-REPO:** code/data/docs exist in GitHub.
+- **CI-VALIDATED:** current main has passed automated repository checks.
+- **DEPLOYED:** exact commit is running on public production URL.
+- **RUNTIME-VERIFIED:** browser/API behaviour was tested on that deployment.
+- **DATA-VERIFIED:** records and provenance were checked against source/database.
+- **OWNER-VALIDATED:** relevant competent process/system owner confirmed current-state facts.
+- **NOT STARTED / BLOCKED / PARTIAL:** use literally; never promote a state by assumption.
+
+### 1.1 Repository and delivery foundation
+
+| Component | Current verified state | Gap |
+|---|---|---|
+| Canonical GitHub repository | IN-REPO; main HEAD at plan preparation: bba6480f653ace7b1104674125bee5ac81666df2 | Keep one canonical source of truth |
+| Product Goal Baseline v2 | IN-REPO | Use as controlling scope |
+| Product Charter / Project Plan / Continuity | Updated to point to v2 | Older sections still contain stale or contradictory technical status; reconcile |
+| GitHub Actions validation | CI-VALIDATED; latest observed Run #702 success on HEAD | Add browser/API/integration test coverage |
+| Dataset schemas and deterministic validators | IN-REPO; broad schema/test suite | Add cross-table and migration reconciliation |
+| GitHub Pages / public dashboard assets | Existing app in repository | Exact production alias/commit and user-facing runtime need independent verification |
+
+### 1.2 Dashboard and user experience
+
+| Area | Current state | Remaining work |
+|---|---|---|
+| Executive Overview | IN-REPO | Denominator-aware metrics, truthful freshness and drill-down |
+| Government Entities | IN-REPO; database API code exists | Verify deployment; full profile and relationship graph |
+| Tender Intelligence | IN-REPO; database API code exists | Full category coverage, document viewer, lifecycle and issuer filters |
+| Automation Opportunities | IN-REPO; hypotheses present | Evidence-linked process/system relationships and maturity states |
+| Evidence Centre | IN-REPO | Source passage/page viewer, contradiction and review workflows |
+| AI Research Assistant | UI/API code IN-REPO | Production deployment and private provider key/inference verification |
+| Concept Note / Mini-DPR | Deterministic structured draft exists | AI-grounded drafting, full traceability and missing-input checks |
+| Dataset loading | Browser loads a large dataset list using Promise.all; failure states are recorded | Runtime test every dataset; distinguish static JSON vs live database |
+| Search/filter controls | Some module-level search and filters exist | Global search, consistent filters, multi-column sorting and pagination |
+| Tooltips/help | Not comprehensively implemented/accepted | Universal hover/focus/click help and guided walkthrough |
+| In-platform tender documents | Not accepted | Document metadata, viewer, versions and allowed cached text/files |
+| Mobile/accessibility | Not accepted by end-to-end evidence | Responsive and keyboard/screen-reader acceptance |
+
+### 1.3 Database, APIs and AI
+
+| Component | Current state | Remaining work |
+|---|---|---|
+| Neon PostgreSQL | Provisioned; 15 tables in schema govai per repository continuity | Reconcile exact live counts with JSON snapshot and API |
+| Initial migration | migrations/001_initial_schema.sql IN-REPO | Migration/recovery/backup tests |
+| JSON-to-Postgres sync script | IN-REPO | Verify successful Actions run and idempotent reconciliation |
+| Database sync workflow | Manual workflow_dispatch only | Safe schedule/event trigger only after sync correctness and cost limits |
+| Health API | api/health.js IN-REPO | Verify on exact production deployment |
+| Entity API | api/entities.js IN-REPO | Verify deployed query, Hindi search, filters, pagination and errors |
+| Tender API | api/tenders.js IN-REPO | Verify deployed query, issuer join, filters and pagination |
+| Assistant API | api/assistant.js IN-REPO | Verify provider, grounding, citations, logging, abuse controls and model behaviour |
+| AI provider | Repository continuity says private AI_API_KEY missing; latest health status historically provider_not_configured | Recheck live deployment environment without exposing secret; do not assume AI is live |
+| Retrieval | Basic SQL keyword retrieval code in assistant API | Improve hybrid retrieval only after deterministic baseline and evaluation corpus |
+| Agents | Domain roles/sequence documented | Build auditable bounded workflows, not free-running autonomous agents |
+
+### 1.4 Data and source collection
+
+Historical verified snapshot in the v2 baseline / recent health checks: 86 institutions, 16 relationships, 251 sources, 216 evidence claims, 31 system observations, 15 process observations, 12 tender candidates, 5 opportunity hypotheses and 0 enabled source monitors. A prior database seed note records 246 sources. This 246 vs 251 difference must be reconciled as a data-sync/count-timing issue, not silently ignored. These counts are inventories, not completeness measures.
+
+| Data universe | Current state | Gap |
+|---|---|---|
+| Institution registry | 86 database institutions in latest recorded health; legal reconciliation partial | Complete eligible universe and verified parentage |
+| Sources | 251 health count vs 246 prior SQL seed snapshot | Reconcile, dedupe, classify and maintain |
+| Evidence | 216 claims | Source/page/claim coverage and contradiction checks |
+| Existing systems | 31 observations | Owner, capability, deployment status and coverage incomplete |
+| Processes | 15 observations | Task/role/hand-off/approval/exception evidence incomplete |
+| Opportunities | 5 hypotheses in DB health; JSON research includes hypotheses | Validated gaps absent; link to systems/processes and owner validation |
+| Tenders | 12 candidates | Not complete tender universe; candidate lifecycle and document evidence pending |
+| Procurement sources | MP Tenders, GeM, CPPP registered; disabled/manual review | Per-source access/issuer applicability and permitted feeds |
+| Source watch | Manual workflow; metadata/hash watcher only | No unattended collector and no tender lifecycle crawler |
+| Tender intake | Manual CSV/JSON workflow; review artifacts only | Does not fetch portals or publish canonical records |
+| Daily source monitoring | 0 enabled monitors | Approved adapters, schedules, run ledger and alerts |
+
+## 2. Product architecture to be delivered
+
+### 2.1 Six layers
+
+1. **Source and policy layer:** source register, terms/permission, official APIs/feeds, rate limits, schedule and publisher.
+2. **Collection layer:** bounded parallel collectors, snapshots, document capture, retry/checkpoint, hash/diff.
+3. **Evidence/data layer:** parsing, OCR where allowed, normalisation, entity resolution, deduplication, claims, provenance and review.
+4. **Knowledge layer:** institutions, relationships, mandates, functions, processes, roles, systems, vendors, tenders, documents, opportunities and cross-links.
+5. **AI layer:** intent resolver, retrieval, entity resolver, domain analysts, validators, contextual explainers, copilot and DPR composer.
+6. **Experience layer:** public Hindi-first dashboard, global search, tables, details, visualisations, help/tooltips, document viewer, exports and guided narration.
+
+### 2.2 Canonical relationship graph
+
+Institution → Mandate/Function → Process → Task/Role → Existing System → Evidence → Friction/Control Question → Improvement Options → Validation → Opportunity.
+
+Tender → Issuer Institution → Category/Technology Component → Tender Documents/Versions → Existing System/Capability → Related Process/Opportunity (only where evidence supports the relationship).
+
+### 2.3 Data lifecycle
+
+discovered → captured → parsed → candidate → evidence_supported → owner_validated → approved_for_pilot → piloted → deployed.
+
+No automatic transition may skip human/evidence gates. AI extraction is a candidate, never the final verifier.
+
+## 3. Detailed phased execution plan
+
+Each phase must produce a commit, a testable artifact, an acceptance report and a continuity update. Independent workstreams can run in parallel, but each must use canonical IDs and avoid duplicate research.
+
+### Phase 0 — Scope and technical truth freeze
+**Status: PARTIAL / baseline committed.**
+
+Tasks:
+- [x] Product Goal Baseline v2 created.
+- [x] Charter, Project Plan, README and Continuity reference the baseline.
+- [ ] Audit all older documents for conflicting statements about database, hosting, AI, counts and dashboard state.
+- [ ] Create one implementation status ledger (feature, code path, data source, deployment SHA, test, state, blocker).
+- [ ] Reconcile Neon count (246 source seed) vs production health (251).
+- [ ] Reconfirm canonical URL, deployment project, alias and deployed commit.
+
+Acceptance: no contradictory current-state claims; every advertised feature maps to implementation and test evidence; exact deployed commit is known.
+
+### Phase 1 — Production deployment and data integrity gate
+**Status: NOT ACCEPTED; highest immediate priority.**
+
+Tasks:
+1. Inspect Vercel project/deployment configuration and exact production alias.
+2. Identify latest successful production deployment and deployed Git SHA.
+3. Deploy current main only through the verified project/authorized deployment path; do not create a different project or attach unrelated accounts.
+4. Verify /api/health, /api/entities, /api/tenders and /api/assistant routes on production.
+5. Verify static dataset URLs, HTTP status, JSON parsing and expected dataset counts.
+6. Compare live Neon counts with canonical JSON and document exact discrepancies.
+7. Verify database sync workflow prerequisites and run status. Dispatch a sync only if credentials/configuration are already present and the action is safe; never expose secrets.
+8. Browser-test every workspace and capture real runtime results, not illustrative mock screenshots.
+9. Fix Vercel access/deployment visibility issue (“couldn't open deployments”) by confirming the correct team/project context and deployment ownership; do not assume it is an application bug.
+
+Acceptance:
+- Production URL serves expected current commit.
+- Health endpoint reports DB connected and real counts.
+- Entity/tender APIs return bounded, correct records.
+- Dataset failures are zero or visibly explained.
+- Database and JSON snapshots reconcile or have an explicit, approved source-of-truth policy.
+- Deployment access problem is diagnosed and resolved or recorded with exact blocker.
+
+### Phase 2 — Dashboard usability and one-stop experience
+**Status: PARTIAL UI; feature acceptance pending.**
+
+Tasks:
+1. Create consistent app shell: navigation, breadcrumbs, global search, language, help, data freshness and status.
+2. Build universal tooltip/help component supporting hover, keyboard focus and click; every metric, button, filter, field, status, chart and acronym gets authored explanation.
+3. Add module-level “What is this page?” AI explanation and static fallback help.
+4. Add guided Hindi/English walkthrough per workspace; transcript first, user-triggered audio, pause/stop, no autoplay.
+5. Implement global search across entities, systems, processes, tenders, evidence, vendors and opportunities.
+6. Standardise table engine: sort ascending/descending, multi-column sort, search, filters, date range, reset, pagination, result counts and stable sorting.
+7. Add detailed record drawer/page with provenance, as-of date, confidence, verification state, relationships and change history.
+8. Add consistent loading, empty, error, stale, partial-data and retry states.
+9. Add document viewer for permitted PDFs/text, page/section references and version navigation.
+10. Add exports (CSV/XLSX/PDF) only where permitted and preserve provenance.
+11. Accessibility and responsive tests: keyboard-only, focus order, contrast, semantic labels, mobile/tablet/desktop.
+
+Acceptance: task-based browser tests for every workspace; all meaningful controls explained; sort/filter/search correct; no silent errors; document and record details work; accessibility checks pass.
+
+### Phase 3 — Institution universe and registry completion
+**Status: PARTIAL research and crosswalks.**
+
+Tasks:
+1. Define eligible institutional denominator and taxonomy; preserve source-specific counts separately.
+2. Reconcile GAD Allocation Rules/Schedule, effective amendments, portfolio orders and official entity creation/merger/rename instruments.
+3. Reconcile departments, ministries/portfolios, HODs, directorates, commissionerates, attached/subordinate offices, district/division/field offices.
+4. Expand to corporations, nigams, boards, mandals, PSUs, authorities, commissions, statutory/autonomous bodies, missions, societies and other eligible bodies.
+5. Capture legal form, owner/control, parentage, reporting, audit grouping, jurisdiction, aliases, effective dates and sources as distinct fields.
+6. Build entity profile and hierarchy pages.
+7. Maintain unresolved identity/parentage queue; never force a match.
+8. Run independent sector batches in parallel (administrative departments; finance/revenue; infrastructure/energy; health/education; agriculture/rural; urban/transport; industry/MSME; social sectors; corporations/boards/PSUs), then reconcile IDs.
+
+Acceptance: each entity has source-backed identity or explicit candidate status; duplicate/alias tests pass; coverage denominator and unresolved rows are visible; no directory count is represented as legal total without primary evidence.
+
+### Phase 4 — Existing system and vendor/capability intelligence
+**Status: PARTIAL; 31 recorded observations, not full inventory.**
+
+Tasks:
+1. Collect public evidence from NIC MP, MPSeDC, department/PSU/board portals, annual reports, RFPs, tenders and official manuals.
+2. For each system record: owner, operator/vendor if public, purpose, modules, user/office coverage, deployment status, version/date, hosting where public, integrations, contract/AMC evidence, support and confidence.
+3. Distinguish planned, announced, pilot, training, operational, legacy, discontinued and unknown.
+4. Link systems to canonical entities and process observations.
+5. Build capability matrix and overlap/duplicate analysis.
+6. Maintain system-owner validation queue for facts that public sources cannot establish.
+7. Map shared platforms vs entity-specific systems; do not infer a system-of-record from a public link.
+8. Use sector batches in parallel and reconcile common vendors/platforms.
+
+Acceptance: system profiles and crosswalks traceable; deployment/ownership status not inferred; every proposed improvement has existing-system check.
+
+### Phase 5 — Process and internal operations intelligence
+**Status: PARTIAL; 15 process observations and research hypotheses.**
+
+Tasks:
+1. Create process taxonomy covering administration, finance, HR, procurement, legal, audit, records, assets, projects, inspections, maintenance, planning, reporting, coordination and management.
+2. Map recurring day/week/month/quarter/year/event-driven processes.
+3. Record task, role family, input, output, system, handoff, approval, exception, evidence, frequency and unknown fields.
+4. Map secretariat, HOD, field office, corporation, board and PSU differences.
+5. Build process-to-system-to-entity relationship records.
+6. Separate documented process from actual current practice.
+7. Create owner-validation questions and aggregate/non-identifying validation templates.
+8. Prioritise processes by evidenced volume/criticality/repetition/risk only when data exists; do not invent scores.
+
+Acceptance: process records are source-linked and structured; unverified elements remain unknown; no named employee or sensitive case data; owner validation status is explicit.
+
+### Phase 6 — Opportunity and solution intelligence
+**Status: HYPOTHESES only; validated operational gaps not established.**
+
+Tasks:
+1. For each process, identify evidence-backed friction/control question.
+2. Compare options in order: no change; SOP/process simplification; existing-system configuration; integration; rules/workflow; RPA; BI/analytics; ML; document AI; GenAI; agentic AI.
+3. Record rationale, prerequisites, risks, human approvals, data classification, dependencies and measurable KPI baseline.
+4. Detect overlap with existing systems and current procurements.
+5. Assign lifecycle: candidate, evidence-supported, owner-validated, pilot-approved, piloted, deployed.
+6. Generate opportunity profiles with evidence links and explicit unknowns.
+7. Keep speculative ideas in a separate hypothesis register.
+
+Acceptance: no opportunity labelled verified without evidence and appropriate owner validation; every recommendation explains why AI is or is not needed.
+
+### Phase 7 — Procurement and tender intelligence
+**Status: PARTIAL taxonomy/manual intake; 12 candidates in latest recorded DB health; automated source monitoring disabled.**
+
+Tasks:
+1. Define full procurement category taxonomy, with technology-bearing flag and multi-tag components.
+2. Preserve issuer's original category and add Observatory category.
+3. Review source-specific access and issuer applicability for MP Tenders, GeM, CPPP and direct entity portals.
+4. Establish documented public API/export/approved feed or other permitted access route for each source; no CAPTCHA/session/auth bypass.
+5. Implement source-specific collectors only after approval.
+6. Capture tender metadata, issuer, reference, category, scope, value, eligibility, dates, lifecycle, corrigenda, pre-bid clarifications, documents, award/AOC and contract details where public.
+7. Resolve issuer against canonical entity registry.
+8. Deduplicate cross-posted notices without losing source provenance.
+9. Download/cache only where terms and copyright permit; otherwise preserve allowed metadata/extract and official reference.
+10. Parse PDFs/BOQs/RFPs with source page/section spans; validate extracted fields.
+11. Build full tender detail page and in-platform document viewer; external source is provenance/fallback, not the main reading experience.
+12. Build corrigendum/version comparison, expiry/status recheck and daily category/issuer digest.
+13. Link tenders to systems/processes/opportunities only with evidence and reason.
+
+Acceptance: all tender facts have source/date/status; current/closing status rechecked; document/version completeness shown; category coverage disclosed; no claim of all tenders beyond measured source coverage; no bid actions.
+
+### Phase 8 — Source orchestration and bounded parallel ingestion
+**Status: NOT OPERATIONAL; 0 enabled monitors.**
+
+Tasks:
+1. Audit every row in data/sources.json and procurement_source_assessments.json.
+2. Assign source policy state: disabled, manual_review_only, approved_public_api, approved_bulk_download or approved_scheduled_fetch.
+3. Record access permission, terms, rate limits, attribution, caching, data class, owner and review date.
+4. Build central orchestrator and source adapters.
+5. Partition work by source/domain and bounded batches; use concurrency caps, timeouts, retries/backoff and rate limits.
+6. Add idempotency, run IDs, checkpoints, resume, dead-letter queue and per-source error state.
+7. Store immutable snapshots/hash and incremental changes where allowed.
+8. Run parser/classifier workers in parallel after collection; preserve source and page/section provenance.
+9. Add duplicate and conflict detection.
+10. Route candidates to review; do not auto-publish AI-extracted or ambiguous records.
+11. Add daily run ledger: checked, changed, unchanged, skipped, blocked, failed, parsed, review-pending and published.
+12. Add dashboard source-health and freshness views.
+13. Only schedule sources with documented permission and stable permitted access path.
+
+Acceptance: test with approved sample feeds; duplicate/retry/restart tests pass; source policy enforced; run ledger truthful; no unauthorised crawling. “Maximum parallel” is measured throughput within source limits, not unlimited workers.
+
+### Phase 9 — Real AI and contextual copilot
+**Status: API/UI code in repo; provider secret and production inference not confirmed.**
+
+Tasks:
+1. Verify deployed environment configuration privately; never expose API keys.
+2. Choose provider/model by verified availability, privacy terms, quota, latency and cost; do not promise zero-cost API.
+3. Implement provider-neutral adapter server-side.
+4. Build retrieval baseline from PostgreSQL full-text search; add vector/hybrid retrieval only after evaluation demonstrates benefit and hosting supports it.
+5. Return structured answer, cited evidence/source IDs, source dates, confidence and unknowns.
+6. Implement contextual AI actions: explain page, explain record, summarise tender, compare systems, map process, assess automation options, prepare briefing.
+7. Add prompt-injection defence for web/PDF content, input limits, rate limiting, timeout/retry and safe fallback.
+8. Log run ID, provider/model, prompt/workflow version, retrieved evidence, status and latency; avoid logging sensitive content.
+9. Create Hindi/English evaluation set and expected evidence.
+10. Test citation entailment, entity ambiguity, contradiction handling, hallucination, unsupported number, prompt injection, rate limit and provider failure.
+11. Keep AI features visibly disabled or clearly marked when provider is unavailable.
+
+Acceptance: real production Hindi/English queries return evidence-grounded answers; citations resolve to retrieved records; no fabricated claims; logs and failure states work; security/cost tests pass.
+
+### Phase 10 — Mini-DPR and executive outputs
+**Status: deterministic composer exists; AI-assisted end-to-end acceptance pending.**
+
+Tasks:
+1. Select institution, process, systems, evidence, opportunity and relevant tender signals.
+2. Build source-linked problem statement and current-state summary.
+3. Compare solution alternatives and explain why selected option is proportionate.
+4. Add architecture, implementation phases, governance, security/privacy, change management, procurement route, risks and dependencies.
+5. Include baseline/KPI/benefit/cost only when evidenced; otherwise show explicit input placeholders.
+6. Generate Concept Note, preliminary Mini-DPR and executive brief in Hindi/English.
+7. Maintain draft version, source set and human review status.
+8. Export Markdown/PDF/DOCX only after rendering tests.
+
+Acceptance: each factual section traceable; assumptions/missing inputs visible; no implied government endorsement or approval; output reproducible.
+
+### Phase 11 — Security, resilience, cost and governance
+**Status: design constraints documented; complete release audit pending.**
+
+Tasks:
+- Secret scanning and least-privilege GitHub/Vercel permissions.
+- Public-data-only guardrail for public AI.
+- Input/output sanitisation, prompt-injection defence, rate limiting and abuse controls.
+- Database migration, backup, restore, export and retention checks.
+- Dependency and supply-chain review.
+- Source-policy compliance and document copyright review.
+- Error monitoring and operational runbook.
+- GitHub Actions/Vercel/Neon quota and cost monitoring; no paid dependency by default.
+- Accessibility and privacy review.
+- Clear independent research disclaimer.
+- Separate future government operational platform approval path.
+
+Acceptance: security/privacy/source policy and recovery checks pass; no secrets or restricted data exposed; failure modes documented.
+
+### Phase 12 — Statewide release and continuous operations
+**Status: NOT STARTED as complete release.**
+
+Tasks:
+1. Establish eligible institutional denominator.
+2. Publish coverage matrix by department/entity/sector and data maturity.
+3. Publish source coverage and limitations.
+4. Complete user task-based acceptance across desktop/tablet/mobile.
+5. Produce a release dossier: features, data coverage, AI evaluation, source policy, security, deployment SHA, known limitations and backlog.
+6. Operate daily/weekly monitoring only for approved sources.
+7. Review failed/stale sources and open validation queues.
+8. Expand sectors and processes in parallel bounded batches.
+9. Pilot recommendations only after owner validation and formal approval.
+
+Acceptance: all Definition-of-Done gates in Product Goal Baseline v2 pass; public release status and limitations are explicit.
+
+## 4. Parallel workstream design
+
+Run these independently where dependencies permit; reconcile at integration gates.
+
+| Workstream | Output | Depends on |
+|---|---|---|
+| W1 Production & database | Verified deploy, API, DB reconciliation | Access to existing project/config |
+| W2 Dashboard UX | Tooltips, search, sort, filters, details, document viewer | Stable UI/data contracts |
+| W3 Institution registry | Entity batches and relationship crosswalks | Canonical IDs/source evidence |
+| W4 Existing systems | System/vendor/capability records | Institution IDs |
+| W5 Process intelligence | Process/task/role/approval observations | Entity/system IDs |
+| W6 Tender intelligence | All-category tender records and technology tags | Source access + entity IDs |
+| W7 Ingestion platform | Source adapters, orchestrator, run ledger | Source permission registry |
+| W8 AI assistant | Retrieval, contextual tools, evaluations | Stable DB/API/evidence IDs |
+| W9 Mini-DPR | Evidence-grounded proposal outputs | W3-W8 data relationships |
+| W10 Governance/QA | Security, privacy, policy and acceptance | All release candidates |
+
+Parallel execution must not mean duplicate workers collecting the same source or multiple agents editing the same canonical files without coordination. Use separate branch/workstream outputs and one integration/reconciliation step.
+
+## 5. Dependency order and critical path
+
+Critical path:
+1. Production truth and DB/data reconciliation.
+2. Stable data/API contracts and runtime.
+3. UX and data detail patterns.
+4. Entity/system/process/tender cross-linking.
+5. Approved ingestion adapters and run ledger.
+6. Grounded AI retrieval and contextual workflows.
+7. Mini-DPR integration.
+8. Statewide coverage and release dossier.
+
+Can run in parallel after baseline: entity sector research, system research, process taxonomy, source access review, tender category taxonomy, tooltip content inventory, AI evaluation dataset preparation.
+
+Do not start high-volume ingestion before source permission gates. Do not start broad AI agent orchestration before retrieval and evidence quality. Do not claim full DPR automation before data relationships and grounding work.
+
+## 6. Immediate next execution checkpoint
+
+**Restart from Phase 1 — Production deployment and data integrity gate.**
+
+Exact ordered actions:
+1. Re-read current CONTINUITY.md tail and verify main HEAD.
+2. Inspect latest Vercel project/deployment using connected account context; identify the exact project/team and production alias.
+3. Verify deployment SHA against current main.
+4. If current main is not deployed, deploy through the existing verified project only.
+5. Test /api/health, /api/entities, /api/tenders and /api/assistant plus static data endpoints.
+6. Verify actual AI environment state without printing secrets.
+7. Reconcile live database counts against repository JSON and the 246/251 source discrepancy.
+8. Verify whether the manual DB sync workflow has run successfully; if not, check secret presence through workflow outcome, never reveal secret.
+9. Run browser acceptance smoke test and log failures.
+10. Update this plan and CONTINUITY.md with exact results, commit SHA, run IDs and unresolved blockers.
+
+**Do not start Phase 2 feature work until the deployment/data truth is established**, except independent documentation/UX inventory preparation that does not change production behaviour.
+
+## 7. Status ledger template
+
+Every execution increment must append/update:
+
+| Field | Required value |
+|---|---|
+| Phase/workstream | Stable identifier |
+| Goal | One measurable outcome |
+| Files/data changed | Exact paths |
+| Commit | Exact SHA |
+| CI | Run number, result |
+| Deployment | URL and deployed SHA or not deployed |
+| Runtime test | Exact endpoints/browser flows and result |
+| Data result | Counts, source dates, discrepancy |
+| AI result | Provider/model state and evaluation |
+| Source policy | Access state and permission evidence |
+| Acceptance | Pass/fail with evidence |
+| Blocker | Exact blocker, owner/action |
+| Next action | One executable next step |
+
+No generic “completed” status without evidence. A commit is not a deployment; CI is not browser QA; source registration is not source monitoring; candidate extraction is not verification.
+
+## 8. Non-goals and anti-drift rules
+
+- No narrow legal/process deep dive unless it resolves a named product blocker or supplies a measurable record.
+- No duplicate source inventories; enrich canonical data/sources.json.
+- No generic AI use-case inflation without process evidence.
+- No tender-only project drift; Engine A remains primary.
+- No IT-only tender universe; all permitted categories are classified and technology components tagged.
+- No unlimited crawling, CAPTCHA bypass, session/auth bypass or unauthorised automation.
+- No claims of complete statewide coverage without a verified denominator.
+- No claims of AI live without production provider test.
+- No external links as substitute for in-platform tender/document intelligence where hosting/extraction is permitted.
+- No separate production employee assistant on the public research platform.
+- No paid browser automation/TinyFish or paid infrastructure as default.
+- No repeating audits without a concrete decision or artifact.
+
+## 9. Release definition of done
+
+The Observatory may be described as complete only when:
+- Dashboard is publicly accessible at the correct URL and deployed SHA is verified.
+- All workspaces operate, with self-explanatory UI, tooltips, global search, sort/filter/pagination, details and document experience.
+- Every record has provenance, freshness and maturity state.
+- Institutional denominator and coverage are transparent.
+- Existing systems/processes/roles/opportunities are cross-linked and appropriately validated.
+- Permitted tender universe is collected and classified, with technology view, documents/version/corrigenda and coverage limitations.
+- Approved source collectors operate with bounded parallelism, checkpoint/retry, dedupe and truthful run ledger.
+- AI is actually integrated in production and passes evidence-grounding/security/Hindi-English evaluations.
+- Mini-DPR outputs are source-linked and clearly disclose assumptions.
+- DB migration/backup/export/recovery, security, privacy, accessibility and performance tests pass.
+- A release dossier lists exact coverage and remaining limitations.
+
+---
+
+## 10. Change control
+
+This plan is subordinate only to the canonical Product Goal Baseline v2. Any scope change must explain:
+1. Which original objective it serves.
+2. Whether it is primary mission, supporting tender mission, platform enabler or explicitly out of scope.
+3. Expected measurable output.
+4. Data/source dependency and permission.
+5. Acceptance test.
+6. What work it replaces or defers.
+
+If no measurable contribution exists, do not add the work.
+
+**End of Master Execution & Completion Plan v1.0.**
