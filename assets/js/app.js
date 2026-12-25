@@ -586,13 +586,15 @@
     const entities = new Map(arr("entities").map(x => [x.entity_id,x]));
     const systems = new Map(arr("digital_system_observations").map(x => [x.system_observation_id,x]));
     const tenders = new Map(arr("tenders").map(x => [x.tender_id,x]));
+    const memberships = new Map(arr("igod_directory_memberships").map(x => [x.membership_id,x]));
     const q = ($("#source-search")?.value || "").trim().toLowerCase();
     const typeQ = ($("#source-type-search")?.value || "").trim().toLowerCase();
     const relatedQ = ($("#source-related-search")?.value || "").trim().toLowerCase();
     const relatedNames = r => !r ? [] : [
       ...r.related_entity_ids.map(id => entities.get(id)?.name || entities.get(id)?.name_en || id),
       ...r.related_system_observation_ids.map(id => systems.get(id)?.system_name || id),
-      ...r.related_tender_ids.map(id => tenders.get(id)?.title || id)
+      ...r.related_tender_ids.map(id => tenders.get(id)?.title || id),
+      ...(r.related_igod_membership_ids || []).map(id => memberships.get(id)?.display_name || id)
     ];
     const filtered = all.filter(s => {
       const r = relations.get(s.source_id);
