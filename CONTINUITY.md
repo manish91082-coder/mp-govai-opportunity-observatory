@@ -2496,3 +2496,11 @@ Next: prepare an auditable alias reconciliation report and controlled migration;
 - The source registry repair is reflected in the live DB: 251 sources, 216 claims, 216 source-linked claims, zero unlinked claims, and zero enabled monitors. This was reconciled by a targeted SQL transaction and direct count query; it is not yet proof that the complete GitHub-to-Neon workflow works end-to-end.
 
 Next execution: create a read-only JSON alias integrity check and unit test; then, if a safe migration/dispatch path is available, obtain owner approval for deletion of 16 exact duplicate rows. Keep the project moving on the dashboard and statewide research layers without misrepresenting unverified workflows or AI inference as live.
+
+
+## Alias integrity CI guard — 25 December 2026
+
+- Added `tests/test_evidence_alias_integrity.py` to enforce: no exact duplicate aliases inside an entity's canonical JSON alias array; every evidence claim source_url resolves to a registered source URL; and source_id values are unique.
+- First run #684 failed on an over-strict test assumption that every source URL must be unique. Audit showed three legitimate shared URLs across different source records/scopes. No source data was modified. The test was corrected to allow shared URLs while preserving source_id uniqueness and claim URL linkage.
+- Corrected CI run #685 SUCCESS on commit `1addffb1899346ca2c14eaaa0bef9819a04cdd5d`. This proves the new JSON-level integrity guards pass; it does not remediate the 16 database alias duplicates.
+- Keep DB alias cleanup as a separately reviewed destructive migration. The GitHub Actions DB-sync workflow still has no available dispatch capability in the connected GitHub action set; no dispatch or secret check is claimed.
