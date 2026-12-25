@@ -3837,14 +3837,14 @@
   },
   {
     "claim_id": "CLM-MPPTCL-SAP-S4-MIGRATION-TENDER-2026",
-    "claim_text": "Official MP eProcurement search results show MPPTCL tender 2026_MPPTC_496243_1 for selecting a system integrator to implement or migrate the existing SAP ERP ECC platform to SAP S/4HANA with RISE. The status page lists a retender corrigendum; a later indexed corrigendum page identifies tender 2026_MPPTC_533652_1. The records establish an SAP migration procurement trail, not completed migration, award, final architecture or go-live.",
+    "claim_text": "Official MP eProcurement status page for MPPTCL original tender 2026_MPPTC_496243_1 / IT/TR-03/2026 lists Corrigendum-5 as Retender. A separate snap-bid tender 2026_MPPTC_533652_1 / IT/TR-03/2026 (Snap) was published 03 Sep 2026; its detail page lists bid opening 06 Oct 2026 18:00, financial bid opening 07 Oct 2026 10:15 and Corrigendum-3 Date. This establishes a retender/snap-bid procurement sequence, not AOC, award, signed contract, migration completion or go-live.",
     "publisher": "Madhya Pradesh eProcurement System",
     "source_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SfiiaqS5hZkIshh99JzstwQ%3D%3D",
     "retrieved_at": "2026-12-25",
     "evidence_grade": "V1",
     "verification_status": "official_primary_source_or_tender_metadata_observed",
     "confidence": "high_for_official_tender_metadata",
-    "scope_limit": "Original and retender relationship and current lifecycle require direct tender/AOC verification; tender documents were not downloaded.",
+    "scope_limit": "Tender documents/AOC/contract and post-opening outcome not retrieved; direct open can expire session. No tender award or vendor appointment inferred.",
     "review_required": true
   },
   {
@@ -3909,14 +3909,14 @@
   },
   {
     "claim_id": "CLM-MPPGCL-WEB-PROJECT-MONITORING-TENDER-2026",
-    "claim_text": "Official Government ePublishing search result identifies an MPPGCL enquiry published 21 May 2026 for implementation and support of a web-based project monitoring system with reporting and drill-down for upcoming EPC projects. This is a procurement requirement, not evidence that a system has been awarded, implemented or is in production.",
+    "claim_text": "Official Government of India ePublishing record identifies MPPGCL tender 2026_MPPGC_838981_1, reference 07-01/ PRG-MPPGCL/ Projects/ Enq-1/ 411, for implementation and support of a web-based project monitoring system with reporting and drill-down for upcoming EPC projects. It was published 21 May 2026, with bid submission closing 11 June 2026 and bid opening scheduled 11 June 2026. Portal displays tender value ₹0.00 and 180-day period. No AOC, award, signed contract or deployment evidence was identified.",
     "publisher": "Government of India ePublishing System / MPPGCL",
     "source_url": "https://eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=Sum%2B2hXs5HnPex%2FzOjMyN5A%3D%3D",
     "retrieved_at": "2026-12-25",
     "evidence_grade": "V1",
     "verification_status": "official_primary_source_or_tender_metadata_observed",
     "confidence": "high_for_official_tender_metadata",
-    "scope_limit": "Award, supplier, delivery, scope annexures and current implementation status not verified.",
+    "scope_limit": "Portal displayed ₹0.00 is not interpreted as estimated project value or award. Bid opening schedule is not proof of award.",
     "review_required": true
   },
   {
