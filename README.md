@@ -426,3 +426,13 @@ Current counts: 136 sources; 160 evidence claims; 13 digital-system observations
 - MPPGCL project monitoring official tender ID: 2026_MPPGC_838981_1.
 - MPPMCL official website publishes nine application links; app-by-app owner, contract and integrations are pending.
 - Machine-readable app inventory: `data/mppmcl_application_owner_inventory.json`. All nine records are research observations only; no login or private data access.
+
+
+## Public dashboard MVP v1
+The current static dashboard is a read-only, Hindi-first public research interface. It reads the repository's JSON datasets directly and presents the available institutional directory candidates, public system observations, process research, opportunity hypotheses, tender candidates and evidence. It does not claim complete statewide coverage, confirmed operational gaps, live tender monitoring, AI-backed analysis or Government endorsement.
+
+- Public deployment is intended through the Vercel Hobby plan linked to this repository.
+- Data refresh is currently Git commit/manual research driven. No source monitor is enabled.
+- Confirmed opportunity registry remains distinct from discovery hypotheses.
+- Dashboard counts preserve source taxonomy boundaries; they are not added into an invented total.
+- This dashboard is the primary user-facing deliverable. Research expansion should continue in parallel only where it fills a visible coverage or verification gap.
