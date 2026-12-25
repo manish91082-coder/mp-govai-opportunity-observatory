@@ -1,3 +1,10 @@
+## 4.39 — 25 December 2026
+- Corrected two strict regression assertions after the Energy ecosystem data expansion: expected public system inventory and process baseline counts.
+- Run #493 failed on stale test expectations; Run #494 SUCCESS with 226 tests passed. Dataset validation and JavaScript syntax passed.
+- Accepted test commit: `793ebcfd82ba41bc73876b1111a20447e4a925b0`.
+- Final counts: entities 86; systems 22; Energy process records 6; sources 179; claims 205; system relationships 10; responsibility observations 7; tenders 11.
+
+
 ## 4.38 — 25 December 2026
 - Expanded Energy sector research to MPPGCL, MPPTCL, MPPMCL and MP SLDC in addition to three DISCOMs.
 - Added public evidence for MPPGCL Project e-Genco (Oct 2024 status), MPPTCL SAP ECC to S/4HANA with RISE migration procurement, MPPTCL SCADA office staffing tender, MPPGCL Sarni 400kV SCADA upgrade tender, MPPMCL employee application catalogue and SLDC 2024 Operating Procedure / MPERC Grid Code.
