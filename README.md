@@ -445,3 +445,7 @@ The current static dashboard is a read-only, Hindi-first public research interfa
 - Production custom project domain is public: password protection is off and Vercel SSO protection is limited to Preview deployments. Preview URLs remain protected.
 - Static read-only frontend; public JSON datasets only. No AI backend, no government integration, no automated source monitoring or citizen/employee transactions.
 - Public deployment is independent research, not an official MP Government portal or endorsement.
+
+
+## Online resource inventory in the public dashboard
+The canonical online resource catalogue is `data/sources.json`. At the 25 Dec 2026 dashboard-first checkpoint it contains 182 registered resource records spanning official directories, government portals, Gazette/legal sources, department and institution sites, digital system/app catalogues, manuals, regulatory/audit material and tender notices. All 182 remain manual-review-only; 0 are enabled and 0 have approved automated-access terms. The Evidence Centre now exposes a searchable public resource directory, category summaries and direct publisher links. Search supports resource title, publisher, URL, host, scope, source ID and source type. The UI displays up to 50 matches at a time. This is an inventory, not proof that every URL is currently live or that unattended collection is permitted.
