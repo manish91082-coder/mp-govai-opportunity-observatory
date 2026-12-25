@@ -1,3 +1,8 @@
+## 4.54 — 25 December 2026
+- Added P1 institutional verification queue for 67 IGOD-listed candidates.
+- Registered 56 IGOD-listed official website URLs in the manual-review-only source inventory; total sources now 238.
+- Extended source relationship ledger with 56 exact IGOD membership links and exposed P1 queue in Government Entities dashboard.
+
 ## 4.53 — 25 December 2026
 - Added P1/P2/P3 research triage to all 136 IGOD membership crosswalk records.
 - Exposed the 67-record P1 institutional identity review queue in the dashboard.
