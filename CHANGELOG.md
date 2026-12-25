@@ -1,3 +1,8 @@
+## 4.50 — 25 December 2026
+- Added deterministic source-to-entity/system/tender/evidence crosswalk for all 182 registered resources.
+- Added Evidence Centre related-entity/system/tender search and relationship summaries.
+- No fuzzy name inference or automated source access was introduced.
+
 ## 4.49 — 25 December 2026
 - Fixed source-directory event listener syntax found by CI; reran validation successfully.
 - GitHub Actions Run #548 passed: 230 tests and JavaScript syntax checks.
