@@ -592,3 +592,11 @@ If no measurable contribution exists, do not add the work.
 - CI #729 SUCCESS: evidence-audit freshness, dataset validation, JavaScript syntax and 250 Python tests passed (five new help tests).
 - No data, verification, source monitoring, opportunity or procurement status was changed.
 - Phase 2 remains IN PROGRESS pending deployed smoke verification, actual browser interaction/accessibility and full regression.
+
+### Phase 2 execution checkpoint 7 — production API smoke and documentation reconciliation (26 December 2026)
+- Revalidated canonical production alias and commit-specific deployment: /api/health, /api/entities and /api/tenders return HTTP 200.
+- Neon health response reports connected; current counts: 86 institutions, 16 relationships, 251 sources, 216 evidence claims, 31 systems, 15 process observations, 12 tenders, 5 opportunity hypotheses and 0 enabled source monitors. AI provider remains unconfigured.
+- README's 25 Dec static-only corrective-audit paragraph was marked historical/superseded in part and replaced with current API-backed reality and limitations.
+- Existing open browser tab was last opened 25 Dec and contains an older 75-dataset static snapshot; it is stale-tab evidence only. The available browser connector is read-only, so live click/reload/accessibility tests are not claimed.
+- Recent Vercel runtime query returned no error/fatal entries; this is a bounded log check only.
+- Phase 2 remains IN PROGRESS pending fresh-browser interaction/accessibility/responsive acceptance.

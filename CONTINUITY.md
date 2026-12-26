@@ -2699,3 +2699,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - CI #729 SUCCESS: evidence audit snapshot, dataset validation, JavaScript syntax and 250 Python tests passed.
 - No research records, evidence grades, tender lifecycle, source access states, opportunity statuses or owner-validation states were modified.
 - Phase 2 remains IN PROGRESS pending deployed smoke verification, real browser interaction/accessibility tests and full workspace regression.
+
+### Phase 2 execution checkpoint 7 — production route and continuity reconciliation (26 December 2026)
+- Rechecked current main HEAD and the canonical Vercel production alias after checkpoint 6.
+- Canonical public alias https://mp-govai-opportunity-observatory.vercel.app/ and the commit-specific production deployment both returned HTTP 200 for /api/health; Neon reported connected.
+- Live health counts: institutions 86, relationships 16, sources 251, evidence claims 216, systems 31, process observations 15, tenders 12, opportunity hypotheses 5, enabled sources 0. AI reports provider_not_configured.
+- Live /api/entities and /api/tenders routes returned HTTP 200 with records. This verifies route reachability and response shape, not all-record correctness or user-visible interaction.
+- Updated README to mark the 25 Dec static-only corrective audit as historical/superseded in part and to record current live API facts and remaining AI/source-monitoring limitations.
+- Inspected the already-open browser tab: it was opened on 25 Dec and still displayed the older static 75-dataset snapshot. This is a stale existing tab, not evidence that the current alias serves that older build. The available browser connection here is read-only and cannot click/reload.
+- Vercel runtime log query for the recent production window returned no error/fatal records. This is not a full runtime observability certification.
+- Phase 2 remains IN PROGRESS. Next gate: real browser navigation/search/filter/sort/detail/language/keyboard/responsive tests against a fresh page; do not infer completion from HTTP 200 or static asset inspection.

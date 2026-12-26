@@ -27,7 +27,7 @@ Canonical detailed specifications:
 - [Procurement Data Access Request Template](docs/PROCUREMENT_DATA_ACCESS_REQUEST_TEMPLATE.md)
 - [Manual Tender Candidate Intake](docs/TENDER_CANDIDATE_INTAKE.md)
 
-Corrective audit (25 Dec 2026): the deployed website is a static HTML/CSS/JavaScript prototype that fetches 76 JSON files from the static site. It has no connected database, backend/API, LLM, RAG, AI assistant or agent runtime. Mini-DPR is deterministic template composition; voice is browser SpeechSynthesis. The user reports a live data-visibility failure; it is not yet reproduced/fixed. See `docs/ORIGINAL_OBJECTIVE_VS_IMPLEMENTATION_AUDIT_2026-12-25.md`.
+Implementation status correction (26 Dec 2026): the earlier 25 Dec corrective audit is historical and superseded in part. The current production deployment has a live Neon-backed health API and live entity/tender read APIs; health currently reports 86 institutions, 16 relationships, 251 sources, 216 evidence claims, 31 systems, 15 process observations, 12 tender candidates, 5 opportunity hypotheses and 0 enabled source monitors. The AI provider remains provider_not_configured; no live model inference is available. The dashboard is not feature-complete or statewide-data-complete. See the current continuity ledger and Master Execution & Completion Plan for accepted checkpoints and open gates.
 
 ## Public MVP scope
 Research internal government operations and employee-support opportunities using public or expressly approved non-sensitive evidence. No employee PII, confidential government data, credentials, private contracts, production government integrations, official approvals, signatures, payments or tender submissions. Citizen-facing services are excluded from this phase.
