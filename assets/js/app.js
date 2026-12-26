@@ -1,7 +1,7 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const API_BASE = "";
-  const state = { p1Category: "all", p1Sort: "name_asc", igodCategory: "all", igodSort: "name_asc", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
+  const state = { p1Category: "all", p1Sort: "name_asc", igodCategory: "all", igodSort: "name_asc", igodQueuePriority: "all", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", assistant: "AI Research Assistant", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -393,6 +393,20 @@
       const entityStatus = link?.canonical_entity_id ? "Exact name candidate" : link?.entity_match_status === "ambiguous_exact_name_match" ? "Manual resolution" : "Unreconciled";
       return `<tr><td>${esc(x.directory_category)}</td><td>${esc(x.display_name)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Website</a>` : "Not listed"}</td><td><div>${esc(entityText)}</div><div class="muted">${esc(entityStatus)}</div></td><td>${esc(x.parent_relationship_status)}<div class="muted">${relationshipCountByMembership.get(x.membership_id)||0} linked IGOD child observations · not legal parentage</div></td></tr>`;
     }).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
+    const identityQueue = data().igod_identity_research_queue || {};
+    const identityRecords = identityQueue.records || [];
+    const identitySummary = identityQueue.summary || {};
+    const priorityRank = {P1:1,P2:2,P3:3};
+    const identityRows = identityRecords.filter(x => (state.igodQueuePriority === "all" || x.priority === state.igodQueuePriority) && `${x.display_name} ${x.directory_category} ${x.membership_id} ${x.exact_entity_match_status}`.toLowerCase().includes(q)).sort((a,b) => priorityRank[a.priority]-priorityRank[b.priority] || String(a.display_name).localeCompare(String(b.display_name),"en",{sensitivity:"base"}));
+    $("#igod-identity-queue-summary").innerHTML = [
+      metric("All IGOD identity reviews", identitySummary.total_memberships || identityRecords.length, "Complete 136-membership review coverage"),
+      metric("P1 · highest priority", identitySummary.priority_counts?.P1 || 0, "Administrative units and major institutions"),
+      metric("P2 · second priority", identitySummary.priority_counts?.P2 || 0, "Academies, institutions and related records"),
+      metric("P3 · third priority", identitySummary.priority_counts?.P3 || 0, "Remaining directory labels"),
+      metric("Official websites listed", identitySummary.official_websites_listed || 0, "Listing is not a live-site or identity verification"),
+      metric("Legal parentage verified", identitySummary.legal_parentage_verified || 0, "No parentage is inferred from directory placement")
+    ].join("");
+    $("#igod-identity-queue-table").innerHTML = identityRows.length ? identityRows.map(x => `<tr><td><strong>${esc(x.priority)}</strong><div class="muted">${esc(x.priority_rationale)}</div></td><td><strong>${esc(x.display_name)}</strong><div class="muted">${esc(x.membership_id)}</div></td><td>${esc(x.directory_category)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Listed website ↗</a>` : "Not listed"}</td><td>${esc(x.exact_entity_match_status)}<div class="muted">${esc(x.canonical_entity_id || "No canonical link")}</div></td><td>${esc(x.relationship_reconciliation_count)} observations</td><td>${esc(x.verification_status)}</td></tr>`).join("") : `<tr><td colspan="7" class="empty">${t("noRecords")}</td></tr>`;
     const coverageData = data().entity_coverage || {};
     const coverageRows = coverageData.records || [];
     const coverageSummary = coverageData.summary || {};
@@ -1573,6 +1587,7 @@
   $("#p1-institution-sort")?.addEventListener("change", e => { state.p1Sort=e.target.value; renderEntities(); });
   $("#igod-membership-category")?.addEventListener("change", e => { state.igodCategory=e.target.value; renderEntities(); });
   $("#igod-membership-sort")?.addEventListener("change", e => { state.igodSort=e.target.value; renderEntities(); });
+  $("#igod-identity-priority")?.addEventListener("change", e => { state.igodQueuePriority=e.target.value; renderEntities(); });
   $("#live-tender-search")?.addEventListener("input", () => { state.tenderOffset=0; loadLiveTenders(); });
   $("#live-tender-status")?.addEventListener("change", () => { state.tenderOffset=0; loadLiveTenders(); });
   $("#live-tender-sort")?.addEventListener("change", () => { state.tenderOffset=0; loadLiveTenders(); });

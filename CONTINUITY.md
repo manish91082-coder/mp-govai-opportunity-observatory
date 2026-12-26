@@ -2806,3 +2806,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - CI #745 SUCCESS on commit f8e22163010566f3709e738d35cdf018430907ae. The eight new IGOD explorer regression tests and existing suite passed.
 - Vercel production is NOT yet updated to this final commit. Latest observed READY deployment is d7ed871c238d6ae33dc473ff2783669f9028c1e4, not f8e2216. Direct deployment creation returned HTTP 402 payment_required: free-plan API deployment daily resource limit exceeded; retry-after 86400 seconds. No billing/plan setting was changed. Treat production runtime acceptance as BLOCKED until Vercel permits a deployment; do not claim the new explorer controls are live on production yet.
 - Branch main source is newer than current production. Next action on resume: verify the deployment limit window has cleared, deploy the exact main SHA, then verify the live page, data.js, app.js and all nine filters in the deployed runtime.
+
+### Phase 1 execution checkpoint 15 — statewide IGOD identity research queue (26 December 2026)
+- Built a deterministic statewide identity research queue covering all 136 raw IGOD memberships, not only the 67 P1 memberships in the earlier focused queue.
+- Priority partition: P1 67, P2 54, P3 15. These are sequencing priorities only, not legal-form, ownership, reporting or institutional-status classifications.
+- Queue carries the exact-name crosswalk, canonical candidate IDs where already recorded, 75 linked child-directory relationship observations, source-page and listed website URLs, evidence claim references, verification requirements and next action.
+- Two unique exact-name candidates remain human-review candidates; 134 memberships have no exact entity-name match. No automatic entity creation, fuzzy match, legal parentage, legal form, ownership or current operational-status inference.
+- 114 memberships have an IGOD-listed official website URL. This is a directory listing observation only; it does not assert that a site is currently reachable or that the listed organisation is a separate legal entity.
+- Added the dashboard queue view with P1/P2/P3 filter, summary metrics and record-level evidence/status display.
+- Added eight regression tests: 136/136 coverage and uniqueness, priority partition, exact candidate preservation, legal evidence safeguards, relationship reconciliation count, dataset loading/rendering, priority filter wiring and category options.
+- CI and deployment acceptance pending.

@@ -684,3 +684,12 @@ If no measurable contribution exists, do not add the work.
 - CI #745 passed on main commit f8e22163010566f3709e738d35cdf018430907ae. Eight new IGOD explorer regression tests plus the existing suite passed.
 - Production deployment is BLOCKED: latest READY deployment is d7ed871c238d6ae33dc473ff2783669f9028c1e4, not the final branch SHA. Vercel deployment creation returned HTTP 402 because the free-plan API deployment daily resource limit was exceeded (retry-after 86400 seconds). No plan/billing settings were changed. Do not label this feature production-live.
 - Resume: after the quota window clears, deploy exact main SHA and verify live index.html, app.js, data.js, and nine category filters.
+
+### Phase 1 execution checkpoint 15 — statewide IGOD identity research queue
+- Complete 136-row statewide identity research queue created from raw memberships, exact-name crosswalk, P1 queue and child-directory reconciliation.
+- Priority partition: P1 67 / P2 54 / P3 15. This is a research sequence, not a legal classification.
+- Two exact-name candidate links retained for human review; 134 memberships remain without exact entity-name match. 75 memberships have linked child-directory observations.
+- 114 listed websites are carried as directory evidence only; reachability, identity and legal status are not asserted.
+- Dashboard now has a filterable all-priority queue with evidence, identity-match status, relationship observation count and verification status.
+- Eight regression tests cover completeness, uniqueness, priority totals, exact candidate handling, legal-inference safeguards, relationship counts and UI wiring.
+- CI/deployment acceptance pending.
