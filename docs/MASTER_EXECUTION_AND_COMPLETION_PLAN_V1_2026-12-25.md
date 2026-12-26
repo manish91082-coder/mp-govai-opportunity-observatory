@@ -739,3 +739,11 @@ If no measurable contribution exists, do not add the work.
 - Corrected CMMS pre-RFP consultation date to 26-Jun-2023 (prior 2019 metadata label was erroneous).
 - Added state eProcurement tender MPPCB/RTWQMS/2025-2026, ID 2025_MPPCB_416045_1, published 11-Apr-2025, bid close 27-May-2025, indexed latest corrigendum cancellation. No active status claimed; cancellation order/reason, retender and award unknown.
 - Dashboard now displays office-count observations and tender identity/status fields. Added regression tests. CI/deployment acceptance pending.
+
+#### Checkpoint 18 — MPPCB evidence reconciliation and deployment gate
+- Added Nov-2025 official ESC instructions for CAAQMS-to-CPCB connectivity (13 named RO addressees) and >100 KLD real-time monitoring rollout (15 RO jurisdictions); completion remains unknown.
+- Added RTWQMS state tender MPPCB/RTWQMS/2025-2026, ID 2025_MPPCB_416045_1, published 11-Apr-2025, bid close 27-May-2025, latest indexed corrigendum cancellation. Not active.
+- Corrected CMMS pre-RFP consultation date to 26-Jun-2023.
+- Kept official website office count, 2023 pre-RFP count and two 2025 operational addressee lists distinct; sanctioned roster unresolved.
+- CI test assertion corrections: #753/#754 failed on stale expectations; #755 and #756 passed after tests were aligned with 11 evidence records and separate historic/cancelled procurement types. #756 passed all 304 tests.
+- Vercel build for commit 0a0a5c0 is READY and smoke tests passed, but its data snapshot is prior to final 8fc456 data correction. Latest Vercel deploy attempt blocked by 402 daily API deployment quota; do not claim final 11-record data is live. Retry after quota reset and verify.
