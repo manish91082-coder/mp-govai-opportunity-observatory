@@ -2591,3 +2591,17 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - **Exact next restart point: Phase 1 — Production deployment and data integrity gate.** First verify the existing Vercel project/alias/deployed SHA and production APIs; reconcile database and JSON counts (including 246 vs 251 source discrepancy); verify AI provider state without exposing secrets; then browser-test.
 - Current repository HEAD at plan creation was `0caaef8f237e9dbeb02def475e2d37b5d42353f3`. This commit records the plan only; no new application feature or production deployment is claimed.
 - Do not start broad feature expansion until the production/data truth gate is completed, except independent non-invasive UX inventory or source-policy preparation.
+
+
+---
+
+## Execution checkpoint 1 — 26 December 2026
+
+- Master plan checkpoint 1 recorded in `docs/MASTER_EXECUTION_AND_COMPLETION_PLAN_V1_2026-12-25.md`.
+- Verified Vercel production project and alias; latest deployed app commit is `0caaef8f237e9dbeb02def475e2d37b5d42353f3`. Later main commits through plan-link commit were docs-only, so no application code is missing from production due to those commits.
+- Production API smoke tests passed: `/api/health` HTTP 200 (Neon connected), `/api/entities?limit=2` HTTP 200, `/api/tenders?limit=2` HTTP 200; homepage HTTP 200.
+- Neon SQL verified 15 govai tables, migrations 001/002, counts 86 institutions, 16 relationships, 251 sources, 216 claims, 31 systems, 15 processes, 12 tenders, 5 opportunity hypotheses; 0 enabled sources; all 251 manual_review_only; 0 ingestion_runs; 0 ai_runs.
+- Earlier 246 source count was a prior seed snapshot; current database and health endpoint agree on 251. Exact GitHub JSON delta still requires reconciliation.
+- AI production health remains `provider_not_configured`; no real model inference. Phase 1 remains PARTIAL.
+- Next parallel-safe work: Phase 2 UI acceptance/fixes independent of AI key; continue bounded registry/system/process/tender research; do not enable unattended collection until per-source access gates pass.
+- Current code commit deployed: `0caaef8f237e9dbeb02def475e2d37b5d42353f3`; current docs-only main head before this checkpoint update: `f702347163993dd80d0892635f6f63f809311abd`.
