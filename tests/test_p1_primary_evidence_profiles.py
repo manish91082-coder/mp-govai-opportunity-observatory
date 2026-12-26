@@ -5,6 +5,7 @@ APP=(ROOT/"assets/js/app.js").read_text(encoding="utf-8")
 HTML=(ROOT/"index.html").read_text(encoding="utf-8")
 DATAJS=(ROOT/"assets/js/data.js").read_text(encoding="utf-8")
 D=json.loads((ROOT/"data/p1_primary_evidence_profiles.json").read_text(encoding="utf-8"))
+TENDER_DATA=json.loads((ROOT/"data/tenders.json").read_text(encoding="utf-8"))
 P=D["profiles"][0]
 class P1PrimaryEvidenceProfileTests(unittest.TestCase):
  def test_dtcp_profile_is_linked_to_igod_membership(self):
@@ -87,7 +88,7 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertIn("award",t["status"])
   self.assertIn("not_verified",t["status"])
  def test_doppfi_profile_count_updated(self):
-  self.assertEqual(D["count"],5)
+  self.assertEqual(D["count"],6)
   self.assertIn("P1-DOPPFI-001",json.dumps(D))
  
 
@@ -149,3 +150,25 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertFalse(x["owner_validated"])
  
 if __name__=="__main__":unittest.main()
+
+
+ def test_dmli_profile_identity_and_unverified_parentage(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DMLI-001")
+  self.assertEqual(x["institution"]["membership_id"],"IGOD-MP-DIRECTORATES-003")
+  self.assertEqual(x["institution"]["canonical_entity_id"],"MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE")
+  self.assertFalse(x["legal_parentage_verified"])
+  self.assertFalse(x["official_instrument_verified"])
+ def test_medleapr_is_not_attributed_to_dmli(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DMLI-001")
+  s=next(y for y in x["existing_systems"] if y["system_name"].startswith("MedLEaPR"))
+  self.assertIn("Directorate of Health Services",s["system_owner"])
+  self.assertIn("do not attribute",s["system_relationship"])
+ def test_dmli_workflow_hypotheses_are_unvalidated(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DMLI-001")
+  self.assertGreaterEqual(len(x["automation_hypotheses"]),4)
+  self.assertTrue(all(y["status"]=="research_hypothesis_not_owner_validated" for y in x["automation_hypotheses"]))
+ def test_dmli_tender_records_are_pending_and_non_technology(self):
+  rows=[x for x in TENDER_DATA if x.get("issuing_entity_id")=="MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"]
+  self.assertEqual(len(rows),5)
+  self.assertTrue(all(x["verification_status"]=="pending" for x in rows))
+  self.assertTrue(all(x["technology_relevance_candidate"]=="non_technology_goods_candidate" for x in rows))
