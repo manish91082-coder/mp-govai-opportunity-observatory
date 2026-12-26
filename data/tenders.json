@@ -997,8 +997,8 @@
     "original_deadline": "2026-12-01",
     "revised_deadline": null,
     "bid_opening_date": null,
-    "current_status": "secondary_index_only_pending_official_check",
-    "status_checked_at": "2026-12-26T00:00:00Z",
+    "current_status": "unknown",
+    "status_checked_at": null,
     "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
@@ -1022,7 +1022,7 @@
       "review_status": "needs_official_portal_recheck",
       "reviewed_at": "2026-12-26T00:00:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance. Secondary index discovery only; validator status remains unknown until official GeM verification."
     }
   },
   {
@@ -1049,8 +1049,8 @@
     "original_deadline": "2027-01-08",
     "revised_deadline": null,
     "bid_opening_date": null,
-    "current_status": "secondary_index_only_pending_official_check",
-    "status_checked_at": "2026-12-26T00:00:00Z",
+    "current_status": "unknown",
+    "status_checked_at": null,
     "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
@@ -1074,7 +1074,7 @@
       "review_status": "needs_official_portal_recheck",
       "reviewed_at": "2026-12-26T00:00:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance. Secondary index discovery only; validator status remains unknown until official GeM verification."
     }
   },
   {
@@ -1101,8 +1101,8 @@
     "original_deadline": "2027-01-08",
     "revised_deadline": null,
     "bid_opening_date": null,
-    "current_status": "secondary_index_only_pending_official_check",
-    "status_checked_at": "2026-12-26T00:00:00Z",
+    "current_status": "unknown",
+    "status_checked_at": null,
     "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
@@ -1126,7 +1126,7 @@
       "review_status": "needs_official_portal_recheck",
       "reviewed_at": "2026-12-26T00:00:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance. Secondary index discovery only; validator status remains unknown until official GeM verification."
     }
   },
   {
@@ -1153,8 +1153,8 @@
     "original_deadline": "2027-01-08",
     "revised_deadline": null,
     "bid_opening_date": null,
-    "current_status": "secondary_index_only_pending_official_check",
-    "status_checked_at": "2026-12-26T00:00:00Z",
+    "current_status": "unknown",
+    "status_checked_at": null,
     "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
@@ -1178,7 +1178,7 @@
       "review_status": "needs_official_portal_recheck",
       "reviewed_at": "2026-12-26T00:00:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance. Secondary index discovery only; validator status remains unknown until official GeM verification."
     }
   },
   {
@@ -1205,8 +1205,8 @@
     "original_deadline": "2027-01-08",
     "revised_deadline": null,
     "bid_opening_date": null,
-    "current_status": "secondary_index_only_pending_official_check",
-    "status_checked_at": "2026-12-26T00:00:00Z",
+    "current_status": "unknown",
+    "status_checked_at": null,
     "estimated_value": null,
     "emd_amount": null,
     "tender_fee": null,
@@ -1230,7 +1230,7 @@
       "review_status": "needs_official_portal_recheck",
       "reviewed_at": "2026-12-26T00:00:00Z",
       "reviewer_role": "research_agent",
-      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance. Secondary index discovery only; validator status remains unknown until official GeM verification."
     }
   }
 ]
