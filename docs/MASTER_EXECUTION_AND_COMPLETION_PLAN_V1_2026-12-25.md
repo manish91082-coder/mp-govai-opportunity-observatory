@@ -607,3 +607,10 @@ If no measurable contribution exists, do not add the work.
 - This is API-level smoke only. It does not certify browser controls, configurable sort, complete result traversal, responsive/accessibility behaviour or data completeness.
 - Source inspection found tender table rows still expose external official-portal links. This is a known product mismatch with the one-stop in-platform experience. A future correction must preserve provenance but avoid routine navigation away; actual tender documents are not yet comprehensively archived/viewable in-platform.
 - Phase 2 remains IN PROGRESS. Next: internal tender detail/evidence presentation, explicit archived-document availability state, then fresh-browser interaction acceptance.
+
+### Phase 2 execution checkpoint 9 — internal tender detail/provenance presentation (26 December 2026)
+- Removed external portal navigation from live tender table rows; the row now directs users to the Observatory's internal record details.
+- Preserved official source URL as non-clickable provenance metadata in tender detail, retained linked evidence/source/lifecycle observations, and added an explicit archived-document availability field with a conservative not-archived default.
+- Added five regression tests for no external tender-row navigation, provenance retention, archive-state disclosure, evidence/source/lifecycle linkage and DB-backed table loading.
+- This does not implement a tender document archive, PDF viewer, attachment/corrigendum ingestion or full-text search. Those remain future requirements and are not represented as complete.
+- Phase 2 remains IN PROGRESS pending CI/deployment and fresh-browser interaction/accessibility acceptance.
