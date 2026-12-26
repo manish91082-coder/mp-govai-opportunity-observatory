@@ -265,26 +265,36 @@
       "official_website_url": null,
       "source_page_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "source_evidence_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
-      "exact_entity_match_status": "no_exact_name_match",
-      "exact_entity_candidate_ids": [],
-      "canonical_entity_id": null,
+      "exact_entity_match_status": "unique_exact_name_candidate_from_official_public_sources",
+      "exact_entity_candidate_ids": [
+        "MP-DIR-SMALL-SAVINGS-LOTTERIES"
+      ],
+      "canonical_entity_id": "MP-DIR-SMALL-SAVINGS-LOTTERIES",
       "relationship_reconciliation_ids": [
         "IGOD-MATCH-IGOD-REL-4512-DIRECTORATES-003"
       ],
       "relationship_reconciliation_count": 1,
-      "legal_form_status": "not_determined_from_directory_category",
-      "parent_relationship_status": "unresolved",
+      "legal_form_status": "not_determined_from_original_establishment_instrument",
+      "parent_relationship_status": "MPHC_2019_roster_and_IGOD_2026_place_under_Finance_but_DoPPFI_2024_self_description_omits_it_and_India_Post_2022_MP_contact_is_DIF; current formal parentage unresolved",
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_official_public_sources",
       "evidence_claim_ids": [
-        "CLM-IGOD-MP-DIRECTORATES-15-20261223"
+        "CLM-IGOD-MP-DIRECTORATES-15-20261223",
+        "CLM-SW-MPHC-FINANCE-ROSTER-2019",
+        "CLM-SW-DOP-SB-ORDER-06-2022-ASLAAS-ROLE",
+        "CLM-SW-DOP-SB-ORDER-06-2022-MP-DIF-CONTACT",
+        "CLM-SW-DEA-CENTRAL-SCHEMES-2025-26"
       ],
       "official_website_source_id": null,
-      "alternate_official_source_urls": [],
-      "next_action": "locate official website or Government source; then verify establishment and parentage",
+      "alternate_official_source_urls": [
+        "https://www.mphc.gov.in/PDF/department_State_updated.pdf",
+        "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=6542",
+        "https://dea.gov.in/files/annual_reports_documents/FINAL%20ANNUAL%20REPORT%20ENGLISH%20with%20cover%20%282%29.pdf"
+      ],
+      "next_action": "obtain current Finance/GAD order and organogram resolving DSSF versus DIF; confirm current district small savings office/MPKBY card workflow; verify lottery legal and operational status",
       "verification_requirements": [
         "official establishment Act / Gazette / Government order",
         "current administrative parent and reporting order",
@@ -293,7 +303,7 @@
         "current official website and operating status",
         "existing digital systems and technology procurement footprint"
       ],
-      "notes": "IGOD directory listing is not legal identity evidence. Directory category is a research priority only, not legal form. No automatic entity creation, parentage, ownership or operational-status inference."
+      "notes": "IGOD directory listing is not legal identity evidence. Directory category is a research priority only, not legal form. No automatic entity creation, parentage, ownership or operational-status inference. Exact-name candidate corroborated by MPHC 2019 roster and 2022 Department of Posts SOP. The MP-specific SOP contact is Directorate of Institutional Finance, while generic roles refer to Directorate of Small Savings/DSSOs. This discrepancy is intentionally unresolved; no merger or equivalence inferred."
     },
     {
       "queue_id": "IGOD-ID-IGOD-MP-DIRECTORATES-007",
