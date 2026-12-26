@@ -131,26 +131,28 @@
       "official_website_url": null,
       "source_page_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "source_evidence_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
-      "exact_entity_match_status": "no_exact_name_match",
-      "exact_entity_candidate_ids": [],
-      "canonical_entity_id": null,
+      "exact_entity_match_status": "unique_exact_name_candidate_added_from_official_public_sources",
+      "exact_entity_candidate_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "canonical_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
       "relationship_reconciliation_ids": [
         "IGOD-MATCH-IGOD-REL-10049-DIRECTORATES-001"
       ],
       "relationship_reconciliation_count": 1,
       "legal_form_status": "not_determined_from_directory_category",
-      "parent_relationship_status": "unresolved",
+      "parent_relationship_status": "CAG_AMG_IV_lists_Director_among_Home_Department_directorates; formal_reporting_order_pending",
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_official_public_sources",
       "evidence_claim_ids": [
         "CLM-IGOD-MP-DIRECTORATES-15-20261223"
       ],
       "official_website_source_id": null,
       "alternate_official_source_urls": [],
-      "next_action": "locate official website or Government source; then verify establishment and parentage",
+      "next_action": "retrieve original establishment and Home Department reporting instruments; map Institute-owned systems separately from DHS-owned MedLEaPR/MedSakshya",
       "verification_requirements": [
         "official establishment Act / Gazette / Government order",
         "current administrative parent and reporting order",
