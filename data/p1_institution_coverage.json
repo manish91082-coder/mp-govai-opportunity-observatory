@@ -5,13 +5,13 @@
   "summary": {
     "p1_membership_count": 67,
     "with_igod_listed_official_website": 56,
-    "with_exact_entity_candidate": 4,
+    "with_exact_entity_candidate": 5,
     "with_exact_entity_linked_systems": 5,
     "with_exact_entity_linked_tenders": 7,
-    "with_exact_entity_linked_workflow_hypotheses": 2,
+    "with_exact_entity_linked_workflow_hypotheses": 3,
     "systems_linked_total": 16,
     "tenders_linked_total": 15,
-    "workflow_hypotheses_linked_total": 11,
+    "workflow_hypotheses_linked_total": 13,
     "legal_parentage_verified": 0,
     "by_category": {
       "Directorates / Commissionerates": 15,
@@ -154,19 +154,24 @@
       "membership_id": "IGOD-MP-DIRECTORATES-006",
       "display_name": "Directorate of Small Savings and State Lotteries, Madhya Pradesh",
       "directory_category": "Directorates / Commissionerates",
-      "candidate_entity_ids": [],
-      "matched_entity_count": 0,
+      "candidate_entity_ids": [
+        "MP-DIR-SMALL-SAVINGS-LOTTERIES"
+      ],
+      "matched_entity_count": 1,
       "official_website_url": null,
       "official_website_source_id": null,
       "directory_evidence_source_id": "SRC-IGOD-MP-DIRECTORATES",
-      "exact_identity_match_status": "no_exact_name_match",
+      "exact_identity_match_status": "unique_exact_name_candidate_from_official_public_sources",
       "legal_parentage_verified": false,
       "system_observation_ids": [],
       "tender_ids": [],
-      "workflow_hypothesis_ids": [],
-      "source_relationship_record_count": 1,
-      "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "workflow_hypothesis_ids": [
+        "HYP-SW-ASLAAS-INDENT-STOCK",
+        "HYP-SW-DISTRICT-AGENT-OPS"
+      ],
+      "source_relationship_record_count": 4,
+      "technology_coverage_status": "No institution-specific digital system or technology tender verified; official 2022 ASLAAS-5 inter-governmental process documented; DIF/DSSF functional boundary unresolved.",
+      "next_action": "obtain current Finance/GAD order resolving DSSF and DIF; verify current MPKBY workflow, district offices, digital systems and tender issuer identity"
     },
     {
       "membership_id": "IGOD-MP-DIRECTORATES-007",
