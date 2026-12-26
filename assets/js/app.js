@@ -1019,6 +1019,7 @@
     renderDataHealth();
     renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence(); renderDprStudio();
     initEnhancedTables();
+    renderWorkspaceHelp();
     $("#studio-note").textContent = t("proposalNote");
     $("#nav-label-overview").textContent = t("overview");
     $("#nav-label-assistant").textContent = t("assistant");
@@ -1032,6 +1033,84 @@
   }
 
 
+
+  // Contextual bilingual help: explain evidence maturity and safe interpretation in each workspace.
+  const workspaceHelp = {
+    overview: {
+      hi: ["यह डैशबोर्ड research snapshot, live database metrics और operational status को अलग-अलग दिखाता है।",
+        "किसी registry का observed count statewide legal total या पूर्ण coverage नहीं है।",
+        "Verified, candidate, hypothesis और pending validation को अलग पढ़ें; खाली सूची का अर्थ शून्य सरकारी गतिविधि नहीं है।"],
+      en: ["This dashboard separates research snapshots, live database metrics and operational status.",
+        "An observed registry count is not a statewide legal total or proof of complete coverage.",
+        "Read verified, candidate, hypothesis and pending-validation states separately; an empty list does not mean zero government activity."]
+    },
+    entities: {
+      hi: ["संस्था का नाम या directory entry अपने-आप कानूनी अस्तित्व, parentage या वर्तमान status प्रमाणित नहीं करता।",
+        "GAD Schedule, IGOD और e-Service अलग taxonomies हैं; उनके counts को जोड़ें नहीं।",
+        "Unresolved identity और parent links को owner/primary-source evidence मिलने तक unresolved ही रखें।"],
+      en: ["A name or directory entry does not by itself prove legal existence, parentage or current status.",
+        "GAD Schedule, IGOD and e-Service are different taxonomies; do not add their counts together.",
+        "Keep unresolved identity and parent links unresolved until supported by primary-source or owner evidence."]
+    },
+    tenders: {
+      hi: ["यह technology और technology-bearing procurement का research view है, सभी सरकारी tenders की guaranteed complete feed नहीं।",
+        "Candidate, published, corrigendum, award और implementation अलग lifecycle states हैं; official portal पर current status पुनः जाँचें।",
+        "कोई record bid invitation, eligibility, award या unsolicited proposal की अनुमति अपने-आप नहीं देता।"],
+      en: ["This is a research view of technology and technology-bearing procurement, not a guaranteed complete feed of every government tender.",
+        "Candidate, published, corrigendum, award and implementation are different lifecycle states; recheck current status on the official portal.",
+        "A record does not itself establish bid invitation, eligibility, award or permission for an unsolicited proposal."]
+    },
+    opportunities: {
+      hi: ["Hypothesis किसी संभावित समस्या का शोध-संकेत है, confirmed workflow gap या approved opportunity नहीं।",
+        "पहले वर्तमान process, existing system, rules, exceptions, owner और baseline मापें; फिर सबसे सरल सुधार विकल्प चुनें।",
+        "AI को approval, signature, dispatch, adjudication या किसी competent officer के निर्णय का विकल्प न मानें।"],
+      en: ["A hypothesis is a research lead, not a confirmed workflow gap or approved opportunity.",
+        "First establish the current process, existing systems, rules, exceptions, owner and baseline; then choose the simplest improvement.",
+        "AI is not a substitute for approval, signature, dispatch, adjudication or a competent officer's decision."]
+    },
+    evidence: {
+      hi: ["Evidence grade स्रोत/दावे की research maturity बताता है; यह अपने-आप सत्यता या कानूनी वैधता का प्रमाणपत्र नहीं।",
+        "Exact URL या ID match केवल linkage check है, source authenticity या claim correctness का निर्णय नहीं।",
+        "Review-required एक review queue flag है, false-claim verdict नहीं; duplicate URLs को merge करने से पहले human review चाहिए।"],
+      en: ["Evidence grade describes research maturity; it is not a certificate of truth or legal validity.",
+        "An exact URL or ID match is a linkage check, not a decision on source authenticity or claim correctness.",
+        "Review-required is a review-queue flag, not a false-claim verdict; duplicate URLs require human review before any merge."]
+    },
+    assistant: {
+      hi: ["Assistant की उपलब्धता production health और provider configuration पर निर्भर है; disabled या unconfigured होने पर कोई live AI inference नहीं हुआ।",
+        "उत्तर का उपयोग करने से पहले citations, source date, scope और verification status जाँचें।",
+        "Public prototype में employee PII, confidential files, credentials, case records या restricted government data न डालें।"],
+      en: ["Assistant availability depends on production health and provider configuration; disabled or unconfigured means no live AI inference occurred.",
+        "Before relying on an answer, check citations, source date, scope and verification status.",
+        "Do not enter employee PII, confidential files, credentials, case records or restricted government data into this public prototype."]
+    },
+    studio: {
+      hi: ["यह Concept Note / Mini-DPR प्रारंभिक research draft है, स्वीकृत DPR, वित्तीय sanction या सरकारी निर्णय नहीं।",
+        "Draft में assumptions, unknowns, source references, existing-system overlap और human review gates बनाए रखें।",
+        "Cost, savings, KPI baseline, procurement route और implementation ownership बिना प्रमाण के न भरें।"],
+      en: ["The Concept Note / Mini-DPR is a preliminary research draft, not an approved DPR, financial sanction or government decision.",
+        "Preserve assumptions, unknowns, source references, existing-system overlap and human-review gates in every draft.",
+        "Do not invent costs, savings, KPI baselines, procurement routes or implementation ownership."]
+    }
+  };
+  function renderWorkspaceHelp() {
+    Object.entries(workspaceHelp).forEach(([viewId, copy]) => {
+      const view = document.getElementById("view-" + viewId);
+      if (!view) return;
+      let panel = view.querySelector(":scope > [data-context-help]");
+      if (!panel) {
+        panel = document.createElement("details");
+        panel.className = "context-help";
+        panel.dataset.contextHelp = "true";
+        panel.setAttribute("aria-label", "Workspace interpretation guide");
+        view.insertBefore(panel, view.firstElementChild);
+      }
+      const lines = copy[state.lang] || copy.hi;
+      const summary = state.lang === "hi" ? "इस कार्यक्षेत्र को कैसे पढ़ें" : "How to read this workspace";
+      panel.innerHTML = "<summary>" + summary + "</summary><ul>" +
+        lines.map(line => "<li>" + esc(line) + "</li>").join("") + "</ul>";
+    });
+  }
 
   // Reusable accessible sorting and pagination for the primary evidence/data tables.
   const enhancedTableState = new WeakMap();
