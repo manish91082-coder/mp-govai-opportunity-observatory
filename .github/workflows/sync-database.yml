@@ -1,5 +1,9 @@
-name: Sync Public Research Data to Neon
+name: Sync Validated Public Research Data to Neon
 on:
+  workflow_run:
+    workflows: ["Validate Observatory"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -8,12 +12,15 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
     runs-on: ubuntu-latest
     env:
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
     steps:
-      - name: Checkout
+      - name: Checkout exact validated commit
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - name: Set up Node
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
@@ -21,10 +28,10 @@ jobs:
       - name: Require private database secret
         run: |
           if [ -z "$DATABASE_URL" ]; then
-            echo "::error::Add DATABASE_URL as a private repository Actions secret before running this workflow."
+            echo "::error::Add DATABASE_URL as a private repository Actions secret before syncing."
             exit 1
           fi
       - name: Install dependencies
         run: npm install --ignore-scripts --no-audit --no-fund
-      - name: Sync versioned public JSON datasets
+      - name: Sync validated versioned public JSON datasets
         run: npm run db:sync
