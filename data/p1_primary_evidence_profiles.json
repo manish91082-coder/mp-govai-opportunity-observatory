@@ -448,6 +448,22 @@
             "EV-MPPCB-WEBSITE-2026"
           ],
           "runtime_status": "website listing only; modules, actual use and integration not verified"
+        },
+        {
+          "system_name": "Environment Surveillance Centre (ESC) central monitoring server",
+          "system_type": "central environmental monitoring and data-surveillance hub",
+          "documented_capabilities": [
+            "CAAQMS connectivity mapping and CPCB portal transmission coordination",
+            "Real-time monitoring system connectivity for target high-effluent industries",
+            "Regional office status reporting and compliance review"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-CAAQMS-ORDER-2025",
+            "EV-MPPCB-RTM-100KLD-ORDER-2025"
+          ],
+          "runtime_status": "Official circulars document operational role and required data flows; actual feed completeness and uptime not tested",
+          "system_owner": "MPPCB Environment Surveillance Centre",
+          "system_relationship": "Existing central monitoring capability; reconcile before proposing new monitoring dashboard"
         }
       ],
       "processes": [
@@ -494,6 +510,32 @@
             "EV-MPPCB-CAG-2024"
           ],
           "status": "functions documented; lab information system implementation/current integration not verified"
+        },
+        {
+          "process": "CAAQMS connectivity reconciliation with CPCB national portal",
+          "stages": [
+            "Regional offices map CAAQMS installed at industries",
+            "Connectivity to CPCB server is checked",
+            "Regional offices submit status to ESC",
+            "ESC reviews and reports to CPCB"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-CAAQMS-ORDER-2025"
+          ],
+          "status": "Documented by official circular 04-Nov-2025; completion unknown"
+        },
+        {
+          "process": "Real-time monitoring rollout for industries generating more than 100 KLD wastewater",
+          "stages": [
+            "Identify target industries by jurisdiction",
+            "Pursue required RTM installation",
+            "Connect data to ESC central server",
+            "Regional office submits compliance report"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-RTM-100KLD-ORDER-2025"
+          ],
+          "status": "Documented by official circular 13-Nov-2025; completion unknown"
         }
       ],
       "audit_findings": [
@@ -547,6 +589,24 @@
             "EV-MPPCB-RFP-2019"
           ],
           "notes": "This is a historical pre-RFP consultation document, not a verified live tender. Do not create an active tender record from it. Use it as a technology roadmap/procurement antecedent and search official procurement records for any later award, implementation, AMC or replacement."
+        },
+        {
+          "document": "RTWQMS supply, installation, commissioning, O&M and data connectivity tender",
+          "issuer": "Madhya Pradesh Pollution Control Board",
+          "tender_reference": "MPPCB/RTWQMS/2025-2026",
+          "tender_id": "2025_MPPCB_416045_1",
+          "url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SjRHmhDZ6ntCenkqrtnb4KQ%3D%3D",
+          "published": "2025-04-11",
+          "bid_submission_end": "2025-05-27",
+          "status": "cancelled_as_listed_in_latest_corrigendum; cancellation order and subsequent retender not verified",
+          "scope": [
+            "Supply/install/commission/operate/maintain real-time water quality monitoring systems",
+            "Data connectivity"
+          ],
+          "evidence_ids": [
+            "EV-MPPCB-RTWQMS-TENDER-2025"
+          ],
+          "notes": "Verified state eProcurement record; not active. Verify cancellation order and any retender."
         }
       ],
       "automation_hypotheses": [
@@ -720,6 +780,50 @@
             "Official website lists Annual Report 2024-25 and administrative report 2025-26"
           ],
           "confidence": "high_for_listing_not_report_contents"
+        },
+        {
+          "evidence_id": "EV-MPPCB-CAAQMS-ORDER-2025",
+          "publisher": "MPPCB Environment Surveillance Centre",
+          "title": "Connectivity and Integration of CAAQMS on a single Government Portal",
+          "url": "https://erc.mp.gov.in/Documents/doc/Letters_ro/CAAQMS_Connectivity.pdf",
+          "locator": "Letter No. 182/HOPCB/ERC/2025 dated 04-Nov-2025, pages 1-2",
+          "published": "2025-11-04",
+          "source_class": "official_board_order_circular",
+          "claims": [
+            "Member Secretary instructed regional officers to map CAAQMS installed by industries with CPCB central server and report connectivity status",
+            "Letter addressed to 13 named regional-office locations including Ujjain"
+          ],
+          "confidence": "high_for_instruction_and_named_addressees_not_completion_status"
+        },
+        {
+          "evidence_id": "EV-MPPCB-RTM-100KLD-ORDER-2025",
+          "publisher": "MPPCB Environment Surveillance Centre",
+          "title": "Installation of RTM Systems by Industries generating more than 100 KLD wastewater",
+          "url": "https://erc.mp.gov.in/Documents/doc/Letters_ro/100-KLD-OCEMS.pdf",
+          "locator": "Letter No. 188/HOPCB/ERC/2025 dated 13-Nov-2025, pages 1-2",
+          "published": "2025-11-13",
+          "source_class": "official_board_order_circular",
+          "claims": [
+            "Member Secretary instructed tracking of industries generating over 100 KLD wastewater and installation/connectivity of required real-time monitoring to ESC central server",
+            "Letter names 15 regional-office jurisdictions for follow-up; operational addressee list, not sanctioned establishment roster"
+          ],
+          "confidence": "high_for_instruction_and_operational_addressees_not_completion_status"
+        },
+        {
+          "evidence_id": "EV-MPPCB-RTWQMS-TENDER-2025",
+          "publisher": "Government of Madhya Pradesh eProcurement System",
+          "title": "Tender MPPCB/RTWQMS/2025-2026, Tender ID 2025_MPPCB_416045_1",
+          "url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SjRHmhDZ6ntCenkqrtnb4KQ%3D%3D",
+          "locator": "Tender details: published 11-Apr-2025; RTWQMS; work description supply, installation, commissioning, O&M and data connectivity; latest corrigendum lists cancellation",
+          "published": "2025-04-11",
+          "source_class": "official_state_eprocurement_tender_record",
+          "claims": [
+            "Issuer MP Pollution Control Board",
+            "Tender MPPCB/RTWQMS/2025-2026 / ID 2025_MPPCB_416045_1",
+            "Published 11-Apr-2025; bid submission closing 27-May-2025",
+            "Latest indexed corrigendum lists cancellation"
+          ],
+          "confidence": "high_for_published_record_and_cancellation_status_as_indexed; cancellation order not separately retrieved"
         }
       ],
       "gaps": [
@@ -729,7 +833,9 @@
         "Historical pre-RFP consultation date, subsequent RFP publication, award, implementation and AMC status not verified",
         "Current status of CAG findings after audit period not established",
         "No active MPPCB tender linked or verified in this profile",
-        "Current sanctioned field-office establishment roster not verified. Four non-equivalent observations are retained: official website says 14 RO + 3 District; 26-Jun-2023 pre-RFP says 15 RO + 3 District; 04-Nov-2025 CAAQMS circular names 13 RO addressees; 13-Nov-2025 RTM circular names 15 RO jurisdictions. Circular addressee lists are operational jurisdictions, not proof of sanctioned office count."
+        "Current sanctioned field-office establishment roster not verified. Separate observations: website 14 RO + 3 District; 26-Jun-2023 pre-RFP 15 RO + 3 District; Nov-2025 circular addressee lists 13 and 15 jurisdictions. Addressee lists are not sanctioned headcount.",
+        "RTWQMS tender MPPCB/RTWQMS/2025-2026 (2025_MPPCB_416045_1) is listed cancelled; cancellation order/reason and any retender or award unknown.",
+        "CAAQMS-to-CPCB and >100 KLD real-time monitoring instructions issued in Nov 2025; completion and live feed completeness unknown."
       ],
       "next_verification_actions": [
         "Retrieve current board constitution/appointment and Environment Department administrative orders",
@@ -746,35 +852,35 @@
       "field_office_observations": [
         {
           "observation": "Official MPPCB Introduction page states 14 Regional Offices and 3 District Offices.",
-          "date_observed": "web page observed 2026-12-26; page content undated",
+          "date_observed": "undated official page observed 2026-12-26",
           "source_evidence_ids": [
             "EV-MPPCB-INTRO-2026"
           ],
           "classification": "official_website_claim_not_sanctioned_roster"
         },
         {
-          "observation": "MPPCB pre-RFP invitation dated 26 June 2023 states 15 Regional Offices and 3 District Offices.",
+          "observation": "Pre-RFP invitation dated 26-Jun-2023 states 15 Regional Offices and 3 District Offices.",
           "date_observed": "2023-06-26",
           "source_evidence_ids": [
             "EV-MPPCB-PRE-RFP-2023"
           ],
-          "classification": "dated_pre_rfp_document_claim"
+          "classification": "dated_document_claim"
         },
         {
-          "observation": "04 November 2025 CAAQMS connectivity circular addresses 13 named RO locations: Bhopal, Chhindwara, Gwalior, Indore, Jabalpur, Mandideep, Pithampur, Rewa, Sagar, Satna, Shahdol, Singrauli and Ujjain.",
+          "observation": "04-Nov-2025 CAAQMS circular addresses 13 named RO locations.",
           "date_observed": "2025-11-04",
           "source_evidence_ids": [
             "EV-MPPCB-CAAQMS-ORDER-2025"
           ],
-          "classification": "operational_circular_addressee_list_not_complete_establishment_roster"
+          "classification": "operational_addressee_list_not_sanctioned_roster"
         },
         {
-          "observation": "13 November 2025 >100 KLD RTM circular addresses 15 RO jurisdictions: Bhopal, Chhindwara, Dhar, Gwalior, Guna, Indore, Jabalpur, Katni, Mandideep, Rewa, Sagar, Satna, Shahdol, Singrauli and Ujjain.",
+          "observation": "13-Nov-2025 >100 KLD RTM circular addresses 15 RO jurisdictions.",
           "date_observed": "2025-11-13",
           "source_evidence_ids": [
             "EV-MPPCB-RTM-100KLD-ORDER-2025"
           ],
-          "classification": "operational_circular_addressee_list_not_complete_establishment_roster"
+          "classification": "operational_jurisdiction_list_not_sanctioned_roster"
         }
       ]
     }
