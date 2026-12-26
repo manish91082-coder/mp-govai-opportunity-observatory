@@ -1256,3 +1256,13 @@ A fresh production deployment was explicitly created from current GitHub `main` 
 - Current main validation run #670 passed on SHA `5650a2ff3b98a168dc0d5b8aed26f9628243ad13`.
 
 Do not describe the assistant as fully live until a private provider key is supplied and a real POST request returns a citation-validated answer. The deployment viewer itself is now working; no Vercel project deletion/recreation or rollback is required.
+
+
+### Validation addendum — Execution 22 accepted (26 December 2026)
+- Main-branch validation run `51965904315` completed SUCCESS on commit `ff2f8d4d4a6de45c548c2b828f992e9f2dbece61`.
+- Dataset validation passed: 272 registered sources; no fabricated entity/tender/opportunity totals.
+- Deterministic evidence-quality snapshot matched; 237 claims had exact registered source-URL matches; 0 broken relationship foreign keys; 5 older sources remain explicitly unlinked; 0 automated sources enabled.
+- Structure suite: 325 tests passed, including new DMLI checks; JavaScript syntax checks passed.
+- DMLI has one candidate entity and one P1 profile; formal parentage/establishment order remain unverified. Five procurement leads remain pending, all non-technology goods; they are not counted as IT/AI tenders or awards.
+- MedLEaPR/MedSakshya remains explicitly attributed to Directorate of Health Services per NIC sources, not DMLI.
+- Current main SHA at validation: `ff2f8d4d4a6de45c548c2b828f992e9f2dbece61`.
