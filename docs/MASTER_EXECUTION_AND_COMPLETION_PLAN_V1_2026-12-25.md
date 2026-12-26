@@ -678,3 +678,9 @@ If no measurable contribution exists, do not add the work.
 - Seven unmatched rows remain separate; no fuzzy merge, auto-creation, ownership inference or legal-status promotion.
 - Eight regression tests added for complete category coverage, accessible controls, filtering, sorting, loader inclusion and relationship status safeguards.
 - CI and production runtime verification pending.
+
+#### Checkpoint 14 validation and deployment status
+- Initial CI #743 failed five tests, revealing missing HTML controls and JavaScript state/event wiring. These defects were fixed in follow-up commits, not waived.
+- CI #745 passed on main commit f8e22163010566f3709e738d35cdf018430907ae. Eight new IGOD explorer regression tests plus the existing suite passed.
+- Production deployment is BLOCKED: latest READY deployment is d7ed871c238d6ae33dc473ff2783669f9028c1e4, not the final branch SHA. Vercel deployment creation returned HTTP 402 because the free-plan API deployment daily resource limit was exceeded (retry-after 86400 seconds). No plan/billing settings were changed. Do not label this feature production-live.
+- Resume: after the quota window clears, deploy exact main SHA and verify live index.html, app.js, data.js, and nine category filters.

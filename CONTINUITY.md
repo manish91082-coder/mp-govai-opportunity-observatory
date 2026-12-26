@@ -2799,3 +2799,10 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - The seven unmatched detail-only observations remain unmerged. No fuzzy matching, auto-creation, ownership inference or legal status promotion was introduced.
 - Added eight regression tests covering all nine category options, accessible controls, filter/sort wiring, dataset loading, the 82-row reconciliation count, non-promotion of legal parentage and preservation of seven unmatched rows.
 - Acceptance pending CI and production runtime checks.
+
+#### Checkpoint 14 validation and deployment status
+- First CI attempt #743 exposed five test failures because the IGOD membership HTML controls and JavaScript state/event wiring were incomplete. This was not accepted as complete.
+- The HTML control insertion and missing JavaScript state/filter/event wiring were corrected in follow-up commits.
+- CI #745 SUCCESS on commit f8e22163010566f3709e738d35cdf018430907ae. The eight new IGOD explorer regression tests and existing suite passed.
+- Vercel production is NOT yet updated to this final commit. Latest observed READY deployment is d7ed871c238d6ae33dc473ff2783669f9028c1e4, not f8e2216. Direct deployment creation returned HTTP 402 payment_required: free-plan API deployment daily resource limit exceeded; retry-after 86400 seconds. No billing/plan setting was changed. Treat production runtime acceptance as BLOCKED until Vercel permits a deployment; do not claim the new explorer controls are live on production yet.
+- Branch main source is newer than current production. Next action on resume: verify the deployment limit window has cleared, deploy the exact main SHA, then verify the live page, data.js, app.js and all nine filters in the deployed runtime.
