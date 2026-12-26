@@ -1,6 +1,5 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T15:40:00Z",
   "method": "Deterministic exact-ID and exact-URL audit of the checked-in public research snapshot. No fuzzy matching or inferred relationships.",
   "summary": {
     "source_records": 278,
@@ -8,7 +7,7 @@
     "source_relationship_records": 273,
     "claims_exact_source_url_match": 244,
     "claims_exact_source_url_unmatched": 0,
-    "claims_marked_review_required": 237,
+    "claims_marked_review_required": 244,
     "sources_without_relationship": 5,
     "duplicate_exact_source_url_groups": 3,
     "broken_relationship_references": 0,
@@ -19,16 +18,16 @@
     "enabled_sources": 0
   },
   "evidence_grade_counts": {
-    "S": 51,
+    "S": 53,
     "S_third_party_index_metadata_only": 1,
     "S_third_party_index_metadata_only_attachment_not_read": 1,
     "S_third_party_page_body_reproduction_original_attachment_not_read": 1,
-    "V1": 181,
+    "V1": 186,
     "V2": 2
   },
   "relationship_status_counts": {
     "evidence_linked": 123,
-    "linked": 65,
+    "linked": 71,
     "membership_linked": 66,
     "sector_roster_linked": 1,
     "unlinked": 12
@@ -125,5 +124,6 @@
     "Relationship foreign-key references checked against source, claim, institution, system and tender IDs are reported separately; no fuzzy matching is used.",
     "Departments and entities datasets share entity IDs by representation overlap. Consumers should deduplicate by entity_id when combining these arrays; this is not an intra-file duplicate.",
     "Tender verification and workflow-gap confirmation are independent acceptance gates. Candidate records are not promoted by this audit."
-  ]
+  ],
+  "generated_at": "2026-12-26T15:50:00Z"
 }
