@@ -30,7 +30,7 @@ jobs:
             {
               echo "## Neon sync skipped"
               echo
-              echo "The private GitHub Actions secret `DATABASE_URL` is not configured."
+              echo "The private GitHub Actions secret DATABASE_URL is not configured."
               echo "Add it under repository Settings → Secrets and variables → Actions, then rerun this workflow."
               echo "No database connection was attempted and no records were changed."
             } >> "$GITHUB_STEP_SUMMARY"
