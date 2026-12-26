@@ -2928,3 +2928,15 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - P1 evidence profiles: 4 of 67 candidates (DTCP, MPPCB, DoPPFI, DIF). This is not statewide completion and does not imply owner validation.
 - Current main commit: `9f3496daabde20f8bd0d8d54517a9d9bc75d00c5`.
 - Production deployment remains behind latest GitHub data. The prior Vercel daily deployment quota block is still within the 24-hour window; no new deployment was attempted and no latest-SHA production claim is made.
+
+
+### Phase 1 execution checkpoint 21 — Directorate of Medical Education (26 December 2026)
+- Selected IGOD-MP-DIRECTORATES-002 and matched it to existing entity candidate MP-HOD-MEDICAL-EDUCATION-DIRECTORATE; no duplicate entity created.
+- PHME Administrative Report 2023-24 lists DME under the combined department. Gazette No.30/2024 supports merger/nomenclature context; original signed GAD instrument and current 2026 organogram remain open.
+- CAG State Finances Audit Report 2024-25, Section 2.9.2 (Grant 52), explicitly identifies DME Bhopal as Budget Controlling Officer. Reviewed budget/release/expenditure reconciliation, savings, DDO estimates/distribution, late surrender, construction/equipment procurement, CSS/SNA-SPARSH, UCs, PD Account 31 and AG reconciliation.
+- Added eight historical audit findings. Key FY2024-25 values: ₹1,091.93 crore unspent provision; ₹1,074.51 crore savings across 15 schemes; ₹879.98 crore surrendered on 31-Mar-2025; ₹312.72 crore unspent SNA balances; ₹34.16 crore not distributed to DDOs in seven schemes; ₹36.78 crore inoperative PD balance.
+- PIB Ministry release dated 18-Sep-2026 adds dated statewide capacity context: 6,120 MBBS seats and PPP college expansion. DME Letter 26/IT/DME/2023 adds historical recruitment publication/application portal reference; runtime not verified.
+- Added eight process surfaces, seven owner-unvalidated automation hypotheses, five evidence references, three source records, three claims, entity/IGOD links and regression tests. No student/candidate/employee PII or credentials ingested.
+- IFMIS/PFMS/SNA are treated as existing government systems; no duplicate finance system proposed. No DME-specific current technology tender/award verified.
+- Open gates: current DME/PHME organogram and signed merger instrument, CAG action-taken status, current Grant 52 data, SNA/UC/PD account closure, recruitment/counselling platform operator and procurement.
+- Next: continue P1 institution registry with next directorate candidate; parallelize DME CAG action-taken and official procurement follow-up only when primary public evidence is available.

@@ -87,7 +87,7 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertIn("award",t["status"])
   self.assertIn("not_verified",t["status"])
  def test_doppfi_profile_count_updated(self):
-  self.assertEqual(D["count"],4)
+  self.assertEqual(D["count"],5)
   self.assertIn("P1-DOPPFI-001",json.dumps(D))
  
 
@@ -117,6 +117,35 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
  def test_dif_profile_does_not_claim_tender_or_system_ownership_without_evidence(self):
   x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DIF-001")
   self.assertTrue(any("No DIF-specific technology tender" in y for y in x["gaps"]))
+  self.assertFalse(x["owner_validated"])
+ 
+
+ def test_dme_profile_is_linked_to_existing_entity_candidate(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DME-001")
+  self.assertEqual(x["institution"]["membership_id"],"IGOD-MP-DIRECTORATES-002")
+  self.assertEqual(x["institution"]["canonical_entity_id"],"MP-HOD-MEDICAL-EDUCATION-DIRECTORATE")
+  self.assertFalse(x["legal_parentage_verified"])
+  self.assertFalse(x["official_instrument_verified"])
+ def test_dme_cag_financial_findings_are_historically_scoped(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DME-001")
+  self.assertTrue(any("₹1,091.93 crore" in y["finding"] for y in x["audit_findings"]))
+  self.assertTrue(any("₹312.72 crore" in y["finding"] for y in x["audit_findings"]))
+  self.assertTrue(all(y["classification"].startswith("historical_") or y["classification"].startswith("dated_") for y in x["audit_findings"]))
+ def test_dme_existing_finance_systems_are_not_replaced(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DME-001")
+  self.assertTrue(any(y["system_name"].startswith("IFMIS") for y in x["existing_systems"]))
+  self.assertTrue(any(y["system_name"].startswith("PFMS") for y in x["existing_systems"]))
+ def test_dme_recruitment_portal_is_historical_not_live_verified(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DME-001")
+  y=next(y for y in x["existing_systems"] if "recruitment application portal" in y["system_name"])
+  self.assertIn("Current availability",y["runtime_status"])
+ def test_dme_automation_hypotheses_remain_unvalidated(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DME-001")
+  self.assertGreaterEqual(len(x["automation_hypotheses"]),6)
+  self.assertTrue(all(y["status"]=="research_hypothesis_not_owner_validated" for y in x["automation_hypotheses"]))
+ def test_dme_profile_does_not_infer_current_audit_status_or_tender_award(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DME-001")
+  self.assertTrue(any("Current CAG action-taken status" in y for y in x["gaps"]))
   self.assertFalse(x["owner_validated"])
  
 if __name__=="__main__":unittest.main()

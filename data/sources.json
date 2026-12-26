@@ -4217,5 +4217,50 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-26",
     "notes": "P1 research provenance; automated source access not enabled."
+  },
+  {
+    "source_id": "SRC-DME-CAG-SFAR-2024-25",
+    "publisher": "Comptroller and Auditor General of India",
+    "title": "State Finances Audit Report, Madhya Pradesh 2024-25 — Chapter II, Grant No.52 Medical Education",
+    "url": "https://www.digitalreports.cag.gov.in/sfar/madhyapradesh/chapter/2?from=app-2.8",
+    "host": "www.digitalreports.cag.gov.in",
+    "source_type": "official_CAG_state_finances_audit_report",
+    "scope": "Section 2.9.2, DME as BCO for Grant 52; budget, expenditure, DDO, CSS/SNA, procurement, PD account and audit observations",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-26",
+    "notes": "CAG chapter opened and paragraphs 259-366 reviewed. FY2024-25 audited observations, not current live status."
+  },
+  {
+    "source_id": "SRC-DME-PIB-STATE-EXPANSION-2026",
+    "publisher": "Ministry of Health and Family Welfare, Government of India / Press Information Bureau",
+    "title": "Shri JP Nadda Reviews Health Sector Progress in Madhya Pradesh; Commends State's Healthcare Expansion and PPP Model",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312228&lang=1&reg=48",
+    "host": "www.pib.gov.in",
+    "source_type": "official_PIB_Ministry_press_release",
+    "scope": "18-Sep-2026 statewide medical education capacity and medical-college expansion statements",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-26",
+    "notes": "Official Ministry/PIB release; dated statewide capacity statement, not DME internal data."
+  },
+  {
+    "source_id": "SRC-DME-RECRUITMENT-LETTER-2023",
+    "publisher": "Directorate of Medical Education, Madhya Pradesh; hosted by Government Medical College Chhindwara",
+    "title": "DME Letter No.26/IT/DME/2023 dated 15-May-2023 — recruitment notice and online application publication",
+    "url": "https://www.govtmedicalcollegechhindwara.ac.in/upload/online_recruitment_gmcsatna18052023.pdf",
+    "host": "www.govtmedicalcollegechhindwara.ac.in",
+    "source_type": "DME_official_letter_hosted_on_government_medical_college_domain",
+    "scope": "Historical DME direction to Deans to publish recruitment notice/application form and reference to mpmedicaleducation.com/public/instructions",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-26",
+    "notes": "Official letter visible in Government Medical College-hosted PDF. Historical workflow; current portal status/operator not verified."
   }
 ]

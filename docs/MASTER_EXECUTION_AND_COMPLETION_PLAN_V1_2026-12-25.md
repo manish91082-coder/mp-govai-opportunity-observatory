@@ -772,3 +772,11 @@ If no measurable contribution exists, do not add the work.
 - Deterministic data validation passed: 258 sources, 223 claims, 253 relationships, 13 tender candidates, zero broken foreign keys, zero enabled sources, five visibly unlinked sources and three exact-URL duplicate groups retained.
 - P1 evidence-backed profiles: 4 / 67. No profile is owner-validated; DIF legal instrument, current organogram, HELAMS status and FY2026-27 ACP remain open.
 - Production still trails GitHub because the previous Vercel daily deployment quota block remains within its 24-hour window. Do not claim the new DIF profile is live until exact-SHA deployment and smoke verification.
+
+
+### Checkpoint 21 — Directorate of Medical Education profile and audit-backed process intelligence
+- Added fifth P1 profile for DME, matched to existing entity candidate MP-HOD-MEDICAL-EDUCATION-DIRECTORATE and IGOD membership IGOD-MP-DIRECTORATES-002.
+- Sources: official PHME Administrative Report 2023-24, Gazette No.30/2024 merger/nomenclature page, CAG SFAR 2024-25 Grant 52, PIB Ministry release 18-Sep-2026, DME Letter 26/IT/DME/2023.
+- Added eight process surfaces, eight dated audit/capacity observations, seven owner-unvalidated automation hypotheses and source/claim/relationship links.
+- CAG FY2024-25 findings are historical, not current. No current remediation, tender award, portal runtime or owner validation inferred.
+- Open gates: signed GAD merger instrument/current organogram, CAG action-taken status, current Grant 52 data, SNA/UC/PD account closure, current portal operator and procurement.

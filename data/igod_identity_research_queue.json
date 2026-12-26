@@ -20,8 +20,9 @@
     "official_instruments_verified": 0,
     "organisation_charts_verified": 0,
     "verification_status_counts": {
-      "directory_listing_only": 135,
+      "directory_listing_only": 134,
       "partially_verified_from_official_primary_records": 1,
+      "partially_verified_from_official_audit_and_departmental_records": 1,
       "partially_verified_from_public_primary_evidence": 0
     }
   },
@@ -84,24 +85,31 @@
       "official_website_url": "https://medicaleducation.mp.gov.in/",
       "source_page_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "source_evidence_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
-      "exact_entity_match_status": "no_exact_name_match",
-      "exact_entity_candidate_ids": [],
-      "canonical_entity_id": null,
+      "exact_entity_match_status": "matched_existing_subordinate_entity_candidate_not_legal_person",
+      "exact_entity_candidate_ids": [
+        "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE"
+      ],
+      "canonical_entity_id": "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE",
       "relationship_reconciliation_ids": [],
       "relationship_reconciliation_count": 0,
       "legal_form_status": "not_determined_from_directory_category",
-      "parent_relationship_status": "unresolved",
+      "parent_relationship_status": "reported_in_official_2023_24_department_report",
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_official_audit_and_departmental_records",
       "evidence_claim_ids": [
-        "CLM-IGOD-MP-DIRECTORATES-15-20261223"
+        "CLM-IGOD-MP-DIRECTORATES-15-20261223",
+        "CLM-PHME-ADMIN-REPORT-2023-24",
+        "CLM-PHME-ADMIN-SUBORDINATE-UNITS",
+        "CLM-DME-CAG-SFAR-2024-25",
+        "CLM-DME-PIB-MEDICAL-EDUCATION-2026",
+        "CLM-DME-RECRUITMENT-PORTAL-ORDER-2023"
       ],
       "official_website_source_id": "SRC-IGOD-P1-WEBSITE-002",
       "alternate_official_source_urls": [],
-      "next_action": "review official institution website and find primary establishment / parentage instrument",
+      "next_action": "retrieve current PHME/DME organogram and signed merger instrument; obtain CAG action-taken status; verify IFMIS/PFMS, PD account closure and active procurement",
       "verification_requirements": [
         "official establishment Act / Gazette / Government order",
         "current administrative parent and reporting order",
@@ -110,7 +118,7 @@
         "current official website and operating status",
         "existing digital systems and technology procurement footprint"
       ],
-      "notes": "IGOD directory listing is not legal identity evidence. Directory category is a research priority only, not legal form. No automatic entity creation, parentage, ownership or operational-status inference."
+      "notes": "IGOD directory listing is not legal identity evidence. Directory category is a research priority only, not legal form. No automatic entity creation, parentage, ownership or operational-status inference. Matched to existing candidate MP-HOD-MEDICAL-EDUCATION-DIRECTORATE. Official department report and CAG audit corroborate DME institution/role; no separate legal person or current 2026 sanctioned structure inferred."
     },
     {
       "queue_id": "IGOD-ID-IGOD-MP-DIRECTORATES-003",

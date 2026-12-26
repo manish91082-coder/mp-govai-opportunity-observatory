@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-26",
-  "count": 4,
+  "count": 5,
   "profiles": [
     {
       "schema_version": "1.0",
@@ -1658,6 +1658,485 @@
         "Obtain FY2026-27 ACP and current aggregate district/block/bank credit indicators",
         "Obtain subsequent SLBC minutes/action-taken reports to verify July 2025 actions",
         "Map current official technology procurement records attributable to DIF and HELAMS/ACP contracts"
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false
+    },
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-DME-001",
+      "generated_at": "2026-12-26",
+      "institution": {
+        "membership_id": "IGOD-MP-DIRECTORATES-002",
+        "display_name": "Directorate of Medical Education, Madhya Pradesh",
+        "canonical_entity_id": "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE",
+        "entity_type_assessment": "Existing directorate candidate. PHME Administrative Report 2023-24 lists DME under the combined department; Gazette No.30/2024 documents the merger/nomenclature context. Current 2026 organogram and DME establishment instrument not obtained.",
+        "verification_status": "partially_verified_from_official_audit_and_departmental_records",
+        "identity_scope": "IGOD label matched to existing DME entity candidate. Department report, Gazette page and CAG audit refer to DME; this does not establish a separate legal person or current sanctioned chart."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Public Health and Medical Education Department, Government of Madhya Pradesh",
+          "relationship": "PHME Administrative Report 2023-24 lists DME among the combined department's directorates/offices/institutions; Gazette No.30/2024 supports merger/nomenclature context.",
+          "status": "official_department_report_and_gazette_page_corroboration_historical",
+          "evidence_ids": [
+            "EV-PHME-ADMIN-REPORT-2023-24",
+            "EV-PHME-GAD-MERGER-2024"
+          ],
+          "caveat": "Original signed GAD instrument and current 2026 sanctioned organogram remain pending; legal parentage flag remains false."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "Coordinate medical education institutions and the medical-college ecosystem under PHME Department.",
+          "evidence_ids": [
+            "EV-PHME-ADMIN-REPORT-2023-24",
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "status": "official_report_and_CAG_references"
+        },
+        {
+          "function": "Act as Budget Controlling Officer for Grant No.52 Medical Education, connecting administrative department, Finance Department, Accountant General and subordinate DDOs.",
+          "evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "status": "explicit_CAG_statement_for_2024_25"
+        },
+        {
+          "function": "Coordinate medical-college capacity expansion, MBBS/super-speciality seats, new colleges and PPP infrastructure initiatives.",
+          "evidence_ids": [
+            "EV-DME-PIB-MEDICAL-EDUCATION-2026"
+          ],
+          "status": "dated_statewide_Ministry_release"
+        },
+        {
+          "function": "Coordinate recruitment notice publication and online application instructions for autonomous government medical colleges, as evidenced by a 2023 DME letter.",
+          "evidence_ids": [
+            "EV-DME-RECRUITMENT-PORTAL-ORDER-2023"
+          ],
+          "status": "historical_official_instruction_current_process_unverified"
+        }
+      ],
+      "existing_systems": [
+        {
+          "system_name": "IFMIS — Madhya Pradesh Integrated Financial Management Information System",
+          "system_type": "statewide government financial management system",
+          "documented_capabilities": [
+            "CAG states all MP expenditure is routed through IFMIS",
+            "Budget provision is also made through IFMIS"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "runtime_status": "Statewide use documented by CAG. DME-specific configuration, roles, interfaces and controls not inspected.",
+          "system_owner": "Finance Department / IFMIS governance; DME local administration not verified.",
+          "system_relationship": "Existing financial system of record; do not propose a duplicate finance core."
+        },
+        {
+          "system_name": "PFMS and SNA / SNA-SPARSH framework",
+          "system_type": "Government of India CSS fund-monitoring framework",
+          "documented_capabilities": [
+            "SNA registration/mapping in PFMS and SNA-SPARSH fund-flow/closure requirements",
+            "Grant 52 audit reviewed 10 CSS in 2024-25"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "runtime_status": "Framework and audited CSS records documented; DME live integration and scheme migration not inspected.",
+          "system_owner": "PFMS/SNA authorities and state scheme authorities; DME role matrix not inspected.",
+          "system_relationship": "Map existing PFMS/SNA workflow before adding monitoring."
+        },
+        {
+          "system_name": "MP Medical Education recruitment application portal (historical reference)",
+          "system_type": "online recruitment application page referenced by DME letter",
+          "documented_capabilities": [
+            "DME letter dated 15-May-2023 directs autonomous colleges to publish recruitment notices/forms",
+            "Letter points to mpmedicaleducation.com/public/instructions"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-RECRUITMENT-PORTAL-ORDER-2023"
+          ],
+          "runtime_status": "Historical portal reference only. Current availability, operator, data controller and use unknown.",
+          "system_owner": "Not established from the letter.",
+          "system_relationship": "Existing-system lead; verify before enhancement or replacement."
+        },
+        {
+          "system_name": "DME official website",
+          "system_type": "official web presence listed by IGOD",
+          "documented_capabilities": [
+            "IGOD lists https://medicaleducation.mp.gov.in/ as DME website"
+          ],
+          "source_evidence_ids": [
+            "EV-IGOD-MP-DIRECTORATES-002"
+          ],
+          "runtime_status": "IGOD-listed URL was inaccessible in this review; no live functions inferred.",
+          "system_owner": "Not verified.",
+          "system_relationship": "Discovery lead only."
+        }
+      ],
+      "processes": [
+        {
+          "process": "Annual budget estimate preparation and DDO consolidation",
+          "stages": [
+            "BCO collects subordinate DDO estimates",
+            "Estimates reviewed and consolidated for Grant 52",
+            "Budget reconciled with PHME and Finance",
+            "Approved estimates feed allotment"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "status": "CAG found DDO estimates were not collated before 2024-25 estimates were finalised; historical finding."
+        },
+        {
+          "process": "Budget release, allotment and DDO distribution",
+          "stages": [
+            "Legislature approves Grant 52",
+            "Finance releases funds to BCO",
+            "BCO allocates funds to DDOs/schemes",
+            "DDOs incur expenditure"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "status": "CAG identified ₹34.16 crore not distributed to DDOs in seven schemes during 2024-25; current workflow unknown."
+        },
+        {
+          "process": "Expenditure monitoring, re-appropriation and surrender",
+          "stages": [
+            "Periodic expenditure reviewed",
+            "Forecast compared with sanctioned budget and prior years",
+            "Savings identified and surrendered within timelines",
+            "Appropriation accounts reconciled"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "status": "CAG records ₹879.98 crore surrendered on 31-Mar-2025 and 32.21% expenditure in last quarter; historical only."
+        },
+        {
+          "process": "Construction and equipment procurement",
+          "stages": [
+            "Institution identifies works/equipment requirement",
+            "Administrative/technical approvals and budget obtained",
+            "Tender, supply or works executed",
+            "DDO/BCO records expenditure and progress"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25",
+            "EV-DME-PIB-MEDICAL-EDUCATION-2026"
+          ],
+          "status": "Department's CAG reply cited construction approval delays and slow machinery/equipment procurement; no current tender status verified."
+        },
+        {
+          "process": "CSS fund flow, UCs and SNA closure",
+          "stages": [
+            "Scheme/SNA accounts registered in PFMS",
+            "Central and State shares released and utilised",
+            "UCs and bank statements submitted",
+            "Unspent balances reconciled and returned/closed"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "status": "CAG reported no UCs for 2023-24/2024-25 in reviewed records, ₹312.72 crore unspent SNA balances and ₹4.84 crore short State share; later status unknown."
+        },
+        {
+          "process": "Admission-fee collection and PD Account administration",
+          "stages": [
+            "Fees collected from autonomous college students",
+            "Receipts/payments routed through DME PD Account 31",
+            "Account activity reconciled with treasury rules",
+            "Inoperative account closed and balance transferred"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "status": "CAG states PD Account 31 was inoperative since 15-Sep-2022 with ₹36.78 crore balance; department replied closure in progress."
+        },
+        {
+          "process": "AG and BCO budget/expenditure reconciliation",
+          "stages": [
+            "BCO maintains figures",
+            "Appropriation Accounts and AG records compared",
+            "Differences explained and corrected",
+            "Reconciliation recorded"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "status": "CAG observed ₹21.64 crore original-budget and ₹0.91 crore expenditure differences for 2024-25; later status unknown."
+        },
+        {
+          "process": "Medical college recruitment notice and online application publication",
+          "stages": [
+            "DME issues publication instruction",
+            "Colleges publish vacancy notice and form",
+            "Applicants directed to referenced application page",
+            "Recruitment follows applicable rules"
+          ],
+          "source_evidence_ids": [
+            "EV-DME-RECRUITMENT-PORTAL-ORDER-2023"
+          ],
+          "status": "15-May-2023 letter demonstrates a recruitment publication workflow; current process/platform requires verification."
+        }
+      ],
+      "audit_findings": [
+        {
+          "finding": "Grant 52 in 2024-25: approved budget ₹4,930.82 crore, release ₹4,758.70 crore, expenditure ₹3,838.89 crore and unspent provision ₹1,091.93 crore (22%).",
+          "classification": "historical_CAG_audit_observation_not_current_status",
+          "observation_date": "2024-25",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "caveat": "Audited FY2024-25 figures, not FY2026-27."
+        },
+        {
+          "finding": "AG and BCO figures differed by ₹21.64 crore in original budget and ₹0.91 crore in expenditure for Grant 52 in 2024-25.",
+          "classification": "historical_CAG_reconciliation_finding",
+          "observation_date": "2024-25",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "caveat": "Later reconciliation status unknown."
+        },
+        {
+          "finding": "CAG reported ₹1,074.51 crore substantial savings across 15 schemes; department cited construction approval delays, lower scholarship/professional-service demand and slow equipment procurement.",
+          "classification": "historical_CAG_audit_observation_and_department_reply",
+          "observation_date": "2024-25",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "caveat": "Historical finding; no current procurement delay inferred."
+        },
+        {
+          "finding": "CAG recorded ₹879.98 crore in savings surrendered on 31-Mar-2025.",
+          "classification": "historical_CAG_audit_observation",
+          "observation_date": "2024-25",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "caveat": "No current-year surrender performance inferred."
+        },
+        {
+          "finding": "For 10 CSS, CAG reported no UCs for 2023-24/2024-25 in reviewed records, ₹312.72 crore unspent SNA balances and ₹4.84 crore short State share in four schemes.",
+          "classification": "historical_CAG_audit_observation_not_current_status",
+          "observation_date": "2024-25",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "caveat": "Department said closure/transfer was underway; later status unknown."
+        },
+        {
+          "finding": "CAG recorded ₹34.16 crore remained unutilised because BCO did not distribute funds to DDOs under seven schemes.",
+          "classification": "historical_CAG_audit_observation",
+          "observation_date": "2024-25",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "caveat": "No present DDO backlog inferred."
+        },
+        {
+          "finding": "DME-operated PD Account 31 for autonomous college admission fees was inoperative since 15-Sep-2022 with ₹36.78 crore balance not transferred; department said closure was in progress.",
+          "classification": "historical_CAG_audit_observation_with_department_reply",
+          "observation_date": "2024-25",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ],
+          "caveat": "Current closure status unknown; no student-level records used."
+        },
+        {
+          "finding": "PIB release dated 18-Sep-2026 reported MP MBBS seats at 6,120, up from 5,600, and PPP colleges at Dhar, Panna, Katni and Betul targeted for Dec-2027.",
+          "classification": "dated_official_statewide_capacity_update",
+          "observation_date": "2026-09-18",
+          "source_evidence_ids": [
+            "EV-DME-PIB-MEDICAL-EDUCATION-2026"
+          ],
+          "caveat": "Dated Ministry statement, not DME internal data."
+        }
+      ],
+      "automation_hypotheses": [
+        {
+          "hypothesis": "Grant 52 budget-control cockpit reconciling approved budget, Finance releases, BCO allocations, DDO allotments, expenditure, AG figures and projected savings.",
+          "potential": "high",
+          "evidence_basis": "CAG found budget/AG differences, missing DDO estimates, ₹34.16 crore not distributed and late surrender.",
+          "guardrails": [
+            "IFMIS remains system of record",
+            "No automatic re-appropriation/payment",
+            "Discrepancies linked to source period and human reviewer",
+            "Role-based access; public observatory uses aggregate data"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ]
+        },
+        {
+          "hypothesis": "DDO estimate and budget-demand consolidation workflow with validation, prior-year variance and sign-off tracking.",
+          "potential": "high",
+          "evidence_basis": "CAG observed DDO estimates not collated before 2024-25 estimates finalised.",
+          "guardrails": [
+            "BCO/DDO retain approval authority",
+            "Audit trail for revisions",
+            "No auto-sanctioned demands",
+            "Authorised aggregate financial data only"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ]
+        },
+        {
+          "hypothesis": "Quarterly expenditure forecast and savings-surrender calendar with early warning on approvals, procurement milestones, vacancies and delayed bills.",
+          "potential": "high",
+          "evidence_basis": "CAG reported late surrender, last-quarter concentration and construction/procurement delays.",
+          "guardrails": [
+            "Decision support only",
+            "Separate budget, revised allocation and encumbrances",
+            "Human confirmation of liabilities",
+            "No simplistic college ranking"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ]
+        },
+        {
+          "hypothesis": "CSS/SNA compliance tracker for central/state share, release, expenditure, UC due dates, unspent balance, closure and return evidence.",
+          "potential": "high",
+          "evidence_basis": "CAG reported missing UCs, ₹312.72 crore unspent SNA balances and short State share.",
+          "guardrails": [
+            "PFMS/SNA remain source systems",
+            "No fund movement or AI certification",
+            "UC acceptance by competent authority",
+            "Preserve scheme-specific share rules"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ]
+        },
+        {
+          "hypothesis": "Medical-college infrastructure/equipment critical-path tracker linking approvals, technical sanction, tender, award, delivery, installation and budget use.",
+          "potential": "high",
+          "evidence_basis": "Department cited approval delays and slow equipment procurement; PIB reports college expansion.",
+          "guardrails": [
+            "No procurement decision automation",
+            "Use official tender/award records",
+            "Existing MP eProcurement/GeM systems first",
+            "Human engineering/finance/procurement approvals"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25",
+            "EV-DME-PIB-MEDICAL-EDUCATION-2026"
+          ]
+        },
+        {
+          "hypothesis": "Admission-fee PD account compliance monitor for inoperative thresholds, treasury notices, balances and closure evidence.",
+          "potential": "medium_high",
+          "evidence_basis": "CAG identified inoperative DME PD account with ₹36.78 crore balance.",
+          "guardrails": [
+            "No student-level payment data",
+            "Treasury rules and competent authority control closure",
+            "Human verification"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DME-CAG-SFAR-2024-25"
+          ]
+        },
+        {
+          "hypothesis": "Medical college recruitment publication workflow audit checking notice publication, application portal availability and college completion.",
+          "potential": "medium",
+          "evidence_basis": "DME 2023 letter directs colleges to publish recruitment notices and online forms.",
+          "guardrails": [
+            "No candidate PII",
+            "No AI shortlisting/selection",
+            "Verify platform/operator/data controller",
+            "Selection committees remain authoritative"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DME-RECRUITMENT-PORTAL-ORDER-2023"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-DME-CAG-SFAR-2024-25",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "State Finances Audit Report, Madhya Pradesh 2024-25, Chapter II, Grant No.52 Medical Education",
+          "url": "https://www.digitalreports.cag.gov.in/sfar/madhyapradesh/chapter/2?from=app-2.8",
+          "locator": "Section 2.9.2, paragraphs 259-366; tables 2.20-2.29",
+          "published": "2026",
+          "source_class": "official_CAG_state_finances_audit_report",
+          "confidence": "high_for_published_audit_observations_not_current_status"
+        },
+        {
+          "evidence_id": "EV-DME-PIB-MEDICAL-EDUCATION-2026",
+          "publisher": "Ministry of Health and Family Welfare / Press Information Bureau",
+          "title": "Shri JP Nadda Reviews Health Sector Progress in Madhya Pradesh",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312228&lang=1&reg=48",
+          "locator": "Release dated 18-Sep-2026, medical education paragraphs",
+          "published": "2026-09-18",
+          "source_class": "official_Ministry_press_release",
+          "confidence": "high_for_dated_statewide_statement"
+        },
+        {
+          "evidence_id": "EV-DME-RECRUITMENT-PORTAL-ORDER-2023",
+          "publisher": "Directorate of Medical Education, MP; hosted by Government Medical College Chhindwara",
+          "title": "DME Letter No.26/IT/DME/2023 dated 15-May-2023",
+          "url": "https://www.govtmedicalcollegechhindwara.ac.in/upload/online_recruitment_gmcsatna18052023.pdf",
+          "locator": "Letter to all Deans; online recruitment application reference",
+          "published": "2023-05-15",
+          "source_class": "official_DME_letter_on_government_college_domain",
+          "confidence": "high_for_letter_content_not_current_portal_runtime"
+        },
+        {
+          "evidence_id": "EV-PHME-ADMIN-REPORT-2023-24",
+          "publisher": "Public Health and Medical Education Department, MP",
+          "title": "Administrative Report 2023-24",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/media/Administrative-Report-2023-24-0670cf012752293-24216516.pdf",
+          "locator": "Organisation chart, pages 2-3 and merger reference page 133",
+          "published": "2024",
+          "source_class": "official_department_administrative_report",
+          "confidence": "high_for_report_as_published_not_current_chart"
+        },
+        {
+          "evidence_id": "EV-PHME-GAD-MERGER-2024",
+          "publisher": "Government of Madhya Pradesh, GAD; Gazette page reproduced by archive",
+          "title": "Gazette No.30 dated 12-Feb-2024, PHME nomenclature amendment",
+          "url": "https://www.indianemployees.com/gazette-notifications/details/amendment-madhya-pradesh-government-work-allocation-rules-12-02-2024",
+          "locator": "Gazette page 59; signed original not retrieved",
+          "published": "2024-02-12",
+          "source_class": "gazette_page_scan_reviewed_secondary_host",
+          "confidence": "high_for_observed_page_not_original_full_instrument"
+        }
+      ],
+      "gaps": [
+        "Current PHME/DME 2026 sanctioned organogram and DME establishment instrument not retrieved",
+        "Original signed GAD merger instrument not downloaded; Gazette No.30 page and official 2023-24 report support merger context",
+        "DME official website listed by IGOD was inaccessible; current portal links/privacy terms/operator not verified",
+        "Current CAG action-taken status and departmental replies not established",
+        "FY2025-26/FY2026-27 Grant 52 budget, DDO allotments and AG reconciliation not obtained",
+        "Current SNA/UC status and ₹312.72 crore balance closure not verified",
+        "PD Account 31 closure and ₹36.78 crore transfer not verified",
+        "Current construction/equipment tenders, awards and delivery records not mapped",
+        "Current counselling/admission systems and student data controller not verified; no student data accessed",
+        "No DME-specific current technology tender/AOC/award verified"
+      ],
+      "next_verification_actions": [
+        "Retrieve current PHME/DME organogram, allocation order and signed GAD merger instrument",
+        "Obtain CAG action-taken note and current Grant 52 financial figures",
+        "Verify IFMIS and PFMS/SNA workflow ownership and approved aggregate exports",
+        "Verify PD Account 31 closure without student records",
+        "Map current construction/equipment tenders and awards through permitted official records",
+        "Verify current recruitment/counselling portal operator, privacy policy and runtime",
+        "Map DME IT procurement/AMC/IT manpower; keep unverified until official award evidence"
       ],
       "legal_parentage_verified": false,
       "official_instrument_verified": false,

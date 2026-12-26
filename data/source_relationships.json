@@ -189,7 +189,9 @@
     },
     {
       "source_id": "SRC-PHME-ADMIN-REPORT-2023-24",
-      "related_entity_ids": [],
+      "related_entity_ids": [
+        "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE"
+      ],
       "related_system_observation_ids": [],
       "related_tender_ids": [],
       "related_claim_ids": [
@@ -197,10 +199,13 @@
         "CLM-PHME-ADMIN-SUBORDINATE-UNITS"
       ],
       "link_basis": [
-        "exact_claim_source_url_match"
+        "exact_claim_source_url_match",
+        "DME_name_match_to_existing_entity_candidate_not_legal_person"
       ],
-      "relationship_status": "evidence_linked",
-      "related_igod_membership_ids": []
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-002"
+      ]
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-GAZETTE-2025-12-30",
@@ -263,17 +268,22 @@
     },
     {
       "source_id": "SRC-GAD-PHME-MERGER-ORDER-2024",
-      "related_entity_ids": [],
+      "related_entity_ids": [
+        "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE"
+      ],
       "related_system_observation_ids": [],
       "related_tender_ids": [],
       "related_claim_ids": [
         "CLM-PHME-MERGER-GAD-2024"
       ],
       "link_basis": [
-        "exact_claim_source_url_match"
+        "exact_claim_source_url_match",
+        "DME_name_match_to_existing_entity_candidate_not_legal_person"
       ],
-      "relationship_status": "evidence_linked",
-      "related_igod_membership_ids": []
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-002"
+      ]
     },
     {
       "source_id": "SRC-GAD-BUSINESS-ALLOCATION-RULES-INDEX",
@@ -1081,17 +1091,22 @@
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20240212-30",
-      "related_entity_ids": [],
+      "related_entity_ids": [
+        "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE"
+      ],
       "related_system_observation_ids": [],
       "related_tender_ids": [],
       "related_claim_ids": [
         "CLM-GAD-ALLOCATION-20240212-30-INDEX"
       ],
       "link_basis": [
-        "exact_claim_source_url_match"
+        "exact_claim_source_url_match",
+        "DME_name_match_to_existing_entity_candidate_not_legal_person"
       ],
-      "relationship_status": "evidence_linked",
-      "related_igod_membership_ids": []
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-002"
+      ]
     },
     {
       "source_id": "SRC-GAD-ALLOCATION-20240322-110",
@@ -2874,12 +2889,15 @@
     },
     {
       "source_id": "SRC-IGOD-P1-WEBSITE-002",
-      "related_entity_ids": [],
+      "related_entity_ids": [
+        "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE"
+      ],
       "related_system_observation_ids": [],
       "related_tender_ids": [],
       "related_claim_ids": [],
       "link_basis": [
-        "igod_membership_official_website_url_exact_match"
+        "igod_membership_official_website_url_exact_match",
+        "DME_name_match_to_existing_entity_candidate_not_legal_person"
       ],
       "relationship_status": "membership_linked",
       "related_igod_membership_ids": [
@@ -3927,6 +3945,66 @@
         "explicit_dif_system_attribution_in_official_slbc_agenda",
         "exact_source_url_claim_match",
         "membership_to_existing_entity_candidate"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-DME-CAG-SFAR-2024-25",
+      "related_entity_ids": [
+        "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DME-CAG-SFAR-2024-25"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-002"
+      ],
+      "link_basis": [
+        "CAG_explicitly_names_DME_as_BCO_for_Grant_52",
+        "exact_source_url_claim_match",
+        "existing_entity_candidate_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-DME-PIB-STATE-EXPANSION-2026",
+      "related_entity_ids": [
+        "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DME-PIB-MEDICAL-EDUCATION-2026"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-002"
+      ],
+      "link_basis": [
+        "official_Ministry_release_on_MP_medical_education_capacity",
+        "exact_source_url_claim_match",
+        "statewide_context_not_DME_internal_attribution"
+      ],
+      "relationship_status": "evidence_linked"
+    },
+    {
+      "source_id": "SRC-DME-RECRUITMENT-LETTER-2023",
+      "related_entity_ids": [
+        "MP-HOD-MEDICAL-EDUCATION-DIRECTORATE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DME-RECRUITMENT-PORTAL-ORDER-2023"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-002"
+      ],
+      "link_basis": [
+        "DME_letterhead_and_official_instruction",
+        "exact_source_url_claim_match",
+        "existing_entity_candidate_match"
       ],
       "relationship_status": "linked"
     }

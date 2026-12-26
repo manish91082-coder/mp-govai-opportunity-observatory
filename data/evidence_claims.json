@@ -4149,5 +4149,44 @@
     "confidence": "high_for_historical_description_not_current_runtime",
     "scope_limit": "Institution-level research only. No borrower, beneficiary, bank-customer or personal financial data ingested.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-DME-CAG-SFAR-2024-25",
+    "claim_text": "CAG's State Finances Audit Report for Madhya Pradesh 2024-25 identifies DME Bhopal as BCO for Grant No.52. It records approved budget ₹4,930.82 crore, release ₹4,758.70 crore, expenditure ₹3,838.89 crore and unspent provision ₹1,091.93 crore (22%); ₹21.64 crore original-budget and ₹0.91 crore expenditure differences between AG and BCO records; ₹1,074.51 crore savings in 15 schemes; ₹879.98 crore surrender on 31-Mar-2025; 10 CSS, no UCs for 2023-24/2024-25 in reviewed records, ₹312.72 crore unspent SNA balances, ₹4.84 crore short State share in four schemes, ₹34.16 crore not distributed to DDOs in seven schemes, and PD Account 31 with ₹36.78 crore inoperative balance since 15-Sep-2022. FY2024-25 audit observations, not current status.",
+    "publisher": "Comptroller and Auditor General of India",
+    "source_url": "https://www.digitalreports.cag.gov.in/sfar/madhyapradesh/chapter/2?from=app-2.8",
+    "published_date": "2026",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_CAG_report_chapter_reviewed",
+    "confidence": "high_for_audit_figures_and_department_reply_as_published",
+    "scope_limit": "FY2024-25 audit observations; not current 2026-27 operating status. No student-level, employee or bank credentials ingested.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-DME-PIB-MEDICAL-EDUCATION-2026",
+    "claim_text": "A Ministry of Health and Family Welfare PIB release dated 18-Sep-2026 reports MP MBBS seats at 6,120 in 2026 compared with 5,600 previously, government-college super-speciality seats at 73 and private-college seats at 53; PPP colleges at Dhar, Panna, Katni and Betul targeted for Dec-2027, completed buildings at Chhatarpur, Damoh and Budhni, and Ujjain building expected in 2027. Dated statewide Ministry statement, not DME internal system data.",
+    "publisher": "Ministry of Health and Family Welfare, Government of India / Press Information Bureau",
+    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312228&lang=1&reg=48",
+    "published_date": "2026-09-18",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_ministry_press_release_reviewed",
+    "confidence": "high_for_dated_PIB_statement",
+    "scope_limit": "Statewide dated capacity statement; not independent verification of college-wise readiness.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-DME-RECRUITMENT-PORTAL-ORDER-2023",
+    "claim_text": "DME Letter No.26/IT/DME/2023 dated 15-May-2023, hosted by Government Medical College Chhindwara, directs Deans to publish recruitment notices and online forms for Satna recruitment and references mpmedicaleducation.com/public/instructions. Historical workflow evidence; current portal availability, operator and data controller unknown.",
+    "publisher": "Directorate of Medical Education, Madhya Pradesh; hosted by Government Medical College Chhindwara",
+    "source_url": "https://www.govtmedicalcollegechhindwara.ac.in/upload/online_recruitment_gmcsatna18052023.pdf",
+    "published_date": "2023-05-15",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_DME_letter_hosted_by_government_medical_college_reviewed",
+    "confidence": "high_for_letter_content_not_current_portal_runtime",
+    "scope_limit": "Historical recruitment instruction only; no candidate PII or outcomes used.",
+    "review_required": true
   }
 ]
