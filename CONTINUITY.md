@@ -2950,3 +2950,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Added five GeM discovery leads: one closed lab-consumables bid with secondary-index award indication (official contract not verified), plus four non-technology goods bids indexed to close 08-Jan-2027. All remain pending official GeM lifecycle checks; none are technology tenders.
 - No medico-legal case, post-mortem, victim, accused, witness, doctor or investigation data ingested. No source monitors enabled.
 - Next: IGOD-MP-DIRECTORATES-005 Directorate of Sainik Welfare. Keep DMLI establishment/reporting-order verification, DHS/MedSakshya interface clarification and GeM lifecycle checks open.
+
+
+### Validation addendum — Execution 22 accepted (26 December 2026)
+- Main-branch validation run `51965904315` completed SUCCESS on commit `ff2f8d4d4a6de45c548c2b828f992e9f2dbece61`.
+- Dataset validation passed: 272 registered sources; no fabricated entity/tender/opportunity totals.
+- Deterministic evidence-quality snapshot matched; 237 claims had exact registered source-URL matches; 0 broken relationship foreign keys; 5 older sources remain explicitly unlinked; 0 automated sources enabled.
+- Structure suite: 325 tests passed, including new DMLI checks; JavaScript syntax checks passed.
+- DMLI has one candidate entity and one P1 profile; formal parentage/establishment order remain unverified. Five procurement leads remain pending, all non-technology goods; they are not counted as IT/AI tenders or awards.
+- MedLEaPR/MedSakshya remains explicitly attributed to Directorate of Health Services per NIC sources, not DMLI.
+- Current main SHA at validation: `ff2f8d4d4a6de45c548c2b828f992e9f2dbece61`.
