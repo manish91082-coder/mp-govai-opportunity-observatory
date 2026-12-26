@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-26",
-  "count": 7,
+  "count": 8,
   "profiles": [
     {
       "schema_version": "1.0",
@@ -3030,6 +3030,230 @@
         "Obtain non-personal aggregate application volumes, turnaround, pending age, rejection reasons and grievance data by district",
         "Verify Employment Exchange integration/data-sharing authority and re-employment outcome reporting",
         "Retrieve official GeM bid IDs/AOCs for UPS and printer leads; confirm taxi tender lifecycle and any other IT procurement"
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false
+    },
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-DSSL-001",
+      "generated_at": "2026-12-26",
+      "institution": {
+        "membership_id": "IGOD-MP-DIRECTORATES-006",
+        "display_name": "Directorate of Small Savings and State Lotteries, Madhya Pradesh",
+        "canonical_entity_id": "MP-DIR-SMALL-SAVINGS-LOTTERIES",
+        "entity_type_assessment": "IGOD lists a Directorate; the MPHC 2019 departmental roster lists it under Finance. The current establishment instrument, reporting line and relationship to Directorate of Institutional Finance remain unresolved.",
+        "verification_status": "partially_verified_from_official_public_sources",
+        "identity_scope": "Unique exact-name candidate supported by official directory/roster and an official central-government operational SOP; not legal establishment or current organogram verification."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Finance Department, Government of Madhya Pradesh",
+          "relationship": "MPHC 2019 departmental roster and IGOD 2026 Finance category list place the Directorate under Finance.",
+          "status": "official_roster_and_directory_observation_not_current_order",
+          "evidence_ids": [
+            "EV-SW-MPHC-FINANCE-ROSTER-2019",
+            "EV-SW-IGOD-FINANCE-2026",
+            "EV-SW-DOPPFI-FINANCE-ABOUT-US-2024"
+          ],
+          "caveat": "DoPPFI's official 2024 self-description lists five Finance directorates but omits this Directorate. No current signed GAD/Finance reporting order or organogram retrieved; parent_entity_id deliberately remains null."
+        },
+        {
+          "parent_name": "Directorate of Institutional Finance, Government of Madhya Pradesh",
+          "relationship": "Department of Posts SB Order 06/2022 lists DIF as the MP-specific contact/address in Annexure-B for ASLAAS-5 card supply indents, while the generic SOP assigns the indent/issue function to the Directorate of Small Savings/DSSOs or authority prescribed by it.",
+          "status": "functional_interface_observed_identity_equivalence_unverified",
+          "evidence_ids": [
+            "EV-SW-DOP-ASLAAS-ROLE-2022",
+            "EV-SW-DOP-MP-DIF-CONTACT-2022"
+          ],
+          "caveat": "This may reflect delegation, a functional nodal arrangement or an organisational change. It is not evidence of merger, renaming or legal identity equivalence."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "Small-savings promotional/agent-support administration is the likely state-level remit indicated by the Directorate's official name and the Department of Posts SOP's Directorate/DSSO role in ASLAAS-5 card supply.",
+          "evidence_ids": [
+            "EV-SW-DOP-ASLAAS-ROLE-2022"
+          ],
+          "status": "official central SOP documents a specific role; full current MP mandate and authority need state-owner confirmation"
+        },
+        {
+          "function": "The Department of Posts SOP describes a state Directorate of Small Savings / District Small Savings Officer function for placing ASLAAS-5 card indents and issuing printed cards to MPKBY agents.",
+          "evidence_ids": [
+            "EV-SW-DOP-ASLAAS-ROLE-2022"
+          ],
+          "status": "published 2022 operational role; current MP implementation not verified"
+        },
+        {
+          "function": "The Directorate title includes State Lotteries, but no current MP lottery scheme, draw, operator, licensing order or operative state legal position was verified in this research pass.",
+          "evidence_ids": [
+            "EV-SW-IGOD-DIRECTORATE-LISTING"
+          ],
+          "status": "scope identified by directory name only; activity and legal status unverified"
+        }
+      ],
+      "existing_systems": [],
+      "processes": [
+        {
+          "process": "ASLAAS-5 card indent, printing, supply and issue to MPKBY agents",
+          "stages": [
+            "Directorate of Small Savings / District Small Savings Officers or authority prescribed by the Directorate place half-yearly indents for ASLAAS-5 cards to the designated Postal Stores Depot",
+            "The indent schedule in SB Order 06/2022 gives 15 January and 15 July as the respective half-yearly deadlines",
+            "The identified PSD arranges local printing and supply of cards to the Directorate / District Small Savings Officers",
+            "District Small Savings Officers issue cards to MPKBY agents under their jurisdiction"
+          ],
+          "source_evidence_ids": [
+            "EV-SW-DOP-ASLAAS-ROLE-2022"
+          ],
+          "status": "official Department of Posts SOP describes the generic process; MP Annexure-B names Directorate of Institutional Finance as the state contact, so current MP authority and implementation need validation",
+          "scope_limit": "No live workflow walkthrough, current agent counts, district roster, stock/indent records, card serial data or service-level performance reviewed."
+        }
+      ],
+      "audit_findings": [],
+      "public_activity_observations": [
+        {
+          "observation": "Department of Posts SB Order 06/2022 provides a documented inter-governmental supply workflow for ASLAAS-5 cards. It assigns the generic indent/issue role to the Directorate of Small Savings/DSSOs, but its MP-specific Annexure-B lists Directorate of Institutional Finance as the MP contact for PSD Bhopal.",
+          "period": "Order dated 1 April 2022",
+          "scope": "National SOP with one Madhya Pradesh-specific contact entry",
+          "source_evidence_ids": [
+            "EV-SW-DOP-ASLAAS-ROLE-2022",
+            "EV-SW-DOP-MP-DIF-CONTACT-2022"
+          ],
+          "classification": "dated_official_operational_reference_not_current_MP_execution_verification"
+        },
+        {
+          "observation": "The Department of Economic Affairs Annual Report 2025-26 identifies the Union Budget Division as administrator of the listed central Small Savings Schemes and NSSF matters. State-level Directorate research must therefore focus on state-specific administrative/agent-support responsibilities rather than claim ownership of central scheme rules.",
+          "period": "FY 2025-26 annual report",
+          "scope": "Government of India / Department of Economic Affairs",
+          "source_evidence_ids": [
+            "EV-SW-DEA-CENTRAL-SCHEMES-2025-26"
+          ],
+          "classification": "official_central_policy_boundary"
+        }
+      ],
+      "automation_hypotheses": [
+        {
+          "hypothesis": "ASLAAS-5 indent, stock, serial-number and district issue tracking",
+          "potential": "high",
+          "evidence_basis": "Department of Posts SOP describes half-yearly indents, local PSD printing, supply to Directorate/DSSOs and issue to MPKBY agents.",
+          "guardrails": [
+            "First verify whether this workflow is still active and which MP office is the competent authority",
+            "Use aggregate inventory and card serial ranges; restrict agent/depositor personal data",
+            "No autonomous appointment, eligibility, sanction or financial transaction",
+            "Integrate with existing postal/state records only with written system-owner approval"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-DOP-ASLAAS-ROLE-2022",
+            "EV-SW-DOP-MP-DIF-CONTACT-2022"
+          ]
+        },
+        {
+          "hypothesis": "District small-savings office and agent-support operations dashboard",
+          "potential": "medium",
+          "evidence_basis": "The SOP establishes district small-savings officers and jurisdictional agent card issuance as role families; no current district roster or workload data was available.",
+          "guardrails": [
+            "Do not infer office coverage or active agent counts",
+            "Use only owner-approved aggregate district data",
+            "No agent ranking or adverse decisions by AI",
+            "Human officer remains accountable for stock, issue and compliance"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-DOP-ASLAAS-ROLE-2022"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-SW-IGOD-DIRECTORATE-LISTING",
+          "publisher": "Integrated Government Online Directory (IGOD), National Informatics Centre",
+          "title": "Directorates / Commissionerates — Madhya Pradesh",
+          "url": "https://igod.gov.in/sg/MP/E004/organizations",
+          "locator": "15-entry Directorates / Commissionerates list; Directorate of Small Savings and State Lotteries appears as a named entry",
+          "published": "retrieved 26 December 2026",
+          "source_class": "official_government_directory",
+          "claims": [
+            "Exact directory membership IGOD-MP-DIRECTORATES-006"
+          ],
+          "confidence": "high_for_displayed_directory_name_only"
+        },
+        {
+          "evidence_id": "EV-SW-MPHC-FINANCE-ROSTER-2019",
+          "publisher": "High Court of Madhya Pradesh",
+          "title": "Department / Organisation list — Madhya Pradesh",
+          "url": "https://www.mphc.gov.in/PDF/department_State_updated.pdf",
+          "locator": "Finance Department section; Directorate of Small Savings and State Lotteries listed below it",
+          "published": "2019",
+          "source_class": "official_state_department_roster",
+          "claims": [
+            "Historical Finance Department placement"
+          ],
+          "confidence": "high_for_2019_roster_only"
+        },
+        {
+          "evidence_id": "EV-SW-DOP-ASLAAS-ROLE-2022",
+          "publisher": "Department of Posts, Ministry of Communications, Government of India",
+          "title": "SB Order No. 06/2022 — ASLAAS-5 SOP",
+          "url": "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=6542",
+          "locator": "SOP pages 1–2, paragraphs I–III; page 13 Annexure-B; page 18 Annexure-E flow",
+          "published": "2022-04-01",
+          "source_class": "official_central_government_order_and_sop",
+          "claims": [
+            "DSSF/DSSO indent and card issue role",
+            "Half-yearly indent dates",
+            "PSD printing/supply and DSSO issue to MPKBY agents"
+          ],
+          "confidence": "high_for_published_SOP_text_not_current_MP_implementation"
+        },
+        {
+          "evidence_id": "EV-SW-DOP-MP-DIF-CONTACT-2022",
+          "publisher": "Department of Posts, Ministry of Communications, Government of India",
+          "title": "SB Order No. 06/2022 — Annexure-B MP contact entry",
+          "url": "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=6542",
+          "locator": "Annexure-B, page 13, row 21",
+          "published": "2022-04-01",
+          "source_class": "official_central_government_order_annexure",
+          "claims": [
+            "MP contact/address for ASLAAS-5 indents is listed as Directorate of Institutional Finance"
+          ],
+          "confidence": "high_for_exact_annexure_entry_not_identity_equivalence"
+        },
+        {
+          "evidence_id": "EV-SW-DEA-CENTRAL-SCHEMES-2025-26",
+          "publisher": "Department of Economic Affairs, Ministry of Finance, Government of India",
+          "title": "Annual Report 2025-2026 — Budget Division / National Savings Section",
+          "url": "https://dea.gov.in/files/annual_reports_documents/FINAL%20ANNUAL%20REPORT%20ENGLISH%20with%20cover%20%282%29.pdf",
+          "locator": "Chapter I, Budget Division paragraphs 2.1.3 and 2.2.4.1–2.2.4.3",
+          "published": "2026",
+          "source_class": "official_central_government_annual_report",
+          "claims": [
+            "Budget Division administers central Small Savings Schemes and handles NSI/NSSF matters"
+          ],
+          "confidence": "high_for_central_scheme_administration_as_published"
+        }
+      ],
+      "procurement": [],
+      "gaps": [
+        "No original Directorate establishment instrument or current signed GAD/Finance reporting order retrieved",
+        "Current relationship between DSSF and Directorate of Institutional Finance is unresolved: IGOD/MPHC list DSSF; DoPPFI 2024 self-description omits it; India Post 2022 lists DIF as MP ASLAAS-5 contact",
+        "Current district small-savings office / DSSO structure, jurisdictions and MPKBY appointing-authority roster not obtained",
+        "Current ASLAAS-5 process execution, card volumes, agent counts, stock, lead times, exception handling and audit trail not independently verified",
+        "No institution-specific official digital system, public API, hosting, vendor, integration or cybersecurity evidence located in this pass; absence from public search is not proof none exists",
+        "Current MP lottery law status, repeal/savings position, state rules, notifications, scheme/draw/agent activity and competent authority not verified from primary state Gazette records",
+        "No technology tender or procurement record reliably linked to this institution in this pass; tender search was not treated as exhaustive",
+        "Central Small Savings Scheme policy/administration belongs to the Union Department of Economic Affairs Budget Division as published in its 2025-26 Annual Report; MP state office's precise residual functions need a current state order"
+      ],
+      "next_verification_actions": [
+        "Retrieve the current GAD/Finance allocation-of-business schedule and signed Finance order/organogram showing DSSF and DIF separately or documenting reassignment/merger",
+        "Ask the authorised Finance/DIF/DSSF owner to confirm who currently acts as MPKBY appointing authority and ASLAAS-5 indent authority; obtain current SOP and district roster",
+        "Obtain non-personal aggregate data by district for indents, cards printed/received/issued, stock-outs, lead times and agent support; do not collect depositor/agent personal records in the Observatory",
+        "Confirm whether the ASLAAS-5 workflow remains active after the 2022 Department of Posts SOP and whether any digital inventory/agent system is in use",
+        "Retrieve original MP Gazette/India Code state-law record and current notifications to establish the operative status of the M.P. Lottery Pratibandh Adhiniyam, 1993 and any State Lottery rules/schemes",
+        "Search MP Tenders/GeM/CPPP with exact current issuer identity and manual review; retain CAPTCHA and access controls"
       ],
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
