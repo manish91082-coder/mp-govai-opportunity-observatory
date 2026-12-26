@@ -2896,3 +2896,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Added four evidence refs, source registry and claim records, one IT hardware tender candidate, P1 queue update and regression tests. Legal instrument, organisation chart, current DPO roster and owner validation remain open.
 - MPPCB procurement follow-up: secondary tender-result index reports 08-May-2024 award of 2023 Integrated Web and Mobile Based Portal System Integrator tender to Kerala State Electronics Development Corporation Ltd., value ₹13.33 crore. Official AOC/work order not yet retrieved; secondary lead only, not confirmed implementation. Official 2023 pre-RFP confirms integrated portal scope; 2025 RTWQMS cancellation is a separate tender.
 - Next: inspect e_DPF attachment and current DoPPFI establishment orders; verify GeM award/delivery; obtain MPPCB official AOC/work order and acceptance/AMC evidence; continue P1 profiles.
+
+
+#### Checkpoint 19 validation acceptance (26 December 2026)
+- GitHub Actions #760 SUCCESS on commit `bbb29295722f40e949bd017059c1e361a45a2c62`.
+- Data validation passed with 255 registered sources and no fabricated entity/tender/opportunity totals.
+- Evidence quality audit matched the checked-in datasets: 220 claims, 255 sources, 250 source-relationship records, 13 tender records, 0 broken relationship references, 0 enabled sources, 5 sources without explicit relationship (retained visibly), and 3 duplicate exact-URL groups (not auto-merged).
+- Structure suite: 309 tests passed.
+- P1 evidence profile count is now 3: DTCP, MPPCB and DoPPFI. Only 3 of 67 P1 queue candidates have institution profiles; this is not statewide completion.
+- Current GitHub main HEAD: `bbb29295722f40e949bd017059c1e361a45a2c62`.
+- Production deployment remains behind latest data commit due Vercel daily deployment API quota; latest data must not be described as live until a new exact-SHA deployment and smoke verification succeeds.

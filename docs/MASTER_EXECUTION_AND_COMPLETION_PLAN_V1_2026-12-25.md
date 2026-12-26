@@ -747,3 +747,12 @@ If no measurable contribution exists, do not add the work.
 - Kept official website office count, 2023 pre-RFP count and two 2025 operational addressee lists distinct; sanctioned roster unresolved.
 - CI test assertion corrections: #753/#754 failed on stale expectations; #755 and #756 passed after tests were aligned with 11 evidence records and separate historic/cancelled procurement types. #756 passed all 304 tests.
 - Vercel build for commit 0a0a5c0 is READY and smoke tests passed, but its data snapshot is prior to final 8fc456 data correction. Latest Vercel deploy attempt blocked by 402 daily API deployment quota; do not claim final 11-record data is live. Retry after quota reset and verify.
+
+
+### Checkpoint 19 — CI acceptance and project state
+- DoPPFI profile is the third evidence-backed P1 institution profile, with 4 evidence references, 3 existing system groups, 5 process surfaces, 5 unvalidated automation hypotheses, one field-office footprint observation and one IT-hardware procurement candidate.
+- Provenance integrated into source registry, evidence claims, source relationships and tender candidate inventory. No personal employee/pensioner data included.
+- GitHub Actions #760 SUCCESS: data validation passed (255 sources), evidence quality audit passed (220 claims, 250 relationship rows, zero broken references), and all 309 structure tests passed.
+- P1 progress: 3 institution profiles / 67 P1 candidates. Do not imply broad coverage or validated government opportunities.
+- Production remains on an earlier Vercel build because daily API deployment quota blocked the exact latest-SHA deployment. Retry after quota reset and smoke-test data version.
+- Next research gates: DoPPFI e_DPF attachment, current DPO roster, GeM award/delivery and formal establishment orders; MPPCB official AOC/work order/acceptance/AMC for the 2023 integrated portal SI and RTWQMS follow-on/cancellation status.
