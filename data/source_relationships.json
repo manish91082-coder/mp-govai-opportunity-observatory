@@ -3,14 +3,14 @@
   "generated_at": "2026-12-26",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "source_count": 278,
-    "linked_to_entity_system_or_tender": 71,
+    "source_count": 281,
+    "linked_to_entity_system_or_tender": 74,
     "evidence_claim_only": 123,
     "no_explicit_relationship": 12,
-    "unique_entities_linked": 64,
+    "unique_entities_linked": 65,
     "system_observations_linked": 30,
     "tenders_linked": 19,
-    "evidence_claim_links": 243,
+    "evidence_claim_links": 247,
     "membership_linked_sources": 66,
     "sector_roster_linked_sources": 1
   },
@@ -138,7 +138,8 @@
       "relationship_status": "evidence_linked",
       "related_igod_membership_ids": [
         "IGOD-MP-DIRECTORATES-003",
-        "IGOD-MP-DIRECTORATES-005"
+        "IGOD-MP-DIRECTORATES-005",
+        "IGOD-MP-DIRECTORATES-006"
       ]
     },
     {
@@ -4347,6 +4348,63 @@
       "relationship_status": "linked",
       "related_igod_membership_ids": [
         "IGOD-MP-DIRECTORATES-005"
+      ]
+    },
+    {
+      "source_id": "SRC-MPHC-FINANCE-DEPT-ROSTER-2019",
+      "related_entity_ids": [
+        "MP-DIR-SMALL-SAVINGS-LOTTERIES"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SW-MPHC-FINANCE-ROSTER-2019"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_national_scope_reference"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-006"
+      ]
+    },
+    {
+      "source_id": "SRC-DOP-SB-ORDER-06-2022",
+      "related_entity_ids": [
+        "MP-DIR-SMALL-SAVINGS-LOTTERIES"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SW-DOP-SB-ORDER-06-2022-ASLAAS-ROLE",
+        "CLM-SW-DOP-SB-ORDER-06-2022-MP-DIF-CONTACT"
+      ],
+      "link_basis": [
+        "explicit_DSSF_role_and_separate_MP_DIF_contact_reference_not_identity_equivalence"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-006"
+      ]
+    },
+    {
+      "source_id": "SRC-DEA-ANNUAL-REPORT-2025-26-SMALL-SAVINGS",
+      "related_entity_ids": [
+        "MP-DIR-SMALL-SAVINGS-LOTTERIES"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SW-DEA-CENTRAL-SCHEMES-2025-26"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_national_scope_reference"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-006"
       ]
     }
   ]
