@@ -651,3 +651,10 @@ If no measurable contribution exists, do not add the work.
 - CI #738 failed one pre-existing sorting test that asserted the old event-listener implementation. The sort handler now resets page offset to zero before reloading; all five pagination-specific tests passed and 268 other tests passed.
 - Updated the stale test to assert the new intended handler. No production code was changed to silence the failure.
 - Rerun CI before acceptance.
+
+#### Checkpoint 12 acceptance result
+- CI #738 failed due to one stale sort-handler assertion; pagination-specific tests passed. Updated assertion to reflect reset-offset-and-reload semantics.
+- CI #739 SUCCESS.
+- Vercel production deployment for 14bbb04 READY; homepage and JS HTTP 200.
+- Seven production sort modes returned HTTP 200. Limit=5, offsets 0 and 5 returned distinct records for the current 12-row dataset.
+- This is production API/asset verification, not full browser end-to-end acceptance. Phase 2 remains open.

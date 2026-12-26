@@ -2769,3 +2769,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - CI #738 failed one existing test in test_tender_server_sort.py because that test still expected the old direct event-handler string after the sort listener was deliberately changed to reset pagination before reloading. The five new pagination tests passed; 268 other tests passed.
 - This is a stale regression assertion, not a runtime failure. Updated the assertion to verify the new intended reset-and-reload handler. No production code was weakened or changed in this correction.
 - Corrective CI rerun is required before acceptance.
+
+#### Checkpoint 12 acceptance result
+- Initial CI #738 exposed one stale pre-existing assertion expecting the old sort event listener. The five new pagination tests passed; 268 other tests passed. The assertion was updated to match the intended offset-reset handler.
+- Corrective CI #739 SUCCESS.
+- Vercel production deployment for pagination commit 14bbb04 is READY.
+- Production homepage and deployed JS returned HTTP 200; deployed JS contains pagination controls.
+- Production API smoke: all seven allowlisted sort modes (recent, title_asc, title_desc, deadline_asc, deadline_desc, issuer_asc, status_asc) returned HTTP 200. Two title-ascending pages at limit=5, offsets 0 and 5 returned distinct tender IDs; current dataset total=12. This validates sampled server-side pagination and sorting, not exhaustive UI interaction.
+- Phase 2 remains IN PROGRESS pending interactive browser/accessibility/responsive acceptance and broader dataset coverage.
