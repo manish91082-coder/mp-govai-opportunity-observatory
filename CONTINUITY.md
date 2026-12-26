@@ -2784,3 +2784,10 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Added accessible labels and five regression tests checking category option coverage, accessible controls, filter application, deterministic sort modes and event wiring.
 - This is a discovery/review UX improvement over existing evidence. It does not increase verified entity count or resolve the 134 unmatched IGOD memberships.
 - CI and production verification pending.
+
+#### Checkpoint 13 acceptance result
+- CI #741 SUCCESS on implementation commit 8a5f7ea.
+- Vercel production deployment for 8a5f7ea is READY (deployment dpl_4zsduxuSjrnoJWL28fb7FECvizqu).
+- Canonical production homepage and deployed app.js returned HTTP 200; deployed JS contains both P1 category-filter and sort controls.
+- Accepted as a registry review UX increment only. No institution identity, legal status, parentage, ownership or source-data count was changed or promoted.
+- The 67 P1 records remain directory memberships, not verified legal entities; the broader 136-membership crosswalk still has 2 exact name candidates and 134 unmatched memberships. The next substantive registry task is evidence-backed identity and parent relationship resolution, not further cosmetic controls.

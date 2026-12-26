@@ -664,3 +664,9 @@ If no measurable contribution exists, do not add the work.
 - The controls operate only on directory candidates and do not infer legal entity status, ownership or parentage.
 - Added five regression tests for category coverage, accessibility, filtering, sorting and event wiring.
 - No source data or legal classifications were changed. CI and production verification pending.
+
+#### Checkpoint 13 acceptance result
+- CI #741 SUCCESS.
+- Vercel production deployment for 8a5f7ea READY; production homepage and app.js HTTP 200; deployed JS includes P1 category filter and sort.
+- Accepted only as review UX. No data status or legal classification was promoted.
+- 67 P1 rows remain directory candidates; among 136 IGOD memberships, 2 have exact entity-name candidates and 134 remain unmatched. Next substantive work: evidence-backed identity and parentage resolution, not more UI polish.
