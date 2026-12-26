@@ -619,3 +619,11 @@ If no measurable contribution exists, do not add the work.
 - CI #733 exposed one remaining external tender link inside the detail dialog. The table-row correction alone was incomplete.
 - Removed that residual anchor and retained the official URL as escaped, non-clickable provenance text. Regression test already asserts absence of outbound anchor.
 - Do not mark this checkpoint accepted until the corrective commit's CI and production deployment are verified.
+
+### Phase 2 execution checkpoint 10 — tender document archive metadata surface (26 December 2026)
+- Added read-only /api/tender-documents?tender_id=... over existing govai.tender_versions. It returns metadata and a conservative content-availability indicator, never a public document URL.
+- Tender detail now loads and displays the manifest in-platform; empty archive state explicitly says no archived document metadata is registered.
+- No external portal scraping, CAPTCHA bypass, fabricated documents or unsupported archive claims.
+- Added five regression tests covering read-only endpoint, tender ID requirement, metadata-only response, UI integration and honest empty state.
+- This does not implement document ingestion, object storage, OCR/full-text search, PDF viewing or corrigendum extraction. Those remain open until permitted source access and storage design are established.
+- Acceptance pending CI and production smoke.

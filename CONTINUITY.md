@@ -2733,3 +2733,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Treated the failure as a real defect, not a test nuisance. Removed the remaining outbound anchor and retained the official URL as escaped, non-clickable provenance text.
 - Existing regression test now covers the internal detail block and asserts no outbound tender link remains there.
 - Corrective follow-up commit: residual link removed. Re-run CI is required before declaring this execution accepted.
+
+### Phase 2 execution checkpoint 10 — tender document archive metadata surface (26 December 2026)
+- Added read-only GET /api/tender-documents?tender_id=... over the existing govai.tender_versions table. The endpoint requires a tender ID, returns version metadata and exposes a boolean content-availability indicator only when an approved storage/content reference exists.
+- Tender detail now requests the manifest and renders an in-platform archive section. Empty archive is explicitly described as no archived document metadata registered; no claim is made that NIT/RFP/BOQ/corrigenda are available.
+- No source portal is crawled, no CAPTCHA/authentication is bypassed, no external document URL is exposed as a viewer, and no tender document is fabricated or ingested.
+- Added five regression tests for read-only access, required ID, metadata-only semantics, in-platform manifest rendering and explicit empty-state disclosure.
+- Limitation: govai.tender_versions currently has no demonstrated content-storage implementation in this checkpoint. This is a metadata discovery surface, not a PDF/text viewer or ingestion pipeline. Next step requires an approved document storage design and source permission/official feed.
+- Acceptance pending CI and production API/UI smoke.

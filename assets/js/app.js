@@ -1434,9 +1434,25 @@
     $("#record-detail-title").textContent=title;
     $("#record-detail-subtitle").textContent=subtitle;
     $("#record-detail-content").innerHTML=body;
+    if(type==="tender") body += '<section class="detail-section" id="tender-document-manifest"><h4>In-platform document archive</h4><p class="muted">Checking archived document metadata…</p></section>';
     modal.hidden=false;modal.setAttribute("aria-hidden","false");
     modal.querySelector(".record-detail-dialog").focus();
     document.body.classList.add("record-detail-open");
+    if(type==="tender") {
+      const manifest=$("#tender-document-manifest");
+      fetch("/api/tender-documents?tender_id="+encodeURIComponent(id),{headers:{"Accept":"application/json"},cache:"no-store"})
+        .then(response=>response.json().then(data=>({ok:response.ok,data})))
+        .then(({ok,data})=>{
+          if(!manifest||!manifest.isConnected)return;
+          if(!ok||!data.ok) { manifest.innerHTML='<h4>In-platform document archive</h4><p class="muted">Archive metadata is currently unavailable. This does not mean a document exists or is archived.</p>';return; }
+          const docs=data.records||[];
+          manifest.innerHTML='<h4>In-platform document archive</h4>'+(docs.length
+            ? '<ul>'+docs.map(doc=>'<li>'+esc(doc.version_label||doc.version_id)+' · '+esc(doc.published_at||"Date not recorded")+' · '+(doc.document_available_in_platform?'Content reference available; viewer validation pending':'Metadata only; document content not archived')+'</li>').join("")+'</ul>'
+            : '<p class="muted">No archived document metadata is registered for this tender. NIT/RFP/BOQ/corrigenda have not been confirmed as archived.</p>');
+        }).catch(()=>{
+          if(manifest&&manifest.isConnected)manifest.innerHTML='<h4>In-platform document archive</h4><p class="muted">Archive metadata could not be loaded.</p>';
+        });
+    }
   }
   function closeRecordDetail() {
     const modal=$("#record-detail-modal");if(!modal)return;
