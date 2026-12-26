@@ -1,7 +1,7 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const API_BASE = "";
-  const state = { tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
+  const state = { p1Category: "all", p1Sort: "name_asc", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", assistant: "AI Research Assistant", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -358,7 +358,11 @@
       metric("Alternate official website candidates", p1Summary.alternate_official_website_candidates || 0, "Government directory/document linked; not directly verified"),
       metric("Stale directory lifecycle alerts", p1Summary.mpse_stale_directory_alerts || 0, "MP Stock Exchange 2015 SEBI exit order")
     ].join("");
-    const p1Visible = p1Records.filter(x => `${x.display_name} ${x.directory_category} ${x.membership_id} ${x.verification_status}`.toLowerCase().includes(q));
+    const p1Visible = p1Records.filter(x => (state.p1Category === "all" || x.directory_category === state.p1Category) && `${x.display_name} ${x.directory_category} ${x.membership_id} ${x.verification_status}`.toLowerCase().includes(q)).sort((a,b) => {
+      const av=state.p1Sort==="category_asc"?a.directory_category:state.p1Sort==="status_asc"?a.verification_status:a.display_name;
+      const bv=state.p1Sort==="category_asc"?b.directory_category:state.p1Sort==="status_asc"?b.verification_status:b.display_name;
+      return String(av||"").localeCompare(String(bv||""),"en",{sensitivity:"base"}) || String(a.display_name||"").localeCompare(String(b.display_name||""));
+    });
     $("#p1-institution-queue-count").textContent = `Showing ${p1Visible.length} of ${p1Records.length} priority candidates. Legal parentage, establishment instruments and organisation charts are not yet verified. System/tender counts appear only where an exact canonical entity-ID link exists.`;
     $("#p1-institution-queue-table").innerHTML = p1Visible.length ? p1Visible.map(x => {
       const c = p1CoverageMap.get(x.membership_id) || {};
@@ -1557,6 +1561,8 @@
   $("#live-entity-search")?.addEventListener("input", loadLiveEntities);
   $("#live-entity-type")?.addEventListener("change", loadLiveEntities);
   $("#live-entity-refresh")?.addEventListener("click", loadLiveEntities);
+  $("#p1-institution-category")?.addEventListener("change", e => { state.p1Category=e.target.value; renderEntities(); });
+  $("#p1-institution-sort")?.addEventListener("change", e => { state.p1Sort=e.target.value; renderEntities(); });
   $("#live-tender-search")?.addEventListener("input", () => { state.tenderOffset=0; loadLiveTenders(); });
   $("#live-tender-status")?.addEventListener("change", () => { state.tenderOffset=0; loadLiveTenders(); });
   $("#live-tender-sort")?.addEventListener("change", () => { state.tenderOffset=0; loadLiveTenders(); });

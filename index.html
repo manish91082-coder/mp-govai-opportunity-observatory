@@ -63,6 +63,22 @@
 <article class="panel" style="margin-bottom:14px">
   <div class="section-head"><div><h3>Priority institutional verification queue · P1</h3><p>Directorates, attached offices, commissions, statutory bodies, boards, PSUs and companies. प्रत्येक candidate का IGOD listing, official website और identity verification status अलग रखा गया है।</p></div><span class="badge badge-pending">67 research candidates · not 67 verified entities</span></div>
   <div id="p1-institution-queue-summary" class="grid-two"></div>
+  <div class="toolbar" style="margin:10px 0">
+    <select id="p1-institution-category" class="select" aria-label="Filter priority institutions by IGOD category">
+      <option value="all">All priority categories</option>
+      <option value="Directorates / Commissionerates">Directorates / Commissionerates</option>
+      <option value="Attached / Subordinated Offices">Attached / Subordinated Offices</option>
+      <option value="Commissions / Committees">Commissions / Committees</option>
+      <option value="Statutory / Autonomous Bodies">Statutory / Autonomous Bodies</option>
+      <option value="Boards / Undertakings">Boards / Undertakings</option>
+      <option value="PSUs / JVs / Companies / Societies">PSUs / JVs / Companies / Societies</option>
+    </select>
+    <select id="p1-institution-sort" class="select" aria-label="Sort priority institutions">
+      <option value="name_asc">Institution name A–Z</option>
+      <option value="category_asc">Category A–Z</option>
+      <option value="status_asc">Verification status A–Z</option>
+    </select>
+  </div>
   <p id="p1-institution-queue-count" class="panel-sub"></p>
   <div class="table-panel table-wrap"><table><thead><tr><th>Institution candidate</th><th>IGOD category</th><th>Official website</th><th>Directory evidence</th><th>Entity identity match</th><th>Systems</th><th>Tenders</th><th>Additional evidence / lifecycle</th><th>Verification status</th></tr></thead><tbody id="p1-institution-queue-table"></tbody></table></div>
   <p class="muted">Website listing does not prove legal identity, parentage, ownership or current operation. Missing establishment instruments and organisation charts remain explicit research gaps. Search above filters this queue.</p>

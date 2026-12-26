@@ -2777,3 +2777,10 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Production homepage and deployed JS returned HTTP 200; deployed JS contains pagination controls.
 - Production API smoke: all seven allowlisted sort modes (recent, title_asc, title_desc, deadline_asc, deadline_desc, issuer_asc, status_asc) returned HTTP 200. Two title-ascending pages at limit=5, offsets 0 and 5 returned distinct tender IDs; current dataset total=12. This validates sampled server-side pagination and sorting, not exhaustive UI interaction.
 - Phase 2 remains IN PROGRESS pending interactive browser/accessibility/responsive acceptance and broader dataset coverage.
+
+### Phase 1 execution checkpoint 13 — P1 institutional registry controls (26 December 2026)
+- Added a dedicated IGOD category filter and deterministic A–Z sort controls to the existing 67-record P1 institutional verification queue.
+- Filters are explicitly scoped to the P1 candidate queue; they do not reclassify records or imply legal identity, ownership or parentage.
+- Added accessible labels and five regression tests checking category option coverage, accessible controls, filter application, deterministic sort modes and event wiring.
+- This is a discovery/review UX improvement over existing evidence. It does not increase verified entity count or resolve the 134 unmatched IGOD memberships.
+- CI and production verification pending.

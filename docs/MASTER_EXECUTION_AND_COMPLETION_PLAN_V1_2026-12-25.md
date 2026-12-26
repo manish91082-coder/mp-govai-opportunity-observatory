@@ -658,3 +658,9 @@ If no measurable contribution exists, do not add the work.
 - Vercel production deployment for 14bbb04 READY; homepage and JS HTTP 200.
 - Seven production sort modes returned HTTP 200. Limit=5, offsets 0 and 5 returned distinct records for the current 12-row dataset.
 - This is production API/asset verification, not full browser end-to-end acceptance. Phase 2 remains open.
+
+### Phase 1 execution checkpoint 13 — P1 institutional registry controls (26 December 2026)
+- Added IGOD category filtering and deterministic name/category/status sorting to the existing 67-record P1 verification queue.
+- The controls operate only on directory candidates and do not infer legal entity status, ownership or parentage.
+- Added five regression tests for category coverage, accessibility, filtering, sorting and event wiring.
+- No source data or legal classifications were changed. CI and production verification pending.
