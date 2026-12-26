@@ -29,4 +29,20 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
  def test_source_references_are_present(self):
   self.assertGreaterEqual(len(P["evidence"]),7)
   self.assertTrue(all(x["url"].startswith("https://") for x in P["evidence"]))
+
+ def test_mppcb_profile_has_audit_backed_system_findings_and_scope(self):
+  m=next(x for x in D["profiles"] if x["profile_id"]=="P1-MPPCB-001")
+  self.assertEqual(m["institution"]["membership_id"],"IGOD-MP-BOARDS-012")
+  self.assertEqual(len(m["evidence"]),8)
+  self.assertTrue(any("XGN" in x["system_name"] for x in m["existing_systems"]))
+  self.assertTrue(any("60.39%" in x["finding"] for x in m["audit_findings"]))
+  self.assertTrue(all(x["status"]=="research_hypothesis_not_owner_validated" for x in m["automation_hypotheses"]))
+ def test_historical_pre_rfp_is_not_misrepresented_as_live_tender(self):
+  m=next(x for x in D["profiles"] if x["profile_id"]=="P1-MPPCB-001")
+  self.assertTrue(all("historical_pre_rfp" in x["status"] for x in m["technology_procurement"]))
+  self.assertFalse(m["owner_validated"])
+ def test_renderer_includes_process_and_procurement_context(self):
+  self.assertIn("Documented operational processes",APP)
+  self.assertIn("Technology procurement history / references",APP)
+
 if __name__=="__main__":unittest.main()

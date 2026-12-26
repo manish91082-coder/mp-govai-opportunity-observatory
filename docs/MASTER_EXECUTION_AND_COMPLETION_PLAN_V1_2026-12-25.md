@@ -715,3 +715,12 @@ If no measurable contribution exists, do not add the work.
 - Production smoke tests: homepage, app.js, data.js and new P1 evidence profile JSON returned HTTP 200. Deployed app renderer and dataset loader include the new profile; dataset exposes DTCP profile P1-DTCP-001, 8 evidence references and 3 historical audit findings.
 - This is asset/data smoke acceptance, not human visual browser acceptance or Government owner validation.
 - Continue with evidence-led P1 profiles; do not bulk infer identity, systems or AI opportunities without source support.
+
+### Phase 1 execution checkpoint 17 — second P1 profile: MPPCB
+- Added MPPCB profile `P1-MPPCB-001` (IGOD-MP-BOARDS-012), taking structured evidence-backed P1 profiles to 2.
+- Eight evidence records: official MPPCB pages, government inspection SOP, CAG Report No. 2 of 2024 and MPPCB historical pre-RFP consultation document.
+- Existing systems documented: XGN, IEMS, real-time pollution monitoring, e-Office/MIS/CS MONIT. Listing is not runtime/API/uptime verification.
+- Recorded conflicting office counts (14 regional + 3 district on current Introduction page; 15 regional + 3 district in historical pre-RFP notice) as unresolved.
+- CAG historical sample findings include 202/510 water-quality tests (60.39% shortfall) across 34 test-checked ULBs during 2017-18 to 2021-22, hardcopy inspection reports not in XGN in sampled cases, and selected consent-status discrepancies. No statewide/current generalisation.
+- Four AI hypotheses remain owner-unvalidated. Historical pre-RFP system integrator consultation is treated only as procurement history, not a live tender.
+- Dashboard now renders documented processes and procurement history within each profile. Regression tests added. CI/deployment acceptance pending.

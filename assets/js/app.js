@@ -410,14 +410,16 @@
     const primaryProfiles = data().p1_primary_evidence_profiles?.profiles || [];
     $("#p1-primary-evidence-profile-count").textContent = `${primaryProfiles.length} evidence-backed profiles`;
     $("#p1-primary-evidence-profiles").innerHTML = primaryProfiles.map(p => {
-      const institution = p.institution || {}, evidence = p.evidence || [], findings = p.audit_findings || [], systems = p.existing_systems || [], hypotheses = p.automation_hypotheses || [], relationships = p.administrative_relationships || [];
+      const institution = p.institution || {}, evidence = p.evidence || [], findings = p.audit_findings || [], systems = p.existing_systems || [], hypotheses = p.automation_hypotheses || [], relationships = p.administrative_relationships || [], processes = p.processes || [], procurements = p.technology_procurement || [];
       return `<article class="panel" style="margin:12px 0">
         <div class="section-head"><div><h3>${esc(institution.display_name)}</h3><p class="panel-sub">${esc(institution.membership_id)} · ${esc(institution.verification_status)}</p></div><span class="badge badge-pending">Partially verified</span></div>
         <p><strong>Administrative relationship:</strong> ${relationships.map(r=>esc(r.parent_name)+" · "+esc(r.status)).join("; ")}</p><p class="muted">${esc(institution.identity_scope)}</p>
-        <div class="grid-two"><div><h4>Documented systems</h4><ul>${systems.map(s=>`<li><strong>${esc(s.system_name)}</strong><div class="muted">${esc(s.runtime_status)}</div></li>`).join("")}</ul></div><div><h4>Historical audit findings</h4><ul>${findings.map(f=>`<li>${esc(f.finding)}<div class="muted">${esc(f.period)}</div></li>`).join("")}</ul></div></div>
+        <div class="grid-two"><div><h4>Documented systems</h4><ul>${systems.map(s=>`<li><strong>${esc(s.system_name)}</strong><div class="muted">${esc(s.runtime_status)}</div></li>`).join("")}</ul></div><div><h4>Historical audit findings</h4><ul>${findings.map(f=>`<li><strong>${esc(f.classification || "Finding")}</strong>: ${esc(f.finding)}<div class="muted">${esc(f.period)}</div></li>`).join("")}</ul></div></div>
+        <h4>Documented operational processes</h4><ul>${processes.map(x=>`<li><strong>${esc(x.process)}</strong><div class="muted">${esc(x.status)} · ${esc((x.stages||[]).join(" → "))}</div></li>`).join("")}</ul>
         <h4>AI / automation hypotheses · not owner validated</h4><ul>${hypotheses.map(x=>`<li><strong>${esc(x.hypothesis)}</strong><div class="muted">${esc(x.status)}</div></li>`).join("")}</ul>
+        <h4>Technology procurement history / references</h4><ul>${procurements.map(x=>`<li><strong>${esc(x.document)}</strong><div class="muted">${esc(x.status)} · ${esc(x.notes)}</div></li>`).join("")}</ul>
         <h4>Evidence references</h4><ul>${evidence.map(e=>`<li><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><div class="muted">${esc(e.publisher)} · ${esc(e.locator)}</div></li>`).join("")}</ul>
-        <p class="muted">Legal parentage verified: No · Current system runtime verified: No · Owner validation: No. Research findings and hypotheses only.</p></article>`;
+        <p class="muted">Legal parentage verified: ${p.legal_parentage_verified ? "Yes" : "No"} · Current system runtime verified: ${p.current_operational_status_verified ? "Yes" : "No"} · Owner validation: ${p.owner_validated ? "Yes" : "No"}. Research findings and hypotheses only.</p></article>`;
     }).join("") || '<p class="muted">No primary-evidence profiles available yet.</p>';
     const coverageData = data().entity_coverage || {};
     const coverageRows = coverageData.records || [];

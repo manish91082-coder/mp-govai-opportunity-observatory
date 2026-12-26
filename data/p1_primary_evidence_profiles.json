@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-26",
-  "count": 1,
+  "count": 2,
   "profiles": [
     {
       "schema_version": "1.0",
@@ -337,6 +337,405 @@
         "Check current regional/Bhopal plan publication status after the audit report",
         "Map all district office processes and municipal handoffs",
         "Link relevant technology tenders only after exact issuer/institution identity is verified"
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false
+    },
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-MPPCB-001",
+      "generated_at": "2026-12-26",
+      "institution": {
+        "membership_id": "IGOD-MP-BOARDS-012",
+        "display_name": "Madhya Pradesh Pollution Control Board, Madhya Pradesh",
+        "canonical_entity_id": null,
+        "entity_type_assessment": "State Pollution Control Board; statutory organisation constituted in 1974 per MPPCB's own pre-RFP consultation notice. Exact constituting notification and current legal amendments not independently inspected.",
+        "verification_status": "partially_verified_from_official_and_CAG_evidence",
+        "identity_scope": "Institution and statutory character corroborated by MPPCB primary document. Environment Department administrative association appears on official website breadcrumb. Current formal reporting/appointment/administrative-control orders and board composition need separate verification."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Environment Department, Government of Madhya Pradesh",
+          "relationship": "departmental association shown in official MPPCB website navigation/breadcrumb",
+          "status": "official_site_association_observed_formal_control_order_not_verified",
+          "evidence_ids": [
+            "EV-MPPCB-WEBSITE-2026"
+          ],
+          "caveat": "Official website breadcrumb establishes departmental association but does not by itself establish every statutory control, appointment or reporting relationship."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "Implement and administer assigned environmental legislation including Water Act 1974, Air Act 1981, Environment Protection Act 1986 (specified provisions), Public Liability Insurance Act 1991 and relevant State waste-control law.",
+          "evidence_ids": [
+            "EV-MPPCB-INTRO-2026",
+            "EV-MPPCB-RFP-2019"
+          ],
+          "status": "official_board_description"
+        },
+        {
+          "function": "Monitor air, water and noise quality and environmental conditions through field offices and monitoring infrastructure.",
+          "evidence_ids": [
+            "EV-MPPCB-INTRO-2026",
+            "EV-MPPCB-RFP-2019"
+          ],
+          "status": "official_board_description"
+        },
+        {
+          "function": "Consent and authorisation management, industrial inspections, waste management, laboratory testing, public grievances, legal matters and RTI.",
+          "evidence_ids": [
+            "EV-MPPCB-RFP-2019",
+            "EV-MPPCB-TECHNICAL-2026"
+          ],
+          "status": "official_documented_functional_scope"
+        }
+      ],
+      "existing_systems": [
+        {
+          "system_name": "XGN / Extended Green Node",
+          "system_type": "consent, authorisation and compliance monitoring application",
+          "documented_capabilities": [
+            "CTE/CTO consent workflow",
+            "Consolidated Consent and Authorisation module for plastic, e-waste and solid waste",
+            "consent/renewal reporting",
+            "online compliance reporting by regulated units"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-CAG-2024",
+            "EV-MPPCB-INSPECTION-SOP"
+          ],
+          "runtime_status": "official website and CAG report document system existence; current runtime/API/integration/uptime not independently tested",
+          "system_owner": "MPPCB (system association documented)",
+          "system_relationship": "core existing system; do not duplicate; verify current version and operational controls"
+        },
+        {
+          "system_name": "IEMS Portal",
+          "system_type": "e-governance portal / system reference",
+          "documented_capabilities": [
+            "official website links IEMS portal"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-WEBSITE-2026"
+          ],
+          "runtime_status": "link presence observed; modules, ownership, live status and relation to XGN not verified"
+        },
+        {
+          "system_name": "Real-time Pollution Monitoring",
+          "system_type": "air/water/noise monitoring links and monitoring network",
+          "documented_capabilities": [
+            "live air quality links",
+            "live water quality links",
+            "noise quality monitoring section"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-INTRO-2026",
+            "EV-MPPCB-WEBSITE-2026"
+          ],
+          "runtime_status": "official links and capabilities listed; data feeds, sensor coverage, calibration and uptime not independently audited"
+        },
+        {
+          "system_name": "e-Office, MIS and CS MONIT",
+          "system_type": "internal administrative / monitoring systems",
+          "documented_capabilities": [
+            "e-Office for office use",
+            "MIS login for office use",
+            "CS MONIT listed in e-governance"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-WEBSITE-2026"
+          ],
+          "runtime_status": "website listing only; modules, actual use and integration not verified"
+        }
+      ],
+      "processes": [
+        {
+          "process": "Consent to Establish / Consent to Operate and renewal",
+          "stages": [
+            "Industry applies through online XGN channel",
+            "Required documents and fees are submitted",
+            "Board scrutiny and inspection as applicable",
+            "Consent/authorisation decision and validity recorded",
+            "Compliance/renewal monitored"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-INSPECTION-SOP",
+            "EV-MPPCB-CAG-2024"
+          ],
+          "status": "officially_documented_workflow; current detailed SLA and all role stages not verified"
+        },
+        {
+          "process": "Environmental inspection and compliance follow-up",
+          "stages": [
+            "Select regulated unit / inspection trigger",
+            "Regional officer and team conduct inspection",
+            "Inspection findings recorded",
+            "Compliance directions and follow-up action tracked"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-INSPECTION-SOP",
+            "EV-MPPCB-CAG-2024"
+          ],
+          "status": "inspection requirement documented; CAG found sampled inspection reports being processed in hardcopy rather than XGN during audit period"
+        },
+        {
+          "process": "Environmental laboratory and quality monitoring",
+          "stages": [
+            "Collect air/water/waste samples",
+            "Laboratory analysis and quality checks",
+            "Record results",
+            "Compare with prescribed standards and consent conditions",
+            "Escalate exceedances and follow-up"
+          ],
+          "source_evidence_ids": [
+            "EV-MPPCB-RFP-2019",
+            "EV-MPPCB-CAG-2024"
+          ],
+          "status": "functions documented; lab information system implementation/current integration not verified"
+        }
+      ],
+      "audit_findings": [
+        {
+          "finding": "In 34 test-checked ULBs, MPPCB conducted 202 water-quality tests against 510 required tests at waste processing/landfill sites during 2017-18 to 2021-22, a 60.39% shortfall. The report says nine test-checked ULBs had no such testing during that period.",
+          "period": "2017-18 to 2021-22; CAG Report No. 2 of 2024",
+          "scope": "34 test-checked ULBs, not statewide universal coverage",
+          "source_evidence_ids": [
+            "EV-MPPCB-CAG-WATER-2024"
+          ],
+          "classification": "historical_audit_finding_sample_scope"
+        },
+        {
+          "finding": "CAG noted inspection reports for red and highly polluting industries were being processed in hardcopy office files and not in XGN software.",
+          "period": "Audit period examined in CAG Report No. 2 of 2024",
+          "scope": "Audited cases described by CAG; not asserted as current practice",
+          "source_evidence_ids": [
+            "EV-MPPCB-CAG-XGN-2024"
+          ],
+          "classification": "historical_audit_finding_current_state_unverified"
+        },
+        {
+          "finding": "CAG identified cases in sampled plastic/e-waste sectors where units without valid CCA/authorisation were shown as operational in XGN, and action was not found on record in the audited sample.",
+          "period": "Data reviewed mainly April 2017 to January 2023; CAG Report No. 2 of 2024",
+          "scope": "Sampled units only; no claim about present records",
+          "source_evidence_ids": [
+            "EV-MPPCB-CAG-XGN-2024"
+          ],
+          "classification": "historical_audit_finding_sample_scope"
+        }
+      ],
+      "technology_procurement": [
+        {
+          "document": "Invitation for Pre-RFP Consultation: Selection of System Integrator for Consent Management and Monitoring System",
+          "issuer": "Madhya Pradesh Pollution Control Board",
+          "url": "https://www.mppcb.mp.gov.in/proc/RFP_Pre-Conference_Meeting.pdf",
+          "status": "historical_pre_rfp_consultation_document; current tender status not established",
+          "scope": [
+            "enhanced consent management",
+            "real-time pollution monitoring",
+            "self-disclosure/compliance",
+            "inspection management",
+            "waste management",
+            "LIMS",
+            "CMMS dashboards",
+            "IoT sensor-based monitoring",
+            "legal case management",
+            "grievance management"
+          ],
+          "evidence_ids": [
+            "EV-MPPCB-RFP-2019"
+          ],
+          "notes": "This is a historical pre-RFP consultation document, not a verified live tender. Do not create an active tender record from it. Use it as a technology roadmap/procurement antecedent and search official procurement records for any later award, implementation, AMC or replacement."
+        }
+      ],
+      "automation_hypotheses": [
+        {
+          "hypothesis": "XGN compliance exception intelligence: reconcile consent validity, unit operational status, renewal dates, inspection evidence and enforcement action to surface mismatches for officer review.",
+          "potential": "high",
+          "evidence_basis": "CAG reported historical cases where sampled units without valid CCA/authorisation were shown as operational in XGN.",
+          "guardrails": [
+            "Read-only analytics initially",
+            "Explainable rule references and source records",
+            "No automatic closure, penalty or enforcement decision"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-MPPCB-CAG-XGN-2024"
+          ]
+        },
+        {
+          "hypothesis": "Inspection workflow digitisation and evidence capture integrated with XGN or its successor, eliminating parallel hard-copy tracking where authorised.",
+          "potential": "high",
+          "evidence_basis": "CAG found sampled inspection reports processed in hardcopy; old MPPCB pre-RFP included Inspection Management System.",
+          "guardrails": [
+            "Existing-system enhancement first",
+            "Officer sign-off and immutable audit trail",
+            "No unauthorised access to regulated-industry confidential data"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-MPPCB-CAG-XGN-2024",
+            "EV-MPPCB-RFP-2019"
+          ]
+        },
+        {
+          "hypothesis": "Risk-based sampling and monitoring scheduler for air/water quality at waste processing and landfill sites, with missed-test alerts and lab-result traceability.",
+          "potential": "high",
+          "evidence_basis": "CAG identified a historical water-quality testing shortfall; MPPCB pre-RFP included RTPMS and LIMS modules.",
+          "guardrails": [
+            "Sampling frequency from current applicable rules",
+            "Calibrated instruments and lab QA",
+            "Alerts are decision support, not evidence of violation"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-MPPCB-CAG-WATER-2024",
+            "EV-MPPCB-RFP-2019"
+          ]
+        },
+        {
+          "hypothesis": "Integrated environmental operations dashboard connecting consent, inspection, lab, waste and monitoring indicators with district/region drill-down.",
+          "potential": "high",
+          "evidence_basis": "MPPCB pre-RFP explicitly envisaged integration and CMMS dashboards across existing/proposed applications.",
+          "guardrails": [
+            "Confirm whether the historic upgrade was delivered before specifying new scope",
+            "Data lineage, role-based access and reconciliation indicators",
+            "No double-counting across source systems"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-MPPCB-RFP-2019"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-MPPCB-INTRO-2026",
+          "publisher": "Madhya Pradesh Pollution Control Board",
+          "title": "Introduction",
+          "url": "https://mppcb.mp.gov.in/Introduction.aspx",
+          "locator": "Official board introduction; statutory acts, mandate and field-office statement",
+          "published": null,
+          "source_class": "official_board_primary_webpage",
+          "claims": [
+            "Board implements listed environmental legislation",
+            "Board states its objective and field monitoring network"
+          ],
+          "confidence": "high_for_published_board_description"
+        },
+        {
+          "evidence_id": "EV-MPPCB-WEBSITE-2026",
+          "publisher": "Madhya Pradesh Pollution Control Board",
+          "title": "Official website navigation and e-governance inventory",
+          "url": "https://www.mppcb.mp.gov.in/",
+          "locator": "Home page sections: Consent Management, e-Governance, Real Time Monitoring, IEMS, XGN, e-Office, MIS, CS MONIT",
+          "published": null,
+          "source_class": "official_board_primary_webpage",
+          "claims": [
+            "XGN and IEMS listed",
+            "real-time monitoring, e-Office, MIS and CS MONIT listed"
+          ],
+          "confidence": "high_for_link_listing_not_runtime"
+        },
+        {
+          "evidence_id": "EV-MPPCB-TECHNICAL-2026",
+          "publisher": "Madhya Pradesh Pollution Control Board",
+          "title": "Technical Section Information",
+          "url": "https://www.mppcb.mp.gov.in/Technical.aspx",
+          "locator": "Technical section page",
+          "published": null,
+          "source_class": "official_board_primary_webpage",
+          "claims": [
+            "Technical section publishes consent, authorisation, waste management, public hearing and office order information"
+          ],
+          "confidence": "high_for_published_page_content"
+        },
+        {
+          "evidence_id": "EV-MPPCB-INSPECTION-SOP",
+          "publisher": "Government of Madhya Pradesh / Invest MP",
+          "title": "Inspection Checklists — Pollution Control Board",
+          "url": "https://invest.mp.gov.in/cis_portal/assets/pdf/Inspection_Checklists_PCB.pdf",
+          "locator": "SOP of Inspection",
+          "published": null,
+          "source_class": "government_inspection_sop",
+          "claims": [
+            "Applications for CTE/CTO and authorisation submitted through MPPCB XGN portal",
+            "Inspection conducted under Water Act, Air Act and Environment Protection Act provisions"
+          ],
+          "confidence": "high_for_documented_SOP"
+        },
+        {
+          "evidence_id": "EV-MPPCB-CAG-WATER-2024",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Report No. 2 of 2024 — Performance Audit on Waste Management in Urban Local Bodies",
+          "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2022/Report-WM-English-Final---28.06.2024-signed-0676953401f7ba0.48824106.pdf",
+          "locator": "Chapter 2, paragraph 2.19.4, pages 49-50; Appendix 2.6",
+          "published": "2024",
+          "source_class": "constitutional_auditor_primary_report",
+          "claims": [
+            "202 tests conducted against 510 required in 34 test-checked ULBs during 2017-18 to 2021-22",
+            "60.39% shortfall; no water testing in nine sampled ULBs during the period"
+          ],
+          "confidence": "high_for_audit_sample_and_period"
+        },
+        {
+          "evidence_id": "EV-MPPCB-CAG-XGN-2024",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Report No. 2 of 2024 — XGN monitoring and inspection observations",
+          "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2022/Report-WM-English-Final---28.06.2024-signed-0676953401f7ba0.48824106.pdf",
+          "locator": "Chapter 2 paragraph 2.19.4; Chapter 4 paragraphs 4.1.8 and 4.2.3, PDF pages 50 and 108-110",
+          "published": "2024",
+          "source_class": "constitutional_auditor_primary_report",
+          "claims": [
+            "Inspection reports in sampled cases processed in hardcopy and not in XGN",
+            "CAG identified sampled plastic/e-waste units with CCA/authorisation status discrepancies in XGN"
+          ],
+          "confidence": "high_for_historical_audit_observations"
+        },
+        {
+          "evidence_id": "EV-MPPCB-RFP-2019",
+          "publisher": "Madhya Pradesh Pollution Control Board",
+          "title": "Invitation for Pre-RFP Consultation — Consent Management and Monitoring System",
+          "url": "https://www.mppcb.mp.gov.in/proc/RFP_Pre-Conference_Meeting.pdf",
+          "locator": "Invitation, pages 1-2; publication date not visible in inspected copy",
+          "published": null,
+          "source_class": "official_board_historical_procurement_planning_document",
+          "claims": [
+            "MPPCB describes itself as statutory organisation constituted in 1974",
+            "Pre-RFP scope includes consent, inspection, lab, waste, real-time monitoring, IoT, legal and grievance modules"
+          ],
+          "confidence": "high_for_document_contents; current tender/award status unknown"
+        },
+        {
+          "evidence_id": "EV-MPPCB-PUBLICATION-2026",
+          "publisher": "Madhya Pradesh Pollution Control Board",
+          "title": "Annual reports and administrative report listing",
+          "url": "https://www.mppcb.mp.gov.in/Publicrelation.aspx",
+          "locator": "Public Relation section; annual reports 2024-25, 2023-24 and administrative report 2025-26 listed",
+          "published": null,
+          "source_class": "official_board_primary_webpage",
+          "claims": [
+            "Official website lists Annual Report 2024-25 and administrative report 2025-26"
+          ],
+          "confidence": "high_for_listing_not_report_contents"
+        }
+      ],
+      "gaps": [
+        "Exact constituting notification / Gazette instrument not separately retrieved",
+        "Current board composition, appointment and administrative control orders not verified",
+        "Official site and pre-RFP document differ on regional office count (14 regional + 3 district on introduction page versus 15 regional + 3 district in pre-RFP notice); current sanctioned/operating office roster unresolved",
+        "XGN, IEMS, RTPMS and e-Office actual production runtime, API, uptime, data owner and integration status not tested",
+        "Historical pre-RFP consultation date, subsequent RFP publication, award, implementation and AMC status not verified",
+        "Current status of CAG findings after audit period not established",
+        "No active MPPCB tender linked or verified in this profile"
+      ],
+      "next_verification_actions": [
+        "Retrieve current board constitution/appointment and Environment Department administrative orders",
+        "Obtain current field office roster and reconcile 14 versus 15 regional office discrepancy",
+        "Inspect Annual Report 2024-25 and Administrative Report 2025-26 for current systems and performance evidence",
+        "Search MP eProcurement, GeM and CPPP for subsequent CMMS/XGN/LIMS/IMS awards and maintenance contracts; verify issuer and status",
+        "If authorised access becomes available, validate XGN workflows and system integration with role-level demonstrations only"
       ],
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
