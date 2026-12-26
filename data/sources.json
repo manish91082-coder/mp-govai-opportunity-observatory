@@ -4517,5 +4517,53 @@
     "evidence_grade": "S",
     "last_verified_at": "2026-12-26",
     "notes": "Secondary index reports bid GEM/2026/B/7941804 opened 20-Aug-2026 and closed 31-Aug-2026 for monthly local sedan taxi hiring; official GeM lifecycle/AOC not verified."
+  },
+  {
+    "source_id": "SRC-MPHC-FINANCE-DEPT-ROSTER-2019",
+    "publisher": "High Court of Madhya Pradesh",
+    "title": "Department / Organisation list — Madhya Pradesh (updated departmental roster)",
+    "url": "https://www.mphc.gov.in/PDF/department_State_updated.pdf",
+    "source_type": "official_state_department_roster",
+    "scope": "High Court-hosted departmental roster; lists Directorate of Small Savings and State Lotteries under Finance Department. Historical snapshot, not a current GAD allocation order.",
+    "published_date": "2019",
+    "evidence_grade": "V1",
+    "notes": "Official High Court-hosted roster; administrative list only, not the legal instrument establishing reporting relationship.",
+    "host": "www.mphc.gov.in",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "last_verified_at": "2026-12-26"
+  },
+  {
+    "source_id": "SRC-DOP-SB-ORDER-06-2022",
+    "publisher": "Department of Posts, Ministry of Communications, Government of India",
+    "title": "SB Order No. 06/2022 — SOP for printing and supply of AAR Books, ASLAAS-5 Cards and POSB Cheques",
+    "url": "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=6542",
+    "source_type": "official_central_government_order_and_sop",
+    "scope": "Official 1-Apr-2022 order and 18-page SOP; generic Directorate of Small Savings/DSSO process plus MP-specific Annexure-B contact reference to Directorate of Institutional Finance.",
+    "published_date": "2022-04-01",
+    "evidence_grade": "V1",
+    "notes": "Order is operationally useful but its MP Annexure-B names Directorate of Institutional Finance while generic procedure refers to Directorate of Small Savings/DSSOs. Does not establish merger or current 2026 authority.",
+    "host": "utilities.cept.gov.in",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "last_verified_at": "2026-12-26"
+  },
+  {
+    "source_id": "SRC-DEA-ANNUAL-REPORT-2025-26-SMALL-SAVINGS",
+    "publisher": "Department of Economic Affairs, Ministry of Finance, Government of India",
+    "title": "Annual Report 2025-2026 — Budget Division / National Savings Section",
+    "url": "https://dea.gov.in/files/annual_reports_documents/FINAL%20ANNUAL%20REPORT%20ENGLISH%20with%20cover%20%282%29.pdf",
+    "source_type": "official_central_government_annual_report",
+    "scope": "Defines central Budget Division responsibility for Small Savings Schemes and NSSF; used to distinguish Union scheme administration from MP state-level office functions.",
+    "published_date": "2026",
+    "evidence_grade": "V1",
+    "notes": "National policy and scheme administration context only; does not establish MP Directorate's administrative parentage.",
+    "host": "dea.gov.in",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "last_verified_at": "2026-12-26"
   }
 ]
