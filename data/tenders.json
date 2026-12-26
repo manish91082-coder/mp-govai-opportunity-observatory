@@ -972,5 +972,265 @@
       "reviewer_role": "research_agent",
       "notes": "Do not infer award or delivery; exclude officer names/emails from source table."
     }
+  },
+  {
+    "tender_id": "2026_DMLI_8275857",
+    "reference_number": "GEM/2026/B/8275857",
+    "title": "Laboratory consumables bundle",
+    "description": "Secondary index reports award; official contract not verified.",
+    "issuer_name_as_published": "Directorate Of Medico Legal Institute Bhopal||Home Department Madhya Pradesh",
+    "issuing_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "issuer_resolution_status": "issuer_label_match_entity_candidate; formal_reporting_order_pending",
+    "issuer_resolution_confidence": 0.85,
+    "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8275857",
+    "official_portal_url": "https://bidplus.gem.gov.in/",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [],
+    "technology_relevance_candidate": "non_technology_goods_candidate",
+    "classification_status": "non_technology_procurement_candidate",
+    "classification_version": "manual-secondary-index-review-1.0",
+    "matched_signals": [],
+    "publish_date": "2026-11-16",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2026-12-01",
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "secondary_index_only_pending_official_check",
+    "status_checked_at": "2026-12-26T00:00:00Z",
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-26T00:00:00Z",
+    "last_seen_at": "2026-12-26T00:00:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-DMLI-TENDER-GEM-2026-B-8275857"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-26T00:00:00Z",
+        "change_type": "secondary_index_discovery",
+        "source_document_id": null,
+        "summary": "Secondary index reports award; official contract not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_official_portal_recheck",
+      "reviewed_at": "2026-12-26T00:00:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+    }
+  },
+  {
+    "tender_id": "2026_DMLI_8412048",
+    "reference_number": "GEM/2026/B/8412048",
+    "title": "General Purpose Hand Gloves (V2)",
+    "description": "Secondary index lists open bid; official GeM recheck required.",
+    "issuer_name_as_published": "Directorate Of Medico Legal Institute Bhopal||Home Department Madhya Pradesh",
+    "issuing_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "issuer_resolution_status": "issuer_label_match_entity_candidate; formal_reporting_order_pending",
+    "issuer_resolution_confidence": 0.85,
+    "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8412048",
+    "official_portal_url": "https://bidplus.gem.gov.in/",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [],
+    "technology_relevance_candidate": "non_technology_goods_candidate",
+    "classification_status": "non_technology_procurement_candidate",
+    "classification_version": "manual-secondary-index-review-1.0",
+    "matched_signals": [],
+    "publish_date": "2026-12-18",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2027-01-08",
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "secondary_index_only_pending_official_check",
+    "status_checked_at": "2026-12-26T00:00:00Z",
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-26T00:00:00Z",
+    "last_seen_at": "2026-12-26T00:00:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-DMLI-TENDER-GEM-2026-B-8412048"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-26T00:00:00Z",
+        "change_type": "secondary_index_discovery",
+        "source_document_id": null,
+        "summary": "Secondary index lists open bid; official GeM recheck required."
+      }
+    ],
+    "review": {
+      "review_status": "needs_official_portal_recheck",
+      "reviewed_at": "2026-12-26T00:00:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+    }
+  },
+  {
+    "tender_id": "2026_DMLI_8412229",
+    "reference_number": "GEM/2026/B/8412229",
+    "title": "Detachable Surgical Blades (Bard Parker Type)",
+    "description": "Secondary index lists open bid; official GeM recheck required.",
+    "issuer_name_as_published": "Directorate Of Medico Legal Institute Bhopal||Home Department Madhya Pradesh",
+    "issuing_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "issuer_resolution_status": "issuer_label_match_entity_candidate; formal_reporting_order_pending",
+    "issuer_resolution_confidence": 0.85,
+    "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8412229",
+    "official_portal_url": "https://bidplus.gem.gov.in/",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [],
+    "technology_relevance_candidate": "non_technology_goods_candidate",
+    "classification_status": "non_technology_procurement_candidate",
+    "classification_version": "manual-secondary-index-review-1.0",
+    "matched_signals": [],
+    "publish_date": "2026-12-18",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2027-01-08",
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "secondary_index_only_pending_official_check",
+    "status_checked_at": "2026-12-26T00:00:00Z",
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-26T00:00:00Z",
+    "last_seen_at": "2026-12-26T00:00:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-DMLI-TENDER-GEM-2026-B-8412229"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-26T00:00:00Z",
+        "change_type": "secondary_index_discovery",
+        "source_document_id": null,
+        "summary": "Secondary index lists open bid; official GeM recheck required."
+      }
+    ],
+    "review": {
+      "review_status": "needs_official_portal_recheck",
+      "reviewed_at": "2026-12-26T00:00:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+    }
+  },
+  {
+    "tender_id": "2026_DMLI_8412291",
+    "reference_number": "GEM/2026/B/8412291",
+    "title": "Absorbent Cotton (Sterile and Non-Sterile)",
+    "description": "Secondary index lists open bid; official GeM recheck required.",
+    "issuer_name_as_published": "Directorate Of Medico Legal Institute Bhopal||Home Department Madhya Pradesh",
+    "issuing_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "issuer_resolution_status": "issuer_label_match_entity_candidate; formal_reporting_order_pending",
+    "issuer_resolution_confidence": 0.85,
+    "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8412291",
+    "official_portal_url": "https://bidplus.gem.gov.in/",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [],
+    "technology_relevance_candidate": "non_technology_goods_candidate",
+    "classification_status": "non_technology_procurement_candidate",
+    "classification_version": "manual-secondary-index-review-1.0",
+    "matched_signals": [],
+    "publish_date": "2026-12-18",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2027-01-08",
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "secondary_index_only_pending_official_check",
+    "status_checked_at": "2026-12-26T00:00:00Z",
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-26T00:00:00Z",
+    "last_seen_at": "2026-12-26T00:00:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-DMLI-TENDER-GEM-2026-B-8412291"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-26T00:00:00Z",
+        "change_type": "secondary_index_discovery",
+        "source_document_id": null,
+        "summary": "Secondary index lists open bid; official GeM recheck required."
+      }
+    ],
+    "review": {
+      "review_status": "needs_official_portal_recheck",
+      "reviewed_at": "2026-12-26T00:00:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+    }
+  },
+  {
+    "tender_id": "2026_DMLI_8412527",
+    "reference_number": "GEM/2026/B/8412527",
+    "title": "Plastic Grocery Container (V3)",
+    "description": "Secondary index lists open bid; official GeM recheck required.",
+    "issuer_name_as_published": "Directorate Of Medico Legal Institute Bhopal||Home Department Madhya Pradesh",
+    "issuing_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "issuer_resolution_status": "issuer_label_match_entity_candidate; formal_reporting_order_pending",
+    "issuer_resolution_confidence": 0.85,
+    "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8412527",
+    "official_portal_url": "https://bidplus.gem.gov.in/",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [],
+    "technology_relevance_candidate": "non_technology_goods_candidate",
+    "classification_status": "non_technology_procurement_candidate",
+    "classification_version": "manual-secondary-index-review-1.0",
+    "matched_signals": [],
+    "publish_date": "2026-12-18",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2027-01-08",
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "secondary_index_only_pending_official_check",
+    "status_checked_at": "2026-12-26T00:00:00Z",
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-26T00:00:00Z",
+    "last_seen_at": "2026-12-26T00:00:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-DMLI-TENDER-GEM-2026-B-8412527"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-26T00:00:00Z",
+        "change_type": "secondary_index_discovery",
+        "source_document_id": null,
+        "summary": "Secondary index lists open bid; official GeM recheck required."
+      }
+    ],
+    "review": {
+      "review_status": "needs_official_portal_recheck",
+      "reviewed_at": "2026-12-26T00:00:00Z",
+      "reviewer_role": "research_agent",
+      "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance."
+    }
   }
 ]
