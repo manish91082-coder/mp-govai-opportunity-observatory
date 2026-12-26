@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "scope": "P1 only: directorate/commissionerate, attached/subordinated office, commission/committee, statutory/autonomous body, board/undertaking, PSU/JV/company/society directory memberships.",
   "method": "Deterministic join from IGOD raw membership, exact entity crosswalk and existing source registry. Directory categories are not treated as legal classifications. No legal parentage, ownership or operational status inferred.",
   "summary": {
@@ -15,7 +15,8 @@
     "official_instruments_verified": 0,
     "organisation_charts_verified": 0,
     "verification_status_counts": {
-      "directory_listing_only": 67
+      "directory_listing_only": 66,
+      "partially_verified_from_public_primary_evidence": 1
     },
     "by_category": {
       "Directorates / Commissionerates": 15,
@@ -172,7 +173,7 @@
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_public_primary_evidence",
       "verification_requirements": [
         "official establishment Act / Gazette / Government order",
         "current administrative parent and reporting order",
@@ -181,8 +182,8 @@
         "current official website and operating status",
         "existing digital systems and technology procurement footprint"
       ],
-      "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
+      "next_action": "retrieve e_DPF attachment and current establishment/administrative orders; validate DPO roster, IFMIS workflow and GeM award",
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation. Official DoPPFI portal confirms HOD-under-Finance description and core functions; formal legal instrument and current roster remain unverified.",
       "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
     },
     {

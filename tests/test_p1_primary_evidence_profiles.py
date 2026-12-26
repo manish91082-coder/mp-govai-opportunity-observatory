@@ -66,4 +66,28 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertIn("Field-office coverage evidence",APP)
   self.assertIn("x.tender_reference",APP)
 
+
+ def test_doppfi_profile_linked_and_parentage_not_overclaimed(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DOPPFI-001")
+  self.assertEqual(x["institution"]["membership_id"],"IGOD-MP-DIRECTORATES-004")
+  self.assertEqual(x["administrative_relationships"][0]["parent_name"],"Finance Department, Government of Madhya Pradesh")
+  self.assertFalse(x["legal_parentage_verified"])
+  self.assertFalse(x["official_instrument_verified"])
+ def test_doppfi_edpf_notice_not_runtime_verified(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DOPPFI-001")
+  s=next(y for y in x["existing_systems"] if "e-DPF" in y["system_name"])
+  self.assertIn("not independently tested",s["runtime_status"])
+ def test_doppfi_hypotheses_remain_unvalidated(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DOPPFI-001")
+  self.assertGreaterEqual(len(x["automation_hypotheses"]),4)
+  self.assertTrue(all(y["status"]=="research_hypothesis_not_owner_validated" for y in x["automation_hypotheses"]))
+ def test_doppfi_gem_procurement_award_unknown(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DOPPFI-001")
+  t=next(y for y in x["procurement"] if y["tender_id"]=="GEM/2025/B/5957216")
+  self.assertIn("award",t["status"])
+  self.assertIn("not_verified",t["status"])
+ def test_doppfi_profile_count_updated(self):
+  self.assertEqual(D["count"],3)
+  self.assertIn("P1-DOPPFI-001",json.dumps(D))
+ 
 if __name__=="__main__":unittest.main()

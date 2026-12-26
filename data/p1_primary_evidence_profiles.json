@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-26",
-  "count": 2,
+  "count": 3,
   "profiles": [
     {
       "schema_version": "1.0",
@@ -883,6 +883,360 @@
           "classification": "operational_jurisdiction_list_not_sanctioned_roster"
         }
       ]
+    },
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-DOPPFI-001",
+      "generated_at": "2026-12-26",
+      "institution": {
+        "membership_id": "IGOD-MP-DIRECTORATES-004",
+        "display_name": "Directorate of Pension Provident Fund and Insurance (DoPPFI), Madhya Pradesh",
+        "canonical_entity_id": null,
+        "entity_type_assessment": "HOD office under Finance Department as described on official portal; formal legal constitution instrument not retrieved.",
+        "verification_status": "partially_verified_from_public_primary_evidence",
+        "identity_scope": "Official portal confirms HOD description and functions. Current establishment order, organisation chart, current DPO roster and legal constituting instrument remain unverified."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Finance Department, Government of Madhya Pradesh",
+          "relationship": "HOD office under Finance Department as described by official portal",
+          "status": "official_website_reported",
+          "evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "caveat": "Formal current allocation/reporting order not independently inspected."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "Manage pension, provident fund, insurance and welfare matters of State Government employees and pensioners.",
+          "evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "status": "official_website_reported"
+        },
+        {
+          "function": "Act as State Nodal Office for NPS implementation and manage subscriber registration, data and fund-transfer processes.",
+          "evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "status": "official_website_reported"
+        },
+        {
+          "function": "Administer and monitor Divisional and District Pension Offices; portal reports 7 divisional headquarters and 45 districts.",
+          "evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "status": "dated_official_portal_claim_not_current_roster"
+        },
+        {
+          "function": "DPOs issue PPO/GPO/CPO and scrutinise pay fixation and pension revision cases.",
+          "evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "status": "official_website_reported"
+        }
+      ],
+      "existing_systems": [
+        {
+          "system_name": "IFMIS-linked online e-DPF process and balance updation",
+          "system_type": "provident fund workflow / finance-system integration",
+          "documented_capabilities": [
+            "Official portal notice titled Implementation of online e_DPF process and Balance Updation through IFMIS"
+          ],
+          "source_evidence_ids": [
+            "EV-DOPPFI-EDPF-IFMIS-2026"
+          ],
+          "runtime_status": "Notice located; attachment, role matrix, interfaces, balance reconciliation and production runtime not independently tested.",
+          "system_owner": "DoPPFI/Finance Department relationship reported; IFMIS technical ownership not verified",
+          "system_relationship": "Existing IFMIS-linked capability; enhancement-first, no parallel PF ledger."
+        },
+        {
+          "system_name": "DoPPFI official portal",
+          "system_type": "departmental information portal",
+          "documented_capabilities": [
+            "Pension OPS, NPS, DPF/GPF, employee corner, rules/acts, FAQ and grievances sections",
+            "Portal footer credits DoPPFI content maintenance and MPSeDC CoE design/development"
+          ],
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024",
+            "EV-DOPPFI-EDPF-IFMIS-2026"
+          ],
+          "runtime_status": "Public pages accessible; authenticated workflows/back end not tested.",
+          "system_owner": "Content maintained by DoPPFI; MPSeDC CoE credited for design/development",
+          "system_relationship": "Information portal; not proof of unified case-management backend."
+        },
+        {
+          "system_name": "NPS operational processes and external ecosystem",
+          "system_type": "subscriber and contribution administration",
+          "documented_capabilities": [
+            "State nodal office function",
+            "Subscriber registration, data and fund-transfer responsibilities",
+            "PRAN, exit-case and annuity follow-up links"
+          ],
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "runtime_status": "High-level responsibilities documented; CRA/NSDL/PFRDA interfaces not tested.",
+          "system_owner": "DoPPFI State Nodal Office role as reported; external ecosystem roles distributed",
+          "system_relationship": "Integrate/reconcile existing NPS ecosystem; no duplicate NPS transaction system."
+        }
+      ],
+      "processes": [
+        {
+          "process": "Pension, gratuity and commutation authorisation (PPO/GPO/CPO)",
+          "stages": [
+            "DDO-originated case reaches DPO",
+            "DPO scrutinises records and applicable rules",
+            "DPO issues PPO/GPO/CPO as applicable",
+            "Payment proceeds through authorised finance/treasury channels"
+          ],
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "status": "High-level responsibilities documented; detailed stages, timelines and exception rules require owner validation."
+        },
+        {
+          "process": "Pay-fixation and pension-revision scrutiny",
+          "stages": [
+            "DDO/office prepares pay fixation or revised pension case",
+            "Case submitted to DPO",
+            "DPO scrutinises calculation and supporting records",
+            "Corrections and downstream action follow applicable authority"
+          ],
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "status": "Responsibility documented; exact workflow/system of record unverified."
+        },
+        {
+          "process": "NPS subscriber registration and fund-transfer coordination",
+          "stages": [
+            "Covered subscriber identified",
+            "Registration/PRAN and subscriber data processed through applicable NPS channels",
+            "Contribution/fund-transfer exceptions coordinated",
+            "Exit and annuity issues followed up"
+          ],
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "status": "High-level responsibility documented; external interfaces and reconciliation require validation."
+        },
+        {
+          "process": "Online e-DPF and balance updation through IFMIS",
+          "stages": [
+            "Official portal announces online e-DPF and balance updation through IFMIS",
+            "Detailed attachment requires inspection",
+            "Role-based workflow and reconciliation controls require verification"
+          ],
+          "source_evidence_ids": [
+            "EV-DOPPFI-EDPF-IFMIS-2026"
+          ],
+          "status": "Official notice located; end-to-end completion/runtime not established."
+        },
+        {
+          "process": "Pensioner welfare fund assistance",
+          "stages": [
+            "Assistance request arises under notified grounds",
+            "Eligibility and documents reviewed",
+            "Competent authority considers assistance",
+            "Sanction/disbursement follows applicable rules"
+          ],
+          "source_evidence_ids": [
+            "EV-DOPPFI-PENSION-WELFARE-2026"
+          ],
+          "status": "Portal describes scheme; current workflow, limits and authority require current rule verification."
+        }
+      ],
+      "audit_findings": [],
+      "automation_hypotheses": [
+        {
+          "hypothesis": "Rule-cited pre-scrutiny assistant for pension/gratuity/commutation completeness, missing documents and calculation consistency.",
+          "potential": "high",
+          "evidence_basis": "DPOs issue PPO/GPO/CPO and scrutinise pay fixation/pension revision.",
+          "guardrails": [
+            "Versioned current rules and citations",
+            "No AI eligibility or sanction decision",
+            "Authorised officer verifies source records and approves",
+            "No employee/pensioner PII in public observatory"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ]
+        },
+        {
+          "hypothesis": "IFMIS-linked e-DPF balance reconciliation exception dashboard.",
+          "potential": "high",
+          "evidence_basis": "Official notice announces e-DPF process and balance updation through IFMIS.",
+          "guardrails": [
+            "Owner-approved aggregate/synthetic data only",
+            "No parallel ledger or direct write access",
+            "Source-system traceability and dual control",
+            "Human officer resolves exceptions"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DOPPFI-EDPF-IFMIS-2026"
+          ]
+        },
+        {
+          "hypothesis": "NPS subscriber lifecycle and contribution reconciliation work queue.",
+          "potential": "high",
+          "evidence_basis": "DoPPFI described as State Nodal Office managing registration, data and fund-transfer processes.",
+          "guardrails": [
+            "Respect CRA/PFRDA/NSDL roles",
+            "No autonomous fund movement or subscriber changes",
+            "Role-based access and human approval"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ]
+        },
+        {
+          "hypothesis": "DPO workload and service-level intelligence using anonymised aggregate case counts and ageing.",
+          "potential": "high",
+          "evidence_basis": "Official portal describes oversight of DPOs at 7 divisional headquarters and 45 districts.",
+          "guardrails": [
+            "Reverify current sanctioned roster",
+            "No employee-level public ranking",
+            "Aggregate metrics only until authorised"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ]
+        },
+        {
+          "hypothesis": "Source-linked grievance and rules knowledge assistant with officer escalation.",
+          "potential": "medium_high",
+          "evidence_basis": "Portal exposes grievance, FAQ, rules/acts and pension/NPS sections.",
+          "guardrails": [
+            "No automated denial or final response",
+            "Only current verified rules",
+            "Escalate legally consequential cases"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-DOPPFI-HOME-2024",
+          "publisher": "Directorate of Pension Provident Fund and Insurance, Government of Madhya Pradesh",
+          "title": "Official DoPPFI Home / functions",
+          "url": "https://pension.mp.gov.in/home",
+          "locator": "Functions paragraphs; portal last updated 12-Dec-2024",
+          "published": "2024-12-12",
+          "source_class": "official_departmental_portal",
+          "claims": [
+            "DoPPFI is described as a HOD office under Finance Department",
+            "Portal describes pension, provident fund, insurance, welfare, State NPS nodal and subscriber data/fund-transfer responsibilities",
+            "Portal reports DPO offices at 7 divisional headquarters and 45 districts",
+            "DPOs issue PPO/GPO/CPO and scrutinise pay fixation and pension revision cases"
+          ],
+          "confidence": "high_for_officially_published_functions_and_dated_claims_not_current_roster"
+        },
+        {
+          "evidence_id": "EV-DOPPFI-EDPF-IFMIS-2026",
+          "publisher": "DoPPFI, Government of Madhya Pradesh",
+          "title": "Implementation of online e_DPF process and Balance Updation through IFMIS",
+          "url": "https://pension.mp.gov.in/news-details/nid/czFpc2hyWG5sckFsU3M3c3VQVjB1Zz09",
+          "locator": "Official news item; linked attachment e-_DPF_20_7_26.pdf; portal last updated 26-Dec-2026",
+          "published": "2026-12-26",
+          "source_class": "official_departmental_implementation_notice",
+          "claims": [
+            "Official portal lists online e_DPF process and balance updation through IFMIS",
+            "Attachment is linked but its content and production workflow were not retrievable/validated"
+          ],
+          "confidence": "high_for_notice_presence_not_runtime_completion"
+        },
+        {
+          "evidence_id": "EV-DOPPFI-GEM-DESKTOP-2025",
+          "publisher": "GeM bid document hosted on official DoPPFI portal",
+          "title": "GeM Bid GEM/2025/B/5957216 — 150 High End Desktop Computers",
+          "url": "https://pension.mp.gov.in/uploads/files/GeM-Bidding-7530511.pdf",
+          "locator": "Bid pages 1-2 and consignee table; dated 15-Feb-2025",
+          "published": "2025-02-15",
+          "source_class": "official_procurement_bid_document",
+          "claims": [
+            "Buyer is DoPPFI, Finance Department Madhya Pradesh",
+            "Bid covers 150 High End Desktop Computers",
+            "Original deadline 03-Mar-2025; official extension attachment records 07-Mar-2025",
+            "Award and delivery status not established"
+          ],
+          "confidence": "high_for_bid_scope_and_dates_award_unknown"
+        },
+        {
+          "evidence_id": "EV-DOPPFI-PENSION-WELFARE-2026",
+          "publisher": "DoPPFI, Government of Madhya Pradesh",
+          "title": "Pension Welfare Fund information",
+          "url": "https://pension.mp.gov.in/pension-welfare",
+          "locator": "Official Pension Welfare page; historical notifications dated 07-Jul-1997 and 14-Oct-1999",
+          "published": null,
+          "source_class": "official_departmental_scheme_information",
+          "claims": [
+            "Portal describes pensioner welfare fund assistance",
+            "Page references historical Finance Department notifications; current amended limits need verification"
+          ],
+          "confidence": "high_for_page_content_current_legal_limits_unverified"
+        }
+      ],
+      "procurement": [
+        {
+          "document": "GeM procurement of 150 High End Desktop Computers",
+          "issuer": "Directorate of Pension Provident Fund and Insurance, Finance Department Madhya Pradesh",
+          "tender_reference": "GEM/2025/B/5957216",
+          "tender_id": "GEM/2025/B/5957216",
+          "url": "https://pension.mp.gov.in/uploads/files/GeM-Bidding-7530511.pdf",
+          "published": "2025-02-15",
+          "bid_submission_end": "2025-03-07 (extended; official bid-finalization attachment)",
+          "status": "bid_document_and_extension_found; award_and_delivery_status_not_verified",
+          "scope": [
+            "150 High End Desktop Computers",
+            "Delivery distribution includes divisional pension offices"
+          ],
+          "evidence_ids": [
+            "EV-DOPPFI-GEM-DESKTOP-2025"
+          ],
+          "notes": "IT hardware procurement footprint; no award/vendor/payment/completion claim. Officer names/emails intentionally excluded."
+        }
+      ],
+      "field_office_observations": [
+        {
+          "observation": "Official DoPPFI portal reports DPOs at 7 divisional headquarters and 45 districts.",
+          "date_observed": "portal last updated 2024-12-12; observed 2026-12-26",
+          "source_evidence_ids": [
+            "EV-DOPPFI-HOME-2024"
+          ],
+          "classification": "dated_official_portal_claim_not_current_sanctioned_roster"
+        }
+      ],
+      "gaps": [
+        "Formal establishment/constitution order and amendments not retrieved",
+        "Current Finance Department allocation/reporting order and organisation chart not retrieved",
+        "Current sanctioned DPO roster not verified",
+        "e_DPF attachment could not be opened; actual IFMIS workflow, roles, audit trail and production status unknown",
+        "NPS/CRA/PFRDA/NSDL system boundaries and reconciliation not mapped",
+        "GeM bid award, purchase order, delivery and asset-register reconciliation not verified",
+        "Current rules/amendments for PPO/GPO/CPO, pay fixation, pension revision, DPF/GPF and welfare fund require audit"
+      ],
+      "next_verification_actions": [
+        "Retrieve and inspect e_DPF attachment; map IFMIS workflow, roles and balance controls",
+        "Obtain current sanctioned DoPPFI/DPO roster and organisation chart",
+        "Map DDO-DPO-Treasury-Accountant General handoffs and applicable rules",
+        "Verify GeM bid award, PO and delivery",
+        "Map NPS subscriber lifecycle and fund-transfer reconciliation using approved aggregate evidence",
+        "Inspect current rules/notifications for pension, DPF/GPF and welfare fund"
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false
     }
   ]
 }

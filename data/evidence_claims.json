@@ -4058,5 +4058,57 @@
     "confidence": "high_for_names_and_directory_membership_only",
     "scope_limit": "Utility names and linked destinations on MPERC important-links page; does not independently establish current legal form, shareholding, parentage or operating status.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-DOPPFI-HOME-2024",
+    "claim_text": "Official DoPPFI portal identifies the Directorate as a HOD office under Finance Department and describes pension, provident fund, insurance, NPS, DPO, PPO/GPO/CPO and pay-fixation/pension-revision scrutiny responsibilities.",
+    "publisher": "DoPPFI, Government of Madhya Pradesh",
+    "source_url": "https://pension.mp.gov.in/home",
+    "published_date": null,
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported",
+    "confidence": "high_for_stated_scope_only",
+    "scope_limit": "Institution-level research only; no employee/pensioner personal data or case records.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-DOPPFI-EDPF-IFMIS-2026",
+    "claim_text": "Official DoPPFI portal posted an item titled Implementation of online e_DPF process and Balance Updation through IFMIS; attachment and production workflow remain unverified.",
+    "publisher": "DoPPFI, Government of Madhya Pradesh",
+    "source_url": "https://pension.mp.gov.in/news-details/nid/czFpc2hyWG5sckFsU3M3c3VQVjB1Zz09",
+    "published_date": null,
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported_notice_only",
+    "confidence": "high_for_stated_scope_only",
+    "scope_limit": "Institution-level research only; no employee/pensioner personal data or case records.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-DOPPFI-GEM-DESKTOP-2025",
+    "claim_text": "Official DoPPFI-hosted GeM bid document identifies DoPPFI as buyer for 150 High End Desktop Computers; award/delivery status unknown.",
+    "publisher": "GeM bid document hosted on official DoPPFI portal",
+    "source_url": "https://pension.mp.gov.in/uploads/files/GeM-Bidding-7530511.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported_bid_document",
+    "confidence": "high_for_stated_scope_only",
+    "scope_limit": "Institution-level research only; no employee/pensioner personal data or case records.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-DOPPFI-WELFARE-2026",
+    "claim_text": "Official DoPPFI portal describes pensioner welfare fund assistance; current amended limits require verification.",
+    "publisher": "DoPPFI, Government of Madhya Pradesh",
+    "source_url": "https://pension.mp.gov.in/pension-welfare",
+    "published_date": null,
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "officially_reported_scheme_page",
+    "confidence": "high_for_stated_scope_only",
+    "scope_limit": "Institution-level research only; no employee/pensioner personal data or case records.",
+    "review_required": true
   }
 ]

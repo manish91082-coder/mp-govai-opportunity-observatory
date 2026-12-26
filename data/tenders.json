@@ -911,5 +911,66 @@
         "evidence_grade": "V2"
       }
     ]
+  },
+  {
+    "tender_id": "GEM/2025/B/5957216",
+    "reference_number": "GEM/2025/B/5957216",
+    "title": "Procurement of 150 High End Desktop Computers for DoPPFI",
+    "description": "Official bid document hosted on DoPPFI portal identifies the Directorate as buyer and 150 High End Desktop Computers as item category; award/delivery not established.",
+    "issuer_name_as_published": "Finance Department Madhya Pradesh||Directorate Of Pension Provident Fund And Insurance",
+    "issuing_entity_id": null,
+    "issuer_resolution_status": "candidate_membership_match_not_canonical_entity_resolved",
+    "issuer_resolution_confidence": 0.8,
+    "source_id": "SRC-DOPPFI-GEM-2025",
+    "official_portal_url": "https://pension.mp.gov.in/uploads/files/GeM-Bidding-7530511.pdf",
+    "document_urls": [
+      "https://pension.mp.gov.in/uploads/files/Bid_Extension_Doc.pdf"
+    ],
+    "source_document_ids": [],
+    "category": [
+      "IT_HARDWARE_AND_ENDPOINTS"
+    ],
+    "technology_relevance_candidate": "direct_technology",
+    "classification_status": "manual_official_bid_document_reviewed_award_unverified",
+    "classification_version": "manual-official-index-review-1.0",
+    "matched_signals": [
+      {
+        "category_id": "IT_HARDWARE_AND_ENDPOINTS",
+        "field": "item_category",
+        "term": "High End Desktop Computer",
+        "score": 4
+      }
+    ],
+    "publish_date": "2025-02-15",
+    "original_deadline": "2025-03-03",
+    "revised_deadline": "2025-03-07",
+    "bid_opening_date": "2025-03-07",
+    "current_status": "unknown",
+    "status_checked_at": "2026-12-26",
+    "estimated_value": null,
+    "emd_amount": 650000,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "bid_document_verified_award_and_delivery_unverified",
+    "first_discovered_at": "2026-12-26T00:00:00Z",
+    "last_seen_at": "2026-12-26T00:00:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-DOPPFI-GEM-DESKTOP-2025"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-26T00:00:00Z",
+        "change_type": "discovered_from_official_department_hosted_bid_document",
+        "source_document_id": null,
+        "summary": "Bid dated 15-Feb-2025; official extension attachment records 07-Mar-2025. Award/delivery not asserted."
+      }
+    ],
+    "review": {
+      "review_status": "needs_award_verification",
+      "reviewed_at": "2026-12-26",
+      "reviewer_role": "research_agent",
+      "notes": "Do not infer award or delivery; exclude officer names/emails from source table."
+    }
   }
 ]
