@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T14:20:00Z",
+  "generated_at": "2026-12-26T14:30:00Z",
   "method": "Deterministic exact-ID and exact-URL audit of the checked-in public research snapshot. No fuzzy matching or inferred relationships.",
   "summary": {
-    "source_records": 258,
-    "evidence_claims": 223,
-    "source_relationship_records": 253,
-    "claims_exact_source_url_match": 223,
+    "source_records": 261,
+    "evidence_claims": 226,
+    "source_relationship_records": 256,
+    "claims_exact_source_url_match": 226,
     "claims_exact_source_url_unmatched": 0,
-    "claims_marked_review_required": 223,
+    "claims_marked_review_required": 226,
     "sources_without_relationship": 5,
     "duplicate_exact_source_url_groups": 3,
     "broken_relationship_references": 0,
@@ -23,12 +23,12 @@
     "S_third_party_index_metadata_only": 1,
     "S_third_party_index_metadata_only_attachment_not_read": 1,
     "S_third_party_page_body_reproduction_original_attachment_not_read": 1,
-    "V1": 174,
+    "V1": 177,
     "V2": 2
   },
   "relationship_status_counts": {
-    "evidence_linked": 125,
-    "linked": 49,
+    "evidence_linked": 123,
+    "linked": 54,
     "membership_linked": 66,
     "sector_roster_linked": 1,
     "unlinked": 12
