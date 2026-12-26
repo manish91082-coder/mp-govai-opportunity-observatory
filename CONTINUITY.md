@@ -2976,3 +2976,12 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Procurement discovery: TenderShark lists GEM/2026/B/7941804 for taxi hiring, a non-technology service, status unknown pending official GeM check. Tenderkart lists UPS and multifunction-printer AOC leads but no bid IDs/official award records in accessible result; kept as research leads, not tender records or verified IT awards.
 - Added one mSainik system observation, one secondary tender record, six source records, seven evidence claims, source/entity/system/tender relationships and five regression tests. Source monitors remain disabled; no government contact or system access attempted.
 - Next: IGOD-MP-DIRECTORATES-006 Directorate of Small Savings and State Lotteries. Keep DSW reporting order, current district roster, scheme orders, mSainik authorised technical walkthrough and GeM UPS/MFP reference resolution open.
+
+
+### Validation addendum — Execution 23 accepted (26 December 2026)
+- GitHub Actions run `51970855057` completed SUCCESS on commit `ee6fbaf32e04685d37945efc94d8ddab8e37500c`.
+- Dataset validation passed with 278 registered sources; deterministic evidence-quality audit matched; 330 structure tests passed; JavaScript syntax checks passed.
+- Evidence snapshot: 244 claims, 273 source-relationship records, 19 tender records, 0 broken relationship references, 5 sources retained without explicit relationship, 3 duplicate exact-URL groups retained without auto-merge, and 0 automated source monitors enabled.
+- P1 now has 7 evidence profiles. Sainik Welfare is a unique entity candidate with one linked existing mSainik system observation, seven workflow hypotheses and one secondary tender record. Parentage and official establishment order remain unverified.
+- The taxi tender remains `pending` / `unknown` until official GeM verification. UPS/MFP AOC leads remain secondary discovery only, not verified technology awards.
+- Latest validated code/data commit: `ee6fbaf32e04685d37945efc94d8ddab8e37500c`.
