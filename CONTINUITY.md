@@ -2940,3 +2940,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - IFMIS/PFMS/SNA are treated as existing government systems; no duplicate finance system proposed. No DME-specific current technology tender/award verified.
 - Open gates: current DME/PHME organogram and signed merger instrument, CAG action-taken status, current Grant 52 data, SNA/UC/PD account closure, recruitment/counselling platform operator and procurement.
 - Next: continue P1 institution registry with next directorate candidate; parallelize DME CAG action-taken and official procurement follow-up only when primary public evidence is available.
+
+
+### Phase 1 execution checkpoint 22 — Directorate of Medico Legal Institute (26 December 2026)
+- Added P1-DMLI-001 for IGOD-MP-DIRECTORATES-003 and candidate entity MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE. CAG AMG-IV lists Director among Home Department directorates; this is an audit-office directory observation, not a signed reporting order. Legal parentage remains unverified.
+- National Portal reports MP Government created the Institute in Bhopal in 1977; original establishment order and current organogram remain open.
+- Anti-duplication correction: NIC sources identify MedLEaPR/MedSakshya as implemented/requested by Directorate of Health Services, not DMLI. It is documented as an adjacent system only; no DMLI ownership or replacement is asserted.
+- Judicial Academy calendar and High Court Order 1213/Confdl./2026 confirm a specialised training interface. Four workflow hypotheses remain discovery-only and owner-unvalidated.
+- Added five GeM discovery leads: one closed lab-consumables bid with secondary-index award indication (official contract not verified), plus four non-technology goods bids indexed to close 08-Jan-2027. All remain pending official GeM lifecycle checks; none are technology tenders.
+- No medico-legal case, post-mortem, victim, accused, witness, doctor or investigation data ingested. No source monitors enabled.
+- Next: IGOD-MP-DIRECTORATES-005 Directorate of Sainik Welfare. Keep DMLI establishment/reporting-order verification, DHS/MedSakshya interface clarification and GeM lifecycle checks open.
