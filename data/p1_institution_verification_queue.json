@@ -248,29 +248,32 @@
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
-      "exact_entity_match_status": "no_exact_name_match",
-      "exact_entity_candidate_ids": [],
+      "exact_entity_match_status": "unique_exact_name_candidate_from_official_public_sources",
+      "exact_entity_candidate_ids": [
+        "MP-DIR-SMALL-SAVINGS-LOTTERIES"
+      ],
       "relationship_reconciliation_ids": [
         "IGOD-MATCH-IGOD-REL-4512-DIRECTORATES-003"
       ],
       "relationship_reconciliation_count": 1,
-      "legal_form_status": "not_determined_from_directory_category",
-      "parent_relationship_status": "unresolved",
+      "legal_form_status": "not_determined_from_original_establishment_instrument",
+      "parent_relationship_status": "MPHC_2019_roster_and_IGOD_2026_place_under_Finance_but_DoPPFI_2024_self_description_omits_it_and_India_Post_2022_MP_contact_is_DIF; current formal parentage unresolved",
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_official_public_sources",
       "verification_requirements": [
-        "official establishment Act / Gazette / Government order",
-        "current administrative parent and reporting order",
-        "official organisation chart / mandate",
-        "legal form and ownership/control (where applicable)",
-        "current official website and operating status",
-        "existing digital systems and technology procurement footprint"
+        "current GAD/Finance allocation-of-business and signed reporting order",
+        "current Finance Department sanctioned organogram showing DSSF and DIF separately or recording merger/reassignment",
+        "current DSSF/DSSO district office and MPKBY authority roster",
+        "current MPKBY agent/card indent, printing, stock, serial-number and issuance SOP",
+        "current MP lottery prohibition/repeal status, enabling notifications, rules and any live scheme/draw orders",
+        "current official systems, data controller, hosting, contracts, security and technology procurement records"
       ],
-      "next_action": "locate official website or Government source; then verify establishment and parentage",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation."
+      "next_action": "reconcile DSSF and DIF authority using current signed GAD/Finance records; verify current district small-savings/MPKBY workflow; verify state lottery legal status",
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation. MPHC 2019 roster and IGOD 2026 support a Finance listing; DoPPFI 2024 self-description omits DSSF from its five-directorate list. Department of Posts 2022 generic SOP assigns card roles to DSSF/DSSOs but MP Annexure-B names DIF as contact. This is a live identity/functional-boundary question, not grounds for auto-merge.",
+      "canonical_entity_id": "MP-DIR-SMALL-SAVINGS-LOTTERIES"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-007",
