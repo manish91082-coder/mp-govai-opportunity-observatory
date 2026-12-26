@@ -148,8 +148,8 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DME-001")
   self.assertTrue(any("Current CAG action-taken status" in y for y in x["gaps"]))
   self.assertFalse(x["owner_validated"])
- 
-if __name__=="__main__":unittest.main()
+
+
 
 
  def test_dmli_profile_identity_and_unverified_parentage(self):
@@ -172,3 +172,5 @@ if __name__=="__main__":unittest.main()
   self.assertEqual(len(rows),5)
   self.assertTrue(all(x["verification_status"]=="pending" for x in rows))
   self.assertTrue(all(x["technology_relevance_candidate"]=="non_technology_goods_candidate" for x in rows))
+
+if __name__=="__main__":unittest.main()
