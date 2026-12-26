@@ -222,7 +222,7 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertTrue(any("Union Budget Division" in y["observation"] for y in x["public_activity_observations"]))
  def test_small_savings_lottery_status_is_not_inferred(self):
   x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSSL-001")
-  self.assertTrue(any("status unverified" in y.lower() for y in x["gaps"]))
+  self.assertTrue(any("lottery law status" in y.lower() and "not verified" in y.lower() for y in x["gaps"]))
   self.assertFalse(x["owner_validated"])
  def test_small_savings_hypotheses_remain_unvalidated(self):
   x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSSL-001")
