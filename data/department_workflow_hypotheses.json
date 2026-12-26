@@ -1013,5 +1013,293 @@
     ],
     "verification_status": "not_verified",
     "next_research_action": "Obtain current GAD/department sanctioned organisation chart, establishment/allocation orders, DDO code master, unit-wise work allocation and PA Department SOP. Reconcile the four CAG auditable units to current legal/operational units without inferring parentage; separately obtain NeVA/eVidhan technical module and integration documentation to map March and July 2025 status labels."
+  },
+  {
+    "hypothesis_id": "HYP-DMLI-TRAINING-OPS",
+    "scope_level": "institution",
+    "department_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "candidate_workflow_title": "Judicial/technical training programme operations tracker",
+    "candidate_workflow_stages_to_validate": [
+      "Calendar, Director consent, venue/resource readiness, completion and aggregate feedback.",
+      "Obtain signed SOP and responsibility map.",
+      "Map existing systems and authorised handoffs.",
+      "Collect only approved non-personal aggregate baseline.",
+      "Require owner, security, legal and human approval before pilot."
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained; MedLEaPR/MedSakshya attributed by NIC to Directorate of Health Services, not DMLI.",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-DMLI-MPSJA-2026",
+      "SRC-DMLI-HC-2026"
+    ],
+    "claim_ids": [
+      "CLM-DMLI-MPSJA-2026",
+      "CLM-DMLI-HC-2026"
+    ],
+    "evidence_scope": "Public sources establish institutional listing, training interface or adjacent DHS-owned system only; no DMLI internal SOP, process gap, role owner or baseline established.",
+    "candidate_ai_support": [
+      "Calendar and metadata extraction",
+      "Evidence-linked checklists",
+      "Deadline reminders",
+      "Read-only aggregate dashboard"
+    ],
+    "human_decision_requirements": "Competent officers retain all medical, forensic, legal, judicial, training and administrative decisions.",
+    "prohibited_ai_actions": [
+      "Generating medical/forensic opinions",
+      "Accessing case-level records without lawful authority",
+      "Signing official records",
+      "Making judicial, investigative or procurement decisions"
+    ],
+    "sensitivity_tier": "high_sensitive_health_and_criminal_justice_adjacent",
+    "security_and_privacy_requirements": [
+      "No case-level MLR/PMR, victim, accused, witness, doctor or investigation data in public Observatory.",
+      "Future processing only in authorised secure government environment.",
+      "No duplicate of MedLEaPR/MedSakshya; establish owner and formal role first."
+    ],
+    "data_requirements_for_validation": [
+      "Original establishment/reporting orders",
+      "Current organogram and SOPs",
+      "Owner-confirmed system map",
+      "Approved non-personal aggregate measures"
+    ],
+    "candidate_metrics": [
+      "programme readiness",
+      "equipment downtime",
+      "publication review cycle",
+      "authorised handoff pending age bands"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "No verified process owner or measurable gap",
+      "Existing system already meets need",
+      "No lawful secure data path"
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain signed organogram, SOPs and owner-approved aggregate baseline."
+  },
+  {
+    "hypothesis_id": "HYP-DMLI-ASSET-PLANNER",
+    "scope_level": "institution",
+    "department_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "candidate_workflow_title": "Institute equipment and laboratory asset planner",
+    "candidate_workflow_stages_to_validate": [
+      "Asset inventory and maintenance only after Institute ownership is verified.",
+      "Obtain signed SOP and responsibility map.",
+      "Map existing systems and authorised handoffs.",
+      "Collect only approved non-personal aggregate baseline.",
+      "Require owner, security, legal and human approval before pilot."
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained; MedLEaPR/MedSakshya attributed by NIC to Directorate of Health Services, not DMLI.",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-DMLI-INDIAPORTAL-2026"
+    ],
+    "claim_ids": [
+      "CLM-DMLI-INDIAPORTAL-2026"
+    ],
+    "evidence_scope": "Public sources establish institutional listing, training interface or adjacent DHS-owned system only; no DMLI internal SOP, process gap, role owner or baseline established.",
+    "candidate_ai_support": [
+      "Calendar and metadata extraction",
+      "Evidence-linked checklists",
+      "Deadline reminders",
+      "Read-only aggregate dashboard"
+    ],
+    "human_decision_requirements": "Competent officers retain all medical, forensic, legal, judicial, training and administrative decisions.",
+    "prohibited_ai_actions": [
+      "Generating medical/forensic opinions",
+      "Accessing case-level records without lawful authority",
+      "Signing official records",
+      "Making judicial, investigative or procurement decisions"
+    ],
+    "sensitivity_tier": "high_sensitive_health_and_criminal_justice_adjacent",
+    "security_and_privacy_requirements": [
+      "No case-level MLR/PMR, victim, accused, witness, doctor or investigation data in public Observatory.",
+      "Future processing only in authorised secure government environment.",
+      "No duplicate of MedLEaPR/MedSakshya; establish owner and formal role first."
+    ],
+    "data_requirements_for_validation": [
+      "Original establishment/reporting orders",
+      "Current organogram and SOPs",
+      "Owner-confirmed system map",
+      "Approved non-personal aggregate measures"
+    ],
+    "candidate_metrics": [
+      "programme readiness",
+      "equipment downtime",
+      "publication review cycle",
+      "authorised handoff pending age bands"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "No verified process owner or measurable gap",
+      "Existing system already meets need",
+      "No lawful secure data path"
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain signed organogram, SOPs and owner-approved aggregate baseline."
+  },
+  {
+    "hypothesis_id": "HYP-DMLI-KNOWLEDGE-PUBLICATION",
+    "scope_level": "institution",
+    "department_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "candidate_workflow_title": "Research and public knowledge publication workflow",
+    "candidate_workflow_stages_to_validate": [
+      "Versioned approval and provenance for public training materials and research.",
+      "Obtain signed SOP and responsibility map.",
+      "Map existing systems and authorised handoffs.",
+      "Collect only approved non-personal aggregate baseline.",
+      "Require owner, security, legal and human approval before pilot."
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained; MedLEaPR/MedSakshya attributed by NIC to Directorate of Health Services, not DMLI.",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-DMLI-INDIAPORTAL-2026"
+    ],
+    "claim_ids": [
+      "CLM-DMLI-INDIAPORTAL-2026"
+    ],
+    "evidence_scope": "Public sources establish institutional listing, training interface or adjacent DHS-owned system only; no DMLI internal SOP, process gap, role owner or baseline established.",
+    "candidate_ai_support": [
+      "Calendar and metadata extraction",
+      "Evidence-linked checklists",
+      "Deadline reminders",
+      "Read-only aggregate dashboard"
+    ],
+    "human_decision_requirements": "Competent officers retain all medical, forensic, legal, judicial, training and administrative decisions.",
+    "prohibited_ai_actions": [
+      "Generating medical/forensic opinions",
+      "Accessing case-level records without lawful authority",
+      "Signing official records",
+      "Making judicial, investigative or procurement decisions"
+    ],
+    "sensitivity_tier": "high_sensitive_health_and_criminal_justice_adjacent",
+    "security_and_privacy_requirements": [
+      "No case-level MLR/PMR, victim, accused, witness, doctor or investigation data in public Observatory.",
+      "Future processing only in authorised secure government environment.",
+      "No duplicate of MedLEaPR/MedSakshya; establish owner and formal role first."
+    ],
+    "data_requirements_for_validation": [
+      "Original establishment/reporting orders",
+      "Current organogram and SOPs",
+      "Owner-confirmed system map",
+      "Approved non-personal aggregate measures"
+    ],
+    "candidate_metrics": [
+      "programme readiness",
+      "equipment downtime",
+      "publication review cycle",
+      "authorised handoff pending age bands"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "No verified process owner or measurable gap",
+      "Existing system already meets need",
+      "No lawful secure data path"
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain signed organogram, SOPs and owner-approved aggregate baseline."
+  },
+  {
+    "hypothesis_id": "HYP-DMLI-INTERAGENCY-HANDOFF",
+    "scope_level": "institution",
+    "department_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "candidate_workflow_title": "Read-only inter-agency handoff view",
+    "candidate_workflow_stages_to_validate": [
+      "Only if a formal DMLI role in DHS-owned MedLEaPR/MedSakshya is documented.",
+      "Obtain signed SOP and responsibility map.",
+      "Map existing systems and authorised handoffs.",
+      "Collect only approved non-personal aggregate baseline.",
+      "Require owner, security, legal and human approval before pilot."
+    ],
+    "existing_process_workflow_state": "not_obtained",
+    "current_system_and_eoffice_capability": "not_obtained; MedLEaPR/MedSakshya attributed by NIC to Directorate of Health Services, not DMLI.",
+    "responsible_section_or_role_verified": false,
+    "competent_human_authority_verified": false,
+    "applicable_rules_sop_and_forms_verified": false,
+    "eoffice_routing_configuration_verified": false,
+    "workflow_gap_confirmed": false,
+    "status": "discovery_hypothesis_only",
+    "evidence_grade": "S",
+    "source_ids": [
+      "SRC-DMLI-DHS-OWNER-2024",
+      "SRC-DMLI-MEDSAKSHYA-2026"
+    ],
+    "claim_ids": [
+      "CLM-DMLI-DHS-OWNER-2024",
+      "CLM-DMLI-MEDSAKSHYA-2026"
+    ],
+    "evidence_scope": "Public sources establish institutional listing, training interface or adjacent DHS-owned system only; no DMLI internal SOP, process gap, role owner or baseline established.",
+    "candidate_ai_support": [
+      "Calendar and metadata extraction",
+      "Evidence-linked checklists",
+      "Deadline reminders",
+      "Read-only aggregate dashboard"
+    ],
+    "human_decision_requirements": "Competent officers retain all medical, forensic, legal, judicial, training and administrative decisions.",
+    "prohibited_ai_actions": [
+      "Generating medical/forensic opinions",
+      "Accessing case-level records without lawful authority",
+      "Signing official records",
+      "Making judicial, investigative or procurement decisions"
+    ],
+    "sensitivity_tier": "high_sensitive_health_and_criminal_justice_adjacent",
+    "security_and_privacy_requirements": [
+      "No case-level MLR/PMR, victim, accused, witness, doctor or investigation data in public Observatory.",
+      "Future processing only in authorised secure government environment.",
+      "No duplicate of MedLEaPR/MedSakshya; establish owner and formal role first."
+    ],
+    "data_requirements_for_validation": [
+      "Original establishment/reporting orders",
+      "Current organogram and SOPs",
+      "Owner-confirmed system map",
+      "Approved non-personal aggregate measures"
+    ],
+    "candidate_metrics": [
+      "programme readiness",
+      "equipment downtime",
+      "publication review cycle",
+      "authorised handoff pending age bands"
+    ],
+    "baseline_status": "not_obtained",
+    "benefit_and_cost_status": "not_calculated",
+    "procurement_route": "not_assessed",
+    "duplicate_check_required": true,
+    "rejection_conditions": [
+      "No verified process owner or measurable gap",
+      "Existing system already meets need",
+      "No lawful secure data path"
+    ],
+    "verification_status": "not_verified",
+    "next_research_action": "Obtain signed organogram, SOPs and owner-approved aggregate baseline."
   }
 ]
