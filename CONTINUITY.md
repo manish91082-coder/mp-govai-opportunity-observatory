@@ -2689,3 +2689,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Production deployment READY for `d8db192b2b920e2dd824c0af6a36b566262c35e7`; homepage and app JS HTTP 200. Deployed JS contains all nine detail handlers and corresponding table/card triggers.
 - This is read-only detail coverage, not owner verification, current SOP confirmation, live integration, or browser-level accessibility certification.
 - Phase 2 remains IN PROGRESS. Remaining: hands-on browser interaction/accessibility tests, additional table coverage if found, contextual Hindi help and full workspace regression.
+
+
+### Phase 2 execution checkpoint 6 — bilingual contextual workspace help (26 December 2026)
+- Added a collapsible, keyboard-accessible interpretation guide to all seven workspaces: Overview, Government Entities, Tender Intelligence, Opportunities, Evidence Centre, AI Research Assistant and Concept Note / Mini-DPR Studio.
+- Each guide has Hindi and English copy and explains the relevant evidence maturity, status semantics, source limitations, anti-duplication approach, human decision boundaries and public-prototype data restrictions.
+- Assistant guidance explicitly says that provider configuration/production health governs live inference; no live AI is implied by the UI. Studio guidance distinguishes structured preliminary drafts from approved DPRs or sanctions.
+- Help text is escaped before rendering and follows the existing language toggle. Five regression tests added for workspace coverage, native details semantics, interpretation guardrails, escaping and keyboard focus.
+- CI #729 SUCCESS: evidence audit snapshot, dataset validation, JavaScript syntax and 250 Python tests passed.
+- No research records, evidence grades, tender lifecycle, source access states, opportunity statuses or owner-validation states were modified.
+- Phase 2 remains IN PROGRESS pending deployed smoke verification, real browser interaction/accessibility tests and full workspace regression.

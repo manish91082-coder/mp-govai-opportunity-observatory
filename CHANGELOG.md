@@ -360,3 +360,8 @@ Do not describe the assistant as fully live until a private provider key is supp
 - CI #727 SUCCESS: 245 Python tests, dataset validation, evidence-audit freshness and JavaScript syntax.
 - Production deployment READY; homepage and app JS HTTP 200; deployed handlers/triggers verified.
 - No fuzzy joins, status promotions, owner verification or live system integrations.
+## 4.61 — 26 December 2026
+- Added bilingual contextual interpretation guides to all seven workspaces, with evidence maturity, status, source and human-control guardrails.
+- Added five regression tests for workspace coverage, accessible details semantics, interpretation rules, safe escaping and keyboard focus.
+- CI #729 SUCCESS: 250 Python tests, dataset validation, evidence-audit freshness and JavaScript syntax.
+- No research dataset or verification state changed.

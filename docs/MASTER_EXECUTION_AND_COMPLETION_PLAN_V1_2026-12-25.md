@@ -584,3 +584,11 @@ If no measurable contribution exists, do not add the work.
 - CI #727 SUCCESS: evidence audit snapshot check, dataset validation, JavaScript syntax and 245 Python tests passed (six new detail-coverage tests).
 - Production READY on `d8db192b2b920e2dd824c0af6a36b566262c35e7`; homepage and JS HTTP 200; all nine new detail types and triggers present in deployed JS.
 - Phase 2 remains IN PROGRESS pending actual browser interaction/accessibility checks, contextual Hindi help and full workspace regression.
+
+### Phase 2 execution checkpoint 6 — contextual bilingual workspace help (26 December 2026)
+- Added collapsible Hindi/English interpretation guides to all seven workspaces (overview, entities, tenders, opportunities, evidence, assistant and studio).
+- Guides explain status/evidence maturity, registry and tender limitations, hypothesis versus confirmed gap, exact-linkage limitations, AI availability, human authority and restricted-data boundaries.
+- Native details/summary control is keyboard accessible; copy is escaped before rendering and follows the language toggle.
+- CI #729 SUCCESS: evidence-audit freshness, dataset validation, JavaScript syntax and 250 Python tests passed (five new help tests).
+- No data, verification, source monitoring, opportunity or procurement status was changed.
+- Phase 2 remains IN PROGRESS pending deployed smoke verification, actual browser interaction/accessibility and full regression.
