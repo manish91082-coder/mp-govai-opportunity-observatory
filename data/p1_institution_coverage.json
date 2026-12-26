@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "method": "Exact ID joins only. Candidate-to-entity IDs come exclusively from unique exact-name matches in the IGOD membership crosswalk. Systems use owner_entity_candidate_id; tenders use issuing_entity_id; workflow hypotheses use explicit entity ID fields. No fuzzy name joins or inferred parentage.",
   "summary": {
     "p1_membership_count": 67,
     "with_igod_listed_official_website": 56,
-    "with_exact_entity_candidate": 2,
-    "with_exact_entity_linked_systems": 0,
-    "with_exact_entity_linked_tenders": 0,
-    "with_exact_entity_linked_workflow_hypotheses": 0,
-    "systems_linked_total": 0,
-    "tenders_linked_total": 0,
-    "workflow_hypotheses_linked_total": 0,
+    "with_exact_entity_candidate": 3,
+    "with_exact_entity_linked_systems": 4,
+    "with_exact_entity_linked_tenders": 6,
+    "with_exact_entity_linked_workflow_hypotheses": 1,
+    "systems_linked_total": 15,
+    "tenders_linked_total": 14,
+    "workflow_hypotheses_linked_total": 4,
     "legal_parentage_verified": 0,
     "by_category": {
       "Directorates / Commissionerates": 15,
@@ -73,19 +73,32 @@
       "membership_id": "IGOD-MP-DIRECTORATES-003",
       "display_name": "Directorate of Medico Legal Institute, Bhopal, Madhya Pradesh",
       "directory_category": "Directorates / Commissionerates",
-      "candidate_entity_ids": [],
-      "matched_entity_count": 0,
+      "candidate_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "matched_entity_count": 1,
       "official_website_url": null,
       "official_website_source_id": null,
       "directory_evidence_source_id": "SRC-IGOD-MP-DIRECTORATES",
-      "exact_identity_match_status": "no_exact_name_match",
+      "exact_identity_match_status": "unique_exact_name_candidate_from_official_sources",
       "legal_parentage_verified": false,
       "system_observation_ids": [],
-      "tender_ids": [],
-      "workflow_hypothesis_ids": [],
-      "source_relationship_record_count": 1,
-      "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "tender_ids": [
+        "2026_DMLI_8275857",
+        "2026_DMLI_8412048",
+        "2026_DMLI_8412229",
+        "2026_DMLI_8412291",
+        "2026_DMLI_8412527"
+      ],
+      "workflow_hypothesis_ids": [
+        "HYP-DMLI-TRAINING-OPS",
+        "HYP-DMLI-ASSET-PLANNER",
+        "HYP-DMLI-KNOWLEDGE-PUBLICATION",
+        "HYP-DMLI-INTERAGENCY-HANDOFF"
+      ],
+      "source_relationship_record_count": 12,
+      "technology_coverage_status": "entity_linked; adjacent DHS system not attributed; procurement leads non-technology goods",
+      "next_action": "obtain establishment/reporting orders; confirm DMLI-owned systems and official GeM lifecycle"
     },
     {
       "membership_id": "IGOD-MP-DIRECTORATES-004",
