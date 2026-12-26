@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-26",
-  "count": 5,
+  "count": 6,
   "profiles": [
     {
       "schema_version": "1.0",
@@ -2137,6 +2137,242 @@
         "Map current construction/equipment tenders and awards through permitted official records",
         "Verify current recruitment/counselling portal operator, privacy policy and runtime",
         "Map DME IT procurement/AMC/IT manpower; keep unverified until official award evidence"
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false
+    },
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-DMLI-001",
+      "generated_at": "2026-12-26",
+      "institution": {
+        "membership_id": "IGOD-MP-DIRECTORATES-003",
+        "display_name": "Directorate of Medico Legal Institute, Bhopal, Madhya Pradesh",
+        "canonical_entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+        "entity_type_assessment": "IGOD lists a Directorate; CAG AMG-IV lists Director among Home Department directorates. Constitutive order and current reporting chain pending.",
+        "verification_status": "partially_verified_from_official_public_sources",
+        "identity_scope": "Exact-name directory match; legal form and current organogram not verified."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Home Department, Government of Madhya Pradesh",
+          "relationship": "CAG AMG-IV lists Director, Medico Legal Institute among Home Department directorates.",
+          "status": "official_CAG_audit_office_directory_observation",
+          "evidence_ids": [
+            "EV-DMLI-CAG-2026"
+          ],
+          "caveat": "Not a signed GAD reporting order; legal parentage remains unverified."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "National Portal reports MP Government created the first Medico Legal Institute in India at Bhopal in 1977.",
+          "evidence_ids": [
+            "EV-DMLI-INDIAPORTAL-2026"
+          ],
+          "status": "official_portal_historical_statement_original_order_pending"
+        },
+        {
+          "function": "State Judicial Academy describes specialised programmes at the Institute since 2012, including 2026 programmes subject to Director consent.",
+          "evidence_ids": [
+            "EV-DMLI-MPSJA-2026"
+          ],
+          "status": "official_calendar_description_not_full_statutory_mandate"
+        }
+      ],
+      "existing_systems": [
+        {
+          "system_name": "MedLEaPR MP Ver 3.0 / MedSakshya MP Next Gen",
+          "system_type": "statewide medico-legal and post-mortem reporting system",
+          "documented_capabilities": [
+            "standardised MLR/PMR forms",
+            "doctor eSign and multi-doctor panel signing",
+            "CCTNS integration and report transmission",
+            "Justice Delivery System integration described by NIC"
+          ],
+          "source_evidence_ids": [
+            "EV-DMLI-NIC-PROFILE-2024",
+            "EV-DMLI-MEDSAKSHYA-2026"
+          ],
+          "runtime_status": "NIC 2024 profile describes MedLeaPR as live; MedSakshya listing updated 22-Jul-2026. Current backend uptime/security not audited.",
+          "system_owner": "Directorate of Health Services, Government of Madhya Pradesh, explicitly identified by NIC as implementing/requesting department.",
+          "owner_entity_candidate_id": null,
+          "system_relationship": "Adjacent state system; do not attribute as DMLI-owned or propose replacement. DMLI's exact interface role remains unverified.",
+          "security_and_privacy": "Highly sensitive MLR/PMR and criminal-justice data; no case-level data accessed or stored."
+        }
+      ],
+      "processes": [
+        {
+          "process": "Judicial education programme interface",
+          "stages": [
+            "Academy proposes specialised programme",
+            "Academy seeks Institute Director consent",
+            "High Court order and district arrangements issued",
+            "Institute and Academy coordinate technical programme"
+          ],
+          "source_evidence_ids": [
+            "EV-DMLI-MPSJA-2026",
+            "EV-DMLI-HC-2026"
+          ],
+          "status": "Publicly evidenced interface; internal SOP and outcome metrics not obtained."
+        }
+      ],
+      "audit_findings": [],
+      "public_activity_observations": [
+        {
+          "observation": "National Portal reports Institute creation in Bhopal in 1977.",
+          "classification": "official_portal_historical_statement",
+          "observation_date": "2026-05-27",
+          "source_evidence_ids": [
+            "EV-DMLI-INDIAPORTAL-2026"
+          ],
+          "caveat": "Original order not retrieved."
+        },
+        {
+          "observation": "State Judicial Academy reports specialised programmes at the Institute since 2012.",
+          "classification": "dated_official_training_interface",
+          "observation_date": "2026",
+          "source_evidence_ids": [
+            "EV-DMLI-MPSJA-2026"
+          ],
+          "caveat": "Not a measure of internal capacity or outcomes."
+        }
+      ],
+      "automation_hypotheses": [
+        {
+          "hypothesis": "Judicial/technical training programme operations tracker",
+          "potential": "medium_high",
+          "evidence_basis": "Recurring Academy programme interface documented.",
+          "guardrails": [
+            "No participant PII in public Observatory",
+            "Human approval of programme and nominations"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DMLI-MPSJA-2026",
+            "EV-DMLI-HC-2026"
+          ]
+        },
+        {
+          "hypothesis": "Institute equipment and laboratory asset planner",
+          "potential": "medium",
+          "evidence_basis": "National Portal describes laboratories; inventory and ownership not verified.",
+          "guardrails": [
+            "Do not infer asset ownership",
+            "Technical officer retains calibration decisions"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DMLI-INDIAPORTAL-2026"
+          ]
+        },
+        {
+          "hypothesis": "Research and public knowledge publication workflow",
+          "potential": "medium",
+          "evidence_basis": "Portal describes institutional research and activities.",
+          "guardrails": [
+            "Expert and institutional publication approval",
+            "No identifiable case information"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DMLI-INDIAPORTAL-2026"
+          ]
+        },
+        {
+          "hypothesis": "Read-only inter-agency handoff view if formal DMLI role in DHS-owned MedLEaPR is documented",
+          "potential": "medium",
+          "evidence_basis": "MedLEaPR is cross-agency but DMLI's role is not documented.",
+          "guardrails": [
+            "No case data replication",
+            "Formal role and system-owner permission required"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DMLI-DHS-OWNER-2024",
+            "EV-DMLI-MEDSAKSHYA-2026"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-DMLI-CAG-2026",
+          "publisher": "Accountant General (Audit-I), Madhya Pradesh",
+          "title": "Auditee Units of Audit Management Group-IV",
+          "url": "https://cag.gov.in/ag1/madhya-pradesh/en/page-ag1-madhya-pradesh-page-gssa-madhya-pradesh-auditee-units-of-audit-management-group-iv",
+          "published": "2026-02-04",
+          "locator": "CAG lists Director, Medico Legal Institute among Home Department directorates.",
+          "source_class": "official_public_source_or_official_listing",
+          "confidence": "source-specific; see linked claim"
+        },
+        {
+          "evidence_id": "EV-DMLI-NIC-PROFILE-2024",
+          "publisher": "National Informatics Centre, Madhya Pradesh",
+          "title": "Madhya Pradesh State Profile — MedLeaPR",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2024/08/2024081267.pdf",
+          "published": "2024-08",
+          "locator": "Page 17 identifies Directorate of Health Services as implementing department for MedLeaPR and says project live.",
+          "source_class": "official_public_source_or_official_listing",
+          "confidence": "source-specific; see linked claim"
+        },
+        {
+          "evidence_id": "EV-DMLI-MEDSAKSHYA-2026",
+          "publisher": "National Informatics Centre",
+          "title": "MedSakshya MP — MedLeaPR MP Next Gen",
+          "url": "https://play.google.com/store/apps/details?hl=en_IN&id=nic.bhopal.medleapr",
+          "published": "2026-07-22",
+          "locator": "App listing says developed at request of Directorate of Health Services MP; MLR/PMR, eSign, multi-doctor panel signing and CCTNS.",
+          "source_class": "official_public_source_or_official_listing",
+          "confidence": "source-specific; see linked claim"
+        },
+        {
+          "evidence_id": "EV-DMLI-INDIAPORTAL-2026",
+          "publisher": "National Portal of India / NIC",
+          "title": "Website of Medico Legal Institute of Madhya Pradesh",
+          "url": "https://xn--i1bj3fqcyde.xn--11b7cb3a6a.xn--h2brj9c/mr/category/justice-law-grievances/subcategory/institutions-organizations/details/website-of-medico-legal-institute-of-madhya-pradesh",
+          "published": "2026-05-27",
+          "locator": "National Portal states MP Government created the Institute in Bhopal in 1977.",
+          "source_class": "official_public_source_or_official_listing",
+          "confidence": "source-specific; see linked claim"
+        },
+        {
+          "evidence_id": "EV-DMLI-HC-2026",
+          "publisher": "High Court of Madhya Pradesh",
+          "title": "Order No.1213/Confdl./2026 dated 31-Oct-2026",
+          "url": "https://mphc.gov.in/storage/PDF/web_pdf/JT/1213-Confdl-2026.pdf",
+          "published": "2026-10-31",
+          "locator": "High Court records specialised judicial programme at the Institute, 27-29 Nov 2026.",
+          "source_class": "official_public_source_or_official_listing",
+          "confidence": "source-specific; see linked claim"
+        },
+        {
+          "evidence_id": "EV-DMLI-MPSJA-2026",
+          "publisher": "Madhya Pradesh State Judicial Academy",
+          "title": "Academic Calendar 2026",
+          "url": "https://mpsja.mphc.gov.in/node/41",
+          "published": "2026",
+          "locator": "Academy describes specialised programmes at Institute since 2012; 2026 programmes subject to Director consent.",
+          "source_class": "official_public_source_or_official_listing",
+          "confidence": "source-specific; see linked claim"
+        }
+      ],
+      "procurement": [],
+      "gaps": [
+        "Original 1977 establishment order and current Home Department reporting order not retrieved",
+        "Current sanctioned organogram, role map and laboratory footprint not obtained",
+        "DMLI role, if any, in MedLEaPR/MedSakshya not established; NIC identifies Directorate of Health Services as implementing/requesting department",
+        "Institute public website destination inaccessible; current modules not verified",
+        "Internal SOPs, training baselines and asset inventory not obtained"
+      ],
+      "next_verification_actions": [
+        "Retrieve original establishment order and current Home Department reporting order",
+        "Obtain current sanctioned organogram, mandate, laboratory footprint and role map",
+        "Confirm any DMLI interface role with DHS/NIC; do not assume system ownership",
+        "Obtain Institute-approved training SOP and non-personal aggregate measures",
+        "Recheck GeM lifecycle records and buyer identity"
       ],
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
