@@ -564,3 +564,15 @@ If no measurable contribution exists, do not add the work.
 - Production deployment READY for commit `d2a231adf1cbde02ca4382d527e14f7d5eec215f`; homepage and JS asset HTTP 200; detail panel and handlers present in deployed assets. Health API HTTP 200; Neon connected; institution and tender APIs HTTP 200.
 - This is a read-only evidence-detail increment, not a write workflow, legal verification, government integration or owner approval.
 - Phase 2 remains IN PROGRESS pending browser interaction/accessibility testing, coverage of additional institutional/system/process tables, and complete regression acceptance.
+
+
+### Phase 2 execution checkpoint 4 — evidence quality and relationship audit (26 December 2026)
+- Added `data/evidence_quality_audit.json` and deterministic generator `scripts/audit_evidence_quality.py`. CI now checks that the committed audit exactly matches current source datasets; six dedicated regression tests cover exact URL matching, broken foreign keys, unlinked sources, duplicate URLs and non-promotion rules.
+- Added an Evidence Quality & Relationship Audit panel to the Evidence Centre with claim/source matching, broken-reference counts, source records lacking relationship rows, duplicate exact URL groups, evidence-grade distribution, relationship-status distribution and explicit interpretation.
+- Snapshot audit: 251 source records; 216 evidence claims; 246 source relationship records; 216/216 claims have an exact source URL match; 0 broken relationship references across source/claim/entity/system/tender IDs.
+- Five source records have no source_relationship record. Three exact duplicate URL groups are flagged for human review; no source records are merged.
+- All 216 claims carry `review_required=true`; this is a review queue flag, not a false-claim determination. All 12 tender records remain unverified. All 18 opportunity hypotheses remain discovery-only and 0 workflow gaps are confirmed.
+- No source monitoring is enabled. No claim, tender, entity, relationship or opportunity status was promoted by this audit.
+- CI #725 SUCCESS: evidence audit snapshot check, dataset validation, 239 Python tests and JavaScript syntax passed.
+- Production deployment READY for `4322935b6027531e7f4d6f57fbda9aa0a5ee7dcc`; homepage, application JS and evidence audit JSON each returned HTTP 200; panel and renderer are present in deployed assets.
+- Phase 2 remains IN PROGRESS. Remaining acceptance work: actual browser interaction and accessibility tests, detail panels for remaining system/process/role/policy tables, contextual Hindi help, and full workspace regression.

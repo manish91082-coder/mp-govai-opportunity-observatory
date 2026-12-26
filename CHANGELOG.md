@@ -1,3 +1,10 @@
+## 4.59 — 26 December 2026
+- Added deterministic evidence quality and relationship audit to the Evidence Centre.
+- Audited 251 source records, 216 claims and 246 source relationships: 216 exact source URL matches; zero broken foreign-key references; five sources without relationship rows; three duplicate exact URL groups flagged for review.
+- All 216 claims remain review-required, 12 tenders remain unverified and 18 opportunity hypotheses remain discovery-only. No status promotion or source monitoring activation.
+- Added audit generator, snapshot freshness check and six tests; CI #725 passed with 239 total Python tests.
+- Production deployment READY; homepage, JS and audit JSON HTTP 200.
+
 ## 4.58 — 25 December 2026
 - Reconciled source relationship metrics to 246 source rows and 215 claim links after MPERC utility roster addition.
 - Recorded authoritative dashboard MVP, data counts, legal/policy registers, source inventory and next execution point in continuity/checkpoint documents.

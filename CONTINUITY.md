@@ -2667,3 +2667,15 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - CI #721 SUCCESS; 233 tests passed; JavaScript syntax passed.
 - Production deployment READY for `d2a231adf1cbde02ca4382d527e14f7d5eec215f`. Homepage, deployed JS, health, entities and tenders APIs returned HTTP 200. Neon connected.
 - Phase 2 remains IN PROGRESS pending live browser interaction/accessibility checks, broader record coverage and regression.
+
+
+### Phase 2 execution checkpoint 4 — Evidence Quality & Relationship Audit (26 December 2026)
+- Added deterministic audit artifact `data/evidence_quality_audit.json`, generator `scripts/audit_evidence_quality.py`, CI freshness check and six dedicated tests.
+- Added Evidence Quality & Relationship Audit panel to the Evidence Centre: exact claim-to-source URL match, foreign-key integrity, sources without relationship rows, duplicate exact URLs, evidence grades, relationship states and interpretation notes.
+- Current static research snapshot: 251 sources; 216 evidence claims; 246 source relationship rows; 216/216 exact source URL matches; zero broken source/claim/entity/system/tender references.
+- Five source records lack a relationship row; three exact duplicate URL groups are flagged, not merged.
+- All 216 evidence claims remain marked review-required. This is a queue flag, not a falsity verdict. All 12 tender records remain unverified. All 18 opportunity hypotheses remain discovery-only; no workflow gap is confirmed.
+- Zero sources enabled for automated monitoring. No evidence, tender, legal or opportunity status was promoted.
+- CI #725 SUCCESS: audit snapshot check, dataset validation, 239 Python tests and JavaScript syntax.
+- Production deployment READY on `4322935b6027531e7f4d6f57fbda9aa0a5ee7dcc`; homepage, deployed JS and audit JSON HTTP 200; audit panel and renderer confirmed in deployed assets.
+- Phase 2 remains IN PROGRESS; browser interaction/accessibility, broader record-detail coverage and contextual Hindi help remain open.
