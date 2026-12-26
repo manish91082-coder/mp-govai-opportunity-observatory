@@ -463,3 +463,36 @@ This plan is subordinate only to the canonical Product Goal Baseline v2. Any sco
 If no measurable contribution exists, do not add the work.
 
 **End of Master Execution & Completion Plan v1.0.**
+
+
+---
+
+## Execution checkpoint 1 — Production/database verification (26 December 2026)
+
+### Verified results
+- Vercel project: `mp-govai-opportunity-observatory`, project ID `prj_ubCmRfissr8wAZr0aj2EJf2pdNrL`, Hobby team `manish91082-1603`.
+- Production alias: `https://mp-govai-opportunity-observatory.vercel.app`.
+- Latest production deployment at inspection: READY, deployment `dpl_HcRGFEE68BQ42vE7ahrc1q5GHYuD`, commit `0caaef8f237e9dbeb02def475e2d37b5d42353f3`. The newer commits through `f702347163993dd80d0892635f6f63f809311abd` were documentation-only plan links; no application code changed after the deployed commit. No app-code deployment gap was found.
+- Production `/api/health`: HTTP 200, database connected.
+- Production `/api/entities?limit=2`: HTTP 200, 86 total institutions, records returned.
+- Production `/api/tenders?limit=2`: HTTP 200, records returned.
+- Production homepage: HTTP 200; current app HTML includes live PostgreSQL entity/tender explorers and AI Assistant UI.
+- Neon project `bold-cake-45013752`, PostgreSQL 17, main branch ready, 15 govai tables; migrations 001 and 002 applied.
+- SQL counts: 86 institutions, 16 relationships, 251 sources, 216 evidence claims, 31 systems, 15 process observations, 12 tenders, 5 opportunity hypotheses, 0 enabled sources.
+- All 251 source records are `manual_review_only`; none are scheduled/automatically monitored.
+- `govai.ingestion_runs` has 0 rows; `govai.ai_runs` has 0 rows.
+- Source count discrepancy is now explained: 246 was an earlier seed snapshot; current live PostgreSQL and health API agree at 251. Treat 251 as current count, but still reconcile the five-row delta to the exact GitHub JSON snapshot/seed history before declaring full data sync accepted.
+- AI status from production health: `provider_not_configured`. No production model inference is active. Do not describe AI assistant as live.
+- The public homepage contains stale copy in the Mini-DPR section claiming no connected AI/secure backend, despite the API/backend code existing; update this copy only after provider state is resolved. Other labels also call the explorer "technology tender" while product scope requires all-category tender classification plus technology lens.
+
+### Phase 1 status
+**PARTIAL — core deployment/API/database connectivity verified.** Remaining gates:
+1. Verify the five-source JSON/DB discrepancy and successful database sync workflow evidence.
+2. Configure a provider key privately in Vercel only if user supplies/authorizes it; never ask to paste it in chat or commit it.
+3. Verify actual production assistant inference and Hindi/English grounding tests after provider configuration.
+4. Run complete browser acceptance, not just HTTP smoke checks.
+
+### Immediate parallel-safe next work
+- Start Phase 2 UI acceptance and fixes that do not depend on model inference: universal help/tooltips, sorting, global search, accessible detail patterns, truthful UI copy and status states.
+- Continue bounded entity/system/process/tender research workstreams using existing canonical IDs, but do not enable unattended collection until source permissions are documented.
+- Do not dispatch database sync until exact workflow/secret prerequisites and current source snapshot reconciliation are verified.
