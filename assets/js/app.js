@@ -406,6 +406,9 @@
     $("#entity-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.name_hi || x.name)}</td><td>${esc(x.entity_type || "department")}</td><td>${badge(x.classification_status || x.record_status || x.verification_status)}</td><td>${esc(x.last_reviewed_at || "")}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
   }
 
+    initEnhancedTables();
+  }
+
   function renderTenders() {
     const allTenders = arr("tenders");
     const entityRows = [...arr("departments"), ...arr("entities")];
@@ -469,6 +472,9 @@
       const deadline = x.revised_deadline || x.original_deadline || "Not published";
       return `<tr><td><strong>${esc(x.title)}</strong><div class="muted">${esc(x.reference_number || "Reference not disclosed")}</div></td><td>${esc(issuerName)}${x.issuer_resolution_status ? `<div class="muted">${esc(x.issuer_resolution_status)}</div>` : ""}</td><td>${categories}</td><td>${esc(deadline)}</td><td>${badge(x.current_status || "unknown")}</td><td>${esc(x.last_verified_at || "Not verified")}</td><td><a href="${esc(x.official_portal_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`;
     }).join("") : `<tr><td colspan="7" class="empty">${t("noRecords")}<div class="muted">${state.lang === "hi" ? "खाली सूची का अर्थ यह नहीं कि कोई टेंडर जारी नहीं हुआ; पहले स्रोत समीक्षा और data ingestion पूरा होना चाहिए।" : "An empty list does not mean no tenders were issued; source review and data ingestion are still pending."}</div></td></tr>`;
+  }
+
+    initEnhancedTables();
   }
 
   function renderOpportunities() {
@@ -622,7 +628,7 @@
       const text = [s.source_id,s.title,s.publisher,s.url,s.host,s.scope,s.notes,s.source_type,...relatedNames(r),...(r?.related_claim_ids || [])].join(" ").toLowerCase();
       return (!q || text.includes(q)) && (!typeQ || String(s.source_type || "").toLowerCase().includes(typeQ)) && (!relatedQ || relatedNames(r).join(" ").toLowerCase().includes(relatedQ));
     }).sort((a,b) => String(b.last_verified_at || "").localeCompare(String(a.last_verified_at || "")));
-    const shown = filtered.slice(0,50);
+    const shown = filtered;
     const approved = all.filter(s => s.enabled === true && s.terms_review_status === "approved").length;
     const categories = Object.entries(all.reduce((o,s) => { const k=s.source_type || "unclassified"; o[k]=(o[k]||0)+1; return o; },{})).sort((a,b)=>b[1]-a[1]).slice(0,10);
     const relRows = [...relations.values()];
@@ -649,11 +655,17 @@
     }).join("") : `<tr><td colspan="6" class="empty">No matching resources. Try a broader search.</td></tr>`;
   }
 
+    initEnhancedTables();
+  }
+
   function renderEvidence() {
     const rows = arr("evidence_claims");
     $("#evidence-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.claim_id)}</td><td>${esc(x.claim_text)}</td><td>${esc(x.evidence_grade || "U")}</td><td>${esc(x.retrieved_at || "")}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
   }
 
+
+    initEnhancedTables();
+  }
 
   function collectDprRecords() {
     const entities = new Map([...arr("departments"), ...arr("entities")].map(x => [x.entity_id, x]));
@@ -838,7 +850,7 @@
     body.innerHTML='<tr><td colspan="5">Loading live records…</td></tr>';
     try { const r=await fetch(API_BASE+"/api/entities?q="+q+"&type="+type+"&limit=100",{headers:{"Accept":"application/json"},cache:"no-store"}); const d=await r.json(); if(!r.ok||!d.ok)throw new Error(d.error||"Entity query failed");
       body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{};return '<tr><td><strong>'+esc(x.name_hi||x.name)+'</strong><div class="muted">'+esc(x.entity_id)+'</div></td><td>'+esc(x.entity_type)+'</td><td>'+esc(v.legal_form||v.legal_status||"Not established")+'<div class="muted">Parent: '+esc(v.parent_entity_id||"Not resolved")+'</div></td><td>'+badge(x.verification_status)+'<div class="muted">'+esc(v.record_status||"status not supplied")+'</div></td><td>'+esc(v.last_reviewed_at||x.source_updated_at||"Not recorded")+'</td></tr>'}).join(""):'<tr><td colspan="5" class="empty">No matching database records.</td></tr>';
-      initEnhancedTables();
+      initEnhancedTables();\n      initEnhancedTables();
       meta.textContent="Live Neon records · "+d.total+" matching · showing "+d.records.length+" · "+d.as_of;
     } catch(e){body.innerHTML='<tr><td colspan="5" class="empty">Live entity query unavailable: '+esc(e.message||e)+'</td></tr>';meta.textContent="Database query failed. Static snapshot remains separate.";}
   }
@@ -985,7 +997,7 @@
   function render() {
     if (!window.GOVAI) return;
     renderDataHealth();
-    renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence(); renderDprStudio();
+    renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence(); renderDprStudio();\n    initEnhancedTables();
     $("#studio-note").textContent = t("proposalNote");
     $("#nav-label-overview").textContent = t("overview");
     $("#nav-label-assistant").textContent = t("assistant");
@@ -999,7 +1011,101 @@
   }
 
 
-  // Global cross-workspace search: read-only navigation over the public research snapshot.
+
+  // Reusable accessible sorting and pagination for the primary evidence/data tables.
+  const enhancedTableState = new WeakMap();
+  const enhancedTableIds = ["entity-table","entity-coverage-table","p1-institution-queue-table","tender-table","source-table","evidence-table","live-entity-table","live-tender-table","statewide-process-evidence-table","process-evidence-table","department-enquiry-compliance-table","statewide-system-coverage-table"];
+  function applyEnhancedTable(table) {
+    const state = enhancedTableState.get(table);
+    if (!state) return;
+    const body = table.tBodies[0];
+    if (!body) return;
+    const allRows = [...body.rows].filter(row => !row.querySelector("td.empty"));
+    if (state.sortIndex !== null) {
+      allRows.sort((a,b) => {
+        const av = a.cells[state.sortIndex]?.innerText.trim() || "";
+        const bv = b.cells[state.sortIndex]?.innerText.trim() || "";
+        return av.localeCompare(bv, undefined, {numeric:true,sensitivity:"base"}) * state.sortDirection;
+      });
+      allRows.forEach(row => body.appendChild(row));
+    }
+    const total = allRows.length;
+    const pages = Math.max(1, Math.ceil(total / state.pageSize));
+    state.page = Math.min(state.page, pages - 1);
+    const start = state.page * state.pageSize;
+    allRows.forEach((row,index) => { row.hidden = index < start || index >= start + state.pageSize; });
+    const toolbar = state.toolbar;
+    const count = toolbar.querySelector("[data-table-count]");
+    const prev = toolbar.querySelector("[data-table-prev]");
+    const next = toolbar.querySelector("[data-table-next]");
+    const size = toolbar.querySelector("[data-table-size]");
+    if (count) count.textContent = total ? (start + 1) + "–" + Math.min(start + state.pageSize,total) + " / " + total : (state.lang === "hi" ? "कोई रिकॉर्ड नहीं" : "No records");
+    if (prev) prev.disabled = state.page === 0;
+    if (next) next.disabled = state.page >= pages - 1;
+    if (size) size.value = String(state.pageSize);
+    [...(table.tHead?.rows[0]?.cells || [])].forEach((th,index) => {
+      if (th.dataset.tableSortFor !== table.id) return;
+      th.setAttribute("aria-sort", state.sortIndex === index ? (state.sortDirection === 1 ? "ascending" : "descending") : "none");
+      th.classList.toggle("is-sorted", state.sortIndex === index);
+    });
+  }
+  function initEnhancedTables() {
+    enhancedTableIds.forEach(id => {
+      const table = $("#" + id);
+      if (!table || !table.tHead?.rows[0] || !table.tBodies[0]) return;
+      let state = enhancedTableState.get(table);
+      if (!state) {
+        const toolbar = document.createElement("div");
+        toolbar.className = "table-tools";
+        toolbar.innerHTML = '<span class="table-count" data-table-count></span><div class="table-tool-actions"><label class="table-size-label">Rows <select data-table-size aria-label="Rows per page"><option value="10">10</option><option value="25">25</option><option value="50">50</option></select></label><button type="button" class="btn table-page-btn" data-table-prev>Previous</button><button type="button" class="btn table-page-btn" data-table-next>Next</button></div>';
+        table.parentElement.insertBefore(toolbar, table);
+        state = {page:0,pageSize:10,sortIndex:null,sortDirection:1,toolbar};
+        enhancedTableState.set(table,state);
+        [...table.tHead.rows[0].cells].forEach((th,index) => {
+          th.dataset.tableSortFor = id;
+          th.dataset.tableSortIndex = String(index);
+          th.tabIndex = 0;
+          th.setAttribute("role","button");
+          th.setAttribute("aria-label",(th.innerText.trim() || "Column") + " sort");
+          th.title = "Sort by " + th.innerText.trim();
+        });
+      }
+      applyEnhancedTable(table);
+    });
+  }
+  document.addEventListener("click", event => {
+    const sortHead = event.target.closest("th[data-table-sort-for]");
+    if (sortHead) {
+      const table = $("#" + sortHead.dataset.tableSortFor), state = table && enhancedTableState.get(table);
+      if (!state) return;
+      const index = Number(sortHead.dataset.tableSortIndex);
+      state.sortDirection = state.sortIndex === index ? -state.sortDirection : 1;
+      state.sortIndex = index; state.page = 0; applyEnhancedTable(table);
+      return;
+    }
+    const control = event.target.closest("[data-table-prev],[data-table-next]");
+    if (control) {
+      const toolbar = control.closest(".table-tools");
+      const table = toolbar?.nextElementSibling?.tagName === "TABLE" ? toolbar.nextElementSibling : toolbar?.parentElement?.querySelector("table");
+      const state = table && enhancedTableState.get(table);
+      if (!state) return;
+      state.page += control.hasAttribute("data-table-next") ? 1 : -1;
+      applyEnhancedTable(table);
+    }
+  });
+  document.addEventListener("keydown", event => {
+    const th = event.target.closest?.("th[data-table-sort-for]");
+    if (th && (event.key === "Enter" || event.key === " ")) { event.preventDefault(); th.click(); }
+  });
+  document.addEventListener("change", event => {
+    if (!event.target.matches("[data-table-size]")) return;
+    const toolbar = event.target.closest(".table-tools");
+    const table = toolbar?.nextElementSibling?.tagName === "TABLE" ? toolbar.nextElementSibling : toolbar?.parentElement?.querySelector("table");
+    const state = table && enhancedTableState.get(table);
+    if (!state) return;
+    state.pageSize = Number(event.target.value) || 10; state.page = 0; applyEnhancedTable(table);
+  });
+\n  // Global cross-workspace search: read-only navigation over the public research snapshot.
   function buildGlobalSearchIndex() {
     const rows = [];
     const add = (items, type, tab, fields, labelKey) => items.forEach(item => {
