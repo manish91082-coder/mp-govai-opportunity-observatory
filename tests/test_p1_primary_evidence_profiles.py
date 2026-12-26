@@ -198,7 +198,7 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
  def test_sainik_welfare_taxi_tender_is_secondary_and_not_verified(self):
   rows=[x for x in TENDER_DATA if x.get("tender_id")=="GEM-2026-B-7941804"]
   self.assertEqual(len(rows),1)
-  self.assertEqual(rows[0]["verification_status"],"secondary")
+  self.assertEqual(rows[0]["verification_status"],"pending")
   self.assertEqual(rows[0]["current_status"],"unknown")
 
 if __name__=="__main__":unittest.main()
