@@ -206,30 +206,33 @@
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
-      "exact_entity_match_status": "no_exact_name_match",
-      "exact_entity_candidate_ids": [],
+      "exact_entity_match_status": "unique_exact_name_candidate_added_from_official_public_sources",
+      "exact_entity_candidate_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
       "relationship_reconciliation_ids": [
         "IGOD-MATCH-IGOD-REL-10049-DIRECTORATES-002"
       ],
       "relationship_reconciliation_count": 1,
-      "legal_form_status": "not_determined_from_directory_category",
-      "parent_relationship_status": "unresolved",
+      "legal_form_status": "not_determined_from_original_establishment_instrument",
+      "parent_relationship_status": "CAG_AMG_II_lists_Directorate_and_DSWO_DDOs_under_HOME_audit_group; formal_reporting_order_pending",
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_official_audit_and_departmental_public_records",
       "verification_requirements": [
-        "official establishment Act / Gazette / Government order",
-        "current administrative parent and reporting order",
-        "official organisation chart / mandate",
-        "legal form and ownership/control (where applicable)",
-        "current official website and operating status",
-        "existing digital systems and technology procurement footprint"
+        "current GAD/Home Department reporting order and allocation of business",
+        "original Directorate establishment/reorganisation Government order",
+        "current sanctioned Directorate organogram and staffing",
+        "current district/Zila Sainik Board roster, jurisdictions and district reorganisation mapping",
+        "mSainik current system owner, operator, API, workflow, hosting and privacy/security documentation",
+        "current State Managing Committee / Amalgamated Special Fund rules and audited financial controls"
       ],
-      "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
-      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
+      "next_action": "reconcile 24 ZSB/55 district 2025 KSB roster with current MP districts; obtain signed parentage/organogram and owner-authorised mSainik process/system documentation",
+      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation. CAG AMG-II identifies DSW and DSWO accounting roles under HOME; NIC confirms mSainik app/portal is Directorate service; KSB 2025 guidebook lists 24 ZSBs/55 districts and 17 Rest Houses. None substitute for signed establishment/reporting order.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified",
+      "canonical_entity_id": "MP-HOD-HOME-SAINIK-WELFARE"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-006",
