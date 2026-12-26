@@ -2966,3 +2966,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Synchronized `data/igod_identity_research_queue.json` with the P1 DMLI entity candidate and retained all legal-parentage/establishment/organogram gates as unverified.
 - Follow-up validation run `51966364284` completed SUCCESS: dataset validation, evidence audit snapshot, 325 structure tests and JavaScript syntax all passed.
 - Current main commit after this reconciliation: `143f822ff956989a19b37080b18e1c15c0f55d5d`.
+
+
+### Phase 1 execution checkpoint 23 — Directorate of Sainik Welfare (26 December 2026)
+- Added P1-DSW-001 and entity candidate MP-HOD-HOME-SAINIK-WELFARE, matched to IGOD-MP-DIRECTORATES-005. CAG AMG-II identifies Directorate Sainik Welfare, Bhopal as a Directorate and district DSWOs as DDOs under HOME audit group; this is accounting/audit classification, not a signed administrative parentage order. parent_entity_id remains null.
+- NIC April 2026 documents mSainik / m-Sainik Kalyan and Sainik Kalyan Portal as Directorate services developed by NIC MP State Centre, with profile, scheme, eligibility, application approval and SMS features. Existing system recorded; no replacement proposed; runtime, APIs, adoption and security not audited.
+- KSB Guide Book 2025 Appendix AC reports 24 Zila Sainik Boards covering 55 districts, 17 Sainik Rest Houses and 71,733 ESM/war widows/widows as of 30-Jun-2025. Captured 24 office/jurisdiction rows as dated reference only; current district reorganisation and sanctioned roster remain to verify. KSB says guidebook is reference only, not legal authority.
+- Added seven owner-unvalidated workflow hypotheses covering mSainik SLA/exception monitoring, scheme-rule versioning, employment sponsorship, fund reconciliation, district service equity, rest-house operations and Employment Exchange handoffs. No beneficiary PII ingested.
+- Procurement discovery: TenderShark lists GEM/2026/B/7941804 for taxi hiring, a non-technology service, status unknown pending official GeM check. Tenderkart lists UPS and multifunction-printer AOC leads but no bid IDs/official award records in accessible result; kept as research leads, not tender records or verified IT awards.
+- Added one mSainik system observation, one secondary tender record, six source records, seven evidence claims, source/entity/system/tender relationships and five regression tests. Source monitors remain disabled; no government contact or system access attempted.
+- Next: IGOD-MP-DIRECTORATES-006 Directorate of Small Savings and State Lotteries. Keep DSW reporting order, current district roster, scheme orders, mSainik authorised technical walkthrough and GeM UPS/MFP reference resolution open.
