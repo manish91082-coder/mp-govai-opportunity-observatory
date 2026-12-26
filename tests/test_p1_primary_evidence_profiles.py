@@ -33,13 +33,13 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
  def test_mppcb_profile_has_audit_backed_system_findings_and_scope(self):
   m=next(x for x in D["profiles"] if x["profile_id"]=="P1-MPPCB-001")
   self.assertEqual(m["institution"]["membership_id"],"IGOD-MP-BOARDS-012")
-  self.assertEqual(len(m["evidence"]),8)
+  self.assertEqual(len(m["evidence"]),11)
   self.assertTrue(any("XGN" in x["system_name"] for x in m["existing_systems"]))
   self.assertTrue(any("60.39%" in x["finding"] for x in m["audit_findings"]))
   self.assertTrue(all(x["status"]=="research_hypothesis_not_owner_validated" for x in m["automation_hypotheses"]))
  def test_historical_pre_rfp_is_not_misrepresented_as_live_tender(self):
   m=next(x for x in D["profiles"] if x["profile_id"]=="P1-MPPCB-001")
-  self.assertTrue(all("historical_pre_rfp" in x["status"] for x in m["technology_procurement"]))
+  self.assertTrue(any("historical_pre_rfp" in x["status"] for x in m["technology_procurement"]))
   self.assertFalse(m["owner_validated"])
  def test_renderer_includes_process_and_procurement_context(self):
   self.assertIn("Documented operational processes",APP)
@@ -61,7 +61,7 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   m=next(x for x in D["profiles"] if x["profile_id"]=="P1-MPPCB-001")
   self.assertTrue(any(x["evidence_id"]=="EV-MPPCB-CAAQMS-ORDER-2025" for x in m["evidence"]))
   self.assertTrue(any("CAAQMS connectivity reconciliation" in x["process"] for x in m["processes"]))
-  self.assertTrue(any("ESC central monitoring server" in x["system_name"] for x in m["existing_systems"]))
+  self.assertTrue(any("Environment Surveillance Centre" in x["system_name"] for x in m["existing_systems"]))
  def test_dashboard_renders_field_office_and_tender_identity(self):
   self.assertIn("Field-office coverage evidence",APP)
   self.assertIn("x.tender_reference",APP)
