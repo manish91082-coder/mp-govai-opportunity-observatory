@@ -4422,5 +4422,57 @@
     "confidence": "secondary_index_only",
     "scope_limit": "Directory, app listing or audit roster does not establish legal parentage, current operations or end-to-end process performance.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-SW-MPHC-FINANCE-ROSTER-2019",
+    "claim_text": "The High Court of Madhya Pradesh-hosted departmental/organisation list updated in 2019 places the Directorate of Small Savings and State Lotteries under the Finance Department. This is an official historical directory/roster observation, not a signed current allocation-of-business or establishment order.",
+    "publisher": "High Court of Madhya Pradesh",
+    "source_url": "https://www.mphc.gov.in/PDF/department_State_updated.pdf",
+    "published_date": "2019",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_historical_departmental_roster_observed",
+    "confidence": "high_for_displayed_2019_roster_entry_only",
+    "scope_limit": "Does not establish current 2026 reporting line, legal parentage, establishment instrument or whether the function has since been reassigned.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-SW-DOP-SB-ORDER-06-2022-ASLAAS-ROLE",
+    "claim_text": "Department of Posts SB Order No. 06/2022 SOP states that the Directorate of Small Savings / District Small Savings Officers, or authorities prescribed by the Directorate, place indents for ASLAAS-5 cards; District Small Savings Officers issue printed cards to MPKBY agents under their jurisdiction. The order sets half-yearly indent cycles and identifies 15 January and 15 July as the respective deadlines. This is a dated 2022 procedure; current MP implementation and designated officers have not been owner-verified.",
+    "publisher": "Department of Posts, Ministry of Communications, Government of India",
+    "source_url": "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=6542",
+    "published_date": "2022-04-01",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_order_and_sop_reviewed",
+    "confidence": "high_for_published_sop_roles_and_timing",
+    "scope_limit": "Generic Directorate/DSSO role description; not proof that the same process or deadlines remain operational in MP in December 2026.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-SW-DOP-SB-ORDER-06-2022-MP-DIF-CONTACT",
+    "claim_text": "Annexure-B to Department of Posts SB Order No. 06/2022 lists the Directorate of Institutional Finance, Government of Madhya Pradesh, C-Wing, 1st Floor, Vindhyachal Bhawan, Bhopal as the MP contact/address for ASLAAS-5 card supply indents to PSD Bhopal. The same SOP's generic role section refers to the Directorate of Small Savings/DSSOs. This is a specific functional-contact observation from 2022 and must not be interpreted as proof that the two directorates are the same legal entity, that one was merged into the other, or that the contact remains current.",
+    "publisher": "Department of Posts, Ministry of Communications, Government of India",
+    "source_url": "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=6542",
+    "published_date": "2022-04-01",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_annexure_contact_observed",
+    "confidence": "high_for_exact_annexure_entry_and_date",
+    "scope_limit": "Contact/indent coordination reference only; no merger, renaming, legal identity, current parentage or 2026 authority inferred.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-SW-DEA-CENTRAL-SCHEMES-2025-26",
+    "claim_text": "The Department of Economic Affairs Annual Report 2025-2026 states that the Budget Division in the Department of Economic Affairs administers the listed central Small Savings Schemes, including Post Office Savings Account, National Savings Time Deposits, Recurring Deposits, Monthly Income Scheme, Senior Citizens Savings Scheme, NSC, PPF, Kisan Vikas Patra and Sukanya Samriddhi Account; it also handles NSI and NSSF matters. This distinguishes Union-level scheme policy/administration from any state-level promotional, agent or district-office functions of Madhya Pradesh.",
+    "publisher": "Department of Economic Affairs, Ministry of Finance, Government of India",
+    "source_url": "https://dea.gov.in/files/annual_reports_documents/FINAL%20ANNUAL%20REPORT%20ENGLISH%20with%20cover%20%282%29.pdf",
+    "published_date": "2026",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_annual_report_reviewed",
+    "confidence": "high_for_central_budget_division_responsibility_as_published",
+    "scope_limit": "Does not describe the complete MP state-level office mandate, agent appointment rules, district office structure or current MPKBY operating arrangements.",
+    "review_required": true
   }
 ]
