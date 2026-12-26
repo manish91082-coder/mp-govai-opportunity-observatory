@@ -230,7 +230,26 @@
 </article>
 <article class="panel" style="margin-bottom:14px">
   <div class="section-head"><div><h3>IGOD raw directory memberships</h3><p>ये अभी entity candidates नहीं हैं। Duplicate, legal form और parent department का मिलान बाकी है।</p></div><span class="badge badge-pending">136 raw memberships · 2 exact name candidates · 134 unresolved</span></div>
-  <div id="igod-membership-crosswalk-summary" class="grid-two"></div><div class="table-panel table-wrap"><table><thead><tr><th>Directory category</th><th>Directory label</th><th>Official website</th><th>Entity identity crosswalk</th><th>Parent relationship</th></tr></thead><tbody id="igod-membership-table"></tbody></table></div><p class="muted">Exact matching compares case/punctuation/whitespace-normalized directory labels with current entity names and aliases. It does not infer legal form, parentage, ownership or legal personhood. No entity was auto-created from a directory label.</p>
+  <div id="igod-membership-crosswalk-summary" class="grid-two"></div>
+  <div class="toolbar" style="margin:10px 0">
+    <select id="igod-membership-category" class="select" aria-label="Filter all IGOD memberships by category">
+      <option value="all">All 9 directory categories</option>
+      <option value="Directorates / Commissionerates">Directorates / Commissionerates</option>
+      <option value="Attached / Subordinated Offices">Attached / Subordinated Offices</option>
+      <option value="Commissions / Committees">Commissions / Committees</option>
+      <option value="Statutory / Autonomous Bodies">Statutory / Autonomous Bodies</option>
+      <option value="Boards / Undertakings">Boards / Undertakings</option>
+      <option value="PSUs / JVs / Companies / Societies">PSUs / JVs / Companies / Societies</option>
+      <option value="Academies / Institutions">Academies / Institutions</option>
+      <option value="Schemes / Programmes / Missions / Applications">Schemes / Programmes / Missions / Applications</option>
+      <option value="Others">Others</option>
+    </select>
+    <select id="igod-membership-sort" class="select" aria-label="Sort all IGOD memberships">
+      <option value="name_asc">Institution name A–Z</option>
+      <option value="category_asc">Category A–Z</option>
+      <option value="parent_asc">Parent relationship status A–Z</option>
+    </select>
+  </div><div class="table-panel table-wrap"><table><thead><tr><th>Directory category</th><th>Directory label</th><th>Official website</th><th>Entity identity crosswalk</th><th>Parent relationship</th></tr></thead><tbody id="igod-membership-table"></tbody></table></div><p class="muted">Exact matching compares case/punctuation/whitespace-normalized directory labels with current entity names and aliases. It does not infer legal form, parentage, ownership or legal personhood. No entity was auto-created from a directory label.</p>
 </article>
 </details></section>
       <article class="panel" style="margin:16px 0">
