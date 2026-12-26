@@ -2734,5 +2734,43 @@
     "last_reviewed_at": "2026-12-26",
     "next_review_at": "2027-01-26",
     "notes": "CAG AMG-II roster shows Directorate under HOME and district DSWOs as DDOs; this is audit/accounting classification, not signed GAD administrative control. KSB guidebook lists 24 ZSBs/55 districts; current sanctioned structure and district changes require confirmation. parent_entity_id intentionally null pending formal order."
+  },
+  {
+    "entity_id": "MP-DIR-SMALL-SAVINGS-LOTTERIES",
+    "name": "Directorate of Small Savings and State Lotteries",
+    "name_hi": "लघु बचत एवं राज्य लॉटरी संचालनालय",
+    "aliases": [
+      "Directorate of Small Savings, Madhya Pradesh (functional name used in Department of Posts SOP; formal alias status not verified)"
+    ],
+    "entity_type": "directorate",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "Government of Madhya Pradesh directorate candidate; current parentage and relationship to Directorate of Institutional Finance unresolved",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "partially_verified_from_official_public_sources",
+    "record_status": "canonical_candidate",
+    "classification_status": "IGOD directorate listing; 2019 MPHC roster places under Finance; India Post 2022 SOP documents a small-savings card supply role but its MP contact entry names Directorate of Institutional Finance. Current formal organogram/mandate not verified.",
+    "evidence_ids": [
+      "CLM-IGOD-MP-DIRECTORATES-15-20261223",
+      "CLM-IGOD-FINANCE-DIRECTORY-CLASSIFICATION-2026-12-24",
+      "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+      "CLM-SW-MPHC-FINANCE-ROSTER-2019",
+      "CLM-SW-DOP-SB-ORDER-06-2022-ASLAAS-ROLE",
+      "CLM-SW-DOP-SB-ORDER-06-2022-MP-DIF-CONTACT",
+      "CLM-SW-DEA-CENTRAL-SCHEMES-2025-26"
+    ],
+    "source_ids": [
+      "SRC-IGOD-MP-DIRECTORATES",
+      "SRC-IGOD-MP-DEPARTMENTS",
+      "SRC-MP-FINANCE-DOPPFI-ABOUT-US",
+      "SRC-MPHC-FINANCE-DEPT-ROSTER-2019",
+      "SRC-DOP-SB-ORDER-06-2022",
+      "SRC-DEA-ANNUAL-REPORT-2025-26-SMALL-SAVINGS"
+    ],
+    "last_reviewed_at": "2026-12-26",
+    "next_review_at": "2027-01-26",
+    "notes": "Identity is a unique directorate candidate, not legal establishment verification. IGOD 2026 lists it under Finance; MPHC 2019 roster also lists it under Finance. DoPPFI's 2024 self-description names five Finance directorates but omits it. India Post SB Order 06/2022 generic SOP assigns ASLAAS-5 indent/issue roles to DSSF/DSSOs, while its MP-specific Annexure-B lists Directorate of Institutional Finance as the contact. Do not merge or equate these offices without a signed current GAD/Finance order."
   }
 ]
