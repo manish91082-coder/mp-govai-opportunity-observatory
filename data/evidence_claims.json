@@ -4110,5 +4110,44 @@
     "confidence": "high_for_stated_scope_only",
     "scope_limit": "Institution-level research only; no employee/pensioner personal data or case records.",
     "review_required": true
+  },
+  {
+    "claim_id": "CLM-DIF-SLBC-MINUTES-194-2025",
+    "claim_text": "Approved 194th SLBC minutes and DIF forwarding note dated 22-Jul-2025 document DIF actions on low CD-ratio district plans, Singrauli credit uptake, financial inclusion camps, branch expansion at DFS locations, PM SVANidhi interest-rate follow-up, DCC meeting cancellations and NPA/SARFAESI coordination.",
+    "publisher": "Directorate of Institutional Finance / State Level Bankers' Committee, Madhya Pradesh",
+    "source_url": "https://www.slbcmadhyapradesh.in/docs/SLBCMinutes_194.pdf",
+    "published_date": "2025-07-22",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_approved_slbc_minutes_reviewed",
+    "confidence": "high_for_recorded_actions_not_current_completion",
+    "scope_limit": "Institution-level research only. No borrower, beneficiary, bank-customer or personal financial data ingested.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-DIF-ACP-2025-26",
+    "claim_text": "Official 2025-26 ACP acknowledges DIF coordination and consolidates district credit plans from all 55 districts with bank/district/block-wise tables; planned outlay ₹4,19,110 crore, agriculture ₹1,46,034 crore and MSME ₹1,33,971 crore.",
+    "publisher": "State Level Bankers' Committee, Madhya Pradesh",
+    "source_url": "https://www.slbcmadhyapradesh.in/MIS/upload_doc/09e81f04-9222-4c10-a8f8-bf15919cc0e9-ACP%202025-26%20COMPRESSED.pdf",
+    "published_date": "2025-06-21",
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_slbc_plan_reviewed",
+    "confidence": "high_for_published_plan_and_dated_targets",
+    "scope_limit": "Institution-level research only. No borrower, beneficiary, bank-customer or personal financial data ingested.",
+    "review_required": true
+  },
+  {
+    "claim_id": "CLM-DIF-HELAMS-HISTORICAL-2019",
+    "claim_text": "Official 2019 SLBC agenda describes HELAMS as an online higher-education loan monitoring system with online registration, bank status updates, tracking through first instalment, student feedback and multi-level monitoring; dataset period 01-Apr-2013 to 10-Oct-2019. Current status unknown.",
+    "publisher": "State Level Bankers' Committee, Madhya Pradesh",
+    "source_url": "https://www.slbcmadhyapradesh.in/MIS/upload_doc/022b6960-293f-4f02-990c-ecebcf9c8a36-Agenda_SLBC_173_174_Final.pdf",
+    "published_date": null,
+    "retrieved_at": "2026-12-26",
+    "evidence_grade": "V1",
+    "verification_status": "official_historical_system_description_current_runtime_unknown",
+    "confidence": "high_for_historical_description_not_current_runtime",
+    "scope_limit": "Institution-level research only. No borrower, beneficiary, bank-customer or personal financial data ingested.",
+    "review_required": true
   }
 ]

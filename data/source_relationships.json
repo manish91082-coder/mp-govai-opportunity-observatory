@@ -2305,10 +2305,13 @@
       "link_basis": [
         "explicit_entity_source_ids",
         "exact_claim_source_url_match",
-        "claim_entity_reference"
+        "claim_entity_reference",
+        "explicit_finance_directorate_membership_name_match"
       ],
       "relationship_status": "linked",
-      "related_igod_membership_ids": []
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-001"
+      ]
     },
     {
       "source_id": "SRC-MP-ENERGY-DEPARTMENT-PORTAL",
@@ -2854,12 +2857,15 @@
     },
     {
       "source_id": "SRC-IGOD-P1-WEBSITE-001",
-      "related_entity_ids": [],
+      "related_entity_ids": [
+        "MP-HOD-FINANCE-DIF"
+      ],
       "related_system_observation_ids": [],
       "related_tender_ids": [],
       "related_claim_ids": [],
       "link_basis": [
-        "igod_membership_official_website_url_exact_match"
+        "igod_membership_official_website_url_exact_match",
+        "exact_name_candidate_mapping_not_legal_identity"
       ],
       "relationship_status": "membership_linked",
       "related_igod_membership_ids": [
@@ -3863,6 +3869,66 @@
         "exact_source_url_claim_match"
       ],
       "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-DIF-SLBC-MINUTES-194-2025",
+      "related_entity_ids": [
+        "MP-HOD-FINANCE-DIF"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DIF-SLBC-MINUTES-194-2025"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-001"
+      ],
+      "link_basis": [
+        "explicit_dif_official_minutes_file_number_and_signed_forwarding_note",
+        "exact_source_url_claim_match",
+        "membership_to_existing_entity_candidate"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-DIF-ACP-2025-26",
+      "related_entity_ids": [
+        "MP-HOD-FINANCE-DIF"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DIF-ACP-2025-26"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-001"
+      ],
+      "link_basis": [
+        "official_slbc_annual_credit_plan_and_finance_department_message",
+        "exact_source_url_claim_match",
+        "membership_to_existing_entity_candidate"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-DIF-HELAMS-SLBC-2019",
+      "related_entity_ids": [
+        "MP-HOD-FINANCE-DIF"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DIF-HELAMS-HISTORICAL-2019"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-001"
+      ],
+      "link_basis": [
+        "explicit_dif_system_attribution_in_official_slbc_agenda",
+        "exact_source_url_claim_match",
+        "membership_to_existing_entity_candidate"
+      ],
+      "relationship_status": "linked"
     }
   ]
 }

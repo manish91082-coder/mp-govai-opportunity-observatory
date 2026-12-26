@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-26",
-  "count": 3,
+  "count": 4,
   "profiles": [
     {
       "schema_version": "1.0",
@@ -1231,6 +1231,433 @@
         "Verify GeM bid award, PO and delivery",
         "Map NPS subscriber lifecycle and fund-transfer reconciliation using approved aggregate evidence",
         "Inspect current rules/notifications for pension, DPF/GPF and welfare fund"
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false
+    },
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-DIF-001",
+      "generated_at": "2026-12-26",
+      "institution": {
+        "membership_id": "IGOD-MP-DIRECTORATES-001",
+        "display_name": "Directorate of Institutional Finance, Madhya Pradesh",
+        "canonical_entity_id": "MP-HOD-FINANCE-DIF",
+        "entity_type_assessment": "Finance Department HOD/directorate candidate. Named among five Finance Department directorates by DoPPFI's official 12-Dec-2024 website snapshot and separately listed by IGOD under Directorates / Commissionerates. Formal establishment instrument and current 2026 organogram not inspected.",
+        "verification_status": "partially_verified_from_official_primary_records",
+        "identity_scope": "Linked to existing entity candidate MP-HOD-FINANCE-DIF through exact directory name and official departmental self-description. Legal form, establishment order, effective dates, sanctioned structure and current HOD incumbent remain unverified."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Finance Department, Government of Madhya Pradesh",
+          "relationship": "DoPPFI official website reports Finance Department as administratively controlling five directorates, including DIF.",
+          "status": "official_departmental_self_description_snapshot_2024",
+          "evidence_ids": [
+            "EV-DIF-FINANCE-ADMIN-RELATION-2024"
+          ],
+          "caveat": "Page footer dated 12-Dec-2024. Not a current 2026 sanctioned organogram or formal establishment order."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "Coordinate state-level institutional finance and banking development through SLBC and Finance Department/bank interfaces.",
+          "evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025",
+            "EV-DIF-ACP-2025-26"
+          ],
+          "status": "documented_in_official_2025_records"
+        },
+        {
+          "function": "Coordinate preparation of Annual Credit Plan by consolidating district-level credit plans from all 55 districts and publishing bank-wise, district-wise and block-wise sector targets.",
+          "evidence_ids": [
+            "EV-DIF-ACP-2025-26"
+          ],
+          "status": "documented_in_official_2025_plan"
+        },
+        {
+          "function": "Coordinate low Credit-Deposit Ratio district action plans, credit uptake, bank branch access and financial inclusion with banks and district/state administration.",
+          "evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "status": "documented_in_approved_2025_slbc_minutes"
+        },
+        {
+          "function": "Coordinate bank action on government-sponsored scheme credit delivery, PM SVANidhi follow-up and social-security insurance claim saturation.",
+          "evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "status": "documented_in_approved_2025_slbc_minutes"
+        },
+        {
+          "function": "Coordinate institutional-finance issues involving banks, RBI, district administration and state departments, including DCC and selected NPA/SARFAESI matters.",
+          "evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "status": "documented_in_approved_2025_slbc_minutes"
+        }
+      ],
+      "existing_systems": [
+        {
+          "system_name": "Annual Credit Plan (ACP) data and reporting framework",
+          "system_type": "inter-agency planning/reporting framework; not asserted to be a standalone software product",
+          "documented_capabilities": [
+            "Consolidates district credit plans from 55 districts",
+            "Publishes bank-wise, district-wise and block-wise targets for agriculture, MSME and other sectors",
+            "Contains dated banking network, deposit, credit, CD-ratio and priority-sector tables"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-ACP-2025-26"
+          ],
+          "runtime_status": "Official 2025-26 plan inspected. Underlying data exchange, collection tools, refresh cadence, validation controls and 2026-27 workflow not inspected.",
+          "system_owner": "SLBC publishes the plan; Finance Department message acknowledges DIF coordination. Exact system-of-record ownership not verified.",
+          "system_relationship": "Existing planning/reporting artefact; map upstream sources before proposing a replacement."
+        },
+        {
+          "system_name": "HELAMS — Higher Education Loan Application Monitoring System (historical)",
+          "system_type": "online loan application tracking and monitoring application",
+          "documented_capabilities": [
+            "Online loan-seeker registration and credential creation/communication",
+            "Bank branch status updates and tracking through first loan instalment",
+            "Student feedback",
+            "Monitoring by nodal branches, regional managers, DIF, state and district users"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-HELAMS-HISTORICAL-2019"
+          ],
+          "runtime_status": "Official SLBC agenda documents the system and status table for 01-Apr-2013 to 10-Oct-2019. Current availability, ownership, architecture, security, retention and integration status unknown.",
+          "system_owner": "DIF identified as monitoring agency in historical agenda; present system owner not verified.",
+          "system_relationship": "Historical system lead; verify current status and data controller before proposing enhancement or replacement."
+        },
+        {
+          "system_name": "DIF eOffice-generated SLBC record trail",
+          "system_type": "official digital file/document workflow evidence",
+          "documented_capabilities": [
+            "22-Jul-2025 approved SLBC minutes carry DIF file number 1/0029/2025-IT-DIF and metadata that the file was generated from eOffice by a DIF Assistant Programmer."
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "runtime_status": "Proves eOffice-generated output for this record only; wider configuration, roles, workflow, integrations and retention not inspected.",
+          "system_owner": "Government eOffice ecosystem; local administrator and records-custody roles not verified.",
+          "system_relationship": "Evidence of one eOffice-generated official record, not proof all DIF processes are digitised."
+        }
+      ],
+      "processes": [
+        {
+          "process": "Annual Credit Plan preparation and district/block credit consolidation",
+          "stages": [
+            "District credit plans prepared through district banking ecosystem, with NABARD Potential Linked Credit Plans as input",
+            "SLBC consolidates district plans into State Annual Credit Plan",
+            "Bank-wise, district-wise and block-wise sector targets published",
+            "Performance reviewed through subsequent SLBC reporting"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-ACP-2025-26"
+          ],
+          "status": "Documented in 2025-26 ACP; exact DIF data collection, validation and sign-off workflow requires owner validation."
+        },
+        {
+          "process": "SLBC meeting governance, action allocation and follow-up",
+          "stages": [
+            "Banking and financial-inclusion issues tabled for SLBC review",
+            "Committee records directions and action owners",
+            "DIF circulates approved minutes to departments and institutions",
+            "Banks/departments act and progress is reviewed in subsequent meetings"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "status": "Approved minutes and signed DIF forwarding note demonstrate governance/circulation; action-taken register and deadline-control workflow not inspected."
+        },
+        {
+          "process": "District CD-ratio and credit-deepening coordination",
+          "stages": [
+            "Banking data reviewed at state/district level",
+            "Low-CD-ratio districts identified",
+            "DIF coordinates area-wise action plans with banks and district/state administration",
+            "Priority locations/sectors such as Singrauli credit uptake assigned follow-up"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025",
+            "EV-DIF-ACP-2025-26"
+          ],
+          "status": "Documented in 2025 minutes and ACP; current 2026 district values and exact data pipeline not obtained."
+        },
+        {
+          "process": "Financial inclusion saturation and insurance-claim follow-up",
+          "stages": [
+            "Coverage/claim gaps identified through state and bank review",
+            "DIF and banks coordinate saturation-camp action",
+            "Banks process account-opening and social-security scheme claim matters",
+            "Progress reviewed through SLBC"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "status": "Three-month saturation campaign and PMJJBY/PMSBY claim-lodgement actions documented in July 2025; current status/outcomes unknown."
+        },
+        {
+          "process": "Bank branch access-gap resolution",
+          "stages": [
+            "DFS-identified locations requiring branches reviewed",
+            "Government-premises readiness and location suitability checked",
+            "DIF coordinates with banks on branch opening and unresolved locations",
+            "Progress reviewed in SLBC"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "status": "Minutes refer to 56 DFS-identified locations and 11 remaining premises in July 2025. Dated action item, not current unresolved count."
+        },
+        {
+          "process": "Government-sponsored scheme credit and bank follow-up",
+          "stages": [
+            "Scheme applications/sanctions/disbursements reviewed through department and bank reporting",
+            "Pendency or subsidy/interest issues identified",
+            "DIF coordinates follow-up with banks, RBI or scheme departments",
+            "Action escalated/reviewed in SLBC"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "status": "PM SVANidhi actions documented in July 2025. The 19,000 non-disbursal observation is historical, not current."
+        },
+        {
+          "process": "HELAMS higher education loan monitoring — historical",
+          "stages": [
+            "Loan seeker registers online",
+            "Bank branch updates application status",
+            "Application tracked through first instalment disbursement",
+            "Student feedback and multi-level administrative monitoring available"
+          ],
+          "source_evidence_ids": [
+            "EV-DIF-HELAMS-HISTORICAL-2019"
+          ],
+          "status": "Historical 2019 SLBC system description; current availability and workflow unknown."
+        }
+      ],
+      "audit_findings": [
+        {
+          "finding": "194th SLBC minutes recorded 19,000 PM SVANidhi sanctioned cases not disbursed since January 2025; Chief Secretary directed banks to disburse within 15 days and SLBC to review within 7 days.",
+          "classification": "historical_audit_finding_not_current_status",
+          "observation_date": "2025-07-10",
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "caveat": "Dated meeting observation, not current pendency."
+        },
+        {
+          "finding": "194th SLBC minutes recorded concern about low PMJJBY/PMSBY claim lodgement relative to gross enrolment and assigned DIF/banks/state administration follow-up.",
+          "classification": "historical_audit_finding_not_current_status",
+          "observation_date": "2025-07-10",
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ],
+          "caveat": "Qualitative meeting finding; no current claim ratio inferred."
+        },
+        {
+          "finding": "2025-26 ACP reports 51.41% of deposits concentrated in five districts as at March 2025 and state CD ratio of 83.51% (87.22% after RBI place-of-utilisation adjustment).",
+          "classification": "dated_official_baseline_not_current_performance",
+          "observation_date": "2025-03-31",
+          "source_evidence_ids": [
+            "EV-DIF-ACP-2025-26"
+          ],
+          "caveat": "Historical indicators, not current live data."
+        }
+      ],
+      "automation_hypotheses": [
+        {
+          "hypothesis": "SLBC action-management workbench with minutes-to-action extraction, responsible organisation, due date, evidence, escalation and action-taken history.",
+          "potential": "high",
+          "evidence_basis": "Approved SLBC minutes allocate cross-department, bank and district actions.",
+          "guardrails": [
+            "Authorised DIF/Secretariat officer validates owner and deadline",
+            "No automated instructions to banks/districts",
+            "Immutable minutes reference and audit trail",
+            "Separate assigned, acknowledged, completed and verified states"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ]
+        },
+        {
+          "hypothesis": "ACP target-versus-achievement analytics at bank, district, block and sector levels.",
+          "potential": "high",
+          "evidence_basis": "Official ACP publishes multi-level credit targets across 55 districts.",
+          "guardrails": [
+            "Bank/SLBC-approved aggregate data only",
+            "Preserve period, unit and revision provenance",
+            "No borrower records in observatory",
+            "Human reconciliation"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DIF-ACP-2025-26"
+          ]
+        },
+        {
+          "hypothesis": "District CD-ratio diagnostic and credit-deepening action tracker with sector mix, deposit concentration and follow-up.",
+          "potential": "high",
+          "evidence_basis": "2025 minutes assign low-CD-ratio district action plans and Singrauli credit-uptake lead.",
+          "guardrails": [
+            "Use RBI methodology and preserve place-of-utilisation measure separately",
+            "No simplistic district ranking",
+            "Aggregate data only",
+            "DIF/banks validate actions"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025",
+            "EV-DIF-ACP-2025-26"
+          ]
+        },
+        {
+          "hypothesis": "Bank branch access and infrastructure readiness map for DFS-identified locations.",
+          "potential": "high",
+          "evidence_basis": "July 2025 minutes discuss 56 DFS-identified locations and premises readiness.",
+          "guardrails": [
+            "Reverify current DFS list and actual branch status",
+            "Do not infer current gaps from 2025 minutes",
+            "Authorised location-level data only",
+            "No automated branch-siting decisions"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ]
+        },
+        {
+          "hypothesis": "Government-sponsored scheme credit pipeline analytics across application, bank processing, sanction, disbursement and subsidy stages.",
+          "potential": "high",
+          "evidence_basis": "SLBC minutes review PM SVANidhi disbursement and interest-subsidy issues.",
+          "guardrails": [
+            "Aggregate/consented data only",
+            "No borrower or beneficiary PII",
+            "No AI credit scoring, sanction or denial",
+            "Respect bank/scheme systems of record"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ]
+        },
+        {
+          "hypothesis": "Social-security insurance claim saturation monitoring with district/bank aggregate funnel.",
+          "potential": "medium_high",
+          "evidence_basis": "July 2025 minutes identify PMJJBY/PMSBY claim-lodgement gap.",
+          "guardrails": [
+            "No death certificate, nominee or claim PII",
+            "Bank/insurer remains decision-maker",
+            "Authorised aggregate counts only",
+            "Human escalation for disputed claims"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DIF-SLBC-MINUTES-194-2025"
+          ]
+        },
+        {
+          "hypothesis": "HELAMS modernisation or integration assessment only after current system status and data controller are confirmed.",
+          "potential": "medium_high",
+          "evidence_basis": "Official 2019 SLBC agenda describes historical online higher-education loan tracking.",
+          "guardrails": [
+            "Establish whether HELAMS remains live, retired or replaced",
+            "No duplicate portal before owner review",
+            "No applicant PII in public observatory",
+            "Integration requires DIF/bank/data-controller authorisation"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DIF-HELAMS-HISTORICAL-2019"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-DIF-SLBC-MINUTES-194-2025",
+          "publisher": "Directorate of Institutional Finance / State Level Bankers' Committee, Madhya Pradesh",
+          "title": "Minutes of 194th SLBC and Special SLBC meeting held 10 July 2025",
+          "url": "https://www.slbcmadhyapradesh.in/docs/SLBCMinutes_194.pdf",
+          "locator": "DIF signed forwarding note and approved minutes, pp.1-4; File No. 3317140/2025/DIF(IT)",
+          "published": "2025-07-22",
+          "meeting_date": "2025-07-10",
+          "source_class": "official_slbc_minutes_forwarded_by_dif",
+          "claims": [
+            "DIF forwarded approved minutes of the 194th SLBC meeting chaired by the Chief Secretary",
+            "DIF and banks assigned actions on low CD-ratio district plans and credit uptake in Singrauli",
+            "DIF and banks assigned roles in financial inclusion saturation camps and bank branch expansion at DFS-identified locations",
+            "DIF asked to share PM SVANidhi banks charging higher interest rates with RBI",
+            "Institutional Finance assigned action on DCC meeting cancellations and NPA/SARFAESI coordination"
+          ],
+          "confidence": "high_for_recorded_meeting_actions_not_current_completion"
+        },
+        {
+          "evidence_id": "EV-DIF-ACP-2025-26",
+          "publisher": "State Level Bankers' Committee, Madhya Pradesh; Finance Department message",
+          "title": "Annual Credit Plan Madhya Pradesh 2025-26",
+          "url": "https://www.slbcmadhyapradesh.in/MIS/upload_doc/09e81f04-9222-4c10-a8f8-bf15919cc0e9-ACP%202025-26%20COMPRESSED.pdf",
+          "locator": "Executive summary and bank/district/block-wise tables; dated 21-Jun-2025",
+          "published": "2025-06-21",
+          "source_class": "official_slbc_annual_credit_plan",
+          "claims": [
+            "ACP 2025-26 prepared by SLBC with DIF coordination",
+            "Plan consolidates district credit plans from all 55 districts with bank-wise, district-wise and block-wise tables",
+            "Projected outlay ₹4,19,110 crore; agriculture ₹1,46,034 crore and MSME ₹1,33,971 crore",
+            "At 31-Mar-2025 plan reports 8,775 branches and 8,882 ATMs; dated values only"
+          ],
+          "confidence": "high_for_published_plan_and_dated_values_not_current_actuals"
+        },
+        {
+          "evidence_id": "EV-DIF-HELAMS-HISTORICAL-2019",
+          "publisher": "State Level Bankers' Committee, Madhya Pradesh",
+          "title": "Agenda 173/174 SLBC meeting — HELAMS historical system description",
+          "url": "https://www.slbcmadhyapradesh.in/MIS/upload_doc/022b6960-293f-4f02-990c-ecebcf9c8a36-Agenda_SLBC_173_174_Final.pdf",
+          "locator": "Agenda item 14, pp.73-74; status period 01-Apr-2013 to 10-Oct-2019",
+          "published": null,
+          "source_class": "official_slbc_historical_agenda_and_system_description",
+          "claims": [
+            "2019 agenda describes HELAMS as an online higher education loan application monitoring system",
+            "Describes online registration, bank status updates, tracking through first instalment, student feedback and multi-level monitoring by nodal branches, regional managers, DIF, state and district users",
+            "Published status table covers 01-Apr-2013 to 10-Oct-2019; current availability unknown"
+          ],
+          "confidence": "high_for_historical_description_not_current_runtime"
+        },
+        {
+          "evidence_id": "EV-DIF-FINANCE-ADMIN-RELATION-2024",
+          "publisher": "Directorate of Pension Provident Fund and Insurance, Department of Finance, Government of Madhya Pradesh",
+          "title": "About Us — Finance Department administrative structure",
+          "url": "https://pension.mp.gov.in/about-us",
+          "locator": "About Us paragraph; footer last updated 12-Dec-2024",
+          "published": "2024-12-12",
+          "source_class": "official_other_hod_departmental_self_description",
+          "claims": [
+            "DoPPFI website states Finance Department administratively controls five directorates including Directorate of Institutional Finance",
+            "Dated departmental self-description is not a current legal establishment order or 2026 sanctioned organogram"
+          ],
+          "confidence": "high_for_reported_relationship_in_2024_snapshot"
+        }
+      ],
+      "gaps": [
+        "Formal establishment instrument and amendments not retrieved",
+        "Current Finance Department allocation/reporting order and sanctioned 2026 organogram not retrieved; relationship supported by DoPPFI 12-Dec-2024 departmental self-description",
+        "DIF official website is listed by IGOD but direct content/current availability not independently verified",
+        "Current HELAMS availability, owner, hosting, security, integration and retention unknown",
+        "Current FY2026-27 ACP and current district/block/bank performance data not inspected",
+        "Current status of 2025 SLBC action items not established",
+        "No DIF-specific technology tender/AOC/award or current IT procurement footprint independently verified in this pass",
+        "Bank/SLBC data exchange, validation cadence and records-custody workflow not mapped"
+      ],
+      "next_verification_actions": [
+        "Retrieve current DIF establishment order, Finance Department administrative allocation and sanctioned organisation chart",
+        "Verify DIF website content and access policy; keep manual-only source mode",
+        "Confirm whether HELAMS is live, retired or replaced and identify system owner/data controller",
+        "Obtain FY2026-27 ACP and current aggregate district/block/bank credit indicators",
+        "Obtain subsequent SLBC minutes/action-taken reports to verify July 2025 actions",
+        "Map current official technology procurement records attributable to DIF and HELAMS/ACP contracts"
       ],
       "legal_parentage_verified": false,
       "official_instrument_verified": false,

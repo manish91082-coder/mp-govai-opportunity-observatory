@@ -4172,5 +4172,50 @@
     "evidence_grade": "V1",
     "last_verified_at": "2026-12-26",
     "notes": "Manual review only; automated monitoring not enabled."
+  },
+  {
+    "source_id": "SRC-DIF-SLBC-MINUTES-194-2025",
+    "publisher": "Directorate of Institutional Finance / State Level Bankers' Committee, Madhya Pradesh",
+    "title": "Minutes of 194th SLBC and Special SLBC meeting held 10-Jul-2025",
+    "url": "https://www.slbcmadhyapradesh.in/docs/SLBCMinutes_194.pdf",
+    "host": "www.slbcmadhyapradesh.in",
+    "source_type": "official_slbc_minutes_forwarded_by_dif",
+    "scope": "Approved SLBC minutes and DIF forwarding note; meeting 10-Jul-2025, forwarding date 22-Jul-2025.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-26",
+    "notes": "P1 research provenance; automated source access not enabled."
+  },
+  {
+    "source_id": "SRC-DIF-ACP-2025-26",
+    "publisher": "State Level Bankers' Committee, Madhya Pradesh",
+    "title": "Annual Credit Plan Madhya Pradesh 2025-26",
+    "url": "https://www.slbcmadhyapradesh.in/MIS/upload_doc/09e81f04-9222-4c10-a8f8-bf15919cc0e9-ACP%202025-26%20COMPRESSED.pdf",
+    "host": "www.slbcmadhyapradesh.in",
+    "source_type": "official_slbc_annual_credit_plan",
+    "scope": "Official ACP 2025-26; dated outlay and district/bank/block planning tables.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-26",
+    "notes": "P1 research provenance; automated source access not enabled."
+  },
+  {
+    "source_id": "SRC-DIF-HELAMS-SLBC-2019",
+    "publisher": "State Level Bankers' Committee, Madhya Pradesh",
+    "title": "Agenda 173/174 SLBC meeting — HELAMS historical system description",
+    "url": "https://www.slbcmadhyapradesh.in/MIS/upload_doc/022b6960-293f-4f02-990c-ecebcf9c8a36-Agenda_SLBC_173_174_Final.pdf",
+    "host": "www.slbcmadhyapradesh.in",
+    "source_type": "official_slbc_historical_agenda",
+    "scope": "Historical HELAMS workflow and status table covering 2013-2019; current runtime unknown.",
+    "monitoring_mode": "manual_review_only",
+    "terms_review_status": "pending_manual_review",
+    "enabled": false,
+    "evidence_grade": "V1",
+    "last_verified_at": "2026-12-26",
+    "notes": "P1 research provenance; automated source access not enabled."
   }
 ]

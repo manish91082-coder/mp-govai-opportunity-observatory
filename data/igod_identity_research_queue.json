@@ -20,7 +20,9 @@
     "official_instruments_verified": 0,
     "organisation_charts_verified": 0,
     "verification_status_counts": {
-      "directory_listing_only": 136
+      "directory_listing_only": 135,
+      "partially_verified_from_official_primary_records": 1,
+      "partially_verified_from_public_primary_evidence": 0
     }
   },
   "records": [
@@ -35,26 +37,32 @@
       "official_website_url": "https://www.dif.mp.gov.in/",
       "source_page_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "source_evidence_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
-      "exact_entity_match_status": "no_exact_name_match",
-      "exact_entity_candidate_ids": [],
-      "canonical_entity_id": null,
+      "exact_entity_match_status": "corroborated_existing_entity_candidate_not_legal_identity",
+      "exact_entity_candidate_ids": [
+        "MP-HOD-FINANCE-DIF"
+      ],
+      "canonical_entity_id": "MP-HOD-FINANCE-DIF",
       "relationship_reconciliation_ids": [
         "IGOD-MATCH-IGOD-REL-4512-DIRECTORATES-001"
       ],
       "relationship_reconciliation_count": 1,
       "legal_form_status": "not_determined_from_directory_category",
-      "parent_relationship_status": "unresolved",
+      "parent_relationship_status": "officially_reported_parent_relationship",
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_official_primary_records",
       "evidence_claim_ids": [
-        "CLM-IGOD-MP-DIRECTORATES-15-20261223"
+        "CLM-IGOD-MP-DIRECTORATES-15-20261223",
+        "CLM-MP-FINANCE-FIVE-DIRECTORATES-OFFICIAL-2024",
+        "CLM-DIF-SLBC-MINUTES-194-2025",
+        "CLM-DIF-ACP-2025-26",
+        "CLM-DIF-HELAMS-HISTORICAL-2019"
       ],
       "official_website_source_id": "SRC-IGOD-P1-WEBSITE-001",
       "alternate_official_source_urls": [],
-      "next_action": "review official institution website and find primary establishment / parentage instrument",
+      "next_action": "retrieve formal DIF establishment/administrative orders; verify current website, HELAMS status, FY2026-27 ACP and SLBC action-taken reports",
       "verification_requirements": [
         "official establishment Act / Gazette / Government order",
         "current administrative parent and reporting order",
@@ -63,7 +71,7 @@
         "current official website and operating status",
         "existing digital systems and technology procurement footprint"
       ],
-      "notes": "IGOD directory listing is not legal identity evidence. Directory category is a research priority only, not legal form. No automatic entity creation, parentage, ownership or operational-status inference."
+      "notes": "IGOD directory listing is not legal identity evidence. Directory category is a research priority only, not legal form. No automatic entity creation, parentage, ownership or operational-status inference. Existing entity candidate MP-HOD-FINANCE-DIF corroborated by official DoPPFI Finance Directorate listing and SLBC records. Legal identity/parentage remains unverified."
     },
     {
       "queue_id": "IGOD-ID-IGOD-MP-DIRECTORATES-002",
