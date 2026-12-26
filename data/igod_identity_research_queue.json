@@ -215,26 +215,35 @@
       "official_website_url": "https://www.sainikkalyan.mp.gov.in/",
       "source_page_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "source_evidence_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
-      "exact_entity_match_status": "no_exact_name_match",
-      "exact_entity_candidate_ids": [],
-      "canonical_entity_id": null,
+      "exact_entity_match_status": "unique_exact_name_candidate_added_from_official_public_sources",
+      "exact_entity_candidate_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
+      "canonical_entity_id": "MP-HOD-HOME-SAINIK-WELFARE",
       "relationship_reconciliation_ids": [
         "IGOD-MATCH-IGOD-REL-10049-DIRECTORATES-002"
       ],
       "relationship_reconciliation_count": 1,
-      "legal_form_status": "not_determined_from_directory_category",
-      "parent_relationship_status": "unresolved",
+      "legal_form_status": "not_determined_from_original_establishment_instrument",
+      "parent_relationship_status": "CAG_AMG_II_lists_Directorate_and_DSWO_DDOs_under_HOME_audit_group; formal_reporting_order_pending",
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_official_audit_and_departmental_public_records",
       "evidence_claim_ids": [
-        "CLM-IGOD-MP-DIRECTORATES-15-20261223"
+        "CLM-IGOD-MP-DIRECTORATES-15-20261223",
+        "CLM-SW-NIC-MSAINIK-2026",
+        "CLM-SW-PLAYSTORE-2024",
+        "CLM-SW-KSB-2025-ORG",
+        "CLM-SW-KSB-2025-BENEFITS",
+        "CLM-SW-CAG-HOME-DSW",
+        "CLM-SW-TENDER-IT-LEADS-2026",
+        "CLM-SW-TAXI-GEM-7941804"
       ],
       "official_website_source_id": "SRC-IGOD-P1-WEBSITE-005",
       "alternate_official_source_urls": [],
-      "next_action": "review official institution website and find primary establishment / parentage instrument",
+      "next_action": "obtain current GAD/Home reporting order and sanctioned organogram; verify 24-ZSB district coverage against current district list; obtain NIC/DSW owner-authorised system and process evidence",
       "verification_requirements": [
         "official establishment Act / Gazette / Government order",
         "current administrative parent and reporting order",
@@ -243,7 +252,7 @@
         "current official website and operating status",
         "existing digital systems and technology procurement footprint"
       ],
-      "notes": "IGOD directory listing is not legal identity evidence. Directory category is a research priority only, not legal form. No automatic entity creation, parentage, ownership or operational-status inference."
+      "notes": "IGOD directory listing is not legal identity evidence. Directory category is a research priority only, not legal form. No automatic entity creation, parentage, ownership or operational-status inference. NIC describes mSainik as DSW service developed by NIC MP; KSB 2025 guidebook reports 24 ZSBs covering 55 districts. CAG AMG-II shows Directorate and DSWOs under HOME audit group, not a formal parentage order."
     },
     {
       "queue_id": "IGOD-ID-IGOD-MP-DIRECTORATES-006",
