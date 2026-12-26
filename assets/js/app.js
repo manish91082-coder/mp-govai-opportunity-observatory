@@ -411,7 +411,7 @@
     $("#p1-primary-evidence-profile-count").textContent = `${primaryProfiles.length} evidence-backed profiles`;
     $("#p1-primary-evidence-profiles").innerHTML = primaryProfiles.map(p => {
       const institution = p.institution || {}, evidence = p.evidence || [], findings = p.audit_findings || [], systems = p.existing_systems || [], hypotheses = p.automation_hypotheses || [], relationships = p.administrative_relationships || [], processes = p.processes || [], procurements = p.technology_procurement || [];
-      return `<article class="panel" style="margin:12px 0">
+      return `<article class="panel" style="margin:12px 0">\n        <p class="muted">${evidence.length} source records · ${systems.length} system groups · ${processes.length} process surfaces · ${hypotheses.length} AI hypotheses</p>
         <div class="section-head"><div><h3>${esc(institution.display_name)}</h3><p class="panel-sub">${esc(institution.membership_id)} · ${esc(institution.verification_status)}</p></div><span class="badge badge-pending">Partially verified</span></div>
         <p><strong>Administrative relationship:</strong> ${relationships.map(r=>esc(r.parent_name)+" · "+esc(r.status)).join("; ")}</p><p class="muted">${esc(institution.identity_scope)}</p>
         <div class="grid-two"><div><h4>Documented systems</h4><ul>${systems.map(s=>`<li><strong>${esc(s.system_name)}</strong><div class="muted">${esc(s.runtime_status)}</div></li>`).join("")}</ul></div><div><h4>Historical audit findings</h4><ul>${findings.map(f=>`<li><strong>${esc(f.classification || "Finding")}</strong>: ${esc(f.finding)}<div class="muted">${esc(f.period)}</div></li>`).join("")}</ul></div></div>
