@@ -627,3 +627,9 @@ If no measurable contribution exists, do not add the work.
 - Added five regression tests covering read-only endpoint, tender ID requirement, metadata-only response, UI integration and honest empty state.
 - This does not implement document ingestion, object storage, OCR/full-text search, PDF viewing or corrigendum extraction. Those remain open until permitted source access and storage design are established.
 - Acceptance pending CI and production smoke.
+
+#### Checkpoint 10 acceptance result
+- CI #735 SUCCESS; all workflow validation stages passed.
+- Vercel deployment for commit 4d749ee is READY.
+- Production health: HTTP 200, database connected. Tender document manifest endpoint: HTTP 200 with explicit empty response for a deliberately nonexistent test ID. Deployed JS includes the manifest integration.
+- No document/tender was created or fabricated. This accepts only the metadata manifest surface; document storage, ingestion, OCR, viewer and full-text search remain open.

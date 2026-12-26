@@ -2741,3 +2741,10 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Added five regression tests for read-only access, required ID, metadata-only semantics, in-platform manifest rendering and explicit empty-state disclosure.
 - Limitation: govai.tender_versions currently has no demonstrated content-storage implementation in this checkpoint. This is a metadata discovery surface, not a PDF/text viewer or ingestion pipeline. Next step requires an approved document storage design and source permission/official feed.
 - Acceptance pending CI and production API/UI smoke.
+
+#### Checkpoint 10 acceptance result
+- CI #735 SUCCESS: dataset validation, evidence audit snapshot, structure tests and JavaScript syntax all passed.
+- Vercel production deployment for commit 4d749ee is READY.
+- Canonical production /api/health returned HTTP 200 with database connected; /api/tender-documents?tender_id=MPGOVAI-TEST-NONEXISTENT returned HTTP 200 and an honest empty manifest; deployed JS returned HTTP 200 and contains the in-platform manifest integration.
+- The test tender ID was deliberately nonexistent and used only to verify the endpoint empty-state contract. No tender or document record was created.
+- Accepted as a metadata-surface increment only. It is not document ingestion/viewer acceptance.
