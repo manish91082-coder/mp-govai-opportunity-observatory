@@ -544,3 +544,12 @@ If no measurable contribution exists, do not add the work.
 - Reconciled the earlier five-source discrepancy: current canonical `data/sources.json` has 251 unique source IDs and Neon `govai.sources` has 251 rows / 251 unique IDs. Current JSON and DB counts also agree for institutions (86), relationships (16), claims (216), systems (31), tenders (12), and opportunity hypotheses (5). Process observations: 6 statewide + 9 process-surface inputs = 15 DB records.
 - This confirms row-count and unique-key agreement, not complete field-by-field semantic equivalence.
 - Awaiting CI and production acceptance for this UI increment.
+
+
+### Phase 2 acceptance checkpoint 2 — table usability (26 December 2026)
+- Final validation run #719 SUCCESS: dataset validation, 233 Python tests and JavaScript syntax checks passed.
+- Production deployment READY on the current `main` head. Production homepage HTTP 200; deployed application JS HTTP 200 and contains the sorting/pagination implementation; production health endpoint HTTP 200 with Neon connected.
+- Primary research tables now have sortable columns and pagination (10/25/50 rows), with keyboard-operable column headers and row counts. Live entity and tender tables are wired to re-apply pagination after API refresh.
+- Source directory exposes all filtered source records through pagination instead of silently capping the rendered set at 50.
+- Exact source-count discrepancy from the earlier checkpoint is resolved: current GitHub source snapshot and Neon sources both contain 251 unique IDs. Other key row counts align as documented in Execution checkpoint 3. This is row-count/key agreement, not full row-by-row field equality.
+- Phase 2 remains IN PROGRESS: complete interactive browser testing on desktop/mobile, record-detail panels, contextual help/tooltips, and accessibility/regression acceptance are still open.

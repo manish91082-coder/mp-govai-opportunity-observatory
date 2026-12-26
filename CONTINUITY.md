@@ -2649,3 +2649,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Source count reconciliation: GitHub `data/sources.json` = 251 unique IDs; Neon `govai.sources` = 251 rows / 251 unique IDs. Institutions 86, relationships 16, evidence claims 216, systems 31, tenders 12 and opportunity hypotheses 5 agree between current public snapshot and Neon counts. Process inputs 6 + 9 = 15 DB records.
 - This is row-count/unique-key reconciliation, not field-by-field data equality. No database writes or source monitor activation were performed.
 - Phase 2 increment awaits CI and production acceptance.
+
+
+### Phase 2 acceptance checkpoint 2 — 26 December 2026
+- CI run #719 SUCCESS: dataset validation, 233 Python tests and JavaScript syntax checks passed.
+- Production deployment READY; homepage HTTP 200; deployed JS HTTP 200 with table sort/pagination implementation; health API HTTP 200, Neon connected.
+- Sortable and paginated primary data/evidence tables (10/25/50 rows); source table no longer caps display at 50; live institution/tender table render hooks reapply pagination after API data updates.
+- Current snapshot row-count reconciliation remains: sources 251/251, institutions 86, relationships 16, evidence claims 216, systems 31, tenders 12, opportunity hypotheses 5, processes 15. Row-count/key reconciliation only, not full field-by-field comparison.
+- Phase 2 is still IN PROGRESS pending actual browser interaction/accessibility testing, record details, contextual help and full regression.
