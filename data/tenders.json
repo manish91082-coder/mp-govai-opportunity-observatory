@@ -928,7 +928,7 @@
     ],
     "source_document_ids": [],
     "category": [
-      "IT_HARDWARE_AND_ENDPOINTS"
+      "IT_HARDWARE_ENDPOINTS"
     ],
     "technology_relevance_candidate": "direct_technology",
     "classification_status": "manual_official_bid_document_reviewed_award_unverified",
@@ -951,7 +951,7 @@
     "emd_amount": 650000,
     "tender_fee": null,
     "contract_duration_months": null,
-    "verification_status": "bid_document_verified_award_and_delivery_unverified",
+    "verification_status": "pending",
     "first_discovered_at": "2026-12-26T00:00:00Z",
     "last_seen_at": "2026-12-26T00:00:00Z",
     "last_verified_at": null,
@@ -967,7 +967,7 @@
       }
     ],
     "review": {
-      "review_status": "needs_award_verification",
+      "review_status": "needs_more_evidence",
       "reviewed_at": "2026-12-26",
       "reviewer_role": "research_agent",
       "notes": "Do not infer award or delivery; exclude officer names/emails from source table."
