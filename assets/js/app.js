@@ -407,6 +407,18 @@
       metric("Legal parentage verified", identitySummary.legal_parentage_verified || 0, "No parentage is inferred from directory placement")
     ].join("");
     $("#igod-identity-queue-table").innerHTML = identityRows.length ? identityRows.map(x => `<tr><td><strong>${esc(x.priority)}</strong><div class="muted">${esc(x.priority_rationale)}</div></td><td><strong>${esc(x.display_name)}</strong><div class="muted">${esc(x.membership_id)}</div></td><td>${esc(x.directory_category)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Listed website ↗</a>` : "Not listed"}</td><td>${esc(x.exact_entity_match_status)}<div class="muted">${esc(x.canonical_entity_id || "No canonical link")}</div></td><td>${esc(x.relationship_reconciliation_count)} observations</td><td>${esc(x.verification_status)}</td></tr>`).join("") : `<tr><td colspan="7" class="empty">${t("noRecords")}</td></tr>`;
+    const primaryProfiles = data().p1_primary_evidence_profiles?.profiles || [];
+    $("#p1-primary-evidence-profile-count").textContent = `${primaryProfiles.length} evidence-backed profiles`;
+    $("#p1-primary-evidence-profiles").innerHTML = primaryProfiles.map(p => {
+      const institution = p.institution || {}, evidence = p.evidence || [], findings = p.audit_findings || [], systems = p.existing_systems || [], hypotheses = p.automation_hypotheses || [], relationships = p.administrative_relationships || [];
+      return `<article class="panel" style="margin:12px 0">
+        <div class="section-head"><div><h3>${esc(institution.display_name)}</h3><p class="panel-sub">${esc(institution.membership_id)} · ${esc(institution.verification_status)}</p></div><span class="badge badge-pending">Partially verified</span></div>
+        <p><strong>Administrative relationship:</strong> ${relationships.map(r=>esc(r.parent_name)+" · "+esc(r.status)).join("; ")}</p><p class="muted">${esc(institution.identity_scope)}</p>
+        <div class="grid-two"><div><h4>Documented systems</h4><ul>${systems.map(s=>`<li><strong>${esc(s.system_name)}</strong><div class="muted">${esc(s.runtime_status)}</div></li>`).join("")}</ul></div><div><h4>Historical audit findings</h4><ul>${findings.map(f=>`<li>${esc(f.finding)}<div class="muted">${esc(f.period)}</div></li>`).join("")}</ul></div></div>
+        <h4>AI / automation hypotheses · not owner validated</h4><ul>${hypotheses.map(x=>`<li><strong>${esc(x.hypothesis)}</strong><div class="muted">${esc(x.status)}</div></li>`).join("")}</ul>
+        <h4>Evidence references</h4><ul>${evidence.map(e=>`<li><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><div class="muted">${esc(e.publisher)} · ${esc(e.locator)}</div></li>`).join("")}</ul>
+        <p class="muted">Legal parentage verified: No · Current system runtime verified: No · Owner validation: No. Research findings and hypotheses only.</p></article>`;
+    }).join("") || '<p class="muted">No primary-evidence profiles available yet.</p>';
     const coverageData = data().entity_coverage || {};
     const coverageRows = coverageData.records || [];
     const coverageSummary = coverageData.summary || {};

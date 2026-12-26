@@ -699,3 +699,12 @@ If no measurable contribution exists, do not add the work.
 - Vercel deployment dpl_43hHWycLd5RY5haNb1qrH9vnkcE8 READY for the exact same SHA; stable production alias attached.
 - Production smoke tests: homepage, app.js, data.js and new identity queue JSON returned HTTP 200. Deployed JavaScript includes queue rendering and P1/P2/P3 filter wiring. Production dataset reports 136 memberships and priority split 67/54/15.
 - Static asset and dataset smoke tests passed. No human visual/browser interaction test is claimed.
+
+### Phase 1 execution checkpoint 16 — first P1 primary-evidence profile: DTCP
+- Created one structured primary-evidence profile for IGOD membership `IGOD-MP-DIRECTORATES-008`, Directorate of Town and Country Planning.
+- Eight evidence records: CAG Report No. 5 of 2025 (organisational setup, mandate, historical audit findings and recommendations), MPSeDC-hosted ALPASS project documentation, and DTCP directorate/district office contact list.
+- Administrative reporting link to UDHD is corroborated by CAG organisational chart and ALPASS documentation. Current formal allocation/reporting order and legal constituting instrument remain unverified.
+- Documented ALPASS system and workflow without asserting runtime status, uptime, API or current adoption. Existing-system-first; no duplicate portal proposal.
+- Three historical CAG findings are time-scoped to audit coverage April 2018–March 2023 and explicit status dates (Dec 2024 / Feb 2025). Selected district committee sample: 13 of 204 expected meetings, 94% shortfall; not generalised statewide or claimed current.
+- Four AI/automation hypotheses are marked not owner-validated and include human-control safeguards.
+- Dashboard profile rendering added; seven regression tests added. CI/deployment acceptance pending.

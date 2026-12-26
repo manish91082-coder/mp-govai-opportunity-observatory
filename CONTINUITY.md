@@ -2823,3 +2823,14 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Production smoke tests returned HTTP 200 for homepage, app.js, data.js and the new `data/igod_identity_research_queue.json`. The deployed app.js contains the queue render and P1/P2/P3 filter wiring; data.js loads the new dataset; deployed queue reports 136 memberships with P1 67 / P2 54 / P3 15.
 - The earlier Vercel daily API deployment quota error no longer blocks this Git-triggered deployment. No billing or plan change was made.
 - Acceptance is for deployed static assets/data and source-level UI wiring. A human visual/browser interaction test has not been claimed.
+
+### Phase 1 execution checkpoint 16 — first P1 primary-evidence institutional profile: DTCP (26 December 2026)
+- Selected IGOD membership `IGOD-MP-DIRECTORATES-008`: Directorate of Town and Country Planning, Madhya Pradesh.
+- Created `data/p1_primary_evidence_profiles.json` with 1 structured profile, 8 source-evidence records, 3 mandate/function statements, 2 documented existing-system observations, 3 historically scoped CAG findings and 4 AI/automation hypotheses.
+- Administrative reporting link to Urban Development and Housing Department is corroborated by CAG Report No. 5 of 2025 organisational setup (Principal Secretary UDHD above Commissioner-cum-Director T&CP) and MPSeDC-hosted ALPASS documentation. This is not a substitute for retrieving the current formal allocation/reporting order; legal parentage and constituting instrument remain unverified.
+- Existing ALPASS workflow is documented in MPSeDC-hosted project material (applicant/consultant/department roles, land-use certificate, layout permission, application status, fee and document checks). Runtime, uptime, API, actual module adoption and integrations have not been tested. No duplicate system is proposed.
+- CAG Report No. 5 of 2025 audit scope covers April 2018–March 2023. Findings retained with temporal/scope qualifiers: no regional plans other than a draft Bina plan pending final notification in Dec 2024; Bhopal plan unpublished as of Feb 2025; selected district planning/supervision committees held 13 of 204 expected meetings (94% shortfall). These are historical audit findings, not asserted current conditions or statewide universal rates.
+- AI opportunity hypotheses: GIS-assisted unauthorised-development lead detection with human inspection; plan-preparation evidence workspace; committee/ADR action tracking; explainable ALPASS pre-scrutiny. All explicitly marked not owner-validated; no automated enforcement/approval.
+- Dashboard now loads and renders the DTCP profile with systems, historical audit findings, hypotheses and linked evidence references.
+- Seven regression tests added for membership identity, parentage safeguards, ALPASS runtime qualification, historical audit scoping, hypothesis status and UI/data wiring.
+- CI and exact-commit production deployment verification pending.

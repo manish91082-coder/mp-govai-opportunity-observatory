@@ -1,0 +1,348 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-26",
+  "count": 1,
+  "profiles": [
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-DTCP-001",
+      "generated_at": "2026-12-26",
+      "institution": {
+        "membership_id": "IGOD-MP-DIRECTORATES-008",
+        "display_name": "Directorate of Town and Country Planning, Madhya Pradesh",
+        "canonical_entity_id": null,
+        "entity_type_assessment": "State directorate / technical administrative unit (classification supported by CAG report terminology and IGOD directory category; legal constituting instrument not separately inspected)",
+        "verification_status": "partially_verified_from_public_primary_evidence",
+        "identity_scope": "Directorate identity and broad administrative relationship corroborated; legal constituting instrument, current establishment order, current reporting chain and legal form require further verification."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Urban Development and Housing Department, Government of Madhya Pradesh",
+          "relationship": "administrative control / reporting linkage",
+          "status": "corroborated_by_two_public_sources",
+          "evidence_ids": [
+            "EV-DTCP-CAG-ORG-2025",
+            "EV-DTCP-ALPASS-ADMIN-2026"
+          ],
+          "caveat": "CAG organisational setup places Principal Secretary, UDHD above Commissioner-cum-Director, T&CP; MPSeDC-hosted ALPASS project page separately states DTCP works under Principal Secretary, UDHD. Current formal allocation order not independently inspected."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "Prepare regional plans and development plans; review development plans",
+          "evidence_ids": [
+            "EV-DTCP-CAG-MANDATE-2025"
+          ],
+          "status": "source_confirmed"
+        },
+        {
+          "function": "Issue development permissions including layout approvals in planning areas; zoning plans are prepared by concerned ULBs",
+          "evidence_ids": [
+            "EV-DTCP-CAG-MANDATE-2025"
+          ],
+          "status": "source_confirmed"
+        },
+        {
+          "function": "Operate statewide technical directorate and district office formations",
+          "evidence_ids": [
+            "EV-DTCP-CAG-ORG-2025",
+            "EV-DTCP-CONTACT-2025"
+          ],
+          "status": "source_confirmed"
+        }
+      ],
+      "existing_systems": [
+        {
+          "system_name": "ALPASS — Automated Layout Process Approval and Scrutiny System",
+          "system_type": "web-based layout / land-use permission workflow",
+          "documented_capabilities": [
+            "land-use information",
+            "application status",
+            "applicant, consultant and department logins",
+            "land-use certificate",
+            "layout permission",
+            "print permissions and certificates",
+            "departmental fee check and document verification"
+          ],
+          "source_evidence_ids": [
+            "EV-DTCP-ALPASS-SYSTEM-2026"
+          ],
+          "runtime_status": "not independently runtime-tested in this research pass",
+          "system_owner": "Directorate of Town and Country Planning (documented)",
+          "system_relationship": "existing system; enhancement-first, no duplicate portal proposal"
+        },
+        {
+          "system_name": "GIS integration for spatial planning",
+          "system_type": "geospatial planning capability",
+          "documented_capabilities": [
+            "GIS integration referenced for effective planning"
+          ],
+          "source_evidence_ids": [
+            "EV-DTCP-ALPASS-ADMIN-2026"
+          ],
+          "runtime_status": "specific platform, datasets, integrations and current operating status not verified"
+        }
+      ],
+      "processes": [
+        {
+          "process": "Layout permission and land-use certificate",
+          "stages": [
+            "Applicant/consultant submits application",
+            "Fee payment is checked by department officer",
+            "Documents are verified by department officer",
+            "Permission/certificate is processed under applicable rules"
+          ],
+          "source_evidence_ids": [
+            "EV-DTCP-ALPASS-SYSTEM-2026"
+          ],
+          "status": "documented_process_not_live_walkthrough"
+        },
+        {
+          "process": "Regional/development plan preparation and periodic review",
+          "stages": [
+            "Collect population, amenity, stakeholder and spatial inputs",
+            "Prepare plan",
+            "Review and submit for approval/publication"
+          ],
+          "source_evidence_ids": [
+            "EV-DTCP-CAG-MANDATE-2025",
+            "EV-DTCP-CAG-AUDIT-2025"
+          ],
+          "status": "audit-described_process; current operating model needs owner validation"
+        },
+        {
+          "process": "District planning and supervision committee monitoring",
+          "stages": [
+            "Committee meets at prescribed interval",
+            "Review implementation and progress",
+            "Prepare Annual Development Report",
+            "Submit to Director and Government"
+          ],
+          "source_evidence_ids": [
+            "EV-DTCP-CAG-COMMITTEE-2025"
+          ],
+          "status": "process requirement described in CAG report; current committee constitution/cadence needs validation"
+        }
+      ],
+      "audit_findings": [
+        {
+          "finding": "CAG reported no regional plans prepared for the eight State regions except a draft Bina Petrochemicals and Industrial Region plan; final notification was pending as of December 2024.",
+          "period": "Audit report covers April 2018–March 2023; status observation includes December 2024",
+          "scope": "Directorate of T&CP",
+          "source_evidence_ids": [
+            "EV-DTCP-CAG-AUDIT-2025"
+          ],
+          "classification": "historical_audit_finding_not_current_status"
+        },
+        {
+          "finding": "CAG reported that the Bhopal Development Plan had not been published as of February 2025 and that relevant stakeholder inputs were not collected by selected Joint Director offices including Ujjain, Jabalpur, Indore and Gwalior.",
+          "period": "As reported in 2025",
+          "scope": "Directorate and selected district offices",
+          "source_evidence_ids": [
+            "EV-DTCP-CAG-AUDIT-2025"
+          ],
+          "classification": "historical_audit_finding_not_current_status"
+        },
+        {
+          "finding": "In five selected district planning/supervision committees, 13 of 204 expected meetings were held, a 94% shortfall.",
+          "period": "Audit records through March 2023; selected districts",
+          "scope": "Selected district committees, not statewide universal rate",
+          "source_evidence_ids": [
+            "EV-DTCP-CAG-COMMITTEE-2025"
+          ],
+          "classification": "historical_audit_finding_not_current_status"
+        }
+      ],
+      "automation_hypotheses": [
+        {
+          "hypothesis": "GIS-based change detection to flag possible unauthorised development for human inspection",
+          "potential": "high",
+          "evidence_basis": "CAG documented lack of an effective mechanism to trace unauthorised development and recommended considering GIS to trace/detect it.",
+          "guardrails": [
+            "Use authorised imagery and datasets",
+            "Treat detections as leads, not violations",
+            "Officer inspection and statutory process remain mandatory"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DTCP-CAG-RECOMMENDATIONS-2025"
+          ]
+        },
+        {
+          "hypothesis": "AI-assisted plan preparation evidence workspace for stakeholder submissions, GIS layers, population/amenity inputs and versioned plan drafts",
+          "potential": "high",
+          "evidence_basis": "CAG reported plan-preparation delays and gaps in collection of stakeholder inputs.",
+          "guardrails": [
+            "Source-linked inputs",
+            "Version history and provenance",
+            "Planner approval required"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DTCP-CAG-AUDIT-2025"
+          ]
+        },
+        {
+          "hypothesis": "Committee meeting, action, minutes and Annual Development Report workflow with due-date alerts and evidence-linked progress tracking",
+          "potential": "high",
+          "evidence_basis": "CAG described prescribed committee review/ADR responsibilities and observed significant meeting shortfall.",
+          "guardrails": [
+            "No automated decision or sanction",
+            "Named accountable officer",
+            "Human-approved minutes and closure"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DTCP-CAG-COMMITTEE-2025"
+          ]
+        },
+        {
+          "hypothesis": "Explainable rule-assisted pre-scrutiny of layout applications within ALPASS, including document completeness and rule-reference checks",
+          "potential": "medium_high",
+          "evidence_basis": "ALPASS documents departmental fee and document checks and rule-based scrutiny; no replacement of ALPASS proposed.",
+          "guardrails": [
+            "Integrate only with system-owner approval",
+            "Show rule citations and uncertainty",
+            "Final scrutiny/approval by authorised officer"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DTCP-ALPASS-SYSTEM-2026"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-DTCP-CAG-ORG-2025",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Report No. 5 of 2025 — Management of Town and Country Planning, organisational setup",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2025/Report-No-05-MP-Town-Planning-English_15-11-2025-signed-%281%29-069985b0813fdf7.38091434.pdf",
+          "locator": "Chapter I, paragraph 1.1.4, PDF page 4",
+          "published": "2025",
+          "source_class": "constitutional_auditor_primary_report",
+          "claims": [
+            "Principal Secretary, Urban Development and Housing Department shown as administrative control above Commissioner-cum-Director, T&CP",
+            "Directorate field formations shown as 7 Joint Director, 11 Deputy Director and 15 Assistant Director offices"
+          ],
+          "confidence": "high_for_reported_organisational_setup"
+        },
+        {
+          "evidence_id": "EV-DTCP-CAG-MANDATE-2025",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Report No. 5 of 2025 — T&CP roles and responsibilities",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2025/Report-No-05-MP-Town-Planning-English_15-11-2025-signed-%281%29-069985b0813fdf7.38091434.pdf",
+          "locator": "Executive Summary, PDF pages xi–xii",
+          "published": "2025",
+          "source_class": "constitutional_auditor_primary_report",
+          "claims": [
+            "T&CP responsible for regional and development plans",
+            "District offices issue development permissions; ULBs prepare zoning plans"
+          ],
+          "confidence": "high_for_audit_described_functions"
+        },
+        {
+          "evidence_id": "EV-DTCP-CAG-AUDIT-2025",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Report No. 5 of 2025 — Management of Town and Country Planning",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2025/Report-No-05-MP-Town-Planning-English_15-11-2025-signed-%281%29-069985b0813fdf7.38091434.pdf",
+          "locator": "Chapter II paragraphs 2.1.1–2.1.2; Executive Summary; audit period April 2018–March 2023",
+          "published": "2025",
+          "source_class": "constitutional_auditor_primary_report",
+          "claims": [
+            "Regional plan and Bhopal development plan historical status",
+            "Stakeholder input collection gaps in selected district offices"
+          ],
+          "confidence": "high_for_reported_audit_period_only"
+        },
+        {
+          "evidence_id": "EV-DTCP-CAG-COMMITTEE-2025",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Report No. 5 of 2025 — Planning and Supervision Committee audit",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2025/Report-No-05-MP-Town-Planning-English_15-11-2025-signed-%281%29-069985b0813fdf7.38091434.pdf",
+          "locator": "Chapter IV paragraph 4.2, PDF pages 55–56",
+          "published": "2025",
+          "source_class": "constitutional_auditor_primary_report",
+          "claims": [
+            "Committee responsibility and Annual Development Report process",
+            "Selected districts: 13 meetings held against 204 expected, 94% shortfall"
+          ],
+          "confidence": "high_for_selected_sample_audit"
+        },
+        {
+          "evidence_id": "EV-DTCP-CAG-RECOMMENDATIONS-2025",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Report No. 5 of 2025 — Recommendations",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2025/Report-No-05-MP-Town-Planning-English_15-11-2025-signed-%281%29-069985b0813fdf7.38091434.pdf",
+          "locator": "Chapter IV paragraph 4.6, PDF page 62",
+          "published": "2025",
+          "source_class": "constitutional_auditor_primary_report",
+          "claims": [
+            "Audit recommends GIS technology may be considered to aid tracing/detecting unauthorised developments"
+          ],
+          "confidence": "high_for_audit_recommendation"
+        },
+        {
+          "evidence_id": "EV-DTCP-ALPASS-ADMIN-2026",
+          "publisher": "MPSeDC-hosted ALPASS project documentation",
+          "title": "Automated Layout Process Approval and Scrutiny System (ALPASS)",
+          "url": "https://sites.google.com/mpsedc.net/alpass/home",
+          "locator": "Introduction",
+          "published": null,
+          "source_class": "government_technology_project_documentation",
+          "claims": [
+            "DTCP works under Principal Secretary, UDHD",
+            "GIS integration referenced for effective planning"
+          ],
+          "confidence": "moderate_high_project_documentation_not_current_order"
+        },
+        {
+          "evidence_id": "EV-DTCP-ALPASS-SYSTEM-2026",
+          "publisher": "MPSeDC-hosted ALPASS project documentation",
+          "title": "ALPASS existing system and process description",
+          "url": "https://sites.google.com/mpsedc.net/alpass/home",
+          "locator": "Sections 2–3, Existing System and Purpose",
+          "published": null,
+          "source_class": "government_technology_project_documentation",
+          "claims": [
+            "Existing ALPASS described with applicant, consultant and department logins, land use and layout services, application status",
+            "Department officer checks fees and verifies submitted documents"
+          ],
+          "confidence": "moderate_high_documented_system_not_runtime_tested"
+        },
+        {
+          "evidence_id": "EV-DTCP-CONTACT-2025",
+          "publisher": "Directorate of Town and Country Planning, Madhya Pradesh",
+          "title": "Town and Country Planning Directorate and District Office Contact List",
+          "url": "https://mptownplan.gov.in/otherfiles/TCP%20Contact%20List.pdf",
+          "locator": "Directorate and district office listings",
+          "published": null,
+          "source_class": "official_directorate_document",
+          "claims": [
+            "Commissioner-cum-Director and directorate/district-office formations listed, including Ujjain office"
+          ],
+          "confidence": "moderate_official_document_date_not_confirmed"
+        }
+      ],
+      "gaps": [
+        "Current formal allocation/administrative order not separately retrieved",
+        "Current establishment/constitution instrument and any amendments not separately retrieved",
+        "Current organisational chart and reporting order need dated confirmation",
+        "ALPASS runtime, actual adoption, uptime, APIs, data ownership and integration status not tested",
+        "Current status of audit findings after the report cutoff not established",
+        "No tender record has yet been reliably linked to this membership"
+      ],
+      "next_verification_actions": [
+        "Obtain current UDHD allocation/reporting order and current DTCP organisation chart",
+        "Verify ALPASS production workflow, modules, ownership, integration and usage with authorised system owner",
+        "Check current regional/Bhopal plan publication status after the audit report",
+        "Map all district office processes and municipal handoffs",
+        "Link relevant technology tenders only after exact issuer/institution identity is verified"
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false
+    }
+  ]
+}
