@@ -161,7 +161,7 @@
     const historicalStructure = arr("administrative_structure_observations");
     const historicalRoleStructure = arr("historical_role_structure_observations");
     $("#indore-historical-structure-table").innerHTML = historicalStructure.map(x => "<tr><td>"+esc(x.snapshot_date)+"</td><td>"+esc(x.hierarchy_description.district_head)+"</td><td>"+esc(x.hierarchy_description.sdm_positioning)+"</td><td>"+esc(x.hierarchy_description.tehsildar_positioning)+"</td><td>"+esc(x.hierarchy_description.janpad_panchayat_positioning)+"</td><td>Historical only; current status unverified</td></tr>").join("");
-    $("#indore-historical-roles-table").innerHTML = historicalRoleStructure.map(x => "<tr><td>"+esc(x.department_or_function)+"</td><td>"+esc(x.role_family)+"</td><td>"+esc(x.responsibility)+"</td><td>"+esc(x.current_assignment)+"</td></tr>").join("");
+    $("#indore-historical-roles-table").innerHTML = historicalRoleStructure.map(x => "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"role\" data-detail-id=\""+esc(x.observation_id)+"\">"+esc(x.department_or_function)+"</button></td><td>"+esc(x.role_family)+"</td><td>"+esc(x.responsibility)+"</td><td>"+esc(x.current_assignment)+"</td></tr>").join("");
     const indoreFlags = arr("administrative_unit_data_quality_flags");
     const unitGroups = [["Revenue tehsil names", indoreSummary.candidate_counts?.revenue_tehsil_names || 0], ["Revenue subdivisions", indoreSummary.candidate_counts?.revenue_subdivision_names || 0], ["Development blocks", indoreSummary.candidate_counts?.development_blocks || 0]];
     $("#indore-admin-pilot-summary").innerHTML = unitGroups.map(([label,value]) => metric(label,value,"Indore district source-listed candidates")).join("") + metric(state.lang === "hi" ? "Best-supported current Tehsil roster" : "Best-supported current Tehsil roster", indoreSummary.best_supported_operational_revenue_tehsil_count ?? indoreSummary.latest_published_revenue_tehsil_count ?? "—", "District directory 16 Oct 2026; Gazette effective 01 Jan 2019") + metric(state.lang === "hi" ? "New Gazette Tehsils" : "New Gazette Tehsils", indoreSummary.gazette_notified_new_tehsil_count ?? 0, "Effective 01 Jan 2019; original GovtPress PDF pending") + metric(state.lang === "hi" ? "LGD नाम cross-check" : "LGD name cross-check", (indoreSummary.data_quality?.lgd_names_crosschecked ?? 0) + "/10", state.lang === "hi" ? "IGOD पेज पर सभी दस नाम; codes नहीं दिखते" : "IGOD page lists ten names; codes not displayed") + metric(state.lang === "hi" ? "LGD codes captured" : "LGD codes captured", indoreSummary.data_quality?.lgd_codes_captured ?? 0, state.lang === "hi" ? "Individual code values अभी प्राप्त नहीं" : "Individual code values not yet retrieved") + metric(state.lang === "hi" ? "LGD CSV resource" : "LGD CSV resource", `<a href="${esc(indoreSummary.lgd_bulk_dataset_access_route?.official_csv_url || "https://www.data.gov.in/")}" target="_blank" rel="noopener">Link identified · not imported</a>`, state.lang === "hi" ? "डाउनलोड/ checksum/ schema validation शेष" : "Download, checksum and schema validation pending");
@@ -181,12 +181,12 @@
       ? "<a href='"+esc(x.public_portal_url)+"' target='_blank' rel='noopener'>Open public portal</a>"
       : "<span class='muted'>Public portal link not listed in the reviewed source</span>";
     $("#digital-system-observation-list").innerHTML = digitalSystems.map(x =>
-      "<div class='opportunity-top'><div><strong>"+esc(x.system_name)+"</strong><div class='muted'>"+esc(x.system_category)+" · "+esc(x.observed_scope || x.scope || "")+"</div><div class='muted'>Owner: "+esc(x.owner_named_as_published || "Not identified in source")+" · "+esc(x.owner_entity_mapping_status || "entity mapping pending")+"</div></div><span class='badge badge-pending'>"+esc(x.operational_status)+"</span></div><p class='muted'>"+esc((x.publicly_described_capabilities || []).join(" · "))+"</p><p>"+digitalSystemLink(x)+" · <a href='"+esc(x.official_description_url)+"' target='_blank' rel='noopener'>Official description</a></p><p class='muted'>Employee workflow use: "+esc(x.employee_workflow_usage)+" · Integrations: "+esc(x.department_integrations)+"</p><p class='muted'>December 2026 status: not independently reverified.</p>"
+      "<div class='opportunity-top'><div><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"system\" data-detail-id=\""+esc(x.system_observation_id)+"\">"+esc(x.system_name)+"</button><div class='muted'>"+esc(x.system_category)+" · "+esc(x.observed_scope || x.scope || "")+"</div><div class='muted'>Owner: "+esc(x.owner_named_as_published || "Not identified in source")+" · "+esc(x.owner_entity_mapping_status || "entity mapping pending")+"</div></div><span class='badge badge-pending'>"+esc(x.operational_status)+"</span></div><p class='muted'>"+esc((x.publicly_described_capabilities || []).join(" · "))+"</p><p>"+digitalSystemLink(x)+" · <a href='"+esc(x.official_description_url)+"' target='_blank' rel='noopener'>Official description</a></p><p class='muted'>Employee workflow use: "+esc(x.employee_workflow_usage)+" · Integrations: "+esc(x.department_integrations)+"</p><p class='muted'>December 2026 status: not independently reverified.</p>"
     ).join("") || "<p class='muted'>"+t("noRecords")+"</p>";
     const systemRelationships = arr("system_relationship_observations");
     const systemNameById = new Map(digitalSystems.map(x => [x.system_observation_id, x.system_name]));
     $("#system-relationship-observation-table").innerHTML = systemRelationships.map(x =>
-      "<tr><td><strong>"+esc(systemNameById.get(x.system_a_id) || x.system_a_id)+"</strong><div class='muted'>↔ "+esc(systemNameById.get(x.system_b_id) || x.system_b_id)+"</div></td><td>"+esc(x.relationship_type)+"<div class='muted'>"+esc(x.relationship_status)+"</div></td><td>"+esc(x.evidence_basis)+"</td><td>"+esc(x.no_duplicate_build_rule)+"</td><td>"+esc((x.unresolved_items || []).join(" · "))+"</td></tr>"
+      "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"system_relationship\" data-detail-id=\""+esc(x.relationship_id)+"\">"+esc(systemNameById.get(x.system_a_id) || x.system_a_id)+"</button><div class='muted'>↔ "+esc(systemNameById.get(x.system_b_id) || x.system_b_id)+"</div></td><td>"+esc(x.relationship_type)+"<div class='muted'>"+esc(x.relationship_status)+"</div></td><td>"+esc(x.evidence_basis)+"</td><td>"+esc(x.no_duplicate_build_rule)+"</td><td>"+esc((x.unresolved_items || []).join(" · "))+"</td></tr>"
     ).join("") || "<tr><td colspan='5' class='empty'>"+t("noRecords")+"</td></tr>";
     const systemResponsibilities = arr("system_responsibility_observations");
     const responsibilityRole = x => {
@@ -196,7 +196,7 @@
     };
     $("#system-responsibility-observation-table").innerHTML = systemResponsibilities.map(x => {
       const r = x.roles || {};
-      return "<tr><td><strong>"+esc(x.system_name)+"</strong><div class='muted'>"+esc(x.responsibility_observation_id)+"</div><div class='muted'>Current owner verified: no</div></td>"+
+      return "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"responsibility\" data-detail-id=\""+esc(x.responsibility_observation_id)+"\">"+esc(x.system_name)+"</button><div class='muted'>"+esc(x.responsibility_observation_id)+"</div><div class='muted'>Current owner verified: no</div></td>"+
         "<td><strong>Policy</strong><br>"+responsibilityRole(r.policy_owner)+"<p><strong>Administrative</strong><br>"+responsibilityRole(r.administrative_owner)+"</p></td>"+
         "<td>"+responsibilityRole(r.process_owner)+"</td>"+
         "<td><strong>Developer</strong><br>"+responsibilityRole(r.application_developer)+"<p><strong>Implementer</strong><br>"+responsibilityRole(r.implementation_agency)+"</p></td>"+
@@ -204,13 +204,13 @@
         "<td>"+responsibilityRole(r.record_authority)+"</td></tr>";
     }).join("") || "<tr><td colspan='6' class='empty'>"+t("noRecords")+"</td></tr>";
     const roleFamilies = arr("role_family_observations");
-    $("#role-family-observation-table").innerHTML = roleFamilies.map(x => "<tr><td>"+esc(x.department_or_function)+"</td><td>"+esc(x.role_family)+"</td><td>"+esc(x.directory_entry_count)+"</td><td>Directory entries only; not workforce strength</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    $("#role-family-observation-table").innerHTML = roleFamilies.map(x => "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"role\" data-detail-id=\""+esc(x.observation_id)+"\">"+esc(x.department_or_function)+"</button></td><td>"+esc(x.role_family)+"</td><td>"+esc(x.directory_entry_count)+"</td><td>Directory entries only; not workforce strength</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const processSurfaces = arr("process_surface_observations");
-    $("#process-surface-observation-table").innerHTML = processSurfaces.map(x => "<tr><td>"+esc(x.observed_process_topic)+"</td><td>"+esc(x.evidence_status)+"</td><td><details><summary>View manual-described steps</summary><p>"+esc(x.workflow_steps)+"</p><p><strong>Roles:</strong> "+esc(x.roles)+"</p><p><strong>Control points:</strong> "+esc((x.control_points || []).join(" · "))+"</p><p><strong>Exception paths:</strong> "+esc((x.exception_paths || []).join(" · "))+"</p><p><strong>Manual sources:</strong> "+esc((x.manual_source_ids || []).join(" · "))+"</p><p>Volume: unknown · Local deployment: not verified · Status: research candidate only</p></details></td><td>"+esc((x.automation_class_candidates || []).join(" · "))+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    $("#process-surface-observation-table").innerHTML = processSurfaces.map(x => "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"process\" data-detail-id=\""+esc(x.process_observation_id)+"\">"+esc(x.observed_process_topic)+"</button></td><td>"+esc(x.evidence_status)+"</td><td><details><summary>View manual-described steps</summary><p>"+esc(x.workflow_steps)+"</p><p><strong>Roles:</strong> "+esc(x.roles)+"</p><p><strong>Control points:</strong> "+esc((x.control_points || []).join(" · "))+"</p><p><strong>Exception paths:</strong> "+esc((x.exception_paths || []).join(" · "))+"</p><p><strong>Manual sources:</strong> "+esc((x.manual_source_ids || []).join(" · "))+"</p><p>Volume: unknown · Local deployment: not verified · Status: research candidate only</p></details></td><td>"+esc((x.automation_class_candidates || []).join(" · "))+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const readiness = arr("implementation_readiness_requirements");
     $("#implementation-readiness-table").innerHTML = readiness.map(x => "<tr><td>"+esc(x.domain)+"</td><td>"+esc(x.requirement)+"</td><td>"+esc(x.verification_status)+"</td><td>"+esc(x.implementation_guardrail)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const roleMap = arr("process_role_responsibility_map");
-    $("#process-role-map-table").innerHTML = roleMap.map(x => "<tr><td>"+esc(x.role_family)+"</td><td>"+esc(x.responsibility)+"</td><td>"+esc(x.basis)+"</td><td>"+esc(x.current_local_assignment)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    $("#process-role-map-table").innerHTML = roleMap.map(x => "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"role_responsibility\" data-detail-id=\""+esc(x.role_observation_id)+"\">"+esc(x.role_family)+"</button></td><td>"+esc(x.responsibility)+"</td><td>"+esc(x.basis)+"</td><td>"+esc(x.current_local_assignment)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const suiteModules = arr("eoffice_product_suite_reference");
     $("#eoffice-product-suite-table").innerHTML = suiteModules.map(x => "<tr><td>"+esc(x.module)+"</td><td>"+esc(x.description)+"</td><td>"+esc(x.deployment_status_indore)+"</td><td>"+esc(x.deployment_status_statewide)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     $("#eoffice-pendency-kpi-warning").textContent = "Historical eFile manual states parked files do not appear in File Pendency. Until current report semantics are verified, keep active, parked, closed, reopened and RMS/Record Room states separate. Do not publish a single total pendency number from the active inbox alone.";
@@ -220,7 +220,7 @@
       metric("Primary signed GAD mandate", "14 Feb 2025", "DSC/eSign and own note at every level"),
       metric("AI official-action boundary", "Prohibited", "No signing, approval, dispatch or Blank Note")
     ].join("");
-    $("#statewide-policy-control-table").innerHTML = policyControls.map(x => "<tr><td><strong>"+esc(x.document_number || x.observation_id)+"</strong><br>"+esc(x.issued_on)+"</td><td>"+esc(x.directive_summary)+"</td><td>"+esc(x.evidence_grade)+" · "+esc(x.observation_type)+"</td><td>"+esc(x.current_compliance_status || x.implementation_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
+    $("#statewide-policy-control-table").innerHTML = policyControls.map(x => "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"policy\" data-detail-id=\""+esc(x.observation_id)+"\">"+esc(x.document_number || x.observation_id)+"</button><br>"+esc(x.issued_on)+"</td><td>"+esc(x.directive_summary)+"</td><td>"+esc(x.evidence_grade)+" · "+esc(x.observation_type)+"</td><td>"+esc(x.current_compliance_status || x.implementation_status)+"</td></tr>").join("") || "<tr><td colspan=\"4\" class=\"empty\">"+t("noRecords")+"</td></tr>";
     const deCompliance = arr("department_enquiry_compliance_controls");
     const deVerified = deCompliance.filter(x => x.verification_status === "verified").length;
     const deUnknown = deCompliance.length - deVerified;
@@ -231,7 +231,7 @@
     ].join("");
     $("#department-enquiry-compliance-table").innerHTML = deCompliance.map(x => {
       const criteria = (x.acceptance_criteria || []).map(v => "<li>"+esc(v)+"</li>").join("");
-      return "<tr><td><strong>"+esc(x.control_name)+"</strong><div class=\"muted\">"+esc(x.control_id)+"</div></td>" +
+      return "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"compliance\" data-detail-id=\""+esc(x.control_id)+"\">"+esc(x.control_name)+"</button><div class=\"muted\">"+esc(x.control_id)+"</div></td>" +
         "<td><strong>"+esc(x.legal_basis)+"</strong><p>"+esc(x.statutory_requirement)+"</p></td>" +
         "<td>"+esc(x.existing_portal_evidence)+"</td>" +
         "<td>"+esc(x.evidence_status)+"<div class=\"muted\">"+esc(x.verification_status)+"</div></td>" +
@@ -313,7 +313,7 @@
     $("#statewide-system-coverage-table").innerHTML = statewideCoverage.map(x => {
       const source = coverageSourceById.get(x.source_id);
       const metrics = (x.metric_values || []).map(y => "<li>"+esc(y.metric+": "+y.value+" "+y.unit)+"</li>").join("");
-      return "<tr><td><strong>"+esc(x.system_name)+"</strong><div class='muted'>"+esc(x.snapshot_date)+" · "+esc(x.snapshot_date_precision || "date precision not stated")+"</div><div class='muted'>"+(source ? "<a href='"+esc(source.url)+"' target='_blank' rel='noopener'>"+esc(x.source_id)+"</a>" : esc(x.source_id))+"</div></td><td>"+esc(x.scope)+"</td><td><ul>"+metrics+"</ul></td><td><strong>"+esc(x.statement_status)+"</strong><div class='muted'>"+esc(x.verification_grade)+" · Dec 2026: "+esc(x.current_dec_2026_status)+"</div></td><td>"+esc(x.notes || "No additional caveat recorded.")+"</td></tr>";
+      return "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"coverage\" data-detail-id=\""+esc(x.observation_id)+"\">"+esc(x.system_name)+"</button><div class='muted'>"+esc(x.snapshot_date)+" · "+esc(x.snapshot_date_precision || "date precision not stated")+"</div><div class='muted'>"+(source ? "<a href='"+esc(source.url)+"' target='_blank' rel='noopener'>"+esc(x.source_id)+"</a>" : esc(x.source_id))+"</div></td><td>"+esc(x.scope)+"</td><td><ul>"+metrics+"</ul></td><td><strong>"+esc(x.statement_status)+"</strong><div class='muted'>"+esc(x.verification_grade)+" · Dec 2026: "+esc(x.current_dec_2026_status)+"</div></td><td>"+esc(x.notes || "No additional caveat recorded.")+"</td></tr>";
     }).join("") || "<tr><td colspan='5' class='empty'>"+t("noRecords")+"</td></tr>";
     const hypotheses = arr("opportunity_hypotheses");
     const hypothesisSummary = data().indore_admin_pilot_summary || {};
@@ -587,14 +587,14 @@
     const statewideProcessRows = arr("statewide_process_observations");
     const systemNameByIdForProcess = new Map(arr("digital_system_observations").map(x => [x.system_observation_id, x.system_name]));
     $("#statewide-process-evidence-table").innerHTML = statewideProcessRows.map(x =>
-      "<tr><td><strong>"+esc(x.process_name)+"</strong><div class='muted'>"+esc(x.process_observation_id)+"</div><div class='muted'>"+esc(x.scope_description)+"</div></td><td>"+esc((x.system_observation_ids || []).map(id => systemNameByIdForProcess.get(id) || id).join(" · "))+"</td><td><details><summary>Published workflow scope</summary><p>"+esc(x.workflow_summary)+"</p><ol>"+(x.documented_steps || []).map(s => "<li>"+esc(s)+"</li>").join("")+"</ol><p><strong>Sequence completeness:</strong> "+esc(x.sequence_completeness)+"</p></details></td><td>"+esc(x.current_workflow_verification)+"<div class='muted'>Current volume: unknown · Verified gap: no</div></td><td>"+esc(x.automation_decision)+"</td><td>"+esc((x.source_ids || []).join(" · "))+"</td></tr>"
+      "<tr><td><button type=\"button\" class=\"record-detail-trigger\" data-detail-type=\"process\u0027 data-detail-id=\""+esc(x.process_observation_id)+"\">"+esc(x.process_name)+"</button><div class='muted'>"+esc(x.process_observation_id)+"</div><div class='muted'>"+esc(x.scope_description)+"</div></td><td>"+esc((x.system_observation_ids || []).map(id => systemNameByIdForProcess.get(id) || id).join(" · "))+"</td><td><details><summary>Published workflow scope</summary><p>"+esc(x.workflow_summary)+"</p><ol>"+(x.documented_steps || []).map(s => "<li>"+esc(s)+"</li>").join("")+"</ol><p><strong>Sequence completeness:</strong> "+esc(x.sequence_completeness)+"</p></details></td><td>"+esc(x.current_workflow_verification)+"<div class='muted'>Current volume: unknown · Verified gap: no</div></td><td>"+esc(x.automation_decision)+"</td><td>"+esc((x.source_ids || []).join(" · "))+"</td></tr>"
     ).join("") || "<tr><td colspan='6' class='empty'>"+t("noRecords")+"</td></tr>";
     const processRows = arr("process_surface_observations");
     const sourceById = new Map(arr("sources").map(x => [x.source_id, x]));
     $("#process-evidence-table").innerHTML = processRows.length ? processRows.map(x => {
       const sourceId = (x.manual_source_ids || [])[0] || x.source_id;
       const source = sourceById.get(sourceId);
-      return `<tr><td><strong>${esc(x.observed_process_topic)}</strong><div class="muted">${esc(x.process_observation_id)}</div></td>
+      return `<tr><td><button type="button" class="record-detail-trigger" data-detail-type="process" data-detail-id="${esc(x.process_observation_id)}">${esc(x.observed_process_topic)}</button><div class="muted">${esc(x.process_observation_id)}</div></td>
         <td>${esc(x.process_domain)}</td>
         <td><details><summary>${state.lang === "hi" ? "कदम देखें" : "View documented steps"}</summary><p>${esc(x.workflow_steps)}</p></details></td>
         <td>${esc(x.roles)}<div class="muted">${state.lang === "hi" ? "मात्रा" : "Volume"}: ${esc(x.volume || "unknown")}</div></td>
@@ -1211,6 +1211,132 @@
       body+=detailLinks("Institutions",linkedEntities,x=>x.name_hi||x.name,x=>x.entity_id);
       body+=detailLinks("Existing systems",linkedSystems,x=>x.system_name||x.name,x=>x.system_observation_id);
       body+=detailLinks("Tender records",linkedTenders,x=>x.title,x=>x.tender_id);
+    } else if(type==="system") {
+      record=record||systems.find(x=>x.system_observation_id===id);if(!record)return;
+      title=record.system_name||id;subtitle=record.system_observation_id+" · "+(record.system_category||"system");
+      body=detailSection("Existing system observation",[
+        detailField("Owner as published",record.owner_named_as_published),detailField("Owner entity candidate",record.owner_entity_candidate_id),
+        detailField("Observed scope",record.observed_scope||record.scope),detailField("Public portal",record.public_portal_url),
+        detailField("Official description",record.official_description_url),detailField("Capabilities",record.publicly_described_capabilities),
+        detailField("Operational status",record.operational_status),detailField("Employee workflow use",record.employee_workflow_usage),
+        detailField("Department integrations",record.department_integrations),detailField("Live data refresh",record.live_data_refresh),
+        detailField("Vendor and contract",record.vendor_and_contract),detailField("Security and access controls",record.security_and_access_controls),
+        detailField("Evidence grade",record.evidence_grade),detailField("Last reviewed",record.last_reviewed_at),
+        detailField("Next verification",record.next_verification)
+      ].join(""));
+      body+=detailLinks("Evidence claims",claims.filter(x=>x.claim_id===record.source_claim_id),x=>x.claim_text,x=>x.claim_id);
+      body+=detailLinks("Source records",sources.filter(x=>(record.source_ids||[]).includes(x.source_id)||x.source_id===record.source_id),x=>x.title||x.publisher,x=>x.source_id);
+      body+=detailLinks("System relationships",arr("system_relationship_observations").filter(x=>x.system_a_id===id||x.system_b_id===id),x=>x.relationship_type,x=>x.relationship_id);
+    } else if(type==="process") {
+      const all=[...arr("statewide_process_observations"),...arr("process_surface_observations")];
+      record=record||all.find(x=>(x.process_observation_id||x.observation_id)===id);if(!record)return;
+      title=record.process_name||record.observed_process_topic||id;subtitle=id+" · "+(record.process_domain||record.scope_level||"process observation");
+      body=detailSection("Process observation and evidence boundary",[
+        detailField("Scope",record.scope_description||record.district_candidate_id||record.scope_level),
+        detailField("Domain",record.process_domain),detailField("Observed topic",record.observed_process_topic),
+        detailField("Workflow summary",record.workflow_summary||record.workflow_steps),
+        detailField("Documented steps",record.documented_steps),detailField("Sequence completeness",record.sequence_completeness),
+        detailField("Roles as published",record.roles_as_published||record.roles),
+        detailField("Roles not published",record.roles_not_published),detailField("Inputs and outputs",record.inputs_and_outputs),
+        detailField("Trigger and frequency",record.trigger_and_frequency),detailField("Current volume",record.current_volume||record.volume),
+        detailField("Current workflow verification",record.current_workflow_verification||record.local_deployment_verification),
+        detailField("Candidate status",record.candidate_status),detailField("Verified gap",record.verified_gap),
+        detailField("Automation decision",record.automation_decision),detailField("Human control boundary",record.human_control_boundary),
+        detailField("Data and security boundary",record.data_and_security_boundary),
+        detailField("Unresolved questions",record.unresolved_questions),detailField("Next validation actions",record.next_validation_actions)
+      ].join(""));
+      const sysIds=record.system_observation_ids||[];
+      body+=detailLinks("Existing systems",systems.filter(x=>sysIds.includes(x.system_observation_id)),x=>x.system_name,x=>x.system_observation_id);
+      const claimIds=record.claim_ids||record.manual_claim_ids||[];
+      body+=detailLinks("Evidence claims",claims.filter(x=>claimIds.includes(x.claim_id)),x=>x.claim_text,x=>x.claim_id);
+      const sourceIds=record.source_ids||record.manual_source_ids||[];
+      body+=detailLinks("Source records",sources.filter(x=>sourceIds.includes(x.source_id)),x=>x.title||x.publisher,x=>x.source_id);
+    } else if(type==="role") {
+      record=record||arr("role_family_observations").find(x=>x.observation_id===id);if(!record)return;
+      title=record.role_family||id;subtitle=record.observation_id+" · role-family observation";
+      body=detailSection("Published role-family observation",[
+        detailField("Department / function",record.department_or_function),detailField("Role family",record.role_family),
+        detailField("Directory entry count",record.directory_entry_count),detailField("Unit",record.unit),
+        detailField("Status",record.status),detailField("Evidence grade",record.evidence_grade),
+        detailField("Source page last updated",record.source_page_last_updated),detailField("Retrieved at",record.retrieved_at),
+        detailField("Not workforce strength",record.not_workforce_strength),detailField("Notes",record.notes),
+        detailField("Personal data stored",record.personal_data_stored)
+      ].join(""));
+      body+=detailLinks("Source record",sources.filter(x=>x.source_id===record.source_id),x=>x.title,x=>x.source_id);
+      body+=detailLinks("Evidence claim",claims.filter(x=>x.claim_id===record.source_claim_id),x=>x.claim_text,x=>x.claim_id);
+    } else if(type==="role_responsibility") {
+      record=record||arr("process_role_responsibility_map").find(x=>x.role_observation_id===id);if(!record)return;
+      title=record.role_family||id;subtitle=record.role_observation_id+" · responsibility observation";
+      body=detailSection("Role and responsibility",[
+        detailField("Responsibility",record.responsibility),detailField("Basis",record.basis),
+        detailField("Role status",record.role_status),detailField("Current local assignment",record.current_local_assignment),
+        detailField("District candidate",record.district_candidate_id),detailField("Notes",record.notes),
+        detailField("Personal data stored",record.person_data_stored)
+      ].join(""));
+      body+=detailLinks("Source record",sources.filter(x=>x.source_id===record.source_id),x=>x.title,x=>x.source_id);
+      body+=detailLinks("Evidence claim",claims.filter(x=>x.claim_id===record.claim_id),x=>x.claim_text,x=>x.claim_id);
+    } else if(type==="policy") {
+      record=record||arr("statewide_policy_control_observations").find(x=>x.observation_id===id);if(!record)return;
+      title=record.document_number||record.observation_id;subtitle=record.observation_id+" · policy/control observation";
+      body=detailSection("Policy and control requirements",[
+        detailField("Issuer",record.issuer),detailField("Document number",record.document_number),
+        detailField("Issued on",record.issued_on),detailField("Scope",record.scope),
+        detailField("Directive summary",record.directive_summary),detailField("Control requirements",record.control_requirements),
+        detailField("Signature routes",record.signature_routes),detailField("Human approval required",record.human_approval_required),
+        detailField("AI signing allowed",record.ai_signing_allowed),detailField("AI approval allowed",record.ai_approval_allowed),
+        detailField("AI dispatch allowed",record.ai_dispatch_allowed),detailField("Current compliance status",record.current_compliance_status),
+        detailField("Data protection rule",record.data_protection_rule),detailField("Evidence grade",record.evidence_grade),
+        detailField("Notes",record.notes)
+      ].join(""));
+      body+=detailLinks("Source records",sources.filter(x=>x.source_id===record.source_id),x=>x.title,x=>x.source_id);
+      body+=detailLinks("Evidence claims",claims.filter(x=>(record.claim_ids||[]).includes(x.claim_id)),x=>x.claim_text,x=>x.claim_id);
+    } else if(type==="compliance") {
+      record=record||arr("department_enquiry_compliance_controls").find(x=>x.control_id===id);if(!record)return;
+      title=record.control_name||id;subtitle=record.control_id+" · Department Enquiry / CCA control";
+      body=detailSection("Compliance control and owner-validation boundary",[
+        detailField("Legal basis",record.legal_basis),detailField("Statutory requirement",record.statutory_requirement),
+        detailField("Existing portal evidence",record.existing_portal_evidence),detailField("Evidence status",record.evidence_status),
+        detailField("Verification status",record.verification_status),detailField("Acceptance criteria",record.acceptance_criteria),
+        detailField("Accountable role hypothesis",record.accountable_role_hypothesis),detailField("Owner confirmation required",record.owner_confirmation_required),
+        detailField("Human authority boundary",record.human_authority_boundary),detailField("Privacy/security boundary",record.privacy_security_boundary),
+        detailField("Duplicate-build decision",record.duplicate_build_decision),detailField("Next validation action",record.next_validation_action)
+      ].join(""));
+      body+=detailLinks("Existing systems",systems.filter(x=>(record.linked_system_ids||[]).includes(x.system_observation_id)),x=>x.system_name,x=>x.system_observation_id);
+      body+=detailLinks("Source records",sources.filter(x=>(record.source_ids||[]).includes(x.source_id)),x=>x.title,x=>x.source_id);
+      body+=detailLinks("Evidence claims",claims.filter(x=>(record.claim_ids||[]).includes(x.claim_id)),x=>x.claim_text,x=>x.claim_id);
+    } else if(type==="system_relationship") {
+      record=record||arr("system_relationship_observations").find(x=>x.relationship_id===id);if(!record)return;
+      title=record.relationship_type||id;subtitle=record.relationship_id+" · system relationship";
+      body=detailSection("System identity and anti-duplication assessment",[
+        detailField("System A",record.system_a_id),detailField("System B",record.system_b_id),
+        detailField("Relationship type",record.relationship_type),detailField("Relationship status",record.relationship_status),
+        detailField("Evidence basis",record.evidence_basis),detailField("Overlap scope",record.overlap_scope),
+        detailField("No-duplicate-build rule",record.no_duplicate_build_rule),detailField("Unresolved items",record.unresolved_items)
+      ].join(""));
+      body+=detailLinks("Source records",sources.filter(x=>(record.source_ids||[]).includes(x.source_id)),x=>x.title,x=>x.source_id);
+      body+=detailLinks("Evidence claims",claims.filter(x=>(record.claim_ids||[]).includes(x.claim_id)),x=>x.claim_text,x=>x.claim_id);
+    } else if(type==="responsibility") {
+      record=record||arr("system_responsibility_observations").find(x=>x.responsibility_observation_id===id);if(!record)return;
+      title=record.system_name||id;subtitle=record.responsibility_observation_id+" · responsibility mapping";
+      body=detailSection("System responsibility layers",[
+        detailField("System",record.system_name),detailField("System observation ID",record.system_observation_id),
+        detailField("Roles and published attribution",record.roles),detailField("Owner identity verified",record.owner_identity_verified),
+        detailField("Current December 2026 assignment verified",record.current_dec_2026_assignment_verified),
+        detailField("Notes",record.notes),detailField("Next validation actions",record.next_validation_actions)
+      ].join(""));
+      body+=detailLinks("Source records",sources.filter(x=>(record.source_ids||[]).includes(x.source_id)),x=>x.title,x=>x.source_id);
+      body+=detailLinks("Evidence claims",claims.filter(x=>(record.claim_ids||[]).includes(x.claim_id)),x=>x.claim_text,x=>x.claim_id);
+    } else if(type==="coverage") {
+      record=record||arr("system_coverage_observations").find(x=>x.observation_id===id);if(!record)return;
+      title=record.system_name||id;subtitle=record.observation_id+" · system coverage observation";
+      body=detailSection("Coverage statement and measurement caveats",[
+        detailField("Snapshot date",record.snapshot_date),detailField("Scope",record.scope),
+        detailField("Reported metrics",record.metric_values),detailField("Statement status",record.statement_status),
+        detailField("Verification grade",record.verification_grade),detailField("Current December 2026 status",record.current_dec_2026_status),
+        detailField("Notes and caveats",record.notes),detailField("Source ID",record.source_id),detailField("Claim ID",record.claim_id)
+      ].join(""));
+      body+=detailLinks("Source record",sources.filter(x=>x.source_id===record.source_id),x=>x.title,x=>x.source_id);
+      body+=detailLinks("Evidence claim",claims.filter(x=>x.claim_id===record.claim_id),x=>x.claim_text,x=>x.claim_id);
     } else if(type==="claim") {
       record=record||claims.find(x=>x.claim_id===id);if(!record)return;
       title="Evidence claim";subtitle=record.claim_id;
