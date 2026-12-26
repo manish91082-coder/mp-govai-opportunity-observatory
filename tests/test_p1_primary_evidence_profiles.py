@@ -88,7 +88,7 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertIn("award",t["status"])
   self.assertIn("not_verified",t["status"])
  def test_doppfi_profile_count_updated(self):
-  self.assertEqual(D["count"],7)
+  self.assertEqual(D["count"],8)
   self.assertIn("P1-DOPPFI-001",json.dumps(D))
  
 
@@ -200,5 +200,33 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertEqual(len(rows),1)
   self.assertEqual(rows[0]["verification_status"],"pending")
   self.assertEqual(rows[0]["current_status"],"unknown")
+
+
+ def test_small_savings_profile_is_linked_but_parentage_unverified(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSSL-001")
+  self.assertEqual(x["institution"]["membership_id"],"IGOD-MP-DIRECTORATES-006")
+  self.assertEqual(x["institution"]["canonical_entity_id"],"MP-DIR-SMALL-SAVINGS-LOTTERIES")
+  self.assertFalse(x["legal_parentage_verified"])
+  self.assertFalse(x["official_instrument_verified"])
+ def test_small_savings_profile_preserves_dssf_dif_identity_conflict(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSSL-001")
+  self.assertTrue(any("identity_equivalence_unverified" in y["status"] for y in x["administrative_relationships"]))
+  self.assertFalse(x["legal_parentage_verified"])
+ def test_small_savings_aslaas_workflow_is_sourced_but_not_currently_verified(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSSL-001")
+  p=next(y for y in x["processes"] if "ASLAAS-5" in y["process"])
+  self.assertIn("MP Annexure-B names Directorate of Institutional Finance",p["status"])
+  self.assertEqual(x["current_operational_status_verified"],False)
+ def test_small_savings_central_scheme_policy_is_not_attributed_to_state_directorate(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSSL-001")
+  self.assertTrue(any("Union Budget Division" in y["observation"] for y in x["public_activity_observations"]))
+ def test_small_savings_lottery_status_is_not_inferred(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSSL-001")
+  self.assertTrue(any("status unverified" in y.lower() for y in x["gaps"]))
+  self.assertFalse(x["owner_validated"])
+ def test_small_savings_hypotheses_remain_unvalidated(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSSL-001")
+  self.assertGreaterEqual(len(x["automation_hypotheses"]),2)
+  self.assertTrue(all(y["status"]=="research_hypothesis_not_owner_validated" for y in x["automation_hypotheses"]))
 
 if __name__=="__main__":unittest.main()
