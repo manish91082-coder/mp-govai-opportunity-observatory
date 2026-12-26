@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-26",
-  "count": 6,
+  "count": 7,
   "profiles": [
     {
       "schema_version": "1.0",
@@ -2373,6 +2373,663 @@
         "Confirm any DMLI interface role with DHS/NIC; do not assume system ownership",
         "Obtain Institute-approved training SOP and non-personal aggregate measures",
         "Recheck GeM lifecycle records and buyer identity"
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false
+    },
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-DSW-001",
+      "generated_at": "2026-12-26",
+      "institution": {
+        "membership_id": "IGOD-MP-DIRECTORATES-005",
+        "display_name": "Directorate of Sainik Welfare, Madhya Pradesh",
+        "canonical_entity_id": "MP-HOD-HOME-SAINIK-WELFARE",
+        "entity_type_assessment": "IGOD directory classifies as Directorate. CAG AMG-II roster lists Directorate Sainik Welfare Bhopal as Directorate and district DSWOs as DDOs under HOME audit group. Formal GAD/Home administrative reporting order and legal establishment instrument pending.",
+        "verification_status": "partially_verified_from_official_audit_and_departmental_public_records",
+        "identity_scope": "Unique exact-name directory candidate corroborated by NIC app description and CAG audit roster; not legal-person/establishment verification."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Home Department, Government of Madhya Pradesh",
+          "relationship": "CAG AMG-II audit roster groups Directorate Sainik Welfare Bhopal and district DSWO offices under HOME; Directorate marked Directorate and DSWOs marked DDO.",
+          "status": "official_CAG_audit_roster_observation",
+          "evidence_ids": [
+            "EV-SW-CAG-AMG-II"
+          ],
+          "caveat": "Audit/accounting classification only; formal current administrative control, reporting line and legal parentage require GAD/Home order."
+        },
+        {
+          "parent_name": "Rajya Sainik Board, Madhya Pradesh",
+          "relationship": "KSB Guide Book lists RSB Madhya Pradesh and identifies the Director, Directorate of Sainik Welfare as Director/Secretary RSB in its state entry.",
+          "status": "KSB_guidebook_2025_reported_governance_relationship",
+          "evidence_ids": [
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ],
+          "caveat": "Board composition, statutory basis and current constitution/meeting order require original State Government notifications."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "Implement welfare and resettlement programmes for ex-servicemen, dependents and war widows.",
+          "evidence_ids": [
+            "EV-SW-PLAYSTORE-2024"
+          ],
+          "status": "NIC-developer app listing description; current detailed mandate order pending"
+        },
+        {
+          "function": "District Zila Sainik Welfare Offices register ex-servicemen seeking re-employment/resettlement and sponsor eligible names against Government/PSU vacancies; index cards are also sent to Employment Exchanges as described by the app listing.",
+          "evidence_ids": [
+            "EV-SW-PLAYSTORE-2024"
+          ],
+          "status": "publicly_described departmental process; current SOP and data exchange not verified"
+        },
+        {
+          "function": "Welfare schemes include scholarships, financial assistance, rehabilitation/orientation training, gallantry awards and administration of Amalgamated Special Fund.",
+          "evidence_ids": [
+            "EV-SW-PLAYSTORE-2024",
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ],
+          "status": "programme categories reported; current scheme rules/rates need primary State orders"
+        },
+        {
+          "function": "KSB Guide Book 2025 reports 24 Zila Sainik Boards covering 55 districts and 17 Sainik Rest Houses in MP.",
+          "evidence_ids": [
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ],
+          "status": "dated 2025 directory count; current roster not verified"
+        }
+      ],
+      "administrative_network": {
+        "source_evidence_id": "EV-SW-KSB-GUIDEBOOK-2025",
+        "reported_as_of": "2025",
+        "reported_zila_sainik_boards": 24,
+        "reported_district_coverage": 55,
+        "reported_sainik_rest_houses": 17,
+        "reported_ex_servicemen_war_widows_widows_population": 71733,
+        "population_as_of": "2025-06-30",
+        "zila_sainik_boards": [
+          {
+            "name": "ZSB Betul",
+            "headquarters_district": "Betul",
+            "covered_districts": [
+              "Betul"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Bhind",
+            "headquarters_district": "Bhind",
+            "covered_districts": [
+              "Bhind"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Bhopal",
+            "headquarters_district": "Bhopal",
+            "covered_districts": [
+              "Bhopal",
+              "Sehore",
+              "Raisen",
+              "Vidisha"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Chhatarpur",
+            "headquarters_district": "Chhatarpur",
+            "covered_districts": [
+              "Chhatarpur",
+              "Panna"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Chhindwara",
+            "headquarters_district": "Chhindwara",
+            "covered_districts": [
+              "Chhindwara",
+              "Pandhurna"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Katni",
+            "headquarters_district": "Katni",
+            "covered_districts": [
+              "Damoh",
+              "Katni"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Gwalior",
+            "headquarters_district": "Gwalior",
+            "covered_districts": [
+              "Gwalior",
+              "Datia"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Khandwa",
+            "headquarters_district": "Khandwa",
+            "covered_districts": [
+              "Khandwa",
+              "Khargone",
+              "Burhanpur",
+              "Barwani"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Indore",
+            "headquarters_district": "Indore",
+            "covered_districts": [
+              "Indore",
+              "Dewas",
+              "Dhar"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Guna",
+            "headquarters_district": "Guna",
+            "covered_districts": [
+              "Guna",
+              "Shivpuri",
+              "Ashoknagar"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Narmadapuram",
+            "headquarters_district": "Narmadapuram",
+            "covered_districts": [
+              "Narmadapuram",
+              "Budhani tehsil of Sehore",
+              "Harda"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Jabalpur",
+            "headquarters_district": "Jabalpur",
+            "covered_districts": [
+              "Jabalpur",
+              "Mandla"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Mandsaur",
+            "headquarters_district": "Mandsaur",
+            "covered_districts": [
+              "Mandsaur",
+              "Neemuch"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Morena",
+            "headquarters_district": "Morena",
+            "covered_districts": [
+              "Morena",
+              "Sheopur"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Narsinghpur",
+            "headquarters_district": "Narsinghpur",
+            "covered_districts": [
+              "Narsinghpur",
+              "Bankheri tehsil of Narmadapuram"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Ratlam",
+            "headquarters_district": "Ratlam",
+            "covered_districts": [
+              "Ratlam",
+              "Jhabua",
+              "Alirajpur"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Rewa",
+            "headquarters_district": "Rewa",
+            "covered_districts": [
+              "Rewa",
+              "Mauganj"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Satna",
+            "headquarters_district": "Satna",
+            "covered_districts": [
+              "Satna",
+              "Maihar"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Sagar",
+            "headquarters_district": "Sagar",
+            "covered_districts": [
+              "Sagar",
+              "Begamganj tehsil of Raisen"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Seoni",
+            "headquarters_district": "Seoni",
+            "covered_districts": [
+              "Seoni",
+              "Balaghat"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Shahdol",
+            "headquarters_district": "Shahdol",
+            "covered_districts": [
+              "Shahdol",
+              "Umaria",
+              "Dindori",
+              "Anuppur"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Sidhi",
+            "headquarters_district": "Sidhi",
+            "covered_districts": [
+              "Sidhi",
+              "Singrauli"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Tikamgarh",
+            "headquarters_district": "Tikamgarh",
+            "covered_districts": [
+              "Tikamgarh",
+              "Niwari"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          },
+          {
+            "name": "ZSB Ujjain",
+            "headquarters_district": "Ujjain",
+            "covered_districts": [
+              "Ujjain",
+              "Shajapur",
+              "Rajgarh",
+              "Agar Malwa"
+            ],
+            "source_status": "KSB_Guide_Book_2025_appendix_AC",
+            "current_validation": "not_reconciled_to_post-2025_district_changes"
+          }
+        ],
+        "sainik_rest_house_locations": [
+          "Betul",
+          "Bhind",
+          "Bhopal",
+          "Chhindwara",
+          "Gwalior",
+          "Indore",
+          "Jabalpur",
+          "Khandwa",
+          "Morena",
+          "Narmadapuram",
+          "Narsinghpur",
+          "Ratlam",
+          "Rewa",
+          "Sagar",
+          "Satna",
+          "Sidhi",
+          "Ujjain"
+        ],
+        "scope_limit": "KSB Guide Book says reference only, not an authority; current offices, district names, jurisdictions, contacts, capacity and benefit rules must be verified against MP Government orders."
+      },
+      "existing_systems": [
+        {
+          "system_name": "mSainik / m-Sainik Kalyan App and Sainik Kalyan Portal",
+          "system_type": "government welfare information, eligibility and application service",
+          "documented_capabilities": [
+            "user profile creation",
+            "welfare scheme information",
+            "scheme eligibility checks",
+            "application submission and approval via app/portal as described by NIC",
+            "SMS application/scheme updates"
+          ],
+          "source_evidence_ids": [
+            "EV-SW-NIC-MSAINIK-2026",
+            "EV-SW-PLAYSTORE-2024"
+          ],
+          "runtime_status": "NIC article dated April 2026 documents app/portal; Google Play listing updated 27-Jun-2024. Current live runtime, service uptime, version, adoption and complete workflows not independently tested.",
+          "system_owner": "Directorate of Sainik Welfare, Madhya Pradesh (service owner as described by NIC)",
+          "technical_developer": "NIC Madhya Pradesh State Centre",
+          "system_relationship": "Existing government system; enhancement, integration and performance assessment first. Do not propose replacement or duplicate beneficiary portal.",
+          "security_and_privacy": "Potentially sensitive ex-servicemen, family, disability, financial-assistance and beneficiary data. No personal records accessed. Public Observatory must contain only non-personal evidence and aggregate data."
+        },
+        {
+          "system_name": "Employment Exchange sponsorship / ex-servicemen index-card workflow",
+          "system_type": "described inter-agency administrative data exchange",
+          "documented_capabilities": [
+            "Zila Sainik Welfare Offices prepare index cards for registered ex-servicemen",
+            "index cards sent to district Employment Exchanges for general vacancy sponsorship"
+          ],
+          "source_evidence_ids": [
+            "EV-SW-PLAYSTORE-2024"
+          ],
+          "runtime_status": "Described in NIC Bhopal app listing; present-day paper/electronic process, data exchange and receiving systems not verified.",
+          "system_owner": "Directorate/Zila Sainik Welfare Offices with Employment Exchange counterpart; exact data controller and technical operator not verified.",
+          "system_relationship": "Existing cross-agency process; map actual handoffs and lawful data flows before any integration."
+        }
+      ],
+      "processes": [
+        {
+          "process": "Ex-servicemen registration and re-employment sponsorship",
+          "stages": [
+            "Ex-serviceman registers with respective Zila Sainik Welfare Office",
+            "ZSWO records registration and prepares index card",
+            "ZSWO sponsors eligible registered names against notified Government/PSU vacancies",
+            "ZSWO also sends index card to district Employment Exchange for general vacancy consideration"
+          ],
+          "source_evidence_ids": [
+            "EV-SW-PLAYSTORE-2024"
+          ],
+          "status": "publicly_described_process_not_current_SOP_verified"
+        },
+        {
+          "process": "mSainik welfare scheme application",
+          "stages": [
+            "User creates profile",
+            "User views scheme information and eligibility",
+            "Application submitted through app/portal",
+            "Application routed for approval",
+            "Applicant receives SMS updates"
+          ],
+          "source_evidence_ids": [
+            "EV-SW-NIC-MSAINIK-2026"
+          ],
+          "status": "NIC-published high-level feature description; internal approval stages, documents, SLAs, rejection/appeal and payment path not verified"
+        },
+        {
+          "process": "Welfare grants and scholarship administration",
+          "stages": [
+            "Scheme and eligibility rules published",
+            "Application and supporting documents received",
+            "Eligibility and documentary checks by competent staff",
+            "Sanction/approval under applicable delegation",
+            "Payment/fund accounting and beneficiary communication"
+          ],
+          "source_evidence_ids": [
+            "EV-SW-PLAYSTORE-2024",
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ],
+          "status": "candidate process reconstruction from public programme descriptions; exact current workflow and controls not verified"
+        },
+        {
+          "process": "Sainik Rest House operations",
+          "stages": [
+            "Public directory lists facility and accommodation categories",
+            "Booking, allotment, payment, maintenance and occupancy processes require current owner validation"
+          ],
+          "source_evidence_ids": [
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ],
+          "status": "facility listing only; booking system/process not verified"
+        }
+      ],
+      "audit_findings": [],
+      "automation_hypotheses": [
+        {
+          "hypothesis": "mSainik exception, SLA and service-performance workbench",
+          "potential": "high",
+          "evidence_basis": "NIC describes digital profiles, eligibility, application submission/approval and SMS updates; process performance and exception handling not publicly measured.",
+          "guardrails": [
+            "Read-only aggregate and role-based views only",
+            "No duplicate beneficiary portal",
+            "Owner-approved API/export only",
+            "Human officers retain eligibility and sanction decisions"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-NIC-MSAINIK-2026"
+          ]
+        },
+        {
+          "hypothesis": "Scheme-rule and benefit-version control register",
+          "potential": "high",
+          "evidence_basis": "KSB guidebook lists multiple state benefits and expressly directs readers to original State orders for authoritative conditions.",
+          "guardrails": [
+            "Versioned citations to original orders",
+            "No AI-generated eligibility decisions",
+            "Effective dates and superseded rules visible",
+            "Competent officer approves every rule change"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ]
+        },
+        {
+          "hypothesis": "Employment/resettlement vacancy matching and sponsorship queue",
+          "potential": "medium_high",
+          "evidence_basis": "NIC app listing describes ESM registration, ZSWO vacancy sponsorship and index-card transfer to Employment Exchanges.",
+          "guardrails": [
+            "No automated ranking or exclusion",
+            "Consent and lawful basis for personal data",
+            "Officer-approved referrals",
+            "No public exposure of veteran employment records"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-PLAYSTORE-2024"
+          ]
+        },
+        {
+          "hypothesis": "Amalgamated Special Fund and welfare grant reconciliation dashboard",
+          "potential": "high",
+          "evidence_basis": "NIC listing says Directorate administers Amalgamated Special Fund; KSB guidebook enumerates financial assistance categories.",
+          "guardrails": [
+            "No payment initiation or sanction by AI",
+            "Maker-checker and treasury/IFMIS controls retained",
+            "Only approved aggregate financial data in Observatory"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-PLAYSTORE-2024",
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ]
+        },
+        {
+          "hypothesis": "District ZSB coverage, workload and service equity dashboard",
+          "potential": "high",
+          "evidence_basis": "KSB Guidebook reports 24 ZSBs covering 55 districts and 71,733 ESM/war widows/widows as of 30-Jun-2025.",
+          "guardrails": [
+            "Use district/office aggregates only",
+            "Reconcile district reorganisation and coverage",
+            "Do not infer service quality from raw volume"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ]
+        },
+        {
+          "hypothesis": "Sainik Rest House booking, occupancy and maintenance operations",
+          "potential": "medium",
+          "evidence_basis": "KSB Guide Book lists 17 Rest House locations and room/dorm/hall categories.",
+          "guardrails": [
+            "No duplicate booking portal if existing system found",
+            "Public availability only after owner-authorised feed",
+            "Facilities team confirms maintenance and safety status"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-KSB-GUIDEBOOK-2025"
+          ]
+        },
+        {
+          "hypothesis": "Employment Exchange and district office handoff reconciliation",
+          "potential": "medium_high",
+          "evidence_basis": "Public app description says ZSWOs send index cards to Employment Exchanges.",
+          "guardrails": [
+            "No unapproved bulk personal-data transfer",
+            "Formal interdepartmental agreement and data controller mapping",
+            "Read-only exception tracking with human closure"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-SW-PLAYSTORE-2024"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-SW-NIC-MSAINIK-2026",
+          "publisher": "National Informatics Centre, Madhya Pradesh",
+          "title": "mSainik / m-Sainik Kalyan: app and portal overview",
+          "url": "https://informatics.nic.in/files/websites/april-2026/msainik.php",
+          "published": "2026-04",
+          "locator": "NIC says the app and Sainik Kalyan Portal are part of Directorate of Sainik Welfare; developed by NIC MP State Centre; profiles, scheme information, eligibility, application submission/approval and SMS updates.",
+          "source_class": "official_public_source_or_official_audit_roster",
+          "confidence": "source_specific_not_overextended"
+        },
+        {
+          "evidence_id": "EV-SW-PLAYSTORE-2024",
+          "publisher": "National Informatics Centre, Bhopal (Google Play developer listing)",
+          "title": "m-Sainik Kalyan — department role and welfare programme description",
+          "url": "https://play.google.com/store/apps/details?hl=en_IN&id=in.nic.bhopal.sainikwelfare",
+          "published": "2024-06-27",
+          "locator": "App listing describes DSW role in ex-servicemen resettlement, district registration and vacancy sponsorship, index cards to Employment Exchanges, rehabilitation training, scholarships, grants and Amalgamated Special Fund.",
+          "source_class": "official_public_source_or_official_audit_roster",
+          "confidence": "source_specific_not_overextended"
+        },
+        {
+          "evidence_id": "EV-SW-KSB-GUIDEBOOK-2025",
+          "publisher": "Department of Ex-Servicemen Welfare, Ministry of Defence / Kendriya Sainik Board",
+          "title": "Guide Book 2025 — Appendix AC: Madhya Pradesh",
+          "url": "https://sainikwelfare.meghalaya.gov.in/pub/KSB_Guidebook_2025_English.pdf",
+          "published": "2025-09-19",
+          "locator": "MP appendix reports 71,733 ESM/war widows/widows as of 30-Jun-2025; 24 Zila Sainik Boards covering 55 districts; lists 17 Sainik Rest Houses and state benefit/scholarship categories. Guidebook itself says it is reference only, not authority.",
+          "source_class": "official_public_source_or_official_audit_roster",
+          "confidence": "source_specific_not_overextended"
+        },
+        {
+          "evidence_id": "EV-SW-CAG-AMG-II",
+          "publisher": "Accountant General (Audit-I), Madhya Pradesh, Gwalior",
+          "title": "Auditee Units of Audit Management Group-II",
+          "url": "https://cag.gov.in/ag1/madhya-pradesh/en/page-ag1-madhya-pradesh-page-gssa-madhya-pradesh-auditee-units-of-audit-management-group-ii",
+          "published": "2026-12-26",
+          "locator": "CAG audit-office roster lists Directorate Sainik Welfare, Bhopal as Directorate and District Sainik Welfare Officers as DDOs under HOME group; supports accounting/audit classification, not a formal administrative reporting order.",
+          "source_class": "official_public_source_or_official_audit_roster",
+          "confidence": "source_specific_not_overextended"
+        },
+        {
+          "evidence_id": "EV-SW-TENDERKART-2026",
+          "publisher": "Tenderkart (secondary public procurement index)",
+          "title": "Directorate of Sainik Welfare MP — recent GeM tender results",
+          "url": "https://tenderkart.in/authority/directorate-of-sainik-welfare-department-of-home-government-of-madhya-pradesh-bhopal/result",
+          "published": "2026-12-26",
+          "locator": "Secondary index lists five GeM AOC results, including UPS and multifunction printer; tender reference IDs and official award documents were not exposed in the accessible result, so these are unverified discovery leads only.",
+          "source_class": "secondary_procurement_index",
+          "confidence": "secondary_discovery_only"
+        },
+        {
+          "evidence_id": "EV-SW-TENDERSHARK-2026",
+          "publisher": "TenderShark (secondary public procurement index)",
+          "title": "Monthly Sedan Taxi Hiring Services for Sainik Welfare in Bhopal — GEM/2026/B/7941804",
+          "url": "https://www.tendershark.com/details/madhya-pradesh-tender/directorate-of-sainik-welfare-department-of-home-government-of-madhya-pradesh/7d8f0f49-520c-4421-937f-e9fb55d696ac",
+          "published": "2026-08-20",
+          "locator": "Secondary index reports bid GEM/2026/B/7941804 opened 20-Aug-2026 and closed 31-Aug-2026 for monthly local sedan taxi hiring; official GeM lifecycle/AOC not verified.",
+          "source_class": "secondary_procurement_index",
+          "confidence": "secondary_discovery_only"
+        }
+      ],
+      "procurement": [
+        {
+          "reference_number": "GEM/2026/B/7941804",
+          "title": "Monthly Sedan Taxi Hiring Services for Sainik Welfare in Bhopal",
+          "category": "vehicle_hiring_non_technology",
+          "publish_date": "2026-08-20",
+          "original_deadline": "2026-08-31T15:00:00+05:30",
+          "source_evidence_ids": [
+            "EV-SW-TENDERSHARK-2026"
+          ],
+          "source_quality": "secondary_index_only",
+          "official_geM_verified": false,
+          "current_status": "unknown_pending_official_geM_check",
+          "technology_relevance": "non_technology",
+          "notes": "Do not count as technology procurement. Official bid/AOC/contract not retrieved."
+        },
+        {
+          "reference_number": null,
+          "title": "ELNOVA 0.65 KVA line-interactive UPS and Brother monochrome multifunction printer AOC leads",
+          "category": "IT_equipment_secondary_discovery",
+          "source_evidence_ids": [
+            "EV-SW-TENDERKART-2026"
+          ],
+          "source_quality": "secondary_index_only",
+          "official_geM_verified": false,
+          "current_status": "unknown",
+          "technology_relevance": "possible_IT_infrastructure_lead",
+          "notes": "Tenderkart index exposes product names and AOC indication but no bid IDs/official contracts in accessible result. Do not create tender records or report verified award values until official GeM bid/contract IDs are retrieved."
+        }
+      ],
+      "gaps": [
+        "Original Directorate establishment and current GAD/Home reporting order not retrieved; CAG HOME audit grouping is not a legal reporting order",
+        "Current sanctioned organogram, staffing, ZSB authority and district coverage after 2025 reorganisation not obtained",
+        "Official Sainik Kalyan portal listed by IGOD but direct runtime access was unavailable in this research pass",
+        "mSainik current uptime, adoption, complete workflow, APIs, hosting, vendor/operator, data controller, privacy/security assessment and integration map not independently verified",
+        "Current scheme orders, eligibility conditions, rates, effective dates, appeal/rejection rules and delegation of sanction not obtained; KSB guidebook is reference only",
+        "Amalgamated Special Fund constitution, bank/treasury/IFMIS flow, audit and maker-checker controls not examined",
+        "Employment Exchange data-sharing process and present digital/paper channel not verified",
+        "Tenderkart UPS/MFP leads lack bid references and official GeM lifecycle; no technology tender award verified"
+      ],
+      "next_verification_actions": [
+        "Retrieve GAD/Home order and current sanctioned Directorate/Rajya Sainik Board organogram",
+        "Reconcile 24 ZSB/55 district 2025 guidebook roster with current MP district master; separately verify 17 Rest House sites and operating capacity",
+        "Obtain NIC/Directorate-authorised mSainik walkthrough, current module inventory, role matrix, data-flow diagram, hosting and security documentation",
+        "Obtain current State Government scheme orders and Amalgamated Special Fund rules; map sanction, payment, audit and appeal stages",
+        "Obtain non-personal aggregate application volumes, turnaround, pending age, rejection reasons and grievance data by district",
+        "Verify Employment Exchange integration/data-sharing authority and re-employment outcome reporting",
+        "Retrieve official GeM bid IDs/AOCs for UPS and printer leads; confirm taxi tender lifecycle and any other IT procurement"
       ],
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
