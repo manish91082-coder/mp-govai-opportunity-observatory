@@ -403,7 +403,7 @@
       const text = `${x.name || ""} ${x.name_hi || ""} ${(x.aliases || []).join(" ")}`.toLowerCase();
       return text.includes(q) && (state.entityType === "all" || x.entity_type === state.entityType);
     });
-    $("#entity-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.name_hi || x.name)}</td><td>${esc(x.entity_type || "department")}</td><td>${badge(x.classification_status || x.record_status || x.verification_status)}</td><td>${esc(x.last_reviewed_at || "")}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
+    $("#entity-table").innerHTML = rows.length ? rows.map(x => `<tr><td><button type="button" class="record-detail-trigger" data-detail-type="entity" data-detail-id="${esc(x.entity_id)}">${esc(x.name_hi || x.name)}</button></td><td>${esc(x.entity_type || "department")}</td><td>${badge(x.classification_status || x.record_status || x.verification_status)}</td><td>${esc(x.last_reviewed_at || "")}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
     initEnhancedTables();
   }
 
@@ -468,7 +468,7 @@
         return esc(category ? (state.lang === "hi" ? category.label_hi : category.label_en) : id);
       }).join(", ") || (state.lang === "hi" ? "श्रेणी समीक्षा लंबित" : "Classification pending");
       const deadline = x.revised_deadline || x.original_deadline || "Not published";
-      return `<tr><td><strong>${esc(x.title)}</strong><div class="muted">${esc(x.reference_number || "Reference not disclosed")}</div></td><td>${esc(issuerName)}${x.issuer_resolution_status ? `<div class="muted">${esc(x.issuer_resolution_status)}</div>` : ""}</td><td>${categories}</td><td>${esc(deadline)}</td><td>${badge(x.current_status || "unknown")}</td><td>${esc(x.last_verified_at || "Not verified")}</td><td><a href="${esc(x.official_portal_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`;
+      return `<tr><td><button type="button" class="record-detail-trigger" data-detail-type="tender" data-detail-id="${esc(x.tender_id)}">${esc(x.title)}</button><div class="muted">${esc(x.reference_number || "Reference not disclosed")}</div></td><td>${esc(issuerName)}${x.issuer_resolution_status ? `<div class="muted">${esc(x.issuer_resolution_status)}</div>` : ""}</td><td>${categories}</td><td>${esc(deadline)}</td><td>${badge(x.current_status || "unknown")}</td><td>${esc(x.last_verified_at || "Not verified")}</td><td><a href="${esc(x.official_portal_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`;
     }).join("") : `<tr><td colspan="7" class="empty">${t("noRecords")}<div class="muted">${state.lang === "hi" ? "खाली सूची का अर्थ यह नहीं कि कोई टेंडर जारी नहीं हुआ; पहले स्रोत समीक्षा और data ingestion पूरा होना चाहिए।" : "An empty list does not mean no tenders were issued; source review and data ingestion are still pending."}</div></td></tr>`;
     initEnhancedTables();
   }
@@ -647,14 +647,14 @@
       const names = relatedNames(r);
       const relationText = names.length ? names.slice(0,2).join("; ") + (names.length > 2 ? " +" + (names.length-2) + " more" : "") : (r?.related_claim_ids.length ? "Evidence claim only" : "Relationship not established");
       const detail = r ? [r.related_entity_ids.length+" entities",r.related_system_observation_ids.length+" systems",r.related_tender_ids.length+" tenders",r.related_claim_ids.length+" claims"].join(" · ") : "No crosswalk record";
-      return `<tr><td><strong>${esc(s.title || s.source_id)}</strong><div class="muted">${esc(s.source_id || "")}</div></td><td>${esc(s.publisher || s.host || "")}</td><td>${esc(String(s.source_type || "unclassified").replaceAll("_"," "))}</td><td><div>${esc(relationText)}</div><div class="muted">${esc(detail)}</div></td><td>${badge(state)}<div class="muted">${esc(s.last_verified_at || "Not recorded")}</div></td><td><a href="${esc(s.url || "#")}" target="_blank" rel="noopener">Open source ↗</a></td></tr>`;
+      return `<tr><td><button type="button" class="record-detail-trigger" data-detail-type="source" data-detail-id="${esc(s.source_id)}">${esc(s.title || s.source_id)}</button><div class="muted">${esc(s.source_id || "")}</div></td><td>${esc(s.publisher || s.host || "")}</td><td>${esc(String(s.source_type || "unclassified").replaceAll("_"," "))}</td><td><div>${esc(relationText)}</div><div class="muted">${esc(detail)}</div></td><td>${badge(state)}<div class="muted">${esc(s.last_verified_at || "Not recorded")}</div></td><td><a href="${esc(s.url || "#")}" target="_blank" rel="noopener">Open source ↗</a></td></tr>`;
     }).join("") : `<tr><td colspan="6" class="empty">No matching resources. Try a broader search.</td></tr>`;
     initEnhancedTables();
   }
 
   function renderEvidence() {
     const rows = arr("evidence_claims");
-    $("#evidence-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.claim_id)}</td><td>${esc(x.claim_text)}</td><td>${esc(x.evidence_grade || "U")}</td><td>${esc(x.retrieved_at || "")}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
+    $("#evidence-table").innerHTML = rows.length ? rows.map(x => `<tr><td><button type="button" class="record-detail-trigger" data-detail-type="claim" data-detail-id="${esc(x.claim_id)}">${esc(x.claim_id)}</button></td><td>${esc(x.claim_text)}</td><td>${esc(x.evidence_grade || "U")}</td><td>${esc(x.retrieved_at || "")}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
     initEnhancedTables();
   }
 
@@ -840,7 +840,7 @@
     const q=encodeURIComponent($("#live-entity-search")?.value||""),type=encodeURIComponent($("#live-entity-type")?.value||"all");
     body.innerHTML='<tr><td colspan="5">Loading live records…</td></tr>';
     try { const r=await fetch(API_BASE+"/api/entities?q="+q+"&type="+type+"&limit=100",{headers:{"Accept":"application/json"},cache:"no-store"}); const d=await r.json(); if(!r.ok||!d.ok)throw new Error(d.error||"Entity query failed");
-      body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{};return '<tr><td><strong>'+esc(x.name_hi||x.name)+'</strong><div class="muted">'+esc(x.entity_id)+'</div></td><td>'+esc(x.entity_type)+'</td><td>'+esc(v.legal_form||v.legal_status||"Not established")+'<div class="muted">Parent: '+esc(v.parent_entity_id||"Not resolved")+'</div></td><td>'+badge(x.verification_status)+'<div class="muted">'+esc(v.record_status||"status not supplied")+'</div></td><td>'+esc(v.last_reviewed_at||x.source_updated_at||"Not recorded")+'</td></tr>'}).join(""):'<tr><td colspan="5" class="empty">No matching database records.</td></tr>';
+      body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{};return '<tr><td><button type="button" class="record-detail-trigger" data-detail-type="entity" data-detail-id="'+esc(x.entity_id)+'" data-detail-live="true">'+esc(x.name_hi||x.name)+'</button><div class="muted">'+esc(x.entity_id)+'</div></td><td>'+esc(x.entity_type)+'</td><td>'+esc(v.legal_form||v.legal_status||"Not established")+'<div class="muted">Parent: '+esc(v.parent_entity_id||"Not resolved")+'</div></td><td>'+badge(x.verification_status)+'<div class="muted">'+esc(v.record_status||"status not supplied")+'</div></td><td>'+esc(v.last_reviewed_at||x.source_updated_at||"Not recorded")+'</td></tr>'}).join(""):'<tr><td colspan="5" class="empty">No matching database records.</td></tr>';
       initEnhancedTables();
       meta.textContent="Live Neon records · "+d.total+" matching · showing "+d.records.length+" · "+d.as_of;
     } catch(e){body.innerHTML='<tr><td colspan="5" class="empty">Live entity query unavailable: '+esc(e.message||e)+'</td></tr>';meta.textContent="Database query failed. Static snapshot remains separate.";}
@@ -850,7 +850,7 @@
     const q=encodeURIComponent($("#live-tender-search")?.value||""),status=encodeURIComponent($("#live-tender-status")?.value||"all");
     body.innerHTML='<tr><td colspan="7">Loading live records…</td></tr>';
     try {const r=await fetch(API_BASE+"/api/tenders?q="+q+"&status="+status+"&limit=100",{headers:{"Accept":"application/json"},cache:"no-store"});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.error||"Tender query failed");
-      body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{},issuer=x.issuer_name_hi||x.issuer_name||v.issuer_name_as_published||v.issuing_entity_name||"Unresolved issuer",cats=Array.isArray(v.category)?v.category.join(", "):"Classification pending",url=x.official_url||v.official_portal_url||"",source=url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">Official record</a>':"Not supplied";return '<tr><td><strong>'+esc(x.title)+'</strong><div class="muted">'+esc(x.reference_no||"Reference not disclosed")+'</div><div class="muted">'+esc(x.tender_id)+'</div></td><td>'+esc(issuer)+'<div class="muted">'+esc(v.issuer_resolution_status||"issuer status not supplied")+'</div></td><td>'+esc(cats)+'</td><td>'+esc(v.revised_deadline||v.original_deadline||"Not published")+'</td><td>'+badge(x.lifecycle_status)+'</td><td>'+esc(v.verification_status||"Not recorded")+'<div class="muted">'+esc(x.last_verified_at||"Not verified")+'</div></td><td>'+source+'</td></tr>'}).join(""):'<tr><td colspan="7" class="empty">No matching database records.</td></tr>';
+      body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{},issuer=x.issuer_name_hi||x.issuer_name||v.issuer_name_as_published||v.issuing_entity_name||"Unresolved issuer",cats=Array.isArray(v.category)?v.category.join(", "):"Classification pending",url=x.official_url||v.official_portal_url||"",source=url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">Official record</a>':"Not supplied";return '<tr><td><button type="button" class="record-detail-trigger" data-detail-type="tender" data-detail-id="'+esc(x.tender_id)+'" data-detail-live="true">'+esc(x.title)+'</button><div class="muted">'+esc(x.reference_no||"Reference not disclosed")+'</div><div class="muted">'+esc(x.tender_id)+'</div></td><td>'+esc(issuer)+'<div class="muted">'+esc(v.issuer_resolution_status||"issuer status not supplied")+'</div></td><td>'+esc(cats)+'</td><td>'+esc(v.revised_deadline||v.original_deadline||"Not published")+'</td><td>'+badge(x.lifecycle_status)+'</td><td>'+esc(v.verification_status||"Not recorded")+'<div class="muted">'+esc(x.last_verified_at||"Not verified")+'</div></td><td>'+source+'</td></tr>'}).join(""):'<tr><td colspan="7" class="empty">No matching database records.</td></tr>';
       initEnhancedTables();
       meta.textContent="Live Neon records · "+d.total+" matching · showing "+d.records.length+" · "+d.as_of;
     }catch(e){body.innerHTML='<tr><td colspan="7" class="empty">Live tender query unavailable: '+esc(e.message||e)+'</td></tr>';meta.textContent="Database query failed. Static snapshot remains separate.";}
@@ -1097,6 +1097,137 @@
     const state = table && enhancedTableState.get(table);
     if (!state) return;
     state.pageSize = Number(event.target.value) || 10; state.page = 0; applyEnhancedTable(table);
+  });
+
+
+  function detailText(value) {
+    if (value === null || value === undefined || value === "") return "Not recorded";
+    if (Array.isArray(value)) return value.length ? value.map(v => typeof v === "object" ? JSON.stringify(v) : String(v)).join(" · ") : "None recorded";
+    if (typeof value === "object") return JSON.stringify(value, null, 2);
+    return String(value);
+  }
+  function detailField(label, value) {
+    return '<div class="record-detail-field"><span>'+esc(label)+'</span><strong>'+esc(detailText(value))+'</strong></div>';
+  }
+  function detailSection(title, body) {
+    return '<section class="record-detail-section"><h3>'+esc(title)+'</h3>'+body+'</section>';
+  }
+  function detailLinks(title, records, labelFn, idFn) {
+    if (!records.length) return detailSection(title,'<p class="muted">No exact linked records found in the current research snapshot.</p>');
+    return detailSection(title,'<ul class="record-detail-links">'+records.map(x=>'<li><span>'+esc(labelFn(x))+'</span><small>'+esc(idFn(x))+'</small></li>').join('')+'</ul>');
+  }
+  function openRecordDetail(type,id,liveRecord) {
+    const entities=[...arr("departments"),...arr("entities")];
+    const claims=arr("evidence_claims"),sources=arr("sources"),tenders=arr("tenders");
+    const systems=arr("digital_system_observations"),relationships=arr("source_relationships");
+    let record=liveRecord ? (liveRecord.record || liveRecord) : null, title="Record details", subtitle=id, body="";
+    if(type==="entity") {
+      record=record || entities.find(x=>x.entity_id===id);
+      if(!record)return;
+      title=record.name_hi||record.name||id; subtitle=record.entity_id+" · "+(record.entity_type||"institution");
+      body=detailSection("Institution identity",[
+        detailField("English name",record.name),detailField("Entity type",record.entity_type),
+        detailField("Record status",record.record_status),detailField("Verification",record.verification_status),
+        detailField("Legal form",record.legal_form),detailField("Ownership",record.ownership_status),
+        detailField("Parent entity",record.parent_entity_id),detailField("Headquarters",record.headquarters),
+        detailField("Effective from / to",[record.effective_from,record.effective_to]),
+        detailField("Last reviewed",record.last_reviewed_at),detailField("Next review",record.next_review_at),
+        detailField("Scope notes",record.notes)
+      ].join(""));
+      const ids=record.evidence_ids||[];
+      const linkedClaims=claims.filter(x=>ids.includes(x.claim_id)||x.entity_id===id);
+      const sourceIds=new Set([...(record.source_ids||[]),...linkedClaims.map(x=>x.source_id).filter(Boolean)]);
+      const linkedSources=sources.filter(x=>sourceIds.has(x.source_id));
+      const linkedTenders=tenders.filter(x=>x.issuing_entity_id===id);
+      const linkedSystems=systems.filter(x=>x.entity_id===id||x.related_entity_id===id||x.department_entity_id===id);
+      body+=detailLinks("Evidence claims",linkedClaims,x=>x.claim_text,x=>x.claim_id);
+      body+=detailLinks("Source records",linkedSources,x=>x.title||x.publisher,x=>x.source_id);
+      body+=detailLinks("Existing systems",linkedSystems,x=>x.system_name||x.name||x.system_id,x=>x.system_observation_id||x.system_id);
+      body+=detailLinks("Technology tenders",linkedTenders,x=>x.title,x=>x.tender_id);
+    } else if(type==="tender") {
+      record=record||tenders.find(x=>x.tender_id===id);if(!record)return;
+      title=record.title||id;subtitle=record.tender_id+" · "+(record.reference_number||"Reference not disclosed");
+      const issuer=entities.find(x=>x.entity_id===record.issuing_entity_id);
+      body=detailSection("Procurement record",[
+        detailField("Issuer as published",record.issuer_name_as_published),detailField("Resolved issuer",issuer?.name||record.issuing_entity_id),
+        detailField("Issuer resolution",record.issuer_resolution_status),detailField("Technology categories",record.category),
+        detailField("Lifecycle status",record.current_status),detailField("Verification status",record.verification_status),
+        detailField("Classification status",record.classification_status),detailField("Publication date",record.publish_date),
+        detailField("Original / revised deadline",[record.original_deadline,record.revised_deadline]),
+        detailField("Last verified",record.last_verified_at),detailField("Estimated value",record.estimated_value),
+        detailField("Review notes",record.review?.notes)
+      ].join(""));
+      const linkedClaims=claims.filter(x=>(record.evidence_ids||[]).includes(x.claim_id));
+      const linkedSources=sources.filter(x=>x.source_id===record.source_id||(record.source_document_ids||[]).includes(x.source_id));
+      body+=detailLinks("Evidence claims",linkedClaims,x=>x.claim_text,x=>x.claim_id);
+      body+=detailLinks("Source records",linkedSources,x=>x.title||x.publisher,x=>x.source_id);
+      body+=detailLinks("Lifecycle observations",record.lifecycle_observations||[],x=>x.summary,x=>x.event_type||x.observed_at||"Observation");
+      body+=detailSection("Official procurement page",record.official_portal_url?'<p><a href="'+esc(record.official_portal_url)+'" target="_blank" rel="noopener">Open official tender record ↗</a></p>':'<p class="muted">Official URL not supplied.</p>');
+    } else if(type==="source") {
+      record=record||sources.find(x=>x.source_id===id);if(!record)return;
+      title=record.title||id;subtitle=record.source_id+" · "+(record.publisher||record.host||"Publisher not recorded");
+      const rel=relationships.find(x=>x.source_id===id)||{};
+      const linkedClaims=claims.filter(x=>(rel.related_claim_ids||[]).includes(x.claim_id)||x.source_id===id||x.source_url===record.url);
+      const linkedEntities=entities.filter(x=>(rel.related_entity_ids||[]).includes(x.entity_id));
+      const linkedSystems=systems.filter(x=>(rel.related_system_observation_ids||[]).includes(x.system_observation_id));
+      const linkedTenders=tenders.filter(x=>(rel.related_tender_ids||[]).includes(x.tender_id));
+      body=detailSection("Source profile",[
+        detailField("Publisher",record.publisher),detailField("Category",record.source_type),
+        detailField("URL",record.url),detailField("Scope",record.scope),
+        detailField("Evidence grade",record.evidence_grade),detailField("Last verified",record.last_verified_at),
+        detailField("Monitoring mode",record.monitoring_mode),detailField("Terms review",record.terms_review_status),
+        detailField("Enabled",record.enabled),detailField("Notes",record.notes),
+        detailField("Relationship status",rel.relationship_status)
+      ].join(""));
+      body+=detailLinks("Evidence claims",linkedClaims,x=>x.claim_text,x=>x.claim_id);
+      body+=detailLinks("Institutions",linkedEntities,x=>x.name_hi||x.name,x=>x.entity_id);
+      body+=detailLinks("Existing systems",linkedSystems,x=>x.system_name||x.name,x=>x.system_observation_id);
+      body+=detailLinks("Tender records",linkedTenders,x=>x.title,x=>x.tender_id);
+    } else if(type==="claim") {
+      record=record||claims.find(x=>x.claim_id===id);if(!record)return;
+      title="Evidence claim";subtitle=record.claim_id;
+      const linkedSource=sources.filter(x=>x.url===record.source_url||x.source_id===record.source_id);
+      body=detailSection("Claim and verification",[
+        detailField("Claim",record.claim_text),detailField("Publisher",record.publisher),
+        detailField("Evidence grade",record.evidence_grade),detailField("Verification status",record.verification_status),
+        detailField("Confidence",record.confidence),detailField("Published date",record.published_date),
+        detailField("Retrieved date",record.retrieved_at),detailField("Review required",record.review_required),
+        detailField("Scope limitation",record.scope_limit),detailField("Source URL",record.source_url)
+      ].join(""));
+      body+=detailLinks("Matched source records",linkedSource,x=>x.title||x.publisher,x=>x.source_id);
+      if(record.source_url)body+=detailSection("Open primary source",'<p><a href="'+esc(record.source_url)+'" target="_blank" rel="noopener">Open cited source ↗</a></p>');
+    }
+    const modal=$("#record-detail-modal");
+    $("#record-detail-title").textContent=title;
+    $("#record-detail-subtitle").textContent=subtitle;
+    $("#record-detail-content").innerHTML=body;
+    modal.hidden=false;modal.setAttribute("aria-hidden","false");
+    modal.querySelector(".record-detail-dialog").focus();
+    document.body.classList.add("record-detail-open");
+  }
+  function closeRecordDetail() {
+    const modal=$("#record-detail-modal");if(!modal)return;
+    modal.hidden=true;modal.setAttribute("aria-hidden","true");document.body.classList.remove("record-detail-open");
+  }
+  document.addEventListener("click",event=>{
+    const close=event.target.closest("[data-detail-close]");
+    if(close){closeRecordDetail();return;}
+    const trigger=event.target.closest("[data-detail-type][data-detail-id]");
+    if(!trigger)return;
+    event.preventDefault();event.stopPropagation();
+    const row=trigger.closest("tr");
+    const live=trigger.dataset.detail-live==="true";
+    let record=null;
+    if(live) {
+      const raw=row?.dataset.detailRecord;
+      try{record=raw?JSON.parse(decodeURIComponent(raw)):null;}catch(_){record=null;}
+    }
+    openRecordDetail(trigger.dataset.detailType,trigger.dataset.detailId,record);
+  });
+  document.addEventListener("keydown",event=>{
+    if(event.key==="Escape"&&!$("#record-detail-modal")?.hidden){closeRecordDetail();return;}
+    const trigger=event.target.closest?.("[data-detail-type][data-detail-id]");
+    if(trigger&&(event.key==="Enter"||event.key===" ")){event.preventDefault();trigger.click();}
   });
 
   // Global cross-workspace search: read-only navigation over the public research snapshot.

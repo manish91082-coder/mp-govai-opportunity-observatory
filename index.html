@@ -318,5 +318,15 @@
     <footer class="footer">Independent research prototype • No government endorsement • No live government integration • Data shown only after evidence review</footer>
   </main>
 </div>
+
+  <section id="record-detail-modal" class="record-detail-modal" hidden aria-hidden="true">
+    <div class="record-detail-backdrop" data-detail-close></div>
+    <article class="record-detail-dialog" role="dialog" aria-modal="true" aria-labelledby="record-detail-title" tabindex="-1">
+      <header class="record-detail-header"><div><div class="eyebrow">EVIDENCE TRACEABILITY</div><h2 id="record-detail-title">Record details</h2><p id="record-detail-subtitle" class="muted"></p></div><button type="button" class="btn" data-detail-close aria-label="Close record details">Close ✕</button></header>
+      <div id="record-detail-content" class="record-detail-content"></div>
+      <footer class="record-detail-footer"><span class="muted">Read-only research view · source and verification status are preserved</span></footer>
+    </article>
+  </section>
+
 <script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
 </body></html>
