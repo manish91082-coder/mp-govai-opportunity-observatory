@@ -3,14 +3,14 @@
   "generated_at": "2026-12-26",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "source_count": 261,
-    "linked_to_entity_system_or_tender": 55,
+    "source_count": 272,
+    "linked_to_entity_system_or_tender": 65,
     "evidence_claim_only": 123,
     "no_explicit_relationship": 12,
-    "unique_entities_linked": 62,
+    "unique_entities_linked": 63,
     "system_observations_linked": 29,
-    "tenders_linked": 13,
-    "evidence_claim_links": 225,
+    "tenders_linked": 18,
+    "evidence_claim_links": 236,
     "membership_linked_sources": 66,
     "sector_roster_linked_sources": 1
   },
@@ -136,7 +136,9 @@
         "exact_claim_source_url_match"
       ],
       "relationship_status": "evidence_linked",
-      "related_igod_membership_ids": []
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
     },
     {
       "source_id": "SRC-MP-GAZETTE-GAD-2026-12-04",
@@ -4007,6 +4009,225 @@
         "existing_entity_candidate_match"
       ],
       "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-DMLI-CAG-2026",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DMLI-CAG-2026"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-NIC-PROFILE-2024",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DMLI-DHS-OWNER-2024"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-MEDSAKSHYA-2026",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DMLI-MEDSAKSHYA-2026"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-INDIAPORTAL-2026",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DMLI-INDIAPORTAL-2026"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-HC-2026",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DMLI-HC-2026"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-MPSJA-2026",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DMLI-MPSJA-2026"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8275857",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_DMLI_8275857"
+      ],
+      "related_claim_ids": [
+        "CLM-DMLI-TENDER-GEM-2026-B-8275857"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8412048",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_DMLI_8412048"
+      ],
+      "related_claim_ids": [
+        "CLM-DMLI-TENDER-GEM-2026-B-8412048"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8412229",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_DMLI_8412229"
+      ],
+      "related_claim_ids": [
+        "CLM-DMLI-TENDER-GEM-2026-B-8412229"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8412291",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_DMLI_8412291"
+      ],
+      "related_claim_ids": [
+        "CLM-DMLI-TENDER-GEM-2026-B-8412291"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-DMLI-TENDER-GEM-2026-B-8412527",
+      "related_entity_ids": [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_DMLI_8412527"
+      ],
+      "related_claim_ids": [
+        "CLM-DMLI-TENDER-GEM-2026-B-8412527"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_system_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-003"
+      ]
     }
   ]
 }
