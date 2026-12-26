@@ -1066,7 +1066,8 @@
   });
   $("#global-search")?.addEventListener("input", renderGlobalSearch);
   $("#global-search")?.addEventListener("keydown", event => { if (event.key === "Escape") { $("#global-search-results").hidden = true; $("#global-search").blur(); } if (event.key === "Enter" && state.globalResults?.length) { event.preventDefault(); openGlobalSearchResult(0); } });
-  document.addEventListener("keydown", event => { if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") { event.preventDefault(); $("#global-search")?.focus(); $("#global-search")?.select(); } });\n  $("#live-db-refresh")?.addEventListener("click", loadLiveDatabaseStatus);
+  document.addEventListener("keydown", event => { if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") { event.preventDefault(); $("#global-search")?.focus(); $("#global-search")?.select(); } });
+  $("#live-db-refresh")?.addEventListener("click", loadLiveDatabaseStatus);
   $("#live-entity-search")?.addEventListener("input", loadLiveEntities);
   $("#live-entity-type")?.addEventListener("change", loadLiveEntities);
   $("#live-entity-refresh")?.addEventListener("click", loadLiveEntities);

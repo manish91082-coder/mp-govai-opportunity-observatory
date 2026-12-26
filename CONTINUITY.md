@@ -2625,3 +2625,8 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 ### Phase 2 correction 2 — CI #710
 - CI #710: dataset validation and all 233 Python tests passed; JavaScript syntax check found remaining literal escaped newline separators in inserted event-listener lines.
 - Those separators are corrected in the current follow-up. Phase 2 remains unaccepted until CI is green.
+
+
+### Phase 2 correction 3 — CI #711
+- CI #711: dataset validation and all 233 Python tests passed; one final literal escaped newline remained before the live DB refresh listener.
+- Corrected in this commit; acceptance remains gated on CI green.
