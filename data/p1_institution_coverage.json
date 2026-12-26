@@ -5,13 +5,13 @@
   "summary": {
     "p1_membership_count": 67,
     "with_igod_listed_official_website": 56,
-    "with_exact_entity_candidate": 3,
-    "with_exact_entity_linked_systems": 4,
-    "with_exact_entity_linked_tenders": 6,
-    "with_exact_entity_linked_workflow_hypotheses": 1,
-    "systems_linked_total": 15,
-    "tenders_linked_total": 14,
-    "workflow_hypotheses_linked_total": 4,
+    "with_exact_entity_candidate": 4,
+    "with_exact_entity_linked_systems": 5,
+    "with_exact_entity_linked_tenders": 7,
+    "with_exact_entity_linked_workflow_hypotheses": 2,
+    "systems_linked_total": 16,
+    "tenders_linked_total": 15,
+    "workflow_hypotheses_linked_total": 11,
     "legal_parentage_verified": 0,
     "by_category": {
       "Directorates / Commissionerates": 15,
@@ -122,19 +122,33 @@
       "membership_id": "IGOD-MP-DIRECTORATES-005",
       "display_name": "Directorate of Sainik Welfare, Madhya Pradesh",
       "directory_category": "Directorates / Commissionerates",
-      "candidate_entity_ids": [],
-      "matched_entity_count": 0,
+      "candidate_entity_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
+      "matched_entity_count": 1,
       "official_website_url": "https://www.sainikkalyan.mp.gov.in/",
       "official_website_source_id": "SRC-IGOD-P1-WEBSITE-005",
       "directory_evidence_source_id": "SRC-IGOD-MP-DIRECTORATES",
-      "exact_identity_match_status": "no_exact_name_match",
+      "exact_identity_match_status": "unique_exact_name_candidate_from_official_public_sources",
       "legal_parentage_verified": false,
-      "system_observation_ids": [],
-      "tender_ids": [],
-      "workflow_hypothesis_ids": [],
-      "source_relationship_record_count": 2,
-      "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "system_observation_ids": [
+        "SYSOBS-SW-MSAINIK-2026"
+      ],
+      "tender_ids": [
+        "GEM-2026-B-7941804"
+      ],
+      "workflow_hypothesis_ids": [
+        "HYP-SW-MSAINIK-SLA",
+        "HYP-SW-SCHEME-RULE-REGISTER",
+        "HYP-SW-EMPLOYMENT-MATCH",
+        "HYP-SW-FUND-RECON",
+        "HYP-SW-DISTRICT-EQUITY",
+        "HYP-SW-REST-HOUSE",
+        "HYP-SW-EMPLOYMENT-HANDOFF"
+      ],
+      "source_relationship_record_count": 7,
+      "technology_coverage_status": "existing mSainik platform documented; secondary UPS/MFP procurement leads lack official bid IDs; no verified IT tender award",
+      "next_action": "verify legal reporting order and current district/ZSB roster; obtain authorised mSainik workflow and system evidence; resolve GeM UPS/MFP reference IDs"
     },
     {
       "membership_id": "IGOD-MP-DIRECTORATES-006",
