@@ -2657,5 +2657,42 @@
     "last_reviewed_at": "2026-12-25",
     "next_review_at": "2027-01-25",
     "notes": "IGOD Others-category entity candidate; legal form, operator and corporate host unresolved. Discovery candidate only. No employee personal data or confidential operational data stored."
+  },
+  {
+    "entity_id": "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+    "name": "Directorate of Medico Legal Institute, Bhopal",
+    "name_hi": "मेडिको लीगल संस्थान संचालनालय, भोपाल",
+    "aliases": [
+      "State Medico Legal Institute, Bhopal"
+    ],
+    "entity_type": "directorate_candidate",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "Government of Madhya Pradesh institution; original establishment instrument not retrieved",
+    "headquarters": "Bhopal; current address and Gandhi Medical College relationship not verified as parentage",
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "partially_verified_from_official_public_sources",
+    "record_status": "canonical_candidate",
+    "classification_status": "IGOD exact-name listing and CAG Home Department directorate listing; formal reporting order pending",
+    "evidence_ids": [
+      "CLM-DMLI-CAG-2026",
+      "CLM-DMLI-DHS-OWNER-2024",
+      "CLM-DMLI-MEDSAKSHYA-2026",
+      "CLM-DMLI-INDIAPORTAL-2026",
+      "CLM-DMLI-HC-2026",
+      "CLM-DMLI-MPSJA-2026"
+    ],
+    "source_ids": [
+      "SRC-DMLI-CAG-2026",
+      "SRC-DMLI-NIC-PROFILE-2024",
+      "SRC-DMLI-MEDSAKSHYA-2026",
+      "SRC-DMLI-INDIAPORTAL-2026",
+      "SRC-DMLI-HC-2026",
+      "SRC-DMLI-MPSJA-2026"
+    ],
+    "last_reviewed_at": "2026-12-26",
+    "next_review_at": "2027-01-26",
+    "notes": "CAG AMG-IV lists Director among Home Department directorates; National Portal reports 1977 creation. Not a signed reporting order. parent_entity_id intentionally null. NIC identifies MedLEaPR/MedSakshya as Directorate of Health Services implementation, not DMLI ownership."
   }
 ]
