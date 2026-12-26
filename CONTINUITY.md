@@ -2756,3 +2756,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Added four regression tests covering supported sort modes, API parameter wiring, labelled UI control and injection-safe allowlisting.
 - This improves tender discovery UX but does not establish document ingestion, complete tender coverage, or browser end-to-end acceptance.
 - Before accepting, validate all sort modes against production API and run CI/deployment checks.
+
+### Phase 2 execution checkpoint 12 — tender result pagination (26 December 2026)
+- Added 25-record page navigation to the live Tender Explorer using the existing bounded server API limit/offset contract.
+- Added Previous/Next controls and accessible page status; Next disables at the end, Previous disables at offset zero.
+- Search, lifecycle filter and sort changes reset pagination to the first page to avoid empty/stale offsets after query changes.
+- Added five regression tests for API parameters, page controls, event wiring, filter/sort reset and bounded API limit/offset.
+- This is a UI pagination increment. It does not prove full browser interaction acceptance; no browser click automation was available in this execution.
+- CI and production smoke are pending.

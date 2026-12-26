@@ -640,3 +640,9 @@ If no measurable contribution exists, do not add the work.
 - Ordering expressions come from a fixed allowlist, not arbitrary user input.
 - Added four regression tests. Production sort-mode smoke, CI and deployment verification are pending.
 - Browser end-to-end acceptance and tender document ingestion/viewer remain open.
+
+### Phase 2 execution checkpoint 12 — tender result pagination (26 December 2026)
+- Added 25-row server-backed pagination with Previous/Next and accessible page indicator.
+- Search, status filter and sort reset the offset to page one; navigation uses existing API limit/offset bounds.
+- Added five regression tests for API parameters, controls, handlers, reset behaviour and server bounds.
+- Browser end-to-end acceptance remains open. CI and deployment verification pending.
