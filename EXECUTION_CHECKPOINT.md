@@ -1295,3 +1295,11 @@ Do not describe the assistant as fully live until a private provider key is supp
 - State Lottery title is not treated as proof of an active lottery or current legal status. Current repeal/operative state law, rules, notifications, schemes and competent authority remain unverified.
 - No institution-specific digital system or technology tender was verified in this pass. Added three official sources, four evidence claims, four source/entity/IGOD relationships, two unvalidated workflow hypotheses, and six regression tests. Source monitors remain disabled; no government contact or system access attempted.
 - Next: resolve DSSF/DIF role and legal parentage from current GAD/Finance records; validate district MPKBY/DSSO process and whether a digital system exists; verify lottery law and current activity; continue with IGOD-MP-DIRECTORATES-007 Directorate of Technical Education.
+
+
+### Validation addendum — Execution 24 accepted (26 December 2026)
+- GitHub Actions run `51978148981` completed SUCCESS on code/data commit `ce25391e72169a94a12f638e0777a92131964ee9`.
+- Dataset validation passed with 281 registered sources; deterministic evidence-quality audit matched; 336 structure tests passed; JavaScript syntax checks passed.
+- Evidence snapshot: 248 claims, 276 source-relationship records, 19 tender records, 0 broken relationship references, 5 sources retained without explicit relationship, 3 duplicate exact-URL groups retained without auto-merge, and 0 automated source monitors enabled.
+- P1 now has 8 profiles. DSSF has one unique entity candidate, four linked evidence-source relationships, one documented 2022 ASLAAS-5 process, two unvalidated workflow hypotheses, no institution-specific digital system or verified technology tender, and no verified legal parentage. DSSF/DIF equivalence remains unresolved.
+- Latest validated code/data commit: `ce25391e72169a94a12f638e0777a92131964ee9`.
