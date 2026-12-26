@@ -2856,3 +2856,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Dashboard generic P1 profile renderer expanded to display process surfaces and technology procurement history, alongside systems, audit findings, hypotheses and source references.
 - Added regression tests for MPPCB identity/evidence, CAG-backed XGN findings, historical pre-RFP non-promotion, and process/procurement rendering.
 - CI and exact-commit production verification pending.
+
+#### Checkpoint 17 acceptance — CI and production (26 December 2026)
+- GitHub Actions #751 SUCCESS on commit `a51d8ef1164d7812748e655c734060f305561016`.
+- Vercel production deployment `dpl_DhYjaPDqaVjk8SN4vWsR9Mi6FNoy` READY for the exact same commit.
+- Production URL for this deployment: `https://mp-govai-opportunity-observatory-eviaekjae-manish91082-1603.vercel.app`.
+- Production smoke tests returned HTTP 200 for homepage, app.js, data.js and `data/p1_primary_evidence_profiles.json`. The dataset exposes 2 profiles; MPPCB profile P1-MPPCB-001 includes 8 evidence references, 4 system groups, 3 process surfaces, 3 audit findings and historical procurement status. Deployed renderer includes process and procurement sections.
+- Smoke acceptance covers assets/data and renderer presence, not a human visual/browser interaction test, runtime verification of MPPCB systems, or Government owner validation.
+- Next execution: verify MPPCB current field office roster and subsequent system-integrator procurement/award history; then create the next evidence-backed P1 profile (prefer an institution with accessible CAG/official primary evidence). Keep all 67 P1 memberships as a queue, not claim completed coverage.

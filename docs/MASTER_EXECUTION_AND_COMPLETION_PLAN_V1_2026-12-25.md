@@ -724,3 +724,10 @@ If no measurable contribution exists, do not add the work.
 - CAG historical sample findings include 202/510 water-quality tests (60.39% shortfall) across 34 test-checked ULBs during 2017-18 to 2021-22, hardcopy inspection reports not in XGN in sampled cases, and selected consent-status discrepancies. No statewide/current generalisation.
 - Four AI hypotheses remain owner-unvalidated. Historical pre-RFP system integrator consultation is treated only as procurement history, not a live tender.
 - Dashboard now renders documented processes and procurement history within each profile. Regression tests added. CI/deployment acceptance pending.
+
+#### Checkpoint 17 acceptance — CI and production
+- GitHub Actions #751 SUCCESS on exact commit `a51d8ef1164d7812748e655c734060f305561016`.
+- Vercel production deployment `dpl_DhYjaPDqaVjk8SN4vWsR9Mi6FNoy` READY for the same SHA.
+- Production smoke tests: homepage, app.js, data.js and P1 profile JSON returned HTTP 200; two profiles are served, including MPPCB with 8 evidence references, 4 system groups, 3 processes, 3 audit findings and historical procurement record. Process and procurement renderer present.
+- Acceptance is static asset/data smoke only, not human visual/browser acceptance or Government owner validation.
+- Next: resolve MPPCB current field office roster and subsequent procurement history; proceed to next evidence-backed P1 profile.
