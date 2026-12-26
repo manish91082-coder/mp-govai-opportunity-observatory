@@ -3,14 +3,14 @@
   "generated_at": "2026-12-26",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "source_count": 272,
-    "linked_to_entity_system_or_tender": 65,
+    "source_count": 278,
+    "linked_to_entity_system_or_tender": 71,
     "evidence_claim_only": 123,
     "no_explicit_relationship": 12,
-    "unique_entities_linked": 63,
-    "system_observations_linked": 29,
-    "tenders_linked": 18,
-    "evidence_claim_links": 236,
+    "unique_entities_linked": 64,
+    "system_observations_linked": 30,
+    "tenders_linked": 19,
+    "evidence_claim_links": 243,
     "membership_linked_sources": 66,
     "sector_roster_linked_sources": 1
   },
@@ -137,7 +137,8 @@
       ],
       "relationship_status": "evidence_linked",
       "related_igod_membership_ids": [
-        "IGOD-MP-DIRECTORATES-003"
+        "IGOD-MP-DIRECTORATES-003",
+        "IGOD-MP-DIRECTORATES-005"
       ]
     },
     {
@@ -4227,6 +4228,125 @@
       "relationship_status": "linked",
       "related_igod_membership_ids": [
         "IGOD-MP-DIRECTORATES-003"
+      ]
+    },
+    {
+      "source_id": "SRC-SW-NIC-MSAINIK-2026",
+      "related_entity_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
+      "related_system_observation_ids": [
+        "SYSOBS-SW-MSAINIK-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SW-NIC-MSAINIK-2026"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-005"
+      ]
+    },
+    {
+      "source_id": "SRC-SW-PLAYSTORE-2024",
+      "related_entity_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SW-PLAYSTORE-2024"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-005"
+      ]
+    },
+    {
+      "source_id": "SRC-SW-KSB-GUIDEBOOK-2025",
+      "related_entity_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SW-KSB-2025-ORG",
+        "CLM-SW-KSB-2025-BENEFITS"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-005"
+      ]
+    },
+    {
+      "source_id": "SRC-SW-CAG-AMG-II",
+      "related_entity_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SW-CAG-HOME-DSW"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-005"
+      ]
+    },
+    {
+      "source_id": "SRC-SW-TENDERKART-2026",
+      "related_entity_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-SW-TENDER-IT-LEADS-2026"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-005"
+      ]
+    },
+    {
+      "source_id": "SRC-SW-TENDERSHARK-2026",
+      "related_entity_ids": [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "GEM-2026-B-7941804"
+      ],
+      "related_claim_ids": [
+        "CLM-SW-TAXI-GEM-7941804"
+      ],
+      "link_basis": [
+        "manual_public_source_review",
+        "explicit_institution_name_or_owner_statement"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-005"
       ]
     }
   ]
