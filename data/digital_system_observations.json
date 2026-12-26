@@ -1192,5 +1192,34 @@
     "evidence_grade": "V1",
     "last_reviewed_at": "2026-12-25",
     "next_verification": "Obtain owner-authorised application inventory, app purpose, role owner, technical owner, data controller, system-of-record designation, vendor/contract, hosting, SSO/MFA, integrations and SLA."
+  },
+  {
+    "system_observation_id": "SYSOBS-SW-MSAINIK-2026",
+    "system_name": "mSainik / m-Sainik Kalyan App and Sainik Kalyan Portal",
+    "owner_entity_candidate_id": "MP-HOD-HOME-SAINIK-WELFARE",
+    "owner_named_as_published": "Directorate of Sainik Welfare, Madhya Pradesh",
+    "technical_developer": "NIC Madhya Pradesh State Centre",
+    "system_category": "state_welfare_scheme_application_and_information_platform",
+    "public_portal_url": "https://www.sainikkalyan.mp.gov.in/",
+    "official_description_url": "https://informatics.nic.in/files/websites/april-2026/msainik.php",
+    "source_claim_id": "CLM-SW-NIC-MSAINIK-2026",
+    "publicly_described_capabilities": [
+      "user profile creation",
+      "welfare scheme information",
+      "scheme eligibility checks",
+      "application submission and approval",
+      "SMS notifications"
+    ],
+    "observed_scope": "NIC April 2026 public description and Google Play developer listing only; no authenticated user or beneficiary records accessed.",
+    "public_description_last_updated": "2026-04",
+    "operational_status": "official_NIC_description_observed; runtime_and_current_production_status_not_independently_tested",
+    "employee_workflow_usage": "not_verified",
+    "department_integrations": "not_verified; Employment Exchange index-card handoff separately described in app listing",
+    "live_data_refresh": "not verified",
+    "vendor_and_contract": "NIC MP State Centre named as developer; current hosting, operator, contract and SLA not verified",
+    "security_and_access_controls": "No penetration testing or login attempted. Potentially sensitive veteran/family/disability/financial data; public Observatory must not ingest personal records.",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-26",
+    "next_verification": "Obtain authorised system owner walkthrough, architecture/data flow, role matrix, APIs, hosting, security audit, privacy notice and aggregate service metrics."
   }
 ]
