@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-26T06:10:00Z",
+  "method": "Deterministic exact-ID and exact-URL audit of the checked-in public research snapshot. No fuzzy matching or inferred relationships.",
+  "summary": {
+    "source_records": 251,
+    "evidence_claims": 216,
+    "source_relationship_records": 246,
+    "claims_exact_source_url_match": 216,
+    "claims_exact_source_url_unmatched": 0,
+    "claims_marked_review_required": 216,
+    "sources_without_relationship": 5,
+    "duplicate_exact_source_url_groups": 3,
+    "broken_relationship_references": 0,
+    "tender_records": 12,
+    "tender_records_not_verified": 12,
+    "opportunity_hypotheses": 18,
+    "confirmed_workflow_gaps": 0,
+    "enabled_sources": 0
+  },
+  "evidence_grade_counts": {
+    "S": 44,
+    "S_third_party_index_metadata_only": 1,
+    "S_third_party_index_metadata_only_attachment_not_read": 1,
+    "S_third_party_page_body_reproduction_original_attachment_not_read": 1,
+    "V1": 167,
+    "V2": 2
+  },
+  "relationship_status_counts": {
+    "evidence_linked": 125,
+    "linked": 45,
+    "membership_linked": 63,
+    "sector_roster_linked": 1,
+    "unlinked": 12
+  },
+  "broken_relationship_references": {
+    "source_ids": [],
+    "claim_ids": [],
+    "entity_ids": [],
+    "system_ids": [],
+    "tender_ids": []
+  },
+  "sources_without_relationship": [
+    {
+      "source_id": "SRC-MP-CLRM-OFFICE-ORDER-299-2025",
+      "title": "Office Order No. 299 dated 08 September 2025: Land Resource Management correspondence and seal nomenclature",
+      "url": "https://mppatwari.com/wp-content/uploads/2025/09/%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%A4-%E0%A4%AD%E0%A5%82-%E0%A4%B8%E0%A4ंसाधन160.pdf#page=1",
+      "source_type": "reproduced_office_order_scan",
+      "enabled": false,
+      "terms_review_status": "pending_manual_review"
+    },
+    {
+      "source_id": "SRC-MP-VIDHANSABHA-RULES-17TH-2023",
+      "title": "Madhya Pradesh Vidhan Sabha Rules of Procedure and Conduct of Business, 17th revised edition (February 2023)",
+      "url": "https://mpvidhansabha.nic.in/876-V%20S%20Karya%20Sanchalan-2023%20%28E%29.pdf",
+      "source_type": "official_legislative_rules",
+      "enabled": false,
+      "terms_review_status": "pending_manual_review"
+    },
+    {
+      "source_id": "SRC-NIC-MP-STATE-PROFILE-EMANDI-HR-2026",
+      "title": "NIC Madhya Pradesh State Profile, September 2026: eMANDI/eANUGYA, HR and Payroll coverage",
+      "url": "https://cdnbbs.s3waas.gov.in/s3df4fe8a8bcd5c95cdb640aa9793bb32b/uploads/2026/10/2026101376.pdf#page=32",
+      "source_type": "official_state_profile",
+      "enabled": false,
+      "terms_review_status": "pending_manual_review"
+    },
+    {
+      "source_id": "SRC-CPCT-MPSEDC-MAPIT-TRANSFER-ORDER-2021",
+      "title": "CPCT portal clarification reproducing Science and Technology Department order dated 08 February 2021 on MAP_IT transfer to MPSEDC",
+      "url": "https://www.cpct.mp.gov.in/per/g01/pub/1172/ASM/WebPortal/1/Hindi/PDF/MPSEDC_Name_Change_7_Years_Score_Cards_Validity_English.pdf#page=2",
+      "source_type": "official_portal_reproduced_order",
+      "enabled": false,
+      "terms_review_status": "pending_manual_review"
+    },
+    {
+      "source_id": "SRC-MPTENDERS-MPPTCL-SAP-S4-2026",
+      "title": "MPPTCL SAP S/4 migration tender sequence: original tender, retender and snap-bid status",
+      "url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SfiiaqS5hZkIshh99JzstwQ%3D%3D",
+      "source_type": "official_eprocurement_status_page",
+      "enabled": false,
+      "terms_review_status": "pending_manual_review"
+    }
+  ],
+  "duplicate_exact_source_url_groups": [
+    {
+      "url": "https://egazette.servantsofknowledge.in/details/in.gazette.madhya.2026-12-04.372.Extraordinary/",
+      "source_ids": [
+        "SRC-MP-GAZETTE-GAD-2026-12-04",
+        "SRC-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372"
+      ],
+      "titles": [
+        "Madhya Pradesh Gazette No.372 dated 04 Dec 2026",
+        "GAD allocation rules under Gazette No.372"
+      ]
+    },
+    {
+      "url": "https://srsgovt.com/pdf",
+      "source_ids": [
+        "SRC-SRSGOVT-MP-GAD-CCA-INDEX-2026-03-16",
+        "SRC-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-2023-07-14"
+      ],
+      "titles": [
+        "GAD circular 16 March 2026 index",
+        "DE Rule 10 online show-cause notice 14 July 2023"
+      ]
+    },
+    {
+      "url": "https://www.nbaindia.nic.in/index.php/node/422?language_content_entity=en",
+      "source_ids": [
+        "SRC-NBA-MP-SBB-PROFILE-PAGE",
+        "SRC-MPFOREST-MPSBB-PROFILE"
+      ],
+      "titles": [
+        "National Biodiversity Authority Madhya Pradesh State Biodiversity Board profile",
+        "Madhya Pradesh State Biodiversity Board profile"
+      ]
+    }
+  ],
+  "interpretation": [
+    "All evidence claims have an exact source_url match in the registered source inventory. Claim records do not currently carry source_id; exact URL is the matching key for this audit.",
+    "All evidence claims marked review_required=true remain in a review queue; this flag does not mean that claims are false or unusable.",
+    "Source records without a source_relationship record remain in the source inventory and are not silently discarded.",
+    "Duplicate exact URLs may represent distinct records pointing to a shared landing page or an ingestion duplicate; do not merge automatically.",
+    "Relationship foreign-key references checked against source, claim, institution, system and tender IDs are reported separately; no fuzzy matching is used.",
+    "Departments and entities datasets share entity IDs by representation overlap. Consumers should deduplicate by entity_id when combining these arrays; this is not an intra-file duplicate.",
+    "Tender verification and workflow-gap confirmation are independent acceptance gates. Candidate records are not promoted by this audit."
+  ]
+}

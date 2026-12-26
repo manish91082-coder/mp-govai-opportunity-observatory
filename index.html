@@ -260,6 +260,21 @@
         </article>
       </section>
       <section id="view-evidence" class="view"><div class="section-head"><div><div class="eyebrow">SOURCE TRACEABILITY</div><h3>Evidence centre</h3><p>Every material claim must map to an attributable source and review date. Source records are cross-linked to entities, existing systems, tenders and evidence claims where exact references exist.</p></div></div><article class="panel" style="margin:16px 0">
+  <div class="section-head"><div><h3>Evidence quality & relationship audit</h3><p>Exact-ID और exact-URL checks पर आधारित deterministic audit. यह source authenticity या legal correctness को स्वतः certify नहीं करता।</p></div><span class="badge badge-pending">Research quality · snapshot</span></div>
+  <div id="evidence-quality-metrics" class="metrics"></div>
+  <div class="grid-two" style="margin-top:14px">
+    <div><h4>Evidence grade distribution</h4><div id="evidence-quality-grades"></div></div>
+    <div><h4>Relationship status distribution</h4><div id="evidence-quality-relationship-status"></div></div>
+  </div>
+  <h4 style="margin-top:18px">Source records without a relationship record</h4>
+  <p class="panel-sub">These sources remain in the source inventory. Missing relationship records are not proof that the source is irrelevant.</p>
+  <div class="table-panel table-wrap"><table id="quality-unlinked-sources-table"><thead><tr><th>Source</th><th>Category</th><th>Terms review</th></tr></thead><tbody></tbody></table></div>
+  <h4 style="margin-top:18px">Duplicate exact URL groups</h4>
+  <p class="panel-sub">Shared URLs are flagged for human review. No records are automatically merged.</p>
+  <div class="table-panel table-wrap"><table id="quality-duplicate-url-table"><thead><tr><th>Shared URL</th><th>Source records</th></tr></thead><tbody></tbody></table></div>
+  <details style="margin-top:14px"><summary><strong>Audit interpretation and method</strong></summary><p id="evidence-quality-method" class="muted"></p><ul id="evidence-quality-interpretation" class="muted"></ul></details>
+</article>
+<article class="panel" style="margin:16px 0">
   <div class="section-head"><div><h3>Online resource directory · canonical source inventory</h3><p>पहले से संकलित public online resources. प्रत्येक resource का publisher, URL, category, review date और access state अलग रखा गया है।</p></div><span class="badge badge-pending">Evidence inventory · not live monitoring</span></div>
   <div id="source-registry-summary" class="metrics"></div>
   <div class="grid-two" style="margin:14px 0"><div><h4>Top resource categories</h4><div id="source-category-summary"></div></div><div><h4>Find a resource</h4><label for="source-search">Title, publisher, URL, host, scope or ID</label><input id="source-search" class="input" style="width:100%;margin:6px 0 12px" placeholder="Search online resources..."><label for="source-type-search">Filter source category</label><input id="source-type-search" class="input" style="width:100%;margin:6px 0" placeholder="e.g. official_directory, tender, gazette"><label for="source-related-search">Filter linked department, institution, system or tender</label><input id="source-related-search" class="input" style="width:100%;margin:6px 0" placeholder="e.g. MSME, eOffice, MPPTCL"></div></div>

@@ -652,7 +652,35 @@
     initEnhancedTables();
   }
 
+
+  function renderEvidenceQuality() {
+    const audit=data().evidence_quality_audit||{};
+    const s=audit.summary||{};
+    const metrics=[
+      metric("Evidence claims",s.evidence_claims??"—","All claims remain reviewable records"),
+      metric("Exact source URL matches",String(s.claims_exact_source_url_match??"—")+"/"+String(s.evidence_claims??"—"),"Exact URL equality only"),
+      metric("Broken relationship references",s.broken_relationship_references??"—","Across source, claim, entity, system and tender IDs"),
+      metric("Sources without relationship",s.sources_without_relationship??"—","Source records retained for reconciliation"),
+      metric("Duplicate exact URL groups",s.duplicate_exact_source_url_groups??"—","Review before any merge"),
+      metric("Claims marked review-required",s.claims_marked_review_required??"—","Queue flag, not a falsity verdict"),
+      metric("Unverified tenders",String(s.tender_records_not_verified??"—")+"/"+String(s.tender_records??"—"),"No lifecycle promotion"),
+      metric("Confirmed workflow gaps",s.confirmed_workflow_gaps??"—","Hypotheses remain hypotheses")
+    ];
+    $("#evidence-quality-metrics").innerHTML=metrics.join("");
+    const grades=Object.entries(audit.evidence_grade_counts||{}).sort((a,b)=>b[1]-a[1]);
+    $("#evidence-quality-grades").innerHTML=grades.map(([k,v])=>'<div class="health-line"><span>'+esc(k)+'</span><strong>'+esc(v)+'</strong></div>').join("")||'<p class="muted">No grade distribution available.</p>';
+    const statuses=Object.entries(audit.relationship_status_counts||{}).sort((a,b)=>b[1]-a[1]);
+    $("#evidence-quality-relationship-status").innerHTML=statuses.map(([k,v])=>'<div class="health-line"><span>'+esc(k.replaceAll("_"," "))+'</span><strong>'+esc(v)+'</strong></div>').join("")||'<p class="muted">No relationship status distribution available.</p>';
+    const unlinked=audit.sources_without_relationship||[];
+    $("#quality-unlinked-sources-table").innerHTML=unlinked.length?unlinked.map(x=>'<tr><td><button type="button" class="record-detail-trigger" data-detail-type="source" data-detail-id="'+esc(x.source_id)+'">'+esc(x.title||x.source_id)+'</button><div class="muted">'+esc(x.source_id)+'</div></td><td>'+esc(x.source_type||"Not recorded")+'</td><td>'+esc(x.terms_review_status||"Not recorded")+'</td></tr>').join(""):'<tr><td colspan="3" class="empty">No unlinked source records in this snapshot.</td></tr>';
+    const duplicates=audit.duplicate_exact_source_url_groups||[];
+    $("#quality-duplicate-url-table").innerHTML=duplicates.length?duplicates.map(x=>'<tr><td><a href="'+esc(x.url)+'" target="_blank" rel="noopener">Open shared URL ↗</a><div class="muted">'+esc(x.url)+'</div></td><td>'+x.source_ids.map((id,i)=>'<div><button type="button" class="record-detail-trigger" data-detail-type="source" data-detail-id="'+esc(id)+'">'+esc(x.titles?.[i]||id)+'</button><div class="muted">'+esc(id)+'</div></div>').join("")+'</td></tr>').join(""):'<tr><td colspan="2" class="empty">No duplicate exact URLs.</td></tr>';
+    $("#evidence-quality-method").textContent=audit.method||"Deterministic audit method not recorded.";
+    $("#evidence-quality-interpretation").innerHTML=(audit.interpretation||[]).map(x=>'<li>'+esc(x)+'</li>').join("");
+  }
+
   function renderEvidence() {
+    renderEvidenceQuality();
     const rows = arr("evidence_claims");
     $("#evidence-table").innerHTML = rows.length ? rows.map(x => `<tr><td><button type="button" class="record-detail-trigger" data-detail-type="claim" data-detail-id="${esc(x.claim_id)}">${esc(x.claim_id)}</button></td><td>${esc(x.claim_text)}</td><td>${esc(x.evidence_grade || "U")}</td><td>${esc(x.retrieved_at || "")}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
     initEnhancedTables();
