@@ -2709,3 +2709,14 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Inspected the already-open browser tab: it was opened on 25 Dec and still displayed the older static 75-dataset snapshot. This is a stale existing tab, not evidence that the current alias serves that older build. The available browser connection here is read-only and cannot click/reload.
 - Vercel runtime log query for the recent production window returned no error/fatal records. This is not a full runtime observability certification.
 - Phase 2 remains IN PROGRESS. Next gate: real browser navigation/search/filter/sort/detail/language/keyboard/responsive tests against a fresh page; do not infer completion from HTTP 200 or static asset inspection.
+
+### Phase 2 execution checkpoint 8 — live API query, filtering and pagination contract smoke (26 December 2026)
+- Exercised production read APIs with non-default query parameters against the canonical public deployment.
+- Entity text search: /api/entities?q=finance&limit=5 returned HTTP 200, total=6, 5 records.
+- Entity type filter: /api/entities?type=department&limit=5 returned HTTP 200, total=55, 5 records; offset=5 returned the next 5 records.
+- Tender text search: /api/tenders?q=SAP&limit=5 returned HTTP 200, total=3, 3 records.
+- Tender lifecycle filter: /api/tenders?status=unknown&limit=5 returned HTTP 200, total=10, 5 records; offset=5 returned the next 5 records.
+- This validates server-side search/filter/count/limit/offset response behaviour for sampled requests. It does not validate browser controls, all query edge cases, sorting options (API currently applies fixed ordering), complete dataset correctness or all-record pagination UI.
+- Confirmed a product gap from source inspection: tender rows still include an external official-portal hyperlink. This conflicts with the one-stop in-platform experience requested by the product owner. Full tender document ingestion/archiving and in-platform document viewer are not yet implemented; source provenance must remain visible but should not force routine navigation outside the Observatory.
+- Browser interaction remains unverified because the available connected browser capability is read-only. Do not claim end-to-end UI acceptance.
+- Phase 2 remains IN PROGRESS. Next bounded UI correction: remove routine outbound tender-row navigation in favour of an in-platform tender detail/evidence view, while retaining source URL metadata in the record and making missing archived documents explicit. Then perform real browser acceptance when an interactive browser runner is available.

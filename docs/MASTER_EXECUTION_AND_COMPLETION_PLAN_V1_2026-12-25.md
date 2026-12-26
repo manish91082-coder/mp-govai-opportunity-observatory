@@ -600,3 +600,10 @@ If no measurable contribution exists, do not add the work.
 - Existing open browser tab was last opened 25 Dec and contains an older 75-dataset static snapshot; it is stale-tab evidence only. The available browser connector is read-only, so live click/reload/accessibility tests are not claimed.
 - Recent Vercel runtime query returned no error/fatal entries; this is a bounded log check only.
 - Phase 2 remains IN PROGRESS pending fresh-browser interaction/accessibility/responsive acceptance.
+
+### Phase 2 execution checkpoint 8 — production API query/filter/pagination smoke (26 December 2026)
+- Sampled production API query behaviour: entity search (finance) total 6; entity type filter (department) total 55; tender search (SAP) total 3; tender lifecycle filter (unknown) total 10. All returned HTTP 200 with expected record arrays and counts.
+- Entity and tender offset=5 requests returned the next five records, confirming sampled server-side pagination contract.
+- This is API-level smoke only. It does not certify browser controls, configurable sort, complete result traversal, responsive/accessibility behaviour or data completeness.
+- Source inspection found tender table rows still expose external official-portal links. This is a known product mismatch with the one-stop in-platform experience. A future correction must preserve provenance but avoid routine navigation away; actual tender documents are not yet comprehensively archived/viewable in-platform.
+- Phase 2 remains IN PROGRESS. Next: internal tender detail/evidence presentation, explicit archived-document availability state, then fresh-browser interaction acceptance.
