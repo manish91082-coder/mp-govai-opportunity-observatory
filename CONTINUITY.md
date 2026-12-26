@@ -2657,3 +2657,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Sortable and paginated primary data/evidence tables (10/25/50 rows); source table no longer caps display at 50; live institution/tender table render hooks reapply pagination after API data updates.
 - Current snapshot row-count reconciliation remains: sources 251/251, institutions 86, relationships 16, evidence claims 216, systems 31, tenders 12, opportunity hypotheses 5, processes 15. Row-count/key reconciliation only, not full field-by-field comparison.
 - Phase 2 is still IN PROGRESS pending actual browser interaction/accessibility testing, record details, contextual help and full regression.
+
+
+### Phase 2 execution checkpoint 3 — 26 December 2026
+- Added read-only record detail panels for institution/entity, tender, source and evidence claim records.
+- Primary institution, tender, source and evidence tables have accessible detail triggers; live Neon entity/tender tables also support detail panels using API record payloads.
+- Details expose identity, record/verification status, source and review dates, scope limitations and exact linked claims/sources/systems/tenders when explicit IDs or exact URLs support the relationship. No fuzzy matching or inferred links.
+- Responsive dialog with close button, backdrop and Escape handling; keyboard activation supported.
+- CI #721 SUCCESS; 233 tests passed; JavaScript syntax passed.
+- Production deployment READY for `d2a231adf1cbde02ca4382d527e14f7d5eec215f`. Homepage, deployed JS, health, entities and tenders APIs returned HTTP 200. Neon connected.
+- Phase 2 remains IN PROGRESS pending live browser interaction/accessibility checks, broader record coverage and regression.

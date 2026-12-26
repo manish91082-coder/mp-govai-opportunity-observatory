@@ -553,3 +553,14 @@ If no measurable contribution exists, do not add the work.
 - Source directory exposes all filtered source records through pagination instead of silently capping the rendered set at 50.
 - Exact source-count discrepancy from the earlier checkpoint is resolved: current GitHub source snapshot and Neon sources both contain 251 unique IDs. Other key row counts align as documented in Execution checkpoint 3. This is row-count/key agreement, not full row-by-row field equality.
 - Phase 2 remains IN PROGRESS: complete interactive browser testing on desktop/mobile, record-detail panels, contextual help/tooltips, and accessibility/regression acceptance are still open.
+
+
+### Phase 2 execution checkpoint 3 — record details and evidence traceability (26 December 2026)
+- Implemented read-only detail panels for institution/entity, technology tender, source registry record and evidence claim records.
+- Main institution, tender, source and evidence tables expose keyboard-accessible detail triggers. Live Neon institution and tender tables also expose detail views using their returned record payloads.
+- Detail panels surface record identity, status, verification, scope limitations, dates, source URLs and exact linked evidence/source/system/tender records where explicit IDs or exact source URLs exist. Unresolved links remain unresolved; no fuzzy relationship is promoted.
+- Added responsive dialog layout, Escape/backdrop/close interactions, focus target and keyboard activation.
+- CI run #721 SUCCESS: dataset validation, all 233 tests and JavaScript syntax passed.
+- Production deployment READY for commit `d2a231adf1cbde02ca4382d527e14f7d5eec215f`; homepage and JS asset HTTP 200; detail panel and handlers present in deployed assets. Health API HTTP 200; Neon connected; institution and tender APIs HTTP 200.
+- This is a read-only evidence-detail increment, not a write workflow, legal verification, government integration or owner approval.
+- Phase 2 remains IN PROGRESS pending browser interaction/accessibility testing, coverage of additional institutional/system/process tables, and complete regression acceptance.
