@@ -614,3 +614,8 @@ If no measurable contribution exists, do not add the work.
 - Added five regression tests for no external tender-row navigation, provenance retention, archive-state disclosure, evidence/source/lifecycle linkage and DB-backed table loading.
 - This does not implement a tender document archive, PDF viewer, attachment/corrigendum ingestion or full-text search. Those remain future requirements and are not represented as complete.
 - Phase 2 remains IN PROGRESS pending CI/deployment and fresh-browser interaction/accessibility acceptance.
+
+### Phase 2 execution checkpoint 9a — corrective follow-up after CI failure (26 December 2026)
+- CI #733 exposed one remaining external tender link inside the detail dialog. The table-row correction alone was incomplete.
+- Removed that residual anchor and retained the official URL as escaped, non-clickable provenance text. Regression test already asserts absence of outbound anchor.
+- Do not mark this checkpoint accepted until the corrective commit's CI and production deployment are verified.

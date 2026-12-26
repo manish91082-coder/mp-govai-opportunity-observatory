@@ -2727,3 +2727,9 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Added five regression tests covering no outbound link in live tender rows, provenance retention, explicit archive availability, retained evidence/source/lifecycle links and database-backed loading.
 - This is a bounded UI improvement toward one-stop usage, not a document archive or viewer. Tender PDFs, attachments, corrigenda and full content are not yet comprehensively ingested or searchable in-platform. The official URL remains available as provenance text; no assertion is made that documents have been archived.
 - Browser interaction remains unverified because connected browser access is read-only. Phase 2 remains IN PROGRESS pending CI, deployment, fresh-browser interaction and accessibility acceptance.
+
+### Phase 2 execution checkpoint 9a — CI-detected residual tender link corrected (26 December 2026)
+- First CI attempt #733 failed one of 255 tests because the internal tender detail dialog still contained a second outbound official procurement link, despite the table-row link having been removed.
+- Treated the failure as a real defect, not a test nuisance. Removed the remaining outbound anchor and retained the official URL as escaped, non-clickable provenance text.
+- Existing regression test now covers the internal detail block and asserts no outbound tender link remains there.
+- Corrective follow-up commit: residual link removed. Re-run CI is required before declaring this execution accepted.

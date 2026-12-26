@@ -1269,7 +1269,7 @@
       body+=detailLinks("Evidence claims",linkedClaims,x=>x.claim_text,x=>x.claim_id);
       body+=detailLinks("Source records",linkedSources,x=>x.title||x.publisher,x=>x.source_id);
       body+=detailLinks("Lifecycle observations",record.lifecycle_observations||[],x=>x.summary,x=>x.event_type||x.observed_at||"Observation");
-      body+=detailSection("Official procurement page",record.official_portal_url?'<p><a href="'+esc(record.official_portal_url)+'" target="_blank" rel="noopener">Open official tender record ↗</a></p>':'<p class="muted">Official URL not supplied.</p>');
+      body+=detailSection("Official source reference",record.official_portal_url?'<p class="muted">Source URL retained for provenance: '+esc(record.official_portal_url)+'</p>':'<p class="muted">Official URL not supplied.</p>');
     } else if(type==="source") {
       record=record||sources.find(x=>x.source_id===id);if(!record)return;
       title=record.title||id;subtitle=record.source_id+" · "+(record.publisher||record.host||"Publisher not recorded");
