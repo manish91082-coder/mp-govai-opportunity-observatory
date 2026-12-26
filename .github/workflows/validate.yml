@@ -11,17 +11,43 @@ concurrency:
   group: validate-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  validate:
+  dataset-integrity:
+    name: Dataset integrity and schema validation
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Validate datasets
         run: python scripts/validate_data.py
+
+  evidence-quality:
+    name: Evidence quality and provenance audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Check evidence quality audit snapshot
         run: python scripts/audit_evidence_quality.py --check
+
+  structure-tests:
+    name: Structure and regression test suite
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Run structure tests
         run: python -m unittest discover -s tests -v
+
+  javascript-syntax:
+    name: Frontend, API and ingestion syntax
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Set up Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24
       - name: Check JavaScript syntax
         run: |
           node --check assets/js/app.js
@@ -30,4 +56,5 @@ jobs:
           node --check api/entities.js
           node --check api/tenders.js
           node --check api/assistant.js
+          node --check api/tender-documents.js
           node --check scripts/sync_public_json_to_postgres.js
