@@ -1,7 +1,7 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const API_BASE = "";
-  const state = { p1Category: "all", p1Sort: "name_asc", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
+  const state = { p1Category: "all", p1Sort: "name_asc", igodCategory: "all", igodSort: "name_asc", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", assistant: "AI Research Assistant", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -370,7 +370,11 @@
     }).join("") : `<tr><td colspan="8" class="empty">${t("noRecords")}</td></tr>`;
     const membershipCrosswalk = data().igod_membership_entity_crosswalk || {};
     const membershipLinks = new Map((membershipCrosswalk.records || []).map(x => [x.membership_id,x]));
-    const membershipRows = memberships.filter(x => `${x.display_name} ${x.directory_category}`.toLowerCase().includes(q));
+    const membershipRows = memberships.filter(x => (state.igodCategory === "all" || x.directory_category === state.igodCategory) && `${x.display_name} ${x.directory_category} ${x.membership_id} ${x.parent_relationship_status}`.toLowerCase().includes(q)).sort((a,b) => {
+      const av=state.igodSort==="category_asc"?a.directory_category:state.igodSort==="parent_asc"?a.parent_relationship_status:a.display_name;
+      const bv=state.igodSort==="category_asc"?b.directory_category:state.igodSort==="parent_asc"?b.parent_relationship_status:b.display_name;
+      return String(av||"").localeCompare(String(bv||""),"en",{sensitivity:"base"}) || String(a.display_name||"").localeCompare(String(b.display_name||""));
+    });
     const mx = membershipCrosswalk.summary || {};
     const relationshipRows = arr("igod_relationship_membership_reconciliation");
     const relationshipStatusCounts = relationshipRows.reduce((out,row) => { out[row.resolution_status]=(out[row.resolution_status]||0)+1; return out; },{});
@@ -1567,6 +1571,8 @@
   $("#live-entity-refresh")?.addEventListener("click", loadLiveEntities);
   $("#p1-institution-category")?.addEventListener("change", e => { state.p1Category=e.target.value; renderEntities(); });
   $("#p1-institution-sort")?.addEventListener("change", e => { state.p1Sort=e.target.value; renderEntities(); });
+  $("#igod-membership-category")?.addEventListener("change", e => { state.igodCategory=e.target.value; renderEntities(); });
+  $("#igod-membership-sort")?.addEventListener("change", e => { state.igodSort=e.target.value; renderEntities(); });
   $("#live-tender-search")?.addEventListener("input", () => { state.tenderOffset=0; loadLiveTenders(); });
   $("#live-tender-status")?.addEventListener("change", () => { state.tenderOffset=0; loadLiveTenders(); });
   $("#live-tender-sort")?.addEventListener("change", () => { state.tenderOffset=0; loadLiveTenders(); });
