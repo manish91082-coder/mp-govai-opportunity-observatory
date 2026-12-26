@@ -1232,5 +1232,59 @@
       "reviewer_role": "research_agent",
       "notes": "Verify official GeM bid, corrigenda, award/AOC, contract, delivery and CRAC before reliance. Secondary index discovery only; validator status remains unknown until official GeM verification."
     }
+  },
+  {
+    "tender_id": "GEM-2026-B-7941804",
+    "reference_number": "GEM/2026/B/7941804",
+    "title": "Monthly Sedan Taxi Hiring Services for Sainik Welfare in Bhopal",
+    "description": "Secondary index lists monthly local sedan taxi hiring, opened 20-Aug-2026 and closed 31-Aug-2026. Official GeM lifecycle and AOC not verified.",
+    "issuer_name_as_published": "Directorate of Sainik Welfare Department of Home Government of Madhya Pradesh Bhopal",
+    "issuing_entity_id": "MP-HOD-HOME-SAINIK-WELFARE",
+    "issuer_resolution_status": "candidate",
+    "issuer_resolution_confidence": 0.9,
+    "source_id": "SRC-SW-TENDERSHARK-2026",
+    "official_portal_url": "https://bidplus.gem.gov.in/",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "vehicle_hiring_services"
+    ],
+    "technology_relevance_candidate": "needs_manual_review",
+    "classification_status": "needs_manual_review",
+    "classification_version": "secondary-index-intake-1.0",
+    "matched_signals": [],
+    "publish_date": "2026-08-20",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2026-08-31T15:00:00+05:30",
+    "revised_deadline": null,
+    "bid_opening_date": null,
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": null,
+    "tender_fee": null,
+    "contract_duration_months": null,
+    "verification_status": "secondary",
+    "first_discovered_at": "2026-12-26T15:30:00Z",
+    "last_seen_at": "2026-12-26T15:30:00Z",
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-SW-TAXI-GEM-7941804"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-26T15:30:00Z",
+        "change_type": "secondary_index_discovery",
+        "source_document_id": null,
+        "summary": "Secondary TenderShark index only; official GeM status/AOC not checked."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": null,
+      "reviewer_role": "research_agent",
+      "notes": "Official GeM bid and AOC/contract not retrieved. Non-technology vehicle-hiring service; not an IT opportunity."
+    }
   }
 ]
