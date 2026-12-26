@@ -2694,5 +2694,45 @@
     "last_reviewed_at": "2026-12-26",
     "next_review_at": "2027-01-26",
     "notes": "CAG AMG-IV lists Director among Home Department directorates; National Portal reports 1977 creation. Not a signed reporting order. parent_entity_id intentionally null. NIC identifies MedLEaPR/MedSakshya as Directorate of Health Services implementation, not DMLI ownership."
+  },
+  {
+    "entity_id": "MP-HOD-HOME-SAINIK-WELFARE",
+    "name": "Directorate of Sainik Welfare, Madhya Pradesh",
+    "name_hi": "सैनिक कल्याण संचालनालय, मध्यप्रदेश",
+    "aliases": [
+      "Directorate Sainik Welfare, MP",
+      "Department of Sainik Welfare MP",
+      "Directorate of Sainik Welfare Department of Home Government of Madhya Pradesh Bhopal"
+    ],
+    "entity_type": "directorate_candidate",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "Government of Madhya Pradesh directorate candidate; legal establishment instrument not retrieved",
+    "headquarters": "GTB Complex, New Market, T.T. Nagar, Bhopal 462003 (KSB Guide Book 2025 listing)",
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "partially_verified_from_official_audit_and_departmental_public_records",
+    "record_status": "canonical_candidate",
+    "classification_status": "IGOD directorate listing; CAG AMG-II identifies as Directorate under HOME audit group; current administrative reporting order pending",
+    "evidence_ids": [
+      "CLM-SW-NIC-MSAINIK-2026",
+      "CLM-SW-PLAYSTORE-2024",
+      "CLM-SW-KSB-2025-ORG",
+      "CLM-SW-KSB-2025-BENEFITS",
+      "CLM-SW-CAG-HOME-DSW",
+      "CLM-SW-TENDER-IT-LEADS-2026",
+      "CLM-SW-TAXI-GEM-7941804"
+    ],
+    "source_ids": [
+      "SRC-SW-NIC-MSAINIK-2026",
+      "SRC-SW-PLAYSTORE-2024",
+      "SRC-SW-KSB-GUIDEBOOK-2025",
+      "SRC-SW-CAG-AMG-II",
+      "SRC-SW-TENDERKART-2026",
+      "SRC-SW-TENDERSHARK-2026"
+    ],
+    "last_reviewed_at": "2026-12-26",
+    "next_review_at": "2027-01-26",
+    "notes": "CAG AMG-II roster shows Directorate under HOME and district DSWOs as DDOs; this is audit/accounting classification, not signed GAD administrative control. KSB guidebook lists 24 ZSBs/55 districts; current sanctioned structure and district changes require confirmation. parent_entity_id intentionally null pending formal order."
   }
 ]
