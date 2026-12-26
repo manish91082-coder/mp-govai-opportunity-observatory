@@ -693,3 +693,9 @@ If no measurable contribution exists, do not add the work.
 - Dashboard now has a filterable all-priority queue with evidence, identity-match status, relationship observation count and verification status.
 - Eight regression tests cover completeness, uniqueness, priority totals, exact candidate handling, legal-inference safeguards, relationship counts and UI wiring.
 - CI/deployment acceptance pending.
+
+#### Checkpoint 15 acceptance — CI and production
+- GitHub Actions #747 SUCCESS on commit dcd103886c336a09214268b4fd70b4ad67c60247.
+- Vercel deployment dpl_43hHWycLd5RY5haNb1qrH9vnkcE8 READY for the exact same SHA; stable production alias attached.
+- Production smoke tests: homepage, app.js, data.js and new identity queue JSON returned HTTP 200. Deployed JavaScript includes queue rendering and P1/P2/P3 filter wiring. Production dataset reports 136 memberships and priority split 67/54/15.
+- Static asset and dataset smoke tests passed. No human visual/browser interaction test is claimed.

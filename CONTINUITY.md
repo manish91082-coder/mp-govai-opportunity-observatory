@@ -2816,3 +2816,10 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Added the dashboard queue view with P1/P2/P3 filter, summary metrics and record-level evidence/status display.
 - Added eight regression tests: 136/136 coverage and uniqueness, priority partition, exact candidate preservation, legal evidence safeguards, relationship reconciliation count, dataset loading/rendering, priority filter wiring and category options.
 - CI and deployment acceptance pending.
+
+#### Checkpoint 15 acceptance — CI and production smoke test (26 December 2026)
+- GitHub Actions #747 SUCCESS for commit dcd103886c336a09214268b4fd70b4ad67c60247.
+- Vercel production deployment dpl_43hHWycLd5RY5haNb1qrH9vnkcE8 READY for the exact same commit. The stable production alias `https://mp-govai-opportunity-observatory.vercel.app` is attached to this deployment.
+- Production smoke tests returned HTTP 200 for homepage, app.js, data.js and the new `data/igod_identity_research_queue.json`. The deployed app.js contains the queue render and P1/P2/P3 filter wiring; data.js loads the new dataset; deployed queue reports 136 memberships with P1 67 / P2 54 / P3 15.
+- The earlier Vercel daily API deployment quota error no longer blocks this Git-triggered deployment. No billing or plan change was made.
+- Acceptance is for deployed static assets/data and source-level UI wiring. A human visual/browser interaction test has not been claimed.
