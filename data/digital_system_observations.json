@@ -1214,7 +1214,7 @@
     "public_description_last_updated": "2026-04",
     "operational_status": "official_NIC_description_observed; runtime_and_current_production_status_not_independently_tested",
     "employee_workflow_usage": "not_verified",
-    "department_integrations": "not_verified; Employment Exchange index-card handoff separately described in app listing",
+    "department_integrations": "not_verified",
     "live_data_refresh": "not verified",
     "vendor_and_contract": "NIC MP State Centre named as developer; current hosting, operator, contract and SLA not verified",
     "security_and_access_controls": "No penetration testing or login attempted. Potentially sensitive veteran/family/disability/financial data; public Observatory must not ingest personal records.",
