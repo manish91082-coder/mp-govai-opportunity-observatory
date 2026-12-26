@@ -765,3 +765,10 @@ If no measurable contribution exists, do not add the work.
 - Added three source records, three claims and three source-relationship records; refreshed deterministic evidence quality audit and queue status.
 - No DIF-specific technology tender/AOC or live procurement record verified in this pass.
 - Open gates: current establishment/administrative order, current organogram, HELAMS owner/runtime, FY2026-27 ACP, subsequent SLBC action-taken reports and current technology procurement.
+
+
+### Checkpoint 20 validation acceptance
+- GitHub Actions #765 SUCCESS on `9f3496daabde20f8bd0d8d54517a9d9bc75d00c5`; 315 structure tests passed.
+- Deterministic data validation passed: 258 sources, 223 claims, 253 relationships, 13 tender candidates, zero broken foreign keys, zero enabled sources, five visibly unlinked sources and three exact-URL duplicate groups retained.
+- P1 evidence-backed profiles: 4 / 67. No profile is owner-validated; DIF legal instrument, current organogram, HELAMS status and FY2026-27 ACP remain open.
+- Production still trails GitHub because the previous Vercel daily deployment quota block remains within its 24-hour window. Do not claim the new DIF profile is live until exact-SHA deployment and smoke verification.
