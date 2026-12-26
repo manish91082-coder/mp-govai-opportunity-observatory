@@ -354,3 +354,9 @@ A fresh production deployment was explicitly created from current GitHub `main` 
 - Current main validation run #670 passed on SHA `5650a2ff3b98a168dc0d5b8aed26f9628243ad13`.
 
 Do not describe the assistant as fully live until a private provider key is supplied and a real POST request returns a citation-validated answer. The deployment viewer itself is now working; no Vercel project deletion/recreation or rollback is required.
+## 4.60 — 26 December 2026
+- Extended read-only record details to systems, process observations, role families, role-responsibility mappings, policy controls, Department Enquiry/CCA controls, system relationships, system responsibility layers and system coverage.
+- Added nine detail handlers and accessible triggers to the corresponding tables/cards; six regression tests added.
+- CI #727 SUCCESS: 245 Python tests, dataset validation, evidence-audit freshness and JavaScript syntax.
+- Production deployment READY; homepage and app JS HTTP 200; deployed handlers/triggers verified.
+- No fuzzy joins, status promotions, owner verification or live system integrations.

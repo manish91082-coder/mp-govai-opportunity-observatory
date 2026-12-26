@@ -576,3 +576,11 @@ If no measurable contribution exists, do not add the work.
 - CI #725 SUCCESS: evidence audit snapshot check, dataset validation, 239 Python tests and JavaScript syntax passed.
 - Production deployment READY for `4322935b6027531e7f4d6f57fbda9aa0a5ee7dcc`; homepage, application JS and evidence audit JSON each returned HTTP 200; panel and renderer are present in deployed assets.
 - Phase 2 remains IN PROGRESS. Remaining acceptance work: actual browser interaction and accessibility tests, detail panels for remaining system/process/role/policy tables, contextual Hindi help, and full workspace regression.
+
+### Phase 2 execution checkpoint 5 — extended record-detail coverage (26 December 2026)
+- Extended accessible read-only detail dialogs to nine further record types: digital systems, processes, role families, role-responsibility mappings, policy controls, Department Enquiry/CCA controls, system relationships, system responsibility layers and system coverage observations.
+- Added accessible detail buttons to the relevant lists and tables; details retain evidence/source IDs, verification state, human authority and data-security boundaries, and unresolved relationships.
+- No inferred joins, owner confirmations, verification promotions or system write actions.
+- CI #727 SUCCESS: evidence audit snapshot check, dataset validation, JavaScript syntax and 245 Python tests passed (six new detail-coverage tests).
+- Production READY on `d8db192b2b920e2dd824c0af6a36b566262c35e7`; homepage and JS HTTP 200; all nine new detail types and triggers present in deployed JS.
+- Phase 2 remains IN PROGRESS pending actual browser interaction/accessibility checks, contextual Hindi help and full workspace regression.

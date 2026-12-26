@@ -2679,3 +2679,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - CI #725 SUCCESS: audit snapshot check, dataset validation, 239 Python tests and JavaScript syntax.
 - Production deployment READY on `4322935b6027531e7f4d6f57fbda9aa0a5ee7dcc`; homepage, deployed JS and audit JSON HTTP 200; audit panel and renderer confirmed in deployed assets.
 - Phase 2 remains IN PROGRESS; browser interaction/accessibility, broader record-detail coverage and contextual Hindi help remain open.
+
+
+### Phase 2 execution checkpoint 5 — expanded read-only record details (26 December 2026)
+- Extended the existing accessible record-detail dialog to nine additional research record types: digital systems, statewide and local process observations, role-family observations, role-responsibility mappings, statewide policy controls, Department Enquiry/CCA compliance controls, system identity/anti-duplication relationships, system responsibility layers and statewide system-coverage observations.
+- Added detail triggers to the relevant system, process, role, policy, compliance and coverage tables/cards. The dialog exposes available scope, evidence IDs, source references, current verification state, process steps, role boundaries, control requirements and unresolved items.
+- Exact source and claim IDs are used for linked evidence. No fuzzy joins or status promotion. Existing system-first and no-duplicate-build guardrails are surfaced in detail records.
+- CI #727 SUCCESS: dataset validation, evidence-audit freshness check, JavaScript syntax and 245 Python tests passed (six new record-detail regression tests).
+- Production deployment READY for `d8db192b2b920e2dd824c0af6a36b566262c35e7`; homepage and app JS HTTP 200. Deployed JS contains all nine detail handlers and corresponding table/card triggers.
+- This is read-only detail coverage, not owner verification, current SOP confirmation, live integration, or browser-level accessibility certification.
+- Phase 2 remains IN PROGRESS. Remaining: hands-on browser interaction/accessibility tests, additional table coverage if found, contextual Hindi help and full workspace regression.
