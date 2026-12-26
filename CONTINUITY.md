@@ -2620,3 +2620,8 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 ### Phase 2 correction — CI #709
 - CI #709: 233 Python tests and dataset validation passed; JavaScript syntax failed on a literal escaped newline before `function speakDemo`.
 - Follow-up fix removes the literal escape and corrects global-search whitespace tokenization. Acceptance awaits rerun.
+
+
+### Phase 2 correction 2 — CI #710
+- CI #710: dataset validation and all 233 Python tests passed; JavaScript syntax check found remaining literal escaped newline separators in inserted event-listener lines.
+- Those separators are corrected in the current follow-up. Phase 2 remains unaccepted until CI is green.

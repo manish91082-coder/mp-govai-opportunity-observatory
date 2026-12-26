@@ -1054,14 +1054,19 @@
     window.speechSynthesis.speak(utterance);
   }
 
-  document.addEventListener("click", (event) => {\n    const globalResult = event.target.closest("[data-global-result]");\n    if (globalResult) { openGlobalSearchResult(Number(globalResult.dataset.globalResult)); return; }\n    if (event.target.id === "global-search-clear") { $("#global-search").value = ""; renderGlobalSearch(); $("#global-search").focus(); }
+  document.addEventListener("click", (event) => {
+    const globalResult = event.target.closest("[data-global-result]");
+    if (globalResult) { openGlobalSearchResult(Number(globalResult.dataset.globalResult)); return; }
+    if (event.target.id === "global-search-clear") { $("#global-search").value = ""; renderGlobalSearch(); $("#global-search").focus(); }
     const tab = event.target.closest("[data-tab]");
     if (tab) setActiveTab(tab.dataset.tab);
     if (event.target.id === "language-toggle") { state.lang = state.lang === "hi" ? "en" : "hi"; render(); }
     if (event.target.id === "voice-play") speakDemo();
     if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   });
-  $("#global-search")?.addEventListener("input", renderGlobalSearch);\n  $("#global-search")?.addEventListener("keydown", event => { if (event.key === "Escape") { $("#global-search-results").hidden = true; $("#global-search").blur(); } if (event.key === "Enter" && state.globalResults?.length) { event.preventDefault(); openGlobalSearchResult(0); } });\n  document.addEventListener("keydown", event => { if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") { event.preventDefault(); $("#global-search")?.focus(); $("#global-search")?.select(); } });\n  $("#live-db-refresh")?.addEventListener("click", loadLiveDatabaseStatus);
+  $("#global-search")?.addEventListener("input", renderGlobalSearch);
+  $("#global-search")?.addEventListener("keydown", event => { if (event.key === "Escape") { $("#global-search-results").hidden = true; $("#global-search").blur(); } if (event.key === "Enter" && state.globalResults?.length) { event.preventDefault(); openGlobalSearchResult(0); } });
+  document.addEventListener("keydown", event => { if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") { event.preventDefault(); $("#global-search")?.focus(); $("#global-search")?.select(); } });\n  $("#live-db-refresh")?.addEventListener("click", loadLiveDatabaseStatus);
   $("#live-entity-search")?.addEventListener("input", loadLiveEntities);
   $("#live-entity-type")?.addEventListener("change", loadLiveEntities);
   $("#live-entity-refresh")?.addEventListener("click", loadLiveEntities);

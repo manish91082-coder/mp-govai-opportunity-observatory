@@ -514,3 +514,8 @@ If no measurable contribution exists, do not add the work.
 - Dataset validation and all 233 Python tests passed.
 - JavaScript syntax check failed because the global-search insertion contained a literal escaped newline before `function speakDemo`. The same patch also had an over-escaped whitespace regex.
 - Both are corrected in the follow-up commit. Do not call Phase 2 increment accepted until CI passes.
+
+
+### Phase 2 validation correction — CI #710
+- Dataset validation and all 233 Python tests passed.
+- JavaScript syntax check identified remaining literal escaped newline separators in the click and search event-listener insertion. These are corrected in this commit. Acceptance remains gated on the next CI run.
