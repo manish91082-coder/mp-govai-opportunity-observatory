@@ -18,7 +18,9 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Validate datasets
         run: python scripts/validate_data.py
-      - name: Check evidence quality audit snapshot\n        run: python scripts/audit_evidence_quality.py --check\n      - name: Run structure tests
+      - name: Check evidence quality audit snapshot
+        run: python scripts/audit_evidence_quality.py --check
+      - name: Run structure tests
         run: python -m unittest discover -s tests -v
       - name: Check JavaScript syntax
         run: |
