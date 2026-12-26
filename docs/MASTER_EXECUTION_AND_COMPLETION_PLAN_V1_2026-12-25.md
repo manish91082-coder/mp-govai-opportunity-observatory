@@ -532,3 +532,15 @@ If no measurable contribution exists, do not add the work.
 - Production smoke checks: homepage HTTP 200; deployed `assets/js/app.js` HTTP 200 and contains global search implementation; homepage contains search input and result panel; `/api/health` HTTP 200 with Neon database connected.
 - Phase 2 increment accepted: global snapshot search is deployed. This does not mean the full Phase 2 is complete; browser interaction/accessibility, detail patterns, sorting/pagination and broader workspace acceptance remain open.
 - AI provider remains unconfigured; no AI inference claim is made.
+
+
+---
+
+## Execution checkpoint 3 — Phase 2 table usability (26 December 2026)
+
+- Added reusable accessible column sorting and pagination to primary institution, institution-coverage, institution-review queue, tender, source, evidence, live institution, live tender, process-evidence, Department Enquiry compliance and statewide system-coverage tables.
+- Page sizes: 10, 25 and 50. Column sorting supports mouse and keyboard; pagination controls expose disabled states and row counts.
+- Source directory no longer silently truncates results at 50; all filtered source rows are available through pagination.
+- Reconciled the earlier five-source discrepancy: current canonical `data/sources.json` has 251 unique source IDs and Neon `govai.sources` has 251 rows / 251 unique IDs. Current JSON and DB counts also agree for institutions (86), relationships (16), claims (216), systems (31), tenders (12), and opportunity hypotheses (5). Process observations: 6 statewide + 9 process-surface inputs = 15 DB records.
+- This confirms row-count and unique-key agreement, not complete field-by-field semantic equivalence.
+- Awaiting CI and production acceptance for this UI increment.

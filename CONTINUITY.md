@@ -2638,3 +2638,14 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Homepage HTTP 200; deployed JS asset HTTP 200; global search input/results present; production health API HTTP 200 and Neon connected.
 - Global snapshot search increment accepted. Full Phase 2 remains IN PROGRESS for browser interaction/accessibility, details, sorting/pagination and workspace regression.
 - AI provider still `provider_not_configured`; do not claim live AI.
+
+
+---
+
+## Execution checkpoint 3 — 26 December 2026
+
+- Phase 2 table usability increment implemented: sortable columns and pagination for primary data/evidence tables (10/25/50 rows), keyboard-operable headers, page controls and row counts.
+- Source directory now paginates all matching records rather than showing only the first 50.
+- Source count reconciliation: GitHub `data/sources.json` = 251 unique IDs; Neon `govai.sources` = 251 rows / 251 unique IDs. Institutions 86, relationships 16, evidence claims 216, systems 31, tenders 12 and opportunity hypotheses 5 agree between current public snapshot and Neon counts. Process inputs 6 + 9 = 15 DB records.
+- This is row-count/unique-key reconciliation, not field-by-field data equality. No database writes or source monitor activation were performed.
+- Phase 2 increment awaits CI and production acceptance.

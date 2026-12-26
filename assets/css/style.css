@@ -30,3 +30,18 @@
 .global-search-empty{padding:14px;color:var(--muted);font-size:13px}
 @media(max-width:900px){.topbar{height:auto;min-height:70px;flex-wrap:wrap;padding:12px 18px}.global-search-wrap{order:3;flex-basis:100%;max-width:none}.top-actions{margin-left:auto}}
 @media(max-width:560px){.global-search{font-size:12px}.global-search-wrap{min-width:0}}
+
+/* Phase 2: accessible table sorting and pagination */
+.table-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 11px;border-bottom:1px solid var(--line);background:#fbfcfe;font-size:11px;color:var(--muted)}
+.table-count{font-variant-numeric:tabular-nums}
+.table-tool-actions{display:flex;align-items:center;gap:7px}
+.table-size-label{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.table-size-label select{border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink);padding:5px 7px;font:inherit}
+.table-page-btn{padding:5px 9px;font-size:11px}
+.table-page-btn:disabled{opacity:.4;cursor:not-allowed}
+th[data-table-sort-for]{cursor:pointer;user-select:none;white-space:normal}
+th[data-table-sort-for]::after{content:" ↕";font-size:10px;color:#8795a5}
+th[data-table-sort-for].is-sorted::after{content:" ↕";color:var(--blue)}
+th[data-table-sort-for]:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+tr[hidden]{display:none}
+@media(max-width:640px){.table-tools{align-items:flex-start;flex-direction:column}.table-tool-actions{width:100%;flex-wrap:wrap}.table-size-label{margin-right:auto}}
