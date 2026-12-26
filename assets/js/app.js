@@ -841,7 +841,7 @@
     body.innerHTML='<tr><td colspan="5">Loading live records…</td></tr>';
     try { const r=await fetch(API_BASE+"/api/entities?q="+q+"&type="+type+"&limit=100",{headers:{"Accept":"application/json"},cache:"no-store"}); const d=await r.json(); if(!r.ok||!d.ok)throw new Error(d.error||"Entity query failed");
       body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{};return '<tr><td><strong>'+esc(x.name_hi||x.name)+'</strong><div class="muted">'+esc(x.entity_id)+'</div></td><td>'+esc(x.entity_type)+'</td><td>'+esc(v.legal_form||v.legal_status||"Not established")+'<div class="muted">Parent: '+esc(v.parent_entity_id||"Not resolved")+'</div></td><td>'+badge(x.verification_status)+'<div class="muted">'+esc(v.record_status||"status not supplied")+'</div></td><td>'+esc(v.last_reviewed_at||x.source_updated_at||"Not recorded")+'</td></tr>'}).join(""):'<tr><td colspan="5" class="empty">No matching database records.</td></tr>';
-      initEnhancedTables();\n      initEnhancedTables();
+      initEnhancedTables();
       meta.textContent="Live Neon records · "+d.total+" matching · showing "+d.records.length+" · "+d.as_of;
     } catch(e){body.innerHTML='<tr><td colspan="5" class="empty">Live entity query unavailable: '+esc(e.message||e)+'</td></tr>';meta.textContent="Database query failed. Static snapshot remains separate.";}
   }
