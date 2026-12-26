@@ -2764,3 +2764,8 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Added five regression tests for API parameters, page controls, event wiring, filter/sort reset and bounded API limit/offset.
 - This is a UI pagination increment. It does not prove full browser interaction acceptance; no browser click automation was available in this execution.
 - CI and production smoke are pending.
+
+#### Checkpoint 12 CI finding and correction
+- CI #738 failed one existing test in test_tender_server_sort.py because that test still expected the old direct event-handler string after the sort listener was deliberately changed to reset pagination before reloading. The five new pagination tests passed; 268 other tests passed.
+- This is a stale regression assertion, not a runtime failure. Updated the assertion to verify the new intended reset-and-reload handler. No production code was weakened or changed in this correction.
+- Corrective CI rerun is required before acceptance.

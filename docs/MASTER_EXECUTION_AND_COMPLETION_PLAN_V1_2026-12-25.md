@@ -646,3 +646,8 @@ If no measurable contribution exists, do not add the work.
 - Search, status filter and sort reset the offset to page one; navigation uses existing API limit/offset bounds.
 - Added five regression tests for API parameters, controls, handlers, reset behaviour and server bounds.
 - Browser end-to-end acceptance remains open. CI and deployment verification pending.
+
+#### Checkpoint 12 CI finding and correction
+- CI #738 failed one pre-existing sorting test that asserted the old event-listener implementation. The sort handler now resets page offset to zero before reloading; all five pagination-specific tests passed and 268 other tests passed.
+- Updated the stale test to assert the new intended handler. No production code was changed to silence the failure.
+- Rerun CI before acceptance.

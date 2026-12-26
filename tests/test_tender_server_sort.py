@@ -17,7 +17,7 @@ class TenderServerSortTests(unittest.TestCase):
     def test_user_sort_is_passed_to_api(self):
         self.assertIn('$("#live-tender-sort")?.value||"recent"',APP)
         self.assertIn('&sort="+sort',APP)
-        self.assertIn('addEventListener("change", loadLiveTenders)',APP[APP.index('$("#live-tender-sort")'):])
+        self.assertIn('addEventListener("change", () => { state.tenderOffset=0; loadLiveTenders(); })',APP[APP.index('$("#live-tender-sort")'):])
 
     def test_sort_control_is_visible_and_labelled(self):
         self.assertIn('id="live-tender-sort"',HTML)
