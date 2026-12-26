@@ -2834,3 +2834,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Dashboard now loads and renders the DTCP profile with systems, historical audit findings, hypotheses and linked evidence references.
 - Seven regression tests added for membership identity, parentage safeguards, ALPASS runtime qualification, historical audit scoping, hypothesis status and UI/data wiring.
 - CI and exact-commit production deployment verification pending.
+
+#### Checkpoint 16 acceptance — CI and production smoke tests (26 December 2026)
+- GitHub Actions #749 SUCCESS on implementation commit `6b6c1b693d7efc2d6acc08fb9d8624c6f09a10aa`.
+- Vercel production deployment `dpl_7Twuwy57gNSf6pZ6nr7AddxstXiJ` READY for the exact same commit.
+- Deployment URL: `https://mp-govai-opportunity-observatory-84kfvbfm4-manish91082-1603.vercel.app`.
+- Production smoke tests returned HTTP 200 for homepage, app.js, data.js and `data/p1_primary_evidence_profiles.json`. Deployed app.js contains the P1 evidence profile renderer; data.js loads the new dataset; JSON contains profile P1-DTCP-001 with 8 evidence references and 3 historical audit findings.
+- This verifies static deployment/data availability and renderer presence. It does not constitute a human visual/browser interaction test or official Government owner validation.
+- Next: extend same evidence-led profile pattern to remaining P1 institutions, while prioritising source quality and avoiding batch-generated assumptions. For each profile, record administrative hierarchy, current systems/processes, historical audit issues and bounded AI hypotheses only when supported by evidence.

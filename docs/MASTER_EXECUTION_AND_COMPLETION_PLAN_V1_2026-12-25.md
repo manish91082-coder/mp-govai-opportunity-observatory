@@ -708,3 +708,10 @@ If no measurable contribution exists, do not add the work.
 - Three historical CAG findings are time-scoped to audit coverage April 2018–March 2023 and explicit status dates (Dec 2024 / Feb 2025). Selected district committee sample: 13 of 204 expected meetings, 94% shortfall; not generalised statewide or claimed current.
 - Four AI/automation hypotheses are marked not owner-validated and include human-control safeguards.
 - Dashboard profile rendering added; seven regression tests added. CI/deployment acceptance pending.
+
+#### Checkpoint 16 acceptance — CI and production
+- GitHub Actions #749 SUCCESS on exact implementation SHA `6b6c1b693d7efc2d6acc08fb9d8624c6f09a10aa`.
+- Vercel deployment `dpl_7Twuwy57gNSf6pZ6nr7AddxstXiJ` READY for the exact same SHA.
+- Production smoke tests: homepage, app.js, data.js and new P1 evidence profile JSON returned HTTP 200. Deployed app renderer and dataset loader include the new profile; dataset exposes DTCP profile P1-DTCP-001, 8 evidence references and 3 historical audit findings.
+- This is asset/data smoke acceptance, not human visual browser acceptance or Government owner validation.
+- Continue with evidence-led P1 profiles; do not bulk infer identity, systems or AI opportunities without source support.
