@@ -2960,3 +2960,9 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - DMLI has one candidate entity and one P1 profile; formal parentage/establishment order remain unverified. Five procurement leads remain pending, all non-technology goods; they are not counted as IT/AI tenders or awards.
 - MedLEaPR/MedSakshya remains explicitly attributed to Directorate of Health Services per NIC sources, not DMLI.
 - Current main SHA at validation: `ff2f8d4d4a6de45c548c2b828f992e9f2dbece61`.
+
+
+### Post-validation queue reconciliation (26 December 2026)
+- Synchronized `data/igod_identity_research_queue.json` with the P1 DMLI entity candidate and retained all legal-parentage/establishment/organogram gates as unverified.
+- Follow-up validation run `51966364284` completed SUCCESS: dataset validation, evidence audit snapshot, 325 structure tests and JavaScript syntax all passed.
+- Current main commit after this reconciliation: `143f822ff956989a19b37080b18e1c15c0f55d5d`.
