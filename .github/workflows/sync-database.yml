@@ -21,17 +21,31 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - name: Check private database secret
+        id: database-secret
+        shell: bash
+        run: |
+          if [ -z "$DATABASE_URL" ]; then
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            {
+              echo "## Neon sync skipped"
+              echo
+              echo "The private GitHub Actions secret `DATABASE_URL` is not configured."
+              echo "Add it under repository Settings → Secrets and variables → Actions, then rerun this workflow."
+              echo "No database connection was attempted and no records were changed."
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "::notice::Neon sync skipped because DATABASE_URL is not configured as a GitHub Actions secret."
+          else
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Set up Node
+        if: steps.database-secret.outputs.available == 'true'
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 24
-      - name: Require private database secret
-        run: |
-          if [ -z "$DATABASE_URL" ]; then
-            echo "::error::Add DATABASE_URL as a private repository Actions secret before syncing."
-            exit 1
-          fi
       - name: Install dependencies
+        if: steps.database-secret.outputs.available == 'true'
         run: npm install --ignore-scripts --no-audit --no-fund
       - name: Sync validated versioned public JSON datasets
+        if: steps.database-secret.outputs.available == 'true'
         run: npm run db:sync
