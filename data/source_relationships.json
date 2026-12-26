@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "source_count": 246,
-    "linked_to_entity_system_or_tender": 45,
+    "source_count": 255,
+    "linked_to_entity_system_or_tender": 47,
     "evidence_claim_only": 125,
     "no_explicit_relationship": 12,
     "unique_entities_linked": 61,
     "system_observations_linked": 29,
-    "tenders_linked": 12,
-    "evidence_claim_links": 215,
-    "membership_linked_sources": 63,
+    "tenders_linked": 13,
+    "evidence_claim_links": 219,
+    "membership_linked_sources": 66,
     "sector_roster_linked_sources": 1
   },
   "records": [
@@ -3792,6 +3792,77 @@
         "official_directory_membership_for_five_listed_IGOD_candidates"
       ],
       "relationship_status": "sector_roster_linked"
+    },
+    {
+      "source_id": "SRC-DOPPFI-OFFICIAL-HOME",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DOPPFI-HOME-2024"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-004"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping",
+        "exact_source_url_claim_match"
+      ],
+      "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-DOPPFI-EDPF-IFMIS-2026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DOPPFI-EDPF-IFMIS-2026"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-004"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping",
+        "exact_source_url_claim_match"
+      ],
+      "relationship_status": "membership_linked"
+    },
+    {
+      "source_id": "SRC-DOPPFI-GEM-2025",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "GEM/2025/B/5957216"
+      ],
+      "related_claim_ids": [
+        "CLM-DOPPFI-GEM-DESKTOP-2025"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-004"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping",
+        "exact_tender_source_id",
+        "exact_source_url_claim_match"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-DOPPFI-PENSION-WELFARE",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DOPPFI-WELFARE-2026"
+      ],
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-004"
+      ],
+      "link_basis": [
+        "explicit_p1_membership_research_source_mapping",
+        "exact_source_url_claim_match"
+      ],
+      "relationship_status": "membership_linked"
     }
   ]
 }
