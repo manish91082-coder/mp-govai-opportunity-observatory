@@ -1098,7 +1098,8 @@
     if (!state) return;
     state.pageSize = Number(event.target.value) || 10; state.page = 0; applyEnhancedTable(table);
   });
-\n  // Global cross-workspace search: read-only navigation over the public research snapshot.
+
+  // Global cross-workspace search: read-only navigation over the public research snapshot.
   function buildGlobalSearchIndex() {
     const rows = [];
     const add = (items, type, tab, fields, labelKey) => items.forEach(item => {
