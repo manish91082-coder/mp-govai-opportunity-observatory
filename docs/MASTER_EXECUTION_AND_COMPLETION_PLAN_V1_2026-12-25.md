@@ -670,3 +670,11 @@ If no measurable contribution exists, do not add the work.
 - Vercel production deployment for 8a5f7ea READY; production homepage and app.js HTTP 200; deployed JS includes P1 category filter and sort.
 - Accepted only as review UX. No data status or legal classification was promoted.
 - 67 P1 rows remain directory candidates; among 136 IGOD memberships, 2 have exact entity-name candidates and 134 remain unmatched. Next substantive work: evidence-backed identity and parentage resolution, not more UI polish.
+
+### Phase 1 execution checkpoint 14 — full IGOD membership explorer and relationship evidence (26 December 2026)
+- Full 136-row IGOD raw membership explorer now supports filters across all nine observed directory categories and deterministic sorting by name, category and parent-relationship status.
+- Browser loader now includes all 82 existing relationship-to-membership reconciliation observations. Membership table and summary expose linked observation counts and reconciliation outcomes.
+- Audit: 82 observations = 74 exact membership-ID links reused + 1 single-suffix candidate pending manual review + 7 detail-only unmatched. 75 rows carry a membership/candidate link. This is directory relationship evidence only, not legal parentage certification.
+- Seven unmatched rows remain separate; no fuzzy merge, auto-creation, ownership inference or legal-status promotion.
+- Eight regression tests added for complete category coverage, accessible controls, filtering, sorting, loader inclusion and relationship status safeguards.
+- CI and production runtime verification pending.

@@ -372,6 +372,10 @@
     const membershipLinks = new Map((membershipCrosswalk.records || []).map(x => [x.membership_id,x]));
     const membershipRows = memberships.filter(x => `${x.display_name} ${x.directory_category}`.toLowerCase().includes(q));
     const mx = membershipCrosswalk.summary || {};
+    const relationshipRows = arr("igod_relationship_membership_reconciliation");
+    const relationshipStatusCounts = relationshipRows.reduce((out,row) => { out[row.resolution_status]=(out[row.resolution_status]||0)+1; return out; },{});
+    const relationshipCountByMembership = new Map();
+    for (const row of relationshipRows) { const id=row.linked_membership_id || row.candidate_membership_id; if(id) relationshipCountByMembership.set(id,(relationshipCountByMembership.get(id)||0)+1); }
     $("#igod-membership-crosswalk-summary").innerHTML = [
       metric("Raw IGOD memberships", mx.membership_count || memberships.length, "Directory categories are not legal entity types"),
       metric("Unique exact entity matches", mx.unique_exact_entity_matches || 0, "Name/alias match only; human confirmation pending"),
@@ -383,7 +387,7 @@
       const link = membershipLinks.get(x.membership_id);
       const entityText = link?.canonical_entity_id ? link.canonical_entity_id + " · review pending" : link?.entity_match_status === "ambiguous_exact_name_match" ? "Ambiguous exact match" : "No exact entity match";
       const entityStatus = link?.canonical_entity_id ? "Exact name candidate" : link?.entity_match_status === "ambiguous_exact_name_match" ? "Manual resolution" : "Unreconciled";
-      return `<tr><td>${esc(x.directory_category)}</td><td>${esc(x.display_name)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Website</a>` : "Not listed"}</td><td><div>${esc(entityText)}</div><div class="muted">${esc(entityStatus)}</div></td><td>${esc(x.parent_relationship_status)}</td></tr>`;
+      return `<tr><td>${esc(x.directory_category)}</td><td>${esc(x.display_name)}</td><td>${x.official_website_url ? `<a href="${esc(x.official_website_url)}" target="_blank" rel="noopener">Website</a>` : "Not listed"}</td><td><div>${esc(entityText)}</div><div class="muted">${esc(entityStatus)}</div></td><td>${esc(x.parent_relationship_status)}<div class="muted">${relationshipCountByMembership.get(x.membership_id)||0} linked IGOD child observations · not legal parentage</div></td></tr>`;
     }).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
     const coverageData = data().entity_coverage || {};
     const coverageRows = coverageData.records || [];

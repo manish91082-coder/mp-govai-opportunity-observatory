@@ -2791,3 +2791,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Canonical production homepage and deployed app.js returned HTTP 200; deployed JS contains both P1 category-filter and sort controls.
 - Accepted as a registry review UX increment only. No institution identity, legal status, parentage, ownership or source-data count was changed or promoted.
 - The 67 P1 records remain directory memberships, not verified legal entities; the broader 136-membership crosswalk still has 2 exact name candidates and 134 unmatched memberships. The next substantive registry task is evidence-backed identity and parent relationship resolution, not further cosmetic controls.
+
+### Phase 1 execution checkpoint 14 — full IGOD membership explorer and relationship evidence (26 December 2026)
+- Expanded the full raw IGOD membership explorer from search-only to category filtering across all nine observed directory categories and deterministic sorting by name, category or parent-relationship status.
+- Added the 82-row `igod_relationship_membership_reconciliation` dataset to the browser's parallel dataset loader. The institution workspace now shows the number of linked child-directory observations per membership and a summary of relationship reconciliation outcomes.
+- Existing relationship evidence audit: 82 observations; 74 exact membership-ID links reused; 1 single-suffix variant candidate pending manual review; 7 detail-only unmatched observations. 75 rows have a membership/candidate link; none of these observations independently certifies legal parentage or legal-entity identity.
+- The seven unmatched detail-only observations remain unmerged. No fuzzy matching, auto-creation, ownership inference or legal status promotion was introduced.
+- Added eight regression tests covering all nine category options, accessible controls, filter/sort wiring, dataset loading, the 82-row reconciliation count, non-promotion of legal parentage and preservation of seven unmatched rows.
+- Acceptance pending CI and production runtime checks.
