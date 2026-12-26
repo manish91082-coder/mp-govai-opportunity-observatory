@@ -825,8 +825,8 @@
     "ownership_verified": false,
     "legal_personhood_verified": false,
     "effective_from": null,
-    "relationship_status": "candidate_only_pending_primary_parentage_evidence",
-    "notes": "Child is listed on a category page whose URL contains the organization ID. That category link appears under the named department heading on the IGOD statewide listing. The root profile was not directly retrieved; directory taxonomy only."
+    "relationship_status": "candidate_only_pending_current_primary_parentage_and_DSSF_DIF_reconciliation",
+    "notes": "IGOD category link places the raw membership under Finance, but this is directory taxonomy only. MPHC 2019 departmental roster also lists the Directorate under Finance. DoPPFI official 2024 self-description lists five Finance directorates but omits this Directorate; Department of Posts SB Order 06/2022 generic SOP assigns ASLAAS-5 role to DSSF/DSSOs while its MP Annexure-B lists Directorate of Institutional Finance as the MP contact. Current legal parentage and DSSF/DIF relationship remain unresolved; do not infer merger or legal control."
   },
   {
     "relationship_id": "IGOD-REL-4512-ATTACHED-001",
