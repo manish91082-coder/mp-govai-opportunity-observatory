@@ -524,3 +524,11 @@ If no measurable contribution exists, do not add the work.
 ### Phase 2 validation correction — CI #711
 - Dataset validation and all 233 Python tests passed.
 - JavaScript syntax check found one final literal escaped newline before the existing live database refresh listener. It is corrected in this commit. Awaiting CI confirmation.
+
+
+### Phase 2 acceptance checkpoint — 26 December 2026
+- Final validation run #712 succeeded: dataset validation, all 233 Python tests, and JavaScript syntax checks passed.
+- Production Vercel deployment is READY on commit `7c76fd743979ea7874252a8f92aad11d49c120d2`.
+- Production smoke checks: homepage HTTP 200; deployed `assets/js/app.js` HTTP 200 and contains global search implementation; homepage contains search input and result panel; `/api/health` HTTP 200 with Neon database connected.
+- Phase 2 increment accepted: global snapshot search is deployed. This does not mean the full Phase 2 is complete; browser interaction/accessibility, detail patterns, sorting/pagination and broader workspace acceptance remain open.
+- AI provider remains unconfigured; no AI inference claim is made.

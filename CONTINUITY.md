@@ -2630,3 +2630,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 ### Phase 2 correction 3 — CI #711
 - CI #711: dataset validation and all 233 Python tests passed; one final literal escaped newline remained before the live DB refresh listener.
 - Corrected in this commit; acceptance remains gated on CI green.
+
+
+### Phase 2 acceptance checkpoint — 26 December 2026
+- CI run #712 SUCCESS: dataset validation, 233 Python tests and JavaScript syntax checks passed.
+- Production deployment READY on commit `7c76fd743979ea7874252a8f92aad11d49c120d2`.
+- Homepage HTTP 200; deployed JS asset HTTP 200; global search input/results present; production health API HTTP 200 and Neon connected.
+- Global snapshot search increment accepted. Full Phase 2 remains IN PROGRESS for browser interaction/accessibility, details, sorting/pagination and workspace regression.
+- AI provider still `provider_not_configured`; do not claim live AI.
