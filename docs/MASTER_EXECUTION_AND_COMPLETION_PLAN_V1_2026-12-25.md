@@ -756,3 +756,12 @@ If no measurable contribution exists, do not add the work.
 - P1 progress: 3 institution profiles / 67 P1 candidates. Do not imply broad coverage or validated government opportunities.
 - Production remains on an earlier Vercel build because daily API deployment quota blocked the exact latest-SHA deployment. Retry after quota reset and smoke-test data version.
 - Next research gates: DoPPFI e_DPF attachment, current DPO roster, GeM award/delivery and formal establishment orders; MPPCB official AOC/work order/acceptance/AMC for the 2023 integrated portal SI and RTWQMS follow-on/cancellation status.
+
+
+### Checkpoint 20 — Directorate of Institutional Finance evidence-backed profile
+- Added fourth P1 profile: DIF, linked to existing Finance HOD entity candidate MP-HOD-FINANCE-DIF and IGOD membership IGOD-MP-DIRECTORATES-001.
+- Sources: official 194th SLBC minutes (July 2025), official Annual Credit Plan 2025-26, official 2019 SLBC agenda describing historical HELAMS, and official DoPPFI Finance departmental self-description (2024).
+- Added six process surfaces, seven owner-unvalidated automation hypotheses and three dated historical audit observations. HELAMS current status remains unknown; no current system status inferred.
+- Added three source records, three claims and three source-relationship records; refreshed deterministic evidence quality audit and queue status.
+- No DIF-specific technology tender/AOC or live procurement record verified in this pass.
+- Open gates: current establishment/administrative order, current organogram, HELAMS owner/runtime, FY2026-27 ACP, subsequent SLBC action-taken reports and current technology procurement.

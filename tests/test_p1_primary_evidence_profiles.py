@@ -87,7 +87,36 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertIn("award",t["status"])
   self.assertIn("not_verified",t["status"])
  def test_doppfi_profile_count_updated(self):
-  self.assertEqual(D["count"],3)
+  self.assertEqual(D["count"],4)
   self.assertIn("P1-DOPPFI-001",json.dumps(D))
+ 
+
+ def test_dif_profile_is_linked_to_existing_finance_entity_candidate(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DIF-001")
+  self.assertEqual(x["institution"]["membership_id"],"IGOD-MP-DIRECTORATES-001")
+  self.assertEqual(x["institution"]["canonical_entity_id"],"MP-HOD-FINANCE-DIF")
+  self.assertFalse(x["legal_parentage_verified"])
+  self.assertFalse(x["official_instrument_verified"])
+ def test_dif_slbc_actions_are_source_linked(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DIF-001")
+  self.assertTrue(any(y["evidence_id"]=="EV-DIF-SLBC-MINUTES-194-2025" for y in x["evidence"]))
+  self.assertTrue(any("PM SVANidhi" in y["finding"] for y in x["audit_findings"]))
+ def test_dif_acp_values_are_dated_not_current(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DIF-001")
+  self.assertTrue(any("55 districts" in y["function"] for y in x["mandate_and_functions"]))
+  self.assertTrue(any(y["classification"]=="dated_official_baseline_not_current_performance" for y in x["audit_findings"]))
+ def test_helams_is_historical_and_not_runtime_verified(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DIF-001")
+  h=next(y for y in x["existing_systems"] if "HELAMS" in y["system_name"])
+  self.assertIn("Current availability",h["runtime_status"])
+  self.assertTrue(any(y["evidence_id"]=="EV-DIF-HELAMS-HISTORICAL-2019" for y in x["evidence"]))
+ def test_dif_automation_hypotheses_remain_unvalidated(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DIF-001")
+  self.assertGreaterEqual(len(x["automation_hypotheses"]),5)
+  self.assertTrue(all(y["status"]=="research_hypothesis_not_owner_validated" for y in x["automation_hypotheses"]))
+ def test_dif_profile_does_not_claim_tender_or_system_ownership_without_evidence(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DIF-001")
+  self.assertTrue(any("No DIF-specific technology tender" in y for y in x["gaps"]))
+  self.assertFalse(x["owner_validated"])
  
 if __name__=="__main__":unittest.main()

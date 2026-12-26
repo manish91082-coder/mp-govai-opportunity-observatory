@@ -3,14 +3,14 @@
   "generated_at": "2026-12-26",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "source_count": 255,
-    "linked_to_entity_system_or_tender": 47,
+    "source_count": 258,
+    "linked_to_entity_system_or_tender": 49,
     "evidence_claim_only": 125,
     "no_explicit_relationship": 12,
     "unique_entities_linked": 61,
     "system_observations_linked": 29,
     "tenders_linked": 13,
-    "evidence_claim_links": 219,
+    "evidence_claim_links": 223,
     "membership_linked_sources": 66,
     "sector_roster_linked_sources": 1
   },

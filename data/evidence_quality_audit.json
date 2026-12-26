@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T12:25:00Z",
+  "generated_at": "2026-12-26T13:10:00Z",
   "method": "Deterministic exact-ID and exact-URL audit of the checked-in public research snapshot. No fuzzy matching or inferred relationships.",
   "summary": {
-    "source_records": 255,
-    "evidence_claims": 220,
-    "source_relationship_records": 250,
-    "claims_exact_source_url_match": 220,
+    "source_records": 258,
+    "evidence_claims": 223,
+    "source_relationship_records": 253,
+    "claims_exact_source_url_match": 223,
     "claims_exact_source_url_unmatched": 0,
-    "claims_marked_review_required": 220,
+    "claims_marked_review_required": 223,
     "sources_without_relationship": 5,
     "duplicate_exact_source_url_groups": 3,
     "broken_relationship_references": 0,
@@ -23,12 +23,12 @@
     "S_third_party_index_metadata_only": 1,
     "S_third_party_index_metadata_only_attachment_not_read": 1,
     "S_third_party_page_body_reproduction_original_attachment_not_read": 1,
-    "V1": 171,
+    "V1": 174,
     "V2": 2
   },
   "relationship_status_counts": {
     "evidence_linked": 125,
-    "linked": 46,
+    "linked": 49,
     "membership_linked": 66,
     "sector_roster_linked": 1,
     "unlinked": 12
@@ -44,7 +44,7 @@
     {
       "source_id": "SRC-MP-CLRM-OFFICE-ORDER-299-2025",
       "title": "Office Order No. 299 dated 08 September 2025: Land Resource Management correspondence and seal nomenclature",
-      "url": "https://mppatwari.com/wp-content/uploads/2025/09/%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%A4-%E0%A4%AD%E0%A5%82-%E0%A4%B8%E0%A4ंसाधन160.pdf#page=1",
+      "url": "https://mppatwari.com/wp-content/uploads/2025/09/%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%A4-%E0%A4%AD%E0%A5%82-%E0%A4%Bंसाधन160.pdf#page=1",
       "source_type": "reproduced_office_order_scan",
       "enabled": false,
       "terms_review_status": "pending_manual_review"
@@ -119,11 +119,11 @@
   ],
   "interpretation": [
     "All evidence claims have an exact source_url match in the registered source inventory. Claim records do not currently carry source_id; exact URL is the matching key for this audit.",
-    "All evidence claims marked review_required=true remain in a review queue; this flag does not mean that claims are false or unusable.",
-    "Source records without a source_relationship record remain in the source inventory and are not silently discarded.",
-    "Duplicate exact URLs may represent distinct records pointing to a shared landing page or an ingestion duplicate; do not merge automatically.",
-    "Relationship foreign-key references checked against source, claim, institution, system and tender IDs are reported separately; no fuzzy matching is used.",
-    "Departments and entities datasets share entity IDs by representation overlap. Consumers should deduplicate by entity_id when combining these arrays; this is not an intra-file duplicate.",
+    "All evidence claims marked review_required=true remain in a review queue; this flag does not mean claims are false or unusable.",
+    "Source records without a source_relationship record remain visible and are not silently discarded.",
+    "Duplicate exact URLs may represent distinct records or ingestion duplicates; do not merge automatically.",
+    "Relationship foreign-key references are checked against source, claim, institution, system and tender IDs; no fuzzy matching is used.",
+    "Departments and entities datasets share entity IDs by representation overlap. Consumers should deduplicate by entity_id when combining these arrays.",
     "Tender verification and workflow-gap confirmation are independent acceptance gates. Candidate records are not promoted by this audit."
   ]
 }

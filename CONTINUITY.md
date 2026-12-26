@@ -2906,3 +2906,15 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - P1 evidence profile count is now 3: DTCP, MPPCB and DoPPFI. Only 3 of 67 P1 queue candidates have institution profiles; this is not statewide completion.
 - Current GitHub main HEAD: `bbb29295722f40e949bd017059c1e361a45a2c62`.
 - Production deployment remains behind latest data commit due Vercel daily deployment API quota; latest data must not be described as live until a new exact-SHA deployment and smoke verification succeeds.
+
+
+### Phase 1 execution checkpoint 20 — Directorate of Institutional Finance (26 December 2026)
+- Selected P1 candidate IGOD-MP-DIRECTORATES-001, DIF, due direct relevance to statewide credit planning, MSME/agriculture finance, financial inclusion and cross-government/bank coordination.
+- Linked DIF to existing entity candidate MP-HOD-FINANCE-DIF. Official DoPPFI Finance page (last updated 12-Dec-2024) lists DIF among five Finance Department directorates; formal current establishment/administrative order and 2026 sanctioned organogram remain unverified.
+- Reviewed official 194th SLBC minutes (meeting 10-Jul-2025, DIF forwarding note 22-Jul-2025): low-CD-ratio district action plans, Singrauli credit uptake, financial inclusion saturation camps, 56 DFS-identified bank branch locations, PM SVANidhi follow-up, DCC meeting coordination and NPA/SARFAESI matters.
+- Reviewed official Annual Credit Plan 2025-26: consolidation of district plans from 55 districts with bank/district/block-wise tables; outlay ₹4,19,110 crore, Agriculture ₹1,46,034 crore, MSME ₹1,33,971 crore. March 2025 indicators are dated baselines only.
+- Reviewed official 2019 SLBC agenda describing historical HELAMS: online registration, bank status updates, tracking through first instalment, feedback and multi-level monitoring. Dataset period 01-Apr-2013 to 10-Oct-2019; current runtime/owner unknown.
+- Added six process surfaces, seven owner-unvalidated automation hypotheses, three dated audit observations, four evidence references, three source/claim/relationship records and regression tests. No borrower, beneficiary, bank-customer or employee personal data ingested.
+- No DIF-specific technology tender/AOC or live procurement record verified in this pass; absence in dataset is not proof none exists.
+- Updated P1 and IGOD identity queues. Legal instrument, 2026 organogram, HELAMS runtime and current FY2026-27 ACP remain open.
+- Next: retrieve DIF establishment/administrative orders; verify HELAMS; obtain FY2026-27 ACP and subsequent SLBC action-taken reports; continue next P1 profile. In parallel, retry blocked DoPPFI e_DPF attachment and MPPCB official AOC/work-order research when access permits.
