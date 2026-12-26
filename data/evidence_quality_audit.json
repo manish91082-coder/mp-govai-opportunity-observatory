@@ -119,11 +119,11 @@
   ],
   "interpretation": [
     "All evidence claims have an exact source_url match in the registered source inventory. Claim records do not currently carry source_id; exact URL is the matching key for this audit.",
-    "All evidence claims marked review_required=true remain in a review queue; this flag does not mean claims are false or unusable.",
-    "Source records without a source_relationship record remain visible and are not silently discarded.",
-    "Duplicate exact URLs may represent distinct records or ingestion duplicates; do not merge automatically.",
-    "Relationship foreign-key references are checked against source, claim, institution, system and tender IDs; no fuzzy matching is used.",
-    "Departments and entities datasets share entity IDs by representation overlap. Consumers should deduplicate by entity_id when combining these arrays.",
+    "All evidence claims marked review_required=true remain in a review queue; this flag does not mean that claims are false or unusable.",
+    "Source records without a source_relationship record remain in the source inventory and are not silently discarded.",
+    "Duplicate exact URLs may represent distinct records pointing to a shared landing page or an ingestion duplicate; do not merge automatically.",
+    "Relationship foreign-key references checked against source, claim, institution, system and tender IDs are reported separately; no fuzzy matching is used.",
+    "Departments and entities datasets share entity IDs by representation overlap. Consumers should deduplicate by entity_id when combining these arrays; this is not an intra-file duplicate.",
     "Tender verification and workflow-gap confirmation are independent acceptance gates. Candidate records are not promoted by this audit."
   ]
 }
