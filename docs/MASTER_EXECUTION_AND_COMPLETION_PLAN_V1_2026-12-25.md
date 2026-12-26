@@ -731,3 +731,11 @@ If no measurable contribution exists, do not add the work.
 - Production smoke tests: homepage, app.js, data.js and P1 profile JSON returned HTTP 200; two profiles are served, including MPPCB with 8 evidence references, 4 system groups, 3 processes, 3 audit findings and historical procurement record. Process and procurement renderer present.
 - Acceptance is static asset/data smoke only, not human visual/browser acceptance or Government owner validation.
 - Next: resolve MPPCB current field office roster and subsequent procurement history; proceed to next evidence-backed P1 profile.
+
+### Phase 1 execution checkpoint 18 — MPPCB monitoring rollout and tender status reconciliation
+- Added two official MPPCB ESC circulars: 04-Nov-2025 CAAQMS-to-CPCB connectivity instruction (13 named RO addressees) and 13-Nov-2025 >100 KLD real-time monitoring instruction (15 named RO jurisdictions). Completion is unknown.
+- Added ESC as an existing monitoring coordination/server capability and two documented monitoring rollout processes.
+- Retained four distinct dated field-office observations: website 14 RO + 3 District; 26-Jun-2023 pre-RFP 15 RO + 3 District; Nov-2025 operational circular addressee lists 13 and 15. These are not conflated into a sanctioned office count.
+- Corrected CMMS pre-RFP consultation date to 26-Jun-2023 (prior 2019 metadata label was erroneous).
+- Added state eProcurement tender MPPCB/RTWQMS/2025-2026, ID 2025_MPPCB_416045_1, published 11-Apr-2025, bid close 27-May-2025, indexed latest corrigendum cancellation. No active status claimed; cancellation order/reason, retender and award unknown.
+- Dashboard now displays office-count observations and tender identity/status fields. Added regression tests. CI/deployment acceptance pending.

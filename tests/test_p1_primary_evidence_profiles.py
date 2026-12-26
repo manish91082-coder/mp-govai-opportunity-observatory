@@ -45,4 +45,25 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertIn("Documented operational processes",APP)
   self.assertIn("Technology procurement history / references",APP)
 
+
+ def test_mppcb_office_count_observations_are_not_conflated(self):
+  m=next(x for x in D["profiles"] if x["profile_id"]=="P1-MPPCB-001")
+  self.assertEqual(len(m["field_office_observations"]),4)
+  self.assertTrue(all("not_" in x["classification"] or "claim" in x["classification"] or "list" in x["classification"] for x in m["field_office_observations"]))
+  self.assertTrue(any("14 Regional Offices" in x["observation"] for x in m["field_office_observations"]))
+  self.assertTrue(any("15 RO jurisdictions" in x["observation"] for x in m["field_office_observations"]))
+ def test_mppcb_2025_tender_cancellation_is_not_active(self):
+  m=next(x for x in D["profiles"] if x["profile_id"]=="P1-MPPCB-001")
+  x=next(x for x in m["technology_procurement"] if x.get("tender_id")=="2025_MPPCB_416045_1")
+  self.assertIn("cancelled",x["status"])
+  self.assertEqual(x["tender_reference"],"MPPCB/RTWQMS/2025-2026")
+ def test_mppcb_nov_2025_monitoring_orders_are_documented(self):
+  m=next(x for x in D["profiles"] if x["profile_id"]=="P1-MPPCB-001")
+  self.assertTrue(any(x["evidence_id"]=="EV-MPPCB-CAAQMS-ORDER-2025" for x in m["evidence"]))
+  self.assertTrue(any("CAAQMS connectivity reconciliation" in x["process"] for x in m["processes"]))
+  self.assertTrue(any("ESC central monitoring server" in x["system_name"] for x in m["existing_systems"]))
+ def test_dashboard_renders_field_office_and_tender_identity(self):
+  self.assertIn("Field-office coverage evidence",APP)
+  self.assertIn("x.tender_reference",APP)
+
 if __name__=="__main__":unittest.main()

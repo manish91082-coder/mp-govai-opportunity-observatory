@@ -694,16 +694,17 @@
           "confidence": "high_for_historical_audit_observations"
         },
         {
-          "evidence_id": "EV-MPPCB-RFP-2019",
+          "evidence_id": "EV-MPPCB-PRE-RFP-2023",
           "publisher": "Madhya Pradesh Pollution Control Board",
           "title": "Invitation for Pre-RFP Consultation — Consent Management and Monitoring System",
           "url": "https://www.mppcb.mp.gov.in/proc/RFP_Pre-Conference_Meeting.pdf",
-          "locator": "Invitation, pages 1-2; publication date not visible in inspected copy",
-          "published": null,
+          "locator": "Invitation letter and pre-RFP consultation meeting dated 26-Jun-2023, PDF page 1",
+          "published": "2023-06-26",
           "source_class": "official_board_historical_procurement_planning_document",
           "claims": [
             "MPPCB describes itself as statutory organisation constituted in 1974",
-            "Pre-RFP scope includes consent, inspection, lab, waste, real-time monitoring, IoT, legal and grievance modules"
+            "Pre-RFP scope includes consent, inspection, lab, waste, real-time monitoring, IoT, legal and grievance modules",
+            "Pre-RFP consultation was scheduled for 26 June 2023; earlier dataset label 2019 was incorrect and is corrected in this checkpoint."
           ],
           "confidence": "high_for_document_contents; current tender/award status unknown"
         },
@@ -724,11 +725,11 @@
       "gaps": [
         "Exact constituting notification / Gazette instrument not separately retrieved",
         "Current board composition, appointment and administrative control orders not verified",
-        "Official site and pre-RFP document differ on regional office count (14 regional + 3 district on introduction page versus 15 regional + 3 district in pre-RFP notice); current sanctioned/operating office roster unresolved",
         "XGN, IEMS, RTPMS and e-Office actual production runtime, API, uptime, data owner and integration status not tested",
         "Historical pre-RFP consultation date, subsequent RFP publication, award, implementation and AMC status not verified",
         "Current status of CAG findings after audit period not established",
-        "No active MPPCB tender linked or verified in this profile"
+        "No active MPPCB tender linked or verified in this profile",
+        "Current sanctioned field-office establishment roster not verified. Four non-equivalent observations are retained: official website says 14 RO + 3 District; 26-Jun-2023 pre-RFP says 15 RO + 3 District; 04-Nov-2025 CAAQMS circular names 13 RO addressees; 13-Nov-2025 RTM circular names 15 RO jurisdictions. Circular addressee lists are operational jurisdictions, not proof of sanctioned office count."
       ],
       "next_verification_actions": [
         "Retrieve current board constitution/appointment and Environment Department administrative orders",
@@ -741,7 +742,41 @@
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "owner_validated": false
+      "owner_validated": false,
+      "field_office_observations": [
+        {
+          "observation": "Official MPPCB Introduction page states 14 Regional Offices and 3 District Offices.",
+          "date_observed": "web page observed 2026-12-26; page content undated",
+          "source_evidence_ids": [
+            "EV-MPPCB-INTRO-2026"
+          ],
+          "classification": "official_website_claim_not_sanctioned_roster"
+        },
+        {
+          "observation": "MPPCB pre-RFP invitation dated 26 June 2023 states 15 Regional Offices and 3 District Offices.",
+          "date_observed": "2023-06-26",
+          "source_evidence_ids": [
+            "EV-MPPCB-PRE-RFP-2023"
+          ],
+          "classification": "dated_pre_rfp_document_claim"
+        },
+        {
+          "observation": "04 November 2025 CAAQMS connectivity circular addresses 13 named RO locations: Bhopal, Chhindwara, Gwalior, Indore, Jabalpur, Mandideep, Pithampur, Rewa, Sagar, Satna, Shahdol, Singrauli and Ujjain.",
+          "date_observed": "2025-11-04",
+          "source_evidence_ids": [
+            "EV-MPPCB-CAAQMS-ORDER-2025"
+          ],
+          "classification": "operational_circular_addressee_list_not_complete_establishment_roster"
+        },
+        {
+          "observation": "13 November 2025 >100 KLD RTM circular addresses 15 RO jurisdictions: Bhopal, Chhindwara, Dhar, Gwalior, Guna, Indore, Jabalpur, Katni, Mandideep, Rewa, Sagar, Satna, Shahdol, Singrauli and Ujjain.",
+          "date_observed": "2025-11-13",
+          "source_evidence_ids": [
+            "EV-MPPCB-RTM-100KLD-ORDER-2025"
+          ],
+          "classification": "operational_circular_addressee_list_not_complete_establishment_roster"
+        }
+      ]
     }
   ]
 }

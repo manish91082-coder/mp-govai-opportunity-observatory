@@ -2864,3 +2864,15 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Production smoke tests returned HTTP 200 for homepage, app.js, data.js and `data/p1_primary_evidence_profiles.json`. The dataset exposes 2 profiles; MPPCB profile P1-MPPCB-001 includes 8 evidence references, 4 system groups, 3 process surfaces, 3 audit findings and historical procurement status. Deployed renderer includes process and procurement sections.
 - Smoke acceptance covers assets/data and renderer presence, not a human visual/browser interaction test, runtime verification of MPPCB systems, or Government owner validation.
 - Next execution: verify MPPCB current field office roster and subsequent system-integrator procurement/award history; then create the next evidence-backed P1 profile (prefer an institution with accessible CAG/official primary evidence). Keep all 67 P1 memberships as a queue, not claim completed coverage.
+
+### Phase 1 execution checkpoint 18 — MPPCB monitoring rollout and tender status reconciliation (26 December 2026)
+- Extended `P1-MPPCB-001` with primary operational evidence from two MPPCB Environment Surveillance Centre circulars:
+  - Letter 182/HOPCB/ERC/2025 dated 04-Nov-2025: asks 13 named RO locations to map industrial CAAQMS and report connectivity to CPCB central server.
+  - Letter 188/HOPCB/ERC/2025 dated 13-Nov-2025: asks 15 named RO jurisdictions to pursue real-time monitoring installation/connectivity for industries generating >100 KLD wastewater and report to ESC.
+- Added ESC as an existing central monitoring coordination/server capability and documented two operational processes: CAAQMS-to-CPCB connectivity reconciliation and >100 KLD real-time monitoring rollout. Completion status remains unknown; the instruction is not evidence of compliance.
+- Reconciled MPPCB field office count discrepancy without forcing a false answer. Four observations are retained separately: official Introduction page says 14 Regional + 3 District; 26-Jun-2023 pre-RFP says 15 Regional + 3 District; 04-Nov-2025 circular addresses 13 RO locations; 13-Nov-2025 circular addresses 15 RO jurisdictions. Dated circular addressee lists are not treated as sanctioned establishment roster.
+- Corrected prior source metadata error: MPPCB CMMS pre-RFP consultation is dated 26-Jun-2023, not 2019. The old evidence identifier EV-MPPCB-RFP-2019 was replaced by EV-MPPCB-PRE-RFP-2023.
+- Added verified state eProcurement record: MPPCB/RTWQMS/2025-2026, Tender ID 2025_MPPCB_416045_1; published 11-Apr-2025, bid close 27-May-2025; latest indexed corrigendum lists cancellation. It is recorded as cancelled, not active. Cancellation order/reason and subsequent retender/award remain unverified.
+- Dashboard now renders dated field-office observations and tender reference/ID, publication/closing dates and status. Regression tests added for office-count non-conflation, cancelled tender handling, monitoring circular/process evidence and renderer.
+- Dataset retains institutional-level evidence only; industry contact details and personal data from circular annexures are not ingested.
+- CI and exact-commit production verification pending.
