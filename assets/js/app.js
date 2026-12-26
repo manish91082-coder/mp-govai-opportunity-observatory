@@ -404,8 +404,6 @@
       return text.includes(q) && (state.entityType === "all" || x.entity_type === state.entityType);
     });
     $("#entity-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.name_hi || x.name)}</td><td>${esc(x.entity_type || "department")}</td><td>${badge(x.classification_status || x.record_status || x.verification_status)}</td><td>${esc(x.last_reviewed_at || "")}</td></tr>`).join("") : `<tr><td colspan="4" class="empty">${t("noRecords")}</td></tr>`;
-  }
-
     initEnhancedTables();
   }
 
@@ -472,8 +470,6 @@
       const deadline = x.revised_deadline || x.original_deadline || "Not published";
       return `<tr><td><strong>${esc(x.title)}</strong><div class="muted">${esc(x.reference_number || "Reference not disclosed")}</div></td><td>${esc(issuerName)}${x.issuer_resolution_status ? `<div class="muted">${esc(x.issuer_resolution_status)}</div>` : ""}</td><td>${categories}</td><td>${esc(deadline)}</td><td>${badge(x.current_status || "unknown")}</td><td>${esc(x.last_verified_at || "Not verified")}</td><td><a href="${esc(x.official_portal_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`;
     }).join("") : `<tr><td colspan="7" class="empty">${t("noRecords")}<div class="muted">${state.lang === "hi" ? "खाली सूची का अर्थ यह नहीं कि कोई टेंडर जारी नहीं हुआ; पहले स्रोत समीक्षा और data ingestion पूरा होना चाहिए।" : "An empty list does not mean no tenders were issued; source review and data ingestion are still pending."}</div></td></tr>`;
-  }
-
     initEnhancedTables();
   }
 
@@ -653,17 +649,12 @@
       const detail = r ? [r.related_entity_ids.length+" entities",r.related_system_observation_ids.length+" systems",r.related_tender_ids.length+" tenders",r.related_claim_ids.length+" claims"].join(" · ") : "No crosswalk record";
       return `<tr><td><strong>${esc(s.title || s.source_id)}</strong><div class="muted">${esc(s.source_id || "")}</div></td><td>${esc(s.publisher || s.host || "")}</td><td>${esc(String(s.source_type || "unclassified").replaceAll("_"," "))}</td><td><div>${esc(relationText)}</div><div class="muted">${esc(detail)}</div></td><td>${badge(state)}<div class="muted">${esc(s.last_verified_at || "Not recorded")}</div></td><td><a href="${esc(s.url || "#")}" target="_blank" rel="noopener">Open source ↗</a></td></tr>`;
     }).join("") : `<tr><td colspan="6" class="empty">No matching resources. Try a broader search.</td></tr>`;
-  }
-
     initEnhancedTables();
   }
 
   function renderEvidence() {
     const rows = arr("evidence_claims");
     $("#evidence-table").innerHTML = rows.length ? rows.map(x => `<tr><td>${esc(x.claim_id)}</td><td>${esc(x.claim_text)}</td><td>${esc(x.evidence_grade || "U")}</td><td>${esc(x.retrieved_at || "")}</td><td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">${t("source")}</a></td></tr>`).join("") : `<tr><td colspan="5" class="empty">${t("noRecords")}</td></tr>`;
-  }
-
-
     initEnhancedTables();
   }
 
@@ -860,6 +851,7 @@
     body.innerHTML='<tr><td colspan="7">Loading live records…</td></tr>';
     try {const r=await fetch(API_BASE+"/api/tenders?q="+q+"&status="+status+"&limit=100",{headers:{"Accept":"application/json"},cache:"no-store"});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.error||"Tender query failed");
       body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{},issuer=x.issuer_name_hi||x.issuer_name||v.issuer_name_as_published||v.issuing_entity_name||"Unresolved issuer",cats=Array.isArray(v.category)?v.category.join(", "):"Classification pending",url=x.official_url||v.official_portal_url||"",source=url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">Official record</a>':"Not supplied";return '<tr><td><strong>'+esc(x.title)+'</strong><div class="muted">'+esc(x.reference_no||"Reference not disclosed")+'</div><div class="muted">'+esc(x.tender_id)+'</div></td><td>'+esc(issuer)+'<div class="muted">'+esc(v.issuer_resolution_status||"issuer status not supplied")+'</div></td><td>'+esc(cats)+'</td><td>'+esc(v.revised_deadline||v.original_deadline||"Not published")+'</td><td>'+badge(x.lifecycle_status)+'</td><td>'+esc(v.verification_status||"Not recorded")+'<div class="muted">'+esc(x.last_verified_at||"Not verified")+'</div></td><td>'+source+'</td></tr>'}).join(""):'<tr><td colspan="7" class="empty">No matching database records.</td></tr>';
+      initEnhancedTables();
       meta.textContent="Live Neon records · "+d.total+" matching · showing "+d.records.length+" · "+d.as_of;
     }catch(e){body.innerHTML='<tr><td colspan="7" class="empty">Live tender query unavailable: '+esc(e.message||e)+'</td></tr>';meta.textContent="Database query failed. Static snapshot remains separate.";}
   }
