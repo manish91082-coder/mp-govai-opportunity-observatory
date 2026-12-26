@@ -88,7 +88,7 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertIn("award",t["status"])
   self.assertIn("not_verified",t["status"])
  def test_doppfi_profile_count_updated(self):
-  self.assertEqual(D["count"],6)
+  self.assertEqual(D["count"],7)
   self.assertIn("P1-DOPPFI-001",json.dumps(D))
  
 
@@ -172,5 +172,33 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertEqual(len(rows),5)
   self.assertTrue(all(x["verification_status"]=="pending" for x in rows))
   self.assertTrue(all(x["technology_relevance_candidate"]=="non_technology_goods_candidate" for x in rows))
+
+
+ def test_sainik_welfare_profile_is_linked_and_parentage_is_unverified(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSW-001")
+  self.assertEqual(x["institution"]["membership_id"],"IGOD-MP-DIRECTORATES-005")
+  self.assertEqual(x["institution"]["canonical_entity_id"],"MP-HOD-HOME-SAINIK-WELFARE")
+  self.assertFalse(x["legal_parentage_verified"])
+  self.assertFalse(x["official_instrument_verified"])
+ def test_sainik_welfare_existing_msainik_is_not_duplicated(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSW-001")
+  self.assertTrue(any(y["system_name"].startswith("mSainik") for y in x["existing_systems"]))
+  self.assertIn("Do not propose replacement",x["existing_systems"][0]["system_relationship"])
+ def test_sainik_welfare_network_is_24_zsb_55_districts_and_17_rest_houses(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSW-001")
+  n=x["administrative_network"]
+  self.assertEqual(n["reported_zila_sainik_boards"],24)
+  self.assertEqual(len(n["zila_sainik_boards"]),24)
+  self.assertEqual(n["reported_district_coverage"],55)
+  self.assertEqual(len(n["sainik_rest_house_locations"]),17)
+ def test_sainik_welfare_hypotheses_remain_unvalidated(self):
+  x=next(x for x in D["profiles"] if x["profile_id"]=="P1-DSW-001")
+  self.assertGreaterEqual(len(x["automation_hypotheses"]),7)
+  self.assertTrue(all(y["status"]=="research_hypothesis_not_owner_validated" for y in x["automation_hypotheses"]))
+ def test_sainik_welfare_taxi_tender_is_secondary_and_not_verified(self):
+  rows=[x for x in TENDER_DATA if x.get("tender_id")=="GEM-2026-B-7941804"]
+  self.assertEqual(len(rows),1)
+  self.assertEqual(rows[0]["verification_status"],"secondary")
+  self.assertEqual(rows[0]["current_status"],"unknown")
 
 if __name__=="__main__":unittest.main()
