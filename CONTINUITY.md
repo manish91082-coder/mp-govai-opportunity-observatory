@@ -2615,3 +2615,8 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Searches public snapshot records for departments, institutions, tenders, sources, digital systems, statewide process observations and evidence claims; supports Ctrl/Cmd+K, Enter and Escape.
 - Search is snapshot-only, not full live DB or semantic search.
 - Phase 2 remains IN PROGRESS pending browser acceptance, detail/accessibility patterns, sorting/pagination and full workspace regression checks.
+
+
+### Phase 2 correction — CI #709
+- CI #709: 233 Python tests and dataset validation passed; JavaScript syntax failed on a literal escaped newline before `function speakDemo`.
+- Follow-up fix removes the literal escape and corrects global-search whitespace tokenization. Acceptance awaits rerun.

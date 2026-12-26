@@ -508,3 +508,9 @@ If no measurable contribution exists, do not add the work.
 - Evidence results filter the evidence table; entity/tender/source/process/system results route to the relevant workspace.
 - Responsive styling and accessible input/listbox labelling added.
 - Phase 2 remains IN PROGRESS pending browser acceptance, detail/accessibility patterns, sorting/pagination and full workspace regression checks.
+
+
+### Phase 2 validation finding — CI #709
+- Dataset validation and all 233 Python tests passed.
+- JavaScript syntax check failed because the global-search insertion contained a literal escaped newline before `function speakDemo`. The same patch also had an over-escaped whitespace regex.
+- Both are corrected in the follow-up commit. Do not call Phase 2 increment accepted until CI passes.

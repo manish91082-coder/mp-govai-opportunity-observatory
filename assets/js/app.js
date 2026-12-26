@@ -1021,7 +1021,7 @@
     if (!input || !panel) return;
     const query = input.value.trim().toLocaleLowerCase();
     if (query.length < 2) { panel.hidden = true; panel.replaceChildren(); state.globalResults = []; return; }
-    const terms = query.split(/\\s+/).filter(Boolean);
+    const terms = query.split(/\s+/).filter(Boolean);
     const results = buildGlobalSearchIndex().filter(row => terms.every(term => row.haystack.includes(term))).slice(0, 12);
     state.globalResults = results;
     panel.innerHTML = results.length ? results.map((row, index) => `<button type="button" class="global-search-result" data-global-result="${index}"><span class="global-result-title">${esc(row.title)}</span><span class="global-result-meta">${esc(row.type)} · ${esc(row.subtitle)}</span></button>`).join("") : `<div class="global-search-empty">${state.lang === "hi" ? "कोई मेल खाता रिकॉर्ड नहीं मिला।" : "No matching records found."}</div>`;
@@ -1037,7 +1037,8 @@
     $("#global-search-results").hidden = true;
     $("#global-search").blur();
   }
-\n  function speakDemo() {
+
+  function speakDemo() {
     const transcript = state.lang === "hi"
       ? "यह एक उदाहरणात्मक, प्रस्तावित कार्यप्रवाह है। कर्मचारी अनुरोध और दस्तावेज़ दर्ज करता है। सिस्टम नियमों और उपलब्ध रिकॉर्ड के आधार पर प्रारंभिक जाँच तथा मसौदा तैयार करता है। कर्मचारी परिणाम की समीक्षा करता है। जहाँ आवश्यक हो, अधिकृत अधिकारी ही अंतिम निर्णय और स्वीकृति देता है। यह लाइव सरकारी एकीकरण नहीं है।"
       : "This is an illustrative proposed workflow. An employee submits a request and supporting documents. The system performs preliminary checks and prepares a draft using configured rules and available records. The employee reviews the result. Where required, only the authorised officer makes the final decision and approval. This is not a live government integration.";
