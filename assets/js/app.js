@@ -989,7 +989,8 @@
   function render() {
     if (!window.GOVAI) return;
     renderDataHealth();
-    renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence(); renderDprStudio();\n    initEnhancedTables();
+    renderOverview(); renderEntities(); renderTenders(); renderOpportunities(); renderEvidence(); renderDprStudio();
+    initEnhancedTables();
     $("#studio-note").textContent = t("proposalNote");
     $("#nav-label-overview").textContent = t("overview");
     $("#nav-label-assistant").textContent = t("assistant");
