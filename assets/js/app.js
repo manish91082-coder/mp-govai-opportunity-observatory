@@ -875,9 +875,9 @@
   }
   async function loadLiveTenders() {
     const body=$("#live-tender-table"),meta=$("#live-tender-meta");if(!body||!meta)return;
-    const q=encodeURIComponent($("#live-tender-search")?.value||""),status=encodeURIComponent($("#live-tender-status")?.value||"all");
+    const q=encodeURIComponent($("#live-tender-search")?.value||""),status=encodeURIComponent($("#live-tender-status")?.value||"all"),sort=encodeURIComponent($("#live-tender-sort")?.value||"recent");
     body.innerHTML='<tr><td colspan="7">Loading live records…</td></tr>';
-    try {const r=await fetch(API_BASE+"/api/tenders?q="+q+"&status="+status+"&limit=100",{headers:{"Accept":"application/json"},cache:"no-store"});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.error||"Tender query failed");
+    try {const r=await fetch(API_BASE+"/api/tenders?q="+q+"&status="+status+"&sort="+sort+"&limit=100",{headers:{"Accept":"application/json"},cache:"no-store"});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.error||"Tender query failed");
       body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{},issuer=x.issuer_name_hi||x.issuer_name||v.issuer_name_as_published||v.issuing_entity_name||"Unresolved issuer",cats=Array.isArray(v.category)?v.category.join(", "):"Classification pending",url=x.official_url||v.official_portal_url||"",source=url?"Source reference stored · open details for provenance":"Source reference not supplied";return '<tr><td><button type="button" class="record-detail-trigger" data-detail-type="tender" data-detail-id="'+esc(x.tender_id)+'" data-detail-live="true">'+esc(x.title)+'</button><div class="muted">'+esc(x.reference_no||"Reference not disclosed")+'</div><div class="muted">'+esc(x.tender_id)+'</div></td><td>'+esc(issuer)+'<div class="muted">'+esc(v.issuer_resolution_status||"issuer status not supplied")+'</div></td><td>'+esc(cats)+'</td><td>'+esc(v.revised_deadline||v.original_deadline||"Not published")+'</td><td>'+badge(x.lifecycle_status)+'</td><td>'+esc(v.verification_status||"Not recorded")+'<div class="muted">'+esc(x.last_verified_at||"Not verified")+'</div></td><td>'+source+'</td></tr>'}).join(""):'<tr><td colspan="7" class="empty">No matching database records.</td></tr>';
       initEnhancedTables();
       meta.textContent="Live Neon records · "+d.total+" matching · showing "+d.records.length+" · "+d.as_of;
@@ -1554,6 +1554,7 @@
   $("#live-entity-refresh")?.addEventListener("click", loadLiveEntities);
   $("#live-tender-search")?.addEventListener("input", loadLiveTenders);
   $("#live-tender-status")?.addEventListener("change", loadLiveTenders);
+  $("#live-tender-sort")?.addEventListener("change", loadLiveTenders);
   $("#live-tender-refresh")?.addEventListener("click", loadLiveTenders);
   $("#assistant-form")?.addEventListener("submit", askAssistant);
   $("#assistant-clear")?.addEventListener("click", () => { $("#assistant-messages").replaceChildren(); });

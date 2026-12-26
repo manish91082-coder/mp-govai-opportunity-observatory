@@ -633,3 +633,10 @@ If no measurable contribution exists, do not add the work.
 - Vercel deployment for commit 4d749ee is READY.
 - Production health: HTTP 200, database connected. Tender document manifest endpoint: HTTP 200 with explicit empty response for a deliberately nonexistent test ID. Deployed JS includes the manifest integration.
 - No document/tender was created or fabricated. This accepts only the metadata manifest surface; document storage, ingestion, OCR, viewer and full-text search remain open.
+
+### Phase 2 execution checkpoint 11 — server-side tender sorting (26 December 2026)
+- Added allowlisted API sorting for recency, title ascending/descending, deadline ascending/descending, issuer and lifecycle status.
+- Added a labelled selector to the live Tender Explorer; changing it reloads the live database API.
+- Ordering expressions come from a fixed allowlist, not arbitrary user input.
+- Added four regression tests. Production sort-mode smoke, CI and deployment verification are pending.
+- Browser end-to-end acceptance and tender document ingestion/viewer remain open.

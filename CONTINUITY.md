@@ -2748,3 +2748,11 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - Canonical production /api/health returned HTTP 200 with database connected; /api/tender-documents?tender_id=MPGOVAI-TEST-NONEXISTENT returned HTTP 200 and an honest empty manifest; deployed JS returned HTTP 200 and contains the in-platform manifest integration.
 - The test tender ID was deliberately nonexistent and used only to verify the endpoint empty-state contract. No tender or document record was created.
 - Accepted as a metadata-surface increment only. It is not document ingestion/viewer acceptance.
+
+### Phase 2 execution checkpoint 11 — server-side tender sorting (26 December 2026)
+- Added an allowlisted server-side sort parameter to GET /api/tenders: recently verified (default), title ascending/descending, deadline earliest/latest, issuer ascending and lifecycle status.
+- Added a visible, labelled sort selector to the live tender explorer and wired changes to reload the Neon-backed API query.
+- Sort SQL fragments are selected only from a fixed allowlist; user input is never interpolated as an arbitrary ORDER BY expression.
+- Added four regression tests covering supported sort modes, API parameter wiring, labelled UI control and injection-safe allowlisting.
+- This improves tender discovery UX but does not establish document ingestion, complete tender coverage, or browser end-to-end acceptance.
+- Before accepting, validate all sort modes against production API and run CI/deployment checks.
