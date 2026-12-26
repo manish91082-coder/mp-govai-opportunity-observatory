@@ -2605,3 +2605,13 @@ Next execution: create a read-only JSON alias integrity check and unit test; the
 - AI production health remains `provider_not_configured`; no real model inference. Phase 1 remains PARTIAL.
 - Next parallel-safe work: Phase 2 UI acceptance/fixes independent of AI key; continue bounded registry/system/process/tender research; do not enable unattended collection until per-source access gates pass.
 - Current code commit deployed: `0caaef8f237e9dbeb02def475e2d37b5d42353f3`; current docs-only main head before this checkpoint update: `f702347163993dd80d0892635f6f63f809311abd`.
+
+
+---
+
+## Execution checkpoint 2 — 26 December 2026
+
+- Phase 2 increment: global cross-workspace search added to topbar.
+- Searches public snapshot records for departments, institutions, tenders, sources, digital systems, statewide process observations and evidence claims; supports Ctrl/Cmd+K, Enter and Escape.
+- Search is snapshot-only, not full live DB or semantic search.
+- Phase 2 remains IN PROGRESS pending browser acceptance, detail/accessibility patterns, sorting/pagination and full workspace regression checks.

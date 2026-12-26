@@ -496,3 +496,15 @@ If no measurable contribution exists, do not add the work.
 - Start Phase 2 UI acceptance and fixes that do not depend on model inference: universal help/tooltips, sorting, global search, accessible detail patterns, truthful UI copy and status states.
 - Continue bounded entity/system/process/tender research workstreams using existing canonical IDs, but do not enable unattended collection until source permissions are documented.
 - Do not dispatch database sync until exact workflow/secret prerequisites and current source snapshot reconciliation are verified.
+
+
+---
+
+## Execution checkpoint 2 — Phase 2 global search (26 December 2026)
+
+- Implemented cross-workspace, read-only global search over public snapshot datasets: departments, institutions, tenders, sources, digital-system observations, statewide process observations and evidence claims.
+- Requires two characters, matches all query terms, escapes rendered values, caps results at 12 and opens the relevant workspace. Ctrl/Cmd+K focuses search; Enter opens first result; Escape closes results.
+- Explicitly snapshot-only, not complete live-DB search or AI semantic search.
+- Evidence results filter the evidence table; entity/tender/source/process/system results route to the relevant workspace.
+- Responsive styling and accessible input/listbox labelling added.
+- Phase 2 remains IN PROGRESS pending browser acceptance, detail/accessibility patterns, sorting/pagination and full workspace regression checks.

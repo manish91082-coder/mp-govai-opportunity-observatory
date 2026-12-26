@@ -1,7 +1,7 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const API_BASE = "";
-  const state = { tab: "overview", lang: "hi", query: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
+  const state = { tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", entityType: "all", tenderStatus: "all", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", assistant: "AI Research Assistant", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -997,7 +997,47 @@
     $("#language-toggle").textContent = state.lang === "hi" ? "EN" : "हिंदी";
   }
 
-  function speakDemo() {
+
+  // Global cross-workspace search: read-only navigation over the public research snapshot.
+  function buildGlobalSearchIndex() {
+    const rows = [];
+    const add = (items, type, tab, fields, labelKey) => items.forEach(item => {
+      const title = item[labelKey] || item.name_hi || item.name || item.title || item.claim_text || item.process_name || item.source_id || "Untitled record";
+      const subtitle = item.entity_id || item.tender_id || item.source_id || item.system_id || item.claim_id || item.process_id || item.reference_number || item.publisher || "";
+      const haystack = [title, subtitle, ...fields.map(key => item[key]), item.record?.notes, item.record?.title].filter(Boolean).join(" ").toLocaleLowerCase();
+      rows.push({ title: String(title), subtitle: String(subtitle), type, tab, haystack });
+    });
+    add(arr("departments"), "Department / विभाग", "entities", ["name", "name_hi", "entity_id", "aliases"], "name_hi");
+    add(arr("entities"), "Institution / संस्था", "entities", ["name", "name_hi", "entity_id", "aliases", "entity_type"], "name_hi");
+    add(arr("tenders"), "Tender / निविदा", "tenders", ["title", "tender_id", "reference_number", "issuer_name_as_published", "issuing_entity_id", "category"], "title");
+    add(arr("sources"), "Source / स्रोत", "evidence", ["title", "source_id", "publisher", "url", "source_type"], "title");
+    add(arr("digital_system_observations"), "System / प्रणाली", "opportunities", ["system_id", "name", "system_name", "owner", "description"], "name");
+    add(arr("statewide_process_observations"), "Process / प्रक्रिया", "opportunities", ["process_id", "process_name", "entity_scope", "description"], "process_name");
+    add(arr("evidence_claims"), "Evidence / साक्ष्य", "evidence", ["claim_id", "claim_text", "source_id", "evidence_grade"], "claim_text");
+    return rows;
+  }
+  function renderGlobalSearch() {
+    const input = $("#global-search"), panel = $("#global-search-results");
+    if (!input || !panel) return;
+    const query = input.value.trim().toLocaleLowerCase();
+    if (query.length < 2) { panel.hidden = true; panel.replaceChildren(); state.globalResults = []; return; }
+    const terms = query.split(/\\s+/).filter(Boolean);
+    const results = buildGlobalSearchIndex().filter(row => terms.every(term => row.haystack.includes(term))).slice(0, 12);
+    state.globalResults = results;
+    panel.innerHTML = results.length ? results.map((row, index) => `<button type="button" class="global-search-result" data-global-result="${index}"><span class="global-result-title">${esc(row.title)}</span><span class="global-result-meta">${esc(row.type)} · ${esc(row.subtitle)}</span></button>`).join("") : `<div class="global-search-empty">${state.lang === "hi" ? "कोई मेल खाता रिकॉर्ड नहीं मिला।" : "No matching records found."}</div>`;
+    panel.hidden = false;
+  }
+  function openGlobalSearchResult(index) {
+    const row = state.globalResults?.[index];
+    if (!row) return;
+    setActiveTab(row.tab);
+    const target = $(({entities:"#entity-search",tenders:"#tender-search",evidence:"#source-search",opportunities:"#opportunity-search"})[row.tab] || "");
+    if (target && row.tab !== "evidence") { target.value = row.title; target.dispatchEvent(new Event("input", {bubbles:true})); }
+    else if (row.tab === "evidence") { state.evidenceQuery = row.title.toLocaleLowerCase(); renderEvidence(); }
+    $("#global-search-results").hidden = true;
+    $("#global-search").blur();
+  }
+\n  function speakDemo() {
     const transcript = state.lang === "hi"
       ? "यह एक उदाहरणात्मक, प्रस्तावित कार्यप्रवाह है। कर्मचारी अनुरोध और दस्तावेज़ दर्ज करता है। सिस्टम नियमों और उपलब्ध रिकॉर्ड के आधार पर प्रारंभिक जाँच तथा मसौदा तैयार करता है। कर्मचारी परिणाम की समीक्षा करता है। जहाँ आवश्यक हो, अधिकृत अधिकारी ही अंतिम निर्णय और स्वीकृति देता है। यह लाइव सरकारी एकीकरण नहीं है।"
       : "This is an illustrative proposed workflow. An employee submits a request and supporting documents. The system performs preliminary checks and prepares a draft using configured rules and available records. The employee reviews the result. Where required, only the authorised officer makes the final decision and approval. This is not a live government integration.";
@@ -1013,14 +1053,14 @@
     window.speechSynthesis.speak(utterance);
   }
 
-  document.addEventListener("click", (event) => {
+  document.addEventListener("click", (event) => {\n    const globalResult = event.target.closest("[data-global-result]");\n    if (globalResult) { openGlobalSearchResult(Number(globalResult.dataset.globalResult)); return; }\n    if (event.target.id === "global-search-clear") { $("#global-search").value = ""; renderGlobalSearch(); $("#global-search").focus(); }
     const tab = event.target.closest("[data-tab]");
     if (tab) setActiveTab(tab.dataset.tab);
     if (event.target.id === "language-toggle") { state.lang = state.lang === "hi" ? "en" : "hi"; render(); }
     if (event.target.id === "voice-play") speakDemo();
     if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   });
-  $("#live-db-refresh")?.addEventListener("click", loadLiveDatabaseStatus);
+  $("#global-search")?.addEventListener("input", renderGlobalSearch);\n  $("#global-search")?.addEventListener("keydown", event => { if (event.key === "Escape") { $("#global-search-results").hidden = true; $("#global-search").blur(); } if (event.key === "Enter" && state.globalResults?.length) { event.preventDefault(); openGlobalSearchResult(0); } });\n  document.addEventListener("keydown", event => { if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") { event.preventDefault(); $("#global-search")?.focus(); $("#global-search")?.select(); } });\n  $("#live-db-refresh")?.addEventListener("click", loadLiveDatabaseStatus);
   $("#live-entity-search")?.addEventListener("input", loadLiveEntities);
   $("#live-entity-type")?.addEventListener("change", loadLiveEntities);
   $("#live-entity-refresh")?.addEventListener("click", loadLiveEntities);
