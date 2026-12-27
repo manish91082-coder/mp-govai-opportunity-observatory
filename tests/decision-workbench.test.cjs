@@ -59,3 +59,25 @@ test('source modal actual branch opens exact safe URL, never a credentialed or u
  const ctx=vm.createContext(sandbox);vm.runInContext(app.slice(a,b)+'\nopenRecordDetail("source","S",null);',ctx);assert.match(nodes['#record-detail-content'].innerHTML,/href="https:\/\/example\.invalid\/record"/);
  vm.runInContext('openRecordDetail("source","B",null);',ctx);assert.doesNotMatch(nodes['#record-detail-content'].innerHTML,/href=/);
 });
+test('actual 18 workflow hypotheses generate both Hindi and English formats with exact original evidence, never model claims or fabricated costs',()=>{
+ const fs=require('node:fs'),vm=require('node:vm'),app=fs.readFileSync(require.resolve('../assets/js/app.js'),'utf8');const datasets={};for(const f of fs.readdirSync(require('node:path').join(__dirname,'../data')).filter(f=>f.endsWith('.json')))datasets[f.slice(0,-5)]=require('../data/'+f);
+ const a=app.indexOf('  function collectDprRecords()'),b=app.indexOf('  function resetDprDraft()',a),c=app.indexOf('  const workflowHindiSummaries'),d=app.indexOf('  function generateDprDraft()',c);
+ assert.ok(a>0&&b>a&&c>b&&d>c);const ctx=vm.createContext({arr:k=>Array.isArray(datasets[k])?datasets[k]:[],data:()=>datasets,state:{lang:'hi'},window:{GovAIProfileDpr:require('../assets/js/profile-dpr.js')}});vm.runInContext(app.slice(a,b)+app.slice(c,d),ctx);
+ const recs=vm.runInContext('collectDprRecords()',ctx),workflow=recs.filter(x=>!x.profileDraft);assert.equal(workflow.length,18);assert.equal(recs.filter(x=>x.profileDraft).length,39);assert.equal(new Set(workflow.map(x=>x.id)).size,18);
+ const claims=new Map(datasets.evidence_claims.map(x=>[x.claim_id,x])),sources=new Map(datasets.sources.map(x=>[x.source_id,x]));
+ for(const r of workflow)for(const format of ['concept_note','mini_dpr'])for(const lang of ['hi','en']){
+  ctx.r=r;ctx.format=format;ctx.lang=lang;const md=vm.runInContext('buildDprMarkdown(r,format,lang)',ctx);
+  assert.ok(md.includes(r.id));assert.ok(md.includes(r.title));assert.ok(md.includes(r.status));
+  assert.ok(md.includes(r.functionText));assert.ok(md.includes(r.evidenceBasis));if(r.functionTextHi)assert.ok(md.includes(r.functionTextHi));assert.ok(md.includes(r.currentSystem));for(const x of [...r.options,...r.dataNeeds,...r.metrics,...r.prohibited,...r.rejection])assert.ok(md.includes(x));
+  assert.match(md,lang==='hi'?/^# (?:अवधारणा नोट|प्रारंभिक Mini-DPR)/:/^# (?:Concept Note|Preliminary Mini-DPR)/);
+  assert.match(md,lang==='hi'?/कार्यकारी सारांश और अपेक्षित निर्णय/:/Executive summary and decision requested/);
+  assert.match(md,lang==='hi'?/मूल भाषा यथावत/:/original language retained/);
+  assert.match(md,lang==='hi'?/गणना नहीं की गई/:/Not calculated/);
+  assert.match(md,lang==='hi'?/लाइव AI निष्कर्ष नहीं/:/not live AI inference/);
+  assert.equal(md.includes(lang==='hi'?'## 17. स्वीकृति और परिणाम मापन':'## 17. Acceptance and outcome measurement'),format==='mini_dpr');
+  for(const id of r.claimIds){const cl=claims.get(id);assert.ok(md.includes(id));if(cl)assert.ok(md.includes(cl.claim_text));}
+  for(const id of r.sourceIds){const s=sources.get(id);assert.ok(md.includes(id));if(s)assert.ok(md.includes(s.url));}
+ }
+ ctx.r=workflow[0];assert.equal(vm.runInContext('buildDprMarkdown(r,"unknown","hi")',ctx),'');assert.equal(vm.runInContext('buildDprMarkdown({...r,id:"FOREIGN"},"concept_note","hi")',ctx),'');
+ assert.match(vm.runInContext('buildDprMarkdown(r,"concept_note","hi")',ctx),/अधूरे विवरण, गलत प्रेषण या दोहराव/);
+});

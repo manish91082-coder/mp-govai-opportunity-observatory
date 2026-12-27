@@ -176,6 +176,44 @@ with sync_playwright() as p:
             baseline_geometry(page)
         assert_layout(page,"studio")
         assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+1"),width
+        # Exact workflow draft in English, then Hindi and both formats, with stale
+        # output/export clearing on every switch. All source content remains original.
+        selected=page.locator("#dpr-hypothesis").input_value()
+        assert selected=="HYP-INDORE-EOFFICE-RECEIPT-METADATA"
+        page.locator("#dpr-format").select_option("concept_note")
+        page.locator("#dpr-generate").click()
+        output=page.locator("#dpr-output")
+        assert output.inner_text().startswith("# Concept Note (Research Draft)")
+        assert "original language retained" in output.inner_text()
+        assert page.locator("#dpr-download").is_enabled() and page.locator("#dpr-print").is_enabled()
+        assert_layout(page,"workflow_english_draft")
+        page.locator("#language-toggle").click()
+        assert page.locator("#dpr-hypothesis").input_value()==selected
+        assert page.locator("#dpr-output-panel").is_hidden() and output.text_content()==""
+        assert page.locator("#dpr-download").is_disabled() and page.locator("#dpr-print").is_disabled()
+        page.locator("#dpr-generate").click()
+        assert output.inner_text().startswith("# अवधारणा नोट (शोध मसौदा)")
+        assert "अधूरे विवरण, गलत प्रेषण या दोहराव" in output.inner_text()
+        assert "मूल भाषा यथावत" in output.inner_text() and "Historical eOffice manual describes" in output.inner_text()
+        assert "गणना नहीं की गई" in output.inner_text()
+        assert_layout(page,"workflow_hindi_draft")
+        page.locator("#dpr-format").select_option("mini_dpr")
+        assert page.locator("#dpr-output-panel").is_hidden() and output.text_content()==""
+        assert page.locator("#dpr-download").is_disabled() and page.locator("#dpr-print").is_disabled()
+        page.locator("#dpr-generate").click()
+        assert output.inner_text().startswith("# प्रारंभिक Mini-DPR (शोध मसौदा)")
+        assert "## 17. स्वीकृति और परिणाम मापन" in output.inner_text()
+        assert_layout(page,"workflow_hindi_mini_dpr")
+        page.locator("#language-toggle").click()
+        assert page.locator("#dpr-format").input_value()=="mini_dpr"
+        assert page.locator("#dpr-output-panel").is_hidden() and output.text_content()==""
+        assert page.locator("#dpr-download").is_disabled() and page.locator("#dpr-print").is_disabled()
+        page.locator("#dpr-generate").click()
+        assert output.inner_text().startswith("# Preliminary Mini-DPR (Research Draft)")
+        assert "## 17. Acceptance and outcome measurement" in output.inner_text()
+        assert_layout(page,"workflow_english_mini_dpr")
+        page.locator("#dpr-format").select_option("concept_note")
+        assert page.locator("#dpr-output-panel").is_hidden() and output.text_content()==""
         for tab in ["entities","assistant","evidence","overview"]:
             page.locator('.nav button[data-tab="'+tab+'"]').click()
             if tab=="entities" and width==390:baseline_entity_v4(page)
