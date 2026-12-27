@@ -12,7 +12,7 @@
     voice: "डेमो सुनें", voiceStop: "रोकें", transcript: "डेमो ट्रांसक्रिप्ट", lastRun: "अंतिम स्रोत जाँच",
     evidenceGrade: "साक्ष्य स्तर", source: "स्रोत", status: "स्थिति", name: "नाम", type: "प्रकार",
     title: "शीर्षक", department: "विभाग", date: "तिथि", details: "विवरण", all: "सभी",
-    proposalNote: "यह structured, source-linked draft builder है। इसमें चुनी गई research hypothesis साफ तौर पर unverified रहेगी; AI backend जुड़ चुका है; model provider की private API key configuration अभी बाकी है।",
+    proposalNote: "यह structured, source-linked draft builder है। इसमें चुनी गई research hypothesis साफ तौर पर unverified रहेगी; प्रकाशित शोध रिकॉर्ड की शब्द-आधारित खोज उपलब्ध है; सुरक्षित अलग परीक्षण होने तक AI मॉडल बंद है।",
     scope: "वर्तमान दायरा: विभागों के आंतरिक प्रशासनिक और कर्मचारी कार्यप्रवाह। नागरिक सेवाएँ शामिल नहीं हैं।"
   };
   const en = {
@@ -25,7 +25,7 @@
     voice: "Play demo narration", voiceStop: "Stop", transcript: "Demo transcript", lastRun: "Last source check",
     evidenceGrade: "Evidence grade", source: "Source", status: "Status", name: "Name", type: "Type",
     title: "Title", department: "Department", date: "Date", details: "Details", all: "All",
-    proposalNote: "This is a structured, source-linked draft builder. Selected research hypotheses remain explicitly unverified; the database-backed assistant API is implemented; model-provider key configuration is still pending.",
+    proposalNote: "This is a structured, source-linked draft builder. Selected research hypotheses remain explicitly unverified; public-snapshot evidence lookup is available; model inference is disabled pending protected testing.",
     scope: "Current scope: internal administrative and employee workflows. Citizen services are excluded."
   };
   const t = (key) => (state.lang === "hi" ? hi : en)[key] || key;
@@ -957,7 +957,7 @@
       metricsNode.innerHTML = items.map(([label, value]) =>
         '<article class="metric-card"><div class="metric-label">' + esc(label) + '</div><div class="metric-value">' + Number(value || 0).toLocaleString() + '</div><div class="metric-note">Live PostgreSQL record count</div></article>'
       ).join("");
-      const ai = result.ai === "provider_configured" ? "Configured · inference still requires a live request test" : "Not configured · API key required";
+      const ai = result.ai === "provider_configured" ? "Configured · inference still requires a live request test" : "Disabled · protected test and durable admission required";
       metaNode.textContent = "AI: " + ai + " · Enabled source monitors: " + Number(c.enabled_sources || 0) + " · As of: " + (result.as_of || "not supplied");
     } catch (error) {
       stateNode.innerHTML = '<span>Production database</span><strong>Unavailable</strong>';
@@ -976,7 +976,7 @@
       const result = await response.json();
       if (!response.ok || !result.ok) throw new Error(result.error || "API unavailable");
       status.textContent = state.lang === "hi"
-        ? `Database connected · ${result.counts.institutions} संस्थाएँ · ${result.counts.sources} sources · AI: ${result.ai === "provider_configured" ? "configured" : "provider configuration pending"}`
+        ? `Database connected · ${result.counts.institutions} संस्थाएँ · ${result.counts.sources} sources · AI: ${result.ai === "provider_configured" ? "configured" : "सुरक्षित समीक्षा तक बंद; केवल प्रकाशित शोध खोज"}`
         : `Database connected · ${result.counts.institutions} institutions · ${result.counts.sources} sources · AI: ${result.ai}`;
       status.classList.toggle("is-ready", true);
     } catch (error) {
@@ -1007,7 +1007,7 @@
       const response = await fetch(API_BASE + "/api/assistant", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ question })
+        body: JSON.stringify({ question, language: state.lang })
       });
       const result = await response.json();
       pending.textContent = result.answer || result.message || result.detail || result.error || "No response";

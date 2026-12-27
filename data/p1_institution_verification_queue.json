@@ -10,15 +10,17 @@
     "official_websites_already_individually_registered": 56,
     "category_source_ids": 6,
     "records_with_child_relationship_reconciliation": 43,
-    "exact_entity_name_candidates": 2,
+    "exact_entity_name_candidates": 8,
     "legal_parentage_verified": 0,
     "official_instruments_verified": 0,
     "organisation_charts_verified": 0,
     "verification_status_counts": {
-      "directory_listing_only": 64,
       "partially_verified_from_official_primary_records": 1,
       "partially_verified_from_official_audit_and_departmental_records": 1,
-      "partially_verified_from_public_primary_evidence": 1
+      "partially_verified_from_official_public_sources": 3,
+      "partially_verified_from_public_primary_evidence": 1,
+      "partially_verified_from_official_audit_and_departmental_public_records": 1,
+      "directory_listing_only": 60
     },
     "by_category": {
       "Directorates / Commissionerates": 15,
@@ -31,7 +33,7 @@
     "official_website_registry_added": 56,
     "official_website_registry_status": "manual_review_only; no website content/availability claim",
     "alternate_official_website_candidates": 5,
-    "records_with_additional_official_evidence": 9,
+    "records_with_additional_official_evidence": 10,
     "mpse_stale_directory_alerts": 1
   },
   "records": [
@@ -289,17 +291,19 @@
       "directory_category_source_id": "SRC-IGOD-MP-DIRECTORATES",
       "directory_category_source_url": "https://igod.gov.in/sg/MP/E004/organizations",
       "directory_evidence_claim_id": "CLM-IGOD-MP-DIRECTORATES-15-20261223",
-      "exact_entity_match_status": "no_exact_name_match",
-      "exact_entity_candidate_ids": [],
+      "exact_entity_match_status": "unique_exact_name_candidate_from_official_public_sources",
+      "exact_entity_candidate_ids": [
+        "MP-DIR-TECHNICAL-EDUCATION"
+      ],
       "relationship_reconciliation_ids": [],
       "relationship_reconciliation_count": 0,
-      "legal_form_status": "not_determined_from_directory_category",
-      "parent_relationship_status": "unresolved",
+      "legal_form_status": "not_determined_from_original_establishment_instrument",
+      "parent_relationship_status": "dated_departmental_order_corroborates_departmental_remit_current_reporting_order_unverified",
       "legal_parentage_verified": false,
       "official_instrument_verified": false,
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
-      "verification_status": "directory_listing_only",
+      "verification_status": "partially_verified_from_official_public_sources",
       "verification_requirements": [
         "official establishment Act / Gazette / Government order",
         "current administrative parent and reporting order",
@@ -308,9 +312,10 @@
         "current official website and operating status",
         "existing digital systems and technology procurement footprint"
       ],
-      "next_action": "review official institution website and find primary establishment / parentage instrument",
-      "notes": "IGOD membership is a directory listing only. Category-derived kind is a research hypothesis, not a legal classification. Website presence is not proof of legal identity, ownership, administrative control or current operation.",
-      "official_website_registry_status": "registered_manual_review_only_not_directly_verified"
+      "next_action": "Retrieve current establishment, GAD reporting order and sanctioned organogram.",
+      "notes": "DTE candidate distinct from MP-DEPT-TECH_ED_SKILL; do not infer legal parentage.",
+      "official_website_registry_status": "registered_manual_review_only_not_directly_verified",
+      "canonical_entity_id": "MP-DIR-TECHNICAL-EDUCATION"
     },
     {
       "queue_id": "P1Q-IGOD-MP-DIRECTORATES-008",

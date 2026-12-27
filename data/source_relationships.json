@@ -3,15 +3,15 @@
   "generated_at": "2026-12-26",
   "generation_method": "Deterministic joins only: explicit entity.source_ids, exact evidence_claims.source_url to sources.url, system_observation.source_claim_id through exact claim URL, and tender.source_id / issuing_entity_id. No fuzzy-name inference.",
   "metrics": {
-    "source_count": 281,
-    "linked_to_entity_system_or_tender": 74,
+    "source_count": 290,
+    "linked_to_entity_system_or_tender": 80,
     "evidence_claim_only": 123,
     "no_explicit_relationship": 12,
-    "unique_entities_linked": 65,
-    "system_observations_linked": 30,
-    "tenders_linked": 19,
-    "evidence_claim_links": 247,
-    "membership_linked_sources": 66,
+    "unique_entities_linked": 66,
+    "system_observations_linked": 31,
+    "tenders_linked": 20,
+    "evidence_claim_links": 256,
+    "membership_linked_sources": 69,
     "sector_roster_linked_sources": 1
   },
   "records": [
@@ -4405,6 +4405,178 @@
       "relationship_status": "linked",
       "related_igod_membership_ids": [
         "IGOD-MP-DIRECTORATES-006"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-DEPARTMENT-ORDER-20250603",
+      "related_entity_ids": [
+        "MP-DIR-TECHNICAL-EDUCATION"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DTE-DEPARTMENT-ORDER-20250603"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_contextual_scope_reference"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-EBOARD-20250404",
+      "related_entity_ids": [
+        "MP-DIR-TECHNICAL-EDUCATION"
+      ],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DTE-EBOARD-20250404"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_contextual_scope_reference"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-POLYTECHNIC-2025",
+      "related_entity_ids": [
+        "MP-DIR-TECHNICAL-EDUCATION"
+      ],
+      "related_system_observation_ids": [
+        "SYSOBS-DTE-COUNSELLING-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DTE-POLYTECHNIC-2025"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_contextual_scope_reference"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-PHARMACY-2026",
+      "related_entity_ids": [
+        "MP-DIR-TECHNICAL-EDUCATION"
+      ],
+      "related_system_observation_ids": [
+        "SYSOBS-DTE-COUNSELLING-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DTE-PHARMACY-2026"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_contextual_scope_reference"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-IET-CLC-2026",
+      "related_entity_ids": [
+        "MP-DIR-TECHNICAL-EDUCATION"
+      ],
+      "related_system_observation_ids": [
+        "SYSOBS-DTE-COUNSELLING-2026"
+      ],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DTE-IET-CLC-2026"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_contextual_scope_reference"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-CAG-2023-5",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DTE-CAG-2023-5"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_contextual_scope_reference"
+      ],
+      "relationship_status": "membership_linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-SFAR-2024-25",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DTE-SFAR-2024-25"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_contextual_scope_reference"
+      ],
+      "relationship_status": "membership_linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-TENDER-EWASTE-2025",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [],
+      "related_claim_ids": [
+        "CLM-DTE-TENDER-EWASTE-2025"
+      ],
+      "link_basis": [
+        "manual_review_of_official_source",
+        "explicit_institution_or_contextual_scope_reference",
+        "context_only_non_technology_procurement_not_canonical_tender"
+      ],
+      "relationship_status": "membership_linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
+      ]
+    },
+    {
+      "source_id": "SRC-DTE-TENDER-UJJAIN-NETWORK-2026",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "2026_DTE_486681_1"
+      ],
+      "related_claim_ids": [
+        "CLM-DTE-TENDER-UJJAIN-NETWORK-2026"
+      ],
+      "link_basis": [
+        "official_index_only",
+        "explicit_institution_or_contextual_scope_reference"
+      ],
+      "relationship_status": "linked",
+      "related_igod_membership_ids": [
+        "IGOD-MP-DIRECTORATES-007"
       ]
     }
   ]

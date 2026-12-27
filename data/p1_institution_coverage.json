@@ -5,13 +5,13 @@
   "summary": {
     "p1_membership_count": 67,
     "with_igod_listed_official_website": 56,
-    "with_exact_entity_candidate": 5,
-    "with_exact_entity_linked_systems": 5,
+    "with_exact_entity_candidate": 6,
+    "with_exact_entity_linked_systems": 6,
     "with_exact_entity_linked_tenders": 7,
-    "with_exact_entity_linked_workflow_hypotheses": 3,
-    "systems_linked_total": 16,
+    "with_exact_entity_linked_workflow_hypotheses": 4,
+    "systems_linked_total": 17,
     "tenders_linked_total": 15,
-    "workflow_hypotheses_linked_total": 13,
+    "workflow_hypotheses_linked_total": 16,
     "legal_parentage_verified": 0,
     "by_category": {
       "Directorates / Commissionerates": 15,
@@ -28,8 +28,8 @@
     "tender_records_in_sector_roster": 12,
     "sector_roster_source_id": "SRC-MPERC-POWER-SECTOR-UTILITIES-DIRECTORY-2026",
     "tender_linkage_method_note": "P1 tender counts use separately documented official-name-variant crosswalk, not exact name matches; exact entity match count remains unchanged.",
-    "system_observations_linked_to_p1_memberships": 15,
-    "memberships_with_system_observations": 4,
+    "system_observations_linked_to_p1_memberships": 16,
+    "memberships_with_system_observations": 5,
     "memberships_with_tender_records": 5
   },
   "records": [
@@ -177,19 +177,27 @@
       "membership_id": "IGOD-MP-DIRECTORATES-007",
       "display_name": "Directorate of Technical Education, Madhya Pradesh",
       "directory_category": "Directorates / Commissionerates",
-      "candidate_entity_ids": [],
-      "matched_entity_count": 0,
+      "candidate_entity_ids": [
+        "MP-DIR-TECHNICAL-EDUCATION"
+      ],
+      "matched_entity_count": 1,
       "official_website_url": "https://www.mptesde.mp.gov.in/",
       "official_website_source_id": "SRC-IGOD-P1-WEBSITE-007",
       "directory_evidence_source_id": "SRC-IGOD-MP-DIRECTORATES",
-      "exact_identity_match_status": "no_exact_name_match",
+      "exact_identity_match_status": "unique_exact_name_candidate_from_official_public_sources",
       "legal_parentage_verified": false,
-      "system_observation_ids": [],
+      "system_observation_ids": [
+        "SYSOBS-DTE-COUNSELLING-2026"
+      ],
       "tender_ids": [],
-      "workflow_hypothesis_ids": [],
-      "source_relationship_record_count": 2,
-      "technology_coverage_status": "no_exact_entity_link",
-      "next_action": "resolve entity identity from primary legal/administrative evidence before system/tender attribution"
+      "workflow_hypothesis_ids": [
+        "HYP-DTE-ADMISSION-RULE-TRACE",
+        "HYP-DTE-EA-SRS-TRACE",
+        "HYP-DTE-GRANT-ACTION-TRACE"
+      ],
+      "source_relationship_record_count": 10,
+      "technology_coverage_status": "One portal documented, EA and PUSTAK historical planning only; one pending historic technology tender index and one nontechnology contextual procurement reference, not attributed to DTE HQ.",
+      "next_action": "Obtain owner-approved EA and PUSTAK status, current SRS and API/data-controller/operator map; compare before proposing enhancements."
     },
     {
       "membership_id": "IGOD-MP-DIRECTORATES-008",

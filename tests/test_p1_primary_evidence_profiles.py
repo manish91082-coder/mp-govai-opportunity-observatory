@@ -88,7 +88,8 @@ class P1PrimaryEvidenceProfileTests(unittest.TestCase):
   self.assertIn("award",t["status"])
   self.assertIn("not_verified",t["status"])
  def test_doppfi_profile_count_updated(self):
-  self.assertEqual(D["count"],8)
+  self.assertEqual(D["count"],len(D["profiles"]))
+  self.assertEqual(D["count"],9)
   self.assertIn("P1-DOPPFI-001",json.dumps(D))
  
 

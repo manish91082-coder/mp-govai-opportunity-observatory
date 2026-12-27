@@ -1284,5 +1284,60 @@
       "reviewer_role": "research_agent",
       "notes": "Secondary index discovery only; official GeM bid and AOC/contract not retrieved. Vehicle-hiring is non-technology and should not be promoted as a technology tender."
     }
+  },
+  {
+    "tender_id": "2026_DTE_486681_1",
+    "reference_number": "428",
+    "title": "Supply and Installation Of Computer and Networking Items",
+    "description": "Official indexed historical procurement detail only; computer/network supply, tender fee ₹5,000 plus processing fee ₹1,534 (total ₹6,534), EMD ₹600,000. Technical-bid desktop specification corrigendum title indexed; document and current lifecycle not verified.",
+    "issuer_name_as_published": "Directorate of Technical Education||Government Polytechnic College - Ujjain",
+    "issuing_entity_id": null,
+    "issuer_resolution_status": "unresolved",
+    "issuer_resolution_confidence": null,
+    "source_id": "SRC-DTE-TENDER-UJJAIN-NETWORK-2026",
+    "official_portal_url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=SliY6h6YuSsOn1oYRHsk%2Fmg%3D%3D",
+    "document_urls": [],
+    "source_document_ids": [],
+    "category": [
+      "NETWORK_TELECOM",
+      "IT_HARDWARE_ENDPOINTS"
+    ],
+    "technology_relevance_candidate": "needs_manual_review",
+    "classification_status": "needs_manual_review",
+    "classification_version": "DTE-source-candidate-1.0",
+    "matched_signals": [],
+    "publish_date": "2026-03-02T15:00:00+05:30",
+    "pre_bid_date": null,
+    "clarification_deadline": null,
+    "original_deadline": "2026-03-12T11:00:00+05:30",
+    "revised_deadline": null,
+    "bid_opening_date": "2026-03-13T11:30:00+05:30",
+    "current_status": "unknown",
+    "status_checked_at": null,
+    "estimated_value": null,
+    "emd_amount": 600000,
+    "tender_fee": 5000,
+    "contract_duration_months": null,
+    "verification_status": "pending",
+    "first_discovered_at": "2026-12-27",
+    "last_seen_at": null,
+    "last_verified_at": null,
+    "evidence_ids": [
+      "CLM-DTE-TENDER-UJJAIN-NETWORK-2026"
+    ],
+    "version_history": [
+      {
+        "observed_at": "2026-12-27",
+        "change_type": "official_index_discovery",
+        "source_document_id": null,
+        "summary": "Official indexed historical procurement detail only; computer/network supply, tender fee ₹5,000 plus processing fee ₹1,534 (total ₹6,534), EMD ₹600,000. Technical-bid desktop specification corrigendum title indexed; document and current lifecycle not verified."
+      }
+    ],
+    "review": {
+      "review_status": "needs_more_evidence",
+      "reviewed_at": null,
+      "reviewer_role": "research_agent",
+      "notes": "College-level procurement issuer; do not resolve to DTE HQ. Current status, award and documents must be verified independently; no automated monitoring. Original listed bid deadline and fee/EMD corroborated in indexed snapshot only; no revised deadline or award established."
+    }
   }
 ]

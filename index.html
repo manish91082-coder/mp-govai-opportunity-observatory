@@ -337,13 +337,13 @@
 </article>
 <div class="table-panel table-wrap"><table><thead><tr><th>Claim ID</th><th>Claim</th><th>Grade</th><th>Retrieved</th><th>Source</th></tr></thead><tbody id="evidence-table"></tbody></table></div></section>
       <section id="view-assistant" class="view">
-        <div class="section-head"><div><div class="eyebrow">EVIDENCE-GROUNDED AI WORKBENCH</div><h3>AI Research Assistant</h3><p>Hindi-first research assistant. Answers must cite repository evidence and distinguish verified records, observations, hypotheses and unknowns.</p></div></div>
+        <div class="section-head"><div><div class="eyebrow">EVIDENCE-GROUNDED AI WORKBENCH</div><h3>AI Research Assistant</h3><p>Hindi-first public-snapshot lookup only (not AI inference). Model activation is disabled pending protected testing. केवल सार्वजनिक शोध विषय दें; निजी डेटा, कर्मचारी विवरण, credentials या दस्तावेज़ न डालें।</p></div></div>
         <article class="panel ai-assistant-panel">
           <div id="assistant-api-status" class="assistant-status" role="status" aria-live="polite">Backend status जाँचा जा रहा है…</div>
           <div id="assistant-messages" class="assistant-messages" aria-live="polite"><div class="assistant-welcome">मध्यप्रदेश शासन की संस्थाओं, आंतरिक प्रक्रियाओं, मौजूदा systems, technology tenders और evidence के बारे में प्रश्न पूछें।</div></div>
           <form id="assistant-form" class="assistant-form">
             <label for="assistant-question">आपका शोध प्रश्न</label>
-            <textarea id="assistant-question" class="input assistant-question" rows="3" maxlength="4000" placeholder="उदाहरण: MSME विभाग के बारे में उपलब्ध सत्यापित evidence और unresolved gaps क्या हैं?" required></textarea>
+            <textarea id="assistant-question" class="input assistant-question" rows="3" maxlength="256" placeholder="उदाहरण: MSME, eOffice, ERP" required></textarea>
             <div class="toolbar"><button id="assistant-submit" class="btn primary" type="submit">प्रश्न पूछें</button><button id="assistant-clear" class="btn" type="button">वार्तालाप साफ करें</button></div>
           </form>
           <p class="panel-sub">AI inference तभी सक्रिय होगा जब अधिकृत model provider और server-side key configure हों। API key browser में कभी नहीं रखी जाएगी।</p>

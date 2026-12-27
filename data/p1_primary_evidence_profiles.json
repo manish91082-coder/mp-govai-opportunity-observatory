@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_at": "2026-12-26",
-  "count": 8,
+  "count": 9,
   "profiles": [
     {
       "schema_version": "1.0",
@@ -3260,6 +3260,424 @@
       "organisation_chart_verified": false,
       "current_operational_status_verified": false,
       "owner_validated": false
+    },
+    {
+      "schema_version": "1.0",
+      "profile_id": "P1-DTE-001",
+      "generated_at": "2026-12-27",
+      "institution": {
+        "membership_id": "IGOD-MP-DIRECTORATES-007",
+        "display_name": "Directorate of Technical Education, Madhya Pradesh",
+        "canonical_entity_id": "MP-DIR-TECHNICAL-EDUCATION",
+        "entity_type_assessment": "Exact official-directory candidate and dated departmental administration/counselling evidence; current formal establishment and organisation chart unknown.",
+        "verification_status": "partially_verified_from_official_public_sources",
+        "identity_scope": "DTE candidate distinct from MP-DEPT-TECH_ED_SKILL; do not infer legal parentage."
+      },
+      "administrative_relationships": [
+        {
+          "parent_name": "Technical Education, Skill Development and Employment Department, Government of Madhya Pradesh",
+          "relationship": "3 June 2025 departmental order places the Directorate and polytechnic institutions within department remit for the published transfer action.",
+          "status": "dated_signed_departmental_order_corroboration_not_current_reporting_order",
+          "evidence_ids": [
+            "EV-DTE-DEPARTMENT-ORDER-20250603",
+            "EV-DTE-EBOARD-20250404"
+          ],
+          "caveat": "No current signed GAD reporting/establishment instrument or organisation chart; parent entity remains null."
+        }
+      ],
+      "mandate_and_functions": [
+        {
+          "function": "Technical education admission / counselling role for the programmes documented in the 2025/2026 schedules.",
+          "evidence_ids": [
+            "EV-DTE-POLYTECHNIC-2025",
+            "EV-DTE-PHARMACY-2026"
+          ],
+          "status": "published function for stated academic sessions; complete current statutory mandate not verified"
+        },
+        {
+          "function": "Dated department workforce administration relationship, including the Directorate and polytechnics.",
+          "evidence_ids": [
+            "EV-DTE-DEPARTMENT-ORDER-20250603"
+          ],
+          "status": "specific 2025 action only; no employee records stored"
+        }
+      ],
+      "existing_systems": [
+        {
+          "system_name": "DTE MPOnline counselling portal",
+          "system_type": "published registration and counselling workflow",
+          "documented_capabilities": [
+            "candidate registration and vacancy information",
+            "published institute-level reporting and acknowledgement",
+            "schedule-driven counselling rounds"
+          ],
+          "source_evidence_ids": [
+            "EV-DTE-POLYTECHNIC-2025",
+            "EV-DTE-PHARMACY-2026",
+            "EV-DTE-IET-CLC-2026"
+          ],
+          "runtime_status": "Current runtime not independently tested; direct landing inaccessible.",
+          "system_owner": "DTE counselling committee refers to portal; legal operator and data controller unverified",
+          "system_relationship": "Existing capability; enhancement-first, no parallel admissions system."
+        },
+        {
+          "system_name": "Enterprise Architecture initiative — April 2025 planning record",
+          "system_type": "historical proposed architecture, not deployed system",
+          "documented_capabilities": [
+            "concept note submitted for government approval",
+            "existing MPPGCL RFP studied as reference for draft implementation RFP"
+          ],
+          "source_evidence_ids": [
+            "EV-DTE-EBOARD-20250404"
+          ],
+          "runtime_status": "Planning state recorded 4 April 2025; later approval or deployment not verified.",
+          "system_owner": "Department as recorded in minutes; current responsible role unverified",
+          "system_relationship": "Retrieve approved EA and existing procurement before any new design."
+        },
+        {
+          "system_name": "PUSTAK initiative — April 2025 planning record",
+          "system_type": "historical proposed system planning, function not asserted",
+          "documented_capabilities": [
+            "work plan submitted for approval; SRS to be finalised as of meeting"
+          ],
+          "source_evidence_ids": [
+            "EV-DTE-EBOARD-20250404"
+          ],
+          "runtime_status": "Current implementation, version and approval not verified.",
+          "system_owner": "DTE nodal role in meeting record only",
+          "system_relationship": "Do not duplicate; obtain current SRS and status before evaluating enhancement."
+        }
+      ],
+      "processes": [
+        {
+          "process": "2025 Polytechnic registration workflow",
+          "stages": [
+            "Published provisional registration window",
+            "Result-linked correction under prescribed procedure",
+            "Document upload, locking and acknowledgement"
+          ],
+          "source_evidence_ids": [
+            "EV-DTE-POLYTECHNIC-2025"
+          ],
+          "status": "dated 2025 admission schedule; historical process only",
+          "scope_limit": "No authenticated portal use or actual case records."
+        },
+        {
+          "process": "2026 institution-level CLC after centralised counselling",
+          "stages": [
+            "Registration and vacancy check through published portal",
+            "Report to participating institute and receive attendance/token under institute procedure",
+            "Published merit and committee original-document verification",
+            "Candidate acceptance, fee/form completion, admission slip/receipt"
+          ],
+          "source_evidence_ids": [
+            "EV-DTE-PHARMACY-2026",
+            "EV-DTE-IET-CLC-2026"
+          ],
+          "status": "published pharmacy schedule and IET BTech procedure; different programme-specific rules",
+          "scope_limit": "No statewide common rule inferred; no current deadlines, seat counts, actual usage or applicant records."
+        }
+      ],
+      "audit_findings": [
+        {
+          "finding": "CAG FY2024–25 Appendix 2.12 records four Grant 47 initiative heads (digital university, coding lab, polytechnic upgrading, student innovation fund), each with ₹1 crore provision, −₹1 crore reappropriation/surrender and ₹0 expenditure, combined ₹4 crore provision withdrawn.",
+          "period": "FY2024–25",
+          "scope": "Department Grant 47, four specific budget heads only; not DTE attribution",
+          "source_evidence_ids": [
+            "EV-DTE-SFAR-2024-25"
+          ],
+          "classification": "historical_CAG_audit_observation_not_current_status",
+          "caveat": "Cannot infer cause, present status, loss, misconduct, actual funding via other heads or DTE authority."
+        }
+      ],
+      "public_activity_observations": [
+        {
+          "observation": "April 2025 eBoard planning actions on EA and PUSTAK; no current status proven.",
+          "period": "2025-04-04",
+          "scope": "Department meeting",
+          "source_evidence_ids": [
+            "EV-DTE-EBOARD-20250404"
+          ],
+          "classification": "dated_official_reference_not_current_execution_verification"
+        },
+        {
+          "observation": "CAG Compliance Audit Report No.5 of 2023 includes Technical Education, Skill Development and Employment among multiple departments; test-audit scope 2019–21, tabled 8 February 2024.",
+          "period": "2019–21 audit scope, 2024 tabling",
+          "scope": "Report overview only, not specific finding",
+          "source_evidence_ids": [
+            "EV-DTE-CAG-2023-5"
+          ],
+          "classification": "historical_audit_scope_not_DTE_specific_finding"
+        }
+      ],
+      "automation_hypotheses": [
+        {
+          "hypothesis_id": "HYP-DTE-ADMISSION-RULE-TRACE",
+          "hypothesis": "Programme-specific staff checklist and revision trace",
+          "potential": "medium",
+          "evidence_basis": "2025/2026 published admission procedures use dates, distinct programme rules and institute-level human verification. No current gap proved.",
+          "guardrails": [
+            "Rules-first versioned official schedule comparison; no student data in Observatory",
+            "Existing portal functionality first; no autonomous eligibility, ranking, seat, fee or payment decision",
+            "Owner-approved synthetic records and human appeal path"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DTE-POLYTECHNIC-2025",
+            "EV-DTE-PHARMACY-2026",
+            "EV-DTE-IET-CLC-2026"
+          ],
+          "candidate_metrics": [
+            "checklist completeness",
+            "conflicting revision detection",
+            "aggregate rework and review duration"
+          ],
+          "rejection_conditions": [
+            "Existing portal already meets requirements",
+            "No documented workload or accountable owner",
+            "Any scope would require real applicant data without authority"
+          ]
+        },
+        {
+          "hypothesis_id": "HYP-DTE-EA-SRS-TRACE",
+          "hypothesis": "Enterprise Architecture / PUSTAK requirement and acceptance evidence crosswalk",
+          "potential": "medium",
+          "evidence_basis": "April 2025 meeting documented concept note/work plan/SRS preparation; present status unknown.",
+          "guardrails": [
+            "Request current approved EA/SRS and system inventory first",
+            "No duplicate replacement or tender drafting",
+            "Human approval, trace evidence only"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DTE-EBOARD-20250404"
+          ],
+          "candidate_metrics": [
+            "owner-approved requirement-to-test coverage",
+            "unresolved dependency count",
+            "version trace completeness"
+          ],
+          "rejection_conditions": [
+            "Current tooling already supports this",
+            "No validated issue or system owner"
+          ]
+        },
+        {
+          "hypothesis_id": "HYP-DTE-GRANT-ACTION-TRACE",
+          "hypothesis": "Aggregate scheme-sanction and audit-action evidence reconciliation",
+          "potential": "medium",
+          "evidence_basis": "CAG shows four specific Grant 47 heads in FY2024–25 with full withdrawal and zero expenditure; no reason or current DTE responsibility established.",
+          "guardrails": [
+            "Financial system of record retained, no parallel ledger",
+            "Competent finance owner validates responsibility and current data",
+            "No finding of wrongdoing, autonomous budget or spending action"
+          ],
+          "status": "research_hypothesis_not_owner_validated",
+          "source_evidence_ids": [
+            "EV-DTE-SFAR-2024-25",
+            "EV-DTE-CAG-2023-5"
+          ],
+          "candidate_metrics": [
+            "coverage of authorised aggregate heads",
+            "reconciliation exceptions with supporting evidence",
+            "verified closure evidence completeness"
+          ],
+          "rejection_conditions": [
+            "No DTE responsibility confirmed",
+            "Existing IFMIS or audit workflow sufficient",
+            "No owner-approved data or verified gap"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "EV-DTE-IGOD",
+          "publisher": "Integrated Government Online Directory (IGOD), NIC",
+          "title": "Directorates / Commissionerates — Madhya Pradesh",
+          "url": "https://igod.gov.in/sg/MP/E004/organizations",
+          "locator": "15 listed organisations; exact DTE name and departmental website link",
+          "published": "Page updated 2026-12-24; retrieved 2026-12-27",
+          "source_class": "official_government_directory",
+          "claims": [
+            "Exact directory membership IGOD-MP-DIRECTORATES-007; published website https://www.mptesde.mp.gov.in/"
+          ],
+          "confidence": "high_for_directory_identity_not_legal_parentage"
+        },
+        {
+          "evidence_id": "EV-DTE-DEPARTMENT-ORDER-20250603",
+          "publisher": "Technical Education, Skill Development and Employment Department, Government of Madhya Pradesh",
+          "title": "Departmental transfer order of 3 June 2025",
+          "url": "https://mptesde.mp.gov.in/images/Internals/Office_order_2_dt_03062025.pdf#page=1",
+          "locator": "Page 1, order preamble; File 1/0376/2025-Sec-1-42(TSE); Official cached PDF reviewed at non-www host; live origin availability not independently established.",
+          "published": "2025-06-03",
+          "source_class": "official_state_department_order",
+          "claims": [
+            "State department expressly describes Directorate of Technical Education and polytechnic institutions within its departmental remit in the transfer order."
+          ],
+          "confidence": "high_for_published_text_only"
+        },
+        {
+          "evidence_id": "EV-DTE-EBOARD-20250404",
+          "publisher": "Technical Education, Skill Development and Employment Department, Government of Madhya Pradesh",
+          "title": "7A VC / eBoard minutes — 4 April 2025",
+          "url": "https://mptesde.mp.gov.in/images/7AMOM/7A_VC_040425.pdf#page=1",
+          "locator": "pp. 1–2; 4/3/0005/2024-Section-2-42(TSE), I/237779/2025; Official indexed page 1 and page 2 document text reviewed (same PDF, #page=2 for PUSTAK); live PDF direct retrieval unavailable in independent review.",
+          "published": "2025-04-04",
+          "source_class": "official_state_department_meeting_minutes",
+          "claims": [
+            "Minutes record submission of an Enterprise Architecture concept note for government approval, review of an MPPGCL RFP as reference material, and a PUSTAK work plan submitted for approval with SRS to finalise."
+          ],
+          "confidence": "high_for_published_text_only"
+        },
+        {
+          "evidence_id": "EV-DTE-POLYTECHNIC-2025",
+          "publisher": "Directorate of Technical Education, Madhya Pradesh",
+          "title": "C-17 Polytechnic first-year admission / counselling schedule, 2025–26",
+          "url": "https://mptesde.mp.gov.in/images/files/Notice-Circulars/File_1.pdf#page=1",
+          "locator": "Page 1, registration and provisional result instructions; Official cached PDF reviewed via indexed page 1; live origin availability not independently established.",
+          "published": "2025-04-30",
+          "source_class": "official_dte_counselling_notice",
+          "claims": [
+            "The published first-stage registration window was 30 April–1 June 2025. Provisional registration before the qualifying-examination result is subject to prescribed correction, document upload, locking and acknowledgement after result."
+          ],
+          "confidence": "high_for_published_text_only"
+        },
+        {
+          "evidence_id": "EV-DTE-PHARMACY-2026",
+          "publisher": "Directorate of Technical Education, Madhya Pradesh",
+          "title": "Revised C-18 Pharmacy institute-level counselling schedule 2026–27 (DTE document hosted by RGPV)",
+          "url": "https://www.rgpv.ac.in/CDN/PubContent/Advertisement/M%20Pharm%2C%20SOPS231026105224.pdf#page=1",
+          "locator": "Page 1; DTE heading, displayed signature date, three registration/admission rounds; Embedded DTE notice visually verified within official RGPV PDF reproduction, not cryptographic validation.",
+          "published": "2026-10-10",
+          "source_class": "official_counselling_notice_university_hosted",
+          "claims": [
+            "After centralised counselling, the document sets three institution-level rounds for specified pharmacy courses, with 16–21 October registration and 22 October admission, 21–26 and 27 October, and 26–30 and 30 October. It refers applicants to the DTE MPOnline portal."
+          ],
+          "confidence": "high_for_published_text_only"
+        },
+        {
+          "evidence_id": "EV-DTE-IET-CLC-2026",
+          "publisher": "Institute of Engineering and Technology, Devi Ahilya Vishwavidyalaya",
+          "title": "IET CLC BTech process, academic year 2026–27",
+          "url": "https://ietdavv.edu.in/media/main/downloads/Admission/2026-27/CLC_Notice_IET.pdf#page=1",
+          "locator": "Page 1, steps for registration, reporting, verification, admission and payment",
+          "published": "publication date not stated; retrieved 2026-12-27",
+          "source_class": "official_public_university_institute_notice",
+          "claims": [
+            "IET instructs candidates to register and check vacancies via DTE portal, report to institute, receive attendance/token, then undergo merit publication and admission-committee verification; acceptance and fee, forms, admission slip and fee receipt follow."
+          ],
+          "confidence": "high_for_published_text_only"
+        },
+        {
+          "evidence_id": "EV-DTE-CAG-2023-5",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "Report No. 5 of 2023, Compliance Audit, Volume I, year ended 31 March 2021",
+          "url": "https://cag.gov.in/ag2/madhya-pradesh/en/audit-report/details/119590",
+          "locator": "Overview, dates sent to government and tabled",
+          "published": "2024-02-08",
+          "source_class": "official_cag_report_overview",
+          "claims": [
+            "Report sent 13 March 2023 and tabled 8 February 2024 includes Technical Education, Skill Development and Employment Department among the audited departments. Test audits occurred 2019–21, with other relevant periods included."
+          ],
+          "confidence": "high_for_published_text_only"
+        },
+        {
+          "evidence_id": "EV-DTE-SFAR-2024-25",
+          "publisher": "Comptroller and Auditor General of India",
+          "title": "State Finances Audit Report for 2024–25, Appendix 2.12",
+          "url": "https://www.digitalreports.cag.gov.in/sfar/madhyapradesh/chapter/appendices?from=1",
+          "locator": "Printed page 142, Appendix 2.12, rows 8–11; amounts in crore; Official CAG HTML appendix 2.12 rows 8–11 independently reviewed; PDF link cited in prior research but direct PDF retrieval unavailable during independent audit.",
+          "published": "FY2024–25 reporting period; publication date not independently established; reviewed 2026-12-27",
+          "source_class": "official_cag_state_finances_audit",
+          "claims": [
+            "Grant 47 shows four policy initiatives (digital university, coding lab, government/autonomous polytechnic upgrading, student innovation fund) each with ₹1 crore provision, −₹1 crore reappropriation/surrender and zero expenditure in FY2024–25: ₹4 crore combined provision withdrawn, zero expenditure recorded against these specific heads."
+          ],
+          "confidence": "high_for_published_text_only"
+        },
+        {
+          "evidence_id": "EV-DTE-TENDER-EWASTE-2025",
+          "publisher": "Madhya Pradesh eProcurement System",
+          "title": "Dispose of E-waste — 2025_DTE_469256_1",
+          "url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SjNR9qlKRn%2FKKw1VlW3mLDQ%3D%3D",
+          "locator": "Tender detail and corrigendum listing; historical page header 31 August 2026; Official indexed historical snapshot independently corroborates exact fields; direct detail not retrievable during independent audit.",
+          "published": "2025-12-17",
+          "source_class": "official_procurement_detail_page",
+          "claims": [
+            "Published issuer chain DTE / Shri G S Inst of Tech and Science - Indore; original reference Stores/e-waste/2025-26/2411 dated 16.12.2025. Displayed tender value ₹800,000, publication 17 December 2025, bid close 5 January 2026, bid opening 6 January 2026. Corrigendum titles list cancellation and date extension."
+          ],
+          "confidence": "high_for_published_text_only"
+        },
+        {
+          "evidence_id": "EV-DTE-TENDER-UJJAIN-NETWORK-2026",
+          "publisher": "Madhya Pradesh eProcurement System",
+          "title": "Supply and Installation Of Computer and Networking Items — 2026_DTE_486681_1",
+          "url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=SliY6h6YuSsOn1oYRHsk%2Fmg%3D%3D",
+          "locator": "Indexed tender detail; direct page could not be retrieved; Official indexed historical detail only (not a live page), no document download or status/award check.",
+          "published": "2026-03-02",
+          "source_class": "official_procurement_search_index",
+          "claims": [
+            "Official search index reports reference 428, DTE / Government Polytechnic College - Ujjain, publication 2 March 2026 at 15:00 IST, listed bid deadline 12 March at 11:00 IST and bid opening 13 March at 11:30 IST; computer/networking supply and installation. Tender fee ₹5,000 plus processing fee ₹1,534 (total ₹6,534), EMD ₹600,000. Desktop specifications technical-bid corrigendum title listed."
+          ],
+          "confidence": "limited_official_index_only"
+        }
+      ],
+      "gaps": [
+        "No original establishment instrument/current signed reporting order or sanctioned organisation chart retrieved.",
+        "Departmental order corroborates only dated administrative remit; full legal parentage remains unknown.",
+        "Current EA approvals, PUSTAK SRS/version/acceptance, DTE MPOnline contract/operator/control/security and internal workflow use not verified.",
+        "2026 pharmacy published rounds elapsed; latest modifications, admitted seats, current closure or availability not verified.",
+        "Latest tender documents, revised deadlines and current lifecycle/AOC unverified; college issuers not DTE HQ. E-waste context is nontechnology, not canonical tender.",
+        "CAG 2019–21 overview gives audit scope only; current action-taken status and connection of four Grant 47 FY2024–25 budget heads to DTE are unknown.",
+        "No owner-approved baseline, actual workflow gap, savings, vendor or implementation authority confirmed."
+      ],
+      "next_verification_actions": [
+        "Retrieve current establishment, GAD reporting order and sanctioned organogram.",
+        "Obtain owner-approved EA and PUSTAK status, current SRS and API/data-controller/operator map; compare before proposing enhancements.",
+        "Retrieve latest academic-session notices and rule versions; conduct consented walkthrough on synthetic/redacted cases.",
+        "Manually recheck exact MP eProcurement IDs, corrigendum/order/award, issuer identity and procurement route without evading access controls.",
+        "Retrieve current Grant 47 sanction/expenditure/action-taken and competent authority for selected heads, not any private records."
+      ],
+      "legal_parentage_verified": false,
+      "official_instrument_verified": false,
+      "organisation_chart_verified": false,
+      "current_operational_status_verified": false,
+      "owner_validated": false,
+      "technology_procurement": [
+        {
+          "document": "Dispose of E-waste",
+          "issuer": "Directorate of Technical Education||Shri G S Inst of Tech and Science - Indore",
+          "tender_reference": "Stores/e-waste/2025-26/2411 dated 16.12.2025",
+          "tender_id": "2025_DTE_469256_1",
+          "url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&sp=SjNR9qlKRn%2FKKw1VlW3mLDQ%3D%3D",
+          "published": "2025-12-17T16:20:00+05:30",
+          "bid_submission_end": "2026-01-05T17:00:00+05:30",
+          "status": "historical_page_corrigenda_listed_current_status_award_not_verified",
+          "scope": [
+            "Dispose of E-waste"
+          ],
+          "evidence_ids": [
+            "EV-DTE-TENDER-EWASTE-2025"
+          ],
+          "notes": "Historical official page shows disposal, not an AI or software tender. Cancellation and extension corrigenda listed; latest documents and current lifecycle unverified. Displayed tender fee ₹1,000 and processing charge ₹295 (total ₹1,295); both historical listing amounts, no payment requested. Non-technology historical procurement context retained only in P1 evidence; no canonical tender record or opportunity."
+        },
+        {
+          "document": "Supply and Installation Of Computer and Networking Items",
+          "issuer": "Directorate of Technical Education||Government Polytechnic College - Ujjain",
+          "tender_reference": "428",
+          "tender_id": "2026_DTE_486681_1",
+          "url": "https://mptenders.gov.in/nicgep/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=SliY6h6YuSsOn1oYRHsk%2Fmg%3D%3D",
+          "published": "2026-03-02T15:00:00+05:30",
+          "bid_submission_end": "2026-03-12T11:00:00+05:30",
+          "status": "official_index_only_detail_current_status_award_not_verified",
+          "scope": [
+            "Supply and Installation Of Computer and Networking Items"
+          ],
+          "evidence_ids": [
+            "EV-DTE-TENDER-UJJAIN-NETWORK-2026"
+          ],
+          "notes": "Public official search index only; computer/network supply candidate; detail page could not be retrieved. Official index snapshot showed original bid deadline 12 March 2026 11:00 IST, fee ₹5,000 + ₹1,534 processing, EMD ₹600,000, and technical-bid specifications corrigendum title; current status and award unknown."
+        }
+      ]
     }
   ]
 }

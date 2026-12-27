@@ -1,19 +1,18 @@
 {
   "schema_version": "1.0",
   "method": "Deterministic exact-ID and exact-URL audit of the checked-in public research snapshot. No fuzzy matching or inferred relationships.",
-  "generated_at": "2026-12-26T16:20:00Z",
   "summary": {
-    "source_records": 281,
-    "evidence_claims": 248,
-    "source_relationship_records": 276,
-    "claims_exact_source_url_match": 248,
+    "source_records": 290,
+    "evidence_claims": 257,
+    "source_relationship_records": 285,
+    "claims_exact_source_url_match": 257,
     "claims_exact_source_url_unmatched": 0,
-    "claims_marked_review_required": 248,
+    "claims_marked_review_required": 257,
     "sources_without_relationship": 5,
     "duplicate_exact_source_url_groups": 3,
     "broken_relationship_references": 0,
-    "tender_records": 19,
-    "tender_records_not_verified": 19,
+    "tender_records": 20,
+    "tender_records_not_verified": 20,
     "opportunity_hypotheses": 18,
     "confirmed_workflow_gaps": 0,
     "enabled_sources": 0
@@ -23,13 +22,13 @@
     "S_third_party_index_metadata_only": 1,
     "S_third_party_index_metadata_only_attachment_not_read": 1,
     "S_third_party_page_body_reproduction_original_attachment_not_read": 1,
-    "V1": 190,
-    "V2": 2
+    "V1": 198,
+    "V2": 3
   },
   "relationship_status_counts": {
     "evidence_linked": 123,
-    "linked": 74,
-    "membership_linked": 66,
+    "linked": 80,
+    "membership_linked": 69,
     "sector_roster_linked": 1,
     "unlinked": 12
   },
@@ -125,5 +124,6 @@
     "Relationship foreign-key references checked against source, claim, institution, system and tender IDs are reported separately; no fuzzy matching is used.",
     "Departments and entities datasets share entity IDs by representation overlap. Consumers should deduplicate by entity_id when combining these arrays; this is not an intra-file duplicate.",
     "Tender verification and workflow-gap confirmation are independent acceptance gates. Candidate records are not promoted by this audit."
-  ]
+  ],
+  "generated_at": "2026-12-27T10:12:43Z"
 }
