@@ -74,3 +74,6 @@ jobs:
           node --test tests/govai-sync-arm.test.cjs
           node --test tests/govai-provider-arm.test.cjs
           node --test tests/govai-owner-fixed-relay.test.cjs
+
+      - name: Offline tender lifecycle and profile DPR UI regressions
+        run: node --test tests/profile-dpr.test.cjs tests/tender-lifecycle-view.test.cjs

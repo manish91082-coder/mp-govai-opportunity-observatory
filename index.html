@@ -43,7 +43,7 @@
           <article class="panel"><h3>अभी उपलब्ध intelligence</h3><p class="panel-sub">Verified facts, research hypotheses और pending validation अलग रखे गए हैं।</p><div id="overview-status-note"></div></article>
         </div>
         <article class="panel" style="margin:16px 0"><h3>Energy sector · current research coverage</h3><p class="panel-sub">Generation, transmission, SLDC और power management research baseline. Ownership तथा implementation verification अभी बाकी है।</p><div id="energy-dashboard-summary" class="metrics"></div></article>
-        <article class="panel" style="margin:16px 0"><div class="section-head"><div><h3>Latest technology procurement signals</h3><p>Candidate records; award या implementation तभी माना जाएगा जब primary evidence उपलब्ध हो।</p></div><button class="btn" data-tab="tenders">सभी टेंडर देखें</button></div><div class="table-panel table-wrap"><table><thead><tr><th>Tender / Reference</th><th>Issuer</th><th>Lifecycle state</th><th>Last verified</th><th>Official source</th></tr></thead><tbody id="overview-tender-table"></tbody></table></div></article>
+        <article class="panel" style="margin:16px 0"><div class="section-head"><div><h3 id="overview-tender-heading">Verified active technology tenders</h3><p id="overview-tender-note">Only independently verified current submission windows; incomplete statewide coverage.</p></div><button class="btn" data-tab="tenders" data-tender-active>सत्यापित सक्रिय टेंडर देखें</button></div><div class="table-panel table-wrap"><table><thead><tr><th>Tender / Reference</th><th>Issuer</th><th>Lifecycle state</th><th>Last verified</th><th>Official source</th></tr></thead><tbody id="overview-tender-table"></tbody></table></div></article>
 
         <div class="grid-two"><article class="panel"><h3>Source & Registry Health</h3><p class="panel-sub">Only structured records are counted. Empty is not evidence of absence.</p><div id="source-health"></div></article><article class="panel"><h3 id="recent-heading">हाल की गतिविधि</h3><p class="panel-sub">Auditable project updates</p><ul class="activity-list" id="recent-list"></ul></article></div>
         <div class="notice">यह स्वतंत्र शोध एवं अवधारणा प्रोटोटाइप है। यह मध्यप्रदेश शासन का आधिकारिक पोर्टल नहीं है। कोई भी बदलता हुआ source पहले review queue में जाएगा, सीधे verified तथ्य नहीं बनेगा।</div>
@@ -282,17 +282,18 @@
           <input id="tender-search" class="input" placeholder="टेंडर, reference, issuer या technology खोजें / Search tenders">
           <select id="tender-issuer" class="select"><option value="all">सभी विभाग / संगठन</option></select>
           <select id="tender-category" class="select"><option value="all">सभी तकनीकी श्रेणियाँ</option></select>
-          <select id="tender-status" class="select"><option value="all">All statuses</option><option value="published">published</option><option value="pre_bid">pre_bid</option><option value="clarification">clarification</option><option value="corrigendum">corrigendum</option><option value="deadline_extended">deadline_extended</option><option value="bid_open">bid_open</option><option value="technical_evaluation">technical_evaluation</option><option value="financial_evaluation">financial_evaluation</option><option value="awarded">awarded</option><option value="cancelled">cancelled</option><option value="retendered">retendered</option><option value="withdrawn">withdrawn</option><option value="expired">expired</option><option value="closed">closed</option><option value="unknown">unknown</option></select>
+          <select id="tender-status" class="select" aria-label="Tender lifecycle view"><option value="active">Verified active today</option><option value="archive">History / terminal evidence</option><option value="review">Unknown / review</option></select>
           <button id="tender-reset" class="btn">Reset filters</button>
         </div>
+        <p id="tender-projection-status" class="panel-sub" aria-live="polite">Current verified records loading; not complete statewide coverage.</p>
         <div class="table-panel table-wrap"><table><thead><tr><th>Tender / reference</th><th>Issuing department / organisation</th><th>Technology category</th><th>Latest deadline</th><th>Lifecycle</th><th>Last verified</th><th>Official source</th></tr></thead><tbody id="tender-table"></tbody></table></div>
         <div class="notice">खाली सूची का अर्थ यह नहीं कि कोई टेंडर जारी नहीं हुआ। पहले source-specific access review, discovery, official status verification और data ingestion होना आवश्यक है। किसी टेंडर का प्रकाशन unsolicited proposal के निमंत्रण का प्रमाण नहीं है।</div>
       
-<article class="panel" style="margin:16px 0">
-<div class="section-head"><div><h3>Live technology tender explorer · PostgreSQL</h3><p class="panel-sub">Live read-only query of tender candidates. Classification and lifecycle verification state remain explicit.</p></div><span class="badge badge-pending">Database-backed · read only</span></div>
+<details id="live-tender-candidate-panel" class="panel" style="margin:16px 0" hidden><summary>Database candidate registry / डेटाबेस समीक्षा (not verified active)</summary>
+<div class="section-head"><div><h3>Database candidate explorer · PostgreSQL (research/review only)</h3><p class="panel-sub">Live read-only query of tender candidates. Classification and lifecycle verification state remain explicit.</p></div><span class="badge badge-pending">Database-backed · read only</span></div>
 <div class="toolbar" style="margin:12px 0"><input id="live-tender-search" class="input" placeholder="Tender title / reference / issuer खोजें"><select id="live-tender-status" class="select"><option value="all">All lifecycle states</option><option value="unknown">Unknown</option><option value="open">Open</option><option value="closed">Closed</option><option value="cancelled">Cancelled</option><option value="awarded">Awarded</option></select><select id="live-tender-sort" class="select" aria-label="Sort tender records"><option value="recent">Recently verified</option><option value="title_asc">Title A to Z</option><option value="title_desc">Title Z to A</option><option value="deadline_asc">Deadline earliest</option><option value="deadline_desc">Deadline latest</option><option value="issuer_asc">Issuer A to Z</option><option value="status_asc">Lifecycle status</option></select><button id="live-tender-refresh" class="btn" type="button">Refresh</button></div>
-<p id="live-tender-meta" class="muted">Loading live tender records…</p><div class="toolbar" style="justify-content:flex-end;margin:8px 0"><span id="live-tender-page" class="muted" aria-live="polite">Page 1</span><button id="live-tender-prev" class="btn" type="button" disabled aria-label="Previous tender page">Previous</button><button id="live-tender-next" class="btn" type="button" aria-label="Next tender page">Next</button></div><div class="table-panel table-wrap"><table><thead><tr><th>Tender / reference</th><th>Issuer</th><th>Technology categories</th><th>Deadline</th><th>Status</th><th>Verification</th><th>Official source</th></tr></thead><tbody id="live-tender-table"><tr><td colspan="7">Loading…</td></tr></tbody></table></div>
-</article>
+<p id="live-tender-meta" class="muted">Open this separate review panel to query candidate records; not verified active.</p><div class="toolbar" style="justify-content:flex-end;margin:8px 0"><span id="live-tender-page" class="muted" aria-live="polite">Page 1</span><button id="live-tender-prev" class="btn" type="button" disabled aria-label="Previous tender page">Previous</button><button id="live-tender-next" class="btn" type="button" aria-label="Next tender page">Next</button></div><div class="table-panel table-wrap"><table><thead><tr><th>Tender / reference</th><th>Issuer</th><th>Technology categories</th><th>Deadline</th><th>Status</th><th>Verification</th><th>Official source</th></tr></thead><tbody id="live-tender-table"><tr><td colspan="7">Loading…</td></tr></tbody></table></div>
+</details>
 </section>
       <section id="view-opportunities" class="view">
         <div class="section-head"><div><div class="eyebrow">PROCESS & AUTOMATION DISCOVERY</div><h3>Operational Back-Office Automation Explorer</h3><p>Department and entity workflow hypotheses, existing-system overlap, validation needs and human-control boundaries. Hypotheses are not confirmed gaps.</p></div></div>
@@ -365,10 +366,12 @@
               <button id="dpr-download" class="btn" disabled>Download Markdown</button>
             </div>
             <p id="dpr-status" class="panel-sub" aria-live="polite"></p>
+            <p id="dpr-profile-coverage" class="panel-sub"></p>
             <p id="studio-note" class="panel-sub"></p>
             <div id="dpr-output-panel" class="hidden">
               <h4>Generated draft preview</h4>
               <pre id="dpr-output" class="transcript" style="white-space:pre-wrap;max-height:680px;overflow:auto"></pre>
+              <div id="dpr-profile-sources"></div>
             </div>
             <hr>
             <h4>Governance / generation gates</h4>
@@ -396,5 +399,5 @@
     </article>
   </section>
 
-<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
+<script src="assets/js/data.js"></script><script src="assets/js/profile-dpr.js"></script><script src="assets/js/tender-lifecycle-view.js"></script><script src="assets/js/app.js"></script>
 </body></html>
