@@ -1,0 +1,38 @@
+# SOURCE ONLY — not dispatched or installed by reviewer.
+name: GovAI official postgres package integrity metadata (review only)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['review/govai-postgres-sri*']
+    paths: ['.github/workflows/govai-postgres-sri-review.yml']
+permissions: {}
+jobs:
+  official-registry-sri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - name: Metadata and tarball integrity only (no checkout/install)
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d "$RUNNER_TEMP/govai-sri.XXXXXX")"
+          cd "$work"
+          umask 077
+          : > empty-user.npmrc
+          : > empty-global.npmrc
+          export NPM_CONFIG_USERCONFIG="$work/empty-user.npmrc"
+          export NPM_CONFIG_GLOBALCONFIG="$work/empty-global.npmrc"
+          export NPM_CONFIG_CACHE="$work/cache"
+          export NPM_CONFIG_REGISTRY=https://registry.npmjs.org/
+          export NPM_CONFIG_STRICT_SSL=true
+          export NPM_CONFIG_IGNORE_SCRIPTS=true
+          unset NODE_AUTH_TOKEN NPM_TOKEN || true
+          npm view postgres@3.4.7 dist --registry=https://registry.npmjs.org/ --json > dist.json
+          node -e 'const d=require("./dist.json");if(d.tarball!=="https://registry.npmjs.org/postgres/-/postgres-3.4.7.tgz"||!/^sha512-[A-Za-z0-9+/]{86}==$/.test(d.integrity||""))process.exit(1)'
+          npm pack postgres@3.4.7 --registry=https://registry.npmjs.org/ --ignore-scripts --json > pack.json
+          node -e 'const p=require("./pack.json");if(!Array.isArray(p)||p.length!==1||p[0].name!=="postgres"||p[0].version!=="3.4.7"||p[0].filename!=="postgres-3.4.7.tgz")process.exit(1)'
+          tar -xOf postgres-3.4.7.tgz package/package.json > package-meta.json
+          node -e 'const fs=require("node:fs"),c=require("node:crypto"),assert=require("node:assert/strict"),d=require("./dist.json"),p=require("./pack.json")[0],m=require("./package-meta.json");const actual="sha512-"+c.createHash("sha512").update(fs.readFileSync("postgres-3.4.7.tgz")).digest("base64");assert.equal(m.name,"postgres");assert.equal(m.version,"3.4.7");assert.equal(actual,d.integrity);assert.equal(actual,p.integrity);console.log(JSON.stringify({package:"postgres",version:"3.4.7",registry:"https://registry.npmjs.org/",integrity:actual,metadataAndTarballMatch:true}))'
