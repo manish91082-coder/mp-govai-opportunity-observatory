@@ -1,0 +1,23 @@
+# REVIEW ONLY: do not install under .github/workflows until source terms and owner-private sink are independently admitted.
+# This workflow performs no actual network discovery; offline source readiness dry-run only.
+name: GovAI daily discovery readiness (inert review)
+on:
+  schedule:
+    - cron: "17 1 * * *" # 06:47 IST; delivery time is not guaranteed
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: govai-daily-review
+  cancel-in-progress: false
+jobs:
+  readiness:
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python scripts/test_govai_daily_discovery_review_v4.py
+      - run: python scripts/govai_daily_discovery_review_v4.py --dry-run
