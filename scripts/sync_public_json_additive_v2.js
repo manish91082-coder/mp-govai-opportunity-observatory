@@ -107,6 +107,30 @@ async function readStatus(db,scope){
  try{return await db.begin(async tx=>{await settings(tx,true);await roleCheck(tx);await admission(tx,scope);return await statusInTx(tx,scope);});}
  catch{return {state:"READBACK_BLOCKED_NO_RETRY"};}
 }
+async function diagnosticReadOnly(db,plan,scope) {
+ const {diagnostic}=require("./govai-sync-diagnostic-v1.js");
+ let stage="CONNECT";
+ try {
+  return await db.begin(async tx=>{
+   // Connection is established before first SQL acknowledgement. Begin is READ ONLY before any reads.
+   await tx.unsafe("SET TRANSACTION ISOLATION LEVEL SERIALIZABLE READ ONLY");
+   stage="READ_UNKNOWN";
+   await tx.unsafe("SET LOCAL statement_timeout='8000ms'");
+   await tx.unsafe("SET LOCAL lock_timeout='2000ms'");
+   await tx.unsafe("SET LOCAL idle_in_transaction_session_timeout='12000ms'");
+   await tx.unsafe("SET LOCAL timezone='UTC'");
+   stage="READ_ROLE";await roleCheck(tx);
+   stage="READ_ADMISSION";const a=await admission(tx,scope);
+   if(a.current!==true)return {ok:false,category:"READ_ADMISSION"};
+   stage="READ_SCOPE";const status=await statusInTx(tx,scope);
+   // No effect after existing/uncertain attempt, even if a previous receipt is valid.
+   if(status.state!=="NO_RESERVATION")return {ok:false,category:"READ_SCOPE"};
+   await baseline(tx,scope);await actualMissing(tx,plan,scope);
+   return {ok:true};
+  });
+ }catch(e){return {ok:false,category:diagnostic(stage,e)};}
+}
+
 async function runAdditive(db,plan,scope){
  let inserts;
  try{inserts=validateScope(plan,scope);}catch{return {ok:false,state:"SCOPE_DENIED_NO_CONNECTION"};}
@@ -165,4 +189,4 @@ async function runAdditive(db,plan,scope){
   return receipt;
  }catch{return {ok:false,state:"EFFECT_UNKNOWN_NO_RETRY",readback:await readStatus(db,scope)};}
 }
-module.exports={MODE,stable,validateScope,runAdditive,readStatus,baseline,actualMissing};
+module.exports={diagnosticReadOnly,MODE,stable,validateScope,runAdditive,readStatus,baseline,actualMissing};
