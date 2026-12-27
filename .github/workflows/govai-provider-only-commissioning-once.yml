@@ -1,0 +1,62 @@
+# Proposed owner-protected one-shot; keep separate from literal-disabled review CLI.
+# Do not register/dispatch until exact owner-reviewed free-only key, main/tag lock,
+# distinct required reviewer, no bypass and actual protected environment are verified.
+name: GovAI fixed synthetic provider-only commissioning once
+on:
+  workflow_dispatch:
+    inputs:
+      arm_exact_run:
+        description: Request exact protected marker run; not an approval
+        required: true
+        type: boolean
+        default: false
+      validated_sha:
+        description: Exact final main SHA with terminal successful validation
+        required: true
+        type: string
+      validation_run_id:
+        description: Exact successful main push Validate Observatory run ID attempt 1
+        required: true
+        type: string
+permissions: {}
+concurrency:
+  group: govai-provider-only-v1
+  cancel-in-progress: false
+jobs:
+  one-shot:
+    if: ${{ inputs.arm_exact_run && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'manish91082-coder/mp-govai-opportunity-observatory' && github.run_attempt == 1 && github.actor == 'github-actions[bot]' && github.triggering_actor == 'github-actions[bot]' && github.actor_id == '41898282' }}
+    environment: govai-provider-only-review
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - name: Protected exact marker once; actual owner approval and external permanent tag rules required
+        env:
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+          GOVAI_VALIDATION_RUN_ID: ${{ inputs.validation_run_id }}
+          GOVAI_PROVIDER_PROTECTED_ENVIRONMENT: govai-provider-only-review
+          GOVAI_PROVIDER_ARMED: ${{ vars.GOVAI_PROVIDER_ARMED }}
+          GOVAI_PROVIDER_APPROVED_SHA: ${{ vars.GOVAI_PROVIDER_APPROVED_SHA }}
+          GOVAI_PROVIDER_APPROVED_RUN_ID: ${{ vars.GOVAI_PROVIDER_APPROVED_RUN_ID }}
+          GOVAI_PROVIDER_APPROVED_VALIDATION_RUN_ID: ${{ vars.GOVAI_PROVIDER_APPROVED_VALIDATION_RUN_ID }}
+          GOVAI_PROVIDER_ADMISSION_REVIEW_SHA: ${{ vars.GOVAI_PROVIDER_ADMISSION_REVIEW_SHA }}
+          GOVAI_PROVIDER_FREE_TIER_VERIFIED: ${{ vars.GOVAI_PROVIDER_FREE_TIER_VERIFIED }}
+          GOVAI_PROVIDER_FREE_TIER_REVIEW_SHA: ${{ vars.GOVAI_PROVIDER_FREE_TIER_REVIEW_SHA }}
+          GOVAI_PROVIDER_PROTECTION_REVIEW_SHA: ${{ vars.GOVAI_PROVIDER_PROTECTION_REVIEW_SHA }}
+          GOVAI_PROVIDER_GITHUB_TOKEN: ${{ github.token }}
+          GOVAI_GEMINI_SMOKE_KEY: ${{ secrets.GOVAI_GEMINI_SMOKE_KEY }}
+        run: |
+          set -euo pipefail
+          test "$(node --version)" = v24.24.0
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node scripts/govai-provider-only-commissioning-once.js

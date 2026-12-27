@@ -1,0 +1,54 @@
+# REVIEW ONLY: do not register or dispatch until independent protection review.
+name: GovAI provider owner relay
+on:
+  workflow_dispatch:
+    inputs:
+      arm_relay_once:
+        description: Request the fixed relay once; not commissioning approval
+        required: true
+        type: boolean
+        default: false
+      validated_sha:
+        description: Exact final main SHA with terminal successful validation
+        required: true
+        type: string
+      validation_run_id:
+        description: Exact successful main push Validate Observatory run ID attempt 1
+        required: true
+        type: string
+permissions: {}
+concurrency:
+  group: govai-provider-owner-relay
+  cancel-in-progress: false
+jobs:
+  fixed-relay:
+    if: ${{ inputs.arm_relay_once && github.repository == 'manish91082-coder/mp-govai-opportunity-observatory' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'manish91082-coder' && github.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - name: Fixed owner relay only; downstream waits for independent admission
+        env:
+          GOVAI_RELAY_REQUEST: ${{ inputs.arm_relay_once }}
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+          GOVAI_VALIDATION_RUN_ID: ${{ inputs.validation_run_id }}
+          GOVAI_PROVIDER_RELAY_ARMED: ${{ vars.GOVAI_PROVIDER_RELAY_ARMED }}
+          GOVAI_PROVIDER_RELAY_APPROVED_SHA: ${{ vars.GOVAI_PROVIDER_RELAY_APPROVED_SHA }}
+          GOVAI_PROVIDER_RELAY_APPROVED_VALIDATION_RUN_ID: ${{ vars.GOVAI_PROVIDER_RELAY_APPROVED_VALIDATION_RUN_ID }}
+          GOVAI_PROVIDER_RELAY_PROTECTION_REVIEW_SHA: ${{ vars.GOVAI_PROVIDER_RELAY_PROTECTION_REVIEW_SHA }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(node --version)" = v24.24.0
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node scripts/govai-owner-fixed-relay.js provider

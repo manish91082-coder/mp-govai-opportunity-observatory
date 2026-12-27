@@ -1,0 +1,107 @@
+# Proposed exact owner-reviewed arming source. Do not register/dispatch until named
+# environment, distinct reviewer, no bypass, immutable main lock and native admission are verified.
+name: GovAI exact additive commissioning once
+on:
+  workflow_dispatch:
+    inputs:
+      arm_exact_run:
+        description: Request the one exact protected run; not an approval
+        required: true
+        type: boolean
+        default: false
+      validated_sha:
+        description: Exact final main SHA with terminal successful validation
+        required: true
+        type: string
+      validation_run_id:
+        description: Exact successful main push Validate Observatory run ID attempt 1
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: govai-sync-review-one-shot
+  cancel-in-progress: false
+jobs:
+  approved-once:
+    if: ${{ inputs.arm_exact_run && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'manish91082-coder/mp-govai-opportunity-observatory' && github.run_attempt == 1 && github.actor == 'github-actions[bot]' && github.triggering_actor == 'github-actions[bot]' && github.actor_id == '41898282' }}
+    environment: govai-sync-review
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - name: Require exact environment-source-run and immutable-review pins (no secrets)
+        env:
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+          GOVAI_VALIDATION_RUN_ID: ${{ inputs.validation_run_id }}
+          GOVAI_SYNC_PROTECTED_ENVIRONMENT: govai-sync-review
+          GOVAI_SYNC_ARMED: ${{ vars.GOVAI_SYNC_ARMED }}
+          GOVAI_SYNC_APPROVED_SHA: ${{ vars.GOVAI_SYNC_APPROVED_SHA }}
+          GOVAI_SYNC_APPROVED_RUN_ID: ${{ vars.GOVAI_SYNC_APPROVED_RUN_ID }}
+          GOVAI_SYNC_APPROVED_VALIDATION_RUN_ID: ${{ vars.GOVAI_SYNC_APPROVED_VALIDATION_RUN_ID }}
+          GOVAI_SYNC_REVIEW_SHA: ${{ vars.GOVAI_SYNC_REVIEW_SHA }}
+          GOVAI_SYNC_MANIFEST_SHA: ${{ vars.GOVAI_SYNC_MANIFEST_SHA }}
+          GOVAI_SYNC_PROTECTION_REVIEW_SHA: ${{ vars.GOVAI_SYNC_PROTECTION_REVIEW_SHA }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node scripts/govai-sync-commissioning-guard.js
+      - name: Install only official registry TLS and reviewed exact SRI dependency (no secrets)
+        env:
+          EXPECTED_POSTGRES_SRI: sha512-Jtc2612XINuBjIl/QTWsV5UvE8UHuNblcO3vVADSrKsrc6RqGX6lOW1cEo3CM2v0XG4Nat8nI+YM7/f26VxXLw==
+        run: |
+          set -euo pipefail
+          test "$(node --version)" = v24.24.0
+          [[ "$EXPECTED_POSTGRES_SRI" =~ ^sha512-[A-Za-z0-9+/]{86}==$ ]]
+          scratch="$RUNNER_TEMP/govai-pg-verified"
+          [[ ! -e "$scratch" && ! -L "$scratch" ]]
+          umask 077
+          mkdir -p "$scratch/home" "$scratch/cache"
+          printf 'registry=https://registry.npmjs.org/\nstrict-ssl=true\nignore-scripts=true\n' > "$scratch/npmrc"
+          : > "$scratch/globalnpmrc"
+          cd "$scratch"
+          # Direct immutable tarball URL, TLS verified, no redirect, no inherited auth or npmrc.
+          env -i PATH="$PATH" HOME="$scratch/home" curl --proto '=https' --tlsv1.2 --fail --silent --show-error --connect-timeout 10 --max-time 40 --output postgres-3.4.7.tgz https://registry.npmjs.org/postgres/-/postgres-3.4.7.tgz
+          node -e 'const fs=require("node:fs"),c=require("node:crypto"); const d="sha512-"+c.createHash("sha512").update(fs.readFileSync("postgres-3.4.7.tgz")).digest("base64"); if(d!==process.env.EXPECTED_POSTGRES_SRI)process.exit(1)'
+          env -i PATH="$PATH" HOME="$scratch/home" npm_config_userconfig="$scratch/npmrc" npm_config_globalconfig="$scratch/globalnpmrc" npm_config_cache="$scratch/cache" npm install --offline --strict-ssl=true --registry=https://registry.npmjs.org/ --ignore-scripts --no-audit --no-fund --no-save --package-lock=false ./postgres-3.4.7.tgz
+          node -e 'const f=require("./node_modules/postgres/package.json"); if(f.version!=="3.4.7")process.exit(1)'
+      - name: Fresh exact main and terminal Validate Observatory read-only check, no DSN
+        env:
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+          GOVAI_VALIDATION_RUN_ID: ${{ inputs.validation_run_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/govai-owner-fixed-relay.js verify-db
+          node scripts/verify_govai_commissioning_main_v1.js
+      - name: Exact one-shot scoped DB effect only after independent immutable run admission
+        env:
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+          GOVAI_VALIDATION_RUN_ID: ${{ inputs.validation_run_id }}
+          GOVAI_SYNC_PROTECTED_ENVIRONMENT: govai-sync-review
+          GOVAI_SYNC_ARMED: ${{ vars.GOVAI_SYNC_ARMED }}
+          GOVAI_SYNC_APPROVED_SHA: ${{ vars.GOVAI_SYNC_APPROVED_SHA }}
+          GOVAI_SYNC_APPROVED_RUN_ID: ${{ vars.GOVAI_SYNC_APPROVED_RUN_ID }}
+          GOVAI_SYNC_APPROVED_VALIDATION_RUN_ID: ${{ vars.GOVAI_SYNC_APPROVED_VALIDATION_RUN_ID }}
+          GOVAI_SYNC_REVIEW_SHA: ${{ vars.GOVAI_SYNC_REVIEW_SHA }}
+          GOVAI_SYNC_MANIFEST_SHA: ${{ vars.GOVAI_SYNC_MANIFEST_SHA }}
+          GOVAI_SYNC_PROTECTION_REVIEW_SHA: ${{ vars.GOVAI_SYNC_PROTECTION_REVIEW_SHA }}
+          GOVAI_SYNC_DATABASE_URL: ${{ secrets.GOVAI_SYNC_DATABASE_URL }}
+          GOVAI_SYNC_HOST: ${{ secrets.GOVAI_SYNC_HOST }}
+        run: |
+          set -euo pipefail
+          # External verified lock and protected environment are mandatory; native row binds final SHA, run, endpoint, review and baseline.
+          node scripts/govai-sync-commissioning-guard.js
+          [[ -n "$GOVAI_SYNC_DATABASE_URL" && -n "$GOVAI_SYNC_HOST" ]]
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e node_modules/postgres
+          export NODE_PATH="$RUNNER_TEMP/govai-pg-verified/node_modules"
+          test "$(node -p 'require.resolve("postgres")')" = "$NODE_PATH/postgres/cjs/src/index.js"
+          node scripts/sync_public_json_to_postgres_v2.js

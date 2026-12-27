@@ -70,3 +70,6 @@ jobs:
           node tests/govai-provider-only-smoke-review.test.cjs
           node --test tests/govai-owner-smoke.test.cjs
           node --test tests/govai-dispatch-identity-proof.test.cjs
+          node --test tests/govai-sync-arm.test.cjs
+          node --test tests/govai-provider-arm.test.cjs
+          node --test tests/govai-owner-fixed-relay.test.cjs
