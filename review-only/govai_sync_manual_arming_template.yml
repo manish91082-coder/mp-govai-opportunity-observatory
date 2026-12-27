@@ -8,8 +8,13 @@ on:
         description: Exact already validated main commit SHA
         required: true
         type: string
+      validation_run_id:
+        description: Exact successful main push Validate Observatory run ID (attempt one)
+        required: true
+        type: string
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: govai-sync-review-one-shot
   cancel-in-progress: false
@@ -39,14 +44,22 @@ jobs:
           node-version: '24.24.0'
       - name: Fetch and verify exact dependency package without credential
         env:
-          # Required before any activation: insert separately verified immutable registry tarball digest.
-          EXPECTED_POSTGRES_SRI: REVIEW_REQUIRED_NO_VERIFIED_SRI
+          # Official npm metadata AND tarball independently matched, CI run 52097814202/job 161091479703.
+          EXPECTED_POSTGRES_SRI: sha512-Jtc2612XINuBjIl/QTWsV5UvE8UHuNblcO3vVADSrKsrc6RqGX6lOW1cEo3CM2v0XG4Nat8nI+YM7/f26VxXLw==
         run: |
           set -euo pipefail
           [[ "$EXPECTED_POSTGRES_SRI" =~ ^sha512-[A-Za-z0-9+/]{86}==$ ]]
           npm pack --ignore-scripts --silent postgres@3.4.7
           node -e 'const fs=require("node:fs"),c=require("node:crypto"); const d="sha512-"+c.createHash("sha512").update(fs.readFileSync("postgres-3.4.7.tgz")).digest("base64"); if(d!==process.env.EXPECTED_POSTGRES_SRI)process.exit(1)'
           npm install --offline --ignore-scripts --no-audit --no-fund --no-save --package-lock=false ./postgres-3.4.7.tgz
+      - name: Recheck exact current main plus terminal validation (read-only, no DSN)
+        env:
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+          GOVAI_VALIDATION_RUN_ID: ${{ inputs.validation_run_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/verify_govai_commissioning_main_v1.js
+      # An independently verified main write/delete lock, no bypass and no tag named main
+      # must remain effective until the native run resolves; the REST read alone is not a lock.
       - name: Exact scoped one-shot synchronization (no rerun)
         env:
           GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
