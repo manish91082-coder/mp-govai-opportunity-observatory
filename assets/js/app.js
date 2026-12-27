@@ -1,7 +1,7 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const API_BASE = "";
-  const state = { p1Category: "all", p1Sort: "name_asc", igodCategory: "all", igodSort: "name_asc", igodQueuePriority: "all", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", currentDprFingerprint: "", entityType: "all", tenderStatus: "active", tenderIssuer: "all", tenderCategory: "all", opportunityEntity: "all", opportunityStatus: "all" };
+  const state = { p1Category: "all", p1Sort: "name_asc", igodCategory: "all", igodSort: "name_asc", igodQueuePriority: "all", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", currentDprFingerprint: "", entityType: "all", tenderStatus: "active", tenderIssuer: "all", tenderCategory: "all", tenderType: "all", tenderDistrict: "all", tenderSource: "all", opportunityType: "all", opportunityDistrict: "all", opportunitySource: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", assistant: "AI Research Assistant", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -85,7 +85,7 @@
     $("#overview-metrics").innerHTML = [
       metric(state.lang === "hi" ? "विभागीय directory labels" : "Department directory labels", departments.length, state.lang === "hi" ? "e-Service labels; कानूनी master count नहीं" : "e-Service labels; not a legal master count"),
       metric(state.lang === "hi" ? "संस्था candidates" : "Institution candidates", entities.length, state.lang === "hi" ? "मिश्रित legal / directory status" : "Mixed legal / directory status"),
-      metric(state.lang === "hi" ? "Technology tender records" : "Technology tender records", tenders.length, state.lang === "hi" ? "विभिन्न verification states" : "Mixed verification states"),
+      metric(state.lang === "hi" ? "दर्ज निविदा रिकॉर्ड" : "Recorded tender candidates", tenders.length, state.lang === "hi" ? "तकनीकी और बहिष्करण समीक्षा" : "Technology and exclusion review"),
       metric(state.lang === "hi" ? "पुष्ट automation opportunities" : "Confirmed automation opportunities", confirmedOpportunities.length, state.lang === "hi" ? "Owner-validated registry; अभी कोई नहीं" : "Owner-validated registry; none yet")
     ].join("");
 
@@ -112,6 +112,9 @@
     ].join("");
 
     const overviewTenderProjection=projectCurrentTenders(tenders);
+    const tenderGroups={active:0,archive:0,review:0};overviewTenderProjection.forEach(x=>tenderGroups[x.group]++);
+    $("#overview-tender-partition").innerHTML=[["active","आज सत्यापित सक्रिय","Verified active today"],["archive","ऐतिहासिक स्थिति","Historical status"],["review","अज्ञात / समीक्षा","Unknown / review"]].map(([key,h,e])=>'<button type="button" class="metric-card decision-nav" data-tender-group="'+key+'"><div class="metric-label">'+esc(state.lang==="hi"?h:e)+'</div><div class="metric-value">'+tenderGroups[key]+'</div></button>').join("");
+
     const recentTenders = tenders.filter(x=>overviewTenderProjection.get(x.tender_id)?.group==="active").slice(-6).reverse();
     $("#overview-tender-heading").textContent=state.lang==="hi"?"सत्यापित सक्रिय तकनीकी टेंडर":"Verified active technology tenders";
     $("[data-tender-active]").textContent=state.lang==="hi"?"सत्यापित सक्रिय टेंडर देखें":"Open verified active tenders";
@@ -480,6 +483,16 @@
 
     const entityRows = [...arr("departments"), ...arr("entities")];
     const entityById = new Map(entityRows.map(x => [x.entity_id, x]));
+    const ui=window.GovAITenderView, unknown=ui.unknown, hi=state.lang==="hi";
+    const unk=hi?"अज्ञात / अप्राप्त":"Unknown / not obtained";
+    const contextData={entities:arr("entities"),departments:arr("departments"),sources:arr("sources"),claims:arr("evidence_claims"),districts:arr("district_directory_candidates")};
+    const contexts=new Map(allTenders.map(x=>[x,ui.context(x,contextData)]));
+    const label=x=>hi?(x?.name_hi||x?.name||x?.name_en||x?.display_name):(x?.name_en||x?.name||x?.display_name||x?.name_hi);
+    const selectFilter=(id,key,entries,allLabel)=>{const node=$(id),options=new Map(entries);node.innerHTML='<option value="all">'+esc(allLabel)+'</option>'+[...options].map(([v,l])=>'<option value="'+esc(v)+'">'+esc(l)+'</option>').join('');if(!options.has(state[key]))state[key]="all";node.value=state[key];node.setAttribute("aria-label",allLabel);};
+    selectFilter("#tender-type","tenderType",[[unknown,unk],...[...new Set(entityRows.map(x=>x.entity_type).filter(Boolean))].sort().map(v=>[v,v])],hi?"संस्था प्रकार (registry)":"Institution type (registry)");
+    selectFilter("#tender-district","tenderDistrict",[[unknown,unk],...contextData.districts.map(x=>[x.district_candidate_id,label(x)])],hi?"जिला (स्रोत लिंक)":"District (linked evidence)");
+    selectFilter("#tender-source","tenderSource",[[unknown,unk],...contextData.sources.filter(x=>allTenders.some(t=>t.source_id===x.source_id)).map(x=>[x.source_id,x.title])],hi?"दर्ज स्रोत":"Recorded source");
+    $("#tender-counts").innerHTML=[["active",viewCopy[0]],["archive",viewCopy[1]],["review",viewCopy[2]]].map(([k,l])=>'<article class="metric-card"><div class="metric-label">'+esc(l)+'</div><div class="metric-value">'+counts[k]+'</div><div class="metric-note">'+esc(hi?"ज्ञात snapshot पहचान":"Known snapshot identities")+'</div></article>').join("")+'<article class="metric-card"><div class="metric-label">'+esc(hi?"स्रोत पंजीकरण":"Source registry")+'</div><div class="metric-value">'+contextData.sources.length+'</div><div class="metric-note">'+contextData.sources.filter(x=>x.enabled===true&&x.terms_review_status==="approved").length+' '+esc(hi?"स्वीकृत सक्षम":"approved enabled")+'</div></article>';
     const taxonomy = arr("tender_taxonomy");
     const categoryById = new Map(taxonomy.map(x => [x.category_id, x]));
     const sourceRows = arr("sources").filter(x => x.source_type === "official_procurement_portal" || /tender|procurement/i.test(x.source_id || ""));
@@ -502,9 +515,15 @@
       const key = x.issuing_entity_id || `raw:${rawName.toLowerCase()}`;
       const entity = x.issuing_entity_id ? entityById.get(x.issuing_entity_id) : null;
       return [key, { key, label: entity ? (entity.name_hi || entity.name) : rawName }];
-    })).values()].sort((a,b) => a.label.localeCompare(b.label));
+    })).values()];
+    const issuerRegistry=new Map(issuerOptions.map(x=>[x.key,x]));
+    issuerRegistry.set(unknown,{key:unknown,label:hi?"असंबद्ध / अपुष्ट जारीकर्ता":"Unmapped / unresolved issuer"});
+    entityById.forEach((entity,key)=>{if(!issuerRegistry.has(key))issuerRegistry.set(key,{key,label:label(entity)||key});});
+    const issuerCount=new Map();allTenders.forEach(x=>{const k=x.issuing_entity_id||`raw:${(x.issuer_name_as_published||x.issuing_entity_name||"Unresolved issuer").toLowerCase()}`;issuerCount.set(k,(issuerCount.get(k)||0)+1);});
+    issuerCount.set(unknown,allTenders.filter(x=>!contexts.get(x).issuer).length);
+    issuerOptions.splice(0,issuerOptions.length,...[...issuerRegistry.values()].sort((a,b)=>a.label.localeCompare(b.label)));
     $("#tender-issuer").innerHTML = `<option value="all">${state.lang === "hi" ? "सभी विभाग / संगठन" : "All departments / organisations"}</option>` +
-      issuerOptions.map(x => `<option value="${esc(x.key)}">${esc(x.label)}</option>`).join("");
+      issuerOptions.map(x => `<option value="${esc(x.key)}">${esc(x.label)} (${issuerCount.get(x.key)||0})</option>`).join("");
     if (!issuerOptions.some(x => x.key === state.tenderIssuer)) state.tenderIssuer = "all";
     $("#tender-issuer").value = state.tenderIssuer;
 
@@ -522,24 +541,34 @@
         const category = categoryById.get(id);
         return category ? `${category.label_en} ${category.label_hi} ` : id;
       }).join(" ");
-      const searchable = `${x.tender_id || ""} ${x.title || ""} ${x.description || ""} ${x.reference_number || ""} ${issuerName} ${x.issuer_name_as_published || ""} ${categoryNames}`.toLowerCase();
+      const ctx=contexts.get(x);
+      const searchable = [x.tender_id,x.title,x.description,x.reference_number,issuerName,x.issuer_name_as_published,categoryNames,ctx?.issuer?.name,ctx?.issuer?.name_hi,ctx?.source?.title,ctx?.district?.name_hi,ctx?.district?.name_en].filter(Boolean).join(" ").toLowerCase();
       const issuerKey = x.issuing_entity_id || `raw:${(x.issuer_name_as_published || x.issuing_entity_name || "Unresolved issuer").toLowerCase()}`;
       return (exactIdQuery ? String(x.tender_id || "").toLowerCase() === q : searchable.includes(q))
         && (projections.get(x.tender_id)?.group === state.tenderStatus)
-        && (state.tenderIssuer === "all" || issuerKey === state.tenderIssuer)
-        && (state.tenderCategory === "all" || (x.category || []).includes(state.tenderCategory));
+        && (state.tenderIssuer === "all" || issuerKey === state.tenderIssuer || (state.tenderIssuer===unknown&&!ctx.issuer))
+        && (state.tenderCategory === "all" || (x.category || []).includes(state.tenderCategory))
+        && ui.matchesFilter(ctx.type,state.tenderType) && ui.matchesFilter(ctx.district?.district_candidate_id||unknown,state.tenderDistrict) && ui.matchesFilter(ctx.source?.source_id||unknown,state.tenderSource);
     });
 
+    $("#tender-filter-count").textContent=(hi?"दिख रहे रिकॉर्ड: ":"Showing records: ")+rows.length+" / "+allTenders.length+" · "+(hi?"जारी संस्था/जिला की अस्पष्टता अलग है":"Unresolved issuer/district remains distinct");
     $("#tender-table").innerHTML = rows.length ? rows.map(x => {
-      const entity = x.issuing_entity_id ? entityById.get(x.issuing_entity_id) : null;
-      const issuerName = entity ? (entity.name_hi || entity.name) : (x.issuer_name_as_published || x.issuing_entity_name || "Unresolved issuer");
       const categories = (x.category || []).map(id => {
         const category = categoryById.get(id);
         return esc(category ? (state.lang === "hi" ? category.label_hi : category.label_en) : id);
       }).join(", ") || (state.lang === "hi" ? "श्रेणी समीक्षा लंबित" : "Classification pending");
       const projection=projections.get(x.tender_id);
-      const deadline = (projection?.group==="active"?projection.deadline:(x.revised_deadline || x.original_deadline)) || "Not published";
-      return `<tr><td><button type="button" class="record-detail-trigger" data-detail-type="tender" data-detail-id="${esc(x.tender_id)}">${esc(x.title)}</button><div class="muted">${esc(x.reference_number || "Reference not disclosed")}</div></td><td>${esc(issuerName)}${x.issuer_resolution_status ? `<div class="muted">${esc(x.issuer_resolution_status)}</div>` : ""}</td><td>${categories}</td><td>${esc(deadline)}</td><td>${badge(x.current_status || "unknown")}<div class="muted">${esc(lifecycleReason(projection))}</div></td><td>${esc(projection.checked || x.last_verified_at || "Not verified")}</td><td>${validRecordedHttps(x.official_portal_url)?`<a href="${esc(x.official_portal_url)}" target="_blank" rel="noopener noreferrer">${t("source")}</a>`:"Reference unavailable"}</td></tr>`;
+      const ctx=contexts.get(x), L=(a,b)=>hi?a:b;
+      const field=(name,val)=>'<div class="decision-field"><span>'+esc(name)+'</span><strong>'+esc(val||unk)+'</strong></div>';
+      const date=(name,val)=>field(name,ui.displayClock(val,state.lang));
+      const link=(url,name)=>url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+'</a>':esc(unk);
+      const issuerLabel=label(ctx.issuer)||x.issuer_name_as_published||x.issuing_entity_name||unk;
+      const emd=ctx.amount===null?unk:String(ctx.amount.toLocaleString("en-IN"))+" "+(ctx.currency||L("(मुद्रा अपुष्ट)","(currency unverified)"));
+      const sourceNote=ctx.source?.title||unk;
+      const docs=ctx.documents.length?ctx.documents.map((u,i)=>link(u,L("दर्ज दस्तावेज़","Recorded document")+" "+(i+1))).join("<br>"):L("दस्तावेज़ अप्राप्त","Document not obtained");
+      const claim=ctx.currencyClaim?'<button type="button" class="record-detail-trigger" data-detail-type="claim" data-detail-id="'+esc(ctx.currencyClaim)+'">'+esc(L("EMD मुद्रा साक्ष्य","EMD currency evidence"))+'</button>':"";
+      return `<tr><td><button type="button" class="record-detail-trigger" data-detail-type="tender" data-detail-id="${esc(x.tender_id)}">${esc(x.title)}</button><div class="muted">${esc(x.tender_id)} · ${esc(x.reference_number||unk)}</div><p class="decision-brief">${esc(x.description||unk)}</p></td><td>${esc(issuerLabel)}<div class="muted">${esc(x.issuer_resolution_status||unk)}</div>${field(L("दर्ज संस्था प्रकार","Registry institution type"),ctx.type===unknown?null:ctx.type)}${field(L("विभाग (स्रोत कड़ी)","Department (linked)"),label(ctx.department)||null)+field(L("मंत्रालय","Ministry"),ctx.ministry)}${field(L("जिला (स्रोत कड़ी)","District (linked evidence)"),label(ctx.district)||null)}</td><td>${categories}</td><td>${date(L("प्रकाशन","Released"),x.publish_date)}${date(L("मूल बोली जमा","Original submission"),x.original_deadline)}${date(L("संशोधित बोली जमा","Revised submission"),x.revised_deadline)}${date(L("पूर्व-बोली","Pre-bid"),x.pre_bid_date)}${date(L("स्पष्टीकरण","Clarification"),x.clarification_deadline)}${date(L("बोली खोलना","Bid opening"),x.bid_opening_date)}${field(L("हार्डकॉपी","Hardcopy"),null)}</td><td>${badge(projection?.group||"review")}<div>${esc(lifecycleReason(projection))}</div>${field(L("दर्ज स्थिति (वर्तमान पुष्टि नहीं)","Recorded status (not current proof)"),x.current_status)}${date(L("अंतिम जाँच","Last check"),projection?.checked||x.status_checked_at||x.last_verified_at)}</td><td>${field("EMD",emd)}${claim}${field(L("पात्रता मानदंड","Eligibility criteria"),ctx.eligibility)}<small>${esc(L("मूल दस्तावेज़ से पुनः जाँचें","Recheck original document"))}</small></td><td>${link(ctx.portalUrl,ctx.portalGeneric?L("सामान्य पोर्टल (निविदा की सीधी कड़ी नहीं)","General portal (not exact tender link)"):L("दर्ज निविदा / पोर्टल संदर्भ","Recorded tender / portal reference"))}<div>${link(ctx.sourceUrl,ctx.officialUrl?L("संबद्ध आधिकारिक साक्ष्य स्रोत","Linked official evidence source"):L("संबद्ध द्वितीयक / अपुष्ट साक्ष्य","Linked secondary / unverified evidence"))}</div><div class="muted">${esc(sourceNote)}</div><div>${docs}</div><small>${esc(L("दर्ज कड़ी; उपलब्धता की नई जाँच नहीं","Recorded link; availability not rechecked"))}</small></td></tr>`;
+
     }).join("") : `<tr><td colspan="7" class="empty">${state.tenderStatus==="active"?(state.lang==="hi"?"कोई मिला हुआ सत्यापित सक्रिय रिकॉर्ड नहीं":"No matching verified active record"):t("noRecords")}<div class="muted">${state.lang === "hi" ? "खाली सूची का अर्थ राज्य में कोई टेंडर नहीं होना नहीं है। नवीनतम आधिकारिक जाँच के बिना खुला नहीं माना जाता।" : "An empty list does not mean no statewide tenders exist. Without a current official check, a bid is not treated as open."}</div></td></tr>`;
     initEnhancedTables();
   }
@@ -615,7 +644,18 @@
       });
     });
 
-    const uniqueScopes = [...new Map(hypotheses.map(x => [x.scopeKey, x.scopeLabel])).entries()]
+    const ui=window.GovAITenderView, unknown=ui.unknown, hi=state.lang==="hi", unk=hi?"अज्ञात / अप्राप्त":"Unknown / not obtained";
+    const rawRecords=new Map([...arr("opportunity_hypotheses"),...arr("department_workflow_hypotheses"),...arr("msme_workflow_hypotheses"),...arr("statewide_legal_workflow_hypotheses")].map(x=>[x.hypothesis_id,x]));
+    const sourceIndex=ui.recordIndex(arr("sources"),"source_id"),claimIndex=ui.recordIndex(arr("evidence_claims"),"claim_id");
+    const label=x=>hi?(x?.name_hi||x?.name||x?.name_en||x?.display_name):(x?.name_en||x?.name||x?.display_name||x?.name_hi);
+    const selectFilter=(id,key,entries,allLabel)=>{const node=$(id),opts=new Map(entries);node.innerHTML='<option value="all">'+esc(allLabel)+'</option>'+[...opts].map(([v,l])=>'<option value="'+esc(v)+'">'+esc(l)+'</option>').join('');if(!opts.has(state[key]))state[key]="all";node.value=state[key];node.setAttribute("aria-label",allLabel);};
+    const opportunityMeta=x=>{const r=rawRecords.get(x.id)||{};const entity=entityById.get(r.department_entity_id),district=districts.get(r.district_candidate_id);return {entity,district,type:entity?.entity_type||unknown,sources:x.sourceIds.filter(id=>sourceIndex.has(id)),claims:x.evidenceIds.filter(id=>claimIndex.has(id)),benefit:r.benefit_and_cost_status||null};};
+    const metaById=new Map(hypotheses.map(x=>[x.id,opportunityMeta(x)]));
+    selectFilter("#opportunity-type","opportunityType",[[unknown,unk],...[...new Set(entityRows.map(x=>x.entity_type).filter(Boolean))].sort().map(v=>[v,v])],hi?"संस्था प्रकार (registry)":"Institution type (registry)");
+    selectFilter("#opportunity-district","opportunityDistrict",[[unknown,unk],...Array.from(districts,([id,x])=>[id,label(x)])],hi?"जिला (स्रोत लिंक)":"District (linked evidence)");
+    selectFilter("#opportunity-source","opportunitySource",[[unknown,unk],...Array.from(sourceIndex,([id,x])=>[id,x.title]).filter(([id])=>hypotheses.some(x=>x.sourceIds.includes(id)))],hi?"दर्ज स्रोत":"Recorded source");
+    const scopeChoices=new Map(hypotheses.map(x=>[x.scopeKey,x.scopeLabel]));entityById.forEach((e,id)=>{if(!scopeChoices.has(id))scopeChoices.set(id,label(e)||id);});
+    const uniqueScopes = [...scopeChoices.entries()]
       .sort((a,b) => a[1].localeCompare(b[1]));
     $("#opportunity-entity").innerHTML = `<option value="all">${state.lang === "hi" ? "सभी विभाग / क्षेत्र" : "All departments / scopes"}</option>` +
       uniqueScopes.map(([key,label]) => `<option value="${esc(key)}">${esc(label)}</option>`).join("");
@@ -630,10 +670,13 @@
 
     const query = state.opportunityQuery.toLowerCase().trim();
     const visible = hypotheses.filter(x => {
-      const searchable = `${x.id} ${x.title} ${x.problem} ${x.scopeLabel} ${x.candidateSupport.join(" ")} ${x.sourceIds.join(" ")}`.toLowerCase();
+      const raw=rawRecords.get(x.id)||{},m=metaById.get(x.id);const searchable = [x.id,x.title,x.problem,x.scopeLabel,x.candidateSupport.join(" "),x.sourceIds.join(" "),raw.official_function_hi,m.entity?.name,m.entity?.name_hi,m.district?.name_hi,m.district?.name_en,...m.sources.map(id=>sourceIndex.get(id)?.title)].filter(Boolean).join(" ").toLowerCase();
       return searchable.includes(query)
         && (state.opportunityEntity === "all" || state.opportunityEntity === x.scopeKey)
-        && (state.opportunityStatus === "all" || state.opportunityStatus === x.status);
+        && (state.opportunityStatus === "all" || state.opportunityStatus === x.status)
+        && ui.matchesFilter(metaById.get(x.id).type,state.opportunityType)
+        && ui.matchesFilter(metaById.get(x.id).district?.district_candidate_id||unknown,state.opportunityDistrict)
+        && (!state.opportunitySource||state.opportunitySource==="all"||(state.opportunitySource===unknown?!metaById.get(x.id).sources.length:metaById.get(x.id).sources.includes(state.opportunitySource)));
     });
 
     $("#opportunity-summary").innerHTML = [
@@ -642,12 +685,16 @@
       metric(state.lang === "hi" ? "पुष्ट workflow gaps" : "Confirmed workflow gaps", hypotheses.filter(x => x.gapConfirmed).length, state.lang === "hi" ? "अधिकृत validation लंबित" : "Process-owner validation pending")
     ].join("");
 
+    $("#opportunity-filter-count").textContent=(hi?"दिख रहे शोध रिकॉर्ड: ":"Showing research records: ")+visible.length+" / "+hypotheses.length;
+    const evidenceButtons=(x)=>{const m=metaById.get(x.id);return '<div class="decision-evidence">'+m.sources.map(id=>'<button type="button" class="record-detail-trigger" data-detail-type="source" data-detail-id="'+esc(id)+'">'+esc(sourceIndex.get(id).title||id)+'</button>').join("")+m.claims.map(id=>'<button type="button" class="record-detail-trigger" data-detail-type="claim" data-detail-id="'+esc(id)+'">'+esc(id)+'</button>').join("")+'</div>';};
     $("#opportunity-list").innerHTML = visible.length ? visible.map(x => `
       <article class="opportunity-card">
         <div class="opportunity-top"><span class="eyebrow">${esc(x.kind)} · ${esc(x.id)}</span>${badge(x.status)}</div>
         <h3>${esc(x.title)}</h3>
         <div class="muted">${esc(x.scopeLabel)} · ${state.lang === "hi" ? "साक्ष्य" : "Evidence"}: ${esc(x.evidenceGrade)} · ${state.lang === "hi" ? "gap पुष्टि" : "Gap confirmed"}: ${x.gapConfirmed ? "Yes" : "No"}</div>
-        <p>${esc(x.problem)}</p>
+        <p>${esc(x.problem)}</p><div class="decision-field"><span>${hi?"जिला / संस्था प्रकार":"District / institution type"}</span><strong>${esc(label(metaById.get(x.id).district)||unk)} · ${esc(metaById.get(x.id).type===unknown?unk:metaById.get(x.id).type)}</strong></div><div class="decision-field"><span>${hi?"लाभ/लागत स्थिति":"Benefit/cost state"}</span><strong>${esc(metaById.get(x.id).benefit||unk)}</strong></div>
+        ${evidenceButtons(x)}
+        <button type="button" class="btn" data-opportunity-dpr="${esc(x.id)}">${hi?"स्रोत-आधारित मसौदा (समीक्षा हेतु)":"Open source-linked draft (for review)"}</button>
         <details><summary>${state.lang === "hi" ? "मौजूदा सिस्टम एवं overlap" : "Existing systems and overlap"}</summary><p>${esc(x.existing || "Not obtained")}</p></details>
         <details><summary>${state.lang === "hi" ? "संभावित automation सहायता (अभी hypothesis)" : "Candidate automation support (hypothesis only)"}</summary><ul>${x.candidateSupport.map(v => `<li>${esc(v)}</li>`).join("") || "<li>Not yet mapped</li>"}</ul></details>
         <details><summary>${state.lang === "hi" ? "पहला validation कदम एवं आवश्यक डेटा" : "First validation step and required data"}</summary><p>${esc(x.firstTest || x.nextAction || "Research action not recorded")}</p><ul>${x.dataNeeds.slice(0,5).map(v => `<li>${esc(v)}</li>`).join("")}</ul></details>
@@ -655,6 +702,9 @@
         <div class="meta-row"><span>${state.lang === "hi" ? "स्रोत" : "Sources"}: ${x.sourceIds.length}</span><span>${state.lang === "hi" ? "साक्ष्य दावे" : "Evidence claims"}: ${x.evidenceIds.length}</span><span>${state.lang === "hi" ? "स्थिति" : "State"}: ${x.gapConfirmed ? "Gap candidate" : "Not verified"}</span></div>
       </article>`).join("") : `<div class="empty-panel">${t("noRecords")}</div>`;
 
+    const profileChoices=window.GovAIProfileDpr.collectProfileDraftChoices(data().p1_primary_evidence_profiles);
+    const profileFilter=$("#opportunity-profile-filter");
+    if(profileFilter){const selected=profileFilter.value||"all", options=new Map(profileChoices.map(x=>[x.profileId,x.scope]));profileFilter.innerHTML='<option value="all">'+esc(hi?"सभी संस्था प्रोफाइल":"All institution profiles")+'</option>'+[...options].map(([id,name])=>'<option value="'+esc(id)+'">'+esc(name)+'</option>').join("");profileFilter.value=options.has(selected)?selected:"all";profileFilter.setAttribute("aria-label",hi?"संस्था प्रोफाइल":"Institution profile");const pv=profileChoices.filter(x=>(profileFilter.value==="all"||x.profileId===profileFilter.value)&&[x.scope,x.title,x.basis,x.id].join(" ").toLowerCase().includes(query));$("#opportunity-profiles-status").textContent=(hi?"प्रोफाइल-स्थानीय परिकल्पनाएँ (अलग समूह; प्रोफाइल फ़िल्टर और शब्द खोज; पुष्ट gap नहीं): ":"Profile-local hypotheses (separate cohort; profile selector and text search; not confirmed gaps): ")+pv.length+" / "+profileChoices.length+" · "+(hi?"मसौदा योग्य":"Draft eligible")+" "+pv.filter(x=>x.eligible).length;$("#opportunity-profiles").innerHTML=pv.map(x=>`<article class="opportunity-card"><div class="eyebrow">${esc(x.scope)} · ${esc(x.id)}</div><h3>${esc(x.title)}</h3><p>${esc(x.basis)}</p><p class="muted">${esc(hi?"लाभ और लागत अमापित":"Benefit and costs not measured")} · ${esc(hi?"प्रोफाइल कड़ी; स्थान/मंत्रालय अपुष्ट":"Profile link; location/ministry unverified")}</p><details><summary>${esc(hi?"साक्ष्य और स्रोत":"Evidence and sources")}</summary><ul>${x.sources.map(e=>{const url=ui.safeLink(e.url);return '<li>'+esc(e.title)+' · '+esc(e.locator)+' '+(url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(hi?"दर्ज स्रोत":"Recorded source")+'</a>':'')+'</li>';}).join("")}</ul></details>${x.eligible?'<button type="button" class="btn" data-profile-dpr="'+esc(x.id)+'">'+esc(hi?"स्रोत-आधारित मसौदा":"Source-linked draft")+'</button>':'<p class="muted">'+esc(hi?"मसौदा रोका गया; साक्ष्य समीक्षा":"Draft held; evidence review")+'</p>'}</article>`).join("")||'<div class="empty-panel">'+esc(hi?"कोई मेल खाती प्रोफाइल परिकल्पना नहीं":"No matching profile hypothesis")+'</div>';}
     const statewideProcessRows = arr("statewide_process_observations");
     const systemNameByIdForProcess = new Map(arr("digital_system_observations").map(x => [x.system_observation_id, x.system_name]));
     $("#statewide-process-evidence-table").innerHTML = statewideProcessRows.map(x =>
@@ -781,7 +831,7 @@
       out.push({
         id:x.hypothesis_id, title:x.candidate_workflow_title || x.official_function_en || x.hypothesis_id,
         scope:entity ? (entity.name_hi || entity.name) : (x.department_entity_id || "Department unresolved"),
-        functionText:x.official_function_en || "", evidenceBasis:x.evidence_scope || "",
+        functionText:x.official_function_en || "", functionTextHi:x.official_function_hi || "", evidenceBasis:x.evidence_scope || "",
         currentSystem:x.current_system_and_eoffice_capability || x.existing_process_workflow_state || "Not obtained",
         options:x.candidate_ai_support || [], firstTest:x.next_research_action || "",
         nextAction:x.next_research_action || "", human:x.human_decision_requirements || "",
@@ -797,7 +847,7 @@
       out.push({
         id:x.hypothesis_id, title:x.candidate_workflow_title || x.official_function_en || x.hypothesis_id,
         scope:entity ? (entity.name_hi || entity.name) : (x.department_entity_id || "MSME Department"),
-        functionText:x.official_function_en || "", evidenceBasis:x.evidence_scope || "",
+        functionText:x.official_function_en || "", functionTextHi:x.official_function_hi || "", evidenceBasis:x.evidence_scope || "",
         currentSystem:x.current_system_and_eoffice_capability || x.existing_process_workflow_state || "Not obtained",
         options:x.candidate_ai_support || [], firstTest:x.next_research_action || "",
         nextAction:x.next_research_action || "", human:x.human_decision_requirements || "",
@@ -856,67 +906,78 @@
     $("#studio-note").textContent = t("proposalNote");
   }
 
-  function buildDprMarkdown(record, format) {
+  // Reviewed Hindi summaries of the actual 18 workflow hypotheses; they describe
+  // what to validate, not measured operational gaps or translations of official documents.
+  const workflowHindiSummaries = Object.freeze({
+    "HYP-INDORE-EOFFICE-RECEIPT-METADATA":"इंदौर के ऐतिहासिक eOffice निर्देशों में प्राप्ति स्कैन, डायरी के अनिवार्य विवरण और भेजने के विकल्प दर्ज हैं। अधूरे विवरण, गलत प्रेषण या दोहराव की सम्भावना की जाँच करनी है; वास्तविक त्रुटि या देरी का प्रमाण नहीं है।",
+    "HYP-INDORE-EOFFICE-DIGITISATION-QA":"पुरानी फाइलों के डिजिटलीकरण में पृष्ठ क्रम, स्कैन, संलग्नक और विवरण के मिलान की जाँच का प्रस्ताव है। स्थानीय स्तर पर पृष्ठ या संलग्नक खोने की घटना अभी मापी नहीं गई।",
+    "HYP-INDORE-EOFFICE-PENDENCY-ANALYTICS":"ऐतिहासिक निर्देशों में पार्क की गई, बंद और पुनः खोली फाइलों की अलग अवस्थाएँ दर्ज हैं। वर्तमान लंबित कार्य रिपोर्ट में सभी अवस्थाएँ शामिल हैं या नहीं, इसका सत्यापन आवश्यक है।",
+    "HYP-INDORE-EOFFICE-DRAFT-ASSISTANCE":"ऐतिहासिक eFile निर्देश नोट और मसौदा तैयार करने की प्रक्रिया बताते हैं। स्वीकृत प्रारूप, संदर्भ और पूर्णता-जाँच से कर्मचारी सहायता की सम्भावना है; समय या पुनःकार्य का लाभ अभी मापा नहीं गया।",
+    "HYP-INDORE-EOFFICE-PRIVILEGED-ACTION-AUDIT":"ऐतिहासिक निर्देश विशेषाधिकारयुक्त कार्रवाई, सामूहिक फाइल बंद करने और सक्षम अधिकारी की मंजूरी का उल्लेख करते हैं। भूमिकाओं, मंजूरी और अवस्था-परिवर्तन की जाँच आवश्यक है; वर्तमान नियंत्रण विफलता सिद्ध नहीं।",
+    "HYP-PA-S1-SESSION-CALENDAR":"सत्र और राज्यपाल के अभिभाषण की तारीख संबंधी कार्य के लिए सचिवालयीन समन्वय की प्रक्रिया, स्वीकृत नियम और सक्षम अधिकारी से सत्यापन करना प्रस्तावित है; निर्णय स्वतः नहीं होगा।",
+    "HYP-PA-S2-LEGISLATIVE-BUSINESS":"विधानसभा के विधायी एवं सामान्य सरकारी काम के आयोजन और समन्वय के मौजूदा कार्यप्रवाह, भूमिका और दस्तावेजों का सत्यापन प्रस्तावित है।",
+    "HYP-PA-S3-GOVT-TIME-ALLOCATION":"सदस्यों की सूचनाओं और प्रस्तावों पर विचार के लिए शासकीय समय आवंटन के प्रशासनिक विवरण और सक्षम भूमिका की जाँच प्रस्तावित है; स्वचालित समय आवंटन नहीं।",
+    "HYP-PA-S4-PARTY-WHIP-LIAISON":"दल नेताओं और सचेतकों से सम्पर्क के प्रशासनिक रिकॉर्ड एवं अनुमोदित समन्वय प्रक्रिया की जाँच प्रस्तावित है; राजनीतिक निर्णय या स्वतः संपर्क अधिकृत नहीं।",
+    "HYP-PA-S5-SELECT-COMMITTEE-SELECTION":"विधेयकों पर प्रवर समितियों के गठन में स्वीकृत प्रक्रिया, प्रासंगिक अभिलेख और सक्षम अधिकारी की भूमिका का सत्यापन प्रस्तावित है; सदस्य चयन स्वतः नहीं होगा।",
+    "HYP-PA-S6-COMMITTEE-APPOINTMENTS":"शासन की समितियों और निकायों में विधानसभा सदस्यों की नियुक्ति संबंधी रिकॉर्ड एवं अधिकृत प्रक्रिया की जाँच प्रस्तावित है; नियुक्ति निर्णय मानव प्राधिकारी का है।",
+    "HYP-PA-S7-CONSULTATIVE-COMMITTEES":"विभागीय परामर्श समितियों के संचालन में बैठक, संदर्भ और अनुमोदित कार्यप्रवाह की वर्तमान स्थिति सत्यापित करना प्रस्तावित है।",
+    "HYP-PA-S8-MINISTERIAL-ASSURANCES":"विधानसभा में मंत्रियों के आश्वासनों के क्रियान्वयन की समीक्षा हेतु वर्तमान रिकॉर्ड, जिम्मेदारी एवं प्रगति समीक्षा प्रक्रिया की जाँच प्रस्तावित है; पूरा होना स्वतः घोषित नहीं होगा।",
+    "HYP-PA-S9-PRIVATE-MEMBER-BILLS":"गैर-सरकारी विधेयकों और संकल्पों पर शासन की स्थिति तैयार करने से संबंधित प्रशासनिक कार्यप्रवाह की जाँच प्रस्तावित है; नीति या विधायी निर्णय स्वतः नहीं।",
+    "HYP-PA-S10-CABINET-PARLIAMENTARY-SUPPORT":"संसदीय मामलों में मंत्रिमंडल की सचिवालयीन सहायता हेतु मान्य प्रक्रिया, दस्तावेज और अधिकृत पहुंच का सत्यापन प्रस्तावित है; गोपनीय रिकॉर्ड या निर्णय अधिकृत नहीं।",
+    "HYP-PA-S11-INTERDEPARTMENTAL-PROCEDURE":"संसदीय प्रक्रिया के विषयों में विभागों के परामर्श, वर्तमान भूमिका और दस्तावेजी समन्वय की जाँच प्रस्तावित है।",
+    "HYP-MSME-S14-STARTUP-INCUBATION-SUPPORT":"स्टार्टअप एवं इन्क्यूबेशन केंद्रों की राज्य सहायता, संवर्धन और आधारभूत संरचना से संबंधित मौजूदा प्रक्रिया तथा सक्षम भूमिका का सत्यापन प्रस्तावित है; सहायता की पात्रता या मंजूरी का निर्णय स्वतः नहीं।",
+    "HYP-MP-STATEWIDE-PUBLIC-SERVANT-PROSECUTION-SANCTION":"30 दिसंबर 2025 के राजपत्र संख्या 369 में विभागीय अनुसूची के संशोधन का शोध संदर्भ है। लोक सेवक अभियोजन स्वीकृति एवं संबंधित पूर्व-अनुमति के वर्तमान वैधानिक कार्यप्रवाह, सक्षम अधिकारी और अभिलेख नियंत्रण की जाँच करनी है; कानून की लागूता या कोई स्वीकृति इस मसौदे से प्रमाणित नहीं होती।"
+  });
+  function buildDprMarkdown(record, format, language=state.lang) {
+    if(!record||!["concept_note","mini_dpr"].includes(format)||!Object.hasOwn(workflowHindiSummaries,record.id))return "";
     const claims = new Map(arr("evidence_claims").map(x => [x.claim_id, x]));
     const sources = new Map(arr("sources").map(x => [x.source_id, x]));
     const today = new Date().toISOString().slice(0,10);
-    const isMini = format === "mini_dpr";
+    const hi=language==="hi", L=(h,e)=>hi?h:e, isMini=format==="mini_dpr";
     const lines = [];
-    const section = (heading, value) => { lines.push("## " + heading, value || "Not obtained / Data required.", ""); };
-    const bullets = values => (values && values.length) ? values.map(x => "- " + x).join("\n") : "- Not recorded; validation required.";
-    lines.push("# " + (isMini ? "Preliminary Mini-DPR (Research Draft)" : "Concept Note (Research Draft)"), "");
-    lines.push("**Document status:** DRAFT FOR REVIEW · NOT AN OFFICIAL DPR · NOT GOVERNMENT-APPROVED  ");
-    lines.push("**Generated on:** " + today + "  ");
-    lines.push("**Selected record:** " + record.id + "  ");
-    lines.push("**Research state:** " + record.status + "  ");
-    lines.push("**Workflow gap confirmed:** " + (record.gapConfirmed ? "Yes, subject to referenced evidence" : "No. This remains a discovery hypothesis."), "");
-    section("1. Executive summary and decision requested",
-      "This draft records a research hypothesis for " + record.scope + ". The immediate decision requested is to nominate an authorised process owner for validation, provide the current approved SOP/system configuration and confirm whether a measurable operational problem exists. This document does not recommend procurement or production deployment.");
-    section("2. Department / institutional scope", record.scope);
-    section("3. Function / problem context", (record.functionText || "Function details not separately recorded.") + "\n\n" + (record.evidenceBasis || "Evidence basis not recorded."));
-    section("4. Evidence-backed status and limitation",
-      "Status: " + record.status + ". Evidence grade: " + record.evidenceGrade + ". A Schedule function, public directory entry or historical manual is not proof of a current operational process, a live system configuration or a workflow gap. Every source and claim must be rechecked before formal submission.");
-    section("5. Current process and existing systems", record.currentSystem);
-    section("6. Candidate solution options (not approved)", bullets(record.options));
-    section("7. First validation action", record.firstTest || record.nextAction);
-    section("8. Data required before design", bullets(record.dataNeeds));
-    section("9. Human control and prohibited actions", (record.human || "Competent human authority and role matrix must be established.") + "\n\nProhibited actions:\n" + bullets(record.prohibited));
-    section("10. Candidate KPIs (baseline not obtained)", bullets(record.metrics) + "\n\nNo baseline values or performance targets are asserted.");
-    section("11. Costs, benefits and financial assumptions",
-      "Not calculated. Transaction volumes, staffing allocation, current costs, integration needs, hosting, licensing, support and security costs have not been established. No savings, ROI or payback period is claimed.");
-    section("12. Procurement and legal position",
-      "Not assessed. Any procurement route requires project-specific review of the current MP rules, the purchasing entity's legal status and delegated powers, finance/procurement/legal advice and applicable portal conditions. This research draft does not assert any tender exemption or bypass.");
-    section("13. Risks and rejection conditions", bullets(record.rejection));
-    if (isMini) {
-      section("14. Proposed architecture and integration questions",
-        "Architecture is not selected. First verify the system of record, available approved APIs, identity/role model, hosting classification, data sensitivity, audit/retention needs and existing NIC/MPSeDC/department/vendor capability. Prefer process redesign or existing-system configuration where sufficient.");
-      section("15. Implementation stages (planning template only)",
-        "Stage A: process-owner validation and current SOP collection.\nStage B: existing-system and duplication assessment.\nStage C: baseline/time-and-motion measurement.\nStage D: data/security/legal/procurement review.\nStage E: approved sandbox/POC request, if justified.\nStage F: pilot evaluation and independent acceptance. No stage is authorised by this draft.");
-      section("16. Total cost of ownership headings",
-        "Estimate only after scope and baseline are validated: discovery/design, software, compute/hosting, integration, data preparation/digitisation, cybersecurity and audit, training/change management, O&M/support, backup/DR, tax and exit/portability.");
-      section("17. Acceptance and outcome measurement",
-        "Define baseline and target only after authorised data collection. Measure median/P90 task time, first-pass completeness, rework/return rate, backlog age, SLA adherence, cost per accepted output, human override rate and security/privacy incidents.");
+    const section = (heading, value) => { lines.push("## " + heading, value || L("जानकारी अप्राप्त; सत्यापन आवश्यक।","Not obtained / Data required."), ""); };
+    const bullets = values => (values && values.length) ? values.map(x => "- " + x).join("\n") : L("- दर्ज नहीं; सत्यापन आवश्यक।","- Not recorded; validation required.");
+    // Preserve original recorded values, explicitly separate them from reviewed Hindi prose.
+    const original=value=>value?L("**दर्ज शोध सामग्री — मूल भाषा यथावत:**","**Recorded research material — original language retained:**")+"\n\n"+value:L("जानकारी अप्राप्त; सत्यापन आवश्यक।","Not obtained / Data required.");
+    lines.push("# " + L(isMini?"प्रारंभिक Mini-DPR (शोध मसौदा)":"अवधारणा नोट (शोध मसौदा)",isMini?"Preliminary Mini-DPR (Research Draft)":"Concept Note (Research Draft)"), "");
+    lines.push(L("**दस्तावेज़ की स्थिति:** समीक्षा हेतु मसौदा · आधिकारिक DPR नहीं · सरकारी अनुमोदन नहीं।","**Document status:** DRAFT FOR REVIEW · NOT AN OFFICIAL DPR · NOT GOVERNMENT-APPROVED")+"  ");
+    lines.push(L("**तैयार करने की तिथि:** ","**Generated on:** ")+today+"  ",L("**चयनित रिकॉर्ड:** ","**Selected record:** ")+record.id+"  ",L("**शोध अवस्था:** ","**Research state:** ")+record.status+"  ");
+    lines.push(L("**कार्यप्रवाह में कमी पुष्ट:** ","**Workflow gap confirmed:** ")+(record.gapConfirmed?L("हाँ, संदर्भित साक्ष्य के अधीन।","Yes, subject to referenced evidence"):L("नहीं; यह शोध परिकल्पना है।","No. This remains a discovery hypothesis.")),"");
+    section(L("1. कार्यकारी सारांश और अपेक्षित निर्णय","1. Executive summary and decision requested"),
+      (hi?workflowHindiSummaries[record.id]:"This draft records a research hypothesis for "+record.scope+".")+"\n\n"+L("पहला अनुरोध केवल अधिकृत प्रक्रिया-मालिक से वैधता जाँच, वर्तमान स्वीकृत SOP/प्रणाली विन्यास और वास्तविक मापनीय समस्या की पुष्टि है। खरीद या उत्पादन में लागू करने की सिफारिश नहीं। हिंदी सारांश शोध-व्याख्या है, आधिकारिक दस्तावेज़ का अनुवाद नहीं।","The immediate decision requested is to nominate an authorised process owner for validation, provide the current approved SOP/system configuration and confirm whether a measurable operational problem exists. This document does not recommend procurement or production deployment."));
+    section(L("2. विभाग / संस्था का दायरा","2. Department / institutional scope"),original(record.scope)+"\n\n"+L("मूल शोध शीर्षक: ","Original research title: ")+record.title);
+    section(L("3. कार्य / समस्या का संदर्भ","3. Function / problem context"),(record.functionTextHi?L("**स्रोत में दर्ज हिंदी कार्य:**","**Source-recorded Hindi function:**")+"\n\n"+record.functionTextHi+"\n\n":"")+original((record.functionText||L("कार्य विवरण अलग से दर्ज नहीं।","Function details not separately recorded."))+"\n\n"+(record.evidenceBasis||L("साक्ष्य आधार दर्ज नहीं।","Evidence basis not recorded."))));
+    section(L("4. साक्ष्य-आधारित अवस्था और सीमाएँ","4. Evidence-backed status and limitation"),L("शोध अवस्था: ","Status: ")+record.status+L("। साक्ष्य स्तर: ",". Evidence grade: ")+record.evidenceGrade+L("। अनुसूची का कार्य, सार्वजनिक निर्देशिका या ऐतिहासिक निर्देश वर्तमान प्रक्रिया, सक्रिय प्रणाली या वास्तविक कमी का प्रमाण नहीं। औपचारिक प्रस्ताव से पहले हर स्रोत की पुनः जाँच आवश्यक है।",". A Schedule function, public directory entry or historical manual is not proof of a current operational process, live system or workflow gap. Recheck each source and claim before formal submission."));
+    section(L("5. वर्तमान प्रक्रिया और मौजूदा प्रणालियाँ","5. Current process and existing systems"),original(record.currentSystem));
+    section(L("6. संभावित समाधान विकल्प (अनुमोदित नहीं)","6. Candidate solution options (not approved)"),original(bullets(record.options)));
+    section(L("7. पहला सत्यापन कार्य","7. First validation action"),original(record.firstTest||record.nextAction));
+    section(L("8. डिज़ाइन से पहले आवश्यक डेटा","8. Data required before design"),original(bullets(record.dataNeeds)));
+    section(L("9. मानव नियंत्रण और निषिद्ध कार्रवाई","9. Human control and prohibited actions"),original(record.human||L("सक्षम मानव प्राधिकारी और भूमिका निर्धारण आवश्यक।","Competent human authority and role matrix must be established."))+"\n\n"+L("निषिद्ध कार्रवाई (दर्ज सूची):","Prohibited actions (recorded list):")+"\n"+original(bullets(record.prohibited)));
+    section(L("10. संभावित मापदंड (आधाररेखा अप्राप्त)","10. Candidate KPIs (baseline not obtained)"),original(bullets(record.metrics))+"\n\n"+L("आधाररेखा या प्रदर्शन लक्ष्य का कोई दावा नहीं।","No baseline values or performance targets are asserted."));
+    section(L("11. लागत, लाभ और वित्तीय मान्यताएँ","11. Costs, benefits and financial assumptions"),L("गणना नहीं की गई। काम की मात्रा, मानव संसाधन, वर्तमान लागत, एकीकरण, होस्टिंग, लाइसेंस, समर्थन एवं सुरक्षा लागत सत्यापित नहीं। बचत, निवेश प्रतिफल या वापसी अवधि का दावा नहीं।","Not calculated. Transaction volumes, staffing allocation, current costs, integration, hosting, licensing, support and security costs have not been established. No savings, ROI or payback period is claimed."));
+    section(L("12. खरीद और वैधानिक स्थिति","12. Procurement and legal position"),L("मूल्यांकन नहीं किया गया। वर्तमान मध्य प्रदेश नियम, संस्था की वैधानिक स्थिति, प्रत्यायोजित शक्तियाँ, वित्त/क्रय/विधि समीक्षा और लागू पोर्टल शर्तें जाँचना आवश्यक। यह शोध मसौदा किसी निविदा छूट या नियम से बचने का दावा नहीं करता।","Not assessed. Any procurement route requires project-specific review of current MP rules, purchasing entity legal status and delegated powers, finance/procurement/legal advice and applicable portal conditions. No tender exemption or bypass is asserted."));
+    section(L("13. जोखिम और अस्वीकृति की शर्तें","13. Risks and rejection conditions"),original(bullets(record.rejection)));
+    if(isMini){
+      section(L("14. प्रस्तावित संरचना और एकीकरण के प्रश्न","14. Proposed architecture and integration questions"),L("संरचना चुनी नहीं गई। पहले मूल अभिलेख प्रणाली, अनुमोदित API, पहचान/भूमिका, होस्टिंग वर्गीकरण, डेटा संवेदनशीलता, अभिलेख/ऑडिट की जरूरत और NIC/MPSeDC/विभाग/विक्रेता की मौजूदा क्षमता सत्यापित करें। पर्याप्त होने पर मौजूदा प्रणाली का विन्यास या प्रक्रिया सुधार प्राथमिकता है।","Architecture is not selected. First verify system of record, approved APIs, identity/role model, hosting classification, sensitivity, audit/retention and existing NIC/MPSeDC/department/vendor capability. Prefer process redesign or existing-system configuration where sufficient."));
+      section(L("15. कार्यान्वयन की सशर्त अवस्थाएँ (योजना प्रारूप)","15. Implementation stages (planning template only)"),L("चरण A: प्रक्रिया-मालिक सत्यापन और वर्तमान SOP।\nचरण B: मौजूदा प्रणाली/दोहराव का मूल्यांकन।\nचरण C: आधाररेखा और समय मापन।\nचरण D: डेटा, सुरक्षा, विधि और खरीद समीक्षा।\nचरण E: उचित हो तो अनुमोदित परीक्षण का अनुरोध।\nचरण F: पायलट मूल्यांकन और स्वतंत्र स्वीकृति। कोई चरण इस मसौदे से अधिकृत नहीं।","Stage A: process-owner validation and current SOP.\nStage B: existing-system and duplication assessment.\nStage C: baseline/time-and-motion measurement.\nStage D: data/security/legal/procurement review.\nStage E: approved sandbox/POC request, if justified.\nStage F: pilot evaluation and independent acceptance. No stage is authorised."));
+      section(L("16. स्वामित्व की कुल लागत के मद","16. Total cost of ownership headings"),L("दायरा और आधाररेखा सत्यापित होने के बाद ही अनुमान: शोध/डिज़ाइन, सॉफ्टवेयर, कंप्यूट/होस्टिंग, एकीकरण, डेटा तैयारी, साइबर सुरक्षा/ऑडिट, प्रशिक्षण, संचालन/सहायता, बैकअप/रिकवरी, कर और निकास/पोर्टेबिलिटी।","Estimate only after scope and baseline are validated: discovery/design, software, compute/hosting, integration, data preparation, cybersecurity/audit, training/change, O&M/support, backup/DR, tax and exit/portability."));
+      section(L("17. स्वीकृति और परिणाम मापन","17. Acceptance and outcome measurement"),L("अधिकृत डेटा मिलने के बाद ही आधाररेखा और लक्ष्य तय करें। कार्य समय का मध्यक/P90, पहली बार में पूर्णता, पुनःकार्य, लंबित मामले की आयु, SLA पालन, स्वीकृत परिणाम की लागत, मानव हस्तक्षेप और सुरक्षा/गोपनीयता घटनाएँ मापें।","Define baseline and target only after authorised data collection. Measure median/P90 task time, first-pass completeness, rework, backlog age, SLA adherence, cost per accepted output, human override and security/privacy incidents."));
     }
-    const claimLines = record.claimIds.map(id => {
-      const claim = claims.get(id);
-      return claim ? "- " + id + ": " + claim.claim_text + " (grade " + (claim.evidence_grade || "not stated") + ")" : "- " + id + ": claim record not found in current evidence registry.";
-    });
-    section("Evidence claim references", claimLines.join("\n"));
-    const sourceLines = record.sourceIds.map(id => {
-      const source = sources.get(id);
-      return source ? "- " + id + ": " + source.title + " — " + source.url + " (last verified " + (source.last_verified_at || "not recorded") + ")" : "- " + id + ": source record not found in current registry.";
-    });
-    section("Source register", sourceLines.join("\n"));
-    lines.push("---", "This is an independent research draft generated from repository records. Unknown values remain unknown. It is not an official Government of Madhya Pradesh document or endorsement.");
+    const claimLines=record.claimIds.map(id=>{const c=claims.get(id);return c?"- "+id+": "+c.claim_text+" ("+L("स्तर ","grade ")+(c.evidence_grade||L("दर्ज नहीं","not stated"))+")":"- "+id+": "+L("वर्तमान साक्ष्य रजिस्टर में दावा नहीं मिला।","Claim record not found in current evidence registry.");});
+    section(L("साक्ष्य दावों के संदर्भ","Evidence claim references"),original(claimLines.join("\n")));
+    const sourceLines=record.sourceIds.map(id=>{const x=sources.get(id);return x?"- "+id+": "+x.title+" — "+x.url+" ("+L("अंतिम सत्यापन ","last verified ")+(x.last_verified_at||L("दर्ज नहीं","not recorded"))+")":"- "+id+": "+L("वर्तमान रजिस्टर में स्रोत नहीं मिला।","Source record not found in current registry.");});
+    section(L("स्रोत रजिस्टर","Source register"),original(sourceLines.join("\n")));
+    lines.push("---",L("यह स्थिर सार्वजनिक शोध रिकॉर्ड से बनाया गया स्वतंत्र संरचित मसौदा है, लाइव AI निष्कर्ष नहीं। अज्ञात तथ्य अज्ञात हैं। मध्य प्रदेश शासन का आधिकारिक दस्तावेज़ या अनुमोदन नहीं।","This is an independent structured research draft from repository records, not live AI inference. Unknown values remain unknown. It is not an official Government of Madhya Pradesh document or endorsement."));
     return lines.join("\n");
   }
 
   function generateDprDraft() {
-    const record = collectDprRecords().find(x => x.id === $("#dpr-hypothesis").value);
-    if (!record) { $("#dpr-status").textContent = "No research record selected."; return; }
+    const records=collectDprRecords().filter(x=>x.id===$("#dpr-hypothesis").value);
+    const record=records.length===1?records[0]:null;
+    if (!record) { resetDprDraft(); $("#dpr-status").textContent = state.lang==="hi"?"शोध रिकॉर्ड उपलब्ध नहीं या अस्पष्ट है।":"No unique research record selected."; return; }
     state.dprFormat = $("#dpr-format").value;
     resetDprDraft();
-    state.currentDprMarkdown = record.profileDraft ? window.GovAIProfileDpr.buildProfileDprMarkdown(record.profileDraft,state.dprFormat,state.lang) : buildDprMarkdown(record, state.dprFormat);
+    state.currentDprMarkdown = record.profileDraft ? window.GovAIProfileDpr.buildProfileDprMarkdown(record.profileDraft,state.dprFormat,state.lang) : buildDprMarkdown(record, state.dprFormat,state.lang);
     if(!state.currentDprMarkdown)return;
     state.currentDprFingerprint=currentDprFingerprint();
     $("#dpr-output").textContent = state.currentDprMarkdown;
@@ -1393,6 +1454,8 @@
         detailField("Enabled",record.enabled),detailField("Notes",record.notes),
         detailField("Relationship status",rel.relationship_status)
       ].join(""));
+      const safeSource=window.GovAITenderView.safeLink(record.url);
+      if(safeSource)body+=detailSection("Recorded source link",'<p><a href="'+esc(safeSource)+'" target="_blank" rel="noopener noreferrer">'+esc(state.lang==="hi"?"दर्ज स्रोत खोलें (नई जाँच नहीं)":"Open recorded source (not rechecked)")+'</a></p>');
       body+=detailLinks("Evidence claims",linkedClaims,x=>x.claim_text,x=>x.claim_id);
       body+=detailLinks("Institutions",linkedEntities,x=>x.name_hi||x.name,x=>x.entity_id);
       body+=detailLinks("Existing systems",linkedSystems,x=>x.system_name||x.name,x=>x.system_observation_id);
@@ -1601,6 +1664,8 @@
     add(arr("digital_system_observations"), "System / प्रणाली", "opportunities", ["system_id", "name", "system_name", "owner", "description"], "name");
     add(arr("statewide_process_observations"), "Process / प्रक्रिया", "opportunities", ["process_id", "process_name", "entity_scope", "description"], "process_name");
     add(arr("evidence_claims"), "Evidence / साक्ष्य", "evidence", ["claim_id", "claim_text", "source_id", "evidence_grade"], "claim_text");
+    for(const key of ["opportunity_hypotheses","department_workflow_hypotheses","msme_workflow_hypotheses","statewide_legal_workflow_hypotheses"]){for(const x of arr(key)){const title=x.title||x.candidate_workflow_title||x.hypothesis_id;const subtitle=x.hypothesis_id;rows.push({title,subtitle,type:"Hypothesis / परिकल्पना",tab:"opportunities",haystack:[title,subtitle,x.official_function_en,x.official_function_hi,x.entity_scope,x.department_entity_id].filter(Boolean).join(" ").toLocaleLowerCase()});}}
+    for(const x of window.GovAIProfileDpr.collectProfileDraftChoices(data().p1_primary_evidence_profiles)){rows.push({title:x.title,subtitle:x.id,type:"Profile hypothesis / प्रोफाइल परिकल्पना",tab:"opportunities",haystack:[x.title,x.scope,x.id,x.basis].join(" ").toLocaleLowerCase()});}
     return rows;
   }
   function renderGlobalSearch() {
@@ -1630,6 +1695,7 @@
       state.tenderQuery = matches[0].tender_id;
       state.tenderIssuer = "all";
       state.tenderCategory = "all";
+      state.tenderType=state.tenderDistrict=state.tenderSource="all";
       $("#tender-search").value = state.tenderQuery;
       // Only static research navigation; never expand the live database candidate drawer.
       $("#live-tender-candidate-panel").open = false;
@@ -1637,6 +1703,11 @@
       $("#global-search-results").hidden = true;
       $("#global-search").blur();
       return;
+    }
+    if(row.tab==="opportunities" && /[Hh][Yy][Pp]-|^PROFILE-DRAFT:/.test(row.subtitle)){
+      state.opportunityQuery=row.subtitle;state.opportunityEntity=state.opportunityStatus=state.opportunityType=state.opportunityDistrict=state.opportunitySource="all";
+      $("#opportunity-search").value=row.subtitle;$("#opportunity-profile-filter").value="all";setActiveTab("opportunities");
+      $("#global-search-results").hidden=true;$("#global-search").blur();$("#opportunity-search").focus();return;
     }
     setActiveTab(row.tab);
     const target = $(({entities:"#entity-search",tenders:"#tender-search",evidence:"#source-search",opportunities:"#opportunity-search"})[row.tab] || "");
@@ -1666,11 +1737,14 @@
     const globalResult = event.target.closest("[data-global-result]");
     if (globalResult) { openGlobalSearchResult(Number(globalResult.dataset.globalResult)); return; }
     if (event.target.id === "global-search-clear") { $("#global-search").value = ""; renderGlobalSearch(); $("#global-search").focus(); }
+    const oppDraft=event.target.closest("[data-opportunity-dpr]");
+    if(oppDraft){const id=oppDraft.dataset.opportunityDpr;if(collectDprRecords().filter(x=>x.id===id&&!x.profileDraft).length===1){resetDprDraft();setActiveTab("studio");$("#dpr-hypothesis").value=id;$("#dpr-hypothesis").focus();}return;}
     const profileDraft = event.target.closest("[data-profile-dpr]");
     if(profileDraft) { openProfileDpr(profileDraft.dataset.profileDpr); return; }
+    const tenderGroup=event.target.closest("[data-tender-group]");if(tenderGroup){const g=tenderGroup.dataset.tenderGroup;if(["active","archive","review"].includes(g)){state.tenderStatus=g;state.tenderQuery="";state.tenderIssuer=state.tenderCategory=state.tenderType=state.tenderDistrict=state.tenderSource="all";$("#tender-search").value="";setActiveTab("tenders");$("#tender-status").focus();}return;}
     const tab = event.target.closest("[data-tab]");
-    if (tab) { if(tab.hasAttribute("data-tender-active")){state.tenderStatus="active";state.tenderQuery="";state.tenderIssuer="all";state.tenderCategory="all";$("#tender-search").value="";} setActiveTab(tab.dataset.tab); }
-    if (event.target.id === "language-toggle") { state.lang = state.lang === "hi" ? "en" : "hi"; render(); }
+    if (tab) { if(tab.hasAttribute("data-tender-active")){state.tenderStatus="active";state.tenderQuery="";state.tenderIssuer="all";state.tenderCategory="all";state.tenderType=state.tenderDistrict=state.tenderSource="all";$("#tender-search").value="";} setActiveTab(tab.dataset.tab); }
+    if (event.target.id === "language-toggle") { resetDprDraft(); state.lang = state.lang === "hi" ? "en" : "hi"; render(); }
     if (event.target.id === "voice-play") speakDemo();
     if (event.target.id === "voice-stop" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   });
@@ -1702,10 +1776,13 @@
   $("#entity-type").addEventListener("change", e => { state.entityType = e.target.value; renderEntities(); });
   $("#tender-status").addEventListener("change", e => { state.tenderStatus = e.target.value; renderTenders(); });
   $("#tender-issuer").addEventListener("change", e => { state.tenderIssuer = e.target.value; renderTenders(); });
+  [["#tender-type","tenderType"],["#tender-district","tenderDistrict"],["#tender-source","tenderSource"]].forEach(([id,key])=>$(id).addEventListener("change",e=>{state[key]=e.target.value;renderTenders();}));
+  [["#opportunity-type","opportunityType"],["#opportunity-district","opportunityDistrict"],["#opportunity-source","opportunitySource"]].forEach(([id,key])=>$(id).addEventListener("change",e=>{state[key]=e.target.value;renderOpportunities();}));
   $("#tender-category").addEventListener("change", e => { state.tenderCategory = e.target.value; renderTenders(); });
-  $("#tender-reset").addEventListener("click", () => { state.tenderQuery = ""; state.tenderStatus = "active"; state.tenderIssuer = "all"; state.tenderCategory = "all"; $("#tender-search").value = ""; $("#tender-status").value = "active"; renderTenders(); });
+  $("#tender-reset").addEventListener("click", () => { state.tenderQuery = ""; state.tenderStatus = "active"; state.tenderIssuer = "all"; state.tenderCategory = "all"; state.tenderType=state.tenderDistrict=state.tenderSource="all"; $("#tender-search").value = ""; $("#tender-status").value = "active"; renderTenders(); });
   $("#opportunity-search").addEventListener("input", e => { state.opportunityQuery = e.target.value; renderOpportunities(); });
   $("#opportunity-entity").addEventListener("change", e => { state.opportunityEntity = e.target.value; renderOpportunities(); });
+  $("#opportunity-profile-filter").addEventListener("change",renderOpportunities);
   $("#opportunity-status").addEventListener("change", e => { state.opportunityStatus = e.target.value; renderOpportunities(); });
   $("#dpr-hypothesis").addEventListener("change", resetDprDraft);
   $("#dpr-format").addEventListener("change", e => { state.dprFormat = e.target.value; resetDprDraft(); });
