@@ -36,15 +36,25 @@ function queryFor(table,kind,row,tx){
  throw Error("INVALID_FIXED_OPERATION");
 }
 function gateDsn(raw,host,endpoint) {
- const label=typeof host==="string"?host.split(".")[0]:"";
- if(!endpoint||Object.hasOwn(endpoint,"id")||Object.hasOwn(endpoint,"host")||!/^[0-9a-f]{64}$/.test(endpoint.id_sha??"")||!/^[0-9a-f]{64}$/.test(endpoint.host_sha??"")||endpoint.type!=="read_write"||endpoint.direct!==true||!/^ep-[a-z0-9-]{1,80}$/.test(label)||label.endsWith("-pooler")||hash(label)!==endpoint.id_sha||hash(host)!==endpoint.host_sha)throw Error("DB_ENDPOINT_SCOPE_REQUIRED");
- if(typeof host!=="string"||!/^[a-z0-9.-]+\.neon\.tech$/.test(host)||typeof raw!=="string")throw Error("DB_SCOPE_REQUIRED");
- let u;try{u=new URL(raw);}catch{throw Error("DB_SCOPE_REQUIRED");}
- if(u.protocol!=="postgresql:"&&u.protocol!=="postgres:")throw Error("DB_SCOPE_REQUIRED");
- if(u.hostname!==host||u.port&&u.port!=="5432"||u.username!=="govai_sync_writer"||u.pathname!=="/mp_govai"||!u.password||u.hash)throw Error("DB_SCOPE_REQUIRED");
- for(const [k,v] of u.searchParams)if(k!=="sslmode"||v!=="verify-full")throw Error("DB_SCOPE_REQUIRED");
- if(u.searchParams.getAll("sslmode").length>1)throw Error("DB_SCOPE_REQUIRED");
- return {host,port:5432,database:"mp_govai",username:"govai_sync_writer",password:decodeURIComponent(u.password),ssl:{rejectUnauthorized:true,servername:host},max:1,prepare:false,connect_timeout:10,idle_timeout:20};
+ const {safeError}=require("./govai-sync-diagnostic-v1.js");
+ const fail=c=>{throw safeError(c);};
+ if(typeof host!=="string"||!/^[a-z0-9.-]+\.neon\.tech$/.test(host)||host.length>253)fail("DSN_HOST");
+ const label=host.split(".")[0];
+ if(!endpoint||Object.hasOwn(endpoint,"id")||Object.hasOwn(endpoint,"host")||!/^[0-9a-f]{64}$/.test(endpoint.id_sha??"")||!/^[0-9a-f]{64}$/.test(endpoint.host_sha??"")||endpoint.type!=="read_write"||endpoint.direct!==true||!/^ep-[a-z0-9-]{1,80}$/.test(label)||label.endsWith("-pooler")||hash(label)!==endpoint.id_sha||hash(host)!==endpoint.host_sha)fail("ENDPOINT");
+ if(typeof raw!=="string"||raw.length>4096||/[\x00-\x20\x7f]/.test(raw))fail("DSN_FORMAT");
+ let u;try{u=new URL(raw);}catch{fail("DSN_FORMAT");}
+ if(u.protocol!=="postgresql:"&&u.protocol!=="postgres:")fail("DSN_SCHEME");
+ if(u.hostname!==host)fail("DSN_HOST");
+ if(u.port&&u.port!=="5432")fail("DSN_PORT");
+ if(u.username!=="govai_sync_writer")fail("DSN_ROLE");
+ if(u.pathname!=="/mp_govai")fail("DSN_DATABASE");
+ if(!u.password)fail("DSN_PASSWORD");
+ if(u.hash)fail("DSN_FORMAT");
+ for(const [k,v] of u.searchParams)if(k!=="sslmode"||v!=="verify-full")fail("DSN_QUERY");
+ if(u.searchParams.getAll("sslmode").length>1)fail("DSN_QUERY");
+ let password;try{password=decodeURIComponent(u.password);}catch{fail("DSN_FORMAT");}
+ if(!password||/[\x00-\x1f\x7f]/.test(password))fail("DSN_PASSWORD");
+ return {host,port:5432,database:"mp_govai",username:"govai_sync_writer",password,ssl:{rejectUnauthorized:true,servername:host},max:1,prepare:false,connect_timeout:10,idle_timeout:20,onnotice:()=>{},debug:false};
 }
 
 module.exports={TABLES,queryFor,jsonbParam,gateDsn,hash};

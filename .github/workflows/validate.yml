@@ -67,6 +67,7 @@ jobs:
         run: |
           node scripts/verify_govai_commissioning_main_v1.js --self-test
           node scripts/test_sync_public_json_additive_v2.js
+          node scripts/test_govai_sync_diagnostic_v1.js
           node tests/govai-provider-only-smoke-review.test.cjs
           node --test tests/govai-owner-smoke.test.cjs
           node --test tests/govai-dispatch-identity-proof.test.cjs
