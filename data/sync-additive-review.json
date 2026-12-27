@@ -1,0 +1,469 @@
+{
+  "state": "APPROVED",
+  "authority": "OWNER_REVIEWED_SYNC_RESOLUTION",
+  "mode": "ADDITIVE_ONLY_HELD_EXISTING",
+  "baseline": {
+    "institutions": {
+      "count": 86,
+      "sha": "f26525a09c16185354deca01301c838d85bdc680aa7c30aeb36243f598779df7"
+    },
+    "entity_aliases": {
+      "count": 49,
+      "sha": "ffa683450ee73f112433673967b6f375b1e23abf0b0d9aa5b21b90b236209ebd"
+    },
+    "entity_relationships": {
+      "count": 16,
+      "sha": "da95676cc7589bb9ed9f4610041da98b8c66928d29f8609566753e57caeaec85"
+    },
+    "sources": {
+      "count": 251,
+      "sha": "abe36e421943db7dd86dbe6824158b3045981ee5a37504c6eca8e3e9afa4773c"
+    },
+    "evidence_claims": {
+      "count": 216,
+      "sha": "1706619c86ed98c4e636a635375e7a0b61fb571700da0315440dbbe59fc283e2"
+    },
+    "systems": {
+      "count": 31,
+      "sha": "2bc466fb0516728ea5bb6856950f7bac5c56ea008440554bc89bfad9d6b49dc7"
+    },
+    "process_observations": {
+      "count": 15,
+      "sha": "23b8f49e8d29cc5e8522d67973285cead3339cc833d575e018a0bba267f292f9"
+    },
+    "tenders": {
+      "count": 12,
+      "sha": "d15366676efa08fe661b245ab1beef39d51f35cd859b851b70575218eb7f0426"
+    },
+    "opportunity_hypotheses": {
+      "count": 5,
+      "sha": "c861ee74ae1735d9b550c10dcff708a4e48cf6a54adaff73205bacf1c6052957"
+    }
+  },
+  "held": {
+    "evidence_claims:CLM-GAD-GAZETTE-MINISTER-CHARGE-20261204": {
+      "reason": "AMBIGUOUS_CLAIM_SOURCE_URL",
+      "raw_sha256": "0d902ba565a4a3bc4abcdc379cd22ab48e29176b429eec6717dedf5e43e20aab",
+      "native_raw_sha": "347931554a76685479990dea01fdb36f4ec6e45b983e4ce0169a17ae3d6cc4fd"
+    },
+    "evidence_claims:CLM-GAD-ALLOCATION-RULES-UNDER-2026-12-04-372-INDEX": {
+      "reason": "AMBIGUOUS_CLAIM_SOURCE_URL",
+      "raw_sha256": "0f6009b8e1c2e933072b153e24166fcdf1148f4b0084b0746aae0d58d42ac97f",
+      "native_raw_sha": "6cc909e8adb8fe7f68bcdea0bd170245e3375eccf9ede71e907ecf5fa6a7c33f"
+    },
+    "evidence_claims:CLM-SRSGOVT-MP-GAD-CCA-INDEX-METADATA-2026-03-16": {
+      "reason": "AMBIGUOUS_CLAIM_SOURCE_URL",
+      "raw_sha256": "4f1a8cb7db937346855b14d056ec48d1489500284f831204f568b6fdc247bb4f",
+      "native_raw_sha": "e11f7b2ca73c10117b23fa1ac1ad2b956d6b53808606464c60ad24b9573bce45"
+    },
+    "evidence_claims:CLM-SRSGOVT-MP-DE-RULE10-ONLINE-SCN-METADATA-2023-07-14": {
+      "reason": "AMBIGUOUS_CLAIM_SOURCE_URL",
+      "raw_sha256": "40184a49bad8ad96307ecfc7f91c847ef8df310a0f59120df39179086e9632bc",
+      "native_raw_sha": "0defff552f62a973935bf000e80766c4b85a07da427b2813438f645c3e52cd2b"
+    },
+    "evidence_claims:CLM-NBA-MP-SBB-SECRETARY-ADDRESS-WAN-BHAWAN": {
+      "reason": "AMBIGUOUS_CLAIM_SOURCE_URL",
+      "raw_sha256": "d7b954b9e06fdcad0cbefc39d4d38419156ea89629b5cbf06c99b6e0c351e8e0",
+      "native_raw_sha": "7c8da0e86416b5588f8848665a861c50ff4600fc0f8ae2d9cc9a10eced4dcc65"
+    },
+    "evidence_claims:CLM-MPFOREST-MPSBB-PROFILE": {
+      "reason": "AMBIGUOUS_CLAIM_SOURCE_URL",
+      "raw_sha256": "12a8f4ce9ef1262754ad00fa1617f234adf8314937ac5aee9440d5c3709bf482",
+      "native_raw_sha": "be7b5133a23a0887b5306804ecd2e974ad716fab43da812e2a038ea69776f953"
+    },
+    "systems:SYSOBS-INDORE-GIS-2026": {
+      "reason": "UNKNOWN_SYSTEM_OWNER",
+      "raw_sha256": "6d23f6bf16eb0cb42f0266a6f7595227b99de52bc305970d92c8470ef418f0c4",
+      "native_raw_sha": "0e7695f0865c74f58276cf0f1799db7b020d92aaa54ba096d0d164ea5d3375e6"
+    }
+  },
+  "allowedKeys": {
+    "institutions": [
+      [
+        "MP-DIR-SMALL-SAVINGS-LOTTERIES"
+      ],
+      [
+        "MP-DIR-TECHNICAL-EDUCATION"
+      ],
+      [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE"
+      ],
+      [
+        "MP-HOD-HOME-SAINIK-WELFARE"
+      ]
+    ],
+    "entity_relationships": [],
+    "sources": [
+      [
+        "SRC-DEA-ANNUAL-REPORT-2025-26-SMALL-SAVINGS"
+      ],
+      [
+        "SRC-DIF-ACP-2025-26"
+      ],
+      [
+        "SRC-DIF-HELAMS-SLBC-2019"
+      ],
+      [
+        "SRC-DIF-SLBC-MINUTES-194-2025"
+      ],
+      [
+        "SRC-DME-CAG-SFAR-2024-25"
+      ],
+      [
+        "SRC-DME-PIB-STATE-EXPANSION-2026"
+      ],
+      [
+        "SRC-DME-RECRUITMENT-LETTER-2023"
+      ],
+      [
+        "SRC-DMLI-CAG-2026"
+      ],
+      [
+        "SRC-DMLI-HC-2026"
+      ],
+      [
+        "SRC-DMLI-INDIAPORTAL-2026"
+      ],
+      [
+        "SRC-DMLI-MEDSAKSHYA-2026"
+      ],
+      [
+        "SRC-DMLI-MPSJA-2026"
+      ],
+      [
+        "SRC-DMLI-NIC-PROFILE-2024"
+      ],
+      [
+        "SRC-DMLI-TENDER-GEM-2026-B-8275857"
+      ],
+      [
+        "SRC-DMLI-TENDER-GEM-2026-B-8412048"
+      ],
+      [
+        "SRC-DMLI-TENDER-GEM-2026-B-8412229"
+      ],
+      [
+        "SRC-DMLI-TENDER-GEM-2026-B-8412291"
+      ],
+      [
+        "SRC-DMLI-TENDER-GEM-2026-B-8412527"
+      ],
+      [
+        "SRC-DOP-SB-ORDER-06-2022"
+      ],
+      [
+        "SRC-DOPPFI-EDPF-IFMIS-2026"
+      ],
+      [
+        "SRC-DOPPFI-GEM-2025"
+      ],
+      [
+        "SRC-DOPPFI-OFFICIAL-HOME"
+      ],
+      [
+        "SRC-DOPPFI-PENSION-WELFARE"
+      ],
+      [
+        "SRC-DTE-CAG-2023-5"
+      ],
+      [
+        "SRC-DTE-DEPARTMENT-ORDER-20250603"
+      ],
+      [
+        "SRC-DTE-EBOARD-20250404"
+      ],
+      [
+        "SRC-DTE-IET-CLC-2026"
+      ],
+      [
+        "SRC-DTE-PHARMACY-2026"
+      ],
+      [
+        "SRC-DTE-POLYTECHNIC-2025"
+      ],
+      [
+        "SRC-DTE-SFAR-2024-25"
+      ],
+      [
+        "SRC-DTE-TENDER-EWASTE-2025"
+      ],
+      [
+        "SRC-DTE-TENDER-UJJAIN-NETWORK-2026"
+      ],
+      [
+        "SRC-MPHC-FINANCE-DEPT-ROSTER-2019"
+      ],
+      [
+        "SRC-SW-CAG-AMG-II"
+      ],
+      [
+        "SRC-SW-KSB-GUIDEBOOK-2025"
+      ],
+      [
+        "SRC-SW-NIC-MSAINIK-2026"
+      ],
+      [
+        "SRC-SW-PLAYSTORE-2024"
+      ],
+      [
+        "SRC-SW-TENDERKART-2026"
+      ],
+      [
+        "SRC-SW-TENDERSHARK-2026"
+      ]
+    ],
+    "evidence_claims": [
+      [
+        "CLM-DIF-ACP-2025-26"
+      ],
+      [
+        "CLM-DIF-HELAMS-HISTORICAL-2019"
+      ],
+      [
+        "CLM-DIF-SLBC-MINUTES-194-2025"
+      ],
+      [
+        "CLM-DME-CAG-SFAR-2024-25"
+      ],
+      [
+        "CLM-DME-PIB-MEDICAL-EDUCATION-2026"
+      ],
+      [
+        "CLM-DME-RECRUITMENT-PORTAL-ORDER-2023"
+      ],
+      [
+        "CLM-DMLI-CAG-2026"
+      ],
+      [
+        "CLM-DMLI-DHS-OWNER-2024"
+      ],
+      [
+        "CLM-DMLI-HC-2026"
+      ],
+      [
+        "CLM-DMLI-INDIAPORTAL-2026"
+      ],
+      [
+        "CLM-DMLI-MEDSAKSHYA-2026"
+      ],
+      [
+        "CLM-DMLI-MPSJA-2026"
+      ],
+      [
+        "CLM-DMLI-TENDER-GEM-2026-B-8275857"
+      ],
+      [
+        "CLM-DMLI-TENDER-GEM-2026-B-8412048"
+      ],
+      [
+        "CLM-DMLI-TENDER-GEM-2026-B-8412229"
+      ],
+      [
+        "CLM-DMLI-TENDER-GEM-2026-B-8412291"
+      ],
+      [
+        "CLM-DMLI-TENDER-GEM-2026-B-8412527"
+      ],
+      [
+        "CLM-DOPPFI-EDPF-IFMIS-2026"
+      ],
+      [
+        "CLM-DOPPFI-GEM-DESKTOP-2025"
+      ],
+      [
+        "CLM-DOPPFI-HOME-2024"
+      ],
+      [
+        "CLM-DOPPFI-WELFARE-2026"
+      ],
+      [
+        "CLM-DTE-CAG-2023-5"
+      ],
+      [
+        "CLM-DTE-DEPARTMENT-ORDER-20250603"
+      ],
+      [
+        "CLM-DTE-EBOARD-20250404"
+      ],
+      [
+        "CLM-DTE-IET-CLC-2026"
+      ],
+      [
+        "CLM-DTE-PHARMACY-2026"
+      ],
+      [
+        "CLM-DTE-POLYTECHNIC-2025"
+      ],
+      [
+        "CLM-DTE-SFAR-2024-25"
+      ],
+      [
+        "CLM-DTE-TENDER-EWASTE-2025"
+      ],
+      [
+        "CLM-DTE-TENDER-UJJAIN-NETWORK-2026"
+      ],
+      [
+        "CLM-SW-CAG-HOME-DSW"
+      ],
+      [
+        "CLM-SW-DEA-CENTRAL-SCHEMES-2025-26"
+      ],
+      [
+        "CLM-SW-DOP-SB-ORDER-06-2022-ASLAAS-ROLE"
+      ],
+      [
+        "CLM-SW-DOP-SB-ORDER-06-2022-MP-DIF-CONTACT"
+      ],
+      [
+        "CLM-SW-KSB-2025-BENEFITS"
+      ],
+      [
+        "CLM-SW-KSB-2025-ORG"
+      ],
+      [
+        "CLM-SW-MPHC-FINANCE-ROSTER-2019"
+      ],
+      [
+        "CLM-SW-NIC-MSAINIK-2026"
+      ],
+      [
+        "CLM-SW-PLAYSTORE-2024"
+      ],
+      [
+        "CLM-SW-TAXI-GEM-7941804"
+      ],
+      [
+        "CLM-SW-TENDER-IT-LEADS-2026"
+      ]
+    ],
+    "systems": [
+      [
+        "SYSOBS-DTE-COUNSELLING-2026"
+      ],
+      [
+        "SYSOBS-SW-MSAINIK-2026"
+      ]
+    ],
+    "process_observations": [],
+    "tenders": [
+      [
+        "2026_DMLI_8275857"
+      ],
+      [
+        "2026_DMLI_8412048"
+      ],
+      [
+        "2026_DMLI_8412229"
+      ],
+      [
+        "2026_DMLI_8412291"
+      ],
+      [
+        "2026_DMLI_8412527"
+      ],
+      [
+        "2026_DTE_486681_1"
+      ],
+      [
+        "GEM-2026-B-7941804"
+      ],
+      [
+        "GEM/2025/B/5957216"
+      ]
+    ],
+    "opportunity_hypotheses": [],
+    "entity_aliases": [
+      [
+        "MP-DIR-SMALL-SAVINGS-LOTTERIES",
+        "Directorate of Small Savings, Madhya Pradesh (functional name used in Department of Posts SOP; formal alias status not verified)",
+        "und"
+      ],
+      [
+        "MP-DIR-TECHNICAL-EDUCATION",
+        "Directorate of Technical Education, Madhya Pradesh",
+        "und"
+      ],
+      [
+        "MP-DIR-TECHNICAL-EDUCATION",
+        "तकनीकी शिक्षा संचालनालय, भोपाल",
+        "und"
+      ],
+      [
+        "MP-HOD-HOME-MEDICO-LEGAL-INSTITUTE",
+        "State Medico Legal Institute, Bhopal",
+        "und"
+      ],
+      [
+        "MP-HOD-HOME-SAINIK-WELFARE",
+        "Department of Sainik Welfare MP",
+        "und"
+      ],
+      [
+        "MP-HOD-HOME-SAINIK-WELFARE",
+        "Directorate of Sainik Welfare Department of Home Government of Madhya Pradesh Bhopal",
+        "und"
+      ],
+      [
+        "MP-HOD-HOME-SAINIK-WELFARE",
+        "Directorate Sainik Welfare, MP",
+        "und"
+      ]
+    ]
+  },
+  "snapshotFiles": [
+    {
+      "name": "entities",
+      "sha": "4c4c71941415ca621e4b578743e486d9511f1fc5e08f3d45977a08c453bc5957",
+      "count": 90
+    },
+    {
+      "name": "relationships",
+      "sha": "1460c941d3518c91c5b5c6a11e651c8b34751618bd10daf78b303b0fea5bd67a",
+      "count": 16
+    },
+    {
+      "name": "sources",
+      "sha": "b9b368984643b4c4f0a6ad4c42f13d3a48aa65dc2ef218b44efa1c18079cd90c",
+      "count": 290
+    },
+    {
+      "name": "evidence_claims",
+      "sha": "cb2fc1858f624fd282ef569cc6e9245c9912574ebce8c3586063b56f94a8cbc0",
+      "count": 257
+    },
+    {
+      "name": "digital_system_observations",
+      "sha": "8469b6c23fe1873b28df0043d521e8193acfb78be56f86db6c0b3ff475b1e451",
+      "count": 33
+    },
+    {
+      "name": "statewide_process_observations",
+      "sha": "8482ca55ebce5a23750032630bdc20b20678c71941f941092e81f8c18b2bd688",
+      "count": 6
+    },
+    {
+      "name": "process_surface_observations",
+      "sha": "5c10b4d80b58f601be4829ea55145715bc1b449f4ad9ec5c2b013fbf4962bff9",
+      "count": 9
+    },
+    {
+      "name": "tenders",
+      "sha": "be09c747a044c1dc43649247c88efeaafe061493b69d59959a903ebfa3361e3e",
+      "count": 20
+    },
+    {
+      "name": "opportunity_hypotheses",
+      "sha": "2873912b54c1c4975377f48e75f81db182179d813d98cc8660a102abff35b627",
+      "count": 5
+    }
+  ],
+  "endpoint": {
+    "project": "bold-cake-45013752",
+    "branch": "br-frosty-pine-brnh1o9a",
+    "type": "read_write",
+    "direct": true,
+    "id_sha": "00e0c93415d94e62a2565f49efa9b98917e25c80fa1dbdc42374b8951f086889",
+    "host_sha": "6ccb51419cccbcc7f0ae0a45fdc1068afedf82ae22b5f0a3a63dd7d7a0761d90"
+  }
+}
