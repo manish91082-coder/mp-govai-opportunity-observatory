@@ -38,6 +38,11 @@ jobs:
       - name: Run structure tests
         run: python -m unittest discover -s tests -v
 
+      - name: Daily discovery offline review
+        run: |
+          python scripts/test_govai_daily_discovery_review_v4.py
+          python scripts/govai_daily_discovery_review_v4.py --dry-run
+
   javascript-syntax:
     name: Frontend, API and ingestion syntax
     runs-on: ubuntu-latest
