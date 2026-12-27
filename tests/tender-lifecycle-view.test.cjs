@@ -39,3 +39,31 @@ test('actual global tender search handler and list render route DTE review and r
   const before=table.innerHTML;open('missing');assert.equal(nav.length,2);assert.equal(table.innerHTML,before);assert.match($('#global-search-results').innerHTML,/unavailable or ambiguous/);assert.equal($('#global-search-results').hidden,false);
   datasets.tenders=[...rows,rows.find(r=>r.tender_id==='2026_DTE_486681_1')];state.lang='hi';open('2026_DTE_486681_1');assert.equal(nav.length,2);assert.match($('#global-search-results').innerHTML,/पहचान अस्पष्ट/);assert.equal(table.innerHTML,before);assert.equal(fetches.length,0);
 });
+
+test('separate MPHC indexed notice overlay has two inert candidates with six exact review-only source/evidence records',()=>{
+ const overlay=require('../data/tender_issuer_notice_review_overlay.json'), ui=require('../assets/js/tender-issuer-notice-review.js'), baseRows=require('../data/tenders.json'), baseSources=require('../data/sources.json'), baseClaims=require('../data/evidence_claims.json');
+ assert.equal(baseRows.length,20);assert.equal(baseSources.length,290);assert.equal(baseClaims.length,257);assert.equal(ui.validate(overlay).length,2);
+ assert.equal(overlay.authority,'NONE');assert.equal(overlay.sync_eligible,false);assert.equal(overlay.active,false);
+ const ids=new Set(baseRows.map(r=>r.tender_id));const sourceIds=new Set(baseSources.map(r=>r.source_id));const claimIds=new Set(baseClaims.map(r=>r.claim_id));
+ const expectations=[
+ ['PR(IT-CSA)/2026/200','2027-01-04T18:00:00+05:30','2027-01-05T17:00:00+05:30','2027-01-06T11:00:00+05:30',300000000,6000000,10000],
+ ['Reg(IT)(SA)/2026/1865','2027-01-06T18:00:00+05:30','2027-01-07T17:00:00+05:30','2027-01-08T11:30:00+05:30',17000000,350000,5000]
+ ];
+ for(const [i,r] of overlay.candidates.entries()){
+  assert(!ids.has(r.tender_id));assert.deepEqual([r.reference_number,r.original_deadline,r.original_hardcopy_deadline,r.bid_opening_date,r.estimated_value,r.emd_amount,r.tender_fee],expectations[i]);assert.equal(r.publish_date,null);assert.equal(r.revised_deadline,null);assert.equal(r.issuing_entity_id,null);assert.equal(r.last_verified_at,null);assert.equal(r.current_status,'unknown');
+  assert.equal(api.projectTender(r,null,now,overlay.sources.find(s=>s.source_id===r.source_id)).group,'review');
+  assert.equal(api.projectTender(r,{...receipt,tender_id:r.tender_id,effective_deadline:r.original_deadline},now,null).group,'review');
+ }
+ assert(overlay.sources.every(s=>!sourceIds.has(s.source_id)&&s.enabled===false));assert(overlay.evidence_claims.every(c=>!claimIds.has(c.claim_id)&&c.review_required));
+ assert.match(overlay.evidence_claims.find(c=>c.claim_id.endsWith('20261224')).claim_text,/24 December.*Exact full reply/);
+ for(const lang of ['hi','en']){const display=ui.render(overlay,lang);assert.equal(display.count,2);assert.match(display.html,/60,00,000 INR/);assert.match(display.html,/3,50,000 INR/);assert.match(display.html,/2027-01-05 17:00 IST/);assert.match(display.html,/2027-01-07 17:00 IST/);assert.match(display.html,/https:\/\/mptenders.gov.in\//);assert(!display.html.includes('data-detail-live'));assert(!display.html.includes('data-tender-group'));}
+});
+test('overlay fails closed on authority/active/sync, broken source/claim links and unsafe URL, invalid or conflated original dates',()=>{
+ const ui=require('../assets/js/tender-issuer-notice-review.js'), o=require('../data/tender_issuer_notice_review_overlay.json');
+ for(const mutate of [
+ x=>x.active=true,x=>x.sync_eligible=true,x=>x.authority='APPROVED',x=>x.candidates[0].current_status='bid_open',x=>x.candidates[0].last_verified_at='2026-12-27',x=>x.candidates[0].publish_date='2026-11-30',
+ x=>x.candidates[0].original_hardcopy_deadline=x.candidates[0].original_deadline,x=>x.candidates[0].pre_bid_date='2026-11-31T11:00:00+05:30',x=>x.candidates[0].revised_deadline=x.candidates[0].original_deadline,x=>x.candidates[0].official_portal_url='https://mptenders.gov.in/unknown',
+ x=>x.sources[0].enabled=true,x=>x.sources[0].url='https://mphc.gov.in.evil.invalid/a.pdf#page=3',x=>x.sources[0].url+='?token=x',x=>x.evidence_claims[0].review_required=false,x=>x.source_relationships[0].related_tender_ids=['foreign'],x=>x.source_access_assessments[0].automation_permission_status='confirmed',x=>x.candidates[1].tender_id=x.candidates[0].tender_id
+ ]){const y=structuredClone(o);mutate(y);assert.equal(ui.render(y,'en').count,0,mutate.toString());assert.equal(ui.render(y,'en').html,'');}
+ const y=structuredClone(o);y.candidates[0].title='<script>alert(1)</script>';assert(!ui.render(y,'en').html.includes('<script>'));assert(ui.render(y,'en').html.includes('&lt;script&gt;'));
+});
