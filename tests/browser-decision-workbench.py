@@ -158,12 +158,26 @@ with sync_playwright() as p:
         assert page.locator("#tender-review-scope").input_value()=="technology"
         assert page.locator("#issuer-notice-review-panel").evaluate("e=>e.open")
         assert page.locator("#issuer-notice-review-panel").evaluate("e=>e.compareDocumentPosition(document.querySelector('#tender-full-table')) & 4")
-        assert "General Purpose Hand Gloves" not in page.locator("#tender-table").inner_text()
+        visible_tender_list=page.locator("#tender-compact-list" if width==390 else "#tender-table")
+        assert visible_tender_list.is_visible()
+        assert "General Purpose Hand Gloves" not in visible_tender_list.inner_text()
+        assert "General Purpose Hand Gloves" not in page.locator("#tender-table").text_content()
         page.locator("#tender-review-scope").select_option("scope")
         assert page.locator("#tender-table tr").count()==6
-        assert "General Purpose Hand Gloves" in page.locator("#tender-table").inner_text()
+        assert page.locator("#tender-compact-list article").count()==6
+        assert "General Purpose Hand Gloves" in visible_tender_list.inner_text()
+        assert "General Purpose Hand Gloves" in page.locator("#tender-table").text_content()
+        if width==390:
+            page.locator("#tender-full-table>summary").click()
+            assert page.locator("#tender-table").is_visible()
+            assert page.locator("#tender-table tr").count()==6
+            assert "General Purpose Hand Gloves" in page.locator("#tender-table").inner_text()
+            page.locator("#tender-full-table>summary").click()
+            assert not page.locator("#tender-full-table").evaluate("e=>e.open")
         page.locator("#tender-review-scope").select_option("all")
         assert page.locator("#tender-table tr").count()==19
+        assert "General Purpose Hand Gloves" in visible_tender_list.inner_text()
+        assert_layout(page,"tender_review")
         if width==390:
             assert page.locator("#tender-compact-list").is_visible()
             assert not page.locator("#tender-full-table").evaluate("e=>e.open")
