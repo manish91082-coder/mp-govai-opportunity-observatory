@@ -1,0 +1,41 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path"),{execFileSync}=require("node:child_process");
+const {REQUIRED,makePlan}=require("./sync_public_json_plan_v2.js");
+const {gateDsn,hash}=require("./sync_public_json_insert_helpers_v2.js");
+const {MODE,stable,validateScope,runAdditive,readStatus}=require("./sync_public_json_additive_v2.js");
+const SHA=/^[0-9a-f]{40}$/,RUN=/^[1-9][0-9]{0,19}$/;
+function exactRead(root,commit,p){
+ const raw=fs.readFileSync(path.join(root,p),"utf8");
+ const git=execFileSync("git",["show",commit+":"+p],{encoding:"utf8",maxBuffer:5*1024*1024});
+ if(raw!==git)throw Error("SOURCE_NOT_EXACT_COMMIT");return raw;
+}
+async function main(){
+ const sha=process.env.GOVAI_VALIDATED_SHA,runId=process.env.GITHUB_RUN_ID,attempt=process.env.GITHUB_RUN_ATTEMPT;
+ // Marker alone is not proof of protected environment approval. Future workflow must use independently reviewed protected environment with restricted main branch and scoped secret, and native admission pins exact run and endpoint.
+ if(process.env.GOVAI_SYNC_PROTECTED_ENVIRONMENT!=="govai-sync-review")throw Error("PROTECTED_ENVIRONMENT_REQUIRED");
+ if(!SHA.test(sha??"")||!RUN.test(runId??"")||attempt!=="1"||process.env.GITHUB_REF!=="refs/heads/main"||execFileSync("git",["rev-parse","HEAD"],{encoding:"utf8"}).trim()!==sha)throw Error("EXACT_VALIDATED_MAIN_RUN_REQUIRED");
+ const root=path.join(__dirname,".."),reviewPath="data/sync-additive-review.json";
+ const reviewRaw=exactRead(root,sha,reviewPath),review=JSON.parse(reviewRaw);
+ if(review.authority!=="OWNER_REVIEWED_SYNC_RESOLUTION"||review.state!=="APPROVED"||review.mode!==MODE)throw Error("REVIEW_NOT_APPROVED");
+ const datasets={},files=[];
+ for(const name of REQUIRED){
+  const p="data/"+name+".json",raw=exactRead(root,sha,p);datasets[name]=JSON.parse(raw);
+  files.push({name,sha:hash(raw),count:Array.isArray(datasets[name])?datasets[name].length:null});
+ }
+ if(stable(files)!==stable(review.snapshotFiles))throw Error("SNAPSHOT_ROSTER_MISMATCH");
+ // R2 deliberately does not activate reviewed claim/source substitutions; holds are explicit only.
+ const plan=makePlan(datasets,{mode:MODE,held:review.held,recordSha:x=>hash(stable(x))});
+ if(!plan.ok){console.log(JSON.stringify({ok:false,state:"PLAN_DENIED_NO_CONNECTION",errors:plan.errors}));process.exitCode=1;return;}
+ const endpoint=review.endpoint;
+ if(!endpoint||endpoint.project!=="bold-cake-45013752"||endpoint.branch!=="br-frosty-pine-brnh1o9a"||endpoint.id!==process.env.GOVAI_SYNC_ENDPOINT_ID||endpoint.host_sha!==hash(process.env.GOVAI_SYNC_HOST??"")||endpoint.type!=="read_write"||endpoint.direct!==true)throw Error("REVIEWED_PROVIDER_ENDPOINT_REQUIRED");
+ const reviewSha=hash(reviewRaw),manifestSha=hash(stable({files,reviewSha,mode:MODE}));
+ const scope={mode:MODE,sourceSha:sha,manifestSha,reviewSha,runId,runAttempt:attempt,endpointId:endpoint.id,endpointHostSha:endpoint.host_sha,baseline:review.baseline,allowedKeys:review.allowedKeys,held:review.held};
+ validateScope(plan,scope);
+ const cfg=gateDsn(process.env.GOVAI_SYNC_DATABASE_URL,process.env.GOVAI_SYNC_HOST,endpoint);
+ const postgres=require("postgres"),db=postgres(cfg);
+ try{
+  const result=process.argv.includes("--status-only")?await readStatus(db,scope):await runAdditive(db,plan,scope);
+  console.log(JSON.stringify(result));if(!result.ok&&result.state!=="COMMITTED_READ_ONLY")process.exitCode=1;
+ }finally{await db.end({timeout:5});}
+}
+if(require.main===module)main().catch(()=>{console.error("SYNC_R2_PREFLIGHT_FAILED_NO_SECRET_OR_RECORD_LOG");process.exitCode=1;});
