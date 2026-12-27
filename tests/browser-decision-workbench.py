@@ -9,7 +9,14 @@ ROOT=Path(__file__).resolve().parents[1]
 # Geometry only: no tender text, credentials, record contents or page dump.
 MEASURE = """() => {
     const w=window.innerWidth,doc=document.documentElement;
-    const offenders=Array.from(document.querySelectorAll('body *')).filter(e=>e.getClientRects().length).map(e=>{
+    const isRendered=e=>{
+      if(!e.getClientRects().length)return false;
+      for(let a=e.parentElement;a;a=a.parentElement){
+        if(a.tagName==='DETAILS'&&!a.open&&!a.querySelector(':scope > summary')?.contains(e))return false;
+      }
+      return true;
+    };
+    const offenders=Array.from(document.querySelectorAll('body *')).filter(isRendered).map(e=>{
         const r=e.getBoundingClientRect(), c=getComputedStyle(e);
         let clipped=false;
         for(let parent=e.parentElement;parent;parent=parent.parentElement){
@@ -22,6 +29,7 @@ MEASURE = """() => {
     return {viewport:w,document:doc.scrollWidth,body:document.body.scrollWidth,active:document.querySelector('.view.active')?.id,offenders};
 }"""
 def assert_layout(page, stage):
+    page.evaluate("window.scrollTo({left:0,top:window.scrollY,behavior:'instant'})")
     d=page.evaluate(MEASURE)
     for panel in ["#p1-primary-evidence-profiles","#live-entity-table"]:
         locator=page.locator(panel)
@@ -64,6 +72,22 @@ def baseline_orphans(page):
     print(json.dumps({"layout":"V3_ORPHAN_BASELINE_OVERVIEW",**baseline}),flush=True)
     assert baseline["active"]=="view-overview"
     return baseline
+def baseline_entity_v4(page):
+    # The V4 DOM is unchanged. Remove only the added V5 wrapping rules for one
+    # computed diagnostic, then restore before acceptance (no hidden-content guess).
+    d=page.evaluate("""measure=>{
+      const get=eval('('+measure+')');
+      for(const sheet of document.styleSheets){let rules;try{rules=sheet.cssRules;}catch(_){continue;}
+        for(let i=0;i<rules.length;i++){const rule=rules[i];if(!rule.cssText.includes('--decision-entities-layout-v5'))continue;
+          const exact=rule.cssText;sheet.deleteRule(i);
+          try{window.scrollTo({left:0,top:window.scrollY,behavior:'instant'});return get();}
+          finally{sheet.insertRule(exact,i);window.scrollTo({left:0,top:window.scrollY,behavior:'instant'});}
+        }
+      }
+      throw new Error('V5 CSS marker missing');
+    }""",MEASURE)
+    print(json.dumps({"layout":"V4_ENTITIES_CLOSED_VISIBLE_BASELINE",**d}),flush=True)
+    return d
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get("GOVAI_CHROMIUM") or None)
     for width,height in [(1440,900),(390,844)]:
@@ -139,11 +163,23 @@ with sync_playwright() as p:
         assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+1"),width
         for tab in ["entities","assistant","evidence","overview"]:
             page.locator('.nav button[data-tab="'+tab+'"]').click()
+            if tab=="entities" and width==390:baseline_entity_v4(page)
             assert_layout(page,tab+"_navigation")
             if tab=="entities":
                 assert page.locator("#p1-primary-evidence-profiles > article").count()==9
                 assert page.locator("#p1-primary-evidence-profiles [data-profile-dpr]").count()==39
                 assert page.locator("#live-entity-table").is_visible()
+                advanced=page.locator('#view-entities > details.panel').first
+                assert not advanced.evaluate("e=>e.open")
+                advanced.locator(":scope > summary").click()
+                assert advanced.evaluate("e=>e.open")
+                assert page.locator("#digital-system-observation-list").is_visible()
+                assert page.locator("#digital-system-observation-list .badge").count()>0
+                assert_layout(page,"entities_advanced_open")
+                advanced.locator(":scope > summary").click()
+                assert not advanced.evaluate("e=>e.open")
+                assert_layout(page,"entities_advanced_closed")
+
         assert not external and not errors,(external,errors)
         print(json.dumps({"viewport":width,"datasets":page.evaluate("window.GOVAI.loadedCount"),"requests":len(requests),"external":len(external),"page_errors":len(errors),"result":"PASS"}))
         ctx.close()

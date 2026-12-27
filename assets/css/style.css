@@ -119,3 +119,16 @@ body.record-detail-open{overflow:hidden}
   #view-entities #p1-primary-evidence-profiles,#view-entities #p1-primary-evidence-profiles .panel{min-width:0;max-width:100%;overflow-wrap:anywhere}
   #view-entities #p1-primary-evidence-profiles .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
 }
+
+/* V5: preserve long institution evidence/status labels without widening the page,
+   including the advanced evidence section when the user opens it. */
+@media all{
+  #view-entities{--decision-entities-layout-v5:1;overflow-wrap:anywhere}
+  #view-entities .opportunity-top,#view-entities .section-head{flex-wrap:wrap;min-width:0;max-width:100%}
+  #view-entities .opportunity-top>*,#view-entities .section-head>*{min-width:0;max-width:100%}
+  #view-entities .badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  #view-entities .panel,#view-entities .metric-card,#view-entities .metric-value{min-width:0;max-width:100%;overflow-wrap:anywhere}
+  #view-entities .toolbar,#view-entities .table-tools,#view-entities .table-tool-actions{min-width:0;max-width:100%;flex-wrap:wrap}
+  #view-entities .toolbar>*,#view-entities .table-tool-actions>*,#view-entities .table-size-label{min-width:0;max-width:100%}
+  #view-entities .table-size-label{white-space:normal}
+}
