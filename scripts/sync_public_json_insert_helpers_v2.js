@@ -16,12 +16,17 @@ const TYPES={source_updated_at:"date",last_verified_at:"date",retrieved_at:"time
 function identifier(v){if(!/^[a-z_][a-z0-9_]*$/.test(v))throw Error("BAD_FIXED_IDENTIFIER");return '"'+v+'"';}
 function cast(column,t){return t.json.includes(column)?"jsonb":TYPES[column]||"text";}
 function keyOf(columns,row){return JSON.stringify(columns.map(c=>row[c]));}
-function queryFor(table,kind,row){
+// postgres.js 3.4.7 serializes JSON/JSONB once. Never pre-stringify native objects or arrays.
+function jsonbParam(tx,value){
+ if((value===null||typeof value!=="object"||(!Array.isArray(value)&&Object.prototype.toString.call(value)!=="[object Object]"))||typeof tx?.json!=="function")throw Error("JSONB_NATIVE_VALUE_REQUIRED");
+ return tx.json(value);
+}
+function queryFor(table,kind,row,tx){
  const t=TABLES[table];if(!t)throw Error("UNKNOWN_FIXED_TABLE");
  const name="govai."+identifier(table), cols=t.columns;
  const pk=t.keys.map(identifier), uq=cols.filter(c=>!t.keys.includes(c));
  const p=(c,i)=>"$"+(i+1)+"::"+cast(c,t);
- const params=(a)=>a.map(c=>t.json.includes(c)?JSON.stringify(row[c]):row[c]);
+ const params=(a)=>a.map(c=>t.json.includes(c)?jsonbParam(tx,row[c]):row[c]);
  if(kind==="insert")return {text:"INSERT INTO "+name+" ("+cols.map(identifier).join(",")+") VALUES ("+cols.map(p).join(",")+") ON CONFLICT ("+pk.join(",")+") DO NOTHING RETURNING 1 AS n",params:params(cols)};
  if(kind==="equal"){
   const where=t.keys.map((c,i)=>identifier(c)+"="+p(c,i)).join(" AND ");
@@ -41,4 +46,4 @@ function gateDsn(raw,host,endpoint) {
  return {host,port:5432,database:"mp_govai",username:"govai_sync_writer",password:decodeURIComponent(u.password),ssl:{rejectUnauthorized:true,servername:host},max:1,prepare:false,connect_timeout:10,idle_timeout:20};
 }
 
-module.exports={TABLES,queryFor,gateDsn,hash};
+module.exports={TABLES,queryFor,jsonbParam,gateDsn,hash};

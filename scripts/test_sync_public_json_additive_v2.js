@@ -7,11 +7,23 @@ const P={exports:{}},G={exports:{}},V={exports:{}};
 new Function("module",PLAN)(P);new Function("module","require",GUARD)(G,require);
 new Function("module","require",R2)(V,n=>n==="./sync_public_json_insert_helpers_v2.js"?G.exports:require(n));
 new Function("module","require",RUNNER);
-const {makePlan}=P.exports,{MODE,stable,runAdditive,validateScope}=V.exports,{TABLES,hash,gateDsn}=G.exports;
+const {makePlan}=P.exports,{MODE,stable,runAdditive,validateScope}=V.exports,{TABLES,hash,gateDsn,jsonbParam,queryFor}=G.exports;
 let passed=0;const cp=x=>JSON.parse(JSON.stringify(x));
+ // Model postgres.js 3.4.7 Parameter JSON serializer (serialize native value exactly once).
+ const JSON_MARK=Symbol("typed-json");
+ const mockJson=value=>({[JSON_MARK]:true,value});
+ function decodedJson(p){assert.equal(p?.[JSON_MARK],true,"JSONB parameter must be explicitly typed");assert(p.value!==null&&typeof p.value==="object");return JSON.parse(JSON.stringify(p.value));}
+
 function test(name,fn){fn();passed++;console.log("PASS "+name)}
 async function at(name,fn){await fn();passed++;console.log("PASS "+name)}
 const ex=EXAMPLE;
+test("typed JSONB exactly once for object and array; pre-serialized string denied",()=>{const tx={json:mockJson},o={nested:{unicode:"हिंदी"},rows:[1,null,true]},a=[["a","b"]];
+ assert.deepEqual(decodedJson(jsonbParam(tx,o)),o);assert.deepEqual(decodedJson(jsonbParam(tx,a)),a);
+ for(const bad of [JSON.stringify(o),null,1,true,undefined])assert.throws(()=>jsonbParam(tx,bad),/JSONB_NATIVE_VALUE_REQUIRED/);
+ assert.throws(()=>jsonbParam({},o),/JSONB_NATIVE_VALUE_REQUIRED/);
+});
+test("every fixed INSERT and equality value uses typed JSONB parameters",()=>{const p=makePlan(ex),tx={json:mockJson};for(const [t,cfg] of Object.entries(TABLES))for(const x of p.plans[t]??[]){for(const kind of ["insert","equal"]){const q=queryFor(t,kind,x.record,tx),cols=kind==="insert"?cfg.columns:[...cfg.keys,...cfg.columns.filter(c=>!cfg.keys.includes(c))];for(let i=0;i<cols.length;i++)if(cfg.json.includes(cols[i]))assert.deepEqual(decodedJson(q.params[i]),x.record[cols[i]]);else assert.equal(q.params[i],x.record[cols[i]]);}}});
+
 test("strict valid fixture",()=>assert.equal(makePlan(ex).ok,true));
 test("reject nonarray explicit link",()=>{const x=cp(ex);x.evidence_claims[0].source_ids="S1";assert.equal(makePlan(x).ok,false)});
 test("reject duplicate explicit link",()=>{const x=cp(ex);x.relationships[0].basis_claim_ids=["C1","C1"];assert.equal(makePlan(x).errors.DUPLICATE_LINK,1)});
@@ -41,7 +53,7 @@ function fake(opts={}){
  const state={rows:cp(base),attempts:[],receipts:[],effects:0,tx:0,writes:0};
  return {state,async begin(fn){
   const next=cp(state);next.tx++;let reserve=false,effect=false,readonly=false;
-  const tx={unsafe:async(sql,p=[])=>{
+  const tx={json:mockJson,unsafe:async(sql,p=[])=>{
    if(sql.startsWith("SET TRANSACTION")){readonly=sql.endsWith("READ ONLY");return []}
    if(sql.startsWith("SET LOCAL"))return [];
    if(sql.startsWith("SELECT current_database"))return [{db:"mp_govai",role:"govai_sync_writer",elevated:opts.elevated===true,memberships:0}];
@@ -55,15 +67,15 @@ function fake(opts={}){
    if(sql.startsWith("INSERT INTO govai.sync_attempt_v2")){
     assert.equal(readonly,false);if(next.attempts.length)return [];reserve=true;next.attempts.push({source_sha:p[0],manifest_sha:p[1],review_sha:p[2],run_id:p[3],nonce_sha:p[4]});next.writes++;return [{n:1}];}
    if(sql.startsWith("INSERT INTO govai.sync_receipt_v2")){
-    assert.equal(readonly,false);effect=true;next.receipts.push({source_sha:p[0],manifest_sha:p[1],review_sha:p[2],run_id:p[3],status:p[4],counts:JSON.parse(p[5]),post_rowset:JSON.parse(p[6])});next.writes++;return [{n:1}];}
+    assert.equal(readonly,false);effect=true;next.receipts.push({source_sha:p[0],manifest_sha:p[1],review_sha:p[2],run_id:p[3],status:p[4],counts:decodedJson(p[5]),post_rowset:decodedJson(p[6])});next.writes++;return [{n:1}];}
    const bm=sql.match(/FROM govai\.([a-z_]+) a/);
    if(sql.startsWith("WITH r AS")&&bm){
-    const table=bm[1],exclude=p.length?JSON.parse(p[0]):[];
+    const table=bm[1],exclude=p.length?decodedJson(p[0]):[];
     const rows=next.rows[table].filter(r=>!exclude.some(k=>stable(k)===stable(key(table,r))));
     const d=digest(rows);return [{row_count:d.count,rowset_sha:d.sha}];}
    if(sql.startsWith("SELECT jsonb_build_array(")&&bm)return next.rows[bm[1]].map(r=>({key:key(bm[1],r)}));
    const ins=sql.match(/^INSERT INTO govai\."([a-z_]+)"/);
-   if(ins){assert.equal(readonly,false);if(opts.failEffect)throw Error("FORCED_EFFECT_FAILURE");const t=ins[1],r=Object.fromEntries(TABLES[t].columns.map((c,i)=>[c,TABLES[t].json.includes(c)?JSON.parse(p[i]):p[i]]));if(next.rows[t].some(x=>stable(key(t,x))===stable(key(t,r))))return [];next.rows[t].push(r);next.effects++;next.writes++;return [{n:1}];}
+   if(ins){assert.equal(readonly,false);if(opts.failEffect)throw Error("FORCED_EFFECT_FAILURE");const t=ins[1],r=Object.fromEntries(TABLES[t].columns.map((c,i)=>[c,TABLES[t].json.includes(c)?decodedJson(p[i]):p[i]]));if(next.rows[t].some(x=>stable(key(t,x))===stable(key(t,r))))return [];next.rows[t].push(r);next.effects++;next.writes++;return [{n:1}];}
    const eq=sql.match(/SELECT \(.+\) AS matches FROM govai\."([a-z_]+)"/);
    if(eq){const t=eq[1],r=next.rows[t].find(x=>stable(key(t,x))===stable(p.slice(0,TABLES[t].keys.length)));return r?[{matches:true}]:[];}
    throw Error("UNEXPECTED_QUERY");

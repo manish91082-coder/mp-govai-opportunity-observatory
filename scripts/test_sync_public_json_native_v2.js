@@ -1,7 +1,7 @@
 "use strict";
 // Never accept connection strings, remote hosts, production data, or arbitrary fixture role.
 const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),postgres=require("postgres");
-const {TABLES,queryFor,hash}=require("./sync_public_json_insert_helpers_v2.js");
+const {TABLES,queryFor,jsonbParam,hash}=require("./sync_public_json_insert_helpers_v2.js");
 const {makePlan}=require("./sync_public_json_plan_v2.js");
 const {MODE,stable,runAdditive}=require("./sync_public_json_additive_v2.js");
 const fixed={host:"127.0.0.1",port:5432,database:"mp_govai",ssl:false,max:1,connect_timeout:5,idle_timeout:5,prepare:false};
@@ -21,15 +21,21 @@ async function baselines(db){
 async function newScope(data,tag,missing){
  const plan=makePlan(data,{mode:MODE,held:{},recordSha:x=>hash(stable(x))});assert.equal(plan.ok,true);
  const scope={endpointId:"ep-ci-fixture",endpointHostSha:hash("fixture-only-endpoint"),mode:MODE,sourceSha:hash("fixture:"+tag).slice(0,40),manifestSha:hash("manifest:"+tag),reviewSha:hash("review:"+tag),runId:String(1000+tag),runAttempt:"1",baseline:await baselines(owner),allowedKeys:Object.fromEntries(tables.map(t=>[t,missing[t]??[]])),held:{}};
- const rr=await owner.unsafe("INSERT INTO govai.sync_admission_v2(source_sha,manifest_sha,review_sha,project_id,branch_id,mode,run_id,endpoint_id,endpoint_host_sha,expires_at,baseline,allowed_keys,held) VALUES($1,$2,$3,'bold-cake-45013752','br-frosty-pine-brnh1o9a',$4,$5,$6,$7,clock_timestamp()+interval '10 minutes',$8::jsonb,$9::jsonb,$10::jsonb) RETURNING 1 AS n",[scope.sourceSha,scope.manifestSha,scope.reviewSha,scope.mode,scope.runId,scope.endpointId,scope.endpointHostSha,JSON.stringify(scope.baseline),JSON.stringify(scope.allowedKeys),JSON.stringify(scope.held)]);
+ const rr=await owner.unsafe("INSERT INTO govai.sync_admission_v2(source_sha,manifest_sha,review_sha,project_id,branch_id,mode,run_id,endpoint_id,endpoint_host_sha,expires_at,baseline,allowed_keys,held) VALUES($1,$2,$3,'bold-cake-45013752','br-frosty-pine-brnh1o9a',$4,$5,$6,$7,clock_timestamp()+interval '10 minutes',$8::jsonb,$9::jsonb,$10::jsonb) RETURNING 1 AS n",[scope.sourceSha,scope.manifestSha,scope.reviewSha,scope.mode,scope.runId,scope.endpointId,scope.endpointHostSha,jsonbParam(owner,scope.baseline),jsonbParam(owner,scope.allowedKeys),jsonbParam(owner,scope.held)]);
  assert.equal(rr.length,1);return {plan,scope};
 }
 const counts=async()=> (await owner.unsafe("SELECT (SELECT count(*)::int FROM govai.institutions) AS institutions,(SELECT count(*)::int FROM govai.entity_aliases) AS aliases,(SELECT count(*)::int FROM govai.sync_attempt_v2) attempts,(SELECT count(*)::int FROM govai.sync_receipt_v2) receipts"))[0];
-function lostAckPort(db,n){let writeCount=0;return {async begin(fn){let readOnly=false;const r=await db.begin(async tx=>fn({unsafe:(sql,p)=>{if(sql.startsWith("SET TRANSACTION")&&sql.endsWith("READ ONLY"))readOnly=true;return tx.unsafe(sql,p);}}));if(!readOnly&&++writeCount===n)throw Error("INJECTED_LOST_COMMIT_ACK");return r;}};}
+function lostAckPort(db,n){let writeCount=0;return {async begin(fn){let readOnly=false;const r=await db.begin(async tx=>fn({json:value=>tx.json(value),unsafe:(sql,p)=>{if(sql.startsWith("SET TRANSACTION")&&sql.endsWith("READ ONLY"))readOnly=true;return tx.unsafe(sql,p);}}));if(!readOnly&&++writeCount===n)throw Error("INJECTED_LOST_COMMIT_ACK");return r;}};}
 async function main(){
  const ident=await owner.unsafe("SELECT current_database() db,current_user::text role,current_setting('server_version_num') server,inet_server_addr()::text addr");
  assert.equal(ident[0].db,"mp_govai");assert.equal(ident[0].role,"postgres");assert.equal(typeof ident[0].addr,"string"); // client destination is hard-coded loopback; service bridge address may vary
  assert.equal(Number(ident[0].server),170012);
+ const obj={nested:{unicode:"हिंदी",enabled:true},rows:[1,null,"x"]},ary=[["A","B"],{count:2}];
+ const roundtrip=await owner.unsafe("SELECT jsonb_typeof($1::jsonb) obj_kind,$1::jsonb obj,jsonb_typeof($2::jsonb) arr_kind,$2::jsonb arr,jsonb_typeof($3::jsonb) old_kind",[jsonbParam(owner,obj),jsonbParam(owner,ary),owner.json(JSON.stringify(obj))]);
+ assert.equal(roundtrip[0].obj_kind,"object");assert.equal(roundtrip[0].arr_kind,"array");assert.equal(roundtrip[0].old_kind,"string");
+ assert.deepEqual(roundtrip[0].obj,obj);assert.deepEqual(roundtrip[0].arr,ary);
+ assert.throws(()=>jsonbParam(owner,JSON.stringify(obj)),/JSONB_NATIVE_VALUE_REQUIRED/);
+ console.log("PASS native PostgreSQL.js JSONB object/array binds exactly once; old string shape rejected");
  // Verify no preexisting schema before synthetic create. Never drop/reuse hosted data.
  assert.equal((await owner.unsafe("SELECT count(*)::int n FROM pg_namespace WHERE nspname='govai'"))[0].n,0);
  await owner.unsafe(fs.readFileSync(path.join(root,"review-only/govai_sync_fixture_schema.sql"),"utf8")).simple();
@@ -41,7 +47,7 @@ async function main(){
  await owner.unsafe("GRANT SELECT,INSERT ON govai.sync_attempt_v2,govai.sync_receipt_v2 TO govai_sync_writer");
  await owner.unsafe("GRANT USAGE ON SEQUENCE govai.entity_aliases_alias_id_seq TO govai_sync_writer");
  const initial=makePlan(ex,{mode:MODE,held:{},recordSha:x=>hash(stable(x))});assert.equal(initial.ok,true);
- const e=initial.plans.institutions[0].record,iq=queryFor("institutions","insert",e);await owner.unsafe(iq.text,iq.params);
+ const e=initial.plans.institutions[0].record,iq=queryFor("institutions","insert",e,owner);await owner.unsafe(iq.text,iq.params);
  await owner.unsafe("INSERT INTO govai.entity_aliases(entity_id,alias,language_code) VALUES($1,$2,NULL)",[e.entity_id,"A1"]);
  const missing=Object.fromEntries(tables.map(t=>[t,(initial.plans[t]??[]).filter(x=>t!=="institutions"||x.record.entity_id!==e.entity_id).filter(x=>t!=="entity_aliases"||x.record.entity_id!==e.entity_id||x.record.alias!=="A1").map(x=>key(t,x.record))]));
  const a=await newScope(ex,1,missing),r=await runAdditive(writer,a.plan,a.scope);

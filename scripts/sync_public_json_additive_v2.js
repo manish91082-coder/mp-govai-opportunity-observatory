@@ -1,7 +1,7 @@
 "use strict";
 // R2 is additive-only. No UPDATE/DELETE path exists in this module.
 const {randomBytes}=require("node:crypto");
-const {TABLES,queryFor,gateDsn,hash}=require("./sync_public_json_insert_helpers_v2.js");
+const {TABLES,queryFor,jsonbParam,gateDsn,hash}=require("./sync_public_json_insert_helpers_v2.js");
 const SHA=/^[0-9a-f]{40}$/,HASH=/^[0-9a-f]{64}$/,RUN=/^[1-9][0-9]{0,19}$/;
 const ENDPOINT=/^ep-[a-z0-9-]{1,80}$/;
 const MODE="ADDITIVE_ONLY_HELD_EXISTING", RECEIPT_STATE="PARTIAL_ADDITIVE_RECONCILIATION";
@@ -55,7 +55,7 @@ async function baseline(tx,scope,exclude={}){
  const seen={};
  for(const table of Object.keys(TABLES)){
   const expr=keyExpr(table),q="WITH r AS (SELECT encode(sha256(convert_to(to_jsonb(a)::text,'UTF8')),'hex') h FROM govai."+table+" a WHERE NOT EXISTS(SELECT 1 FROM jsonb_array_elements($1::jsonb) e(k) WHERE e.k="+expr+")) SELECT count(*)::int AS row_count,encode(sha256(convert_to(coalesce(string_agg(h,E'\\n' ORDER BY h COLLATE \"C\"),''),'UTF8')),'hex') AS rowset_sha FROM r";
-  const rr=await tx.unsafe(q,[JSON.stringify(exclude[table]??[])]);
+  const rr=await tx.unsafe(q,[jsonbParam(tx,exclude[table]??[])]);
   if(rr.length!==1)err("BASELINE_DENIED");seen[table]={count:rr[0].row_count,sha:rr[0].rowset_sha};
   if(!equal(seen[table],scope.baseline[table]))err("STALE_NATIVE_BASELINE");
  }
@@ -147,9 +147,9 @@ async function runAdditive(db,plan,scope){
       const ex=await tx.unsafe("SELECT 1 AS n FROM govai.entity_aliases WHERE entity_id=$1 AND alias=$2",[x.record.entity_id,x.record.alias]);
       if(ex.length)err("ALIAS_CONCURRENT_DRIFT");
      }
-     const iq=queryFor(table,"insert",x.record),rr=await tx.unsafe(iq.text,iq.params);
+     const iq=queryFor(table,"insert",x.record,tx),rr=await tx.unsafe(iq.text,iq.params);
      if(rr.length!==1)err("INSERT_CONFLICT_NO_RETRY");
-     const eq=queryFor(table,"equal",x.record),read=await tx.unsafe(eq.text,eq.params);
+     const eq=queryFor(table,"equal",x.record,tx),read=await tx.unsafe(eq.text,eq.params);
      if(read.length!==1||read[0].matches!==true)err("POSTWRITE_PARITY_FAILED");
      counts[table].inserted++;
     }
@@ -159,7 +159,7 @@ async function runAdditive(db,plan,scope){
    const post=await fullRowset(tx);
    for(const t of Object.keys(post))if(post[t].count!==scope.baseline[t].count+counts[t].inserted)err("POSTWRITE_PARITY_FAILED");
    counts.held=plan.held.length;
-   const ins=await tx.unsafe("INSERT INTO govai.sync_receipt_v2(source_sha,manifest_sha,review_sha,run_id,status,counts,post_rowset) VALUES($1,$2,$3,$4,$5,$6::jsonb,$7::jsonb) RETURNING 1 AS n",[scope.sourceSha,scope.manifestSha,scope.reviewSha,scope.runId,RECEIPT_STATE,JSON.stringify(counts),JSON.stringify(post)]);
+   const ins=await tx.unsafe("INSERT INTO govai.sync_receipt_v2(source_sha,manifest_sha,review_sha,run_id,status,counts,post_rowset) VALUES($1,$2,$3,$4,$5,$6::jsonb,$7::jsonb) RETURNING 1 AS n",[scope.sourceSha,scope.manifestSha,scope.reviewSha,scope.runId,RECEIPT_STATE,jsonbParam(tx,counts),jsonbParam(tx,post)]);
    if(ins.length!==1)err("SYNC_RECEIPT_FAILED");
    return {ok:true,state:"COMMITTED",release:"PARTIAL_NOT_FULL",counts,postRowset:post};
   });
