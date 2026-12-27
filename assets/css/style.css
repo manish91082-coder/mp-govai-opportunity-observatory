@@ -107,3 +107,15 @@ body.record-detail-open{overflow:hidden}
   #view-tenders .table-wrap,#view-opportunities .table-wrap{min-width:0;max-width:100%;overflow-x:auto}
 }
 #tender-decision-scroll:focus-visible{outline:3px solid #285ea3;outline-offset:3px}
+
+
+/* V4: pre-existing overview/mobile orphan panels now belong to Entities;
+   contain their intrinsic grid widths and all view-local scrollable tables. */
+@media(max-width:760px){
+  .content .view{--decision-mobile-layout-v4:1;min-width:0;max-width:100%}
+  .content .view .grid-two{grid-template-columns:minmax(0,1fr);min-width:0;max-width:100%}
+  .content .view .grid-two>*{min-width:0;max-width:100%}
+  .content .view .table-wrap{min-width:0;max-width:100%;overflow-x:auto}
+  #view-entities #p1-primary-evidence-profiles,#view-entities #p1-primary-evidence-profiles .panel{min-width:0;max-width:100%;overflow-wrap:anywhere}
+  #view-entities #p1-primary-evidence-profiles .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+}

@@ -16,17 +16,23 @@ MEASURE = """() => {
             const p=getComputedStyle(parent),b=parent.getBoundingClientRect();
             if(['auto','scroll','hidden','clip'].includes(p.overflowX)&&b.left>=-1&&b.right<=w+1){clipped=true;break;}
         }
-        return {tag:e.tagName,id:e.id,cls:typeof e.className==='string'?e.className:'',left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),scroll:e.scrollWidth,client:e.clientWidth,minWidth:c.minWidth,grid:c.gridTemplateColumns,overflowX:c.overflowX,clipped};
+        const path=[];for(let a=e;a&&path.length<7;a=a.parentElement)path.push(a.tagName+(a.id?'#'+a.id:'')+(typeof a.className==='string'&&a.className?'.'+a.className.trim().replace(/ +/g,'.'):''));
+        return {ancestors:path,nearestView:e.closest('.view')?.id||null,tag:e.tagName,id:e.id,cls:typeof e.className==='string'?e.className:'',left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),scroll:e.scrollWidth,client:e.clientWidth,minWidth:c.minWidth,grid:c.gridTemplateColumns,overflowX:c.overflowX,clipped};
     }).filter(e=>!e.clipped&&e.right>w+1).sort((a,b)=>b.right-a.right).slice(0,12);
     return {viewport:w,document:doc.scrollWidth,body:document.body.scrollWidth,active:document.querySelector('.view.active')?.id,offenders};
 }"""
 def assert_layout(page, stage):
     d=page.evaluate(MEASURE)
+    for panel in ["#p1-primary-evidence-profiles","#live-entity-table"]:
+        locator=page.locator(panel)
+        assert locator.count()==1
+        assert locator.evaluate("e=>e.closest('.view')?.id")=="view-entities"
+        assert locator.is_visible()==(d["active"]=="view-entities"),(stage,panel,d["active"])
     print(json.dumps({"layout":stage,**d}),flush=True)
     assert d["document"]<=d["viewport"]+1,(stage,d)
 def baseline_geometry(page):
-    # Temporarily remove only the newly appended mobile CSS rule. The studio DOM
-    # and all earlier V2 CSS are unchanged; the extra table tabindex is non-geometric.
+    # Preserve the V3 diagnostic, with V4 structural DOM now in place.
+    # This measures the studio with only the V3 CSS rule removed, not a full V2 replay.
     baseline=page.evaluate("""measure => {
       const get=eval('('+measure+')');
       for(const sheet of document.styleSheets){let rules;try{rules=sheet.cssRules;}catch(_){continue;}
@@ -37,7 +43,26 @@ def baseline_geometry(page):
       }
       throw new Error('V3 CSS marker missing');
     }""",MEASURE)
-    print(json.dumps({"layout":"V2_CSS_BASELINE_STUDIO",**baseline}),flush=True)
+    print(json.dumps({"layout":"V4_DOM_STUDIO_WITHOUT_V3_CSS",**baseline}),flush=True)
+    return baseline
+def baseline_orphans(page):
+    # Recreate exact V3 panel placement and V3 CSS at the initial overview,
+    # take dimensions/ancestor paths, then restore before all acceptance tests.
+    baseline=page.evaluate("""measure=>{
+      const get=eval('('+measure+')'),entity=document.querySelector('#view-entities'),tender=document.querySelector('#view-tenders');
+      const panels=['#p1-primary-evidence-profiles','#live-entity-table'].map(s=>document.querySelector(s).closest('article'));
+      const parent=tender.parentElement;
+      for(const sh of document.styleSheets){let rules;try{rules=sh.cssRules;}catch(_){continue;}
+        for(let i=0;i<rules.length;i++){const rule=rules[i];if(!rule.cssText.includes('--decision-mobile-layout-v4'))continue;
+          const exact=rule.cssText;sh.deleteRule(i);
+          try{for(const panel of panels)parent.insertBefore(panel,tender);window.scrollTo({left:0,top:0,behavior:'instant'});return get();}
+          finally{for(const panel of panels)entity.append(panel);sh.insertRule(exact,i);window.scrollTo({left:0,top:0,behavior:'instant'});}
+        }
+      }
+      throw new Error('V4 CSS marker missing');
+    }""",MEASURE)
+    print(json.dumps({"layout":"V3_ORPHAN_BASELINE_OVERVIEW",**baseline}),flush=True)
+    assert baseline["active"]=="view-overview"
     return baseline
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get("GOVAI_CHROMIUM") or None)
@@ -59,6 +84,7 @@ with sync_playwright() as p:
         page.goto("http://review.invalid/")
         page.wait_for_function("window.GOVAI?.completedAt && document.querySelector('#overview-tender-partition').children.length===3")
         assert page.evaluate("window.GOVAI.loadedCount===window.GOVAI.totalCount") 
+        if width==390:baseline_orphans(page)
         assert_layout(page,"overview")
         page.locator('[data-tender-group="review"]').click()
         assert_layout(page,"tender_review")
@@ -111,6 +137,14 @@ with sync_playwright() as p:
             baseline_geometry(page)
         assert_layout(page,"studio")
         assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+1"),width
+        for tab in ["entities","assistant","evidence","overview"]:
+            page.locator('.nav button[data-tab="'+tab+'"]').click()
+            assert_layout(page,tab+"_navigation")
+            if tab=="entities":
+                assert page.locator("#p1-primary-evidence-profiles > article").count()==9
+                assert page.locator("#p1-primary-evidence-profiles [data-profile-dpr]").count()==39
+                assert page.locator("#live-entity-table").is_visible()
+        assert not external and not errors,(external,errors)
         print(json.dumps({"viewport":width,"datasets":page.evaluate("window.GOVAI.loadedCount"),"requests":len(requests),"external":len(external),"page_errors":len(errors),"result":"PASS"}))
         ctx.close()
     browser.close()
