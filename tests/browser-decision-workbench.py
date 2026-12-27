@@ -1,0 +1,70 @@
+"""Offline Chromium integration: all requests intercepted; no live API or provider."""
+from pathlib import Path
+import json
+import mimetypes
+import os
+from urllib.parse import urlsplit
+from playwright.sync_api import sync_playwright
+ROOT=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+    browser=p.chromium.launch(executable_path=os.environ.get("GOVAI_CHROMIUM") or None)
+    for width,height in [(1440,900),(390,844)]:
+        ctx=browser.new_context(viewport={"width":width,"height":height})
+        page=ctx.new_page()
+        errors=[];external=[];requests=[]
+        page.on("pageerror",lambda error:errors.append(str(error)))
+        def route(r):
+            url=urlsplit(r.request.url);requests.append(url.path)
+            if url.netloc!="review.invalid":
+                external.append(r.request.url);r.abort();return
+            if url.path.startswith("/api/"):
+                r.fulfill(status=503,content_type="application/json",body='{"ok":false,"error":"OFFLINE_TEST"}');return
+            f=(ROOT/(url.path.lstrip("/") or "index.html")).resolve()
+            if not f.is_relative_to(ROOT) or not f.is_file():r.abort();return
+            r.fulfill(status=200,content_type=mimetypes.guess_type(str(f))[0] or "application/octet-stream",body=f.read_bytes())
+        page.route("**/*",route)
+        page.goto("http://review.invalid/")
+        page.wait_for_function("window.GOVAI?.completedAt && document.querySelector('#overview-tender-partition').children.length===3")
+        assert page.evaluate("window.GOVAI.loadedCount===window.GOVAI.totalCount") 
+        page.locator('[data-tender-group="review"]').click()
+        assert page.locator("#tender-table tr").count()==19
+        page.locator("#tender-search").fill("2026_DTE_486681_1")
+        row=page.locator("#tender-table tr")
+        assert row.count()==1 and "6,00,000 INR" in row.inner_text()
+        assert row.get_by_role("link",name="दर्ज निविदा / पोर्टल संदर्भ",exact=True).get_attribute("href").startswith("https://mptenders.gov.in/")
+        assert "पात्रता मानदंड" in row.inner_text() and "दस्तावेज़ अप्राप्त" in row.inner_text()
+        page.locator("#tender-type").select_option("psu")
+        assert "2026_DTE_486681_1" not in row.inner_text()
+        page.locator("#tender-type").select_option("__unknown__")
+        assert "2026_DTE_486681_1" in row.inner_text()
+        page.locator("#language-toggle").click()
+        assert "Eligibility criteria" in row.inner_text() and "Unknown / not obtained" in row.inner_text()
+        page.locator("#tender-district").select_option("MP-DISTRICT-021")
+        assert "2026_DTE_486681_1" not in row.inner_text()
+        page.locator("#global-search").fill("2026_DTE_486681_1")
+        page.locator("#global-search").press("Enter")
+        assert page.locator("#tender-district").input_value()=="all"
+        assert "2026_DTE_486681_1" in row.inner_text()
+        row.locator('[data-detail-type="tender"]').click()
+        assert page.locator("#record-detail-modal").is_visible()
+        page.keyboard.press("Escape")
+        assert page.locator("#record-detail-modal").is_hidden()
+        page.locator('nav [data-tab="opportunities"]').click() if page.locator('nav [data-tab="opportunities"]').count()==1 else page.locator('button[data-tab="opportunities"]').first.click()
+        assert page.locator("#opportunity-list article").count()==18
+        assert page.locator("#opportunity-profiles article").count()==43
+        assert page.locator("#opportunity-profiles [data-profile-dpr]").count()==39
+        page.locator("#opportunity-district").select_option("MP-DISTRICT-021")
+        assert page.locator("#opportunity-list article").count()==5
+        first=page.locator("#opportunity-list article").first
+        first.locator('[data-detail-type="source"]').first.click()
+        assert page.locator("#record-detail-modal").is_visible()
+        assert page.locator("#record-detail-content").get_by_role("link",name="Open recorded source (not rechecked)").get_attribute("href").startswith("https://")
+        page.keyboard.press("Escape")
+        first.locator("[data-opportunity-dpr]").click()
+        assert page.locator("#dpr-hypothesis").input_value().startswith("HYP-INDORE-")
+        assert page.locator("#dpr-output-panel").is_hidden()
+        assert not external and not errors,(external,errors)
+        assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+1"),width
+        print(json.dumps({"viewport":width,"datasets":page.evaluate("window.GOVAI.loadedCount"),"requests":len(requests),"external":len(external),"page_errors":len(errors),"result":"PASS"}))
+        ctx.close()
+    browser.close()

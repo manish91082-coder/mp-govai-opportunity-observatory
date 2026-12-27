@@ -37,5 +37,30 @@
     return result('review','authoritative_open_receipt_missing');
   }
   function indexExactLiveRecords(records,type){const key=type==='tender'?'tender_id':type==='entity'?'entity_id':null;const result=new Map(),duplicate=new Set();if(!key)return result;for(const row of Array.isArray(records)?records:[]){const id=row?.[key];if(typeof id!=='string'||!id)continue;if(result.has(id)||duplicate.has(id)){result.delete(id);duplicate.add(id);continue;}if(row.record?.[key]===id)result.set(id,row);else duplicate.add(id);}return result;}
-  return {projectTender,awareMillis,istDate,indexExactLiveRecords};
+  // Decision fields are a read-only projection of the admitted public snapshot, never a lifecycle receipt.
+  const unknown='__unknown__';
+  function recordIndex(rows,key){const result=new Map(),duplicates=new Set();for(const r of Array.isArray(rows)?rows:[]){const id=r?.[key];if(typeof id!=='string'||!id)continue;if(result.has(id)||duplicates.has(id)){result.delete(id);duplicates.add(id);}else result.set(id,r);}return result;}
+  function safeLink(value){try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!Array.from(u.searchParams.keys()).some(k=>/^(?:token|key|password|secret|signature|credential|authorization|access_token|api_key)$/i.test(k))?u.href:null;}catch(_){return null;}}
+  function displayClock(value,language='en'){if(typeof value!=='string')return null;const ms=awareMillis(value);if(ms!==null)return new Date(ms+330*60000).toISOString().slice(0,16).replace('T',' ')+' IST';if(/^\d{4}-\d{2}-\d{2}$/.test(value)&&awareMillis(value+'T00:00:00Z')!==null)return value+(language==='hi'?' (समय अज्ञात)':' (time unknown)');return null;}
+  function context(row,{entities=[],departments=[],sources=[],claims=[],districts=[]}={}){
+    const byEntity=recordIndex(entities,'entity_id'),byDepartment=recordIndex(departments,'entity_id');
+    const source=recordIndex(sources,'source_id').get(row.source_id), claimIndex=recordIndex(claims,'claim_id');
+    const entity=byEntity.get(row.issuing_entity_id)||(entities.some(x=>x.entity_id===row.issuing_entity_id)?null:byDepartment.get(row.issuing_entity_id));
+    const directClaims=[...new Set(Array.isArray(row.evidence_ids)?row.evidence_ids:[])].map(id=>claimIndex.get(id)).filter(Boolean);
+    const sourceUrl=safeLink(source?.url), officialUrl=source?.source_type?.startsWith('official_')?sourceUrl:null;
+    const portalUrl=safeLink(row.official_portal_url);
+    // A recorded generic portal is never represented as the exact tender notice. A distinct captured link remains provenance, not a live identity claim.
+    const portalGeneric=portalUrl?(!new URL(portalUrl).search && !/\.pdf$/i.test(new URL(portalUrl).pathname)):false;
+    const sameSourceClaims=directClaims.filter(c=>sourceUrl&&safeLink(c.source_url)===sourceUrl);
+    const amount=Number.isFinite(row.emd_amount)&&row.emd_amount>=0?row.emd_amount:null;
+    // Currency is displayed only if an exact linked source claim states the EMD and currency explicitly.
+    const inrClaim=amount!==null&&sameSourceClaims.find(c=>{const m=String(c.claim_text||'').match(/\bEMD\s*₹\s*([0-9][0-9,]*(?:\.[0-9]{1,2})?)(?![\d]|,\d|\.\d)/i);return !!m&&Number(m[1].replace(/,/g,''))===amount;});
+    const district=recordIndex(districts,'district_candidate_id').get(row.district_candidate_id);
+    const documents=[...new Set(Array.isArray(row.document_urls)?row.document_urls:[])].map(safeLink).filter(Boolean);
+    return {issuer:entity||null,type:entity?.entity_type||unknown,district:district||null,source:source||null,sourceUrl,officialUrl,portalUrl,portalGeneric,documents,directClaims,amount,currency:inrClaim?'INR':null,currencyClaim:inrClaim?.claim_id||null,
+      // No published tender-level ministry/parent evidence field or eligibility criterion exists in this snapshot.
+      department:entity?.entity_type==='department'?entity:null,ministry:null,eligibility:null};
+  }
+  function matchesFilter(actual,selected){return !selected||selected==='all'||actual===selected;}
+  return {projectTender,awareMillis,istDate,indexExactLiveRecords,recordIndex,safeLink,displayClock,context,matchesFilter,unknown};
 });

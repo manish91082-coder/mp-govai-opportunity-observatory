@@ -78,3 +78,18 @@ body.record-detail-open{overflow:hidden}
 .context-help summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:3px}
 .context-help ul{margin:10px 0 2px;padding-left:22px;display:grid;gap:7px;color:var(--muted);font-size:12px;line-height:1.55}
 @media(max-width:650px){.context-help{padding:9px 11px}.context-help ul{font-size:12px}}
+
+/* Decision workbench: keep evidence and uncertain attributes legible within a row. */
+.decision-field{display:grid;gap:2px;margin:7px 0;font-size:11px;overflow-wrap:anywhere}
+.decision-field span{color:#52677b;font-weight:650}.decision-field strong{font-weight:600;color:var(--ink)}
+.decision-brief{margin:8px 0;line-height:1.5;overflow-wrap:anywhere;min-width:180px}
+.decision-evidence{display:grid;gap:6px;margin:10px 0}.decision-evidence button{text-align:left;overflow-wrap:anywhere}
+#tender-table td{vertical-align:top;min-width:105px;overflow-wrap:anywhere}
+#tender-table td:first-child{min-width:230px}#tender-table td:nth-child(4){min-width:165px}
+#tender-table td:last-child{min-width:145px}
+#tender-table a:focus-visible,.decision-evidence button:focus-visible,.record-detail-trigger:focus-visible{outline:3px solid #285ea3;outline-offset:3px}
+#tender-counts .metric-value{font-size:26px}
+@media(max-width:760px){#tender-table td:first-child{min-width:190px}#tender-table td{padding:10px}#tender-counts{grid-template-columns:repeat(2,minmax(0,1fr))}.decision-brief{min-width:0}.decision-evidence button{min-height:44px}}
+.decision-nav{text-align:left;cursor:pointer;font:inherit;color:var(--ink)}.decision-nav:focus-visible{outline:3px solid #285ea3;outline-offset:2px}
+#overview-tender-partition{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){#overview-tender-partition .metric-value{font-size:23px}#overview-tender-partition .metric-label{font-size:11px}}
