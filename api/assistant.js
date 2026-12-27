@@ -15,23 +15,69 @@ const STOP=new Set(["what","which","where","when","how","about","the","and","for
 const norm=x=>typeof x==="string"?x.normalize("NFC").toLocaleLowerCase("en-US"):"";
 const words=s=>(norm(s).match(/[\p{L}\p{M}\p{N}]+/gu)||[]).filter(x=>x.length>=2&&!STOP.has(x));
 const selected=(r,fields,max)=>fields.map(f=>typeof r[f]==="string"?r[f].trim().slice(0,max):"").filter(Boolean).join(" · ");
-function lookup(question,hi){
-  const q=norm(question),terms=[...new Set(words(question))].slice(0,16), rows=[],seen=new Set();
-  if(terms.length)for(const [arr,id,labels,metadata] of sources){
-    if(!Array.isArray(arr)||arr.length>5000)continue;
-    for(const r of arr){if(!r||typeof r!=="object"||!safeId(r[id])||seen.has(r[id]))continue;
-      const label=selected(r,labels,1000),meta=metadata.map(k=>typeof r[k]==="string"&&r[k].trim()?k+": "+r[k].trim().slice(0,250):"").filter(Boolean).join(" · ");if(!label)continue;
-      const hay=norm(label),tokens=new Set(words(label));
-      const count=terms.filter(w=>tokens.has(w)).length,score=norm(r[id])===q?1000:typeof r.reference_number==="string"&&norm(r.reference_number)===q?900:hay.includes(q)?100:count;
-      if(!score)continue;
-      seen.add(r[id]);rows.push({id:r[id],label,meta,score});
+// Direct references only. Never infer links from shared words, similar IDs, URL equality or titles.
+const DIRECT = Object.freeze({
+  claim_id: {source_id:["source_id","source_ids"]},
+  entity_id:{claim_id:["evidence_ids"],source_id:["source_ids"]},
+  tender_id:{claim_id:["evidence_ids"],source_id:["source_id"]},
+  system_observation_id:{claim_id:["source_claim_id"]},
+  process_observation_id:{claim_id:["claim_ids","manual_claim_ids","source_claim_id"],source_id:["source_ids","manual_source_ids","source_id"]},
+  hypothesis_id:{claim_id:["evidence_ids"],source_id:["source_ids"]},
+  source_id:{}
+});
+const byId=new Map(), all=[];
+for(const [arr,id,labels,metadata] of sources){
+  if(!Array.isArray(arr)||arr.length>5000)continue;
+  for(const r of arr){
+    if(!r||typeof r!=="object"||!safeId(r[id]))continue;
+    const label=selected(r,labels,1000),meta=metadata.map(k=>typeof r[k]==="string"&&r[k].trim()?k+": "+r[k].trim().slice(0,250):"").filter(Boolean).join(" · ");
+    if(!label)continue;
+    const entry={id:r[id],kind:id,label,meta,record:r};
+    const key=id+"\0"+r[id],existing=byId.get(key);
+    byId.set(key,existing===undefined?entry:null); // Ambiguous duplicated IDs never provide a direct link.
+    all.push(entry);
+  }
+}
+const validEntries=all.filter(x=>byId.get(x.kind+"\0"+x.id)===x);
+function directLinks(entry){
+  const result=[], seen=new Set([entry.id]);
+  for(const kind of ["source_id","claim_id"]){
+    for(const field of DIRECT[entry.kind]?.[kind]||[]){
+      const v=entry.record[field], ids=Array.isArray(v)?v.slice(0,64):[v];
+      for(const id of ids){if(!safeId(id)||seen.has(id))continue;
+        const linked=byId.get(kind+"\0"+id);
+        if(linked){seen.add(id);result.push(linked);}
+      }
     }
   }
-  rows.sort((a,b)=>b.score-a.score||(a.id<b.id?-1:a.id>b.id?1:0));
-  const top=rows.slice(0,8), lead=hi?"सार्वजनिक प्रकाशित शोध स्नैपशॉट में शब्द-आधारित खोज (AI उत्तर नहीं)।":"Word-based lookup in the published public research snapshot (not an AI answer).";
+  return result;
+}
+// Stable ID-like queries are not ordinary lexical searches. Unknown IDs abstain.
+const looksLikeId=q=>!(/\s/u.test(q))&&(/^(?:mp-|clm-|src-|sysobs-|proc-|hyp-|gem\/)/i.test(q)||/^[a-z0-9]+(?:[_/-][a-z0-9_.-]+)+$/i.test(q)&&/\d/.test(q)||/^[A-Z][A-Z0-9]+(?:[_/-][A-Z0-9_.-]+)+$/.test(q));
+function lookup(question,hi){
+  const q=norm(question), terms=[...new Set(words(question))].slice(0,16);
+  let top=[],category="WORD_MATCHES";
+  const canonical=validEntries.filter(e=>norm(e.id)===q);
+  const refs=validEntries.filter(e=>e.kind==="tender_id"&&typeof e.record.reference_number==="string"&&norm(e.record.reference_number)===q);
+  if(canonical.length||refs.length){
+    const exact=canonical.length?canonical:refs;category=exact.length===1?(canonical.length?"EXACT_CANONICAL_ID":"EXACT_TENDER_REFERENCE"):"AMBIGUOUS_EXACT_CANDIDATES";
+    top=exact.length===1?[exact[0],...directLinks(exact[0])].slice(0,8):exact.slice(0,8);
+  }else if(looksLikeId(question)){
+    category=safeId(question)?"UNKNOWN_EXACT_ID":"INVALID_EXACT_ID";
+  }else{
+    const rows=[],seen=new Set();
+    if(terms.length)for(const entry of validEntries){
+      if(seen.has(entry.id))continue;
+      const hay=norm(entry.label),tokens=new Set(words(entry.label)),count=terms.filter(w=>tokens.has(w)).length,score=hay.includes(q)?100:count;
+      if(score){seen.add(entry.id);rows.push({...entry,score});}
+    }
+    rows.sort((a,b)=>b.score-a.score||(a.id<b.id?-1:a.id>b.id?1:0));top=rows.slice(0,8);
+  }
+  const lead=category==="EXACT_CANONICAL_ID"||category==="EXACT_TENDER_REFERENCE"?(hi?"प्रकाशित शोध स्नैपशॉट में यही रिकॉर्ड और केवल उससे सीधे जुड़े दर्ज स्रोत/दावे (AI उत्तर नहीं)।":"Exact published-snapshot record and only its directly recorded source/claim links (not an AI answer)."):category==="AMBIGUOUS_EXACT_CANDIDATES"?(hi?"एक से अधिक सटीक मिलान; किसी एक को सही नहीं माना गया।":"Multiple exact candidates; no one candidate selected or inferred."):["UNKNOWN_EXACT_ID","INVALID_EXACT_ID"].includes(category)?(hi?"सटीक पहचान खोज (AI उत्तर नहीं)।":"Exact identifier lookup (not an AI answer)."):(hi?"सार्वजनिक प्रकाशित शोध स्नैपशॉट में शब्द-आधारित खोज (AI उत्तर नहीं)।":"Word-based lookup in the published public research snapshot (not an AI answer).");
   const end=hi?"ये केवल मिलते हुए रिकॉर्ड हैं, प्रश्न का स्वतंत्र सत्यापन या वर्तमान कानूनी/टेंडर स्थिति नहीं। मूल प्रमाण और तारीख देखें।":"These are matching records, not verified answers or current legal/tender status. Review original evidence and dates.";
-  const answer=top.length?[lead,...top.map(r=>r.label+" ["+r.id+"]"+(r.meta?"\n"+r.meta:"")),end].join("\n\n"):lead+"\n"+(hi?"इस सीमित खोज में कोई रिकॉर्ड नहीं मिला। प्रमाण उपलब्ध नहीं होने का दावा नहीं; विषय के छोटे शब्द आज़माएँ।":"No record matched this bounded lookup. This does not establish absence of evidence; try shorter topic terms.");
-  return {ok:true,mode:"PUBLIC_SNAPSHOT_LOOKUP_NOT_AI",answer,evidence_count:top.length,evidence_ids:top.map(r=>r.id),cited_ids:top.map(r=>r.id),complete:false};
+  const empty=category==="INVALID_EXACT_ID"?(hi?"पहचान का प्रारूप अमान्य है। किसी अन्य रिकॉर्ड का अनुमान नहीं लगाया गया।":"Malformed identifier. No other record was inferred."):category==="UNKNOWN_EXACT_ID"?(hi?"यह पहचान प्रकाशित स्नैपशॉट में नहीं मिली। किसी अन्य रिकॉर्ड का अनुमान नहीं लगाया गया; यह प्रमाण के अभाव का दावा नहीं।":"This identifier was not found in the published snapshot. No other record was inferred; this does not establish absence of evidence."):(hi?"इस सीमित खोज में कोई रिकॉर्ड नहीं मिला। प्रमाण उपलब्ध नहीं होने का दावा नहीं; विषय के छोटे शब्द आज़माएँ।":"No record matched this bounded lookup. This does not establish absence of evidence; try shorter topic terms.");
+  const answer=top.length?[lead,...top.map(r=>r.label+" ["+r.id+"]"+(r.meta?"\n"+r.meta:"")),end].join("\n\n"):lead+"\n"+empty;
+  return {ok:true,mode:"PUBLIC_SNAPSHOT_LOOKUP_NOT_AI",lookup_kind:category,answer,evidence_count:top.length,evidence_ids:top.map(r=>r.id),cited_ids:top.map(r=>r.id),complete:false};
 }
 module.exports=function handler(req,res){
   res.setHeader("Cache-Control","no-store");
