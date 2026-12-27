@@ -1,0 +1,38 @@
+# REVIEW ONLY. Not in .github/workflows. No live dispatch or secret configuration.
+name: GovAI fixed synthetic provider-only proof (disabled review)
+on:
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: govai-provider-only-v1
+  cancel-in-progress: false
+jobs:
+  one-shot:
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: govai-provider-only-review
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24
+      # No package install, third-party action, arbitrary input, shell interpolation, or token output.
+      - name: Exact approved one-shot static script
+        env:
+          GOVAI_PROVIDER_PROTECTED_ENVIRONMENT: govai-provider-only-review
+          GOVAI_PROVIDER_APPROVED_SHA: ${{ vars.GOVAI_PROVIDER_APPROVED_SHA }}
+          GOVAI_PROVIDER_APPROVED_RUN_ID: ${{ vars.GOVAI_PROVIDER_APPROVED_RUN_ID }}
+          GOVAI_PROVIDER_ADMISSION_REVIEW_SHA: ${{ vars.GOVAI_PROVIDER_ADMISSION_REVIEW_SHA }}
+          GOVAI_PROVIDER_FREE_TIER_VERIFIED: ${{ vars.GOVAI_PROVIDER_FREE_TIER_VERIFIED }}
+          GOVAI_PROVIDER_FREE_TIER_REVIEW_SHA: ${{ vars.GOVAI_PROVIDER_FREE_TIER_REVIEW_SHA }}
+          GOVAI_PROVIDER_GITHUB_TOKEN: ${{ github.token }}
+          GOVAI_GEMINI_SMOKE_KEY: ${{ secrets.GOVAI_GEMINI_SMOKE_KEY }}
+        run: node scripts/govai-provider-only-smoke-review.js
