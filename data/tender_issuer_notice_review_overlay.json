@@ -1,0 +1,522 @@
+{
+  "schema_version": "1.0",
+  "scope": "ISSUER_NOTICE_REVIEW_ONLY",
+  "authority": "NONE",
+  "active": false,
+  "sync_eligible": false,
+  "recorded_at": "2026-12-27",
+  "limitations": "Indexed issuer original notice and limited clarification excerpts only. No current eProc ID, active submission, complete amendments, legal eligibility, authorized source acquisition or native write. Not included in canonical tender counts, source registry or approved commissioning roster.",
+  "candidates": [
+    {
+      "tender_id": "MPHC-NIT-PR-IT-CSA-2026-200",
+      "reference_number": "PR(IT-CSA)/2026/200",
+      "title": "Intelligent Judicial Data Repository (IJDR): court-record digitisation on turnkey basis",
+      "description": "Original issuer notice dated 30 Nov 2026, not verified portal publication date. Approximate INR 30 crore, EMD INR 60 lakh, document fee INR 10,000 plus processing fee unknown. Original online deadline Jan 4 2027 before 18:00 IST; separate hardcopy Jan 5 before 17:00 IST, technical opening Jan 6 11:00 IST. Three-year original term; possible one or two year extension. Exact current criteria and clarification contents not obtained; local issuer-notice candidate only, current lifecycle unknown. Prior issuer index listed a 24 December pre-bid clarification; exact content and effects remain unknown.",
+      "issuer_name_as_published": "High Court of Madhya Pradesh, Jabalpur",
+      "issuing_entity_id": null,
+      "issuer_resolution_status": "unresolved",
+      "issuer_resolution_confidence": null,
+      "source_id": "SRC-MPHC-IJDR-NIT-20261130-P3",
+      "official_portal_url": "https://mptenders.gov.in/",
+      "document_urls": [],
+      "source_document_ids": [],
+      "category": [
+        "DIGITISATION_OCR_DMS",
+        "DATA_ANALYTICS_INTEROPERABILITY"
+      ],
+      "technology_relevance_candidate": "needs_manual_review",
+      "classification_status": "needs_manual_review",
+      "classification_version": "source-local-issuer-NIT-review-1.0",
+      "matched_signals": [],
+      "notice_date": "2026-11-30",
+      "publish_date": null,
+      "pre_bid_date": "2026-12-10T11:30:00+05:30",
+      "clarification_deadline": null,
+      "original_deadline": "2027-01-04T18:00:00+05:30",
+      "original_hardcopy_deadline": "2027-01-05T17:00:00+05:30",
+      "revised_deadline": null,
+      "bid_opening_date": "2027-01-06T11:00:00+05:30",
+      "current_status": "unknown",
+      "status_checked_at": null,
+      "estimated_value": 300000000,
+      "emd_amount": 6000000,
+      "tender_fee": 10000,
+      "processing_fee": null,
+      "contract_duration_months": 36,
+      "original_delivery_days": null,
+      "original_eligibility_summary": null,
+      "verification_status": "pending",
+      "first_discovered_at": "2026-12-27",
+      "last_seen_at": null,
+      "last_verified_at": null,
+      "evidence_ids": [
+        "CLM-MPHC-IJDR-NIT-20261130-P3",
+        "CLM-MPHC-IJDR-CLARIFICATION-INDEX-20261224"
+      ],
+      "version_history": [
+        {
+          "observed_at": "2026-12-27",
+          "change_type": "official_issuer_index_observation",
+          "source_document_id": null,
+          "summary": "Original notice/clarification indexed pages identified. Current lifecycle, revised deadlines and exact eProc ID unverified."
+        },
+        {
+          "observed_at": "2026-12-27",
+          "change_type": "issuer_index_clarification_existence_only",
+          "source_document_id": null,
+          "summary": "Prior issuer search index observed 24 December 2026 pre-bid clarification for PR(IT-CSA)/2026/200. Exact full reply document, changes, applicability, revised dates and lifecycle not obtained."
+        }
+      ],
+      "review": {
+        "review_status": "needs_more_evidence",
+        "reviewed_at": null,
+        "reviewer_role": "research_agent",
+        "notes": "Local issuer-NIT candidate identifier, not official eProc ID. Generic eProc portal only. Original notice date is not verified portal publication date. Review all latest issuer/eProc documents and criteria; indexed excerpt is not direct archived document. No current OPEN claim."
+      }
+    },
+    {
+      "tender_id": "MPHC-NIT-REG-IT-SA-2026-1865",
+      "reference_number": "Reg(IT)(SA)/2026/1865",
+      "title": "Supply and installation of desktop video conferencing systems for district and tehsil courts",
+      "description": "Original issuer notice dated 30 Nov 2026, not verified portal publication date. Estimate INR 1.70 crore, EMD INR 3.50 lakh, document fee INR 5,000 plus processing fee unknown. Original online deadline Jan 6 2027 before 18:00 IST; separate mandatory hardcopy Jan 7 before 17:00 IST; technical opening Jan 8 11:30 IST. Original 60-day delivery. Original §2.15 threshold: bidder average turnover INR 5 crore over three years ending FY2025-26 and one of the similar-work alternatives, see source evidence. Indexed pre-bid reply 2045 dated Dec 22 changes two technical points, not current status or a verified revised deadline. Eligibility and all amendments require recheck; local issuer-notice candidate only.",
+      "issuer_name_as_published": "High Court of Madhya Pradesh, Jabalpur",
+      "issuing_entity_id": null,
+      "issuer_resolution_status": "unresolved",
+      "issuer_resolution_confidence": null,
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P4",
+      "official_portal_url": "https://mptenders.gov.in/",
+      "document_urls": [],
+      "source_document_ids": [],
+      "category": [
+        "NETWORK_TELECOM",
+        "IT_HARDWARE_ENDPOINTS",
+        "DIGITAL_COMMUNICATION"
+      ],
+      "technology_relevance_candidate": "needs_manual_review",
+      "classification_status": "needs_manual_review",
+      "classification_version": "source-local-issuer-NIT-review-1.0",
+      "matched_signals": [],
+      "notice_date": "2026-11-30",
+      "publish_date": null,
+      "pre_bid_date": "2026-12-08T11:30:00+05:30",
+      "clarification_deadline": null,
+      "original_deadline": "2027-01-06T18:00:00+05:30",
+      "original_hardcopy_deadline": "2027-01-07T17:00:00+05:30",
+      "revised_deadline": null,
+      "bid_opening_date": "2027-01-08T11:30:00+05:30",
+      "current_status": "unknown",
+      "status_checked_at": null,
+      "estimated_value": 17000000,
+      "emd_amount": 350000,
+      "tender_fee": 5000,
+      "processing_fee": null,
+      "contract_duration_months": null,
+      "original_delivery_days": 60,
+      "original_eligibility_summary": "Original §2.15.1/2 only: turnover INR 5 crore, three years ending FY2025-26; similar work in previous five years, three each ≥40%, two each ≥50%, or one ≥80% estimated cost. Current or complete eligibility unverified.",
+      "verification_status": "pending",
+      "first_discovered_at": "2026-12-27",
+      "last_seen_at": null,
+      "last_verified_at": null,
+      "evidence_ids": [
+        "CLM-MPHC-VC-NIT-20261130-P4",
+        "CLM-MPHC-VC-NIT-20261130-P11",
+        "CLM-MPHC-VC-NIT-20261130-P12",
+        "CLM-MPHC-VC-CLARIFICATION-20261222-P1"
+      ],
+      "version_history": [
+        {
+          "observed_at": "2026-12-27",
+          "change_type": "official_issuer_index_observation",
+          "source_document_id": null,
+          "summary": "Original notice/clarification indexed pages identified. Current lifecycle, revised deadlines and exact eProc ID unverified."
+        }
+      ],
+      "review": {
+        "review_status": "needs_more_evidence",
+        "reviewed_at": null,
+        "reviewer_role": "research_agent",
+        "notes": "Local issuer-NIT candidate identifier, not official eProc ID. Generic eProc portal only. Original notice date is not verified portal publication date. Review all latest issuer/eProc documents and criteria; indexed excerpt is not direct archived document. No current OPEN claim."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-MPHC-IJDR-NIT-20261130-P3",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "title": "IJDR turnkey digitisation original notice, PDF page 3",
+      "url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/Tender%20number%20PR%20IT%20CSA%202026%20no.%20200%20dated%2030-11-2026.pdf#page=3",
+      "source_type": "official_issuer_pdf_search_index",
+      "scope": "Original NIT reference PR(IT-CSA)/2026/200, dated 30 Nov 2026. Estimate INR 30 crore; EMD ₹60,00,000; tender document fee INR 10,000 plus processing fee not quantified. Pre-bid 10 Dec 11:30 IST; online submission before 4 Jan 2027 18:00 IST; mandatory technical hardcopy before 5 Jan 17:00 IST; technical opening 6 Jan 11:00 IST. Original three-year term; possible one or two year extension subject to agreement and performance. Financial bid online only. Specific eligibility thresholds not obtained.",
+      "published_date": "2026-11-30",
+      "evidence_grade": "V2",
+      "notes": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "host": "mphc.gov.in",
+      "monitoring_mode": "manual_review_only",
+      "terms_review_status": "pending_manual_review",
+      "enabled": false,
+      "last_verified_at": null
+    },
+    {
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P4",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "title": "Desktop court videoconferencing original notice, PDF page 4",
+      "url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=4",
+      "source_type": "official_issuer_pdf_search_index",
+      "scope": "Original NIT reference Reg(IT)(SA)/2026/1865, dated 30 Nov 2026. Estimate INR 1.70 crore; EMD ₹3,50,000; tender document fee INR 5,000 plus processing fee not quantified. Pre-bid 8 Dec 11:30 IST; online submission before 6 Jan 2027 18:00 IST; mandatory technical hardcopy before 7 Jan 17:00 IST; technical opening 8 Jan 11:30 IST. Original delivery duration 60 days.",
+      "published_date": "2026-11-30",
+      "evidence_grade": "V2",
+      "notes": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "host": "mphc.gov.in",
+      "monitoring_mode": "manual_review_only",
+      "terms_review_status": "pending_manual_review",
+      "enabled": false,
+      "last_verified_at": null
+    },
+    {
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P11",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "title": "Desktop court videoconferencing original eligibility §2.15, PDF page 11",
+      "url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=11",
+      "source_type": "official_issuer_pdf_search_index",
+      "scope": "Original bidder average annual financial turnover at least INR 5 crore over three financial years ending FY2025-26; similar supply, installation and commissioning of IT equipment in the preceding five years as specified in §2.15.2. This is not a complete or presently revalidated eligibility determination.",
+      "published_date": "2026-11-30",
+      "evidence_grade": "V2",
+      "notes": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "host": "mphc.gov.in",
+      "monitoring_mode": "manual_review_only",
+      "terms_review_status": "pending_manual_review",
+      "enabled": false,
+      "last_verified_at": null
+    },
+    {
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P12",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "title": "Desktop court videoconferencing original experience criteria §2.15.2, PDF page 12",
+      "url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=12",
+      "source_type": "official_issuer_pdf_search_index",
+      "scope": "Original similar-work alternatives: three completed works each at least 40%, two each at least 50%, or one at least 80% of the estimate (derived INR 68 lakh, 85 lakh or 1.36 crore respectively). No current eligibility determination.",
+      "published_date": "2026-11-30",
+      "evidence_grade": "V2",
+      "notes": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "host": "mphc.gov.in",
+      "monitoring_mode": "manual_review_only",
+      "terms_review_status": "pending_manual_review",
+      "enabled": false,
+      "last_verified_at": null
+    },
+    {
+      "source_id": "SRC-MPHC-VC-CLARIFICATION-20261222-P1",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "title": "Desktop court videoconferencing pre-bid reply No.2045, PDF page 1",
+      "url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/CLARIFICATION_2045_22.12.26_77%20VC%20UNITS.pdf#page=1",
+      "source_type": "official_issuer_pdf_search_index",
+      "scope": "Official indexed pre-bid clarification No. Reg(IT)(SA)/2026/2045 dated 22 Dec 2026 expressly refers to No. Reg(IT)(SA)/2026/1865. Two observed technical replies remove rear-camera designation and permit digital or optical zoom. Remaining pages and any changed deadlines, criteria or lifecycle unknown.",
+      "published_date": "2026-12-22",
+      "evidence_grade": "V2",
+      "notes": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "host": "mphc.gov.in",
+      "monitoring_mode": "manual_review_only",
+      "terms_review_status": "pending_manual_review",
+      "enabled": false,
+      "last_verified_at": null
+    },
+    {
+      "source_id": "SRC-MPHC-IJDR-CLARIFICATION-INDEX-20261224",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "title": "IJDR pre-bid clarification listing, indexed existence only",
+      "url": "https://www.mphc.gov.in/tenders",
+      "source_type": "official_issuer_list_search_index",
+      "scope": "Prior issuer search index observed 24 December 2026 pre-bid clarification for PR(IT-CSA)/2026/200. Exact full reply document, changes, applicability, revised dates and lifecycle not obtained.",
+      "published_date": null,
+      "evidence_grade": "V2",
+      "notes": "Issuer public list indexed observation only, direct current page not retrieved. No full clarification, complete amendment history, eProc ID or current submission status established. No automated access permission.",
+      "host": "www.mphc.gov.in",
+      "monitoring_mode": "manual_review_only",
+      "terms_review_status": "pending_manual_review",
+      "enabled": false,
+      "last_verified_at": null
+    }
+  ],
+  "evidence_claims": [
+    {
+      "claim_id": "CLM-MPHC-IJDR-NIT-20261130-P3",
+      "claim_text": "Original NIT reference PR(IT-CSA)/2026/200, dated 30 Nov 2026. Estimate INR 30 crore; EMD ₹60,00,000; tender document fee INR 10,000 plus processing fee not quantified. Pre-bid 10 Dec 11:30 IST; online submission before 4 Jan 2027 18:00 IST; mandatory technical hardcopy before 5 Jan 17:00 IST; technical opening 6 Jan 11:00 IST. Original three-year term; possible one or two year extension subject to agreement and performance. Financial bid online only. Specific eligibility thresholds not obtained.",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "source_url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/Tender%20number%20PR%20IT%20CSA%202026%20no.%20200%20dated%2030-11-2026.pdf#page=3",
+      "published_date": "2026-11-30",
+      "retrieved_at": "2026-12-27",
+      "evidence_grade": "V2",
+      "verification_status": "official_search_index_only_detail_unretrieved",
+      "confidence": "limited_official_index_only",
+      "scope_limit": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "review_required": true
+    },
+    {
+      "claim_id": "CLM-MPHC-VC-NIT-20261130-P4",
+      "claim_text": "Original NIT reference Reg(IT)(SA)/2026/1865, dated 30 Nov 2026. Estimate INR 1.70 crore; EMD ₹3,50,000; tender document fee INR 5,000 plus processing fee not quantified. Pre-bid 8 Dec 11:30 IST; online submission before 6 Jan 2027 18:00 IST; mandatory technical hardcopy before 7 Jan 17:00 IST; technical opening 8 Jan 11:30 IST. Original delivery duration 60 days.",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "source_url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=4",
+      "published_date": "2026-11-30",
+      "retrieved_at": "2026-12-27",
+      "evidence_grade": "V2",
+      "verification_status": "official_search_index_only_detail_unretrieved",
+      "confidence": "limited_official_index_only",
+      "scope_limit": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "review_required": true
+    },
+    {
+      "claim_id": "CLM-MPHC-VC-NIT-20261130-P11",
+      "claim_text": "Original bidder average annual financial turnover at least INR 5 crore over three financial years ending FY2025-26; similar supply, installation and commissioning of IT equipment in the preceding five years as specified in §2.15.2. This is not a complete or presently revalidated eligibility determination.",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "source_url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=11",
+      "published_date": "2026-11-30",
+      "retrieved_at": "2026-12-27",
+      "evidence_grade": "V2",
+      "verification_status": "official_search_index_only_detail_unretrieved",
+      "confidence": "limited_official_index_only",
+      "scope_limit": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "review_required": true
+    },
+    {
+      "claim_id": "CLM-MPHC-VC-NIT-20261130-P12",
+      "claim_text": "Original similar-work alternatives: three completed works each at least 40%, two each at least 50%, or one at least 80% of the estimate (derived INR 68 lakh, 85 lakh or 1.36 crore respectively). No current eligibility determination.",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "source_url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=12",
+      "published_date": "2026-11-30",
+      "retrieved_at": "2026-12-27",
+      "evidence_grade": "V2",
+      "verification_status": "official_search_index_only_detail_unretrieved",
+      "confidence": "limited_official_index_only",
+      "scope_limit": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "review_required": true
+    },
+    {
+      "claim_id": "CLM-MPHC-VC-CLARIFICATION-20261222-P1",
+      "claim_text": "Official indexed pre-bid clarification No. Reg(IT)(SA)/2026/2045 dated 22 Dec 2026 expressly refers to No. Reg(IT)(SA)/2026/1865. Two observed technical replies remove rear-camera designation and permit digital or optical zoom. Remaining pages and any changed deadlines, criteria or lifecycle unknown.",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "source_url": "https://mphc.gov.in/storage/PDF/web_pdf/TN/CLARIFICATION_2045_22.12.26_77%20VC%20UNITS.pdf#page=1",
+      "published_date": "2026-12-22",
+      "retrieved_at": "2026-12-27",
+      "evidence_grade": "V2",
+      "verification_status": "official_search_index_only_detail_unretrieved",
+      "confidence": "limited_official_index_only",
+      "scope_limit": "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established.",
+      "review_required": true
+    },
+    {
+      "claim_id": "CLM-MPHC-IJDR-CLARIFICATION-INDEX-20261224",
+      "claim_text": "Prior issuer search index observed 24 December 2026 pre-bid clarification for PR(IT-CSA)/2026/200. Exact full reply document, changes, applicability, revised dates and lifecycle not obtained.",
+      "publisher": "High Court of Madhya Pradesh, Jabalpur",
+      "source_url": "https://www.mphc.gov.in/tenders",
+      "published_date": null,
+      "retrieved_at": "2026-12-27",
+      "evidence_grade": "V2",
+      "verification_status": "official_search_index_only_detail_unretrieved",
+      "confidence": "limited_official_index_only",
+      "scope_limit": "Issuer public list indexed observation only, direct current page not retrieved. No full clarification, complete amendment history, eProc ID or current submission status established. No automated access permission.",
+      "review_required": true
+    }
+  ],
+  "source_relationships": [
+    {
+      "source_id": "SRC-MPHC-IJDR-NIT-20261130-P3",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "MPHC-NIT-PR-IT-CSA-2026-200"
+      ],
+      "related_claim_ids": [
+        "CLM-MPHC-IJDR-NIT-20261130-P3"
+      ],
+      "link_basis": [
+        "exact_issuer_notice_or_clarification_reference",
+        "official_index_only"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P4",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "MPHC-NIT-REG-IT-SA-2026-1865"
+      ],
+      "related_claim_ids": [
+        "CLM-MPHC-VC-NIT-20261130-P4"
+      ],
+      "link_basis": [
+        "exact_issuer_notice_or_clarification_reference",
+        "official_index_only"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P11",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "MPHC-NIT-REG-IT-SA-2026-1865"
+      ],
+      "related_claim_ids": [
+        "CLM-MPHC-VC-NIT-20261130-P11"
+      ],
+      "link_basis": [
+        "exact_issuer_notice_or_clarification_reference",
+        "official_index_only"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P12",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "MPHC-NIT-REG-IT-SA-2026-1865"
+      ],
+      "related_claim_ids": [
+        "CLM-MPHC-VC-NIT-20261130-P12"
+      ],
+      "link_basis": [
+        "exact_issuer_notice_or_clarification_reference",
+        "official_index_only"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPHC-VC-CLARIFICATION-20261222-P1",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "MPHC-NIT-REG-IT-SA-2026-1865"
+      ],
+      "related_claim_ids": [
+        "CLM-MPHC-VC-CLARIFICATION-20261222-P1"
+      ],
+      "link_basis": [
+        "exact_issuer_notice_or_clarification_reference",
+        "official_index_only"
+      ],
+      "relationship_status": "linked"
+    },
+    {
+      "source_id": "SRC-MPHC-IJDR-CLARIFICATION-INDEX-20261224",
+      "related_entity_ids": [],
+      "related_system_observation_ids": [],
+      "related_tender_ids": [
+        "MPHC-NIT-PR-IT-CSA-2026-200"
+      ],
+      "related_claim_ids": [
+        "CLM-MPHC-IJDR-CLARIFICATION-INDEX-20261224"
+      ],
+      "link_basis": [
+        "exact_issuer_notice_reference",
+        "issuer_clarification_index_only"
+      ],
+      "relationship_status": "linked"
+    }
+  ],
+  "source_access_assessments": [
+    {
+      "assessment_id": "PROC-ACCESS-MPHC-IJDR-NIT-20261130-P3",
+      "source_id": "SRC-MPHC-IJDR-NIT-20261130-P3",
+      "reviewed_at": "2026-12-27",
+      "robots_status": "not_verified",
+      "public_search_interface_status": "Issuer public notice indexed; direct retrieval not independently verified.",
+      "automation_permission_status": "not_established",
+      "monitoring_decision": "manual_review_only",
+      "evidence_urls": [
+        "https://mphc.gov.in/storage/PDF/web_pdf/TN/Tender%20number%20PR%20IT%20CSA%202026%20no.%20200%20dated%2030-11-2026.pdf#page=3",
+        "https://www.mphc.gov.in/disclaimer"
+      ],
+      "limitations": [
+        "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established."
+      ],
+      "next_gate": "Independent current issuer and eProc status, complete amendments, source access terms and authorized transport review."
+    },
+    {
+      "assessment_id": "PROC-ACCESS-MPHC-VC-NIT-20261130-P4",
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P4",
+      "reviewed_at": "2026-12-27",
+      "robots_status": "not_verified",
+      "public_search_interface_status": "Issuer public notice indexed; direct retrieval not independently verified.",
+      "automation_permission_status": "not_established",
+      "monitoring_decision": "manual_review_only",
+      "evidence_urls": [
+        "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=4",
+        "https://www.mphc.gov.in/disclaimer"
+      ],
+      "limitations": [
+        "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established."
+      ],
+      "next_gate": "Independent current issuer and eProc status, complete amendments, source access terms and authorized transport review."
+    },
+    {
+      "assessment_id": "PROC-ACCESS-MPHC-VC-NIT-20261130-P11",
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P11",
+      "reviewed_at": "2026-12-27",
+      "robots_status": "not_verified",
+      "public_search_interface_status": "Issuer public notice indexed; direct retrieval not independently verified.",
+      "automation_permission_status": "not_established",
+      "monitoring_decision": "manual_review_only",
+      "evidence_urls": [
+        "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=11",
+        "https://www.mphc.gov.in/disclaimer"
+      ],
+      "limitations": [
+        "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established."
+      ],
+      "next_gate": "Independent current issuer and eProc status, complete amendments, source access terms and authorized transport review."
+    },
+    {
+      "assessment_id": "PROC-ACCESS-MPHC-VC-NIT-20261130-P12",
+      "source_id": "SRC-MPHC-VC-NIT-20261130-P12",
+      "reviewed_at": "2026-12-27",
+      "robots_status": "not_verified",
+      "public_search_interface_status": "Issuer public notice indexed; direct retrieval not independently verified.",
+      "automation_permission_status": "not_established",
+      "monitoring_decision": "manual_review_only",
+      "evidence_urls": [
+        "https://mphc.gov.in/storage/PDF/web_pdf/TN/TENDER_1865_30.11.26_77%20VC%20UNITS_2026.pdf#page=12",
+        "https://www.mphc.gov.in/disclaimer"
+      ],
+      "limitations": [
+        "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established."
+      ],
+      "next_gate": "Independent current issuer and eProc status, complete amendments, source access terms and authorized transport review."
+    },
+    {
+      "assessment_id": "PROC-ACCESS-MPHC-VC-CLARIFICATION-20261222-P1",
+      "source_id": "SRC-MPHC-VC-CLARIFICATION-20261222-P1",
+      "reviewed_at": "2026-12-27",
+      "robots_status": "not_verified",
+      "public_search_interface_status": "Issuer public notice indexed; direct retrieval not independently verified.",
+      "automation_permission_status": "not_established",
+      "monitoring_decision": "manual_review_only",
+      "evidence_urls": [
+        "https://mphc.gov.in/storage/PDF/web_pdf/TN/CLARIFICATION_2045_22.12.26_77%20VC%20UNITS.pdf#page=1",
+        "https://www.mphc.gov.in/disclaimer"
+      ],
+      "limitations": [
+        "Official issuer PDF indexed excerpt only. Direct PDF bytes not retrieved. This is original notice evidence, not verified current submission status, eligibility, eProc identity or complete amendment history. No automated source access permission established."
+      ],
+      "next_gate": "Independent current issuer and eProc status, complete amendments, source access terms and authorized transport review."
+    },
+    {
+      "assessment_id": "PROC-ACCESS-MPHC-IJDR-CLARIFICATION-INDEX-20261224",
+      "source_id": "SRC-MPHC-IJDR-CLARIFICATION-INDEX-20261224",
+      "reviewed_at": "2026-12-27",
+      "robots_status": "not_verified",
+      "public_search_interface_status": "Prior issuer indexed public list; direct current page not retrieved.",
+      "automation_permission_status": "not_established",
+      "monitoring_decision": "manual_review_only",
+      "evidence_urls": [
+        "https://www.mphc.gov.in/tenders",
+        "https://www.mphc.gov.in/disclaimer"
+      ],
+      "limitations": [
+        "Issuer public list indexed observation only, direct current page not retrieved. No full clarification, complete amendment history, eProc ID or current submission status established. No automated access permission."
+      ],
+      "next_gate": "Obtain exact issuer reply and current authoritative portal status; review lawful source access separately."
+    }
+  ]
+}

@@ -135,6 +135,23 @@ with sync_playwright() as p:
             scroll.press("ArrowRight"); page.wait_for_function("document.querySelector('#tender-decision-scroll').scrollLeft>0")
             scroll.evaluate("e=>e.scrollLeft=0")
         assert page.locator("#tender-table tr").count()==19
+        notice_panel=page.locator("#issuer-notice-review-panel")
+        assert notice_panel.is_visible() and not notice_panel.evaluate("e=>e.open")
+        notice_panel.locator("summary").click()
+        assert notice_panel.evaluate("e=>e.open")
+        assert notice_panel.locator("article").count()==2
+        assert "60,00,000 INR" in notice_panel.inner_text() and "3,50,000 INR" in notice_panel.inner_text()
+        assert "2027-01-05 17:00 IST" in notice_panel.inner_text() and "2027-01-07 17:00 IST" in notice_panel.inner_text()
+        assert notice_panel.get_by_role("link",name="सामान्य eProc पोर्टल — सीधी निविदा कड़ी नहीं").count()==2
+        assert notice_panel.get_by_role("link",name="सामान्य eProc पोर्टल — सीधी निविदा कड़ी नहीं").first.get_attribute("href")=="https://mptenders.gov.in/"
+        assert_layout(page,"issuer_notice_review")
+        notice_panel.locator("summary").click()
+        assert not notice_panel.evaluate("e=>e.open")
+        page.locator("#tender-status").select_option("active")
+        assert notice_panel.is_hidden()
+        page.locator("#tender-status").select_option("review")
+        assert notice_panel.is_visible()
+        assert page.locator("#tender-table tr").count()==19
         page.locator("#tender-search").fill("2026_DTE_486681_1")
         row=page.locator("#tender-table tr")
         assert row.count()==1 and "6,00,000 INR" in row.inner_text()
