@@ -88,6 +88,21 @@ def baseline_entity_v4(page):
     }""",MEASURE)
     print(json.dumps({"layout":"V4_ENTITIES_CLOSED_VISIBLE_BASELINE",**d}),flush=True)
     return d
+def baseline_evidence_v5(page):
+    # Exact V5 Evidence DOM, temporarily remove only the V6 CSS correction.
+    d=page.evaluate("""measure=>{
+      const get=eval('('+measure+')');
+      for(const sheet of document.styleSheets){let rules;try{rules=sheet.cssRules;}catch(_){continue;}
+        for(let i=0;i<rules.length;i++){const rule=rules[i];if(!rule.cssText.includes('--decision-evidence-layout-v6'))continue;
+          const exact=rule.cssText;sheet.deleteRule(i);
+          try{window.scrollTo({left:0,top:window.scrollY,behavior:'instant'});return get();}
+          finally{sheet.insertRule(exact,i);window.scrollTo({left:0,top:window.scrollY,behavior:'instant'});}
+        }
+      }
+      throw new Error('V6 CSS marker missing');
+    }""",MEASURE)
+    print(json.dumps({"layout":"V5_EVIDENCE_VISIBLE_BASELINE",**d}),flush=True)
+    return d
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get("GOVAI_CHROMIUM") or None)
     for width,height in [(1440,900),(390,844)]:
@@ -164,7 +179,16 @@ with sync_playwright() as p:
         for tab in ["entities","assistant","evidence","overview"]:
             page.locator('.nav button[data-tab="'+tab+'"]').click()
             if tab=="entities" and width==390:baseline_entity_v4(page)
+            if tab=="evidence" and width==390:baseline_evidence_v5(page)
             assert_layout(page,tab+"_navigation")
+            if tab=="evidence":
+                grade_lines=page.locator("#evidence-quality-grades .health-line")
+                assert grade_lines.count()>0
+                assert grade_lines.evaluate_all(r"""lines=>lines.every(row=>{
+                  const label=row.querySelector('span'),count=row.querySelector('strong');if(!label||!count||!label.textContent.trim()||!/^\d+$/.test(count.textContent.trim()))return false;
+                  const r=row.getBoundingClientRect(),l=label.getBoundingClientRect(),c=count.getBoundingClientRect();
+                  return l.width>0&&c.width>0&&l.left>=r.left-1&&c.right<=r.right+1&&l.right<=r.right+1;
+                })"""),"Evidence grade labels/counts must remain readable inside their rows"
             if tab=="entities":
                 assert page.locator("#p1-primary-evidence-profiles > article").count()==9
                 assert page.locator("#p1-primary-evidence-profiles [data-profile-dpr]").count()==39

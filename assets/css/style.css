@@ -132,3 +132,10 @@ body.record-detail-open{overflow:hidden}
   #view-entities .toolbar>*,#view-entities .table-tool-actions>*,#view-entities .table-size-label{min-width:0;max-width:100%}
   #view-entities .table-size-label{white-space:normal}
 }
+
+/* V6: long evidence-grade labels must wrap while preserving the visible counts. */
+@media(max-width:760px){
+  #view-evidence .health-line{--decision-evidence-layout-v6:1;min-width:0;max-width:100%;flex-wrap:wrap;gap:8px}
+  #view-evidence .health-line>span{flex:1 1 0;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  #view-evidence .health-line>strong{flex:0 0 auto;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+}
