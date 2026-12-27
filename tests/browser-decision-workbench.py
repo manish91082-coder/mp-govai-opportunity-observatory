@@ -130,9 +130,9 @@ with sync_playwright() as p:
         assert "0" in page.locator("#tender-availability").inner_text()
         assert page.locator("#tender-review-shortcut").is_visible()
         observation=page.locator("#tender-official-list-panel")
-        assert observation.is_visible() and "50" in observation.locator("summary").inner_text()
+        assert observation.is_visible() and "50" in observation.locator("#tender-official-list-summary").inner_text()
         assert not observation.evaluate("e=>e.open")
-        observation.locator("summary").click()
+        observation.locator("#tender-official-list-summary").click()
         assert observation.locator("article").count()==2
         assert page.locator("#tender-official-list-scope").input_value()=="it"
         page.locator("#tender-official-list-scope").select_option("ot")
@@ -146,7 +146,7 @@ with sync_playwright() as p:
         assert "समय-विस्तार" in observation.locator("article").inner_text()
         assert observation.get_by_role("link").first.get_attribute("href").startswith("https://eprocure.gov.in/epublish/")
         assert_layout(page,"official_observed_list")
-        observation.locator("summary").first.click()
+        observation.locator("#tender-official-list-summary").click()
         assert page.locator("#tender-status").input_value()=="active"
         assert page.locator("#issuer-notice-review-panel").is_hidden()
         assert page.locator("#tender-compact-list article").count()==0
