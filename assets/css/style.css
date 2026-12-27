@@ -93,3 +93,17 @@ body.record-detail-open{overflow:hidden}
 .decision-nav{text-align:left;cursor:pointer;font:inherit;color:var(--ink)}.decision-nav:focus-visible{outline:3px solid #285ea3;outline-offset:2px}
 #overview-tender-partition{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:760px){#overview-tender-partition .metric-value{font-size:23px}#overview-tender-partition .metric-label{font-size:11px}}
+
+
+/* V3: constrain mobile intrinsic grid/option sizes; preserve native table scrolling. */
+@media(max-width:760px){
+  #view-studio .studio-box{--decision-mobile-layout-v3:1;grid-template-columns:minmax(0,1fr);min-width:0}
+  #view-studio .studio-box>*{min-width:0;max-width:100%}
+  #view-studio .studio-box select{min-width:0;max-width:100%;width:100%}
+  #view-studio .studio-box .toolbar>*{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  #view-studio .studio-box .panel-sub,#view-studio .studio-box .transcript,#view-studio #dpr-profile-sources{overflow-wrap:anywhere;min-width:0;max-width:100%}
+  #view-opportunities .opportunity-grid{grid-template-columns:minmax(0,1fr);min-width:0}
+  #view-opportunities .opportunity-card{min-width:0;overflow-wrap:anywhere}
+  #view-tenders .table-wrap,#view-opportunities .table-wrap{min-width:0;max-width:100%;overflow-x:auto}
+}
+#tender-decision-scroll:focus-visible{outline:3px solid #285ea3;outline-offset:3px}

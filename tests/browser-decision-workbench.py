@@ -6,6 +6,39 @@ import os
 from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
+# Geometry only: no tender text, credentials, record contents or page dump.
+MEASURE = """() => {
+    const w=window.innerWidth,doc=document.documentElement;
+    const offenders=Array.from(document.querySelectorAll('body *')).filter(e=>e.getClientRects().length).map(e=>{
+        const r=e.getBoundingClientRect(), c=getComputedStyle(e);
+        let clipped=false;
+        for(let parent=e.parentElement;parent;parent=parent.parentElement){
+            const p=getComputedStyle(parent),b=parent.getBoundingClientRect();
+            if(['auto','scroll','hidden','clip'].includes(p.overflowX)&&b.left>=-1&&b.right<=w+1){clipped=true;break;}
+        }
+        return {tag:e.tagName,id:e.id,cls:typeof e.className==='string'?e.className:'',left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),scroll:e.scrollWidth,client:e.clientWidth,minWidth:c.minWidth,grid:c.gridTemplateColumns,overflowX:c.overflowX,clipped};
+    }).filter(e=>!e.clipped&&e.right>w+1).sort((a,b)=>b.right-a.right).slice(0,12);
+    return {viewport:w,document:doc.scrollWidth,body:document.body.scrollWidth,active:document.querySelector('.view.active')?.id,offenders};
+}"""
+def assert_layout(page, stage):
+    d=page.evaluate(MEASURE)
+    print(json.dumps({"layout":stage,**d}),flush=True)
+    assert d["document"]<=d["viewport"]+1,(stage,d)
+def baseline_geometry(page):
+    # Temporarily remove only the newly appended mobile CSS rule. The studio DOM
+    # and all earlier V2 CSS are unchanged; the extra table tabindex is non-geometric.
+    baseline=page.evaluate("""measure => {
+      const get=eval('('+measure+')');
+      for(const sheet of document.styleSheets){let rules;try{rules=sheet.cssRules;}catch(_){continue;}
+        for(let i=0;i<rules.length;i++){const rule=rules[i];if(!rule.cssText.includes('--decision-mobile-layout-v3'))continue;
+          const exact=rule.cssText;sheet.deleteRule(i);
+          try {window.scrollTo({left:0,top:window.scrollY,behavior:'instant'});return get();} finally {sheet.insertRule(exact,i);window.scrollTo({left:0,top:window.scrollY,behavior:'instant'});}
+        }
+      }
+      throw new Error('V3 CSS marker missing');
+    }""",MEASURE)
+    print(json.dumps({"layout":"V2_CSS_BASELINE_STUDIO",**baseline}),flush=True)
+    return baseline
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get("GOVAI_CHROMIUM") or None)
     for width,height in [(1440,900),(390,844)]:
@@ -26,7 +59,16 @@ with sync_playwright() as p:
         page.goto("http://review.invalid/")
         page.wait_for_function("window.GOVAI?.completedAt && document.querySelector('#overview-tender-partition').children.length===3")
         assert page.evaluate("window.GOVAI.loadedCount===window.GOVAI.totalCount") 
+        assert_layout(page,"overview")
         page.locator('[data-tender-group="review"]').click()
+        assert_layout(page,"tender_review")
+        if width==390:
+            scroll=page.locator("#tender-decision-scroll")
+            assert scroll.get_attribute("tabindex")=="0" and scroll.get_attribute("role")=="region"
+            assert scroll.evaluate("e=>e.scrollWidth>e.clientWidth")
+            scroll.focus(); assert scroll.evaluate("e=>document.activeElement===e")
+            scroll.press("ArrowRight"); page.wait_for_function("document.querySelector('#tender-decision-scroll').scrollLeft>0")
+            scroll.evaluate("e=>e.scrollLeft=0")
         assert page.locator("#tender-table tr").count()==19
         page.locator("#tender-search").fill("2026_DTE_486681_1")
         row=page.locator("#tender-table tr")
@@ -50,6 +92,7 @@ with sync_playwright() as p:
         page.keyboard.press("Escape")
         assert page.locator("#record-detail-modal").is_hidden()
         page.locator('nav [data-tab="opportunities"]').click() if page.locator('nav [data-tab="opportunities"]').count()==1 else page.locator('button[data-tab="opportunities"]').first.click()
+        assert_layout(page,"opportunities")
         assert page.locator("#opportunity-list article").count()==18
         assert page.locator("#opportunity-profiles article").count()==43
         assert page.locator("#opportunity-profiles [data-profile-dpr]").count()==39
@@ -64,6 +107,9 @@ with sync_playwright() as p:
         assert page.locator("#dpr-hypothesis").input_value().startswith("HYP-INDORE-")
         assert page.locator("#dpr-output-panel").is_hidden()
         assert not external and not errors,(external,errors)
+        if width==390:
+            baseline_geometry(page)
+        assert_layout(page,"studio")
         assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+1"),width
         print(json.dumps({"viewport":width,"datasets":page.evaluate("window.GOVAI.loadedCount"),"requests":len(requests),"external":len(external),"page_errors":len(errors),"result":"PASS"}))
         ctx.close()
