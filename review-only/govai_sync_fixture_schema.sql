@@ -1,0 +1,12 @@
+-- CI-only disposable schema; never apply to hosted database.
+CREATE SCHEMA govai;
+CREATE TABLE govai.institutions(entity_id text PRIMARY KEY,name text NOT NULL,name_hi text,entity_type text NOT NULL,legal_status text,verification_status text NOT NULL,source_updated_at date,record jsonb NOT NULL,created_at timestamptz NOT NULL DEFAULT now(),updated_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE govai.entity_aliases(alias_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,entity_id text NOT NULL REFERENCES govai.institutions(entity_id),alias text NOT NULL,language_code text,source_id text,UNIQUE(entity_id,alias,language_code));
+CREATE TABLE govai.entity_relationships(relationship_id text PRIMARY KEY,from_entity_id text NOT NULL REFERENCES govai.institutions(entity_id),to_entity_id text NOT NULL REFERENCES govai.institutions(entity_id),relationship_type text NOT NULL,verification_status text NOT NULL,evidence_ids jsonb NOT NULL,record jsonb NOT NULL,CHECK(from_entity_id<>to_entity_id));
+CREATE TABLE govai.sources(source_id text PRIMARY KEY,title text NOT NULL,url text NOT NULL,publisher text,source_type text,access_mode text,enabled boolean NOT NULL,last_checked_at timestamptz,last_verified_at date,record jsonb NOT NULL);
+CREATE TABLE govai.evidence_claims(claim_id text PRIMARY KEY,claim_text text NOT NULL,evidence_grade text,verification_status text NOT NULL,source_ids jsonb NOT NULL,retrieved_at timestamptz,record jsonb NOT NULL);
+CREATE TABLE govai.systems(system_id text PRIMARY KEY,name text NOT NULL,owner_entity_id text REFERENCES govai.institutions(entity_id),system_type text,deployment_status text,verification_status text,record jsonb NOT NULL);
+CREATE TABLE govai.process_observations(process_id text PRIMARY KEY,entity_id text REFERENCES govai.institutions(entity_id),process_name text NOT NULL,process_scope text,lifecycle_status text,evidence_ids jsonb NOT NULL,record jsonb NOT NULL);
+CREATE TABLE govai.tenders(tender_id text PRIMARY KEY,issuer_entity_id text REFERENCES govai.institutions(entity_id),reference_no text,title text NOT NULL,lifecycle_status text,published_at date,deadline_at timestamptz,last_verified_at date,official_url text,record jsonb NOT NULL);
+CREATE TABLE govai.opportunity_hypotheses(opportunity_id text PRIMARY KEY,entity_id text REFERENCES govai.institutions(entity_id),title text NOT NULL,status text,solution_options jsonb NOT NULL,evidence_ids jsonb NOT NULL,record jsonb NOT NULL);
+CREATE TABLE govai.fixture_forbidden(secret text);

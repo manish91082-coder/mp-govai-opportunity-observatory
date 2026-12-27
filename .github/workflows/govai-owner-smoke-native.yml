@@ -1,0 +1,89 @@
+name: GovAI owner smoke native synthetic admission review
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - api/govai-owner-smoke.js
+      - lib/govai-owner-smoke-admission.js
+      - migrations/review_only/003_govai_smoke_admission.sql
+      - tests/govai-owner-smoke-native.sh
+      - tests/govai-owner-smoke.test.cjs
+      - .github/workflows/govai-owner-smoke-native.yml
+permissions:
+  contents: read
+concurrency:
+  group: govai-owner-smoke-review-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  native-synthetic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Read source only
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Node 24
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24
+      - name: Install exact PostgreSQL.js driver without scripts
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --ignore-scripts --no-audit --no-fund --no-save --package-lock=false postgres@3.4.7
+          node -e 'if(require("./node_modules/postgres/package.json").version!=="3.4.7") process.exit(1)'
+      - name: Offline mocks and public snapshot safety unchanged
+        run: node --test tests/assistant-safety.test.cjs tests/govai-owner-smoke.test.cjs
+      - name: PostgreSQL 17.12 local native SQL acceptance
+        shell: bash
+        env:
+          PG_IMAGE: postgres:17.12-trixie@sha256:6114b760ee2297b648beb51c25a7beb32c5096e4a7c20d9f74191a58f6206934
+        run: |
+          set -euo pipefail
+          docker pull --platform linux/amd64 "$PG_IMAGE"
+          docker image inspect --format '{{json .RepoDigests}}' "$PG_IMAGE"
+          docker run --platform linux/amd64 --rm --network none --user postgres -v "$GITHUB_WORKSPACE:/review:ro" "$PG_IMAGE" bash /review/tests/govai-owner-smoke-native.sh
+      - name: Real TLS verified PostgreSQL.js commit and scoped privileges, synthetic only
+        shell: bash
+        env:
+          PG_IMAGE: postgres:17.12-trixie@sha256:6114b760ee2297b648beb51c25a7beb32c5096e4a7c20d9f74191a58f6206934
+        run: |
+          set -euo pipefail
+          unset NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS GOVAI_SMOKE_DSN GOVAI_GEMINI_SMOKE_KEY DATABASE_URL AI_API_KEY
+          t="$(mktemp -d)"
+          container="govai-synthetic-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          trap 'docker rm -f "$container" >/dev/null 2>&1 || true; rm -rf -- "$t"' EXIT
+          # Ephemeral synthetic CA and server keys, never uploaded, never used outside localhost.
+          openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 1 -subj '/CN=GovAI local synthetic CA' -keyout "$t/ca.key" -out "$t/ca.crt" -addext 'basicConstraints=critical,CA:TRUE' -addext 'keyUsage=critical,keyCertSign,cRLSign' >/dev/null 2>&1
+          openssl req -new -newkey rsa:2048 -nodes -subj '/CN=localhost' -keyout "$t/server.key" -out "$t/server.csr" >/dev/null 2>&1
+          printf 'subjectAltName=DNS:localhost\nbasicConstraints=critical,CA:FALSE\nextendedKeyUsage=serverAuth\nkeyUsage=critical,digitalSignature,keyEncipherment\n' > "$t/leaf.ext"
+          openssl x509 -req -in "$t/server.csr" -CA "$t/ca.crt" -CAkey "$t/ca.key" -CAcreateserial -days 1 -sha256 -extfile "$t/leaf.ext" -out "$t/server.crt" >/dev/null 2>&1
+          docker run --platform linux/amd64 -d --name "$container" -e POSTGRES_HOST_AUTH_METHOD=trust -p 127.0.0.1:5432:5432 "$PG_IMAGE" >/dev/null
+          for i in $(seq 1 30); do docker exec "$container" pg_isready -U postgres >/dev/null 2>&1 && break; sleep 1; done
+          docker exec "$container" pg_isready -U postgres >/dev/null
+          test "$(docker exec "$container" psql -XAt -U postgres -d postgres -c 'SHOW server_version_num')" = 170012
+          docker cp "$t/server.key" "$container:/tmp/govai-server.key"
+          docker cp "$t/server.crt" "$container:/tmp/govai-server.crt"
+          docker exec -u 0 "$container" sh -c 'mv /tmp/govai-server.key "$PGDATA/server.key"; mv /tmp/govai-server.crt "$PGDATA/server.crt"; chown postgres:postgres "$PGDATA/server.key" "$PGDATA/server.crt"; chmod 600 "$PGDATA/server.key"; chmod 644 "$PGDATA/server.crt"'
+          docker exec "$container" psql -X -v ON_ERROR_STOP=1 -U postgres -d postgres -c "ALTER SYSTEM SET ssl='on'" >/dev/null
+          docker restart "$container" >/dev/null
+          for i in $(seq 1 30); do docker exec "$container" pg_isready -U postgres >/dev/null 2>&1 && break; sleep 1; done
+          docker exec "$container" pg_isready -U postgres >/dev/null
+          test "$(docker exec "$container" psql -XAt -U postgres -d postgres -c 'SHOW ssl')" = on
+          docker exec "$container" psql -X -v ON_ERROR_STOP=1 -U postgres -d postgres -c 'CREATE DATABASE mp_govai_smoke' >/dev/null
+          docker exec -i "$container" psql -X -v ON_ERROR_STOP=1 -U postgres -d mp_govai_smoke -c "SET govai.smoke_schema_only='AUTHORIZED_ISOLATED_SYNTHETIC'" -f - < migrations/review_only/003_govai_smoke_admission.sql >/dev/null
+          docker exec -i "$container" psql -X -v ON_ERROR_STOP=1 -U postgres -d mp_govai_smoke <<'SQL' >/dev/null
+          CREATE ROLE govai_smoke_login LOGIN INHERIT NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS;
+          GRANT govai_smoke_exec TO govai_smoke_login;
+          SET ROLE govai_smoke_owner;
+          INSERT INTO govai_smoke.one_shot(claim,deployment_id,git_sha,actor_sha256,approved_at,approved_until)
+          VALUES ('GOVAI_SYNTHETIC_TEST_V1','dpl_SYNTHETIC',repeat('a',40),encode(sha256(convert_to('SYNTHETIC_USER','UTF8')),'hex'),clock_timestamp(),clock_timestamp()+interval '5 minutes');
+          RESET ROLE;
+          SQL
+          # Fixed loopback only. The untrusted CA test must fail before reservation.
+          env -u NODE_EXTRA_CA_CERTS GOVAI_LOCAL_TLS_NEGATIVE_ONLY=1 node --dns-result-order=ipv4first --test tests/govai-owner-smoke.test.cjs
+          test "$(docker exec "$container" psql -XAt -U postgres -d mp_govai_smoke -c 'SELECT state FROM govai_smoke.one_shot')" = ARMED
+          NODE_EXTRA_CA_CERTS="$t/ca.crt" GOVAI_LOCAL_DRIVER_TEST=1 node --dns-result-order=ipv4first --test tests/govai-owner-smoke.test.cjs
+          test "$(docker exec "$container" psql -XAt -U postgres -d mp_govai_smoke -c 'SELECT state||chr(58)||result_code FROM govai_smoke.one_shot')" = TERMINAL:SYNTHETIC_PROVIDER_SMOKE_ONLY

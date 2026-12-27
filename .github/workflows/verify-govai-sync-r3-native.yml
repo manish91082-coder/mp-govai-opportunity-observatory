@@ -1,0 +1,48 @@
+name: Verify GovAI R3 isolated native sync
+on:
+  pull_request:
+    paths:
+      - "scripts/sync_public_json_*v2.js"
+      - "scripts/test_sync_public_json_*v2.js"
+      - "review-only/govai_sync_*sql"
+      - ".github/workflows/verify-govai-sync-r3-native.yml"
+  push:
+    branches: ['review/govai-sync-r3*']
+    paths:
+      - 'scripts/sync_public_json_*v2.js'
+      - 'scripts/test_sync_public_json_*v2.js'
+      - 'review-only/govai_sync_*sql'
+      - '.github/workflows/verify-govai-sync-r3-native.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  disposable-native:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17.12@sha256:1b1eb5b6a5814539681da4115da7c68dba070af277f94e0a771b05d3b2ff4b3a
+        env:
+          POSTGRES_DB: mp_govai
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: govai_fixture_only
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U postgres -d mp_govai"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24
+      - run: npm install --ignore-scripts --no-audit --no-fund --no-save --package-lock=false postgres@3.4.7
+      - run: node scripts/test_sync_public_json_additive_v2.js
+      - name: Disposable loopback PG17.12 only
+        env:
+          GOVAI_DISPOSABLE_LOCAL_CI: "1"
+        run: node scripts/test_sync_public_json_native_v2.js
