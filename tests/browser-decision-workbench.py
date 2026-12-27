@@ -120,14 +120,59 @@ with sync_playwright() as p:
             if not f.is_relative_to(ROOT) or not f.is_file():r.abort();return
             r.fulfill(status=200,content_type=mimetypes.guess_type(str(f))[0] or "application/octet-stream",body=f.read_bytes())
         page.route("**/*",route)
-        page.goto("http://review.invalid/")
+        page.goto("https://review.invalid/")
         page.wait_for_function("window.GOVAI?.completedAt && document.querySelector('#overview-tender-partition').children.length===3")
         assert page.evaluate("window.GOVAI.loadedCount===window.GOVAI.totalCount") 
         if width==390:baseline_orphans(page)
         assert_layout(page,"overview")
-        page.locator('[data-tender-group="review"]').click()
-        assert_layout(page,"tender_review")
+        page.locator('nav [data-tab="tenders"]').click() if page.locator('nav [data-tab="tenders"]').count()==1 else page.locator('button[data-tab="tenders"]').first.click()
+        assert page.locator("#tender-status").input_value()=="active"
+        assert "0" in page.locator("#tender-availability").inner_text()
+        assert page.locator("#tender-review-shortcut").is_visible()
+        observation=page.locator("#tender-official-list-panel")
+        assert observation.is_visible() and "50" in observation.locator("summary").inner_text()
+        assert not observation.evaluate("e=>e.open")
+        observation.locator("summary").click()
+        assert observation.locator("article").count()==2
+        assert page.locator("#tender-official-list-scope").input_value()=="it"
+        page.locator("#tender-official-list-scope").select_option("ot")
+        assert observation.locator("article").count()==1
+        page.locator("#tender-official-list-scope").select_option("all")
+        assert observation.locator("article").count()==50
+        page.locator("#tender-official-list-query").fill("2026_MPPGC_859914_1")
+        assert observation.locator("article").count()==1
+        assert "0 INR" in observation.locator("article").inner_text()
+        observation.locator("article summary").click()
+        assert "समय-विस्तार" in observation.locator("article").inner_text()
+        assert observation.get_by_role("link").first.get_attribute("href").startswith("https://eprocure.gov.in/epublish/")
+        assert_layout(page,"official_observed_list")
+        observation.locator("summary").first.click()
+        assert page.locator("#tender-status").input_value()=="active"
+        assert page.locator("#issuer-notice-review-panel").is_hidden()
+        assert page.locator("#tender-compact-list article").count()==0
+        assert "/api/tenders" not in requests
+        page.locator('#tender-counts [data-tender-local-group="review"]').click()
+        assert page.locator('#tender-counts [data-tender-local-group="review"]').get_attribute("aria-pressed")=="true"
+        assert page.locator("#tender-table tr").count()==13
+        assert page.locator("#tender-compact-list article").count()==13
+        assert page.locator("#tender-review-scope").input_value()=="technology"
+        assert page.locator("#issuer-notice-review-panel").evaluate("e=>e.open")
+        assert page.locator("#issuer-notice-review-panel").evaluate("e=>e.compareDocumentPosition(document.querySelector('#tender-full-table')) & 4")
+        assert "General Purpose Hand Gloves" not in page.locator("#tender-table").inner_text()
+        page.locator("#tender-review-scope").select_option("scope")
+        assert page.locator("#tender-table tr").count()==6
+        assert "General Purpose Hand Gloves" in page.locator("#tender-table").inner_text()
+        page.locator("#tender-review-scope").select_option("all")
+        assert page.locator("#tender-table tr").count()==19
         if width==390:
+            assert page.locator("#tender-compact-list").is_visible()
+            assert not page.locator("#tender-full-table").evaluate("e=>e.open")
+            first=page.locator("#tender-compact-list article").first
+            first.locator("summary").click()
+            assert first.locator("details").evaluate("e=>e.open")
+            assert "पात्रता" in first.inner_text()
+            assert_layout(page,"tender_mobile_compact")
+            page.locator("#tender-full-table>summary").click()
             scroll=page.locator("#tender-decision-scroll")
             assert scroll.get_attribute("tabindex")=="0" and scroll.get_attribute("role")=="region"
             assert scroll.evaluate("e=>e.scrollWidth>e.clientWidth")
@@ -136,9 +181,7 @@ with sync_playwright() as p:
             scroll.evaluate("e=>e.scrollLeft=0")
         assert page.locator("#tender-table tr").count()==19
         notice_panel=page.locator("#issuer-notice-review-panel")
-        assert notice_panel.is_visible() and not notice_panel.evaluate("e=>e.open")
-        notice_panel.locator("summary").click()
-        assert notice_panel.evaluate("e=>e.open")
+        assert notice_panel.is_visible() and notice_panel.evaluate("e=>e.open")
         assert notice_panel.locator("article").count()==2
         assert "60,00,000 INR" in notice_panel.inner_text() and "3,50,000 INR" in notice_panel.inner_text()
         assert "2027-01-05 17:00 IST" in notice_panel.inner_text() and "2027-01-07 17:00 IST" in notice_panel.inner_text()
@@ -151,7 +194,11 @@ with sync_playwright() as p:
         assert notice_panel.is_hidden()
         page.locator("#tender-status").select_option("review")
         assert notice_panel.is_visible()
-        assert page.locator("#tender-table tr").count()==19
+        assert notice_panel.evaluate("e=>e.open")
+        assert page.locator("#tender-table tr").count()==13
+        page.locator("#tender-reset").click()
+        assert page.locator("#tender-status").input_value()=="review"
+        assert page.locator("#tender-table tr").count()==13
         page.locator("#tender-search").fill("2026_DTE_486681_1")
         row=page.locator("#tender-table tr")
         assert row.count()==1 and "6,00,000 INR" in row.inner_text()
@@ -168,6 +215,13 @@ with sync_playwright() as p:
         page.locator("#global-search").fill("2026_DTE_486681_1")
         page.locator("#global-search").press("Enter")
         assert page.locator("#tender-district").input_value()=="all"
+        assert "2026_DTE_486681_1" in row.inner_text()
+        page.locator("#global-search").fill("2026_DMLI_8412048")
+        page.locator("#global-search").press("Enter")
+        assert page.locator("#tender-review-scope").input_value()=="all"
+        assert "2026_DMLI_8412048" in row.inner_text()
+        page.locator("#global-search").fill("2026_DTE_486681_1")
+        page.locator("#global-search").press("Enter")
         assert "2026_DTE_486681_1" in row.inner_text()
         row.locator('[data-detail-type="tender"]').click()
         assert page.locator("#record-detail-modal").is_visible()

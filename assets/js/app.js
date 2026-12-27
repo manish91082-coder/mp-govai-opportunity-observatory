@@ -1,7 +1,7 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const API_BASE = "";
-  const state = { p1Category: "all", p1Sort: "name_asc", igodCategory: "all", igodSort: "name_asc", igodQueuePriority: "all", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", currentDprFingerprint: "", entityType: "all", tenderStatus: "active", tenderIssuer: "all", tenderCategory: "all", tenderType: "all", tenderDistrict: "all", tenderSource: "all", opportunityType: "all", opportunityDistrict: "all", opportunitySource: "all", opportunityEntity: "all", opportunityStatus: "all" };
+  const state = { p1Category: "all", p1Sort: "name_asc", igodCategory: "all", igodSort: "name_asc", igodQueuePriority: "all", tenderOffset: 0, tenderLimit: 25, tenderTotal: 0, tab: "overview", lang: "hi", query: "", globalResults: [], evidenceQuery: "", tenderQuery: "", opportunityQuery: "", dprFormat: "concept_note", currentDprMarkdown: "", currentDprFingerprint: "", entityType: "all", tenderStatus: "active", tenderReviewScope: "technology", tenderIssuer: "all", tenderCategory: "all", tenderType: "all", tenderDistrict: "all", tenderSource: "all", opportunityType: "all", opportunityDistrict: "all", opportunitySource: "all", opportunityEntity: "all", opportunityStatus: "all" };
   const hi = {
     overview: "कार्यकारी अवलोकन", assistant: "AI Research Assistant", entities: "सरकारी संस्थाएँ", tenders: "टेंडर इंटेलिजेंस",
     opportunities: "ऑटोमेशन अवसर", evidence: "साक्ष्य केंद्र", studio: "कॉन्सेप्ट नोट / Mini-DPR",
@@ -466,9 +466,30 @@
     initEnhancedTables();
   }
 
+  let observedRowsHTML=null;
+  function renderOfficialListObservation(){
+    const ui=window.GovAIOfficialListObservation, panel=$("#tender-official-list-panel");
+    if(!ui||!panel)return;
+    const hi=state.lang==="hi", L=(h,e)=>hi?h:e;
+    const scope=$("#tender-official-list-scope"),q=$("#tender-official-list-query");
+    const receipt=data().tender_official_list_observation, result=ui.render(receipt,Date.now(),state.lang,scope.value,q.value);
+    panel.hidden=false;
+    $("#tender-official-list-summary").textContent=result.summary;
+    scope.hidden=q.hidden=!result.available;
+    if(!result.available){$("#tender-official-list-note").textContent=L("दिनांकित सूची-साक्ष्य लोड या सत्यापित नहीं हुआ। नई खोज अथवा शून्य टेंडर का दावा नहीं।","Dated list evidence failed to load or validate. No new discovery or zero-tender claim.");$("#tender-official-list-metadata").textContent="";$("#tender-official-list-rows").replaceChildren();observedRowsHTML=null;return;}
+    const labels={it:L("शीर्षक-आधारित IT उम्मीदवार","Title-based IT candidates"),ot:L("औद्योगिक OT दायरा समीक्षा","Industrial OT scope review"),all:L("देखी गई सभी खरीद श्रेणियाँ","All observed procurement categories")};
+    [...scope.options].forEach(x=>x.textContent=labels[x.value]+" ("+(x.value==="all"?result.total:result.counts[x.value])+")");
+    scope.setAttribute("aria-label",L("देखी हुई सूची की श्रेणी","Observed list category"));
+    q.placeholder=L("देखी हुई सूची में शीर्षक, नंबर, संस्था खोजें","Search observed title, reference, issuer");q.setAttribute("aria-label",q.placeholder);
+    $("#tender-official-list-note").textContent=L("28 दिसंबर 2026 IST की MPPGCL / NIC CPPP ePublishing सूची के 3 पृष्ठ (20+20+10) का मैन्युअल अवलोकन। यह MP की पूरी सूची नहीं; वर्तमान बोली, संशोधन, रद्दीकरण, आवंटन और पात्रता सत्यापित नहीं। कैननिकल 20 अथवा डेटाबेस सूची में न जोड़ें।","Manual observation of 3 MPPGCL / NIC CPPP ePublishing list pages (20+20+10), 28 Dec 2026 IST. Not all MP. Current submission, amendments, cancellations, awards and eligibility not verified. Do not add to canonical 20 or database list.");
+    $("#tender-official-list-metadata").textContent=L("दिख रहे: ","Showing: ")+result.shown+" / "+result.total+" · "+L("हाल का सूची अवलोकन (≤12 घंटे, दर्ज समय-सीमा बाकी): ","Recent list observations (≤12 hours, listed deadline ahead): ")+result.counts.fresh+" · "+L("दर्ज समय-सीमा बीती: ","Listed deadline elapsed: ")+result.counts.elapsed+" · "+L("पुराने अवलोकन: ","Stale observations: ")+result.counts.stale+" · "+L("समय समीक्षा: ","Time hold: ")+result.counts.hold+" · "+L("EMD 0 दर्ज: 3; अज्ञात: 47। पूर्ण पात्रता सत्यापित: 0।","Recorded EMD 0: 3; unknown: 47. Fully verified eligibility: 0.");
+    if(observedRowsHTML!==result.html){$("#tender-official-list-rows").innerHTML=result.html;observedRowsHTML=result.html;}
+  }
+
   function renderTenders() {
     const allTenders = arr("tenders");
     const now=Date.now(), projections=projectCurrentTenders(allTenders,now);
+    const hi=state.lang==="hi", L=(a,b)=>hi?a:b;
     const counts={active:0,archive:0,review:0}; projections.forEach(p=>counts[p.group]++);
     const viewCopy=state.lang==="hi"?["आज सत्यापित सक्रिय","इतिहास / अंतिम स्थितियाँ","अज्ञात / समीक्षा"]:["Verified active today","History / terminal evidence","Unknown / review"];
     if(!Object.hasOwn(counts,state.tenderStatus))state.tenderStatus="active";
@@ -483,7 +504,7 @@
 
     const entityRows = [...arr("departments"), ...arr("entities")];
     const entityById = new Map(entityRows.map(x => [x.entity_id, x]));
-    const ui=window.GovAITenderView, unknown=ui.unknown, hi=state.lang==="hi";
+    const ui=window.GovAITenderView, unknown=ui.unknown;
     const unk=hi?"अज्ञात / अप्राप्त":"Unknown / not obtained";
     const contextData={entities:arr("entities"),departments:arr("departments"),sources:arr("sources"),claims:arr("evidence_claims"),districts:arr("district_directory_candidates")};
     const contexts=new Map(allTenders.map(x=>[x,ui.context(x,contextData)]));
@@ -492,12 +513,45 @@
     selectFilter("#tender-type","tenderType",[[unknown,unk],...[...new Set(entityRows.map(x=>x.entity_type).filter(Boolean))].sort().map(v=>[v,v])],hi?"संस्था प्रकार (registry)":"Institution type (registry)");
     selectFilter("#tender-district","tenderDistrict",[[unknown,unk],...contextData.districts.map(x=>[x.district_candidate_id,label(x)])],hi?"जिला (स्रोत लिंक)":"District (linked evidence)");
     selectFilter("#tender-source","tenderSource",[[unknown,unk],...contextData.sources.filter(x=>allTenders.some(t=>t.source_id===x.source_id)).map(x=>[x.source_id,x.title])],hi?"दर्ज स्रोत":"Recorded source");
-    $("#tender-counts").innerHTML=[["active",viewCopy[0]],["archive",viewCopy[1]],["review",viewCopy[2]]].map(([k,l])=>'<article class="metric-card"><div class="metric-label">'+esc(l)+'</div><div class="metric-value">'+counts[k]+'</div><div class="metric-note">'+esc(hi?"ज्ञात snapshot पहचान":"Known snapshot identities")+'</div></article>').join("")+'<article class="metric-card"><div class="metric-label">'+esc(hi?"स्रोत पंजीकरण":"Source registry")+'</div><div class="metric-value">'+contextData.sources.length+'</div><div class="metric-note">'+contextData.sources.filter(x=>x.enabled===true&&x.terms_review_status==="approved").length+' '+esc(hi?"स्वीकृत सक्षम":"approved enabled")+'</div></article>';
     const taxonomy = arr("tender_taxonomy");
     const categoryById = new Map(taxonomy.map(x => [x.category_id, x]));
+    const lanes=new Map(allTenders.map(x=>[x,ui.reviewLane(x,categoryById)]));
+    const reviewRows=allTenders.filter(x=>projections.get(x.tender_id)?.group==="review");
+    const techCount=reviewRows.filter(x=>lanes.get(x)==="technology").length;
+    const scopeCount=reviewRows.length-techCount;
+    if(!["technology","scope","all"].includes(state.tenderReviewScope))state.tenderReviewScope="technology";
     const sourceRows = arr("sources").filter(x => x.source_type === "official_procurement_portal" || /tender|procurement/i.test(x.source_id || ""));
     const enabledSources = sourceRows.filter(x => x.enabled === true && x.terms_review_status === "approved").length;
-
+    const totalEnabled=contextData.sources.filter(x=>x.enabled===true&&x.terms_review_status==="approved").length;
+    const loaded=window.GOVAI.completedAt&&window.GOVAI.loadedCount===window.GOVAI.totalCount;
+    const sourceLoaded=loaded||window.GOVAI.datasetStatus?.sources?.status==="loaded";
+    $("#tender-title").textContent=L("मध्यप्रदेश तकनीकी टेंडर","MP Tender Intelligence");
+    $("#tender-eyebrow").textContent=L("टेंडर की जानकारी","PROCUREMENT INTELLIGENCE");
+    $("#tender-intro").textContent=L("IT, AI, ऑटोमेशन और तकनीकी खरीद के दर्ज रिकॉर्ड। खुली बोली की पुष्टि केवल वर्तमान आधिकारिक प्रमाण से।","Recorded IT, AI, automation and technology procurement. Current official evidence alone confirms an open bid.");
+    $("#tender-availability").textContent=(loaded?L("शोध डेटा लोड है। ","Research data loaded. "):L("शोध डेटा लोड अधूरा है। ","Research data load is incomplete. ")) + (!sourceLoaded?L("स्रोत सूची लोड नहीं हुई; नई खोज की स्थिति अज्ञात है।","Source registry did not load; current discovery availability is unknown."):enabledSources===0?L("आज की नई आधिकारिक टेंडर खोज अभी चालू नहीं है (सक्षम टेंडर स्रोत 0)।","Current official tender discovery is not running (0 approved enabled tender sources)."):L("कुछ स्रोत सक्षम हैं; इस पृष्ठ से आज की खोज पूर्ण होने की पुष्टि नहीं है।","Some sources are enabled; this page does not prove today's discovery is complete.")) + " " + L("शून्य सत्यापित सक्रिय का मतलब प्रदेश में शून्य टेंडर नहीं है।","Zero verified active does not mean zero tenders statewide.");
+    $("#tender-monitor-summary").textContent=L("टेंडर स्रोतों की स्थिति","Tender source monitoring");
+    $("#tender-counts").innerHTML=[["active",viewCopy[0]],["archive",viewCopy[1]],["review",viewCopy[2]]].map(([k,l])=>'<button type="button" class="metric-card tender-lifecycle-button" data-tender-local-group="'+k+'" aria-pressed="'+String(state.tenderStatus===k)+'"><div class="metric-label">'+esc(l)+'</div><div class="metric-value">'+counts[k]+'</div><div class="metric-note">'+esc(L("दर्ज सार्वजनिक रिकॉर्ड","Public snapshot records"))+'</div></button>').join("")+metric(L("स्रोत सूची (सभी विषय)","Source registry (all topics)"),sourceLoaded?contextData.sources.length:"—",sourceLoaded?totalEnabled+" "+L("स्वीकृत सक्षम","approved enabled"):L("लोड अप्राप्त","Load unavailable"));
+    const reviewSelect=$("#tender-review-scope");
+    $("#tender-review-lanes").hidden=state.tenderStatus!=="review";
+    $("#tender-review-scope-label").textContent=L("समीक्षा की श्रेणी","Review category");
+    reviewSelect.innerHTML=[["technology",L("तकनीकी श्रेणी दर्ज, स्थिति अपुष्ट","Recorded technology category, status unverified")+" ("+techCount+")"],["scope",L("गैर-तकनीकी / दायरा पुष्टि लंबित","Non-technology / scope review")+" ("+scopeCount+")"],["all",L("सभी समीक्षा रिकॉर्ड","All review records")+" ("+reviewRows.length+")"]].map(([v,l])=>'<option value="'+v+'">'+esc(l)+'</option>').join("");
+    reviewSelect.value=state.tenderReviewScope;
+    $("#tender-review-note").textContent=L("तकनीकी श्रेणी दर्ज होने का अर्थ पात्रता या खुली बोली का सत्यापन नहीं है।","A recorded technology category does not verify eligibility or open submission.");
+    $("#tender-native-note").textContent=L("यह डेटाबेस की अलग समीक्षा सूची है; सार्वजनिक रिकॉर्ड की गिनती में इसकी संख्या न जोड़ें।","Separate database review list; do not add its count to the public snapshot.");
+    $("#tender-full-table-label").textContent=L("सभी विवरण सहित तुलना तालिका","Full comparison table (all detail fields)");
+    $("#tender-bottom-note").textContent=L("अज्ञात का अर्थ शून्य नहीं। आधिकारिक स्थिति, संशोधन और पात्रता पुनः जाँचें; निविदा प्रकाशन खरीद या प्रस्ताव की अनुमति नहीं है।","Unknown is not zero. Recheck official status, corrigenda and eligibility; a notice is not procurement authority or an invitation for unsolicited proposals.");
+    $("#live-tender-search").placeholder=L("डेटाबेस शीर्षक, नंबर, संस्था खोजें","Search database title, reference, issuer");
+    $("#live-tender-search").setAttribute("aria-label",$("#live-tender-search").placeholder);
+    const localizeOptions=(id,map,aria)=>{const select=$(id);[...select.options].forEach(o=>{if(map[o.value])o.textContent=map[o.value]});select.setAttribute("aria-label",aria);};
+    localizeOptions("#live-tender-status",{all:L("सभी दर्ज स्थितियाँ","All recorded states"),unknown:L("अज्ञात","Unknown"),open:L("दर्ज खुली (सत्यापित नहीं)","Recorded open (not verified)"),closed:L("दर्ज बंद","Recorded closed"),cancelled:L("दर्ज रद्द","Recorded cancelled"),awarded:L("दर्ज आवंटन","Recorded awarded")},L("डेटाबेस में दर्ज स्थिति","Database recorded status"));
+    localizeOptions("#live-tender-sort",{recent:L("हाल की जाँच","Recently verified"),title_asc:L("शीर्षक A से Z","Title A to Z"),title_desc:L("शीर्षक Z से A","Title Z to A"),deadline_asc:L("दर्ज समय-सीमा पहले","Recorded deadline earliest"),deadline_desc:L("दर्ज समय-सीमा बाद में","Recorded deadline latest"),issuer_asc:L("जारी संस्था A से Z","Issuer A to Z"),status_asc:L("दर्ज स्थिति","Recorded status")},L("डेटाबेस रिकॉर्ड क्रम","Sort database records"));
+    $("#live-tender-refresh").textContent=L("डेटाबेस फिर पढ़ें","Refresh database records");
+    $("#tender-search").placeholder=L("शीर्षक, नंबर, संस्था या तकनीक खोजें","Search title, reference, issuer or technology");
+    $("#tender-search").setAttribute("aria-label",$("#tender-search").placeholder);
+    $("#tender-reset").textContent=L("फ़िल्टर हटाएँ (वर्तमान दृश्य रखें)","Clear filters (keep current view)");
+    const head=["टेंडर / संदर्भ","जारी संस्था","तकनीकी श्रेणी","दर्ज दिनांक / समय-सीमा","स्थिति","EMD / पात्रता","स्रोत / दस्तावेज़"];
+    const headEn=["Tender / reference","Issuing organisation","Technology category","Recorded dates / deadlines","Lifecycle","EMD / eligibility","Source / documents"];
+    $("#tender-decision-scroll").querySelectorAll("th").forEach((th,i)=>th.textContent=(hi?head:headEn)[i]);
     const sourceHealth = $("#tender-source-health");
     if (sourceHealth) {
       sourceHealth.innerHTML = sourceRows.length
@@ -514,16 +568,18 @@
       const rawName = x.issuer_name_as_published || x.issuing_entity_name || "Unresolved issuer";
       const key = x.issuing_entity_id || `raw:${rawName.toLowerCase()}`;
       const entity = x.issuing_entity_id ? entityById.get(x.issuing_entity_id) : null;
-      return [key, { key, label: entity ? (entity.name_hi || entity.name) : rawName }];
+      return [key, { key, label: entity ? label(entity) : rawName }];
     })).values()];
     const issuerRegistry=new Map(issuerOptions.map(x=>[x.key,x]));
     issuerRegistry.set(unknown,{key:unknown,label:hi?"असंबद्ध / अपुष्ट जारीकर्ता":"Unmapped / unresolved issuer"});
     entityById.forEach((entity,key)=>{if(!issuerRegistry.has(key))issuerRegistry.set(key,{key,label:label(entity)||key});});
-    const issuerCount=new Map();allTenders.forEach(x=>{const k=x.issuing_entity_id||`raw:${(x.issuer_name_as_published||x.issuing_entity_name||"Unresolved issuer").toLowerCase()}`;issuerCount.set(k,(issuerCount.get(k)||0)+1);});
-    issuerCount.set(unknown,allTenders.filter(x=>!contexts.get(x).issuer).length);
+    const currentGroupRows=allTenders.filter(x=>projections.get(x.tender_id)?.group===state.tenderStatus&&(state.tenderStatus!=="review"||state.tenderReviewScope==="all"||lanes.get(x)===state.tenderReviewScope));
+    const issuerCount=new Map();currentGroupRows.forEach(x=>{const k=x.issuing_entity_id||`raw:${(x.issuer_name_as_published||x.issuing_entity_name||"Unresolved issuer").toLowerCase()}`;issuerCount.set(k,(issuerCount.get(k)||0)+1);});
+    issuerCount.set(unknown,currentGroupRows.filter(x=>!contexts.get(x).issuer).length);
     issuerOptions.splice(0,issuerOptions.length,...[...issuerRegistry.values()].sort((a,b)=>a.label.localeCompare(b.label)));
     $("#tender-issuer").innerHTML = `<option value="all">${state.lang === "hi" ? "सभी विभाग / संगठन" : "All departments / organisations"}</option>` +
       issuerOptions.map(x => `<option value="${esc(x.key)}">${esc(x.label)} (${issuerCount.get(x.key)||0})</option>`).join("");
+    $("#tender-issuer").setAttribute("aria-label",L("जारी संस्था (चुने दृश्य की संख्या)","Issuer (counts in selected view)"));
     if (!issuerOptions.some(x => x.key === state.tenderIssuer)) state.tenderIssuer = "all";
     $("#tender-issuer").value = state.tenderIssuer;
 
@@ -531,6 +587,7 @@
       taxonomy.map(x => `<option value="${esc(x.category_id)}">${esc(state.lang === "hi" ? x.label_hi : x.label_en)}</option>`).join("");
     if (state.tenderCategory !== "all" && !categoryById.has(state.tenderCategory)) state.tenderCategory = "all";
     $("#tender-category").value = state.tenderCategory;
+    $("#tender-category").setAttribute("aria-label",L("तकनीकी श्रेणी","Technology category"));
 
     const q = state.tenderQuery.toLowerCase().trim();
     const exactIdQuery = q !== "" && allTenders.some(x => String(x.tender_id || "").toLowerCase() === q);
@@ -546,12 +603,21 @@
       const issuerKey = x.issuing_entity_id || `raw:${(x.issuer_name_as_published || x.issuing_entity_name || "Unresolved issuer").toLowerCase()}`;
       return (exactIdQuery ? String(x.tender_id || "").toLowerCase() === q : searchable.includes(q))
         && (projections.get(x.tender_id)?.group === state.tenderStatus)
+        && (state.tenderStatus!=="review"||state.tenderReviewScope==="all"||lanes.get(x)===state.tenderReviewScope)
         && (state.tenderIssuer === "all" || issuerKey === state.tenderIssuer || (state.tenderIssuer===unknown&&!ctx.issuer))
         && (state.tenderCategory === "all" || (x.category || []).includes(state.tenderCategory))
         && ui.matchesFilter(ctx.type,state.tenderType) && ui.matchesFilter(ctx.district?.district_candidate_id||unknown,state.tenderDistrict) && ui.matchesFilter(ctx.source?.source_id||unknown,state.tenderSource);
     });
 
-    $("#tender-filter-count").textContent=(hi?"दिख रहे रिकॉर्ड: ":"Showing records: ")+rows.length+" / "+allTenders.length+" · "+(hi?"जारी संस्था/जिला की अस्पष्टता अलग है":"Unresolved issuer/district remains distinct");
+    $("#tender-filter-count").textContent=(hi?"दिख रहे रिकॉर्ड: ":"Showing records: ")+rows.length+" / "+currentGroupRows.length+" · "+(hi?"जारी संस्था/जिला की अस्पष्टता अलग है":"Unresolved issuer/district remains distinct");
+    $("#tender-compact-list").innerHTML=rows.map(x=>{
+      const ctx=contexts.get(x),projection=projections.get(x.tender_id);
+      const field=(k,v)=>'<div class="decision-field"><span>'+esc(k)+'</span><strong>'+esc(v??unk)+'</strong></div>';
+      const dl=x.revised_deadline||x.original_deadline;
+      const emd=ctx.amount===null?unk:ctx.amount.toLocaleString("en-IN")+" "+(ctx.currency||L("(मुद्रा अपुष्ट)","(currency unverified)"));
+      const doc=ctx.sourceUrl?'<a href="'+esc(ctx.sourceUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(ctx.officialUrl?L("दर्ज आधिकारिक स्रोत","Recorded official source"):L("द्वितीयक / अपुष्ट स्रोत","Secondary / unverified source"))+'</a>':'';
+      return '<article class="tender-compact-card"><h4><button type="button" class="record-detail-trigger" data-detail-type="tender" data-detail-id="'+esc(x.tender_id)+'">'+esc(x.title)+'</button></h4><p class="muted">'+esc(x.reference_number||x.tender_id)+' · '+esc(label(ctx.issuer)||x.issuer_name_as_published||x.issuing_entity_name||unk)+'</p><p>'+esc(lifecycleReason(projection))+'</p><div class="tender-compact-fields">'+field(L("दर्ज समय-सीमा (वर्तमान नहीं)","Recorded deadline (not current proof)"),ui.displayClock(dl,state.lang))+field("EMD",emd)+'</div><details><summary>'+esc(L("दिनांक, पात्रता और स्रोत","Dates, eligibility and sources"))+'</summary>'+field(L("प्रकाशन","Released"),ui.displayClock(x.publish_date,state.lang))+field(L("मूल बोली जमा","Original submission"),ui.displayClock(x.original_deadline,state.lang))+field(L("संशोधित बोली जमा","Revised submission"),ui.displayClock(x.revised_deadline,state.lang))+field(L("अंतिम जाँच","Last check"),ui.displayClock(projection?.checked||x.status_checked_at||x.last_verified_at,state.lang))+field(L("पात्रता","Eligibility"),ctx.eligibility)+doc+'</details></article>';
+    }).join("");
     $("#tender-table").innerHTML = rows.length ? rows.map(x => {
       const categories = (x.category || []).map(id => {
         const category = categoryById.get(id);
@@ -573,8 +639,9 @@
     const overlayRenderer=window.GovAITenderIssuerNoticeReview;
     if(overlayRenderer&&typeof data==="function"){
       const panel=$("#issuer-notice-review-panel");
-      if(panel){const result=overlayRenderer.render(data().tender_issuer_notice_review_overlay,state.lang);panel.hidden=state.tenderStatus!=="review"||result.count===0;if(panel.hidden)panel.open=false;$("#issuer-notice-review-summary").textContent=result.summary;$("#issuer-notice-review-body").innerHTML=result.html;}
+      if(panel){const result=overlayRenderer.render(data().tender_issuer_notice_review_overlay,state.lang);const wasHidden=panel.hidden;panel.hidden=state.tenderStatus!=="review"||result.count===0;if(panel.hidden)panel.open=false;else if(wasHidden)panel.open=true;$("#issuer-notice-review-summary").textContent=result.summary;$("#issuer-notice-review-body").innerHTML=result.html;const shortcut=$("#tender-review-shortcut");shortcut.hidden=!result.count||state.tenderStatus==="review";shortcut.innerHTML=shortcut.hidden?"":esc(L("अलग मूल जारीकर्ता सूचनाएँ: ","Separate original issuer notices: "))+result.count+" · "+esc(L("वर्तमान खुली स्थिति अपुष्ट। ","Current open status unverified. "))+'<button type="button" class="btn" data-tender-local-group="review">'+esc(L("समीक्षा और मूल दस्तावेज़ देखें","See review and original documents"))+'</button>'; }
     }
+    if(window.GovAIOfficialListObservation)renderOfficialListObservation();
     initEnhancedTables();
   }
 
@@ -1047,7 +1114,7 @@
     const q=encodeURIComponent($("#live-tender-search")?.value||""),status=encodeURIComponent($("#live-tender-status")?.value||"all"),sort=encodeURIComponent($("#live-tender-sort")?.value||"recent");
     body.innerHTML='<tr><td colspan="7">Loading live records…</td></tr>';
     try {const r=await fetch(API_BASE+"/api/tenders?q="+q+"&status="+status+"&sort="+sort+"&limit="+state.tenderLimit+"&offset="+state.tenderOffset,{headers:{"Accept":"application/json"},cache:"no-store"});const d=await r.json();if(!r.ok||!d.ok)throw new Error(d.error||"Tender query failed");if(request!==liveRequestGeneration.tender||state.tenderStatus!=="review")return;liveDetailRecords.tender=window.GovAITenderView.indexExactLiveRecords(d.records,"tender");
-      body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{},issuer=x.issuer_name_hi||x.issuer_name||v.issuer_name_as_published||v.issuing_entity_name||"Unresolved issuer",cats=Array.isArray(v.category)?v.category.join(", "):"Classification pending",url=x.official_url||v.official_portal_url||"",source=url?"Source reference stored · open details for provenance":"Source reference not supplied";return '<tr><td><button type="button" class="record-detail-trigger" data-detail-type="tender" data-detail-id="'+esc(x.tender_id)+'" data-detail-live="true">'+esc(x.title)+'</button><div class="muted">'+esc(x.reference_no||"Reference not disclosed")+'</div><div class="muted">'+esc(x.tender_id)+'</div></td><td>'+esc(issuer)+'<div class="muted">'+esc(v.issuer_resolution_status||"issuer status not supplied")+'</div></td><td>'+esc(cats)+'</td><td>'+esc(v.revised_deadline||v.original_deadline||"Not published")+'</td><td>'+badge(x.lifecycle_status)+'</td><td>'+esc(v.verification_status||"Not recorded")+'<div class="muted">'+esc(x.last_verified_at||"Not verified")+'</div></td><td>'+source+'</td></tr>'}).join(""):'<tr><td colspan="7" class="empty">No matching database records.</td></tr>';
+      body.innerHTML=d.records.length?d.records.map(x=>{const v=x.record||{},issuer=x.issuer_name_hi||x.issuer_name||v.issuer_name_as_published||v.issuing_entity_name||"Unresolved issuer",cats=Array.isArray(v.category)?v.category.map(c=>{const cat=arr("tender_taxonomy").find(t=>t.category_id===c);return cat?(state.lang==="hi"?cat.label_hi:cat.label_en):c;}).join(", "):"Classification pending",url=x.official_url||v.official_portal_url||"",source=url?"Source reference stored · open details for provenance":"Source reference not supplied";return '<tr><td><button type="button" class="record-detail-trigger" data-detail-type="tender" data-detail-id="'+esc(x.tender_id)+'" data-detail-live="true">'+esc(x.title)+'</button><div class="muted">'+esc(x.reference_no||"Reference not disclosed")+'</div><div class="muted">'+esc(x.tender_id)+'</div></td><td>'+esc(issuer)+'<div class="muted">'+esc(v.issuer_resolution_status||"issuer status not supplied")+'</div></td><td>'+esc(cats)+'</td><td>'+esc(window.GovAITenderView.displayClock(v.revised_deadline||v.original_deadline,state.lang)||(state.lang==="hi"?"अज्ञात / अप्राप्त":"Unknown / not obtained"))+'</td><td>'+badge(x.lifecycle_status)+'</td><td>'+esc(v.verification_status||"Not recorded")+'<div class="muted">'+esc(x.last_verified_at||"Not verified")+'</div></td><td>'+source+'</td></tr>'}).join(""):'<tr><td colspan="7" class="empty">No matching database records.</td></tr>';
       initEnhancedTables();
       state.tenderTotal=d.total;const start=d.total?state.tenderOffset+1:0,end=state.tenderOffset+d.records.length;
       meta.textContent="Database candidates (NOT verified active) · "+d.total+" matching · showing "+start+"–"+end+" · "+d.as_of;
@@ -1697,6 +1764,7 @@
         return;
       }
       state.tenderStatus = group;
+      state.tenderReviewScope = "all";
       state.tenderQuery = matches[0].tender_id;
       state.tenderIssuer = "all";
       state.tenderCategory = "all";
@@ -1746,7 +1814,9 @@
     if(oppDraft){const id=oppDraft.dataset.opportunityDpr;if(collectDprRecords().filter(x=>x.id===id&&!x.profileDraft).length===1){resetDprDraft();setActiveTab("studio");$("#dpr-hypothesis").value=id;$("#dpr-hypothesis").focus();}return;}
     const profileDraft = event.target.closest("[data-profile-dpr]");
     if(profileDraft) { openProfileDpr(profileDraft.dataset.profileDpr); return; }
-    const tenderGroup=event.target.closest("[data-tender-group]");if(tenderGroup){const g=tenderGroup.dataset.tenderGroup;if(["active","archive","review"].includes(g)){state.tenderStatus=g;state.tenderQuery="";state.tenderIssuer=state.tenderCategory=state.tenderType=state.tenderDistrict=state.tenderSource="all";$("#tender-search").value="";setActiveTab("tenders");$("#tender-status").focus();}return;}
+    const localGroup=event.target.closest("[data-tender-local-group]");
+    if(localGroup){const g=localGroup.dataset.tenderLocalGroup;if(["active","archive","review"].includes(g)){state.tenderStatus=g;state.tenderReviewScope="technology";renderTenders();$("#tender-counts").querySelector('[data-tender-local-group="'+g+'"]')?.focus();}return;}
+    const tenderGroup=event.target.closest("[data-tender-group]");if(tenderGroup){const g=tenderGroup.dataset.tenderGroup;if(["active","archive","review"].includes(g)){state.tenderStatus=g;state.tenderReviewScope="technology";state.tenderQuery="";state.tenderIssuer=state.tenderCategory=state.tenderType=state.tenderDistrict=state.tenderSource="all";$("#tender-search").value="";setActiveTab("tenders");$("#tender-status").focus();}return;}
     const tab = event.target.closest("[data-tab]");
     if (tab) { if(tab.hasAttribute("data-tender-active")){state.tenderStatus="active";state.tenderQuery="";state.tenderIssuer="all";state.tenderCategory="all";state.tenderType=state.tenderDistrict=state.tenderSource="all";$("#tender-search").value="";} setActiveTab(tab.dataset.tab); }
     if (event.target.id === "language-toggle") { resetDprDraft(); state.lang = state.lang === "hi" ? "en" : "hi"; render(); }
@@ -1779,12 +1849,16 @@
   $("#source-type-search").addEventListener("input", renderSourceDirectory);
   $("#tender-search").addEventListener("input", e => { state.tenderQuery = e.target.value; renderTenders(); });
   $("#entity-type").addEventListener("change", e => { state.entityType = e.target.value; renderEntities(); });
-  $("#tender-status").addEventListener("change", e => { state.tenderStatus = e.target.value; renderTenders(); });
+  $("#tender-status").addEventListener("change", e => { state.tenderStatus = e.target.value; state.tenderReviewScope="technology"; renderTenders(); });
   $("#tender-issuer").addEventListener("change", e => { state.tenderIssuer = e.target.value; renderTenders(); });
   [["#tender-type","tenderType"],["#tender-district","tenderDistrict"],["#tender-source","tenderSource"]].forEach(([id,key])=>$(id).addEventListener("change",e=>{state[key]=e.target.value;renderTenders();}));
   [["#opportunity-type","opportunityType"],["#opportunity-district","opportunityDistrict"],["#opportunity-source","opportunitySource"]].forEach(([id,key])=>$(id).addEventListener("change",e=>{state[key]=e.target.value;renderOpportunities();}));
   $("#tender-category").addEventListener("change", e => { state.tenderCategory = e.target.value; renderTenders(); });
-  $("#tender-reset").addEventListener("click", () => { state.tenderQuery = ""; state.tenderStatus = "active"; state.tenderIssuer = "all"; state.tenderCategory = "all"; state.tenderType=state.tenderDistrict=state.tenderSource="all"; $("#tender-search").value = ""; $("#tender-status").value = "active"; renderTenders(); });
+  if(window.matchMedia("(max-width:760px)").matches)$("#tender-full-table").open=false;
+  $("#tender-official-list-scope").addEventListener("change",renderOfficialListObservation);
+  $("#tender-official-list-query").addEventListener("input",renderOfficialListObservation);
+  $("#tender-review-scope").addEventListener("change",e=>{state.tenderReviewScope=e.target.value;renderTenders();});
+  $("#tender-reset").addEventListener("click", () => { state.tenderQuery = ""; state.tenderIssuer = "all"; state.tenderCategory = "all"; state.tenderType=state.tenderDistrict=state.tenderSource="all"; $("#tender-search").value = ""; $("#tender-status").value = state.tenderStatus; renderTenders(); });
   $("#opportunity-search").addEventListener("input", e => { state.opportunityQuery = e.target.value; renderOpportunities(); });
   $("#opportunity-entity").addEventListener("change", e => { state.opportunityEntity = e.target.value; renderOpportunities(); });
   $("#opportunity-profile-filter").addEventListener("change",renderOpportunities);
@@ -1803,5 +1877,8 @@
   window.addEventListener("focus",recheckTenderClock);
   document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")recheckTenderClock();});
   setInterval(recheckTenderClock,60000);
+  const recheckObservedList=()=>{if(state.tab==="tenders"&&window.GOVAI?.completedAt)renderOfficialListObservation();};
+  window.addEventListener("focus",recheckObservedList);
+  setInterval(recheckObservedList,60000);
   // Database tender candidates load only when an explicit review drawer is opened.
 })();
