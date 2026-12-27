@@ -3,14 +3,13 @@
 const {randomBytes}=require("node:crypto");
 const {TABLES,queryFor,jsonbParam,gateDsn,hash}=require("./sync_public_json_insert_helpers_v2.js");
 const SHA=/^[0-9a-f]{40}$/,HASH=/^[0-9a-f]{64}$/,RUN=/^[1-9][0-9]{0,19}$/;
-const ENDPOINT=/^ep-[a-z0-9-]{1,80}$/;
 const MODE="ADDITIVE_ONLY_HELD_EXISTING", RECEIPT_STATE="PARTIAL_ADDITIVE_RECONCILIATION";
 function stable(x){if(Array.isArray(x))return "["+x.map(stable).join(",")+"]";if(x!==null&&typeof x==="object")return "{"+Object.keys(x).sort().map(k=>JSON.stringify(k)+":"+stable(x[k])).join(",")+"}";return JSON.stringify(x);}
 const sorted=a=>a.map(stable).sort();
 const equal=(a,b)=>stable(a)===stable(b);
 const err=c=>{throw Error(c);};
 function validateScope(plan,scope) {
- if(plan?.ok!==true||plan.mode!==MODE||scope.mode!==MODE||!SHA.test(scope.sourceSha)||!HASH.test(scope.manifestSha)||!HASH.test(scope.reviewSha)||!RUN.test(scope.runId)||scope.runAttempt!=="1"||!ENDPOINT.test(scope.endpointId??"")||!HASH.test(scope.endpointHostSha??""))err("SCOPE_DENIED");
+ if(plan?.ok!==true||plan.mode!==MODE||scope.mode!==MODE||!SHA.test(scope.sourceSha)||!HASH.test(scope.manifestSha)||!HASH.test(scope.reviewSha)||!RUN.test(scope.runId)||scope.runAttempt!=="1"||!HASH.test(scope.endpointIdSha??"")||!HASH.test(scope.endpointHostSha??""))err("SCOPE_DENIED");
  if(Object.keys(scope.baseline??{}).sort().join()!==Object.keys(TABLES).sort().join()||Object.keys(scope.allowedKeys??{}).sort().join()!==Object.keys(TABLES).sort().join())err("SCOPE_ROSTER_DENIED");
  const map={};let total=0;
  for(const [table,t] of Object.entries(TABLES)){
@@ -45,9 +44,9 @@ async function settings(tx,readOnly=false){
  await tx.unsafe("SET LOCAL timezone='UTC'");
 }
 async function admission(tx,scope){
- const r=await tx.unsafe("SELECT project_id,branch_id,mode,source_sha,manifest_sha,review_sha,run_id,endpoint_id,endpoint_host_sha,CAST(expires_at AS text) expires_at,expires_at>clock_timestamp() current,baseline,allowed_keys,held FROM govai.sync_admission_v2 WHERE source_sha=$1",[scope.sourceSha]);
+ const r=await tx.unsafe("SELECT project_id,branch_id,mode,source_sha,manifest_sha,review_sha,run_id,endpoint_id_sha,endpoint_host_sha,CAST(expires_at AS text) expires_at,expires_at>clock_timestamp() current,baseline,allowed_keys,held FROM govai.sync_admission_v2 WHERE source_sha=$1",[scope.sourceSha]);
  if(r.length!==1)err("ADMISSION_DENIED");const a=r[0];
- if(a.project_id!=="bold-cake-45013752"||a.branch_id!=="br-frosty-pine-brnh1o9a"||a.mode!==MODE||a.manifest_sha!==scope.manifestSha||a.review_sha!==scope.reviewSha||a.run_id!==scope.runId||a.endpoint_id!==scope.endpointId||a.endpoint_host_sha!==scope.endpointHostSha||!equal(a.baseline,scope.baseline)||!equal(a.allowed_keys,scope.allowedKeys)||!equal(a.held,scope.held))err("ADMISSION_DENIED");
+ if(a.project_id!=="bold-cake-45013752"||a.branch_id!=="br-frosty-pine-brnh1o9a"||a.mode!==MODE||a.manifest_sha!==scope.manifestSha||a.review_sha!==scope.reviewSha||a.run_id!==scope.runId||a.endpoint_id_sha!==scope.endpointIdSha||a.endpoint_host_sha!==scope.endpointHostSha||!equal(a.baseline,scope.baseline)||!equal(a.allowed_keys,scope.allowedKeys)||!equal(a.held,scope.held))err("ADMISSION_DENIED");
  return a;
 }
 function keyExpr(table){return "jsonb_build_array("+TABLES[table].keys.map(k=>'a."'+k+'"').join(",")+")";}

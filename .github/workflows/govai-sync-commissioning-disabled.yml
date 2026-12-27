@@ -1,0 +1,12 @@
+name: GovAI additive commissioning (disabled)
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  disabled:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report commissioning remains disabled
+        run: |
+          echo '::notice::Exact additive commissioning is not authorized or enabled.'
+          echo 'No checkout, environment, credential, database connection or writes.' >> "$GITHUB_STEP_SUMMARY"

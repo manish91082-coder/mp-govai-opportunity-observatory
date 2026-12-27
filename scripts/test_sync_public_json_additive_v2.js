@@ -38,16 +38,18 @@ const key=(t,r)=>TABLES[t].keys.map(k=>r[k]);
 const base=empty();base.institutions=[{entity_id:"E0",record:{name:"existing"},scalar:"approved"}];
 const plan={ok:true,mode:MODE,held:[],plans:{institutions:[{record:{entity_id:"E0",name:"existing",record:{name:"existing"}}},makePlan(ex).plans.institutions[0]]}};
 const baseline=Object.fromEntries(tables.map(t=>[t,digest(base[t])])),allowedKeys=Object.fromEntries(tables.map(t=>[t,t==="institutions"?[["E1"]]:[]]));
-const scope={endpointId:"ep-fixture",endpointHostSha:hash("ep-fixture.region.neon.tech"),mode:MODE,sourceSha:"a".repeat(40),manifestSha:"b".repeat(64),reviewSha:"c".repeat(64),runId:"123456789",runAttempt:"1",baseline,allowedKeys,held:{}};
+const scope={endpointIdSha:hash("ep-fixture"),endpointHostSha:hash("ep-fixture.region.neon.tech"),mode:MODE,sourceSha:"a".repeat(40),manifestSha:"b".repeat(64),reviewSha:"c".repeat(64),runId:"123456789",runAttempt:"1",baseline,allowedKeys,held:{}};
 test("partial exact roster permits additive only",()=>assert.equal(validateScope(plan,scope).institutions.length,1));
 test("held candidate cannot enter insertion set",()=>{const p=cp(plan);p.plans.institutions[1].record.held=true;assert.throws(()=>validateScope(p,scope),/SCOPE_HELD_OR_UNKNOWN_INSERT/)});
 test("run attempt >1 denied",()=>assert.throws(()=>validateScope(plan,{...scope,runAttempt:"2"}),/SCOPE_DENIED/));
-const host="ep-fixture.region.neon.tech",ds="postgresql://govai_sync_writer:dummy@"+host+"/mp_govai?sslmode=verify-full",ep={id:scope.endpointId,host_sha:scope.endpointHostSha,type:"read_write",direct:true};
+const host="ep-fixture.region.neon.tech",ds="postgresql://govai_sync_writer:dummy@"+host+"/mp_govai?sslmode=verify-full",ep={id_sha:scope.endpointIdSha,host_sha:scope.endpointHostSha,type:"read_write",direct:true};
 test("verified direct endpoint host hash binding",()=>assert.equal(gateDsn(ds,host,ep).host,host));
 test("reject wrong endpoint hash",()=>assert.throws(()=>gateDsn(ds,host,{...ep,host_sha:"0".repeat(64)}),/DB_ENDPOINT_SCOPE_REQUIRED/));
-test("reject pooler host even matching hash",()=>{const h="ep-fixture-pooler.region.neon.tech";assert.throws(()=>gateDsn(ds.replace(host,h),h,{...ep,host_sha:hash(h)}),/DB_ENDPOINT_SCOPE_REQUIRED/)});
+test("reject pooler host even matching hash",()=>{const h="ep-fixture-pooler.region.neon.tech";assert.throws(()=>gateDsn(ds.replace(host,h),h,{...ep,id_sha:hash(h.split(".")[0]),host_sha:hash(h)}),/DB_ENDPOINT_SCOPE_REQUIRED/)});
+test("reject mismatched endpoint ID hash",()=>assert.throws(()=>gateDsn(ds,host,{...ep,id_sha:hash("ep-elsewhere")}),/DB_ENDPOINT_SCOPE_REQUIRED/));
+test("reject raw endpoint metadata in approved review",()=>{assert.throws(()=>gateDsn(ds,host,{...ep,id:"ep-fixture"}),/DB_ENDPOINT_SCOPE_REQUIRED/);assert.throws(()=>gateDsn(ds,host,{...ep,host}),/DB_ENDPOINT_SCOPE_REQUIRED/)});
 test("reject read-only endpoint",()=>assert.throws(()=>gateDsn(ds,host,{...ep,type:"read_only"}),/DB_ENDPOINT_SCOPE_REQUIRED/));
-test("reject scope without endpoint",()=>assert.throws(()=>validateScope(plan,{...scope,endpointId:undefined}),/SCOPE_DENIED/));
+test("reject scope without endpoint",()=>assert.throws(()=>validateScope(plan,{...scope,endpointIdSha:undefined}),/SCOPE_DENIED/));
 
 function fake(opts={}){
  const state={rows:cp(base),attempts:[],receipts:[],effects:0,tx:0,writes:0};
@@ -59,7 +61,7 @@ function fake(opts={}){
    if(sql.startsWith("SELECT current_database"))return [{db:"mp_govai",role:"govai_sync_writer",elevated:opts.elevated===true,memberships:0}];
    if(sql.startsWith("SELECT (SELECT count(*)::int FROM pg_namespace"))return [{other_create:opts.otherCreate?1:0,other_relations:opts.otherTable?1:0,elevated_helpers:opts.elevatedHelper?1:0,extra_sequences:opts.extraSequence?1:0}];
    if(sql.startsWith("SELECT has_schema_privilege"))return [{usage:true,create_schema:false,forbidden:opts.badACL?1:0}];
-   if(sql.includes("FROM govai.sync_admission_v2"))return [{project_id:"bold-cake-45013752",branch_id:opts.foreignBranch?"wrong":"br-frosty-pine-brnh1o9a",mode:MODE,manifest_sha:scope.manifestSha,review_sha:scope.reviewSha,run_id:scope.runId,endpoint_id:opts.wrongEndpoint?"ep-wrong":scope.endpointId,endpoint_host_sha:scope.endpointHostSha,current:!opts.expired,baseline:scope.baseline,allowed_keys:scope.allowedKeys,held:scope.held}];
+   if(sql.includes("FROM govai.sync_admission_v2"))return [{project_id:"bold-cake-45013752",branch_id:opts.foreignBranch?"wrong":"br-frosty-pine-brnh1o9a",mode:MODE,manifest_sha:scope.manifestSha,review_sha:scope.reviewSha,run_id:scope.runId,endpoint_id_sha:opts.wrongEndpoint?hash("ep-wrong"):scope.endpointIdSha,endpoint_host_sha:scope.endpointHostSha,current:!opts.expired,baseline:scope.baseline,allowed_keys:scope.allowedKeys,held:scope.held}];
    if(sql.startsWith("SELECT count(*)::int AS n FROM govai.sync_attempt_v2"))return [{n:opts.otherPending?1:0}];
    if(sql.startsWith("SELECT nonce_sha FROM govai.sync_attempt_v2"))return next.attempts.map(x=>({nonce_sha:x.nonce_sha}));
    if(sql.includes("FROM govai.sync_attempt_v2"))return next.attempts;

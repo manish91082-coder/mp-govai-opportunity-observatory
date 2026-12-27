@@ -13,7 +13,7 @@ async function main(){
  const sha=process.env.GOVAI_VALIDATED_SHA,runId=process.env.GITHUB_RUN_ID,attempt=process.env.GITHUB_RUN_ATTEMPT;
  // Marker alone is not proof of protected environment approval. Future workflow must use independently reviewed protected environment with restricted main branch and scoped secret, and native admission pins exact run and endpoint.
  if(process.env.GOVAI_SYNC_PROTECTED_ENVIRONMENT!=="govai-sync-review")throw Error("PROTECTED_ENVIRONMENT_REQUIRED");
- if(!SHA.test(sha??"")||!RUN.test(runId??"")||attempt!=="1"||process.env.GITHUB_REF!=="refs/heads/main"||execFileSync("git",["rev-parse","HEAD"],{encoding:"utf8"}).trim()!==sha)throw Error("EXACT_VALIDATED_MAIN_RUN_REQUIRED");
+ if(!SHA.test(sha??"")||!RUN.test(runId??"")||attempt!=="1"||process.env.GITHUB_EVENT_NAME!=="workflow_dispatch"||process.env.GITHUB_REPOSITORY!=="manish91082-coder/mp-govai-opportunity-observatory"||process.env.GITHUB_SHA!==sha||process.env.GITHUB_REF!=="refs/heads/main"||execFileSync("git",["rev-parse","HEAD"],{encoding:"utf8"}).trim()!==sha)throw Error("EXACT_VALIDATED_MAIN_RUN_REQUIRED");
  const root=path.join(__dirname,".."),reviewPath="data/sync-additive-review.json";
  const reviewRaw=exactRead(root,sha,reviewPath),review=JSON.parse(reviewRaw);
  if(review.authority!=="OWNER_REVIEWED_SYNC_RESOLUTION"||review.state!=="APPROVED"||review.mode!==MODE)throw Error("REVIEW_NOT_APPROVED");
@@ -27,9 +27,9 @@ async function main(){
  const plan=makePlan(datasets,{mode:MODE,held:review.held,recordSha:x=>hash(stable(x))});
  if(!plan.ok){console.log(JSON.stringify({ok:false,state:"PLAN_DENIED_NO_CONNECTION",errors:plan.errors}));process.exitCode=1;return;}
  const endpoint=review.endpoint;
- if(!endpoint||endpoint.project!=="bold-cake-45013752"||endpoint.branch!=="br-frosty-pine-brnh1o9a"||endpoint.id!==process.env.GOVAI_SYNC_ENDPOINT_ID||endpoint.host_sha!==hash(process.env.GOVAI_SYNC_HOST??"")||endpoint.type!=="read_write"||endpoint.direct!==true)throw Error("REVIEWED_PROVIDER_ENDPOINT_REQUIRED");
+ if(!endpoint||endpoint.project!=="bold-cake-45013752"||endpoint.branch!=="br-frosty-pine-brnh1o9a"||Object.keys(endpoint).sort().join()!=="branch,direct,host_sha,id_sha,project,type"||!/^[0-9a-f]{64}$/.test(endpoint.id_sha??"")||endpoint.host_sha!==hash(process.env.GOVAI_SYNC_HOST??"")||endpoint.type!=="read_write"||endpoint.direct!==true)throw Error("REVIEWED_PROVIDER_ENDPOINT_REQUIRED");
  const reviewSha=hash(reviewRaw),manifestSha=hash(stable({files,reviewSha,mode:MODE}));
- const scope={mode:MODE,sourceSha:sha,manifestSha,reviewSha,runId,runAttempt:attempt,endpointId:endpoint.id,endpointHostSha:endpoint.host_sha,baseline:review.baseline,allowedKeys:review.allowedKeys,held:review.held};
+ const scope={mode:MODE,sourceSha:sha,manifestSha,reviewSha,runId,runAttempt:attempt,endpointIdSha:endpoint.id_sha,endpointHostSha:endpoint.host_sha,baseline:review.baseline,allowedKeys:review.allowedKeys,held:review.held};
  validateScope(plan,scope);
  const cfg=gateDsn(process.env.GOVAI_SYNC_DATABASE_URL,process.env.GOVAI_SYNC_HOST,endpoint);
  const postgres=require("postgres"),db=postgres(cfg);

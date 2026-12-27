@@ -20,8 +20,8 @@ async function baselines(db){
 }
 async function newScope(data,tag,missing){
  const plan=makePlan(data,{mode:MODE,held:{},recordSha:x=>hash(stable(x))});assert.equal(plan.ok,true);
- const scope={endpointId:"ep-ci-fixture",endpointHostSha:hash("fixture-only-endpoint"),mode:MODE,sourceSha:hash("fixture:"+tag).slice(0,40),manifestSha:hash("manifest:"+tag),reviewSha:hash("review:"+tag),runId:String(1000+tag),runAttempt:"1",baseline:await baselines(owner),allowedKeys:Object.fromEntries(tables.map(t=>[t,missing[t]??[]])),held:{}};
- const rr=await owner.unsafe("INSERT INTO govai.sync_admission_v2(source_sha,manifest_sha,review_sha,project_id,branch_id,mode,run_id,endpoint_id,endpoint_host_sha,expires_at,baseline,allowed_keys,held) VALUES($1,$2,$3,'bold-cake-45013752','br-frosty-pine-brnh1o9a',$4,$5,$6,$7,clock_timestamp()+interval '10 minutes',$8::jsonb,$9::jsonb,$10::jsonb) RETURNING 1 AS n",[scope.sourceSha,scope.manifestSha,scope.reviewSha,scope.mode,scope.runId,scope.endpointId,scope.endpointHostSha,jsonbParam(owner,scope.baseline),jsonbParam(owner,scope.allowedKeys),jsonbParam(owner,scope.held)]);
+ const scope={endpointIdSha:hash("ep-ci-fixture"),endpointHostSha:hash("fixture-only-endpoint"),mode:MODE,sourceSha:hash("fixture:"+tag).slice(0,40),manifestSha:hash("manifest:"+tag),reviewSha:hash("review:"+tag),runId:String(1000+tag),runAttempt:"1",baseline:await baselines(owner),allowedKeys:Object.fromEntries(tables.map(t=>[t,missing[t]??[]])),held:{}};
+ const rr=await owner.unsafe("INSERT INTO govai.sync_admission_v2(source_sha,manifest_sha,review_sha,project_id,branch_id,mode,run_id,endpoint_id_sha,endpoint_host_sha,expires_at,baseline,allowed_keys,held) VALUES($1,$2,$3,'bold-cake-45013752','br-frosty-pine-brnh1o9a',$4,$5,$6,$7,clock_timestamp()+interval '10 minutes',$8::jsonb,$9::jsonb,$10::jsonb) RETURNING 1 AS n",[scope.sourceSha,scope.manifestSha,scope.reviewSha,scope.mode,scope.runId,scope.endpointIdSha,scope.endpointHostSha,jsonbParam(owner,scope.baseline),jsonbParam(owner,scope.allowedKeys),jsonbParam(owner,scope.held)]);
  assert.equal(rr.length,1);return {plan,scope};
 }
 const counts=async()=> (await owner.unsafe("SELECT (SELECT count(*)::int FROM govai.institutions) AS institutions,(SELECT count(*)::int FROM govai.entity_aliases) AS aliases,(SELECT count(*)::int FROM govai.sync_attempt_v2) attempts,(SELECT count(*)::int FROM govai.sync_receipt_v2) receipts"))[0];
@@ -64,7 +64,7 @@ async function main(){
  assert.equal((await runAdditive(writer,c.plan,c.scope)).state,"COMMITTED_READ_ONLY");console.log("PASS native durable effect ACK loss recovery");
  const data3=JSON.parse(JSON.stringify(data2));data3.entities.push({entity_id:"E4",name:"fourth"});
  const d=await newScope(data3,4,{institutions:[["E4"]]});
- assert.equal((await runAdditive(writer,d.plan,{...d.scope,endpointId:"ep-wrong-fixture"})).ok,false);
+ assert.equal((await runAdditive(writer,d.plan,{...d.scope,endpointIdSha:hash("ep-wrong-fixture")})).ok,false);
  await owner.unsafe("GRANT UPDATE ON govai.institutions TO govai_sync_writer");
  assert.equal((await runAdditive(writer,d.plan,d.scope)).ok,false);await owner.unsafe("REVOKE UPDATE ON govai.institutions FROM govai_sync_writer");console.log("PASS native broad ACL denied");
  await owner.unsafe("CREATE TABLE public.fixture_cross_schema(dummy text)");await owner.unsafe("GRANT SELECT ON public.fixture_cross_schema TO govai_sync_writer");

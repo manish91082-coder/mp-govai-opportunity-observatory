@@ -8,7 +8,7 @@ CREATE TABLE govai.sync_admission_v2 (
  branch_id text NOT NULL CHECK(branch_id='br-frosty-pine-brnh1o9a'),
  mode text NOT NULL CHECK(mode='ADDITIVE_ONLY_HELD_EXISTING'),
  run_id text NOT NULL UNIQUE CHECK(run_id ~ '^[1-9][0-9]{0,19}$'),
- endpoint_id text NOT NULL CHECK(endpoint_id ~ '^ep-[a-z0-9-]{1,80}$'),
+ endpoint_id_sha text NOT NULL CHECK(endpoint_id_sha ~ '^[0-9a-f]{64}$'),
  endpoint_host_sha text NOT NULL CHECK(endpoint_host_sha ~ '^[0-9a-f]{64}$'),
  expires_at timestamptz NOT NULL,
  baseline jsonb NOT NULL CHECK(jsonb_typeof(baseline)='object'),

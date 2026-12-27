@@ -36,7 +36,8 @@ function queryFor(table,kind,row,tx){
  throw Error("INVALID_FIXED_OPERATION");
 }
 function gateDsn(raw,host,endpoint) {
- if(!endpoint||!/^ep-[a-z0-9-]{1,80}$/.test(endpoint.id??"")||!/^[0-9a-f]{64}$/.test(endpoint.host_sha??"")||endpoint.type!=="read_write"||endpoint.direct!==true||typeof host!=="string"||host.split(".")[0]!==endpoint.id||hash(host)!==endpoint.host_sha)throw Error("DB_ENDPOINT_SCOPE_REQUIRED");
+ const label=typeof host==="string"?host.split(".")[0]:"";
+ if(!endpoint||Object.hasOwn(endpoint,"id")||Object.hasOwn(endpoint,"host")||!/^[0-9a-f]{64}$/.test(endpoint.id_sha??"")||!/^[0-9a-f]{64}$/.test(endpoint.host_sha??"")||endpoint.type!=="read_write"||endpoint.direct!==true||!/^ep-[a-z0-9-]{1,80}$/.test(label)||label.endsWith("-pooler")||hash(label)!==endpoint.id_sha||hash(host)!==endpoint.host_sha)throw Error("DB_ENDPOINT_SCOPE_REQUIRED");
  if(typeof host!=="string"||!/^[a-z0-9.-]+\.neon\.tech$/.test(host)||typeof raw!=="string")throw Error("DB_SCOPE_REQUIRED");
  let u;try{u=new URL(raw);}catch{throw Error("DB_SCOPE_REQUIRED");}
  if(u.protocol!=="postgresql:"&&u.protocol!=="postgres:")throw Error("DB_SCOPE_REQUIRED");
