@@ -1,0 +1,73 @@
+# REVIEW ONLY. This file is NOT in .github/workflows. Do not copy or enable as-is.
+# A separately reviewed exact owner-authorized activation change is required.
+name: GovAI exact additive commissioning (arming template)
+on:
+  workflow_dispatch:
+    inputs:
+      validated_sha:
+        description: Exact already validated main commit SHA
+        required: true
+        type: string
+      validation_run_id:
+        description: Exact successful main push Validate Observatory run ID (attempt one)
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: govai-sync-review-one-shot
+  cancel-in-progress: false
+jobs:
+  approved-once:
+    # Permanent false in this review version; only a separate explicit activation may replace it.
+    if: ${{ false }}
+    environment: govai-sync-review
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify exact main workflow dispatch context before checkout
+        env:
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REPOSITORY" == manish91082-coder/mp-govai-opportunity-observatory ]]
+          [[ "$GITHUB_REF" == refs/heads/main && "$GITHUB_EVENT_NAME" == workflow_dispatch ]]
+          [[ "$GITHUB_RUN_ATTEMPT" == 1 && "$GITHUB_RUN_ID" =~ ^[1-9][0-9]{0,19}$ ]]
+          [[ "$GOVAI_VALIDATED_SHA" =~ ^[0-9a-f]{40}$ && "$GITHUB_SHA" == "$GOVAI_VALIDATED_SHA" ]]
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - name: Fetch and verify exact dependency package without credential
+        env:
+          # Official npm metadata AND tarball independently matched, CI run 52097814202/job 161091479703.
+          EXPECTED_POSTGRES_SRI: sha512-Jtc2612XINuBjIl/QTWsV5UvE8UHuNblcO3vVADSrKsrc6RqGX6lOW1cEo3CM2v0XG4Nat8nI+YM7/f26VxXLw==
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_POSTGRES_SRI" =~ ^sha512-[A-Za-z0-9+/]{86}==$ ]]
+          npm pack --ignore-scripts --silent postgres@3.4.7
+          node -e 'const fs=require("node:fs"),c=require("node:crypto"); const d="sha512-"+c.createHash("sha512").update(fs.readFileSync("postgres-3.4.7.tgz")).digest("base64"); if(d!==process.env.EXPECTED_POSTGRES_SRI)process.exit(1)'
+          npm install --offline --ignore-scripts --no-audit --no-fund --no-save --package-lock=false ./postgres-3.4.7.tgz
+      - name: Recheck exact current main plus terminal validation (read-only, no DSN)
+        env:
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+          GOVAI_VALIDATION_RUN_ID: ${{ inputs.validation_run_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/verify_govai_commissioning_main_v1.js
+      # An independently verified main write/delete lock, no bypass and no tag named main
+      # must remain effective until the native run resolves; the REST read alone is not a lock.
+      - name: Exact scoped one-shot synchronization (no rerun)
+        env:
+          GOVAI_VALIDATED_SHA: ${{ inputs.validated_sha }}
+          GOVAI_SYNC_PROTECTED_ENVIRONMENT: govai-sync-review
+          # Environment-scoped temporary secret, NOT generic repository credentials.
+          GOVAI_SYNC_DATABASE_URL: ${{ secrets.GOVAI_SYNC_DATABASE_URL }}
+          GOVAI_SYNC_HOST: ${{ secrets.GOVAI_SYNC_HOST }}
+        run: |
+          set -euo pipefail
+          [[ -n "$GOVAI_SYNC_DATABASE_URL" && -n "$GOVAI_SYNC_HOST" ]]
+          node scripts/sync_public_json_to_postgres_v2.js

@@ -62,3 +62,10 @@ jobs:
 
       - name: Safe public lookup and disconnected synthetic provider tests
         run: node --test tests/assistant-safety.test.cjs
+
+      - name: Offline commissioning review synthetic regressions
+        run: |
+          node scripts/verify_govai_commissioning_main_v1.js --self-test
+          node scripts/test_sync_public_json_additive_v2.js
+          node tests/govai-provider-only-smoke-review.test.cjs
+          node --test tests/govai-owner-smoke.test.cjs
