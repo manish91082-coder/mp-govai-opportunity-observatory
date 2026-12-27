@@ -2772,5 +2772,41 @@
     "last_reviewed_at": "2026-12-26",
     "next_review_at": "2027-01-26",
     "notes": "Identity is a unique directorate candidate, not legal establishment verification. IGOD 2026 lists it under Finance; MPHC 2019 roster also lists it under Finance. DoPPFI's 2024 self-description names five Finance directorates but omits it. India Post SB Order 06/2022 generic SOP assigns ASLAAS-5 indent/issue roles to DSSF/DSSOs, while its MP-specific Annexure-B lists Directorate of Institutional Finance as the contact. Do not merge or equate these offices without a signed current GAD/Finance order."
+  },
+  {
+    "entity_id": "MP-DIR-TECHNICAL-EDUCATION",
+    "name": "Directorate of Technical Education",
+    "name_hi": "संचालनालय तकनीकी शिक्षा",
+    "aliases": [
+      "Directorate of Technical Education, Madhya Pradesh",
+      "तकनीकी शिक्षा संचालनालय, भोपाल"
+    ],
+    "entity_type": "directorate",
+    "parent_entity_id": null,
+    "legal_form": null,
+    "ownership_status": "MP state directorate candidate; 3 June 2025 department order corroborates administrative relationship; current reporting instrument not verified",
+    "headquarters": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_status": "officially_reported",
+    "record_status": "canonical_candidate",
+    "classification_status": "Official IGOD exact-name listing, departmental order and DTE counselling documents; not legal establishment, current governance or organogram verification.",
+    "evidence_ids": [
+      "CLM-IGOD-MP-DIRECTORATES-15-20261223",
+      "CLM-DTE-DEPARTMENT-ORDER-20250603",
+      "CLM-DTE-EBOARD-20250404",
+      "CLM-DTE-POLYTECHNIC-2025",
+      "CLM-DTE-PHARMACY-2026"
+    ],
+    "source_ids": [
+      "SRC-IGOD-MP-DIRECTORATES",
+      "SRC-DTE-DEPARTMENT-ORDER-20250603",
+      "SRC-DTE-EBOARD-20250404",
+      "SRC-DTE-POLYTECHNIC-2025",
+      "SRC-DTE-PHARMACY-2026"
+    ],
+    "last_reviewed_at": "2026-12-27",
+    "next_review_at": "2027-01-27",
+    "notes": "Keep separate from MP-DEPT-TECH_ED_SKILL. No parent_entity_id pending current signed reporting/establishment instrument."
   }
 ]

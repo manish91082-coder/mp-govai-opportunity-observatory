@@ -30,10 +30,10 @@ module.exports = async function handler(req, res) {
       service: "mp-govai-observatory-api",
       database: "connected",
       counts: rows[0],
-      ai: process.env.AI_API_KEY && process.env.AI_MODEL ? "provider_configured" : "provider_not_configured",
+      ai: "provider_disabled_pending_review",
       as_of: new Date().toISOString()
     });
   } catch (error) {
-    return res.status(503).json({ ok: false, service: "mp-govai-observatory-api", database: "unavailable", error: "DATABASE_UNAVAILABLE", detail: String(error.message || error).slice(0, 240) });
+    return res.status(503).json({ ok: false, service: "mp-govai-observatory-api", database: "unavailable", error: "DATABASE_UNAVAILABLE" });
   }
 };

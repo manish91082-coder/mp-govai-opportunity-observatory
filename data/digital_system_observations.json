@@ -1221,5 +1221,30 @@
     "evidence_grade": "V1",
     "last_reviewed_at": "2026-12-26",
     "next_verification": "Obtain authorised system owner walkthrough, architecture/data flow, role matrix, APIs, hosting, security audit, privacy notice and aggregate service metrics."
+  },
+  {
+    "system_observation_id": "SYSOBS-DTE-COUNSELLING-2026",
+    "system_name": "DTE MPOnline counselling portal",
+    "owner_entity_candidate_id": "MP-DIR-TECHNICAL-EDUCATION",
+    "owner_named_as_published": "Directorate of Technical Education counselling committee references DTE MPOnline portal; operational/data-controller identity unverified",
+    "system_category": "technical_education_admission_and_counselling_public_portal",
+    "public_portal_url": "https://dte.mponline.gov.in/",
+    "official_description_url": "https://www.rgpv.ac.in/CDN/PubContent/Advertisement/M%20Pharm%2C%20SOPS231026105224.pdf#page=1",
+    "source_claim_id": "CLM-DTE-PHARMACY-2026",
+    "publicly_described_capabilities": [
+      "Registration and public counselling schedules/vacancy access as documented in official notices",
+      "Historical applicant receipt/acknowledgement and institute reporting described in published procedure"
+    ],
+    "observed_scope": "2025–26/2026–27 official DTE and institute notices only; direct portal landing not retrieved in this research pass",
+    "public_description_last_updated": "2026-10-10",
+    "operational_status": "official_notice_references_observed; current_runtime_not_independently_verified",
+    "employee_workflow_usage": "not_verified",
+    "department_integrations": "not_verified",
+    "live_data_refresh": "not_verified",
+    "vendor_and_contract": "MPOnline named by portal URL; operator, contract, hosting, SLA and controller responsibilities not verified",
+    "security_and_access_controls": "No login or security testing attempted. No student data, eligibility decision, enrolment or payment automation in Observatory.",
+    "evidence_grade": "V1",
+    "last_reviewed_at": "2026-12-27",
+    "next_verification": "Current approved operator/contract, data-flow, latest round notices and restricted owner walkthrough; no duplicate portal."
   }
 ]

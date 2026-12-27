@@ -56,5 +56,9 @@ jobs:
           node --check api/entities.js
           node --check api/tenders.js
           node --check api/assistant.js
+          node --check functions/govaiapi/index.js
           node --check api/tender-documents.js
           node --check scripts/sync_public_json_to_postgres.js
+
+      - name: Safe public lookup and disconnected synthetic provider tests
+        run: node --test tests/assistant-safety.test.cjs
