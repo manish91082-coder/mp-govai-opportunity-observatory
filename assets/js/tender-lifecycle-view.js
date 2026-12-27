@@ -61,6 +61,12 @@
       // No published tender-level ministry/parent evidence field or eligibility criterion exists in this snapshot.
       department:entity?.entity_type==='department'?entity:null,ministry:null,eligibility:null};
   }
+  // Presentation only: explicit nontechnology and missing/unknown categories remain
+  // separate scope-review candidates. Never changes the canonical lifecycle.
+  function reviewLane(row,knownCategories){
+    if(row?.classification_status==='rejected_non_technology'||row?.classification_status==='non_technology_procurement_candidate'||row?.technology_relevance_candidate==='non_technology_goods_candidate')return 'scope';
+    return Array.isArray(row?.category)&&row.category.length>0&&row.category.every(x=>typeof x==='string'&&knownCategories.has(x))?'technology':'scope';
+  }
   function matchesFilter(actual,selected){return !selected||selected==='all'||actual===selected;}
-  return {projectTender,awareMillis,istDate,indexExactLiveRecords,recordIndex,safeLink,displayClock,context,matchesFilter,unknown};
+  return {projectTender,awareMillis,istDate,indexExactLiveRecords,recordIndex,safeLink,displayClock,context,reviewLane,matchesFilter,unknown};
 });

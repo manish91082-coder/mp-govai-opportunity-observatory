@@ -23,11 +23,11 @@ test('actual global tender search handler and list render route DTE review and r
   const table={innerHTML:''},nodes=new Map();
   const drawer={open:false,hidden:true,querySelector(){return {textContent:''};}};
   nodes.set('#tender-table',table);nodes.set('#live-tender-candidate-panel',drawer);
-  const $=key=>{if(!nodes.has(key))nodes.set(key,{value:'',innerHTML:'',hidden:false,textContent:'',setAttribute(){},blur(){}});return nodes.get(key);};
+  const $=key=>{if(!nodes.has(key))nodes.set(key,{value:'',innerHTML:'',hidden:false,textContent:'',options:[],setAttribute(){},blur(){},querySelectorAll(){return []}});return nodes.get(key);};
   const datasets={tenders:rows,sources:[...sources.values()],departments:[],entities:[],tender_taxonomy:require('../data/tender_taxonomy.json')};
   const state={lang:'en',tenderStatus:'active',tenderQuery:'',tenderIssuer:'all',tenderCategory:'all',globalResults:[]};
   const nav=[],fetches=[];
-  const sandbox={state,$,arr:k=>datasets[k]||[],projectCurrentTenders:rr=>new Map(rr.map(r=>[r.tender_id,api.projectTender(r,null,now,sources.get(r.source_id))])),window:{GovAITenderView:api},liveRequestGeneration:{tender:0},liveDetailRecords:{tender:new Map()},esc:v=>String(v??''),lifecycleReason:p=>p?.reason,badge:v=>v,t:v=>v,validRecordedHttps:v=>typeof v==='string'&&v.startsWith('https://'),initEnhancedTables(){},fetch:(...a)=>fetches.push(a)};
+  const sandbox={state,$,arr:k=>datasets[k]||[],projectCurrentTenders:rr=>new Map(rr.map(r=>[r.tender_id,api.projectTender(r,null,now,sources.get(r.source_id))])),window:{GovAITenderView:api,GOVAI:{completedAt:'x',loadedCount:80,totalCount:80}},liveRequestGeneration:{tender:0},liveDetailRecords:{tender:new Map()},esc:v=>String(v??''),lifecycleReason:p=>p?.reason,badge:v=>v,t:v=>v,metric:()=>'',validRecordedHttps:v=>typeof v==='string'&&v.startsWith('https://'),initEnhancedTables(){},fetch:(...a)=>fetches.push(a)};
   sandbox.setActiveTab=tab=>{nav.push(tab);vm.runInContext('renderTenders()',ctx);};
   const ctx=vm.createContext(sandbox);vm.runInContext(app.slice(renderStart,renderEnd)+app.slice(start,end),ctx);
   function open(id){state.globalResults=[{tab:'tenders',subtitle:id,title:'Wrong or same title deliberately ignored'}];vm.runInContext('openGlobalSearchResult(0)',ctx);}
@@ -66,4 +66,60 @@ test('overlay fails closed on authority/active/sync, broken source/claim links a
  x=>x.sources[0].enabled=true,x=>x.sources[0].url='https://mphc.gov.in.evil.invalid/a.pdf#page=3',x=>x.sources[0].url+='?token=x',x=>x.evidence_claims[0].review_required=false,x=>x.source_relationships[0].related_tender_ids=['foreign'],x=>x.source_access_assessments[0].automation_permission_status='confirmed',x=>x.candidates[1].tender_id=x.candidates[0].tender_id
  ]){const y=structuredClone(o);mutate(y);assert.equal(ui.render(y,'en').count,0,mutate.toString());assert.equal(ui.render(y,'en').html,'');}
  const y=structuredClone(o);y.candidates[0].title='<script>alert(1)</script>';assert(!ui.render(y,'en').html.includes('<script>'));assert(ui.render(y,'en').html.includes('&lt;script&gt;'));
+});
+
+test('presentation scope partition retains exact current 13 tech-candidates and 6 exclusion/scope held; no lifecycle change',()=>{
+ const cats=new Map(require('../data/tender_taxonomy.json').map(x=>[x.category_id,x]));
+ const review=rows.filter(r=>api.projectTender(r,null,now,sources.get(r.source_id)).group==='review');
+ assert.equal(review.filter(r=>api.reviewLane(r,cats)==='technology').length,13);
+ assert.equal(review.filter(r=>api.reviewLane(r,cats)==='scope').length,6);
+ assert.equal(api.reviewLane({...row,category:['foreign']},cats),'scope');
+ assert.equal(api.reviewLane({...row,classification_status:'rejected_non_technology',category:[...cats.keys()].slice(0,1)},cats),'scope');
+ assert.equal(api.reviewLane({...row,category:[]},cats),'scope');
+ assert.equal(api.reviewLane(null,cats),'scope');
+ assert.equal(api.projectTender({...row,current_status:'bid_open'},null,now,null).group,'review');
+});
+
+test('exact official MPPGCL all-category observed receipt; 50 all categories / 2 IT / 1 OT / never canonical active',()=>{
+ const ui=require('../assets/js/tender-official-list-observation.js'),o=require('../data/tender_official_list_observation.json');
+ const at=Date.parse('2026-12-27T19:00:00Z'),rows=ui.validate(o);
+ assert.equal(rows.length,50);assert.equal(new Set(rows.map(x=>x.tender_id)).size,50);
+ const it=ui.render(o,at,'hi','it'),ot=ui.render(o,at,'en','ot'),all=ui.render(o,at,'en','all');
+ assert.deepEqual([it.shown,ot.shown,all.shown],[2,1,50]);assert.deepEqual(all.counts,{fresh:50,elapsed:0,stale:0,hold:0,it:2,ot:1,other:47});
+ assert.match(it.html,/समय-विस्तार/);assert.match(it.html,/0 INR/);assert.match(it.html,/अज्ञात/);
+ assert.match(all.html,/not verified|not reverified/i);assert.match(all.summary,/not verified open/);
+ assert.equal(ui.render(o,at,'en','all','2026_MPPGC_859914_1').shown,1);
+ assert.equal(ui.render(o,at,'en','all','unrelated nonexistent').shown,0);
+ assert.equal(ui.render(o,at,'en','invalid').shown,2);
+ assert(rows.every(r=>api.projectTender(r,null,at,null).group==='review'));
+ assert.equal(require('../data/tenders.json').length,20);
+});
+test('official-list observation hard time boundaries and malformed/stale/foreign scope fail closed',()=>{
+ const ui=require('../assets/js/tender-official-list-observation.js'),o=require('../data/tender_official_list_observation.json'),x=o.rows[9],obs=ui.time(x.observed_at_utc),close=ui.time(x.bid_submission_closes_at_ist);
+ assert.equal(ui.project(x,obs-1),'HOLD');
+ assert.equal(ui.project(x,obs),'FRESH_LIST_OBSERVATION');
+ assert.equal(ui.project(x,obs+ui.FRESH_MS),'FRESH_LIST_OBSERVATION');
+ assert.equal(ui.project(x,obs+ui.FRESH_MS+1),'STALE_OBSERVATION');
+ assert.equal(ui.project(x,close),'LISTED_DEADLINE_ELAPSED');
+ assert.equal(ui.project(x,close+100),'LISTED_DEADLINE_ELAPSED');
+ assert.equal(ui.project({...x,bid_submission_closes_at_ist:'2027-02-30T15:00:00+05:30'},obs),'HOLD');
+ const near=o.rows.find(r=>ui.time(r.bid_submission_closes_at_ist)-ui.time(r.observed_at_utc)<ui.FRESH_MS);
+ if(near)assert.equal(ui.project(near,ui.time(near.bid_submission_closes_at_ist)),'LISTED_DEADLINE_ELAPSED');
+ const at=Date.parse('2026-12-27T19:00:00Z');
+ for(const mutate of [r=>r.rows[0].canonical_lifecycle='ACTIVE',r=>r.rows[0].eligibility_verified=true,r=>r.source.organization_list_url='https://evil.invalid',r=>r.rows[0].source_url='https://evil.invalid',r=>r.rows[0].cancellation_award_reconciled=true,r=>r.rows[0].tender_id=r.rows[1].tender_id,r=>r.rows[0].emd_inr=0,r=>r.rows[0].bid_submission_closes_at_ist='2027-01-01',r=>r.rows[0].observed_at_ist='2026-12-28T00:24:00+05:30',r=>r.rows[0].source_page=2,r=>r.counts.canonical_lifecycle_admitted=50,r=>r.rows[9].detail.full_eligibility_known=true,r=>r.rows.pop()]){
+   const bad=structuredClone(o);mutate(bad);const display=ui.render(bad,at,'en','all');assert.equal(display.available,false,mutate.toString());assert.equal(display.html,'');
+ }
+});
+test('real static data loader verifies original observed-list receipt raw bytes and rejects mismatch/unavailable crypto',async()=>{
+ const fs=require('node:fs'), vm=require('node:vm'), crypto=require('node:crypto'),ui=require('../assets/js/tender-official-list-observation.js');
+ const loader=fs.readFileSync(require.resolve('../assets/js/data.js'),'utf8'),bytes=fs.readFileSync(require.resolve('../data/tender_official_list_observation.json'));
+ assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),ui.SHA);
+ async function load(payload,secure=true){
+   const window={dispatchEvent(){},crypto:secure?crypto.webcrypto:null};
+   const sandbox={window,document:{baseURI:'https://review.invalid/'},CustomEvent:class{},TextDecoder,URL,fetch:async url=>({ok:true,json:async()=>[],arrayBuffer:async()=>payload.buffer.slice(payload.byteOffset,payload.byteOffset+payload.byteLength)})};
+   vm.runInNewContext(loader,sandbox);await window.GOVAI.ready;return window.GOVAI;
+ }
+ const clean=await load(bytes);assert.equal(clean.datasetStatus.tender_official_list_observation.status,'loaded');assert.equal(clean.datasets.tender_official_list_observation.rows.length,50);
+ const bad=await load(Buffer.concat([bytes,Buffer.from(' ')]));assert.equal(bad.datasetStatus.tender_official_list_observation.status,'failed');assert.equal(bad.datasets.tender_official_list_observation.length,0);
+ const absent=await load(bytes,false);assert.equal(absent.datasetStatus.tender_official_list_observation.status,'failed');
 });
