@@ -69,3 +69,4 @@ jobs:
           node scripts/test_sync_public_json_additive_v2.js
           node tests/govai-provider-only-smoke-review.test.cjs
           node --test tests/govai-owner-smoke.test.cjs
+          node --test tests/govai-dispatch-identity-proof.test.cjs

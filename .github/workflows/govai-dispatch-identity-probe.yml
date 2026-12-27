@@ -1,0 +1,23 @@
+# Metadata-only proof. No checkout, environment, secrets, token, database or provider.
+name: GovAI dispatcher identity probe
+on: workflow_dispatch
+permissions: {}
+jobs:
+  actor-proof:
+    if: ${{ github.repository == 'manish91082-coder/mp-govai-opportunity-observatory' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Observe actual GitHub actor without assuming bot identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const e=process.env,repo="manish91082-coder/mp-govai-opportunity-observatory";
+          const actor=/^[A-Za-z0-9_\-]{1,100}(?:\[bot\])?$/,id=/^[1-9][0-9]{0,19}$/,sha=/^[0-9a-f]{40}$/;
+          function main(){
+            if(e.GITHUB_ACTIONS!=="true"||e.RUNNER_ENVIRONMENT!=="github-hosted"||e.GITHUB_REPOSITORY!==repo||e.GITHUB_EVENT_NAME!=="workflow_dispatch"||e.GITHUB_REF!=="refs/heads/main"||e.GITHUB_WORKFLOW_REF!==repo+"/.github/workflows/govai-dispatch-identity-probe.yml@refs/heads/main"||e.GITHUB_WORKFLOW_SHA!==e.GITHUB_SHA||!sha.test(e.GITHUB_SHA??"")||e.GITHUB_RUN_ATTEMPT!=="1"||!id.test(e.GITHUB_RUN_ID??"")||!actor.test(e.GITHUB_ACTOR??"")||!actor.test(e.GITHUB_TRIGGERING_ACTOR??"")||!id.test(e.GITHUB_ACTOR_ID??""))throw Error("PROBE_SCOPE_DENIED");
+            console.log(JSON.stringify({proof:"METADATA_ONLY",repo,sha:e.GITHUB_SHA,run:e.GITHUB_RUN_ID,actor:e.GITHUB_ACTOR,actorId:e.GITHUB_ACTOR_ID,triggeringActor:e.GITHUB_TRIGGERING_ACTOR}));
+          }
+          try{main()}catch{console.error("PROBE_SCOPE_DENIED");process.exitCode=1;}
+          NODE

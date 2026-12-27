@@ -1,0 +1,51 @@
+# Harmless metadata-only identity probe, not a commissioning or environment-approval route.
+name: GovAI dispatcher identity launcher
+on: workflow_dispatch
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: govai-dispatch-identity-proof-only
+  cancel-in-progress: false
+jobs:
+  fixed-probe:
+    if: ${{ github.repository == 'manish91082-coder/mp-govai-opportunity-observatory' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor == 'manish91082-coder' && github.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Dispatch only fixed harmless probe on current exact main once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          const repo="manish91082-coder/mp-govai-opportunity-observatory";
+          const api="https://api.github.com/repos/"+repo;
+          const workflow=repo+"/.github/workflows/govai-dispatch-identity-launcher.yml@refs/heads/main";
+          const sha=/^[a-f0-9]{40}$/; const run=/^[1-9][0-9]{0,19}$/;
+          const deny=()=>{throw Error("PROBE_LAUNCH_DENIED_NO_RETRY")};
+          async function main(){
+            const e=process.env;
+            if(e.GITHUB_ACTIONS!=="true"||e.RUNNER_ENVIRONMENT!=="github-hosted"||e.GITHUB_REPOSITORY!==repo||e.GITHUB_REF!=="refs/heads/main"||e.GITHUB_WORKFLOW_REF!==workflow||e.GITHUB_WORKFLOW_SHA!==e.GITHUB_SHA||!sha.test(e.GITHUB_SHA??"")||e.GITHUB_EVENT_NAME!=="workflow_dispatch"||e.GITHUB_ACTOR!=="manish91082-coder"||e.GITHUB_TRIGGERING_ACTOR!==e.GITHUB_ACTOR||e.GITHUB_RUN_ATTEMPT!=="1"||!run.test(e.GITHUB_RUN_ID??""))deny();
+            const token=e.GH_TOKEN;
+            if(typeof token!=="string"||token.length<1||token.length>2048||token.trim()!==token)deny();
+            const headers={Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2026-03-10"};
+            const first=await fetch(api+"/git/ref/heads/main",{headers,redirect:"error",cache:"no-store",signal:AbortSignal.timeout(10000)});
+            if(first.status!==200)deny();
+            const data=await first.json();
+            if(data.ref!=="refs/heads/main"||data.object?.type!=="commit"||data.object.sha!==e.GITHUB_SHA)deny();
+            // Fixed workflow path, ref main, no inputs or alternate dispatch target. Exactly one POST.
+            const result=await fetch(api+"/actions/workflows/govai-dispatch-identity-probe.yml/dispatches",{method:"POST",headers:{...headers,"Content-Type":"application/json"},body:JSON.stringify({ref:"main"}),redirect:"error",signal:AbortSignal.timeout(10000)});
+            // GitHub REST 2026-03-10 returns HTTP 200 with the newly created run ID and URLs.
+            // A malformed or missing response may nevertheless have created a run. Never retry.
+            if(result.status!==200)deny();
+            const ack=await result.json();
+            if(!ack||typeof ack!=="object"||Array.isArray(ack)||!Number.isSafeInteger(ack.workflow_run_id)||ack.workflow_run_id<1)deny();
+            const downstreamRunId=String(ack.workflow_run_id);
+            if(!run.test(downstreamRunId)||downstreamRunId===e.GITHUB_RUN_ID||ack.run_url!==api+"/actions/runs/"+downstreamRunId||ack.html_url!=="https://github.com/"+repo+"/actions/runs/"+downstreamRunId)deny();
+            // ACK is only a locator. The independent downstream run receipt establishes its actual actor.
+            console.log(JSON.stringify({proof:"FIXED_PROBE_DISPATCH_ACK_ONLY",downstreamRunId}));
+          }
+          main().catch(()=>{console.error("PROBE_LAUNCH_DENIED_OR_UNKNOWN_NO_RETRY");process.exitCode=1;});
+          NODE
